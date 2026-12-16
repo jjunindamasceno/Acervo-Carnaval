@@ -117,7 +117,7 @@ async function renderYear() {
   <section class="year-head">
     <div class="crumbs"><a href="#/">Acervo</a> › ${year}</div>
     <h1>Carnaval ${year}</h1>
-    <p class="lead">Grupo Especial do Rio de Janeiro · ${total} escolas, na ordem dos desfiles.</p>
+    <p class="lead">Grupo Especial</p>
   </section>
   <section class="bloco">
     <h2 class="bloco-tit">Desfiles</h2>
