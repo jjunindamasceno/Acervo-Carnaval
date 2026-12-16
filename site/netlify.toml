@@ -1,13 +1,9 @@
 [build]
   publish = "."
 [[headers]]
-  for = "/sw.js"
+  for = "/*"
   [headers.values]
-    Cache-Control = "no-cache"
-[[headers]]
-  for = "/data/*"
-  [headers.values]
-    Cache-Control = "public, max-age=3600"
+    Cache-Control = "public, max-age=0, must-revalidate"
 [[headers]]
   for = "/audio/*"
   [headers.values]

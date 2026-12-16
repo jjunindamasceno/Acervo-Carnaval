@@ -1,4 +1,4 @@
-/* Abre-Alas Digital — app de leitura dos Livros Abre-Alas (uso pessoal/acadêmico). */
+/* Acervo Carnaval — leitura dos Livros Abre-Alas (uso pessoal/acadêmico). */
 (() => {
 "use strict";
 const $ = (s, r = document) => r.querySelector(s);
@@ -49,47 +49,85 @@ async function route() {
   if (!year || !anos.includes(year)) year = anos[anos.length - 1];
   if (parts[0] && anos.includes(parts[0])) year = parts[0];
   localStorage.setItem("aa.year", year);
-  const sel = $("#yearSel");
-  sel.innerHTML = anos.map(a => `<option ${a === year ? "selected" : ""}>${a}</option>`).join("");
   try {
     if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
-    else await renderHome();
+    else if (parts[0] && anos.includes(parts[0])) await renderYear();
+    else await renderLanding(anos);
   } catch (err) {
     console.error(err);
     app.innerHTML = `<div class="hero"><h1>Ops.</h1><p>Não foi possível carregar este conteúdo. Verifique a conexão e tente novamente.</p><p><a href="#/">Voltar ao início</a></p></div>`;
   }
 }
 window.addEventListener("hashchange", route);
-$("#yearSel").addEventListener("change", e => { year = e.target.value; location.hash = `#/${year}`; });
 
-/* ---------- início ---------- */
-async function renderHome() {
+/* ---------- tela inicial ---------- */
+const clearSchoolColors = () => { document.body.style.removeProperty("--c1"); document.body.style.removeProperty("--on-c1"); };
+const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
+  <path d="M0 70 C 80 10, 150 110, 240 60 S 400 10, 480 64 S 570 100, 600 50" stroke="#d6a419"/>
+  <path d="M0 88 C 90 40, 170 120, 260 82 S 420 30, 500 84 S 580 110, 600 74" stroke="#d6457a"/>
+  <path d="M0 50 C 70 90, 160 20, 250 44 S 390 96, 470 40 S 560 20, 600 30" stroke="#2457c5"/>
+  <path d="M0 104 C 100 80, 190 60, 280 100 S 440 70, 520 100 S 585 90, 600 96" stroke="#0e8a4f"/>
+  <g stroke="none"><circle cx="70" cy="22" r="3.2" fill="#d6457a"/><circle cx="190" cy="14" r="2.4" fill="#d6a419"/><circle cx="330" cy="20" r="3" fill="#0e8a4f"/><circle cx="430" cy="110" r="2.6" fill="#2457c5"/><circle cx="545" cy="12" r="2.8" fill="#d6a419"/><circle cx="120" cy="112" r="2.2" fill="#2457c5"/></g>
+</svg>`;
+async function renderLanding(anos) {
+  document.title = "Acervo Carnaval";
+  clearSchoolColors();
+  const idxs = await Promise.all(anos.map(a => getJSON(`data/${a}/index.json`).then(i => [a, i])));
+  app.innerHTML = `
+  <section class="welcome">
+    ${SERPENTINA}
+    <p class="kicker">Escolas de samba · Rio de Janeiro</p>
+    <h1>Acervo Carnaval</h1>
+    <p class="lead">Um acervo para ler e ouvir o carnaval: os enredos, as sinopses, as alas, as alegorias e os sambas de cada escola, a partir dos livros entregues aos jurados.</p>
+  </section>
+  <section class="years">
+    <h2 class="label">Carnavais</h2>
+    ${idxs.slice().reverse().map(([a, i]) => {
+      const esc_ = i.noites.flatMap(n => n.escolas);
+      return `
+      <a class="year-row" href="#/${a}">
+        <span class="year-num">${a}</span>
+        <span class="year-info"><strong>Grupo Especial</strong><span>${esc_.length} escolas · ${i.noites.map(n => n.nome).join(", ")}</span></span>
+        <span class="year-dots" aria-hidden="true">${esc_.map(e => `<i style="background:${coresDe(e.slug, e.cores)[0]}"></i>`).join("")}</span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>`; }).join("")}
+  </section>
+  <section class="about">
+    <div><h3>Ler</h3><p>Sinopse, justificativa do enredo, ala por ala, alegorias, casais e ficha técnica, como aparecem no Livro Abre-Alas.</p></div>
+    <div><h3>Ouvir</h3><p>Sinopses e justificativas narradas, como um audiolivro, com o parágrafo em destaque durante a leitura.</p></div>
+    <div><h3>Conferir</h3><p>Cada página indica a fonte e leva direto ao PDF original publicado pela LIESA.</p></div>
+  </section>`;
+  window.scrollTo(0, 0);
+}
+
+/* ---------- ano ---------- */
+async function renderYear() {
   const [idx, imgs] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json")]);
   const fotos = imgs[year] || {};
-  document.title = `Abre-Alas Digital · Carnaval ${year}`;
-  document.body.style.removeProperty("--c1"); document.body.style.removeProperty("--on-c1");
+  document.title = `Carnaval ${year} · Acervo Carnaval`;
+  clearSchoolColors();
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
   app.innerHTML = `
-  <section class="hero">
-    <div class="kicker">Grupo Especial · Rio de Janeiro</div>
-    <h1>Livro Abre-Alas <span>${year}</span></h1>
-    <p>As ${total} escolas do Grupo Especial como se apresentaram aos jurados — sinopse, justificativa, alas, alegorias e samba. Sinopses e justificativas têm narração em áudio.</p>
+  <section class="year-head">
+    <div class="crumbs"><a href="#/">Acervo</a> › ${year}</div>
+    <h1>Carnaval ${year}</h1>
+    <p class="lead">Grupo Especial do Rio de Janeiro · ${total} escolas, na ordem dos desfiles. Escolha uma escola para abrir o enredo.</p>
   </section>
   ${idx.noites.map(n => `
   <section class="night">
     <div class="night-head"><h2>${esc(n.nome)}</h2><a class="pill" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite</a></div>
-    <div class="grid">
-      ${n.escolas.map(e => `
-      <a class="school-card" href="#/${year}/${e.slug}" style="--sc1:${coresDe(e.slug, e.cores)[0]}">
-        <div class="cover" style="background-image:url('${(fotos[e.slug] || {}).escudo || e.capa || e.logo || ""}')"><span class="ord">${e.ordem}ª</span></div>
-        ${stripe(coresDe(e.slug, e.cores))}
-        <div class="body">
-          <h3>${esc(e.nome)}</h3>
-          <p class="enredo">${esc(e.enredo)}</p>
-          <p class="meta">${esc(e.carnavalesco)} · ${e.nAlegorias} alegorias · ${e.nAlas} fantasias</p>
-        </div>
-      </a>`).join("")}
-    </div>
+    <ol class="topics">
+      ${n.escolas.map(e => {
+        const c = coresDe(e.slug, e.cores);
+        const esc1 = (fotos[e.slug] || {}).escudo;
+        return `
+      <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--on-sc1:${lum(c[0]) > 0.3 ? "#111" : "#fff"}">
+        <span class="t-ord">${e.ordem}ª</span>
+        ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
+        <span class="t-txt"><strong>${esc(e.nome)}</strong><span>${esc(e.enredo)}</span></span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a></li>`; }).join("")}
+    </ol>
   </section>`).join("")}`;
   window.scrollTo(0, 0);
 }
@@ -104,7 +142,7 @@ async function renderSchool(slug, tab, item) {
   e.audio = await getJSON(`data/${year}/audio.json`).then(m => m[slug] || {}).catch(() => ({}));
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
-  document.title = `${e.nome} · ${e.enredo} · Abre-Alas ${year}`;
+  document.title = `${e.nome} · Carnaval ${year} · Acervo Carnaval`;
   const cores = coresDe(slug, e.cores);
   const [c1, c2] = cores;
   const onC1 = lum(c1) > 0.3 ? "#111" : "#fff";
@@ -115,7 +153,7 @@ async function renderSchool(slug, tab, item) {
     <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2}">
       <section class="school-hero"><div class="inner">
         <div>
-          <div class="crumbs"><a href="#/${year}">Carnaval ${year}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
+          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${year}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
           <h1>${esc(e.nome)}</h1>
           <p class="enredo">“${esc(e.enredo)}”</p>
           <dl>
@@ -125,7 +163,7 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
-        ${e.fotos.capa ? `<img class="logo" src="${esc(e.fotos.capa)}" alt="${esc(e.nome)}">` : e.logo || e.capa ? `<img class="logo" src="${e.logo || e.capa}" alt="Logotipo do enredo">` : ""}
+        ${e.fotos.capa || e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.capa || e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>
@@ -310,7 +348,7 @@ const tts = (() => {
     au.readyState >= 1 ? go() : au.addEventListener("loadedmetadata", go, { once: true });
     player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true; $(".player-kicker").textContent = "Ouvindo";
     playing = true; paint();
-    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Abre-Alas Digital · narração" });
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Acervo Carnaval · narração" });
   }
   au.addEventListener("timeupdate", () => {
     if (mode !== "audio") return;
@@ -390,7 +428,7 @@ const tts = (() => {
     highlight(item);
     synth.speak(u);
     $("#playerBar").style.width = `${Math.round((pos / queue.length) * 100)}%`;
-    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Abre-Alas Digital" });
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Acervo Carnaval" });
   }
   let lastEl = null, lastCard = null;
   function highlight(item) {
@@ -490,7 +528,12 @@ $("#searchResults").addEventListener("click", ev => { if (ev.target.closest("a")
 $("#lightbox").addEventListener("click", ev => { if (ev.target.id === "lightbox" || ev.target.tagName === "IMG") $("#lightbox").close(); });
 
 /* ---------- PWA ---------- */
-if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
+if ("serviceWorker" in navigator && location.protocol !== "file:") {
+  const hadController = !!navigator.serviceWorker.controller;
+  let reloaded = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
+  navigator.serviceWorker.register("sw.js").then(r => r.update()).catch(() => {});
+}
 
 route();
 })();
