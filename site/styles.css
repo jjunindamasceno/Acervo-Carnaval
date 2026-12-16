@@ -388,3 +388,30 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .tit-sem{color:var(--muted);font-style:italic}
 .tit-nota{font-size:.8rem;color:var(--muted);line-height:1.4}
 .tit-links{margin-top:22px}
+
+/* ---------- início: cidades, serpentinas e confetes em movimento ---------- */
+.welcome.inicio{padding:clamp(18px,5vw,48px) 0 clamp(18px,4vw,30px);max-width:none}
+.festa{position:relative;height:clamp(130px,26vw,190px);margin:0 -4px clamp(14px,3vw,24px);overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.serpentina.viva{position:absolute;inset:0;width:100%;height:100%;aspect-ratio:auto;margin:0;opacity:.95}
+.onda{animation:onda linear infinite;will-change:transform}
+@keyframes onda{from{transform:translateX(0)}to{transform:translateX(var(--per))}}
+.confetes{position:absolute;inset:0;z-index:1;-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 70%,transparent);mask-image:linear-gradient(transparent,#000 12%,#000 70%,transparent)}
+.cf{position:absolute;top:-14px;display:block;animation:cai linear infinite;will-change:transform}
+.cf i{display:block;opacity:.9;animation:balanca ease-in-out infinite alternate}
+@keyframes cai{from{transform:translateY(0)}to{transform:translateY(clamp(150px,28vw,210px))}}
+@keyframes balanca{from{transform:translateX(-7px) rotate(-30deg)}to{transform:translateX(7px) rotate(40deg)}}
+@media (prefers-reduced-motion:reduce){.onda,.cf,.cf i{animation:none}.confetes{display:none}}
+
+.cidades{border-top:1px solid var(--line);margin-top:clamp(10px,3vw,20px)}
+.cidade-row{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;padding:clamp(22px,4vw,32px) 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background .2s}
+.cid-txt{display:flex;flex-direction:column;gap:10px;min-width:0}
+.cid-nome{font-family:var(--serif);font-weight:700;font-size:clamp(2.3rem,9vw,3.6rem);line-height:1;letter-spacing:-.03em}
+.cid-comps{display:flex;flex-direction:column;gap:4px}
+.cid-comp{display:flex;align-items:center;gap:10px;font-size:.9rem;color:var(--muted)}
+.cid-comp i{width:9px;height:9px;border-radius:50%;background:var(--cc);flex:none}
+@media (hover:hover) and (pointer:fine){.cidade-row:hover .arrow{transform:translateX(4px)}.cidade-row:hover .cid-nome{color:var(--cc)}}
+@media (hover:none){.cidade-row:active{background:var(--soft)}}
+.cidade-head h1{color:var(--cc)}
+@media (prefers-color-scheme:dark){.cidade-head h1{color:color-mix(in srgb,var(--cc) 55%,#fff)}}
+.cid-barra{height:4px;width:64px;background:var(--cc);border-radius:4px;margin:12px 0 0}

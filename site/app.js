@@ -51,7 +51,9 @@ async function route() {
   if (parts[0] && anos.includes(parts[0])) year = parts[0];
   localStorage.setItem("aa.year", year);
   try {
-    if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos);
+    const cid = CIDADES.find(c => c.slug === parts[0]);
+    if (cid && parts.length === 1) await renderCidade(cid, anos);
+    else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos);
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
     else if (parts[0] && anos.includes(parts[0])) await renderYear();
     else await renderLanding(anos);
@@ -66,6 +68,7 @@ document.addEventListener("pointerdown", ev => {
   const a = ev.target.closest && ev.target.closest('a[href^="#/"]'); if (!a) return;
   const [y, slug] = a.getAttribute("href").replace(/^#\/?/, "").split("/");
   if (y === "escola") { getJSON("data/titulos.json").catch(() => {}); return; }
+  if (!/^\d{4}$/.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
   if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
 }, { passive: true });
@@ -79,30 +82,79 @@ const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspect
   <path d="M0 104 C 100 80, 190 60, 280 100 S 440 70, 520 100 S 585 90, 600 96" stroke="#0e8a4f"/>
   <g stroke="none"><circle cx="70" cy="22" r="3.2" fill="#d6457a"/><circle cx="190" cy="14" r="2.4" fill="#d6a419"/><circle cx="330" cy="20" r="3" fill="#0e8a4f"/><circle cx="430" cy="110" r="2.6" fill="#2457c5"/><circle cx="545" cy="12" r="2.8" fill="#d6a419"/><circle cx="120" cy="112" r="2.2" fill="#2457c5"/></g>
 </svg>`;
+/* cidades e competições do acervo; novas competições (Série Ouro, Acesso…) entram em "competicoes" */
+const CIDADES = [
+  { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", anos: "todos" }] },
+  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [] },
+];
+const cidadeDoAno = () => CIDADES[0]; /* por enquanto todos os anos do acervo são do Rio */
+
+/* serpentinas em movimento contínuo + confetes caindo */
+function festa() {
+  const ondas = [["#d6a419", 70, 9, 300, 26], ["#d6457a", 86, 8, 300, 34], ["#2457c5", 48, 10, 300, 30], ["#0e8a4f", 100, 7, 300, 40]];
+  const onda = ([cor, base, amp, per, dur], k) => {
+    let d = "";
+    for (let x = 0; x <= 600 + per; x += 6) {
+      const t = (x / per) * 2 * Math.PI, y = base + amp * Math.sin(t + k) + amp * .45 * Math.sin(2 * t + k * 1.7);
+      d += (x ? "L" : "M") + x + " " + y.toFixed(1);
+    }
+    return `<g class="onda" style="--per:-${per}px;animation-duration:${dur}s;${k % 2 ? "animation-direction:reverse;" : ""}"><path d="${d}" stroke="${cor}"/></g>`;
+  };
+  const cores = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e"];
+  let conf = "";
+  for (let i = 0; i < 24; i++) {
+    const r = (n) => Math.random() * n;
+    const w = 4 + r(4), forma = i % 3 === 0 ? `width:${w}px;height:${w * 1.8}px;border-radius:1px` : `width:${w}px;height:${w}px;border-radius:50%`;
+    const dur = 6 + r(6);
+    conf += `<span class="cf" style="left:${r(100).toFixed(1)}%;animation-duration:${dur.toFixed(1)}s;animation-delay:-${r(dur).toFixed(1)}s"><i style="${forma};background:${cores[i % cores.length]};animation-duration:${(2.5 + r(2.5)).toFixed(1)}s;animation-delay:-${r(3).toFixed(1)}s"></i></span>`;
+  }
+  return `<div class="festa" aria-hidden="true"><div class="confetes">${conf}</div><svg class="serpentina viva" viewBox="0 0 600 140" preserveAspectRatio="xMidYMid slice">${ondas.map(onda).join("")}</svg></div>`;
+}
+
 async function renderLanding(anos) {
   document.title = "Acervo Carnaval";
   clearSchoolColors();
+  const nAnos = anos.length;
+  app.innerHTML = `
+  <section class="welcome inicio">
+    ${festa()}
+    <p class="kicker">Escolas de samba</p>
+  </section>
+  <section class="cidades">
+    ${CIDADES.map(c => `
+    <a class="cidade-row" href="#/${c.slug}" style="--cc:${c.cor}">
+      <span class="cid-txt"><span class="cid-nome">${esc(c.nome)}</span>
+        <span class="cid-comps">${c.competicoes.length ? c.competicoes.map(k => `<span class="cid-comp"><i></i>${esc(k.nome)} · ${nAnos} ${nAnos === 1 ? "carnaval" : "carnavais"}</span>`).join("") : `<span class="cid-comp"><i></i>Em breve</span>`}</span></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>`).join("")}
+  </section>`;
+  window.scrollTo(0, 0);
+}
+
+async function renderCidade(cid, anos) {
+  document.title = `${cid.nome} · Acervo Carnaval`;
+  clearSchoolColors();
   const [idxs, campeas] = await Promise.all([Promise.all(anos.map(a => getJSON(`data/${a}/index.json`).then(i => [a, i]))), getJSON("data/campeas.json").catch(() => ({}))]);
   app.innerHTML = `
-  <section class="welcome">
-    ${SERPENTINA}
-    <p class="kicker">Escolas de samba · Rio de Janeiro</p>
-    <h1>Acervo Carnaval</h1>
-    <p class="lead">Um acervo para ler e ouvir o carnaval: os enredos, as sinopses, as alas, as alegorias e os sambas de cada escola, a partir dos livros entregues aos jurados.</p>
+  <section class="year-head cidade-head" style="--cc:${cid.cor}">
+    <div class="crumbs"><a href="#/">Acervo</a> › ${esc(cid.nome)}</div>
+    <h1>${esc(cid.nome)}</h1>
+    <div class="cid-barra"></div>
   </section>
+  ${cid.competicoes.length ? cid.competicoes.map(k => `
   <section class="years">
-    <h2 class="label">Carnavais</h2>
+    <h2 class="label">${esc(k.nome)}</h2>
     ${idxs.slice().reverse().map(([a, i]) => {
       const esc_ = i.noites.flatMap(n => n.escolas);
       const camp = esc_.find(e => e.slug === campeas[a]);
       return `
       <a class="year-row" href="#/${a}">
         <span class="year-num">${a}</span>
-        <span class="year-info"><strong>Grupo Especial</strong><span>${esc_.length} escolas</span></span>
+        <span class="year-info"><strong>${esc_.length} escolas</strong></span>
         ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>Campeã</small><strong>${esc(camp.nome)}</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; }).join("")}
-  </section>`;
+  </section>`).join("") : `<p class="lead" style="margin-top:28px">Os carnavais de ${esc(cid.nome)} ainda não foram adicionados ao acervo.</p>`}`;
   window.scrollTo(0, 0);
 }
 
@@ -115,7 +167,7 @@ async function renderYear() {
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
   app.innerHTML = `
   <section class="year-head">
-    <div class="crumbs"><a href="#/">Acervo</a> › ${year}</div>
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › ${year}</div>
     <h1>Carnaval ${year}</h1>
     <p class="lead">Grupo Especial</p>
   </section>
@@ -272,7 +324,7 @@ async function renderTitulos(slug, anos) {
   const nAnos = new Set(lista.map(t => t.ano)).size;
   app.innerHTML = `
   <section class="tit-head" style="--sc1:${cor}">
-    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${year}</a> › Títulos</div>
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › <a href="#/${year}">${year}</a> › Títulos</div>
     <div class="tit-id">
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
