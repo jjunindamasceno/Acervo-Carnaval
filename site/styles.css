@@ -98,8 +98,11 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .filterbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
 .filterbar input{flex:1 1 220px}
 .cards{display:grid;gap:0;border-top:1px solid var(--line)}
-.ala{display:grid;grid-template-columns:140px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);scroll-margin-top:130px;transition:background .2s}
+.ala{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:24px 0;border-bottom:1px solid var(--line);scroll-margin-top:130px;transition:background .2s}
+.ala.no-img{grid-template-columns:minmax(0,1fr)}
 .ala .thumbs{display:grid;gap:8px;align-content:start}
+.ala .thumbs figure{margin:0}
+.ala .thumbs figcaption{font-size:.7rem;color:var(--muted);margin-top:3px}
 .ala .thumbs img{border-radius:8px;background:#fff;border:1px solid var(--line);cursor:zoom-in;width:100%;height:auto}
 .ala .tipo{display:inline-block;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--c1)}
 .ala .tipo::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--c1);margin-right:7px;vertical-align:1px}
@@ -169,7 +172,8 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
   .school-hero .inner{grid-template-columns:1fr;gap:16px}
   .school-hero .logo{max-width:110px;order:-1}
   .samba-wrap{grid-template-columns:1fr;gap:28px}
-  .ala{grid-template-columns:92px minmax(0,1fr);gap:14px;padding:18px 0}
+  .ala{grid-template-columns:1fr;gap:14px;padding:18px 0}
+  .ala .thumbs{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
   .tabs{top:63px}
   .player{padding:8px 8px 8px 14px}
   #pPrev,#pNext{display:none}

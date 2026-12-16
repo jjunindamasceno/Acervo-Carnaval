@@ -95,11 +95,12 @@ async function renderHome() {
 /* ---------- escola ---------- */
 const TABS = [
   ["sinopse", "Sinopse"], ["justificativa", "Justificativa"], ["alas", "Alas"], ["alegorias", "Alegorias"],
-  ["samba", "Samba"], ["casais", "Casais & Comissão"], ["roteiro", "Roteiro"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"],
+  ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"],
 ];
 async function renderSchool(slug, tab, item) {
-  const [e, links] = await Promise.all([getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json")]);
+  const [e, links, imgs] = await Promise.all([getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json")]);
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
+  e.fotos = (imgs[year] || {})[slug] || {};
   document.title = `${e.nome} · ${e.enredo} · Abre-Alas ${year}`;
   const cores = coresDe(slug, e.cores);
   const [c1, c2] = cores;
@@ -121,7 +122,7 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
-        ${e.logo || e.capa ? `<img class="logo" src="${e.logo || e.capa}" alt="Logotipo do enredo">` : ""}
+        ${e.fotos.capa ? `<img class="logo" src="${esc(e.fotos.capa)}" alt="${esc(e.nome)}">` : e.logo || e.capa ? `<img class="logo" src="${e.logo || e.capa}" alt="Logotipo do enredo">` : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>
@@ -159,14 +160,15 @@ function pJust(e) {
 }
 function card(e, c, kind, i) {
   const id = `${kind}-${i}`;
-  const imgs = c.imagens.slice(0, 4).map(im => `<img loading="lazy" src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(c.titulo)}" data-zoom data-cap="${esc(c.titulo)} — ${esc(c.tipo)}">`).join("");
+  const fotos = ((e.fotos[kind] || {})[i] || []).map(f => typeof f === "string" ? { src: f } : f);
+  const imgs = fotos.map(im => `<figure><img loading="lazy" src="${esc(im.src)}" alt="${esc(c.titulo)}" data-zoom data-cap="${esc(im.legenda || c.titulo)}">${im.credito ? `<figcaption>${esc(im.credito)}</figcaption>` : ""}</figure>`).join("");
   return `
-  <article class="ala" id="${id}" data-search="${esc((c.titulo + " " + c.tipo + " " + c.texto.join(" ")).toLowerCase())}">
-    <div class="thumbs">${imgs || `<div class="muted small">Sem imagem no livro</div>`}</div>
+  <article class="ala${imgs ? "" : " no-img"}" id="${id}" data-search="${esc((c.titulo + " " + c.tipo + " " + c.texto.join(" ")).toLowerCase())}">
+    ${imgs ? `<div class="thumbs">${imgs}</div>` : ""}
     <div>
       <span class="tipo">${esc(c.tipo)}</span>
       <h3>${esc(c.titulo)}</h3>
-      ${c.meta.length ? `<p class="meta">${c.meta.map(esc).join(" · ")}</p>` : ""}
+      ${c.meta.filter(m => !/:\s*$/.test(m)).length ? `<p class="meta">${c.meta.filter(m => !/:\s*$/.test(m)).map(esc).join(" · ")}</p>` : ""}
       <div class="txt clamp" data-read="${id}" data-title="${esc(c.tipo)}: ${esc(c.titulo)}">${c.texto.map(p => `<p>${esc(p)}</p>`).join("")}</div>
       <div class="row-actions">
         <button class="linkbtn" data-more>Ler tudo</button>
