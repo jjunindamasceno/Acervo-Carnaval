@@ -1,0 +1,52 @@
+#!/usr/bin/env python3
+"""Gera audiobooks (MP3) das sinopses e justificativas com Kokoro (voz pm_alex).
+
+Uso: python gerar_audio.py <modelo.onnx> <voices.bin> <site_dir> <ano> [voz]
+Saída: site/audio/<ano>/<escola>/<secao>.mp3 e site/data/<ano>/audio.json
+(com o instante de início de cada parágrafo, para destacar e pular parágrafos).
+Retomável: seções já geradas são puladas.
+"""
+import json, os, subprocess, sys, tempfile, time
+import numpy as np, soundfile as sf
+from kokoro_onnx import Kokoro
+
+MODEL, VOICES, SITE, ANO = sys.argv[1:5]
+VOZ = sys.argv[5] if len(sys.argv) > 5 else "pm_alex"
+PAUSA = 0.55  # segundos entre parágrafos
+k = Kokoro(MODEL, VOICES)
+data_dir = os.path.join(SITE, "data", ANO)
+manifest_path = os.path.join(data_dir, "audio.json")
+manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
+
+def secoes(d):
+    sin = d["sinopse"] or d["historico"]
+    return [("sinopse", sin), ("justificativa", d["justificativa"]), ("justSamba", d["samba"]["justificativa"])]
+
+idx = json.load(open(os.path.join(data_dir, "index.json")))
+for noite in idx["noites"]:
+    for e in noite["escolas"]:
+        d = json.load(open(os.path.join(data_dir, e["slug"] + ".json")))
+        for sec, paras in secoes(d):
+            if not paras: continue
+            out_rel = f"audio/{ANO}/{e['slug']}/{sec}.mp3"
+            out = os.path.join(SITE, out_rel)
+            if manifest.get(e["slug"], {}).get(sec, {}).get("voz") == VOZ and os.path.exists(out):
+                continue
+            os.makedirs(os.path.dirname(out), exist_ok=True)
+            t0 = time.time(); chunks, marks, sr, pos = [], [], 24000, 0.0
+            for p in paras:
+                marks.append(round(pos, 2))
+                try:
+                    a, sr = k.create(p, voice=VOZ, speed=1.0, lang="pt-br")
+                except Exception as ex:
+                    print("  falhou parágrafo:", ex, p[:60], flush=True); a = np.zeros(1, dtype=np.float32)
+                sil = np.zeros(int(sr * PAUSA), dtype=np.float32)
+                chunks += [a.astype(np.float32), sil]; pos += len(a) / sr + PAUSA
+            audio = np.concatenate(chunks)
+            with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
+                sf.write(tmp.name, audio, sr)
+                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name, "-ac", "1", "-codec:a", "libmp3lame", "-b:a", "48k", out], check=True)
+            manifest.setdefault(e["slug"], {})[sec] = {"src": out_rel, "dur": round(pos, 1), "marks": marks, "voz": VOZ}
+            json.dump(manifest, open(manifest_path, "w"), ensure_ascii=False)
+            print(f"{e['slug']}/{sec}: {pos/60:.1f} min de áudio em {(time.time()-t0)/60:.1f} min", flush=True)
+print("FIM", flush=True)

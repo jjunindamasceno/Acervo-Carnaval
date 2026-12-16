@@ -8,3 +8,7 @@
   for = "/data/*"
   [headers.values]
     Cache-Control = "public, max-age=3600"
+[[headers]]
+  for = "/audio/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

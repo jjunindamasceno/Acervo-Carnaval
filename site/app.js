@@ -99,6 +99,7 @@ const TABS = [
 ];
 async function renderSchool(slug, tab, item) {
   const [e, links, imgs] = await Promise.all([getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json")]);
+  e.audio = await getJSON(`data/${year}/audio.json`).then(m => m[slug] || {}).catch(() => ({}));
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
   document.title = `${e.nome} · ${e.enredo} · Abre-Alas ${year}`;
@@ -137,7 +138,7 @@ async function renderSchool(slug, tab, item) {
   wirePanel(e, tab, panel);
   if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
   if (item) { const el = document.getElementById(item); el && setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 60); }
-  tts.attachView();
+  tts.attachView(e);
 }
 
 const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">▶ ${label}</button>`;
@@ -274,13 +275,17 @@ function wirePanel(e, tab, panel) {
         tts.playBlocks(blocks, `${tab === "alas" ? "Fantasias" : "Alegorias"} · ${e.nome}`, id);
       } else {
         const block = panel.querySelector(`[data-read="${id}"]`);
-        if (block) { block.classList.remove("clamp"); tts.playBlocks([block], block.dataset.title, id); }
+        if (block && e.audio[id]) tts.playAudio(e.audio[id], block, block.dataset.title, id);
+        else if (block) { block.classList.remove("clamp"); tts.playBlocks([block], block.dataset.title, id); }
       }
     } else if (t.matches(".reading p.clickable") && tts.active) {
-      const block = t.closest("[data-read]");
-      tts.playBlocks([block], block.dataset.title, block.dataset.read, +t.dataset.i);
+      const block = t.closest("[data-read]"), id = block.dataset.read;
+      if (e.audio[id]) tts.playAudio(e.audio[id], block, block.dataset.title, id, +t.dataset.i);
+      else tts.playBlocks([block], block.dataset.title, id, +t.dataset.i);
     }
   });
+  const fmt = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min` : `${Math.max(1, Math.round(sec / 60))} min`;
+  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `🎧 ${b.textContent.replace("▶", "").trim()} · ${fmt(a.dur)}`; b.title = "Narração com voz de IA"; } });
   const f = $("#cardFilter", panel);
   if (f) f.addEventListener("input", () => {
     const q = f.value.trim().toLowerCase(); let n = 0;
@@ -296,6 +301,37 @@ const tts = (() => {
   let voices = [], voice = null, rate = +(localStorage.getItem("aa.rate") || 1);
   let queue = [], pos = 0, playing = false, token = 0, title = "", key = "";
   const supported = !!synth && "SpeechSynthesisUtterance" in window;
+  let mode = "speech";
+  const au = new Audio(); au.preload = "auto";
+  let aEls = [], aMarks = [], aIdx = -1;
+  const mmss = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
+  function playAudio(entry, block, t, k, startPara = 0) {
+    if (mode === "audio" && key === k && !isNaN(startPara) && startPara === 0 && au.src.endsWith(entry.src) && queue.length === 0) { playing ? pause() : resume(); return; }
+    if (mode === "speech") stopSpeech();
+    mode = "audio"; queue = []; key = k; title = t;
+    aEls = $$("p", block); aMarks = entry.marks; aIdx = -1;
+    if (!au.src.endsWith(entry.src)) au.src = entry.src;
+    au.playbackRate = rate;
+    const go = () => { au.currentTime = aMarks[startPara] || 0; au.play().catch(() => {}); };
+    au.readyState >= 1 ? go() : au.addEventListener("loadedmetadata", go, { once: true });
+    player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true;
+    playing = true; paint();
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Abre-Alas Digital · narração" });
+  }
+  au.addEventListener("timeupdate", () => {
+    if (mode !== "audio") return;
+    const t = au.currentTime; let i = 0; while (i + 1 < aMarks.length && aMarks[i + 1] <= t + 0.05) i++;
+    if (i !== aIdx && aEls[i]) { aIdx = i; highlight({ el: aEls[i] }); }
+    $("#playerBar").style.width = `${(t / (au.duration || 1)) * 100}%`;
+    $("#playerTitle").textContent = `${title} · ${mmss(t)} / ${mmss(au.duration || 0)}`;
+  });
+  au.addEventListener("ended", () => { if (mode === "audio") finish(); });
+  au.addEventListener("pause", () => { if (mode === "audio" && playing && !au.ended) { playing = false; paint(); } });
+  au.addEventListener("play", () => { if (mode === "audio") { playing = true; paint(); } });
+  $(".player-progress").addEventListener("click", (ev) => {
+    if (mode !== "audio" || !au.duration) return;
+    const r = ev.currentTarget.getBoundingClientRect(); au.currentTime = ((ev.clientX - r.left) / r.width) * au.duration;
+  });
 
   function score(v) {
     let s = 0; const n = v.name.toLowerCase();
@@ -341,7 +377,8 @@ const tts = (() => {
   }
   function playBlocks(blocks, t, k, startPara = 0) {
     if (!supported) { alert("Seu navegador não oferece leitura em voz alta. Tente Chrome, Edge ou Safari atualizados."); return; }
-    if (playing && key === k && startPara === 0) { pause(); return; }
+    if (mode === "speech" && playing && key === k && startPara === 0) { pause(); return; }
+    if (mode === "audio") { au.pause(); mode = "speech"; } $("#pVoice").hidden = false;
     stopSpeech();
     queue = build(blocks, startPara); pos = 0; title = t; key = k;
     if (!queue.length) return;
@@ -372,9 +409,14 @@ const tts = (() => {
     if (r.top < 120 || r.bottom > innerHeight - 110) item.el.scrollIntoView({ behavior: "smooth", block: "center" });
   }
   function stopSpeech() { token++; synth && synth.cancel(); }
-  function pause() { playing = false; stopSpeech(); paint(); }
-  function resume() { if (!queue.length) return; playing = true; speakCurrent(); paint(); }
+  function pause() { playing = false; if (mode === "audio") au.pause(); else stopSpeech(); paint(); }
+  function resume() { if (mode === "audio") { playing = true; au.play().catch(() => {}); paint(); return; } if (!queue.length) return; playing = true; speakCurrent(); paint(); }
   function step(d) {
+    if (mode === "audio") {
+      const t = au.currentTime; let i = Math.max(0, aIdx);
+      if (d < 0 && t - (aMarks[i] || 0) > 2) au.currentTime = aMarks[i]; else { i = Math.max(0, Math.min(aMarks.length - 1, i + d)); au.currentTime = aMarks[i]; }
+      if (!playing) resume(); return;
+    }
     if (!queue.length) return;
     const curEl = queue[pos]?.el; let i = pos;
     if (d > 0) { while (i < queue.length && queue[i].el === curEl) i++; }
@@ -382,7 +424,7 @@ const tts = (() => {
     pos = Math.max(0, Math.min(i, queue.length - 1)); stopSpeech(); playing = true; speakCurrent(); paint();
   }
   function finish() { playing = false; paint(); $("#playerBar").style.width = "100%"; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); }
-  function close() { stopSpeech(); playing = false; queue = []; player.hidden = true; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); paint(); }
+  function close() { au.pause(); mode = "speech"; stopSpeech(); playing = false; queue = []; player.hidden = true; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); paint(); }
   function paint() {
     $("#pPlay").textContent = playing ? "⏸" : "▶"; $("#pPlay").setAttribute("aria-label", playing ? "Pausar" : "Continuar");
     $("#pRate").textContent = `${(+rate).toFixed(rate % 1 ? 2 : 0).replace(/0$/, "")}×`;
@@ -393,16 +435,29 @@ const tts = (() => {
   $("#pNext").onclick = () => step(1);
   $("#pClose").onclick = close;
   const RATES = [0.8, 1, 1.25, 1.5, 1.75, 2];
-  const setRate = (r) => { rate = r; localStorage.setItem("aa.rate", r); $("#rateRange").value = r; $("#rateVal").textContent = `${(+r).toFixed(2)}×`; if (playing) { stopSpeech(); speakCurrent(); } paint(); };
+  const setRate = (r) => { rate = r; localStorage.setItem("aa.rate", r); $("#rateRange").value = r; $("#rateVal").textContent = `${(+r).toFixed(2)}×`; au.playbackRate = r; if (playing && mode === "speech") { stopSpeech(); speakCurrent(); } paint(); };
   $("#pRate").onclick = () => setRate(RATES[(RATES.findIndex(r => r >= rate - 0.01) + 1) % RATES.length]);
   $("#pVoice").onclick = () => { loadVoices(); $("#rateRange").value = rate; $("#rateVal").textContent = `${(+rate).toFixed(2)}×`; $("#voiceDlg").showModal(); };
   $("#rateRange").oninput = (ev) => setRate(+ev.target.value);
   $("#voiceSel").onchange = (ev) => { voice = voices.find(v => v.voiceURI === ev.target.value) || voice; localStorage.setItem("aa.voice", voice?.voiceURI || ""); if (playing) { stopSpeech(); speakCurrent(); } };
-  if ("mediaSession" in navigator) { try { navigator.mediaSession.setActionHandler("pause", pause); navigator.mediaSession.setActionHandler("play", resume); } catch (_) {} }
+  if ("mediaSession" in navigator) {
+    const h = { pause, play: resume, previoustrack: () => step(-1), nexttrack: () => step(1),
+      seekbackward: () => { if (mode === "audio") au.currentTime = Math.max(0, au.currentTime - 15); },
+      seekforward: () => { if (mode === "audio") au.currentTime += 15; } };
+    for (const [k2, fn] of Object.entries(h)) { try { navigator.mediaSession.setActionHandler(k2, fn); } catch (_) {} }
+  }
   return {
-    playBlocks, get active() { return playing || queue.length > 0; },
-    detachView() { /* mantém leitura ao trocar de aba, mas os elementos somem */ if (queue.length && !document.contains(queue[pos]?.el)) close(); },
-    attachView() { paint(); },
+    playBlocks, playAudio, get active() { return playing || queue.length > 0 || mode === "audio"; },
+    detachView() {
+      if (mode === "audio") { aEls = []; return; } // áudio continua tocando ao trocar de aba
+      if (queue.length && !document.contains(queue[pos]?.el)) close();
+    },
+    attachView(e) {
+      if (mode === "audio" && e && e.audio[key] && au.src.endsWith(e.audio[key].src)) {
+        const b = document.querySelector(`[data-read="${key}"]`); if (b) { aEls = $$("p", b); aIdx = -1; }
+      }
+      paint();
+    },
   };
 })();
 
