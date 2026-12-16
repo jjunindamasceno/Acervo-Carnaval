@@ -369,3 +369,22 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .sub-h{font-family:var(--serif);font-weight:600;font-size:1.25rem;margin:30px 0 4px}
 .apuracao .sub{border-bottom:1px solid var(--line)}
 @media (max-width:420px){.sub-escudos img{width:26px;height:26px}}
+
+/* ---------- títulos ---------- */
+.tit-head{padding:8px 0 0}
+.tit-id{display:flex;align-items:center;gap:18px;margin:14px 0 18px}
+.tit-escudo{width:88px;height:88px;border-radius:50%;background:#fff;object-fit:contain;padding:4px;box-shadow:0 0 0 1px var(--line);flex:none}
+.tit-id h1{font-family:var(--serif);font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.08;margin:0;color:var(--sc1)}
+@media (prefers-color-scheme:dark){.tit-id h1{color:color-mix(in srgb,var(--sc1) 55%,#fff)}}
+.tit-conta{margin:6px 0 0;color:var(--muted);font-size:.95rem}
+.titulos{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
+.titulos li{display:grid;grid-template-columns:26px 4.2em minmax(0,1fr);align-items:baseline;gap:12px;padding:14px 4px;border-bottom:1px solid var(--line)}
+.tit-trofeu{color:#b8901c;align-self:center;display:flex}
+@media (prefers-color-scheme:dark){.tit-trofeu{color:#e0b93a}}
+.tit-ano{font-family:var(--serif);font-weight:700;font-size:1.3rem;color:var(--ink);font-variant-numeric:tabular-nums}
+.tit-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
+.tit-enredo{font-size:1rem;line-height:1.4;color:var(--ink)}
+.tit-enredo a{color:var(--sc1);text-decoration-thickness:1px;text-underline-offset:3px}
+.tit-sem{color:var(--muted);font-style:italic}
+.tit-nota{font-size:.8rem;color:var(--muted);line-height:1.4}
+.tit-links{margin-top:22px}
