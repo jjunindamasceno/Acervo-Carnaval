@@ -1,6 +1,6 @@
 /* Abre-Alas Digital — visual minimalista; cada escola recebe as cores do pavilhão (--c1, --c2, --c3). */
-/* só a letra J vem da DM Serif Display (SIL OFL): o J da Fraunces tem gancho que desce da linha */
-@font-face{font-family:"J reto";src:url(fonts/j-reto.woff2) format("woff2");unicode-range:U+004A;font-weight:100 900;font-display:swap}
+/* só a letra J vem da Literata (SIL OFL): o J da Fraunces tem gancho que desce da linha */
+@font-face{font-family:"J reto";src:url(fonts/j-reto.woff2?v=2) format("woff2");unicode-range:U+004A;font-weight:100 900;font-display:swap}
 :root{
   --bg:#f7f5f0; --paper:#ffffff; --ink:#16140f; --muted:#6f6a60; --line:#e4dfd4; --soft:#efebe3;
   --c1:#16140f; --c2:#16140f; --on-c1:#fff;
