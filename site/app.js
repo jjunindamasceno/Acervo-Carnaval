@@ -72,7 +72,7 @@ const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspect
 async function renderLanding(anos) {
   document.title = "Acervo Carnaval";
   clearSchoolColors();
-  const idxs = await Promise.all(anos.map(a => getJSON(`data/${a}/index.json`).then(i => [a, i])));
+  const [idxs, campeas] = await Promise.all([Promise.all(anos.map(a => getJSON(`data/${a}/index.json`).then(i => [a, i]))), getJSON("data/campeas.json").catch(() => ({}))]);
   app.innerHTML = `
   <section class="welcome">
     ${SERPENTINA}
@@ -84,11 +84,12 @@ async function renderLanding(anos) {
     <h2 class="label">Carnavais</h2>
     ${idxs.slice().reverse().map(([a, i]) => {
       const esc_ = i.noites.flatMap(n => n.escolas);
+      const camp = esc_.find(e => e.slug === campeas[a]);
       return `
       <a class="year-row" href="#/${a}">
         <span class="year-num">${a}</span>
         <span class="year-info"><strong>Grupo Especial</strong><span>${esc_.length} escolas</span></span>
-        <span class="year-dots" aria-hidden="true">${esc_.map(e => `<i style="background:${coresDe(e.slug, e.cores)[0]}"></i>`).join("")}</span>
+        ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>Campeã</small><strong>${esc(camp.nome)}</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; }).join("")}
   </section>`;

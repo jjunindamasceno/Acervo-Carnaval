@@ -238,3 +238,14 @@ a:hover .arrow{transform:translateX(4px);color:var(--ink)}
   .t-ord{display:none}
 }
 .school-hero .crumbs{color:inherit}
+
+.year-champ{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:1px}
+.year-champ small{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.year-champ strong{font-family:var(--serif);font-weight:700;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--sc1);line-height:1.2}
+@media (prefers-color-scheme:dark){.year-champ strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}}
+@media (max-width:640px){
+  .year-row{row-gap:6px}
+  .year-champ{grid-column:2;grid-row:2;align-items:flex-start;text-align:left;flex-direction:row;align-items:baseline;gap:8px}
+  .year-row .arrow{grid-row:1 / span 2;grid-column:3}
+  .year-num{grid-row:1 / span 2}
+}
