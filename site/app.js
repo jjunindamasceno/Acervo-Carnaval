@@ -138,6 +138,7 @@ async function renderSchool(slug, tab, item) {
   e.audio = await getJSON(`data/${year}/audio.json`).then(m => m[slug] || {}).catch(() => ({}));
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
+  e.classif = await getJSON(`data/${year}/classificacao.json`).then(m => m[slug]).catch(() => null);
   document.title = `${e.nome} · Carnaval ${year} · Acervo Carnaval`;
   const cores = coresDe(slug, e.cores);
   const [c1, c2] = cores;
@@ -152,6 +153,10 @@ async function renderSchool(slug, tab, item) {
           <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${year}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
           <h1>${esc(e.nome)}</h1>
           <p class="enredo">“${esc(e.enredo)}”</p>
+          ${e.classif ? `<div class="placing${e.classif.pos === 1 ? " champ" : ""}">
+            <span class="pos">${e.classif.pos === 1 ? "Campeã" : `${e.classif.pos}º lugar`}</span>
+            <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? " · rebaixada para a Série Ouro" : ""}</span>
+          </div>` : ""}
           <dl>
             <div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>
             <div><dt>Presidente</dt><dd>${esc(e.presidente)}</dd></div>

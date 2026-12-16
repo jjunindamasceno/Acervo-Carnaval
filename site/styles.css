@@ -252,3 +252,8 @@ a:hover .arrow{transform:translateX(4px);color:var(--ink)}
 .school-hero .capa img{width:100%;height:auto;border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.28);cursor:zoom-in;display:block}
 .school-hero .capa figcaption{font-size:.68rem;opacity:.75;line-height:1.3}
 @media (max-width:760px){.school-hero .capa{order:-1;max-width:220px}}
+
+.placing{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:-4px 0 20px}
+.placing .pos{font-family:var(--serif);font-weight:700;font-size:1.05rem;padding:3px 12px;border-radius:999px;border:1px solid currentColor}
+.placing.champ .pos{background:var(--on-c1);color:var(--c1);border-color:var(--on-c1)}
+.placing .pts{font-size:.85rem;opacity:.85}
