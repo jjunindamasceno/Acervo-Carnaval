@@ -12,6 +12,25 @@ const getJSON = async (url) => {
 };
 let year = localStorage.getItem("aa.year") || null;
 
+/* cores dos pavilhões (fonte: Wikipédia / identidade das agremiações) */
+const PAVILHAO = {
+  "academicos-de-niteroi": ["#1d3f9a", "#ffffff"],
+  "imperatriz-leopoldinense": ["#0a7a3d", "#ffffff", "#c9a227"],
+  "portela": ["#1a4fb3", "#ffffff"],
+  "mangueira": ["#00813f", "#e4569b"],
+  "mocidade": ["#0b7a3b", "#ffffff"],
+  "beija-flor": ["#1b4aa0", "#ffffff"],
+  "viradouro": ["#c8102e", "#ffffff"],
+  "unidos-da-tijuca": ["#0a5c8a", "#e9b10c"],
+  "paraiso-do-tuiuti": ["#1f4fa8", "#f2c200"],
+  "vila-isabel": ["#1e7fd6", "#ffffff"],
+  "grande-rio": ["#0a7a3b", "#c8102e", "#ffffff"],
+  "salgueiro": ["#c8102e", "#ffffff"],
+};
+const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
+const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#16140f", "#ffffff"];
+const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
+
 /* ---------- utilidades de texto ---------- */
 const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
 const toPara = (arr, cls = "") => arr.map((p, i) =>
@@ -46,20 +65,22 @@ $("#yearSel").addEventListener("change", e => { year = e.target.value; location.
 async function renderHome() {
   const idx = await getJSON(`data/${year}/index.json`);
   document.title = `Abre-Alas Digital · Carnaval ${year}`;
+  document.body.style.removeProperty("--c1"); document.body.style.removeProperty("--on-c1");
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
   app.innerHTML = `
   <section class="hero">
     <div class="kicker">Grupo Especial · Rio de Janeiro</div>
     <h1>Livro Abre-Alas <span>${year}</span></h1>
-    <p>As ${total} escolas do Grupo Especial como elas se apresentaram aos jurados: sinopse, justificativa, alegorias, alas ala por ala, samba-enredo e ficha técnica. Toque em <b>Ouvir</b> para escutar os textos como um audiobook.</p>
+    <p>As ${total} escolas do Grupo Especial como se apresentaram aos jurados — sinopse, justificativa, alas, alegorias e samba. Toque em <b>Ouvir</b> para escutar.</p>
   </section>
   ${idx.noites.map(n => `
   <section class="night">
     <div class="night-head"><h2>${esc(n.nome)}</h2><a class="pill" href="${n.pdf}" target="_blank" rel="noopener">📄 Livro da noite (PDF)</a></div>
     <div class="grid">
       ${n.escolas.map(e => `
-      <a class="school-card" href="#/${year}/${e.slug}" style="${e.cores ? `--sc1:${e.cores[0]}` : ""}">
-        <div class="cover" style="background-image:url('${e.capa || e.logo || ""}')"><span class="ord">${e.ordem}ª a desfilar</span></div>
+      <a class="school-card" href="#/${year}/${e.slug}" style="--sc1:${coresDe(e.slug, e.cores)[0]}">
+        <div class="cover" style="background-image:url('${e.capa || e.logo || ""}')"><span class="ord">${e.ordem}ª</span></div>
+        ${stripe(coresDe(e.slug, e.cores))}
         <div class="body">
           <h3>${esc(e.nome)}</h3>
           <p class="enredo">${esc(e.enredo)}</p>
@@ -80,13 +101,14 @@ async function renderSchool(slug, tab, item) {
   const [e, links] = await Promise.all([getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json")]);
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   document.title = `${e.nome} · ${e.enredo} · Abre-Alas ${year}`;
-  const [c1, c2] = e.cores || ["#f5c542", "#e0457b"];
-  const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
+  const cores = coresDe(slug, e.cores);
+  const [c1, c2] = cores;
   const onC1 = lum(c1) > 0.3 ? "#111" : "#fff";
+  document.body.style.setProperty("--c1", c1); document.body.style.setProperty("--on-c1", onC1);
   const same = $("#schoolRoot") && $("#schoolRoot").dataset.slug === `${year}/${slug}`;
   if (!same) {
     app.innerHTML = `
-    <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2 === "#ffffff" ? c1 : c2}">
+    <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2}">
       <section class="school-hero"><div class="inner">
         <div>
           <div class="crumbs"><a href="#/${year}">Carnaval ${year}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
@@ -100,7 +122,7 @@ async function renderSchool(slug, tab, item) {
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
         ${e.logo || e.capa ? `<img class="logo" src="${e.logo || e.capa}" alt="Logotipo do enredo">` : ""}
-      </div></section>
+      </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>
     </div>`;
