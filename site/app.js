@@ -141,6 +141,7 @@ async function renderYear() {
 /* ---------- resultado: classificação e apuração ---------- */
 const ICO_TROFEU = `<svg class="ic-res" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5.5a2.5 2.5 0 0 0 2.6 3.6M16 6h2.5a2.5 2.5 0 0 1-2.6 3.6"/><path d="M12 13v3.5M9 20h6M10 16.5h4l.5 3.5h-5z"/></svg>`;
 const ICO_DESCE = `<svg class="ic-res" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/></svg>`;
+const ICO_REPLAY = `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/></svg>`;
 const NOME_CURTO = { "academicos-de-niteroi": "Niterói", "imperatriz-leopoldinense": "Imperatriz", "portela": "Portela", "mangueira": "Mangueira", "mocidade": "Mocidade", "beija-flor": "Beija-Flor", "viradouro": "Viradouro", "unidos-da-tijuca": "Tijuca", "paraiso-do-tuiuti": "Tuiuti", "vila-isabel": "Vila Isabel", "grande-rio": "Grande Rio", "salgueiro": "Salgueiro" };
 const fmtPts = (v) => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const corLinha = (slug, cores) => { const c = coresDe(slug, cores); return lum(c[0]) > .45 ? (c.find(x => lum(x) < .45) || "#16140f") : c[0]; };
@@ -201,20 +202,22 @@ function resultadoHTML(ap, idx, fotos) {
     const dots = et.map((e, k) => `<circle cx="${X(k).toFixed(1)}" cy="${Y(e.pos[s])}" r="3.4"><title>${esc(info.nome)} · depois de ${esc(nomeQ(k))}: ${e.pos[s]}º, ${fmtPts(e.pts[s])} pts</title></circle>`).join("");
     const p0 = et[0].pos[s], pf = et[nq - 1].pos[s];
     const bola = (x, y, r, id) => esc1 ? `<clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><circle class="b-ring" cx="${x}" cy="${y}" r="${r + 1.5}"/><image href="${esc(esc1)}" x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" clip-path="url(#${id})" preserveAspectRatio="xMidYMid meet"/>` : "";
-    return `<g class="b-esc" data-bump="${s}" style="--sc1:${cor}" tabindex="0">
-      <path class="b-hit" d="${d}"/><path class="b-line" d="${d}"/>${dots}
+    const rh = estreito ? 9 : 11, ys = et.map(e => Y(e.pos[s])).join(",");
+    const cabeca = `<g class="b-head" transform="translate(${X(nq - 1)} ${Y(pf)})"><circle class="b-ring" r="${rh + 1.5}"/>${esc1 ? `<clipPath id="bh-${s}"><circle r="${rh}"/></clipPath><image href="${esc(esc1)}" x="${-rh}" y="${-rh}" width="${2 * rh}" height="${2 * rh}" clip-path="url(#bh-${s})" preserveAspectRatio="xMidYMid meet"/>` : ""}</g>`;
+    return `<g class="b-esc" data-bump="${s}" data-ys="${ys}" style="--sc1:${cor}" tabindex="0">
+      <g class="b-trilha" clip-path="url(#b-rev)"><path class="b-hit" d="${d}"/><path class="b-line" d="${d}"/>${dots}</g>
       ${bola(estreito ? 15 : 18, Y(p0), estreito ? 12 : 13, `bl-${s}`)}
-      ${bola(X(nq - 1) + (estreito ? 18 : 22), Y(pf), estreito ? 9 : 11, `br-${s}`)}
-      <text class="b-nome" x="${X(nq - 1) + (estreito ? 31 : 40)}" y="${Y(pf) + 4}">${pf}º ${esc(NOME_CURTO[s] || info.nome)}</text>
+      ${cabeca}
+      <text class="b-nome" x="${X(nq - 1) + rh + 6}" y="${Y(pf) + 4}">${pf}º ${esc(NOME_CURTO[s] || info.nome)}</text>
     </g>`;
   }).join("");
-  const eixo = ap.curtos.map((q, k) => `<text class="b-eixo" x="${X(k) + 4}" y="${Y(n) + 12}" transform="rotate(${estreito ? -55 : -35} ${X(k) + 4} ${Y(n) + 12})"><title>${esc(nomeQ(k))}</title>${esc(q)}</text>`).join("");
+  const eixo = ap.curtos.map((q, k) => `<text class="b-eixo" x="${X(k) + 4}" y="${Y(n) + 18}" transform="rotate(${estreito ? -55 : -35} ${X(k) + 4} ${Y(n) + 18})"><title>${esc(nomeQ(k))}</title>${esc(q)}</text>`).join("");
   const grade = ap.quesitos.map((_, k) => `<line class="b-grade" x1="${X(k)}" x2="${X(k)}" y1="${padT - 8}" y2="${Y(n) - rowH + 8}"/>`).join("");
   const resumo = Object.fromEntries(final.map(s => {
     const ps = et.map(e => e.pos[s]), best = Math.min(...ps), worst = Math.max(...ps);
     return [s, `<strong>${esc((escolas[s] || {}).nome || s)}</strong>: ${ps[0]}º depois de ${esc(nomeQ(0))}, terminou em ${ps[nq - 1]}º. Melhor posição: ${best}º (após ${esc(nomeQ(ps.indexOf(best)))}); pior: ${worst}º (após ${esc(nomeQ(ps.indexOf(worst)))}).`];
   }));
-  window.__bumpResumo = resumo;
+  window.__bumpResumo = resumo; window.__bumpQuesitos = ap.quesitos;
 
   const tabela = `<div class="notas-wrap"><table class="notas">
     <thead><tr><th>Escola</th>${ap.curtos.map((q, k) => `<th title="${esc(nomeQ(k))}">${esc(q)}</th>`).join("")}<th>Total</th></tr></thead>
@@ -229,15 +232,55 @@ function resultadoHTML(ap, idx, fotos) {
   <section class="night apuracao">
     <div class="night-head"><h2>A apuração, quesito a quesito</h2></div>
     <p class="small-lead">Posição de cada escola depois de cada quesito lido, na ordem da leitura. Toque numa escola para destacar a trajetória dela.</p>
-    <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolução das posições durante a apuração">${grade}${lines}${eixo}</svg></div>
+    <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${nq}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
+    <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>
     <p class="bump-resumo" aria-live="polite"></p>
     <details class="notas-det"><summary>Ver pontos por quesito</summary>${tabela}</details>
     <p class="fonte">Fontes: <a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a> (em cada quesito vale a soma das três maiores notas; a menor é descartada) · ordem de leitura: <a href="${esc(ap.fonteOrdem)}" target="_blank" rel="noopener">SRzd, 18/02/2026</a>. Pontos iguais no meio da apuração foram ordenados pelos critérios oficiais de desempate entre os quesitos já lidos.</p>
   </section>`;
 }
 
+/* animação: as linhas são desenhadas quesito a quesito, com o escudo de cada escola andando na ponta */
+function animarBump(svg) {
+  const x0 = +svg.dataset.x0, step = +svg.dataset.step, nq = +svg.dataset.nq;
+  const rev = svg.querySelector(".b-rev"), etapa = app.querySelector(".bump-etapa"), replay = app.querySelector(".bump-replay");
+  const esc_ = [...svg.querySelectorAll(".b-esc")].map(g => ({ head: g.querySelector(".b-head"), ys: g.dataset.ys.split(",").map(Number) }));
+  const Q = window.__bumpQuesitos || [];
+  const MOVE = 700, PAUSA = 380, INICIO = 500, ease = (f) => f < .5 ? 2 * f * f : 1 - (-2 * f + 2) ** 2 / 2;
+  const desenhar = (t) => { /* t de 0 a nq-1 */
+    const k = Math.min(nq - 2, Math.floor(t)), f = t - k, x = x0 + t * step;
+    rev.setAttribute("width", x + 1);
+    esc_.forEach(e => { const y = e.ys[k] + (e.ys[k + 1] - e.ys[k]) * f; e.head.setAttribute("transform", `translate(${x.toFixed(2)} ${y.toFixed(2)})`); });
+  };
+  const rotulo = (k) => { etapa.innerHTML = `<strong>${esc(Q[k] || "")}</strong> · ${k + 1} de ${nq}`; };
+  if (svg.__raf) cancelAnimationFrame(svg.__raf);
+  svg.classList.add("anim"); replay.hidden = true;
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { desenhar(nq - 1); svg.classList.remove("anim"); etapa.textContent = ""; return; }
+  desenhar(0); rotulo(0);
+  const seg = MOVE + PAUSA, total = INICIO + (nq - 1) * seg; let t0 = null;
+  const quadro = (now) => {
+    if (!svg.isConnected) return;
+    t0 ??= now; const el = now - t0 - INICIO;
+    if (el < 0) { svg.__raf = requestAnimationFrame(quadro); return; }
+    const k = Math.floor(el / seg), r = el - k * seg;
+    if (el >= (nq - 1) * seg) { desenhar(nq - 1); rotulo(nq - 1); svg.classList.remove("anim"); replay.hidden = false; return; }
+    desenhar(k + ease(Math.min(1, r / MOVE)));
+    rotulo(r < MOVE ? k + (r / MOVE > .5 ? 1 : 0) : k + 1);
+    svg.__raf = requestAnimationFrame(quadro);
+  };
+  svg.__raf = requestAnimationFrame(quadro);
+}
+
 function ligarBump() {
   const svg = app.querySelector(".bump"); if (!svg) return;
+  /* começa sozinho quando o gráfico aparece na tela */
+  const x0 = +svg.dataset.x0;
+  svg.querySelector(".b-rev").setAttribute("width", x0 + 1);
+  svg.querySelectorAll(".b-esc").forEach(g => { const y = g.dataset.ys.split(",")[0]; g.querySelector(".b-head").setAttribute("transform", `translate(${x0} ${y})`); });
+  svg.classList.add("anim");
+  const io = new IntersectionObserver((ents) => { if (ents.some(e => e.isIntersecting)) { io.disconnect(); animarBump(svg); } }, { threshold: .45 });
+  io.observe(svg);
+  app.querySelector(".bump-replay").addEventListener("click", () => animarBump(svg));
   const out = app.querySelector(".bump-resumo");
   let fixo = null;
   const marcar = (s) => {

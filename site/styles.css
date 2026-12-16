@@ -330,3 +330,9 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .fonte{font-size:.78rem;color:var(--muted);margin-top:16px;line-height:1.5}
 @media (hover:hover) and (pointer:fine){.r-row:hover{background:color-mix(in srgb,var(--sc1) 8%,transparent)}}
 @media (hover:none){.r-row:active{background:color-mix(in srgb,var(--sc1) 12%,transparent)}}
+.bump.anim .b-nome{opacity:0}
+.b-nome{transition:opacity .5s}
+.b-head .b-ring{fill:#fff;stroke:var(--sc1);stroke-width:1.5}
+.bump-status{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:34px;margin-top:6px;font-size:.88rem;color:var(--muted)}
+.bump-etapa strong{color:var(--ink);font-weight:600}
+.bump-replay{font-size:.8rem;padding:5px 12px}
