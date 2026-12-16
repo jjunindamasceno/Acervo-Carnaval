@@ -219,10 +219,15 @@ function resultadoHTML(ap, idx, fotos) {
   }));
   window.__bumpResumo = resumo; window.__bumpQuesitos = ap.quesitos;
 
+  /* todas as notas: em cada quesito, a menor das quatro é descartada (marcada com um traço vermelho) */
+  const descarte = (ns) => { const m = Math.min(...ns); return ns.indexOf(m); };
+  const fmtNota = (v) => Number.isInteger(v) ? String(v) : fmtPts(v);
   const tabela = `<div class="notas-wrap"><table class="notas">
-    <thead><tr><th>Escola</th>${ap.curtos.map((q, k) => `<th title="${esc(nomeQ(k))}">${esc(q)}</th>`).join("")}<th>Total</th></tr></thead>
-    <tbody>${final.map(s => `<tr><th>${ap.escolas[s].posicao}º ${esc(NOME_CURTO[s] || s)}</th>${ap.escolas[s].totais.map(v => `<td>${fmtPts(v)}</td>`).join("")}<td><strong>${fmtPts(ap.escolas[s].total)}</strong></td></tr>`).join("")}</tbody>
-  </table></div>`;
+    <thead><tr><th rowspan="2" class="n-esc">Escola</th>${ap.quesitos.map(q => `<th colspan="5" class="n-q">${esc(q)}</th>`).join("")}<th rowspan="2" class="n-tot">Total</th></tr>
+    <tr>${ap.quesitos.map(() => `<th>J1</th><th>J2</th><th>J3</th><th>J4</th><th class="n-sub">Soma</th>`).join("")}</tr></thead>
+    <tbody>${final.map(s => { const e = ap.escolas[s]; return `<tr><th class="n-esc">${e.posicao}º ${esc(NOME_CURTO[s] || s)}</th>${e.notas.map((ns, q) => { const d = descarte(ns); return ns.map((v, j) => `<td${j === d ? ' class="desc" title="Nota descartada"' : ""}>${fmtNota(v)}</td>`).join("") + `<td class="n-sub">${fmtPts(e.totais[q])}</td>`; }).join("")}<td class="n-tot"><strong>${fmtPts(e.total)}</strong></td></tr>`; }).join("")}</tbody>
+  </table></div>
+  <p class="notas-leg"><span class="desc-ex">9,8</span> nota descartada: em cada quesito, a menor das quatro notas sai e as outras três são somadas. Quando há notas iguais, só uma delas é descartada. Arraste a tabela para o lado para ver todos os quesitos.</p>`;
 
   return `
   <section class="night resultado">
@@ -235,8 +240,8 @@ function resultadoHTML(ap, idx, fotos) {
     <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${nq}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
     <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>
     <p class="bump-resumo" aria-live="polite"></p>
-    <details class="notas-det"><summary>Ver pontos por quesito</summary>${tabela}</details>
-    <p class="fonte">Fontes: <a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a> (em cada quesito vale a soma das três maiores notas; a menor é descartada) · ordem de leitura: <a href="${esc(ap.fonteOrdem)}" target="_blank" rel="noopener">SRzd, 18/02/2026</a>. Pontos iguais no meio da apuração foram ordenados pelos critérios oficiais de desempate entre os quesitos já lidos.</p>
+    <details class="notas-det"><summary>Ver todas as notas dos jurados</summary>${tabela}</details>
+    <p class="fonte">Fonte: <a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>.</p>
   </section>`;
 }
 

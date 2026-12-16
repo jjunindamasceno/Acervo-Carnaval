@@ -336,3 +336,16 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .bump-status{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:34px;margin-top:6px;font-size:.88rem;color:var(--muted)}
 .bump-etapa strong{color:var(--ink);font-weight:600}
 .bump-replay{font-size:.8rem;padding:5px 12px}
+.notas-wrap{-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.notas{width:auto;min-width:100%}
+.notas th,.notas td{padding:7px 7px}
+.notas .n-esc{position:sticky;left:0;z-index:1;background:var(--paper);box-shadow:1px 0 0 var(--line);text-align:left;padding-left:12px;padding-right:12px}
+.notas thead .n-q{text-align:center;color:var(--ink);font-weight:600;border-left:1px solid var(--line)}
+.notas thead tr:nth-child(2) th{font-size:.72rem}
+.notas thead tr:nth-child(2) th:nth-child(5n+1),.notas tbody td:nth-child(5n+2){border-left:1px solid var(--line)}
+.notas .n-sub{font-weight:600;color:var(--ink)}
+.notas .n-tot{border-left:1px solid var(--line);padding-right:12px}
+.notas td.desc,.desc-ex{color:var(--muted);text-decoration:underline;text-decoration-color:#c8102e;text-decoration-thickness:2px;text-underline-offset:4px}
+@media (prefers-color-scheme:dark){.notas td.desc,.desc-ex{text-decoration-color:#ff5a6e}}
+.notas-leg{font-size:.8rem;color:var(--muted);margin:10px 0 0;line-height:1.5}
+.desc-ex{color:var(--ink);font-variant-numeric:tabular-nums}
