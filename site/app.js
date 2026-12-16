@@ -87,15 +87,10 @@ async function renderLanding(anos) {
       return `
       <a class="year-row" href="#/${a}">
         <span class="year-num">${a}</span>
-        <span class="year-info"><strong>Grupo Especial</strong><span>${esc_.length} escolas · ${i.noites.map(n => n.nome).join(", ")}</span></span>
+        <span class="year-info"><strong>Grupo Especial</strong><span>${esc_.length} escolas</span></span>
         <span class="year-dots" aria-hidden="true">${esc_.map(e => `<i style="background:${coresDe(e.slug, e.cores)[0]}"></i>`).join("")}</span>
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; }).join("")}
-  </section>
-  <section class="about">
-    <div><h3>Ler</h3><p>Sinopse, justificativa do enredo, ala por ala, alegorias, casais e ficha técnica, como aparecem no Livro Abre-Alas.</p></div>
-    <div><h3>Ouvir</h3><p>Sinopses e justificativas narradas, como um audiolivro, com o parágrafo em destaque durante a leitura.</p></div>
-    <div><h3>Conferir</h3><p>Cada página indica a fonte e leva direto ao PDF original publicado pela LIESA.</p></div>
   </section>`;
   window.scrollTo(0, 0);
 }
