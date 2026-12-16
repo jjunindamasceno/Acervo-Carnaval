@@ -64,7 +64,8 @@ $("#yearSel").addEventListener("change", e => { year = e.target.value; location.
 
 /* ---------- início ---------- */
 async function renderHome() {
-  const idx = await getJSON(`data/${year}/index.json`);
+  const [idx, imgs] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json")]);
+  const fotos = imgs[year] || {};
   document.title = `Abre-Alas Digital · Carnaval ${year}`;
   document.body.style.removeProperty("--c1"); document.body.style.removeProperty("--on-c1");
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
@@ -80,7 +81,7 @@ async function renderHome() {
     <div class="grid">
       ${n.escolas.map(e => `
       <a class="school-card" href="#/${year}/${e.slug}" style="--sc1:${coresDe(e.slug, e.cores)[0]}">
-        <div class="cover" style="background-image:url('${e.capa || e.logo || ""}')"><span class="ord">${e.ordem}ª</span></div>
+        <div class="cover" style="background-image:url('${(fotos[e.slug] || {}).escudo || e.capa || e.logo || ""}')"><span class="ord">${e.ordem}ª</span></div>
         ${stripe(coresDe(e.slug, e.cores))}
         <div class="body">
           <h3>${esc(e.nome)}</h3>

@@ -1,4 +1,9 @@
 {
-  "_como_usar": "Coloque as fotos em site/fotos/<ano>/<escola>/ e liste aqui. 'alas', 'alegorias' e 'casais' usam o número do item (começando em 0, na ordem da aba). Cada foto pode ser só o caminho ou {src, legenda, credito}. 'capa' substitui a imagem do topo da escola.",
-  "2026": {}
+ "_como_usar": "Coloque as fotos em site/fotos/<ano>/<escola>/ e liste aqui. 'alas', 'alegorias' e 'casais' usam o número do item (começando em 0, na ordem da aba). Cada foto pode ser só o caminho ou {src, legenda, credito}. 'capa' é a capa do enredo (topo da página da escola); 'escudo' é o símbolo da escola (cartão na tela inicial).",
+ "2026": {
+  "academicos-de-niteroi": {
+   "escudo": "fotos/2026/academicos-de-niteroi/escudo.webp",
+   "capa": "fotos/2026/academicos-de-niteroi/capa-enredo.webp"
+  }
+ }
 }
