@@ -8,7 +8,8 @@ const ICON = {"play": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"tru
 const app = $("#app");
 const cache = new Map();
 const getJSON = async (url) => {
-  if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+  if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .catch(err => { cache.delete(url); throw err; }));
   return cache.get(url);
 };
 let year = localStorage.getItem("aa.year") || null;
@@ -59,6 +60,13 @@ async function route() {
   }
 }
 window.addEventListener("hashchange", route);
+/* começa a baixar os dados já no toque, antes do clique terminar */
+document.addEventListener("pointerdown", ev => {
+  const a = ev.target.closest && ev.target.closest('a[href^="#/"]'); if (!a) return;
+  const [y, slug] = a.getAttribute("href").replace(/^#\/?/, "").split("/");
+  if (y) getJSON(`data/${y}/index.json`).catch(() => {});
+  if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
+}, { passive: true });
 
 /* ---------- tela inicial ---------- */
 const clearSchoolColors = () => { document.body.style.removeProperty("--c1"); document.body.style.removeProperty("--on-c1"); };
@@ -134,15 +142,19 @@ const TABS = [
   ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
 ];
 async function renderSchool(slug, tab, item) {
-  const [e, links, imgs] = await Promise.all([getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json")]);
-  e.audio = await getJSON(`data/${year}/audio.json`).then(m => m[slug] || {}).catch(() => ({}));
+  const [e, links, imgs, audio, jurados, ix, classif] = await Promise.all([
+    getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json"),
+    getJSON(`data/${year}/audio.json`).catch(() => ({})),
+    getJSON(`data/${year}/jurados.json`).catch(() => null),
+    getJSON(`data/${year}/index.json`),
+    getJSON(`data/${year}/classificacao.json`).catch(() => ({})),
+  ]);
+  e.audio = audio[slug] || {};
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
-  [e.jurados, e.noiteIdx] = await Promise.all([
-    getJSON(`data/${year}/jurados.json`).catch(() => null),
-    getJSON(`data/${year}/index.json`).then(ix => ix.noites.findIndex(n => n.escolas.some(x => x.slug === slug))),
-  ]);
-  e.classif = await getJSON(`data/${year}/classificacao.json`).then(m => m[slug]).catch(() => null);
+  e.jurados = jurados;
+  e.noiteIdx = ix.noites.findIndex(n => n.escolas.some(x => x.slug === slug));
+  e.classif = classif[slug] || null;
   document.title = `${e.nome} · Carnaval ${year} · Acervo Carnaval`;
   const cores = coresDe(slug, e.cores);
   const [c1, c2] = cores;

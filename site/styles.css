@@ -36,10 +36,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 .topnav{display:flex;gap:8px;align-items:center}
 select,input[type=search]{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 12px;font:inherit}
 .icon-btn{background:transparent;border:1px solid var(--line);border-radius:999px;width:38px;height:38px;display:inline-grid;place-items:center;font-size:1rem}
-.icon-btn:hover{border-color:var(--ink)}
 .icon-btn.big{width:44px;height:44px;background:var(--ink);color:var(--bg);border:0}
 .pill{border:1px solid var(--line);background:transparent;border-radius:999px;padding:7px 14px;font-weight:500;font-size:.88rem;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
-.pill:hover{border-color:var(--ink)}
 .pill.solid,.pill.listen{background:var(--c1);color:var(--on-c1);border-color:var(--c1)}
 .pill.listen.playing{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
@@ -59,7 +57,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .night-head .pill{font-size:.8rem;padding:5px 12px;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
 .school-card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-decoration:none;transition:transform .2s,box-shadow .2s}
-.school-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.07)}
 .school-card .cover{aspect-ratio:16/10;background:#fff center/contain no-repeat;background-origin:content-box;padding:18px;position:relative;border-bottom:1px solid var(--line)}
 .school-card .ord{position:absolute;top:10px;left:12px;font-size:.72rem;color:#6f6a60;font-weight:500}
 .school-card .body{padding:14px 16px 18px}
@@ -78,7 +75,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .school-hero dt{opacity:.7;font-size:.7rem;text-transform:uppercase;letter-spacing:.1em}
 .school-hero dd{margin:0;font-weight:600}
 .school-hero .pill{border-color:color-mix(in srgb,var(--on-c1) 40%,transparent);color:var(--on-c1)}
-.school-hero .pill:hover{border-color:var(--on-c1)}
 .school-hero .logo{width:100%;border-radius:12px;background:#fff;padding:8px}
 .school-hero .stripe{height:8px}
 .actions{display:flex;flex-wrap:wrap;gap:8px}
@@ -86,7 +82,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .tabs::-webkit-scrollbar{display:none}
 .tabs a{flex:0 0 auto;padding:14px 14px 12px;color:var(--muted);text-decoration:none;font-weight:500;font-size:.92rem;white-space:nowrap;border-bottom:2px solid transparent;margin-bottom:-1px}
 .tabs a.on{color:var(--ink);border-bottom-color:var(--c1)}
-.tabs a:not(.on):hover{color:var(--ink)}
 .panel{padding-top:8px;scroll-margin-top:130px}
 .sec-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:30px 0 14px}
 .sec-head h2{font-family:var(--serif);font-size:1.6rem;margin:0;font-weight:600;letter-spacing:-.01em}
@@ -120,7 +115,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .ala .row-actions{display:flex;gap:16px;margin-top:6px;flex-wrap:wrap}
 .ala.speaking{background:color-mix(in srgb,var(--c1) 6%,transparent);box-shadow:inset 3px 0 0 var(--c1)}
 .linkbtn{background:none;border:0;padding:0;font-weight:500;font-size:.86rem;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
-.linkbtn:hover{text-decoration-color:var(--c1)}
 
 /* samba */
 .samba-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px}
@@ -166,7 +160,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .search-dlg input{width:100%;font-size:1.05rem;padding:12px 14px}
 .search-results{max-height:60vh;overflow:auto;margin-top:10px}
 .search-results a{display:block;padding:12px 4px;text-decoration:none;border-bottom:1px solid var(--line)}
-.search-results a:hover{background:var(--soft)}
 .search-results small{color:var(--muted);display:block}
 .search-results mark{background:#f6e3a1;color:#16140f;border-radius:3px}
 .lightbox{background:transparent;border:0;padding:0;max-width:96vw;max-height:96vh;text-align:center}
@@ -198,7 +191,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .years{margin-top:clamp(28px,6vw,56px)}
 .years .label{padding-bottom:12px;border-bottom:1px solid var(--line)}
 .year-row{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:clamp(14px,3vw,28px);padding:clamp(18px,3.5vw,28px) 0;border-bottom:1px solid var(--line);text-decoration:none;transition:padding .25s}
-.year-row:hover{padding-left:8px}
 .year-num{font-family:var(--serif);font-size:clamp(2.6rem,8vw,4.4rem);font-weight:700;line-height:1;letter-spacing:-.03em}
 .year-info{display:flex;flex-direction:column;gap:2px;min-width:0}
 .year-info strong{font-weight:600}
@@ -206,7 +198,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .year-dots{display:flex;gap:4px;flex-wrap:wrap;max-width:160px}
 .year-dots i{width:9px;height:9px;border-radius:50%;display:block}
 .arrow{font-size:1.3rem;color:var(--muted);transition:transform .2s}
-a:hover .arrow{transform:translateX(4px);color:var(--ink)}
 .about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,4vw,40px);margin-top:clamp(40px,8vw,80px);padding-top:24px;border-top:1px solid var(--line)}
 .about h3{font-family:var(--serif);font-weight:600;font-size:1.25rem;margin:0 0 6px}
 .about p{color:var(--muted);font-size:.92rem;line-height:1.65;margin:0}
@@ -224,8 +215,6 @@ a:hover .arrow{transform:translateX(4px);color:var(--ink)}
 .t-txt{display:flex;flex-direction:column;min-width:0}
 .t-txt strong{font-family:var(--serif);font-size:clamp(1.12rem,2.6vw,1.32rem);font-weight:700;line-height:1.2;color:var(--sc1)}
 .t-txt span{font-size:.86rem;color:var(--muted);line-height:1.4;margin-top:2px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.topic:hover{background:var(--sc1)}
-.topic:hover .t-txt strong,.topic:hover .t-txt span,.topic:hover .t-ord,.topic:hover .arrow{color:var(--on-sc1)}
 @media (prefers-color-scheme:dark){.t-txt strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}}
 .school-hero .logo{object-fit:contain;background:#fff}
 @media (max-width:640px){
@@ -263,10 +252,34 @@ a:hover .arrow{transform:translateX(4px);color:var(--ink)}
 .quesito h3{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin:0 0 10px}
 .jurados{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .jurado{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);text-decoration:none;transition:border-color .2s,transform .2s}
-.jurado:hover{border-color:var(--c1);transform:translateY(-1px)}
 .jurado .j-k{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .jurado strong{font-weight:600;font-size:.98rem}
 .jurado .j-go{font-size:.8rem;color:var(--c1);display:inline-flex;align-items:center;gap:5px;margin-top:6px}
 @media (prefers-color-scheme:dark){.jurado .j-go{color:color-mix(in srgb,var(--c1) 55%,#fff)}}
 .actions-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 @media (max-width:640px){.jurados{grid-template-columns:1fr 1fr}.jurado{padding:12px}}
+
+/* ---------- toque x mouse ----------
+   Efeitos de hover só em aparelhos com mouse; no celular o iOS deixava o hover "preso"
+   no item sob o dedo e às vezes exigia dois toques. */
+a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media (hover:hover) and (pointer:fine){
+  .icon-btn:hover{border-color:var(--ink)}
+  .pill:hover{border-color:var(--ink)}
+  .school-card:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(0,0,0,.07)}
+  .school-hero .pill:hover{border-color:var(--on-c1)}
+  .tabs a:not(.on):hover{color:var(--ink)}
+  .linkbtn:hover{text-decoration-color:var(--c1)}
+  .search-results a:hover{background:var(--soft)}
+  .year-row:hover{padding-left:8px}
+  a:hover .arrow{transform:translateX(4px);color:var(--ink)}
+  .topic:hover{background:var(--sc1)}
+  .topic:hover .t-txt strong,.topic:hover .t-txt span,.topic:hover .t-ord,.topic:hover .arrow{color:var(--on-sc1)}
+  .jurado:hover{border-color:var(--c1);transform:translateY(-1px)}
+}
+@media (hover:none){
+  .topic:active{background:color-mix(in srgb,var(--sc1) 14%,transparent)}
+  .year-row:active,.search-results a:active{background:var(--soft)}
+  .jurado:active,.pill:active,.icon-btn:active{border-color:var(--c1,var(--ink));opacity:.85}
+  .tabs a:active{color:var(--ink)}
+}
