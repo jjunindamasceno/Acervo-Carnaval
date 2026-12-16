@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abre-Alas Digital</title>
+<meta name="description" content="Leitura digital dos Livros Abre-Alas do Grupo Especial do Rio de Janeiro (LIESA): sinopses, justificativas, alas, alegorias e sambas, com leitura em voz alta.">
+<meta name="theme-color" content="#0d0a1a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a href="#/" class="brand"><span class="brand-mark" aria-hidden="true">✦</span> Abre-Alas <em>Digital</em></a>
+  <nav class="topnav">
+    <select id="yearSel" aria-label="Ano do carnaval"></select>
+    <button id="searchBtn" class="icon-btn" aria-label="Buscar">⌕</button>
+  </nav>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="site-foot">
+  <p>Projeto pessoal e acadêmico, sem fins lucrativos. Todo o conteúdo textual e visual pertence às agremiações e à
+  <a href="https://liesa.org.br/carnaval/livro-abre-alas.html" target="_blank" rel="noopener">LIESA – Liga Independente das Escolas de Samba do Rio de Janeiro</a>,
+  que publica os Livros Abre-Alas oficiais. Cada página indica o PDF original e a página de origem.</p>
+</footer>
+
+<!-- Player de voz -->
+<div id="player" class="player" hidden>
+  <div class="player-info">
+    <span class="player-kicker">Ouvindo</span>
+    <strong id="playerTitle">—</strong>
+    <div class="player-progress"><div id="playerBar"></div></div>
+  </div>
+  <div class="player-ctrls">
+    <button id="pPrev" class="icon-btn" aria-label="Parágrafo anterior">⏮</button>
+    <button id="pPlay" class="icon-btn big" aria-label="Pausar">⏸</button>
+    <button id="pNext" class="icon-btn" aria-label="Próximo parágrafo">⏭</button>
+    <button id="pRate" class="pill" aria-label="Velocidade">1×</button>
+    <button id="pVoice" class="icon-btn" aria-label="Escolher voz">⚙</button>
+    <button id="pClose" class="icon-btn" aria-label="Fechar">✕</button>
+  </div>
+</div>
+<dialog id="voiceDlg" class="dlg">
+  <form method="dialog">
+    <h3>Voz da leitura</h3>
+    <p class="muted small">As vozes vêm do seu aparelho. No iPhone, vozes “Aprimoradas/Premium” podem ser baixadas em Ajustes › Acessibilidade › Conteúdo Falado › Vozes. No Chrome e Edge, as vozes “Google”/“Natural” costumam soar melhor.</p>
+    <select id="voiceSel"></select>
+    <label class="row">Velocidade <input id="rateRange" type="range" min="0.6" max="2" step="0.05"> <span id="rateVal"></span></label>
+    <menu><button value="ok" class="pill solid">OK</button></menu>
+  </form>
+</dialog>
+<dialog id="lightbox" class="lightbox"><form method="dialog"><button class="icon-btn lb-close" aria-label="Fechar">✕</button></form><img alt=""><p class="lb-cap"></p></dialog>
+<dialog id="searchDlg" class="dlg search-dlg">
+  <form method="dialog" onsubmit="return false">
+    <input id="searchInput" type="search" placeholder="Buscar ala, alegoria, enredo, palavra…" autocomplete="off">
+    <div id="searchResults" class="search-results"></div>
+    <menu><button value="close" class="pill">Fechar</button></menu>
+  </form>
+</dialog>
+<script src="app.js"></script>
+</body>
+</html>

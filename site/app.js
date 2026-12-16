@@ -1,0 +1,423 @@
+/* Abre-Alas Digital — app de leitura dos Livros Abre-Alas (uso pessoal/acadêmico). */
+(() => {
+"use strict";
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const app = $("#app");
+const cache = new Map();
+const getJSON = async (url) => {
+  if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }));
+  return cache.get(url);
+};
+let year = localStorage.getItem("aa.year") || null;
+
+/* ---------- utilidades de texto ---------- */
+const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
+const toPara = (arr, cls = "") => arr.map((p, i) =>
+  `<p data-i="${i}" class="${isSub(p) ? "sub " : ""}${cls}">${esc(p)}</p>`).join("");
+const pdfLink = (esc_, page, label = "PDF original") =>
+  `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">📄 ${label}${page ? ` · p. ${page}` : ""}</a>`;
+const source = (e, page) =>
+  `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${year}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a>.</p>`;
+
+/* ---------- roteador ---------- */
+async function route() {
+  tts.detachView();
+  const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
+  const anos = await getJSON("data/anos.json");
+  if (!year || !anos.includes(year)) year = anos[anos.length - 1];
+  if (parts[0] && anos.includes(parts[0])) year = parts[0];
+  localStorage.setItem("aa.year", year);
+  const sel = $("#yearSel");
+  sel.innerHTML = anos.map(a => `<option ${a === year ? "selected" : ""}>${a}</option>`).join("");
+  try {
+    if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
+    else await renderHome();
+  } catch (err) {
+    console.error(err);
+    app.innerHTML = `<div class="hero"><h1>Ops.</h1><p>Não foi possível carregar este conteúdo. Verifique a conexão e tente novamente.</p><p><a href="#/">Voltar ao início</a></p></div>`;
+  }
+}
+window.addEventListener("hashchange", route);
+$("#yearSel").addEventListener("change", e => { year = e.target.value; location.hash = `#/${year}`; });
+
+/* ---------- início ---------- */
+async function renderHome() {
+  const idx = await getJSON(`data/${year}/index.json`);
+  document.title = `Abre-Alas Digital · Carnaval ${year}`;
+  const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
+  app.innerHTML = `
+  <section class="hero">
+    <div class="kicker">Grupo Especial · Rio de Janeiro</div>
+    <h1>Livro Abre-Alas <span>${year}</span></h1>
+    <p>As ${total} escolas do Grupo Especial como elas se apresentaram aos jurados: sinopse, justificativa, alegorias, alas ala por ala, samba-enredo e ficha técnica. Toque em <b>Ouvir</b> para escutar os textos como um audiobook.</p>
+  </section>
+  ${idx.noites.map(n => `
+  <section class="night">
+    <div class="night-head"><h2>${esc(n.nome)}</h2><a class="pill" href="${n.pdf}" target="_blank" rel="noopener">📄 Livro da noite (PDF)</a></div>
+    <div class="grid">
+      ${n.escolas.map(e => `
+      <a class="school-card" href="#/${year}/${e.slug}" style="${e.cores ? `--sc1:${e.cores[0]}` : ""}">
+        <div class="cover" style="background-image:url('${e.capa || e.logo || ""}')"><span class="ord">${e.ordem}ª a desfilar</span></div>
+        <div class="body">
+          <h3>${esc(e.nome)}</h3>
+          <p class="enredo">${esc(e.enredo)}</p>
+          <p class="meta">${esc(e.carnavalesco)} · ${e.nAlegorias} alegorias · ${e.nAlas} fantasias</p>
+        </div>
+      </a>`).join("")}
+    </div>
+  </section>`).join("")}`;
+  window.scrollTo(0, 0);
+}
+
+/* ---------- escola ---------- */
+const TABS = [
+  ["sinopse", "Sinopse"], ["justificativa", "Justificativa"], ["alas", "Alas"], ["alegorias", "Alegorias"],
+  ["samba", "Samba"], ["casais", "Casais & Comissão"], ["roteiro", "Roteiro"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"],
+];
+async function renderSchool(slug, tab, item) {
+  const [e, links] = await Promise.all([getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json")]);
+  e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
+  document.title = `${e.nome} · ${e.enredo} · Abre-Alas ${year}`;
+  const [c1, c2] = e.cores || ["#f5c542", "#e0457b"];
+  const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
+  const onC1 = lum(c1) > 0.3 ? "#111" : "#fff";
+  const same = $("#schoolRoot") && $("#schoolRoot").dataset.slug === `${year}/${slug}`;
+  if (!same) {
+    app.innerHTML = `
+    <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2 === "#ffffff" ? c1 : c2}">
+      <section class="school-hero"><div class="inner">
+        <div>
+          <div class="crumbs"><a href="#/${year}">Carnaval ${year}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
+          <h1>${esc(e.nome)}</h1>
+          <p class="enredo">“${esc(e.enredo)}”</p>
+          <dl>
+            <div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>
+            <div><dt>Presidente</dt><dd>${esc(e.presidente)}</dd></div>
+            ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${esc(e.samba.interprete)}</dd></div>` : ""}
+          </dl>
+          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
+        </div>
+        ${e.logo || e.capa ? `<img class="logo" src="${e.logo || e.capa}" alt="Logotipo do enredo">` : ""}
+      </div></section>
+      <nav class="tabs" id="tabs"></nav>
+      <section class="panel" id="panel"></section>
+    </div>`;
+    window.scrollTo(0, 0);
+  }
+  $("#tabs").innerHTML = TABS.map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
+  const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
+  const panel = $("#panel");
+  const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa }[tab] || pSinopse;
+  panel.innerHTML = R(e, tab);
+  wirePanel(e, tab, panel);
+  if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
+  if (item) { const el = document.getElementById(item); el && setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 60); }
+  tts.attachView();
+}
+
+const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">▶ ${label}</button>`;
+
+function pSinopse(e) {
+  const sin = e.sinopse.length ? e.sinopse : e.historico;
+  const hist = e.sinopse.length ? e.historico : [];
+  return `
+  <div class="sec-head"><h2>Sinopse</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
+  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`}</div>
+  ${source(e, e.paginas.sinopse || e.paginas.historico)}
+  ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2>${listenBtn("historico")}</div>
+    <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${source(e, e.paginas.historico)}` : ""}`;
+}
+function pJust(e) {
+  return `
+  <div class="sec-head"><h2>Justificativa do enredo</h2>${listenBtn("justificativa", "Ouvir justificativa")}</div>
+  <div class="reading" data-read="justificativa" data-title="Justificativa · ${esc(e.nome)}">${e.justificativa.length ? toPara(e.justificativa, "clickable") : `<p class="empty">Não identificada automaticamente. Consulte o PDF.</p>`}</div>
+  ${source(e, e.paginas.justificativa)}`;
+}
+function card(e, c, kind, i) {
+  const id = `${kind}-${i}`;
+  const imgs = c.imagens.slice(0, 4).map(im => `<img loading="lazy" src="${im.src}" width="${im.w}" height="${im.h}" alt="${esc(c.titulo)}" data-zoom data-cap="${esc(c.titulo)} — ${esc(c.tipo)}">`).join("");
+  return `
+  <article class="ala" id="${id}" data-search="${esc((c.titulo + " " + c.tipo + " " + c.texto.join(" ")).toLowerCase())}">
+    <div class="thumbs">${imgs || `<div class="muted small">Sem imagem no livro</div>`}</div>
+    <div>
+      <span class="tipo">${esc(c.tipo)}</span>
+      <h3>${esc(c.titulo)}</h3>
+      ${c.meta.length ? `<p class="meta">${c.meta.map(esc).join(" · ")}</p>` : ""}
+      <div class="txt clamp" data-read="${id}" data-title="${esc(c.tipo)}: ${esc(c.titulo)}">${c.texto.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+      <div class="row-actions">
+        <button class="linkbtn" data-more>Ler tudo</button>
+        ${c.texto.length ? `<button class="linkbtn" data-listen="${id}">▶ Ouvir</button>` : ""}
+        <a class="linkbtn" href="${e.pdf}#page=${c.pagina}" target="_blank" rel="noopener">PDF p. ${c.pagina}</a>
+      </div>
+    </div>
+  </article>`;
+}
+function pCards(e, tab) {
+  const list = tab === "alas" ? e.fantasias : e.alegorias;
+  const label = tab === "alas" ? "Fantasias (ala por ala)" : "Alegorias e tripés";
+  return `
+  <div class="sec-head"><h2>${label}</h2>${list.length ? listenBtn(`all-${tab}`, "Ouvir todas em sequência") : ""}</div>
+  <div class="filterbar"><input type="search" id="cardFilter" placeholder="Filtrar por nome, tipo ou palavra…"><span class="muted small" id="cardCount">${list.length} itens</span></div>
+  <div class="cards">${list.map((c, i) => card(e, c, tab, i)).join("") || `<p class="empty">Nada identificado automaticamente.</p>`}</div>
+  ${source(e, e.paginas[tab === "alas" ? "fantasias" : "alegorias"])}`;
+}
+function pCasais(e) {
+  return `
+  <div class="sec-head"><h2>Mestre-sala e porta-bandeira</h2></div>
+  <div class="cards">${e.casais.map((c, i) => card(e, c, "casais", i)).join("") || `<p class="empty">Não identificado.</p>`}</div>
+  <div class="sec-head"><h2>Comissão de frente</h2>${listenBtn("comissao")}</div>
+  <div class="reading" data-read="comissao" data-title="Comissão de frente · ${esc(e.nome)}">${toPara(reflow(e.ficha.comissao))}</div>
+  ${source(e, e.paginas.comissao)}`;
+}
+function reflow(lines) {
+  // junta linhas quebradas (fichas técnicas) mantendo rótulos curtos
+  const out = []; let cur = "";
+  for (const l of lines) {
+    if (!cur) cur = l; else cur += " " + l;
+    if (l.length < 75 || /[.!?:]$/.test(l)) { out.push(cur); cur = ""; }
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+function pSamba(e) {
+  const s = e.samba;
+  const q = encodeURIComponent(`${e.nome} samba enredo ${year}`);
+  const yt = e.links.youtube, sp = e.links.spotify;
+  return `
+  <div class="sec-head"><h2>Samba-enredo</h2>${pdfLink(e, e.paginas.samba)}</div>
+  <div class="samba-wrap">
+    <div>
+      <div class="lyrics">${s.letra.length ? s.letra.map(esc).join("\n") : `<span class="empty">Letra não identificada. Consulte o PDF.</span>`}</div>
+      <p class="source">Letra transcrita do Livro Abre-Alas ${year} (LIESA). Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>
+    </div>
+    <div>
+      <div class="listen-box">
+        <h3>🎧 Ouvir o samba</h3>
+        ${yt ? `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${esc(yt)}" height="215" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" title="Samba no YouTube"></iframe></div>` : ""}
+        ${sp ? `<div class="embed"><iframe src="https://open.spotify.com/embed/${esc(sp)}" height="152" allow="encrypted-media" loading="lazy" title="Samba no Spotify"></iframe></div>` : ""}
+        <div class="actions">
+          <a class="pill" href="${yt ? `https://www.youtube.com/watch?v=${esc(yt)}` : `https://www.youtube.com/results?search_query=${q}`}" target="_blank" rel="noopener">▶ YouTube</a>
+          <a class="pill" href="${sp ? `https://open.spotify.com/${esc(sp).replace(":", "/")}` : `https://open.spotify.com/search/${q}`}" target="_blank" rel="noopener">● Spotify</a>
+        </div>
+      </div>
+      <div class="facts" style="margin-top:14px">
+        ${s.ficha.filter(l => l.includes(":")).map(l => { const [k, ...v] = l.split(":"); return `<div><b>${esc(k)}</b>${esc(v.join(":").trim())}</div>`; }).join("")}
+      </div>
+    </div>
+  </div>
+  ${s.justificativa.length ? `
+  <div class="sec-head"><h2>Justificativa do samba</h2>${listenBtn("justSamba")}</div>
+  <div class="reading" data-read="justSamba" data-title="Justificativa do samba · ${esc(e.nome)}">${toPara(s.justificativa, "clickable")}</div>` : ""}
+  ${s.notas.length ? `<div class="sec-head"><h2>Notas e glossário</h2></div><div class="reading">${toPara(s.notas)}</div>` : ""}
+  ${source(e, e.paginas.justSamba || e.paginas.samba)}`;
+}
+function pRoteiro(e) {
+  return `
+  <div class="sec-head"><h2>Roteiro do desfile</h2>${pdfLink(e, e.paginas.roteiro)}</div>
+  <p class="muted">Pranchas do roteiro como aparecem no livro. Toque para ampliar. A resolução é a do PDF distribuído pela LIESA.</p>
+  <div class="gallery">${e.roteiro.map((im, i) => `<figure data-zoom-fig><img loading="lazy" src="${im.src}" alt="Roteiro, prancha ${i + 1}" data-zoom data-cap="Roteiro – prancha ${i + 1}"><figcaption>Prancha ${i + 1}</figcaption></figure>`).join("") || `<p class="empty">Sem pranchas identificadas.</p>`}</div>
+  ${source(e, e.paginas.roteiro)}`;
+}
+function pFicha(e) {
+  const f = e.ficha;
+  const box = (t, lines) => lines && lines.length ? `<div class="ficha"><h3>${t}</h3><pre>${esc(lines.join("\n"))}</pre></div>` : "";
+  return `
+  <div class="sec-head"><h2>Ficha técnica</h2>${pdfLink(e, e.paginas.bateria)}</div>
+  <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Profissionais da escola", f.profissionais)}</div>
+  ${source(e, e.paginas.bateria)}`;
+}
+function pPesquisa(e) {
+  return `
+  <div class="sec-head"><h2>Pesquisa e referências</h2>${pdfLink(e, e.paginas.pesquisa)}</div>
+  <div class="ficha"><pre>${esc(e.pesquisa.join("\n")) || "—"}</pre></div>
+  ${source(e, e.paginas.pesquisa)}`;
+}
+
+function wirePanel(e, tab, panel) {
+  panel.addEventListener("click", ev => {
+    const t = ev.target;
+    if (t.matches("[data-more]")) {
+      const txt = t.closest(".ala").querySelector(".txt");
+      txt.classList.toggle("clamp"); t.textContent = txt.classList.contains("clamp") ? "Ler tudo" : "Recolher";
+    } else if (t.matches("[data-zoom]")) {
+      const lb = $("#lightbox"); $("img", lb).src = t.src; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal();
+    } else if (t.closest("[data-listen]")) {
+      const id = t.closest("[data-listen]").dataset.listen;
+      if (id.startsWith("all-")) {
+        const blocks = $$(".ala .txt[data-read]", panel).filter(b => b.closest(".ala").style.display !== "none");
+        tts.playBlocks(blocks, `${tab === "alas" ? "Fantasias" : "Alegorias"} · ${e.nome}`, id);
+      } else {
+        const block = panel.querySelector(`[data-read="${id}"]`);
+        if (block) { block.classList.remove("clamp"); tts.playBlocks([block], block.dataset.title, id); }
+      }
+    } else if (t.matches(".reading p.clickable") && tts.active) {
+      const block = t.closest("[data-read]");
+      tts.playBlocks([block], block.dataset.title, block.dataset.read, +t.dataset.i);
+    }
+  });
+  const f = $("#cardFilter", panel);
+  if (f) f.addEventListener("input", () => {
+    const q = f.value.trim().toLowerCase(); let n = 0;
+    $$(".ala", panel).forEach(a => { const ok = !q || a.dataset.search.includes(q); a.style.display = ok ? "" : "none"; n += ok; });
+    $("#cardCount").textContent = `${n} itens`;
+  });
+}
+
+/* ---------- leitura em voz alta (Web Speech API) ---------- */
+const tts = (() => {
+  const synth = window.speechSynthesis;
+  const player = $("#player");
+  let voices = [], voice = null, rate = +(localStorage.getItem("aa.rate") || 1);
+  let queue = [], pos = 0, playing = false, token = 0, title = "", key = "";
+  const supported = !!synth && "SpeechSynthesisUtterance" in window;
+
+  function score(v) {
+    let s = 0; const n = v.name.toLowerCase();
+    if (/^pt[-_]br/i.test(v.lang)) s += 100; else if (/^pt/i.test(v.lang)) s += 50;
+    if (/natural|neural|online/.test(n)) s += 30;
+    if (/premium|enhanced|aprimorad/.test(n)) s += 25;
+    if (/google/.test(n)) s += 20;
+    if (/francisca|thalita|antonio|luciana|felipe/.test(n)) s += 8;
+    return s;
+  }
+  function loadVoices() {
+    voices = synth.getVoices().filter(v => /^pt/i.test(v.lang)).sort((a, b) => score(b) - score(a));
+    const saved = localStorage.getItem("aa.voice");
+    voice = voices.find(v => v.voiceURI === saved) || voices[0] || null;
+    $("#voiceSel").innerHTML = voices.length ? voices.map(v => `<option value="${esc(v.voiceURI)}" ${v === voice ? "selected" : ""}>${esc(v.name)} (${v.lang})</option>`).join("")
+      : `<option>Nenhuma voz em português encontrada neste aparelho</option>`;
+  }
+  if (supported) { loadVoices(); synth.addEventListener?.("voiceschanged", loadVoices); synth.onvoiceschanged = loadVoices; }
+
+  function chunks(text) {
+    // frases de até ~220 caracteres (evita cortes do Chrome em falas longas)
+    const parts = text.match(/[^.!?…;:]+[.!?…;:]*["”’)]*\s*/g) || [text];
+    const out = []; let cur = "";
+    for (const p of parts) {
+      if ((cur + p).length > 220 && cur) { out.push(cur.trim()); cur = ""; }
+      if (p.length > 220) { p.split(/(?<=,)\s/).forEach(x => { if ((cur + x).length > 220 && cur) { out.push(cur.trim()); cur = ""; } cur += x + " "; }); }
+      else cur += p;
+    }
+    if (cur.trim()) out.push(cur.trim());
+    return out;
+  }
+  function build(blocks, startPara = 0) {
+    const q = [];
+    blocks.forEach(b => {
+      const ps = $$("p", b).filter(p => p.textContent.trim());
+      const els = ps.length ? ps : [b];
+      els.forEach((el, i) => {
+        if (blocks.length === 1 && i < startPara) return;
+        chunks(el.textContent).forEach(t => q.push({ t, el, card: b.closest(".ala") }));
+      });
+    });
+    return q;
+  }
+  function playBlocks(blocks, t, k, startPara = 0) {
+    if (!supported) { alert("Seu navegador não oferece leitura em voz alta. Tente Chrome, Edge ou Safari atualizados."); return; }
+    if (playing && key === k && startPara === 0) { pause(); return; }
+    stopSpeech();
+    queue = build(blocks, startPara); pos = 0; title = t; key = k;
+    if (!queue.length) return;
+    player.hidden = false; $("#playerTitle").textContent = title;
+    playing = true; speakCurrent(); paint();
+  }
+  function speakCurrent() {
+    const my = ++token;
+    if (pos >= queue.length) { finish(); return; }
+    const item = queue[pos];
+    const u = new SpeechSynthesisUtterance(item.t);
+    u.lang = voice ? voice.lang : "pt-BR"; if (voice) u.voice = voice; u.rate = rate;
+    u.onend = () => { if (my !== token || !playing) return; pos++; speakCurrent(); };
+    u.onerror = (ev) => { if (my !== token) return; if (ev.error === "interrupted" || ev.error === "canceled") return; pos++; speakCurrent(); };
+    highlight(item);
+    synth.speak(u);
+    $("#playerBar").style.width = `${Math.round((pos / queue.length) * 100)}%`;
+    if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Abre-Alas Digital" });
+  }
+  let lastEl = null, lastCard = null;
+  function highlight(item) {
+    if (lastEl && lastEl !== item.el) lastEl.classList.remove("speaking");
+    if (lastCard && lastCard !== item.card) lastCard.classList.remove("speaking");
+    if (!document.contains(item.el)) return;
+    item.el.classList.add("speaking"); lastEl = item.el;
+    if (item.card) { item.card.classList.add("speaking"); lastCard = item.card; item.card.querySelector(".txt")?.classList.remove("clamp"); }
+    const r = item.el.getBoundingClientRect();
+    if (r.top < 120 || r.bottom > innerHeight - 110) item.el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+  function stopSpeech() { token++; synth && synth.cancel(); }
+  function pause() { playing = false; stopSpeech(); paint(); }
+  function resume() { if (!queue.length) return; playing = true; speakCurrent(); paint(); }
+  function step(d) {
+    if (!queue.length) return;
+    const curEl = queue[pos]?.el; let i = pos;
+    if (d > 0) { while (i < queue.length && queue[i].el === curEl) i++; }
+    else { while (i > 0 && queue[i - 1].el === curEl) i--; if (i > 0) { const prevEl = queue[i - 1].el; i--; while (i > 0 && queue[i - 1].el === prevEl) i--; } }
+    pos = Math.max(0, Math.min(i, queue.length - 1)); stopSpeech(); playing = true; speakCurrent(); paint();
+  }
+  function finish() { playing = false; paint(); $("#playerBar").style.width = "100%"; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); }
+  function close() { stopSpeech(); playing = false; queue = []; player.hidden = true; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); paint(); }
+  function paint() {
+    $("#pPlay").textContent = playing ? "⏸" : "▶"; $("#pPlay").setAttribute("aria-label", playing ? "Pausar" : "Continuar");
+    $("#pRate").textContent = `${(+rate).toFixed(rate % 1 ? 2 : 0).replace(/0$/, "")}×`;
+    $$("[data-listen]").forEach(b => b.classList.toggle("playing", playing && b.dataset.listen === key));
+  }
+  $("#pPlay").onclick = () => playing ? pause() : resume();
+  $("#pPrev").onclick = () => step(-1);
+  $("#pNext").onclick = () => step(1);
+  $("#pClose").onclick = close;
+  const RATES = [0.8, 1, 1.25, 1.5, 1.75, 2];
+  const setRate = (r) => { rate = r; localStorage.setItem("aa.rate", r); $("#rateRange").value = r; $("#rateVal").textContent = `${(+r).toFixed(2)}×`; if (playing) { stopSpeech(); speakCurrent(); } paint(); };
+  $("#pRate").onclick = () => setRate(RATES[(RATES.findIndex(r => r >= rate - 0.01) + 1) % RATES.length]);
+  $("#pVoice").onclick = () => { loadVoices(); $("#rateRange").value = rate; $("#rateVal").textContent = `${(+rate).toFixed(2)}×`; $("#voiceDlg").showModal(); };
+  $("#rateRange").oninput = (ev) => setRate(+ev.target.value);
+  $("#voiceSel").onchange = (ev) => { voice = voices.find(v => v.voiceURI === ev.target.value) || voice; localStorage.setItem("aa.voice", voice?.voiceURI || ""); if (playing) { stopSpeech(); speakCurrent(); } };
+  if ("mediaSession" in navigator) { try { navigator.mediaSession.setActionHandler("pause", pause); navigator.mediaSession.setActionHandler("play", resume); } catch (_) {} }
+  return {
+    playBlocks, get active() { return playing || queue.length > 0; },
+    detachView() { /* mantém leitura ao trocar de aba, mas os elementos somem */ if (queue.length && !document.contains(queue[pos]?.el)) close(); },
+    attachView() { paint(); },
+  };
+})();
+
+/* ---------- busca global ---------- */
+let searchIndex = null;
+async function buildIndex() {
+  const idx = await getJSON(`data/${year}/index.json`);
+  const all = [];
+  for (const n of idx.noites) for (const s of n.escolas) {
+    const e = await getJSON(`data/${year}/${s.slug}.json`);
+    all.push({ t: `${e.nome} — ${e.enredo}`, sub: "Escola", href: `#/${year}/${e.slug}`, x: `${e.nome} ${e.enredo} ${e.carnavalesco}` });
+    e.fantasias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alas/alas-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));
+    e.alegorias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alegorias/alegorias-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));
+    e.casais.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/casais/casais-${i}`, x: `${c.titulo} ${c.texto.join(" ")}` }));
+    all.push({ t: `Samba-enredo — ${e.nome}`, sub: e.samba.autores, href: `#/${year}/${e.slug}/samba`, x: `${e.samba.letra.join(" ")} ${e.samba.autores}` });
+  }
+  return all;
+}
+const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+$("#searchBtn").onclick = async () => {
+  const dlg = $("#searchDlg"); dlg.showModal(); $("#searchInput").focus();
+  if (!searchIndex || searchIndex.year !== year) { $("#searchResults").innerHTML = `<p class="muted">Carregando índice…</p>`; searchIndex = { year, items: await buildIndex() }; doSearch(); }
+};
+function doSearch() {
+  const q = fold($("#searchInput").value.trim());
+  if (q.length < 2) { $("#searchResults").innerHTML = `<p class="muted small">Digite ao menos 2 letras. Ex.: “baianas”, “Exu”, “abre-alas”, “Ney Matogrosso”.</p>`; return; }
+  const res = searchIndex.items.filter(it => fold(it.x).includes(q)).slice(0, 60);
+  $("#searchResults").innerHTML = res.map(r => {
+    const fx = fold(r.x), i = fx.indexOf(q); const snip = i >= 0 ? r.x.slice(Math.max(0, i - 50), i + q.length + 70) : "";
+    const hi = esc(snip).replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), m => `<mark>${m}</mark>`);
+    return `<a href="${r.href}"><strong>${esc(r.t)}</strong><small>${esc(r.sub)}</small>${snip ? `<small>…${hi}…</small>` : ""}</a>`;
+  }).join("") || `<p class="muted">Nada encontrado.</p>`;
+}
+$("#searchInput").addEventListener("input", () => searchIndex && doSearch());
+$("#searchResults").addEventListener("click", ev => { if (ev.target.closest("a")) $("#searchDlg").close(); });
+$("#lightbox").addEventListener("click", ev => { if (ev.target.id === "lightbox" || ev.target.tagName === "IMG") $("#lightbox").close(); });
+
+/* ---------- PWA ---------- */
+if ("serviceWorker" in navigator && location.protocol !== "file:") navigator.serviceWorker.register("sw.js").catch(() => {});
+
+route();
+})();

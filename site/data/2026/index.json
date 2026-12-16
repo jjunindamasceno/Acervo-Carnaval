@@ -1,0 +1,192 @@
+{
+ "ano": 2026,
+ "fonte": "LIESA – Livro Abre-Alas 2026",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/carnaval/domingo2026.pdf",
+   "escolas": [
+    {
+     "slug": "academicos-de-niteroi",
+     "nome": "Acadêmicos de Niterói",
+     "enredo": "Do Alto do Mulungu Surge a Esperança: Lula, o operário do Brasil",
+     "carnavalesco": "Tiago Martins",
+     "cores": null,
+     "capa": "img/2026/academicos-de-niteroi/p002-1.jpg",
+     "ordem": 1,
+     "nAlas": 20,
+     "nAlegorias": 5
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "CAMALEÔNICO",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2026/imperatriz-leopoldinense/p065-75.jpg",
+     "ordem": 2,
+     "nAlas": 19,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "O Mistério do Príncipe do Bará, a Oração do Negrinho e a Ressurreição de sua Coroa sob o Céu Aberto do Rio Grande",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2026/portela/p126-135.jpg",
+     "ordem": 3,
+     "nAlas": 34,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Mestre Sacaca do Encanto Tucuju – O Guardião da Amazônia Negra",
+     "carnavalesco": "Sidnei França",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2026/mangueira/p252-246.jpg",
+     "ordem": 4,
+     "nAlas": 24,
+     "nAlegorias": 6
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf",
+   "escolas": [
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "RITA LEE, A PADROEIRA DA LIBERDADE",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2026/mocidade/p002-1.jpg",
+     "ordem": 1,
+     "nAlas": 18,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Bembé",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2026/beija-flor/p058-55.jpg",
+     "ordem": 2,
+     "nAlas": 25,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Pra Cima, Ciça!",
+     "carnavalesco": "Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2026/viradouro/p138-117.jpg",
+     "ordem": 3,
+     "nAlas": 16,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Carolina Maria de Jesus",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2026/unidos-da-tijuca/p204-177.jpg",
+     "ordem": 4,
+     "nAlas": 35,
+     "nAlegorias": 6
+    }
+   ]
+  },
+  {
+   "id": "terca",
+   "nome": "Terça-feira",
+   "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf",
+   "escolas": [
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "LONÃ IFÁ LUCUMÍ",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2026/paraiso-do-tuiuti/p002-2.jpg",
+     "ordem": 1,
+     "nAlas": 18,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Macumbembê, Samborembá: Sonhei que um Sambista Sonhou a África",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2026/vila-isabel/p070-77.jpg",
+     "ordem": 2,
+     "nAlas": 37,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "A Nação do Mangue",
+     "carnavalesco": "Antônio Gonzaga",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2026/grande-rio/p190-168.jpg",
+     "ordem": 3,
+     "nAlas": 34,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "A delirante jornada carnavalesca da professora que não tinha medo de bruxa, de bacalhau e nem do pirata da perna-de-pau",
+     "carnavalesco": "Jorge Silveira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2026/salgueiro/p278-259.jpg",
+     "ordem": 4,
+     "nAlas": 32,
+     "nAlegorias": 7
+    }
+   ]
+  }
+ ]
+}

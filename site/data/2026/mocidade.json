@@ -1,0 +1,1224 @@
+{
+ "nome": "Mocidade Independente de Padre Miguel",
+ "slug": "mocidade",
+ "nomeLivro": "Mocidade Independente de Padre Miguel",
+ "presidente": "Flavio Santos",
+ "cores": [
+  "#0b7a3b",
+  "#ffffff"
+ ],
+ "enredo": "RITA LEE, A PADROEIRA DA LIBERDADE",
+ "carnavalesco": "Renato Lage",
+ "capa": "img/2026/mocidade/p002-1.jpg",
+ "logo": "img/2026/mocidade/p004-2.jpg",
+ "paginaInicial": 2,
+ "paginaFinal": 57,
+ "paginas": {
+  "justificativa": 6,
+  "sinopse": 10,
+  "pesquisa": 12,
+  "roteiro": 15,
+  "alegorias": 18,
+  "fantasias": 25,
+  "samba": 43,
+  "justSamba": 45,
+  "bateria": 47,
+  "harmonia": 48,
+  "evolucao": 49,
+  "comissao": 50,
+  "casais": 51,
+  "profissionais": 54
+ },
+ "historico": [],
+ "sinopse": [
+  "Rita Lee é imensidão. Veio ao mundo para arrombar a festa e escandalizar um Brasil que já perdia seus matizes para um opressivo cinza chumbo. Até então, Luluzinhas roqueiras não entravam no clube dos Bolinhas. Sua chegada naquele terreno minado foi um sopro libertário. E ela logo tratou de espalhar no ar a mistura da sonoridade do rock britânico da contracultura, uma pitada generosa de sua malícia inocente e a atitude transgressora típica desse tal de “roque enrow”. Um deboche lisérgico que refrescou e mudou a cena musical no país.",
+  "Seguiu nos apresentando canções iluminadas de sol. Tropicália Maravilha na veia. A mistura de ritmos brasileiros com a psicodelia Mutante era muito mais do que só pão e circo (ou Panis et Circenses). Era inovação sonora, estética e comportamental. Um agito cultural para uma sociedade brasileira ocupada em nascer e morrer. Com seus parceiros de palco, a garota hippie-tropicalista construiu uma imagem de liberdade e uma obra ansiosa por quebrar as regras daqueles tempos sombrios.",
+  "Um belo dia, resolveu mudar. E foi sem pensar em voltar, rumo ao seu voo solo. Já era irresistível como um fruto proibido quando seguiu livre, sedenta pelas surpresas do destino. Encontrou outros planos, outros rumos, outras histórias, outras canções... e um amor eterno. Cara-metade, “muso”, parceiro na vida. No chão, no mar, na lua. Nas melodias.",
+  "Ovelha Negra, soube remar contra a maré da ditadura, da censura, das ervas venenosas e até da prisão, na jaula do Xadrez 21, verdadeiras canoas furadas em seu caminho. Para o status quo que imperava no “patropi” daqueles tempos, a moça era imoral, obscena. Suas músicas, um desacato aos valores da tradicional família brasileira. Suas atitudes, uma afronta à moral e aos bons costumes. Mas, mesmo perseguida pelos milicos, seguiu transgressora, libertária, ousada, inovadora, provocativa. Seguiu genial.",
+  "Genialidade que transborda em suas palavras, letras, notas, melodias e poesias para cantar a liberdade, o amor, o feminino, o feminismo e a sexualidade da mulher de uma maneira franca e direta. Músicas que desafiaram estereótipos e tabus, e abriram caminhos, sem preconceitos, para emancipar as mulheres na trinca sexo, amor & liberdade.",
+  "O sexo frágil que não foge à luta ansiava por se sexualizar. E isto foi traduzido por ela em versos provocativos ao evocar o feminino cor de rosa choque que não sente culpa por sua volúpia; o prazer de ter prazer; o desejo ardente na pele; a cumplicidade; a fome de amar; a alegria de se entregar, de se deixar beber quente como um licor. Hoje, as sonoras trilhas abertas por ela são ruas, avenidas, estradas e muitos outros destinos por onde desfilam mulheres livres e empoderadas. Bonitas e gostosas. Na luz do luar... Com brilho nos olhos... De tanto imaginar loucuras... Plural. Pluralíssima. Muitas em uma só. Rainha do rock. Cantora, compositora, instrumentista, atriz bissexta, escritora e apresentadora. Ativista. Super-heroína dos animais. Defensora dos “frascos e comprimidos”. Padroeira da Liberdade. Sagrada e profana. Maldita pela Igreja. Bendita pelos fãs. Santa Rita. De Sampa. Feiticeira das palavras e atitudes contra o preconceito e a caretice, com ou sem a guitarra nas mãos. Bruxa raiz que cruzou a lua amarela. Energia esotérica de outras dimensões. De outros planetas. De outros carnavais.",
+  "Chega mais, Rita. Vem para o templo do samba fazer um monte de gente feliz. Bota esse povo para cantar tuas músicas de letras afiadas, irreverentes, bem-humoradas, divertidas. Alegremente carnavalescas. Teu “rockcarnaval”. Baila. Como se baila na tribo. Desbaratina. Lança teu perfume na avenida. E vem festejar com a Mocidade, pois, se tem festa, que seja pra gente deitar e rolar na companhia desta imensidão que é você, Rita Lee.",
+  "Carnavalesco: Renato Lage",
+  "Texto: Paulo Cesar Barros"
+ ],
+ "justificativa": [
+  "Eu sou eu e minhas circunstâncias”, escreveu Ortega y Gasset. Poucos artistas brasileiros encarnaram essa ideia com tanta lucidez quanto Rita Lee. Sua genialidade nunca esteve dissociada do tempo em que viveu, dos conflitos que enfrentou e das liberdades que decidiu reivindicar. Em Rita, a arte não é fuga: é enfrentamento. Sua obra aflora como exercício contínuo de autonomia — do corpo, da palavra, do pensamento — mesmo quando o preço disso é alto.",
+  "Essa postura se fez evidente no show de Rita Lee no Festival Verão Sergipe, em janeiro de 2012. Anunciada como sua despedida dos palcos, a apresentação transcorria normalmente até ser interrompida por uma confusão na plateia. Policiais militares, de forma truculenta, abordavam e revistavam jovens que supostamente fumavam maconha. Indignada, Rita interrompeu o espetáculo e confrontou diretamente a ação policial.",
+  "Ali, o palco deixou de ser apenas espaço de performance e tornou-se território político. Rita não falava apenas como artista, mas como mulher, mãe, avó e sobrevivente da ditadura — alguém que não pedia licença para existir nem para cantar. Falou da “meninada” que não fazia nada, ironizou a desproporção da repressão e expôs o abuso de poder travestido de moralidade. Reivindicou a autoridade sobre aquele espaço simbólico e concreto, lembrando que as pessoas estavam ali para ouvir sua música — não para assistir à encenação da força.",
+  "Sem recorrer a metáforas ou subterfúgios, afirmou em voz alta aquilo que sempre sustentou sua trajetória:",
+  "“Esse show é meu, não é de vocês. Vocês têm que proteger as pessoas, não agredir.” Ao evocar sua vivência durante a ditadura militar, Rita deslocou o episódio do campo do incidente pontual para o da memória histórica. Sua fala não defendia o uso da droga em si, mas denunciava a violência institucional e a lógica autoritária que insiste em reaparecer sob novas roupagens. A referência irônica ao “baseadinho” escancarava o descompasso entre a repressão policial e a suposta gravidade do ato que tentavam coibir.",
+  "Mesmo após a retomada do show, Rita foi detida ao final da apresentação, enquadrada por desacato e apologia ao crime. Conduzida à delegacia, assinou um boletim de ocorrência e foi liberada com o apoio da então ex-senadora Heloísa Helena, presente na plateia e testemunha do ocorrido. Mais do que um episódio isolado, o acontecimento reafirmou algo que sempre definiu Rita Lee Jones: aos 64 anos, ela permanecia inteira, combativa e fiel às próprias circunstâncias. No palco de Barra dos Coqueiros, demonstrou que sua trajetória artística sempre esteve alinhada à coragem de dizer não — à censura, à violência e a qualquer tentativa de domesticação da liberdade. É verdade que, desde seus primeiros passos — na vida e na música — essas características já se mostravam evidentes. Muito cedo, Rita Lee compreendeu que os códigos estabelecidos pela sociedade nem sempre são justos. E que o mundo é profundamente desigual, sobretudo para as mulheres. Por isso, ao longo de seus 75 anos de vida e mais de cinco décadas de carreira, Rita jamais se omitiu ou se calou. Ao contrário: fez da própria voz uma ferramenta de enfrentamento, atravessando barreiras, rompendo regras e desafiando o machismo, a misoginia e o preconceito para se tornar um ícone pop, uma artista incontestável e uma das mulheres mais importantes da história cultural brasileira.",
+  "Rita Lee viveu para deixar um legado que extrapola a arte, a música e os palcos. À sua maneira — sempre singular — atravessou décadas com talento, ousadia, opiniões firmes, ironia afiada, coragem, humor e amor. Traduziu tudo isso em canções que são verdadeiras odes à alegria, ao desejo, ao afeto e, sobretudo, à liberdade. Letras e melodias que fizeram — e ainda fazem — multidões felizes, libertas e representadas.",
+  "Ouvir Rita Lee é um deleite. Percorrer sua biografia é um prazer. E, para nós, Independentes, é ainda mais significativo reconhecer em sua trajetória afinidades profundas com a Estrela Guia de Padre Miguel: vanguarda, revolução, inovação, originalidade e pioneirismo. Essa sintonia acendeu a fagulha que transforma a Rainha do Rock — ou melhor, a Padroeira da Liberdade, como ela preferia ser chamada — no enredo do Carnaval 2026 da Mocidade Independente de Padre Miguel. Construir um enredo em homenagem a uma personalidade é, antes de tudo, um exercício de escolha. Não se trata de listar acontecimentos, mas de revelar sentidos. Assim, ao eleger Rita Lee como tema, a Mocidade não optou por um inventário cronológico de sua vida, do nascimento à despedida. Preferiu construir uma narrativa centrada em sua carreira artística e em suas múltiplas personas: da Rita Mutante, psicodélica e transgressora, à Rita Tropicalista; da artista censurada e marginalizada pela ditadura à consagração solo; da alegria de viver ao enfrentamento político e comportamental.",
+  "No desfile pela Avenida Marquês de Sapucaí, o público reconhecerá com clareza esse percurso simbólico. Em alas, fantasias, alegorias e quadros cênicos — muitas vezes ilustrados imageticamente por suas próprias canções, usadas com liberdade poética, sem compromisso com a ordem cronológica da discografia — surgirão as muitas Ritas: a colorida e experimental; a feminina e romântica; a feminista e sexual; a esotérica; a defensora dos animais; a artista que transformou o rock em carnaval e fez da irreverência uma forma de existir.",
+  "Rita Lee é, ao mesmo tempo, Lilith e Eva. Lilith, a mulher que se recusa a se submeter, que afronta normas, que assume o desejo, o corpo e a palavra. Eva, em suas duas faces: a que ama, cuida, se emociona e constrói, e a que ousa morder o fruto do conhecimento para transformar o mundo. Em Rita, essas forças não se anulam — convivem, se complementam e se potencializam. Ao longo do cortejo da Mocidade, celebramos essa mulher livre, sem amarras. A Ovelha Negra que abriu caminhos até então interditados, cantou o que quis, do jeito que quis, e defendeu todas as formas de liberdade. Rita Lee Jones é nossa feiticeira contra a caretice e o preconceito. Um ser humano único. Um prato farto para quem também tem fome de ser livre.",
+  "Provocadora, espiritualizada, libertária, verborrágica, irônica, crítica, debochada, rebelde e profundamente amorosa, Rita merece ter sua história sempre lembrada, cantada, contada e recontada. No Carnaval de 2026, com orgulho e alegria, a Mocidade Independente de Padre Miguel assume a responsabilidade de reverenciar, na avenida, o legado de uma estrela absolutamente indispensável à história do rock, da música e da cultura brasileira.",
+  "Viva Rita Lee, a Padroeira da Liberdade.",
+  "Setorização:",
+  "Setor 1 – Mutante da pele marcada",
+  "Este setor representa o nascimento artístico de Rita Lee e a primeira grande ruptura que ela provoca na música e no comportamento brasileiro. É o momento da explosão criativa, da psicodelia e da contracultura, em que Rita surge jovem, coletiva e ousada, transformando a música em atitude, estética e comportamento. Aqui, a liberdade aparece como força criadora, marcando a invenção, a rebeldia e o espírito revolucionário da Rita Mutante.",
+  "Setor 2 – A Tropicalista do verbo sem freio",
+  "Este setor celebra Rita Lee como um dos grandes símbolos do Tropicalismo, movimento que uniu música, artes plásticas, teatro e cinema em uma luta estética e política por liberdade em meio à ditadura. Misturando brasilidade e contracultura estrangeira, o Tropicalismo criou uma identidade provocadora e crítica, representada por cores, fauna, flora e símbolos nacionais. A liberdade se manifesta como reinvenção cultural, ousadia artística e afirmação de uma nova forma de ser brasileiro. Setor 3 – Remando Contra a Maré",
+  "Este setor retrata o período em que Rita Lee enfrenta diretamente os limites impostos pelo poder, pelo conservadorismo e pelas tentativas de silenciamento, sem se reduzir apenas à ditadura, mas a todo sistema que tenta enquadrar o diferente. Aqui está a artista que rompe com padrões, assume riscos estéticos, comportamentais e pessoais, e transforma o tabu, a marginalidade e a provocação em identidade. A liberdade aparece como escolha consciente de ser quem se é, mesmo pagando o preço da exclusão, da censura e da perseguição, fazendo da arte um ato permanente de resistência. SETOR 4 – Sou voz feminina,plural",
+  "Este setor fala de consciência e identidade. Ele celebra a revolução do feminino promovida por Rita Lee ao transformar a música em um espaço de consciência, afirmação e emancipação da mulher. Rita rompe culpas, enfrenta o patriarcado e questiona os papéis sociais impostos ao feminino, colocando a mulher como sujeito de sua própria história, e não como objeto do olhar alheio. Aqui, o amor, o afeto e até o desejo aparecem como escolhas conscientes, vividas sem submissão, mas também sem caricatura. A liberdade se manifesta como autonomia, identidade e força coletiva, consagrando Rita Lee como símbolo de coragem, independência e consciência feminina para diferentes gerações.",
+  "SETOR 5 – SEXO É CARNAVAL",
+  "Neste setor, Rita Lee leva a liberdade para outro território: o da experiência sensorial, do prazer e da festa, onde a sexualidade deixa de ser discurso e se transforma em vivência. Se no setor anterior Rita constrói consciência, aqui ela liberta o desejo feminino que, surge sem culpa, sem repressão e sem moralismos. Tudo e. vivido com alegria, fantasia, humor e sedução, em sintonia com o espírito libertário do carnaval.",
+  "Aqui, o sexo não é conceito nem bandeira social: é corpo em celebração, exagero poético, jogo de afetos e entrega. A liberdade aparece como direito de sentir, desejar e experimentar plenamente, transformando o prazer em linguagem artística e em explosão carnavalesca.",
+  "Setor 6 – Ritas",
+  "Este setor revela as muitas faces de Rita Lee: a roqueira, a mística, a ativista, a escritora, a defensora dos animais, a aliada das minorias e a observadora crítica do mundo. São múltiplas Ritas convivendo em uma mesma mulher inquieta, curiosa e profundamente humana. A liberdade se manifesta como pluralidade, empatia e consciência, mostrando que ser livre é poder mudar, acolher causas, questionar a sociedade e reinventar a si mesma ao longo do tempo.",
+  "Setor 7 – Rock e Samba",
+  "Este setor é a grande celebração final, onde Rita Lee transforma o rock em samba e a música em festa coletiva, unindo riso, dança, ironia e alegria popular. Suas canções mais irreverentes fazem do exagero e do humor uma filosofia de vida compartilhada. Aqui, a liberdade explode como comunhão, euforia e desordem criativa, convidando todos a desbaratinar, lançar perfume no ar e celebrar a existência com amor, música e felicidade."
+ ],
+ "pesquisa": [
+  "LIVROS",
+  "BARTSCH, Henrique. Rita Lee mora ao lado: Uma biografia alucinada da rainha do rock. Garota",
+  "FM Books, 2024",
+  "CALADO, Carlos. A divina comédia dos Mutantes. Editora 34, 2012",
+  "CALADO, Carlos. Tropicália: a história de uma revolução musical. Editora 34, 1997 CHEDIAK,",
+  "Almir. Songbook Rita Lee – Volume 1. Irmãos Vitale, 2020 CHEDIAK, Almir. Songbook Rita Lee",
+  "– Volume 2. Irmãos Vitale, 2020",
+  "CUNHA, Jéssica Rodrigues Araujo. Com a boca no mundo: a importância da produção musical de",
+  "Rita Lee. Tropos: Comunicação, Sociedade e Cultura, 2021",
+  "DE CARLY, Ana Mery Sehbe e RAMOS, Flávia Brocchetto. Tropicália: Gêneros, Identidades,",
+  "Repertórios e Linguagens. Educs, 2017",
+  "DUARTE, Pedro, O livro do disco: Tropicália ou Panis et Circencis, Editora Cobogó,2018",
+  "FAVRETTO, Celso. Tropicália, alegoria, alegria. Ateliê Editorial. 2021",
+  "GOMES, Rafael. Rita Lee: Uma análise das letras das 10 músicas mais tocadas, 2023 LEE, Rita.",
+  "Rita Lee: Uma autobiografia. São Paulo. Globo Livros, 2016",
+  "LEE, Rita. FavoRita. São Paulo. Globo Livros, 2018",
+  "LEE, Rita. Rita Lee: Outra autobiografia. São Paulo. Globo Livros, 2023",
+  "LIMA, Norma. Ditadura no Brasil e Censura nas Canções de Rita Lee. Appris Editora, 2019",
+  "PRETO, Marcus. A Rita como ela é. Serafina. São Paulo: Grupo Folha de São Paulo, abril/2010",
+  "TRINDADE, Luís Felipe Leite; BOTOSO, Altamir; REZENDE, Maria Tereza Martins. estudo",
+  "estilístico da canção amor e sexo, de Rita Lee. Revista de Estudos de Cultura, São Cristóvão, v. 9, n.",
+  "22, p. 215–228, 2023.",
+  "TESES E DISSERTAÇÕES",
+  "PIMENTEL, Gláucia Costa de Castro. Guerrilha do prazer: Rita Lee Mutante e os textos de uma",
+  "transgressão. Dissertação (mestrado) - Universidade Federal de Santa Catarina, Centro de",
+  "Comunicação e Expressão. Programa de Pós-Graduação em Literatura, 2001",
+  "MATTOS, Tiago Ramos e. A autobiografia canônica de Rita Lee. Pontifícia Universidade Católica",
+  "de São Paulo, 2022",
+  "MENEZES, Tom e VIEIRA, Sue Ellen. A obra de Rita Lee através das lentes existencialistas de",
+  "Simone de Beauvoir. Universidade Federal do ABC, 2024",
+  "NETA, Maria da Conceição de Morais Machado. Rita Lee: rock e feminismo nos anos 1970.",
+  "Universidade Estadual do Piauí, 2016",
+  "Sites Consultados",
+  "https://jornal.usp.br/artigos/rita-lee-agora-so-falta-voce/",
+  "https://www.digestivocultural.com/ensaios/ensaio.asp?codigo=214&titulo=Lugar_de_mulher",
+  "_e...",
+  "https://www.brasildefato.com.br/2023/05/10/artigo-sindrome-de-rita-lee-novamente/",
+  "https://www.ihu.unisinos.br/categorias/628813-pautas-de-brasilidade-toda-mulher-e-meio- rita-lee",
+  "https://jornal.unesp.br/2023/05/12/roqueira-romantica-feminista-e-autentica-o-impacto-e-o- legadode-rita-lee-para-a-musica-brasileira/",
+  "https://pcdob.org.br/2023/05/rita-lee-sempre-riu-de-si-impiedosa-e-amorosa/",
+  "https://www.publishnews.com.br/materias/2016/12/08/precisamos-falar-sobre-preconceito- rita-lee",
+  "https://rascunho.com.br/ensaios-e-resenhas/a-contadora-de-historias/",
+  "https://www.correiobraziliense.com.br/opiniao/2023/05/5096322-artigo-rita-e-roberto.html",
+  "https://oeco.org.br/salada-verde/nave-mae-terra-rita-lee-tambem-deixa-legado-na-area- ambiental/",
+  "https://vermelho.org.br/2023/05/09/rita-lee-sempre-riu-de-si-impiedosa-e-amorosa/",
+  "https://agenciabrasil.ebc.com.br/geral/noticia/2023-05/atingida-pela-censura-rita-lee- modernizoumusica-brasileira",
+  "https://rollingstone.com.br/musica/rita-lee-e-a-traducao-entre-os-jogos-e-acertos-de-blue- moon/",
+  "https://www.dopropriobolso.com.br/index.php/cultura-geral-80603/47-textos- escolhidos/2147-ritalee-mais-macho-que-muito-homem",
+  "https://www.terra.com.br/diversao/rita-lee-10-momentos-marcantes-da-vida-dessa-artistatransgressora,3bdd867f89fc4b61e97684312c0738bf6fwxil3h.html",
+  "https://www.educamaisbrasil.com.br/educacao/noticias/rita-lee-rainha-do-rock-tambem- escreveulivros-infantis-sobre-meio-ambiente",
+  "https://quatrocincoum.com.br/artigos/musica/agora-quem-falta-e-voce-rita-lee/",
+  "https://kikacastro.com.br/2017/04/27/rita-lee/",
+  "https://veja.abril.com.br/coluna/o-som-e-a-furia/fui-uma-mulher-perigosa-para-os-bons- costumesdisse-rita-lee-a-veja/",
+  "https://veja.abril.com.br/coluna/o-som-e-a-furia/em-1983-rita-lee-falou-sobre-sexo-musica-efamilia-em-capa-de-veja/",
+  "https://agenciabrasil.ebc.com.br/geral/noticia/2023-05/rainha-do-rock-rita-reivindicava-o- titulo-depadroeira-daliberdade#:~:text=Rainha%20do%20Rock%2C%20Rita%20reivindicava,padroeira%20da%2",
+  "0liberdade%20%7C%20Ag%C3%AAncia%20Brasil",
+  "https://portal.megabrasil.com.br/anuario/noticias/ler/7674/rita-lee-e-historia-da-musica- popularbrasileira",
+  "https://blog.ijep.com.br/mania-de-voce-o-feminino-o-feminismo-e-o-animus-em-rita-lee/",
+  "https://piaui.folha.uol.com.br/terrivelmente-feminina-ou-por-que-toda-mulher-e-meio-rita-lee/",
+  "https://forbes.com.br/forbes-mulher/2023/05/a-trajetoria-revolucionaria-de-rita-lee-em-5momentos/",
+  "https://www.em.com.br/app/noticia/cultura/2023/05/09/interna_cultura,1491521/rita-lee-o- iconefeminista-que-nunca-se-proclamou-feminista.shtml",
+  "https://braziljournal.com/rita-lee-foram-varias-estes-docs-tentam-iluminar-algumas/",
+  "https://caras.com.br/revista/irreverente-e-subversiva-seu-nome-e-rita-lee.phtml",
+  "https://www.jb.com.br/cadernob/2023/05/1043708-presa-pela-ditadura-e-expulsa-dos- mutantesrita-lee-era-rebelde-na-musica-e-na-vida.html",
+  "https://www.correiobraziliense.com.br/diversao-e-arte/2025/05/7143495-dois-anos-sem-rita- leeamor-eterno-em-forma-de-musica-e-saudade.html",
+  "https://cbn.globoradio.globo.com/media/audio/331927/rita-lee-marcou-o-inicio-de-um-termo- novoo-rock-c.htm",
+  "https://extra.globo.com/entretenimento/musica/noticia/2023/05/rita-lee-falou-ao-extra-sobre- suascrencas-e-sobre-morte-revelando-a-frase-que-queria-em-seu-epitafio-saiba-qual.ghtml",
+  "https://www.correiobraziliense.com.br/opiniao/2023/05/5094280-artigo-o-feitico-de-rita.html",
+  "https://www.correiobraziliense.com.br/diversao-e-arte/2023/05/5093437-rita-lee-meu-sonho- e-serimortal-meu-amor.html",
+  "https://gizmodo.uol.com.br/rita-lee-como-a-jovem-irreverente-se-tornou-a-rainha-do-rock/",
+  "https://exame.com/pop/rita-lee-um-fenomeno-que-a-crise-dos-discos-nao-ofuscou-relembre-a- capada-exame-com-a-cantora/",
+  "https://novabrasilfm.com.br/notas-musicais/sucessos-de-rita-lee",
+  "https://www.sescsp.org.br/editorial/sob-o-signo-da-liberdade-um-perfil-de-rita-lee/",
+  "https://www.band.com.br/entretenimento/revolucionaria-rita-lee-tratou-de-tabus-e-se-tornourainha-do-rock-no-brasil-16584847",
+  "https://amandasalescosta.com.br/transgressora-e-acumuladora-de-hits-conheca-a-trajetoria-de- ritalee/",
+  "https://revistaquem.globo.com/noticias/noticia/2023/05/rita-lee-foi-mulher-a-frente-de-seu- tempoe-artista-transgressora.ghtml",
+  "DOCUMENTÁRIOS",
+  "Rita Lee: Mania de Você. Direção: Guido Goldberg. Produção: Mariano Chihade. Argentina:",
+  "Mandarina Contenidos, 2025.",
+  "Ritas. Direção: Oswaldo Santana e Karen Harley. Produção: Bianca Villar, Fernando Fraiha, Karen",
+  "Castanho. 2025.",
+  "Rita Lee – Ovelha Negra. Direção: Roberto de Oliveira. 2007.",
+  "VÍDEOS (YOUTUBE)",
+  "Marilia Gabriela Entrevista Rita Lee https://www.youtube.com/watch?v=tAZp3jfLWpA&list=PLSV2cWYQIjB80uK2ZjC_vWioizWjHN8p&index=23",
+  "Rita Lee: 50 anos METENDO O LOKO! Carburografia",
+  "https://www.youtube.com/watch?v=ZCKkMTxaP60&list=PLSV2cWYQIjB80uK2ZjC_vWioizWjHN8p&index=22",
+  "RITA LEE - IRRITANDO FERNANDA YOUNG - 2006",
+  "https://www.youtube.com/watch?v=2cBfpHuVb5Q&list=PLSV2cWYQIjB80uK2ZjC_vWioizWjHN8p&index=21",
+  "Morre Rita Lee: Reveja na íntegra entrevista da cantora para o UOL nos anos 2000",
+  "https://www.youtube.com/watch?v=DWPCt2Si25I",
+  "Prêmio UBC 2024 – Rita Lee & Roberto de Carvalho",
+  "https://www.youtube.com/watch?v=T3pSg_qGJZM",
+  "Como é que é? | Como Rita Lee mudou a música e o Brasil?",
+  "https://www.youtube.com/watch?v=7bdiXha8sMI",
+  "Rita Lee e o Carnaval Rock'n'roll !! https://www.youtube.com/watch?v=7bdiXha8sMI",
+  "Rita Lee - [1987] Ginásio do Maracanãzinho - RJ",
+  "https://www.youtube.com/watch?v=Gkic4kIZIQw&list=RDGkic4kIZIQw&start_radio=1",
+  "Rita Lee E Roberto de Carvalho - O Circo (Completo)",
+  "https://www.youtube.com/watch?v=ihsb2yGbFNg&list=RDihsb2yGbFNg&start_radio=1&t= 715s",
+  "Rita Lee - \"Ovelha Negra\" (Ao Vivo) - Multishow Ao Vivo",
+  "https://www.youtube.com/watch?v=XyveLQfO9XA&list=RDXyveLQfO9XA&start_radio=1",
+  "Rita Lee - Acústico MTV - DVD Completo",
+  "https://www.youtube.com/watch?v=hfT2wVi_tKU&list=RDhfT2wVi_tKU&start_radio=1",
+  "Rita Lee - Multishow Ao Vivo - Show Completo",
+  "https://www.youtube.com/watch?v=xMyks9cTGRI&list=RDxMyks9cTGRI&start_radio=1",
+  "Marilia Gabriela Entrevista Rita Lee https://www.youtube.com/watch?v=tAZp3jfLWpA&t=24s",
+  "Rita Lee fala de sua irreverência e legado na música e cultura! | Conversa Com Bial | GNT",
+  "https://www.youtube.com/watch?v=_6KdYqeubQ8&t=1s",
+  "RITA LEE - ENTREVISTA ESPECIAL - GNT 2013.",
+  "https://www.youtube.com/watch?v=btg5x9oblGw&t=23s",
+  "Gente de Expressão - Rita Lee https://www.youtube.com/watch?v=SoaeQsBnvms&t=62s",
+  "Entrevista com a cantora RITA LEE https://www.youtube.com/watch?v=F15QnzG9zGg",
+  "Jô Soares entrevista Rita Lee e Roberto de Carvalho - Programa Do Jô",
+  "https://www.youtube.com/watch?v=LM48VGZWc4g",
+  "[12:01, 23/12/2025] Eliomar:",
+  "https://docs.google.com/document/d/1_VBXqhXK_3nIYLncaol7eEVP6s0cU7MCZwOwi7TiJkE/ed",
+  "it?usp=drivesdk"
+ ],
+ "roteiro": [
+  {
+   "src": "img/2026/mocidade/p015-3.jpg",
+   "w": 443,
+   "h": 344
+  },
+  {
+   "src": "img/2026/mocidade/p015-4.jpg",
+   "w": 467,
+   "h": 234
+  },
+  {
+   "src": "img/2026/mocidade/p016-5.jpg",
+   "w": 434,
+   "h": 303
+  },
+  {
+   "src": "img/2026/mocidade/p016-6.jpg",
+   "w": 307,
+   "h": 127
+  },
+  {
+   "src": "img/2026/mocidade/p016-7.jpg",
+   "w": 353,
+   "h": 195
+  },
+  {
+   "src": "img/2026/mocidade/p017-8.jpg",
+   "w": 484,
+   "h": 351
+  }
+ ],
+ "alegorias": [
+  {
+   "titulo": "PSICODELICAMENTE LISÉRGICO",
+   "tipo": "1º Carro",
+   "meta": [
+    "Criação - RENATO E REGINALDO."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p018-9.jpg",
+     "w": 212,
+     "h": 363
+    }
+   ],
+   "pagina": 18,
+   "texto": [
+    "Em seu Abre-Alas, a Mocidade Independente celebra a chegada da cantora ao cenário da música brasileira, no final dos anos 1960, quando ela fez história ao se tornar a primeira mulher a liderar uma banda roqueira no Brasil – Os Mutantes. Vestiu o rock brasileiro com uma nova roupagem ao misturar a sonoridade do rock britânico com as inspirações da música psicodélica, estilo que busca replicar ou intensificar os efeitos de substâncias alucinógenas para explorar estados alterados de consciência. E é este ambiente psicodelicalmente lisérgico – do início da carreira de Rita Lee – que dá o contorno estético à \"viagem\" alegórica do Abre-Alas da Mocidade. A explosão de cores e luzes, os vários elementos dessa alucinação psicodélica, como os discos hipnóticos, as borboletas, os camaleões, os cogumelos, e símbolos da colorida cultura hippie, estão presentes na alegoria. Na parte da frente, nossa homenageada, Rita Lee, a roqueira que, com sua malícia inocente, sua irreverência e seu talento, desafiou as normas de gênero de sua época e se tornou Rainha do Rock brasileiro e nossa Padroeira da Liberdade.",
+    "Destaque – Minha Estrela vai brilhar (Mel Lisboa) Um dos trajes mais icônicos usados por Rita Lee foi uma roupa nude, de tela, adornada com estrelas psicodélicas e cheias de brilho, na cor ouro. A produção, de 1978, inspira a fantasia da Destaque Mel Lisboa, atriz que representou Rita Lee nos palcos.",
+    "Semidestaques-Borboleta Psicodélica Semidestaques – Natureza Hippie Composições femininas e masculinas – Borboleteando"
+   ]
+  },
+  {
+   "titulo": "TROPICÁLIA MARAVILHA",
+   "tipo": "2º Carro",
+   "meta": [
+    "Criação - RENATO E REGINALDO."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p019-10.jpg",
+     "w": 173,
+     "h": 210
+    }
+   ],
+   "pagina": 19,
+   "texto": [
+    "Ao lado de seus parceiros de palco e de outros artistas de vários segmentos – artes plásticas, teatro, cinema, e, sobretudo, da música – Rita Lee foi uma das principais figuras do Tropicalismo, o movimento artístico que, em meio à luta pelas diversas formas de liberdade e contra a ditadura no final dos anos 1960, misturou o nacional com elementos da contracultura estrangeira. Era uma abordagem crítica para criar uma nova e provocativa identidade brasileira. Com inovações estéticas, artísticas, musicais e comportamentais, o movimento usou símbolos da fauna e da flora tupiniquim como metáforas para Reinventar nossa cultura. E são esses elementos que a Mocidade traz para a avenida em Tropicália Maravilha, sua segunda alegoria. A onça, araras, cobras, flores, bananas, abacaxis, cajus, guaraná, entre outros signos, que, junto com a predominância de nossas cores - verde, amarelo e azul – nos levam ao Tropicalismo e simbolizam o movimento tão bem representado por Rita Lee. Destaque – Arara Azul (Marcos Leroy)",
+    "Vivendo em vários habitats do país, incluindo a Floresta Amazônica, o Cerrado e o Pantanal, a Arara Azul é um dos símbolos da tropicalista flora brasileira. Composição feminina – Arara Vermelha Composição masculina – Brasil, brasileiro Componentes – Velha Guarda da Mocidade"
+   ]
+  },
+  {
+   "titulo": "XADREZ 21",
+   "tipo": "3º Carro",
+   "meta": [
+    "Criação - Renato e Wellington."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p020-11.jpg",
+     "w": 192,
+     "h": 237
+    }
+   ],
+   "pagina": 20,
+   "texto": [
+    "Para os homens que comandavam o país nos Anos de Chumbo, Rita Lee era uma artista imoral e obscena. Uma afronta, um desacato à tradicional família brasileira. E isso lhe custou perseguição, músicas censuradas e até um encarceramento forjado pelo \"status quo\" vigente na época. Este é o ambiente que a Mocidade traz em sua terceira alegoria. Conceitual, o carro representa uma grande prisão – o Xadrez 21, para onde Rita foi levada por uma suposta posse de maconha. Ao fundo a grande escultura é a figura de um policial – a própria repressão Vivida Naqueles Tempos. As Composições são as performáticas presidiárias, companheiras de cela de Rita, que, cercadas por Carcereiros, lhe pediam para \"cantar umas musiquinhas\" durante sua estada na cadeia. Os velhos LPs também estão presentes, com músicas censuradas e vetadas pelos miliços e censores, seja pelas críticas políticas, direta ou indiretamente, seja por ser contra \"a moral e os bons costumes\". Por fim, o toque de ironia fica por conta dos soldadinhos (dos anos de) chumbo e da Ovelha Negra, figura imortalizada por Rita Lee, que, à frente da alegoria, dá um \"tapa\" no preconceito e na caretice. Destaque – Censura (Rodrigo Leocádio)",
+    "O Destaque representa a Censura, muito presente na trajetória de Rita Lee, seja porque a Ditadura a considerava mau exemplo, seja porque ela defendia a liberdade, em vários aspectos, principalmente em suas letras e músicas. Destaque Performático – Baby, baby, não adianta Chamar... (Marcelo Almeida) Em sua breve passagem pelo Xadrez 21, Rita foi bem tratada pelas companheiras de cela, que achavam o máximo a companhia de uma celebridade. Não demorou para arrumarem um violão e pedirem a Rita para cantar \"umas musiquinhas\". Rita atacou de Ovelha Negra, e todas cantaram, em uníssono: \"Baby, baby, não Adianta Chamar...\". A performance de Rita, que teve direito a bis do bis do bis, é revivida na alegoria em plena Sapucaí.",
+    "Composição feminina – Companheiras de cela Composição masculina – Carcereiros"
+   ]
+  },
+  {
+   "titulo": "NÃO PROVOQUE! É COR DE ROSA-CHOQUE",
+   "tipo": "4º Carro",
+   "meta": [
+    "Criação - Renato e Anderson."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p021-12.jpg",
+     "w": 211,
+     "h": 278
+    }
+   ],
+   "pagina": 21,
+   "texto": [
+    "Rita Lee foi uma das primeiras artistas da música a defender os direitos das mulheres. Ao longo de sua carreira, usou suas músicas e a sua própria imagem para desafiar tabus diante da sociedade e do patriarcado, e tratar dos anseios femininos. Sem culpa, sem limitações, sem estereótipos. E foi sua canção Cor de Rosa-Choque que se transformou em um hino de empoderamento e celebração da complexidade feminina, ao mostrar a mulher feminina, mas também transgressora; bela, frágil e delicada, mas também fera e forte; com um “sorriso de quem nada quer”, arma na luta por seus direitos e desejos. A cenografia da quarta alegoria da Mocidade (um estilizado cabaré, como utilizado por Rita Lee em um de seus shows), retrata exatamente essa mulher: a rainha (representada pela coroa) que dá as cartas; sensual (como Rita sempre incentivou), que não sente culpa por sua volúpia; o batom, as flores e a própria cor da alegoria, em tons de rosa – que representam a feminilidade; além de um “machista”, como uma marionete, que, agora é o dominado. A alegoria é uma inspiração para que todas as mulheres celebrem sua essência, suas singularidades, suas lutas e suas vitórias. Destaque – Todas as mulheres do mundo (Patrícia) Foi por meio de suas letras e músicas – como em Todas as Mulheres do Mundo, uma celebração à diversidade feminina – que Rita Lee abriu caminho para que as mulheres se sentissem mais livres e donas de suas vidas.",
+    "Composição feminina – Toda mulher quer ser amada"
+   ]
+  },
+  {
+   "titulo": "O CASTELO DO MEU DOCE VAMPIRO",
+   "tipo": "5 º Carro",
+   "meta": [
+    "Criação: Renato e Wellington."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p022-13.jpg",
+     "w": 212,
+     "h": 275
+    }
+   ],
+   "pagina": 22,
+   "texto": [
+    "O cenário da quinta alegoria da Mocidade é um Castelo Medieval, com direito a Candelabros, Vitrais, gárgulas e uma linda lua cheia. Vem para exaltar um dos clássicos de Rita Lee: a sensual e erótica Doce Vampiro. A canção, composta em uma noite solitária, fantasia a chegada do marido, entrando pela janela de seu quarto e lhe dando uma bela na Nuca, como... Hum, Doce Vampiro. Toda a sensualidade que escorre por entre os versos da música, que também é carregada de sedução, erotismo e romantismo, é a maneira de Rita Lee gritar ao mundo, por meio de sua arte, que, sim, mulheres gostam de sexo, como as Composições da alegoria, que sensualizam com seus pares vampirescos. Uma alegoria traz ainda uma grande taça de licor, citada na letra da música, e, ao centro, a performance de Hum, vampiro imortal. Destaque – Doce Vampiro (Ronaldo Barros)",
+    "O Destaque representa a figura imaginada por Rita Lee na música Doce Vampiro, que, à luz do luar, invade seu quarto para uma noite de amor.",
+    "Destaque Performático – Imortal (Luiz Fernando) Representa a imortalidade dos vampiros.",
+    "Composições feminina e masculina – Venha me Beijar..."
+   ]
+  },
+  {
+   "titulo": "A PAIXÃO PELOS ANIMAIS",
+   "tipo": "Tripé 1",
+   "meta": [
+    "Criação - RENATO E REGINALDO."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p023-14.jpg",
+     "w": 213,
+     "h": 151
+    }
+   ],
+   "pagina": 23,
+   "texto": [
+    "Desde muito cedo, Rita Lee demonstrou seu amor pelos animais. Defensora fervorosa da causa, fez campanhas, divulgou sua paixão pelos bichos, adotou o veganismo e, com o passar do tempo, passou também a expressar sua indignação diante dos constantes maus-tratos e da impunidade que cercam os crimes contra os animais. Após se aposentar dos palcos, esse sentimento transformou-se em ativismo ainda mais firme, fazendo da defesa animal uma de suas grandes prioridades.",
+    "Diante disso, é impossível não imaginar Rita profundamente revoltada e exigindo justiça pelo caso de Orelha, cão comunitário de Florianópolis, símbolo recente da violência e do descaso enfrentados por tantos animais no país. No desfile da Mocidade, em homenagem a esse amor incondicional e a essa luta incansável, e trazendo Orelha como memória e denúncia, os animais de estimação de Rita surgem como pequenos roqueiros, em uma representação lúdica, afetiva e engajada do legado de amor, proteção e resistência que ela deixou.",
+    "Destaque Performático – Eu e Meus Bichos (Claudio Hilarry)",
+    "A aposentadoria dos palcos fez nascer uma outra Rita, de cabelos brancos (\"cor da lua\") para combinar com a nova fase de vida, no meio do mato, cercada por seus bichos e plantas. Destaque – Mamãe Natureza (Tia Nilda)",
+    "Quando compôs Mamãe Natureza, Rita Lee personificou a natureza em uma figura feminina, que, como uma mãe, cuida e acolhe, mas também repreende quando seus filhos passam dois limites. Uma lição de sabedoria para cuidarmos com carinho de nossa flora e nossa Fauna."
+   ]
+  },
+  {
+   "titulo": "LANÇA PERFUME",
+   "tipo": "6º Carro",
+   "meta": [
+    "Criação - Renato e Anderson."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p024-15.jpg",
+     "w": 214,
+     "h": 279
+    }
+   ],
+   "pagina": 24,
+   "texto": [
+    "A Mocidade encerra seu desfile com uma visão cenográfica dos antigos carnavais, nas cores da escola. O destaque fica para os tubos dourados de lança perfume, produto que se tornou um dos símbolos dos festejos de momo no início do século XX, e logo foi incorporado à festa, principalmente nas batalhas de confete, corsos e bailes. Lança Perfume é também o nome de um dos maiores sucessos de Rita Lee, da sua fase \"rockcarnavalesca\". A música, que no ano de seu lançamento foi uma das mais tocadas nos bailes de carnaval, invariavelmente encerrava os shows da cantora, sempre em alto-astral. Na música, Rita usou o produto do carnaval como metáfora para um amor irresistível, mas também para a gente \"desbaratinar\". E \"lançar\" o \"perfume\", espalhando amor e alegria no ar.",
+    "Destaque – Triste Pierrot Mal-Amado (Highor Pfaltzgraff) O Destaque representa o terceiro vértice do triângulo amoroso mais famoso do carnaval, que incluía também sua amada Colombina e o rival Arlequim.",
+    "Composição feminina – Carnavalesca"
+   ]
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "PAZ, AMOR E LIBERDADE",
+   "tipo": "Ala 01- PAZ, AMOR E LIBERDADE",
+   "meta": [
+    "Responsável pela ala: RENATA",
+    "Criação e Confecção: HIGHOR, JUAN E ANA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p025-16.jpg",
+     "w": 103,
+     "h": 149
+    },
+    {
+     "src": "img/2026/mocidade/p025-17.jpg",
+     "w": 103,
+     "h": 116
+    }
+   ],
+   "pagina": 25,
+   "texto": [
+    "O Movimento Hippie surgiu nos Estados Unidos, na década de 1960, quando os jovens norte americanos passaram a protestar, pacificamente, contra o sistema de governo, a violência e o capitalismo. Defendiam a paz, o amor e a liberdade. Seus ideais logo se espalharam pelo mundo e chegaram ao Brasil. Por aqui, os Mutantes, liderados pela presença irreverente e libertária de Rita Lee, foram um dos representantes do Movimento ao incorporarem a atitude de liberdade, rebeldia e transgressão. Seguiam também as referências visuais, que passavam por saias e calças chamativas, com cores fortes, cabelo compridos, ornado com flores e o inseparável violão, elementos presentes no figurino da ala. PARANGOLÉ(COREOGRAFADA)",
+    "Ala 02- PARANGOLÉ",
+    "ResponsÁvel pela ala: FABIANE",
+    "Criação e Confecção - HIGHOR E EDSON Artista plástico, Hélio Oiticica foi o criador da palavra Tropicália, título de uma de suas obras e que deu nome ao Movimento no final da década de 1960. Sua ideia era brincar com os estereótipos do Brasil como um paraíso tropical. Entre as criações de Oiticica, estava também o Parangolé, um conjunto de capas, faixas e bandeiras confeccionadas com tecidos multicores. Segundo ele, ao vestir e dançar com um Parangolé, a pessoa deixa de, apenas, contemplar uma obra de arte. Ela passa a ser a própria obra, que ganha vida e vibra com os movimentos corporais e o tecido esvoaçante.",
+    "Assim como o Parangolé transforma o corpo em obra viva, Rita Lee transformou o palco, a atitude e a própria existência em arte em movimento, libertando a criação do pedestal e colocando-a em contato direto com o povo."
+   ]
+  },
+  {
+   "titulo": "LA MIRANDA",
+   "tipo": "Ala 03- LA MIRANDA",
+   "meta": [
+    "Responsável pela ala: CARLOS",
+    "Criação e Confecção - HIGHOR, LUIS CLAUDIO E ROBERTA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p026-18.jpg",
+     "w": 85,
+     "h": 166
+    },
+    {
+     "src": "img/2026/mocidade/p026-19.jpg",
+     "w": 103,
+     "h": 127
+    }
+   ],
+   "pagina": 26,
+   "texto": [
+    "Título de uma das canções da dupla Rita Lee e Roberto de Carvalho, La Miranda foi composta em homenagem a Carmem Miranda, cantora, atriz e dançarina que fez sucesso entre as décadas de 1930 e 1950 com suas músicas e danças. Anos depois, sua estética artística – com roupas coloridas, enfeites e chapéus com frutas tropicais – foi considerada uma das inspirações do Tropicalismo.",
+    "PEQUENA NOTÁVEL",
+    "Musa 01",
+    "Responsável pela ala: Fernanda",
+    "Criação e Confecção - HIGHOR E JANNA À frente da ala que evoca Carmem Miranda como referência do Tropicalismo, nossa pequena Musa homenageia a Pequena Notável, apelido dado a ela pelo radialista César Ladeira."
+   ]
+  },
+  {
+   "titulo": "DEUS E O DIABO NA TERRA DO SOL",
+   "tipo": "Ala 04 – DEUS E O DIABO NA TERRA DO SOL",
+   "meta": [
+    "Responsável pela ala: TATIANA",
+    "Criação e Confecção - HIGHOR, JUAN E ISABEL."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p027-20.jpg",
+     "w": 103,
+     "h": 135
+    },
+    {
+     "src": "img/2026/mocidade/p027-21.jpg",
+     "w": 103,
+     "h": 129
+    }
+   ],
+   "pagina": 27,
+   "texto": [
+    "Além da música, o Movimento Tropicalista envolveu outras artes, como o cinema, o teatro e as artes plásticas. Na sétima arte, um dos filmes que compartilha as premissas do Tropicalismo – como a busca por uma identidade nacional e a crítica social – é Deus e o Diabo na Terra do Sol, dirigido por Glauber Rocha, obra que deu mais dimensão à crítica social sobre a exploração de sertanejos e a pobreza no sertão nordestino.",
+    "Como no cinema de Glauber Rocha, Rita Lee fez da arte um grito contra a opressão, usando a provocação estética e a rebeldia como armas para questionar poderes, dogmas e injustiças.",
+    "Assim como Glauber Rocha, Rita Lee usou a arte para provocar, questionar o poder e romper silêncios.",
+    "FRUTO PROIBIDO",
+    "Ala 05 - FRUTO PROIBIDO",
+    "Responsável pela ala: DANIELE",
+    "Criação e Confecção - HIGHOR E EDSON Após uma saída conturbada de Os Mutantes, Rita Lee formou a banda Tutti Frutti e lançou o álbum Fruto Proibido. Foi a partir desse álbum que Rita passou a ser conhecida como Rainha do Rock. A fantasia da ala – uma serpente sorrateira com a maçã (o próprio fruto proibido) – representa esse momento da carreira de Rita Lee, e também a faixa que dá o título ao álbum. A música traz o fruto proibido como uma alusão à tentação por aquilo que é proibido e desejo por experiências consideradas tabu."
+   ]
+  },
+  {
+   "titulo": "OVELHA NEGRA",
+   "tipo": "Ala 06 - OVELHA NEGRA",
+   "meta": [
+    "Responsável pela ala: FLAVIO",
+    "Criação e Confecção - HIGHOR, ROBERTA E LAYONE."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p028-22.jpg",
+     "w": 44,
+     "h": 166
+    },
+    {
+     "src": "img/2026/mocidade/p028-23.jpg",
+     "w": 103,
+     "h": 154
+    }
+   ],
+   "pagina": 28,
+   "texto": [
+    "A expressão \"ovelha negra\" se origina na criação de ovelhas. As de pelagem branca eram maioria e as preferidas, por causa da lã que podia ser tingida. Já as de pelagem escura, eram consideradas menos valiosas, apesar de se destacarem no rebanho. Com o tempo, a expressão passou a ser usada como metáfora para quem não se encaixa nos padrões. A referência serviu para que Rita Lee, ao deixar os Mutantes, desse outro significado. Usando sua experiência pessoal, tornou a Ovelha Negra um símbolo de liberdade, rebeldia, autodescoberta e autenticidade. A ala representa exatamente essa situação: um rebanho de ovelhas brancas e somente uma ovelha negra(pernalta), que se destaca em meio às demais.",
+    "ERVA VENENOSA",
+    "Ala 07 - ERVA VENENOSA",
+    "Responsável pela ala: ANDERSON",
+    "Criação e Confecção - HIGHOR, ANDRÉ E RAFAELA.",
+    "Na canção \"Erva Venenosa\", Rita Lee critica pessoas e sistemas tóxicos, que aparentam beleza e virtude, mas agem com inveja, repressão e malícia. A ala simboliza o enfrentamento da artista aos mecanismos de silenciamento e enquadramento do diferente, revelando a violência escondida sob discursos moralistas. A fantasia une rosas e a cabeça de uma cobra cascavel, traduzindo a dualidade entre aparência e perigo e afirmando a arte como resistência e escolha consciente de liberdade."
+   ]
+  },
+  {
+   "titulo": "PRISIONEIRA",
+   "tipo": "Ala 08- PRISIONEIRA",
+   "meta": [
+    "Responsável pela ala: GILSON",
+    "Criação e Confecção - HIGHOR, LAYONE E RAFAELA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p029-24.jpg",
+     "w": 103,
+     "h": 110
+    },
+    {
+     "src": "img/2026/mocidade/p029-25.jpg",
+     "w": 103,
+     "h": 135
+    }
+   ],
+   "pagina": 29,
+   "texto": [
+    "Por sua rebeldia e atitudes transgressoras, Rita Lee foi uma das artistas mais perseguidas na Ditadura Militar. A cantora chegou a ser presa, acusada de porte de drogas. A fantasia da ala – uma estilização da conhecida roupa de prisioneira, com listras pretas e brancas – retrata esse episódio em que ela ficou \"enjaulada\" na cela conhecida como Xadrez 21 (elementos também destacados na fantasia). Nas laterais da ala, a escolta dos policiais dos Anos de Chumbo.",
+    "AGENTE DA CENSURA",
+    "Musa 02",
+    "Responsável pela ala: RENATO",
+    "Criação e Confecção - RENATO E HENRIQUE FILHO.",
+    "A ditadura foi marcante na carreira de Rita Lee. Contrária ao regime, ela foi a artista mais censurada do período, chegando, inclusive, a ter um álbum inteiro vetado. A fantasia da Musa remete aos Agentes da Censura e da Repressão daquele período e é inspirada no uniforme da Polícia, muito atuante para censurar, reprimir, calar e conter os opositores naqueles anos de chumbo."
+   ]
+  },
+  {
+   "titulo": "TODA MULHER É MEIO RITA LEE",
+   "tipo": "Ala 09 - TODA MULHER É MEIO RITA LEE",
+   "meta": [
+    "Responsável pela ala: CLAUDIA",
+    "Criação e Confecção – HIGHOR, LAÉRCIO E CLÉIA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p030-26.jpg",
+     "w": 103,
+     "h": 161
+    },
+    {
+     "src": "img/2026/mocidade/p030-27.jpg",
+     "w": 98,
+     "h": 167
+    }
+   ],
+   "pagina": 30,
+   "texto": [
+    "Em Todas as Mulheres do Mundo, Rita Lee homenageia várias personalidades femininas e celebra a força e o poder que elas carregam. Mas, por sua força, coragem e autenticidade, Rita também é inspiração e merece ser uma delas. Parafraseando a letra da canção, hoje toda mulher também e meio Rita Lee. A fantasia da ala, celebra a artista como símbolo do feminino.",
+    "EMPAPUÇADA DE AMOR",
+    "Musa 03 - EMPAPUÇADA DE AMOR",
+    "Responsável pela ala: George",
+    "Criação e Confecção - RENATO E Daniel.",
+    "À frente da Ala de Passistas da Mocidade, a destaque de chão entra no clima da canção Caso Sério (da ala seguinte) e desfila “empapuçada de amor”. O termo é ressignificado para expressar a mulher que se permite sentir sem culpa, viver o amor como escolha e manter sua individualidade. Sua presença reafirma a identidade feminina como força pensante e livre."
+   ]
+  },
+  {
+   "titulo": "CASO SÉRIO (AO SOM DE UM BOLERO)-PASSISTAS",
+   "tipo": "Ala 10 - CASO SÉRIO (AO SOM DE UM BOLERO)-PASSISTAS",
+   "meta": [
+    "Responsável pela ala: GEORGE.",
+    "Criação e Confecção - HIGHOR, ANDRÉ E ANA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p031-28.jpg",
+     "w": 103,
+     "h": 125
+    },
+    {
+     "src": "img/2026/mocidade/p031-29.jpg",
+     "w": 88,
+     "h": 167
+    }
+   ],
+   "pagina": 31,
+   "texto": [
+    "\"Você e eu somos um caso sério / Ao som de um bolero / Dose dupla / Românticos de Cuba Libre...\". Rita Lee contou que escreveu a letra de Caso Sério, imaginando Ângela Maria cantando, à meia-luz, numa boate cubana decadente e enfumaçada. O clima de romance e o cenário imaginado por Rita são inspiração para a fantasia da Ala de Passistas da Mocidade, que vai riscar o chão da avenida, personificando o bolero cubano, mas sambando em clima de intenso, como sugere a música.",
+    "A ala de Passistas traduz, em movimento, a liberdade feminina celebrada por Rita Lee, onde corpo e emoção caminham juntos com identidade. Inspirados pelos versos",
+    "“Eu fico pensando em nós dois… Cada um na sua”, os passistas simbolizam a autonomia da mulher defendida por Rita Lee: amar sem se anular, desejar sem culpa e existir como sujeito da própria história. A dança expressa o amor vivido com maturidade, igualdade e escolha consciente. EROS-BATERIA",
+    "Ala 11 – EROS-BATERIA",
+    "Responsável pela ala:",
+    "Criação e Confecção – HIGHOR, LAYONE E ROBERTA.",
+    "Se a Rainha de Bateria é Afrodite, a Deusa do amor, a Não Existe Mais Quente vem para a avenida vestida de Eros, o Deus do Amor na mitologia grega. A fantasia, um estilizado clâmide (o manto grego mais curto), com as asas que representam Eros. Na avenida, nossos ritmistas usam seus instrumentos e os poderes do Deus do Amor como armas para atingir e seduzir os corações mais apaixonados na Marquês de Sapucaí. Eros é a energia criadora presente na obra de Rita Lee.",
+    "Mais do que desejo, Eros é ritmo, é Rita, é pulsação e força vital. É a chama que move a criação, a coragem de romper interditos e a consciência do corpo como território de liberdade."
+   ]
+  },
+  {
+   "titulo": "AFRODITE",
+   "tipo": "RAINHA DE BATERIA",
+   "meta": [
+    "Responsável pela ala: BRYAN",
+    "Criação e Confecção – Renato e Guilherme."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p032-30.jpg",
+     "w": 84,
+     "h": 119
+    },
+    {
+     "src": "img/2026/mocidade/p032-31.jpg",
+     "w": 99,
+     "h": 167
+    }
+   ],
+   "pagina": 32,
+   "texto": [
+    "Deusa grega do amor, da beleza e da sexualidade, Afrodite é associada ao prazer, à fertilidade e à alegria de viver. E é a Deusa Grega que inspira a fantasia da Rainha de Bateria, combinando as asas com uma coroa alada. No peito, o coração pulsa para personificar o desejo, a paixão ardente e o amor, que \"passa dos limites no reino de Afrodite\", como cantou Rita Lee. Afrodite surge como metáfora do prazer e do amor sem culpa, valores que Rita Lee cantou ao libertar o desejo feminino em músicas como Banho de Espuma, onde o corpo deixa de ser tabu e passa a ser celebração. MARIA SEM VERGONHA DO MEU JARDIM",
+    "Ala 12 - MARIA SEM VERGONHA DO MEU JARDIM Responsável pela ala: ARISTOTELES.",
+    "Criação e Confecção - HIGHOR, LAYONE E ROSANE.",
+    "Rita Lee sempre se utilizou de referências populares em suas músicas para passar o seu recado. Em Bem me Quer, ela usa metáforas de flores e expressões de duplo sentido para abordar temas como desejo e a complexidade do amor. A letra nos apresenta a Maria Sem Vergonha, a florzinha que nasce em qualquer lugar. Na linguagem popular, o termo é usado para definir uma mulher que, no amor, é sem pudor e não segue as normas sociais tradicionais. Na fantasia, os corações, as flores e o regador personificam a Maria Sem Vergonha do nosso jardim."
+   ]
+  },
+  {
+   "titulo": "MISS BRASIL 2000",
+   "tipo": "Ala 13 - MISS BRASIL 2000",
+   "meta": [
+    "Responsável pela ala: THAISA",
+    "Criação e Confecção - HIGHOR,LAÉRCIO E CLEIA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p033-32.jpg",
+     "w": 103,
+     "h": 147
+    },
+    {
+     "src": "img/2026/mocidade/p033-33.jpg",
+     "w": 157,
+     "h": 208
+    }
+   ],
+   "pagina": 33,
+   "texto": [
+    "Com sua ironia fina e provocadora, Rita Lee compõe \"Miss Brasil 2000\" como sátira e, ao mesmo tempo, crítica aos padrões idealizados de beleza feminina historicamente impostos pelos concursos de miss. Em defesa da liberdade, da diversidade e da autonomia das mulheres, a canção questiona: \"Será que ela vai continuar uma tradição? Será que ela quer modificar uma geração?\"",
+    "A fantasia dialoga com o traje clássico das misses, subvertido pela atitude contestadora da artista e pelo cabelo rosa, símbolo de ruptura, irreverência e recusa a padrões pré-estabelecidos.",
+    "SEXO FORTE, NÃO FOGE À LUTA",
+    "Musa 04 - SEXO FORTE, NÃO FOGE À LUTA Responsável pela ala: Gabi",
+    "Criação e Confecção - RENATO E ARY.",
+    "Em muitas de suas canções – em especial, Cor de Rosa Choque –, Rita Lee desafiou os estereótipos tradicionais da mulher, ao mostrar que elas não se encaixam em rótulos e que podem ser o que quiserem. Serem, inclusive, o sexo forte, que não foge à luta para enfrentar seus desafios."
+   ]
+  },
+  {
+   "titulo": "BONITA E GOSTOSA",
+   "tipo": "Ala 14 - BONITA E GOSTOSA",
+   "meta": [
+    "Responsável pela ala: LUCAS",
+    "Criação e Confecção - HIGHOR, JUAN E ROBERTA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p034-34.jpg",
+     "w": 103,
+     "h": 167
+    },
+    {
+     "src": "img/2026/mocidade/p034-35.jpg",
+     "w": 103,
+     "h": 158
+    }
+   ],
+   "pagina": 34,
+   "texto": [
+    "Rita Lee foi pioneira ao abordar a sexualidade feminina abertamente, sem tabus, e cantar sobre a liberdade de desejo e prazer da mulher. Também empoderou muitas delas ao convidá-las a celebrarem sua essência. A fantasia da ala nos mostra essa mulher audaciosa, com poder de sedução e que, em meio à diversidade de corpos, sabe que é sexy, bonita e gostosa. PERIGOSA",
+    "Ala 15 – PERIGOSA",
+    "Responsável pela ala: LUAN",
+    "Criação e Confecção - HIGHOR, JUAN E ISABEL.",
+    "Perigosa foi composta por Rita Lee e se tornou um grande sucesso nas vozes do sexteto As Frenéticas. A letra aborda a sexualidade feminina sem pudor, celebrando a liberdade de desejo e prazer de uma mulher que subverte os papéis e assume o controle da sua própria narrativa. A fantasia da ala traz essa mulher ousada, rebelde, transgressora e sexual vestida como uma diabinha, com a vibrante e sedutora cor vermelha. Os chifres e o rabo adicionam um toque de irreverência e ousadia à fantasia, que traduz toda a sensualidade e poder dessa mulher perigosa."
+   ]
+  },
+  {
+   "titulo": "ME BEBE QUENTE COMO UM LICOR",
+   "tipo": "Ala 16 - ME BEBE QUENTE COMO UM LICOR",
+   "meta": [
+    "Responsável pela ala: RAFAEL",
+    "Criação e Confecção - HIGHOR, LUIS CLAUDIO E ANA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p035-36.jpg",
+     "w": 103,
+     "h": 143
+    },
+    {
+     "src": "img/2026/mocidade/p035-37.jpg",
+     "w": 103,
+     "h": 139
+    }
+   ],
+   "pagina": 35,
+   "texto": [
+    "Ao compor a música Doce Vampiro, Rita Lee imaginou o marido, Roberto de Carvalho, como um vampiro, invadindo seu quarto e lhe dando uma bela chupada na nuca, para emendar em uma longa noite de amor e prazer. Na canção, o vampiro não é o vilão, mas o amor que lhe beija, suga seu sangue e lhe bebe quente como um licor, como cita a letra. Na ala, os vampiros levam, no adereço de mão, a taça para beber o licor da mulher amada. MULHER-VAMPIRO",
+    "MUSA 05",
+    "Responsável pela ala: Isabela",
+    "Criação e Confecção - RENATO E WAL MACHADO.",
+    "A Mulher-Vampiro se apresenta na avenida para dar boasvindas àqueles que se aventurarem a entrar no Castelo do Meu Doce Vampiro, alegoria que vem logo após a Destaque de Chão."
+   ]
+  },
+  {
+   "titulo": "ALÔ, ALÔ, MARCIANO",
+   "tipo": "Ala 17 - ALÔ, ALÔ, MARCIANO",
+   "meta": [
+    "Responsável pela ala: FERNANDA",
+    "Criação e Confecção - HIGHOR, ANDRÉ E ANA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p036-38.jpg",
+     "w": 98,
+     "h": 167
+    },
+    {
+     "src": "img/2026/mocidade/p036-39.jpg",
+     "w": 103,
+     "h": 126
+    }
+   ],
+   "pagina": 36,
+   "texto": [
+    "Rita Lee era fã da ufologia. Acreditava em discos voadores e na vida em outros planetas. Em várias canções, flertou com os mistérios do universo, como em Disco Voador, 2001 e Alô, Alô, Marciano, gravada pela amiga Elis Regina. Na canção, Rita faz uma crítica social, utilizando a metáfora de uma conversa entre um terráqueo e um marciano para refletir sobre as crises no planeta Terra.",
+    "VEM, SEJA PAGU, SEJA FEITICEIRA, SE ENTREGA!",
+    "Ala 18 - VEM, SEJA PAGU, SEJA FEITICEIRA, SE ENTREGA!",
+    "Responsável pela ala: SHEILA",
+    "Criação e Confecção - HIGHOR, LUIS CLAUDIO E RAFAELA.",
+    "Inspiradas na canção Pagu, de Rita Lee, as Baianas da Mocidade rompem estigmas ao afirmar que \"nem toda feiticeira é corcunda\". A feiticeira de Rita não se curva: ela se transforma. Mística por natureza, a cantora dizia que toda feiticeira tem um gato preto — símbolo do instinto, da liberdade e do saber ancestral. Aqui, o gato deixa de ser mau agouro e passa a ser cúmplice.",
+    "No giro da saia, o movimento contínuo traduz a busca permanente pela liberdade, pela pluralidade, pela empatia e pela consciência. Ser livre é poder mudar, acolher causas, amar os animais, questionar o mundo e se reinventar ao longo do tempo.",
+    "Pagu sintetiza as muitas faces de Rita Lee — múltipla, inquieta e consciente, para além dos estereótipos impostos às mulheres brasileiras."
+   ]
+  },
+  {
+   "titulo": "ALEGRIA DAS CORES",
+   "tipo": "Musa 06",
+   "meta": [
+    "Responsável pela ala: Romulo.",
+    "Criação e Confecção - LAYONE."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p037-40.jpg",
+     "w": 103,
+     "h": 158
+    },
+    {
+     "src": "img/2026/mocidade/p037-41.jpg",
+     "w": 85,
+     "h": 130
+    }
+   ],
+   "pagina": 37,
+   "texto": [
+    "A Alegria das Cores\" nasce como um manifesto visual e emocional. Em um mundo muitas vezes marcado pela pressa, pela dureza e pelos tons apagados do cotidiano, as cores surgem como linguagem universal da alegria, da diversidade e da esperança.",
+    "Cada cor carrega um sentimento: o vermelho pulsa vida e paixão; o amarelo irradia luz e otimismo; o azul traz equilíbrio e sonho; o verde renova e conecta à natureza; o roxo inspira mistério e criatividade. Unidas, elas não competem — convivem. Juntas, constroem harmonia, exatamente como as pessoas em sua pluralidade.",
+    "Essa fantasia não é apenas estética, é simbólica. Ela celebra a liberdade de ser, a expressão sem medo e a felicidade que nasce quando nos permitimos brilhar. O movimento dos tecidos, o brilho dos materiais e a mistura vibrante dos tons convidam o público a sorrir, a sentir e a lembrar que a alegria também é um ato de resistência.",
+    "PARADA LGBTQIAPN+(COREOGRAFADA)",
+    "Ala 19 - PARADA LGBTQIAPN+(COREOGRAFADA)",
+    "Responsável pela ala: JEFFERSON.",
+    "Criação e Confecção - JEFFERSON.",
+    "Em meio a várias lutas, Rita Lee era também uma aliada declarada da causa LGBTQIAPN+, sempre apoiada e defendida por ela em diversas entrevistas, textos e músicas. No clipe de \"Obrigado, Não\", de 1997, por exemplo, demonstrou coragem e pioneirismo ao mostrar o beijo de dois homens vestidos de militares. Em seu livro “Rita Lee: Outra Biografia”, escreveu o capítulo “A garotada”, mostrando-se carinhosa e solidária com o público de fãs LGBTQIAPN+: “Dá vontade de pegar todos no colo e cantar baixinho no ouvido deles: ‘Você não está só, é só um nó que precisa ser desfeito’”. A fantasia da ala, traz a alegria e as cores do movimento, sempre persentes na Parada LGBTQIAPN+."
+   ]
+  },
+  {
+   "titulo": "DR. ALEX-COMPOSITORES",
+   "tipo": "Ala 20 - DR. ALEX-COMPOSITORES",
+   "meta": [
+    "Responsável pela ala: TRIVELA.",
+    "Criação e Confecção - HIGHOR E EDSON."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p038-42.jpg",
+     "w": 100,
+     "h": 167
+    },
+    {
+     "src": "img/2026/mocidade/p038-43.jpg",
+     "w": 103,
+     "h": 139
+    }
+   ],
+   "pagina": 38,
+   "texto": [
+    "Entre tantas Ritas, destaca-se a escritora que, entre 1986 e 1992, criou a série infantil Dr. Alex, para defender os animais e o meio ambiente. Alex é um cientista alemão que se transforma em ratinho para fugir dos vilões. Ele vive aventuras ao lado da vovó Ritinha, denunciando a crueldade científica e a destruição da natureza — um alerta lúdico da Rainha do Rock em defesa da Natureza.",
+    "CACILDA, “LA BECKER”",
+    "Musa 07",
+    "Responsável pela ala: Thiago.",
+    "Criação e Confecção - RENATO E KEL MENDES A fantasia da Musa é uma homenagem aos vários animais de estimação que Rita teve durante sua vida. Uma delas foi Cacilda, uma cachorrinha preta e branca, adotada por sua mãe quando Rita deixou a prisão e batizada em homenagem à grande dama do teatro brasileiro, Cacilda, \"La Becker\"."
+   ]
+  },
+  {
+   "titulo": "QUERO MAIS SAÚDE",
+   "tipo": "Ala 21 - QUERO MAIS SAÚDE",
+   "meta": [
+    "Responsável pela ala: SILVIA.",
+    "Criação e Confecção - HIGHOR E EDSON."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p039-44.jpg",
+     "w": 103,
+     "h": 149
+    },
+    {
+     "src": "img/2026/mocidade/p039-45.jpg",
+     "w": 89,
+     "h": 149
+    }
+   ],
+   "pagina": 39,
+   "texto": [
+    "Nesta ala, a Mocidade exalta o lado mais leve, bem-humorado e otimista da obra de Rita Lee nos anos 1980. Cansada de “lero-lero” e de “opiniões de como ter um mundo melhor”, Rita escolhe celebrar a vida a partir da autenticidade, do prazer e do autocuidado.",
+    "A fantasia se inspira em um gesto icônico da artista em cena, quando brinca com exercícios e alongamentos durante o show, transformando o corpo em expressão de liberdade, energia e alegria.",
+    "BAILARINA DO CIRCO",
+    "Musa 08",
+    "Responsável pela ala: Rafaela.",
+    "Criação e Confecção - HIGHOR E JANNA.",
+    "Em \"O Circo\", Rita Lee apresenta o universo circense com humor e delicadeza. A bailarina, personagem central da canção, equilibra-se entre o romance com o trapezista e os ciúmes do palhaço, num jogo afetivo tão frágil quanto o próprio picadeiro.",
+    "O verso \"O show não pode parar\", síntese da música, revela o circo como metáfora da vida: apesar dos conflitos, é preciso seguir em frente, preservar a magia, continuar sorrindo e encantando.",
+    "Na fantasia, a bailarina estilizada une as duas paixões. Simbolicamente, a sombrinha remete ao trapezista, enquanto traços do palhaço, presentes nas cores, nos volumes e nos detalhes lúdicos, evocam o humor e a alegria do picadeiro. Tudo se mistura na figura festiva da bailarina"
+   ]
+  },
+  {
+   "titulo": "CIRCO",
+   "tipo": "Ala 22 – CIRCO",
+   "meta": [
+    "Responsável pela ala: MARCELi.",
+    "Criação e Confecção - HIGHOR, ANDRÉ E RAFAELA."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p040-46.jpg",
+     "w": 103,
+     "h": 149
+    },
+    {
+     "src": "img/2026/mocidade/p040-47.jpg",
+     "w": 90,
+     "h": 149
+    }
+   ],
+   "pagina": 40,
+   "texto": [
+    "Em 1982, Rita Lee apresentou-se em um especial da Rede Globo intitulado O Circo. Nesse espetáculo, o universo circense surge como espaço do riso, da fantasia e da irreverência.",
+    "A ala, composta por palhaços, traduz esse ambiente de festas, humor e desordem criativa, onde Rita Lee transforma a alegria em linguagem musical, reafirmando seu pop irreverente como celebração coletiva. VEM, BAILA COMIGO",
+    "SEMIDESTAQUES DE CHÃO",
+    "Responsável pela ala:",
+    "Criação e Confecção - HIGHOR, LAÉRCIO, HERNANI E ROMULO.",
+    "Vem, Baila Comigo\", transforma o desfile em uma grande celebração da pluralidade humana, onde cada passo é um chamado à alegria coletiva. É um convite para dançar junto, misturar histórias, respeitar diferenças e celebrar a vida em seu movimento mais bonito: o da união"
+   ]
+  },
+  {
+   "titulo": "BAILA COMIGO",
+   "tipo": "Ala 23 - BAILA COMIGO",
+   "meta": [
+    "Responsável pela ala: WILL",
+    "Criação e Confecção - HIGHOR, LAERCIO E ISABEL."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p041-48.jpg",
+     "w": 79,
+     "h": 149
+    },
+    {
+     "src": "img/2026/mocidade/p041-49.jpg",
+     "w": 49,
+     "h": 149
+    }
+   ],
+   "pagina": 41,
+   "texto": [
+    "Inspirada no verso “Baila comigo / Como se baila na tribo”, a ala é uma ode à coletividade e ao prazer de dançar junto. Aqui, o corpo deixa de ser individual para se tornar parte de um movimento comum, guiado pelo ritmo, pelo encontro e pela celebração.",
+    "A fantasia traduz essa ideia em referências aos bailes e blocos . É a tribo da festa, da liberdade e da alegria compartilhada — essência viva do carnaval. ARLEQUIM E COLOMBINA",
+    "Ala 24 - ARLEQUIM E COLOMBINA",
+    "Responsável pela ala: JAQUELINE",
+    "Criação e Confecção - HIGHOR E EDSON.",
+    "Inspirada na canção Colombina, composta por Rita Lee e gravada por Ed Motta, esta ala mergulha no universo simbólico dos personagens de clássicos da commedia dell’arte, transpostos para a linguagem musical e afetiva de Rita.",
+    "Arlequim, Colombina e Pierrot formam o triângulo amoroso que atravessa séculos como metáfora da festa, do desejo, da promessa A letra evidencia um jogo emocional: ao evocar figuras como “mestre-sala desacompanhado”, “rei momo, sem dono” criando um diálogo direto com o imaginário da teatralidade popular, do mundo do samba.",
+    "As fantasias de Arlequim e Colombina representam esse espaço onde amor, arte e encenação se confundem.",
+    "Rita Lee transforma dramas afetivos em música vibrante, festiva"
+   ]
+  },
+  {
+   "titulo": "DESBARATINA A RAZÃO",
+   "tipo": "Musa 09 - DESBARATINA A RAZÃO",
+   "meta": [
+    "Responsável pela ala: Ruan.",
+    "Criação e Confecção - Renato e Alex."
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p042-50.jpg",
+     "w": 75,
+     "h": 129
+    },
+    {
+     "src": "img/2026/mocidade/p042-51.jpg",
+     "w": 75,
+     "h": 129
+    }
+   ],
+   "pagina": 42,
+   "texto": [
+    "“Desbaratina” surge como palavra-chave do universo de Rita Lee na canção Lança Perfume. Mais do que um convite ao prazer, o verbo traduz a entrega, a perda consciente do controle e o impacto arrebatador do amor intenso — do qual ninguém sai ileso.",
+    "No Destaque de Chão, a fantasia materializa essa explosão sensorial e emocional, propondo um estado de liberdade sem culpa, onde alegria, excesso e loucura criativa se transformam em celebração do viver. FROU FROU",
+    "Musa 10 - FROU FROU",
+    "Responsável pela ala: Lorraine.",
+    "Criação e Confecção - RENATO E KEL MENDES.",
+    "Composta por Rita Lee e Roberto de Carvalho, Frou Frou nasce com espírito leve, dançante e provocador. Criada para animar bailes, a canção dialoga diretamente com as antigas marchinhas, misturando irreverência pop e memória musical brasileira.",
+    "O Destaque de Chão traduz esse clima festivo por meio de uma fantasia exuberante, que evoca movimento, brilho e humor, reafirmando a fase da carreira de Rita quando o rock se abre ao popular sem perder sua ousadia."
+   ]
+  }
+ ],
+ "casais": [
+  {
+   "titulo": "PSICODÉLICOS",
+   "tipo": "1º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: BRUNA SANTOS",
+    "Nome do Mestre-sala: DIOGO JESUS"
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p051-52.jpg",
+     "w": 193,
+     "h": 130
+    }
+   ],
+   "pagina": 51,
+   "texto": [
+    "O primeiro casal de Mestre-Sala e Porta-Bandeira da Mocidade vem para a avenida defender o pavilhão da escola vestido com uma fantasia inspirada na arte psicodélica dos anos 1960, movimento que mistura cores vibrantes e intensas para criar a sensação de alucinação visual, intensificar as emoções e estimular os sentidos. É, também, a personificação da psicodelia Mutante, que caracterizou a presença do grupo – e de Rita Lee – na cena do rock brasileiro. Psicodélicos, Diogo Jesus e Bruna Santos abrem o cortejo da Mocidade, mantendo viva a tradição da dança de Mestre-Sala e Porta-Bandeira."
+   ]
+  },
+  {
+   "titulo": "GATA BORRALHEIRA E O PRÍNCIPE",
+   "tipo": "2º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: ISABELLA MOURA",
+    "Nome do Mestre-sala: DIEGO MOREIRA"
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p052-53.jpg",
+     "w": 122,
+     "h": 155
+    }
+   ],
+   "pagina": 52,
+   "texto": [
+    "A canção feminista \"Cor de Rosa-Choque\" desafia os estereótipos tradicionais sobre o feminino. Com ironia e uma combinação de delicadeza e força na letra da música, Rita Lee nos mostra que a mulher não se encaixa em rótulos simples; que a mulher moderna não se limita a papéis passivos. É a ironia do trecho \"Gata borralheira / Você é princesa / Dondoca é uma espécie em extinção\", que inspira a fantasia do segundo casal de Mestre-Sala e Porta- Bandeira: ela como a Gata Borralheira (personagem que vivia entre as cinzas da lareira, no conto Cinderela), ele, como o Príncipe.",
+    "Guardiões:",
+    "Seus guardiões são os pequenos ratinhos, que, assim como outros animais, eram companheiros e amigos da Gata Borralheira."
+   ]
+  },
+  {
+   "titulo": "TRANSO ROCK SAMBA",
+   "tipo": "3º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: TAMIRES RIBEIRO",
+    "Nome do Mestre-sala: WALBER NEGREIRO"
+   ],
+   "imagens": [
+    {
+     "src": "img/2026/mocidade/p053-54.jpg",
+     "w": 139,
+     "h": 124
+    }
+   ],
+   "pagina": 53,
+   "texto": [
+    "A fusão do rock com o samba — marca da ousadia e da liberdade artística de Rita Lee — inspira a fantasia do terceiro casal da Mocidade. A indumentária une a tradição do samba com a atitude roqueira, revelada nos cortes, nas ombreiras, nas estampas e na guitarra estilizada que acompanha o casal, símbolo do encontro entre ritmo, rebeldia e paixão pela música."
+   ]
+  }
+ ],
+ "samba": {
+  "ficha": [
+   "Ficha Técnica Samba-enredo",
+   "Presidente da ala dos compositores: Jorge Trivela",
+   "Total de Componentes da ala dos compositores: 80",
+   "Autores do samba: Jeffinho Rodrigues Diego Nicolau Xande de Pilares Marquinho Índio Richard Valença Orlando Ambrósio Renan Diniz Lauro Silva Cleiton Roberto Cabeça do Ajax"
+  ],
+  "autores": "Jeffinho Rodrigues Diego Nicolau Xande de Pilares Marquinho Índio Richard Valença Orlando Ambrósio Renan Diniz Lauro Silva Cleiton Roberto Cabeça do Ajax",
+  "interprete": "",
+  "letra": [
+   "Um belo dia resolvi mudar",
+   "Cansei dessa gente careta",
+   "Aos seus bons costumes eu sinto informar",
+   "Formei outras ovelhas negras",
+   "A tropicalista do verbo sem freio",
+   "Pra farda, uma língua e o dedo do meio",
+   "Cabelo de fogo e a lente encarnada",
+   "Mutante da pele marcada",
+   "Transo rock e samba pra sentir prazer",
+   "Agora só falta você",
+   "Agora só falta você",
+   "Sou independente, fácil de amar",
+   "Livre de qualquer censura",
+   "Vem, baila comigo, só de te olhar",
+   "Posso imaginar loucuras",
+   "Amor é pra sempre o corpo compondo entre a boca e o ventre",
+   "Dedilha a guitarra",
+   "Arranca as amarras e me bebe quente",
+   "Meu doce vampiro além do querer",
+   "Desculpe o auê!",
+   "Se é caso sério, eu lanço perfume, aumenta o volume",
+   "Que eu banco a verdade",
+   "Não adianta prender",
+   "Santa Rita Leeberdade",
+   "Vem, seja pagu, se entrega",
+   "Quem foge ao padrão, vence a regra",
+   "Sou voz feminina, plural",
+   "Assino a estrela no seu carnaval",
+   "Mocidade êêêêê",
+   "Minha Mocidade, voltei por você!",
+   "Desbaratina a razão, se joga, meu bem",
+   "No céu, no mar, na Lua",
+   "Na Vila Vintém"
+  ],
+  "notas": [],
+  "justificativa": [
+   "A melodia do samba-enredo apresenta total coerência com a personalidade artística da homenageada, combinando leveza, ousadia e forte poder de comunicação, características fundamentais para a conquista do público e para a sustentação do canto coletivo na avenida. A análise será estruturada em sete momentos melódico-harmônicos.",
+   "1º momento – Refrão principal",
+   "O refrão principal estabelece uma clara referência melódica à obra “Erva Venenosa”, interpretada pela homenageada, criando de imediato identificação temática e afetiva.",
+   "Harmonicamente, o samba está em G (Sol Maior), porém o refrão se inicia com uma passagem para o relativo menor, Em (Mi Menor), uma melódica já ouvida em cabeça de refrão de sambas-enredo. Essa escolha gera tensão e impacto imediato. A …",
+   "[10:18, 05/01/2026] ...: Segue o texto revisado, com correções gramaticais, maior rigor técnico e fluidez acadêmico-musical, preservando integralmente o conteúdo e o tom analítico: A melodia do samba-enredo apresenta total coerência com a personalidade artística da homenageada, combinando leveza, ousadia e forte poder de comunicação — características fundamentais tanto para a conquista imediata do público quanto para a sustentação do canto coletivo na avenida.",
+   "A análise será estruturada em sete momentos melódico-harmônicos.",
+   "1º momento – Refrão principal",
+   "O refrão principal estabelece uma clara referência melódica à obra “Erva Venenosa”, interpretada pela homenageada, criando de imediato identificação temática e afetiva.",
+   "Harmonicamente, o samba está em G (Sol Maior), porém o refrão se inicia com uma passagem para o relativo menor, Em (Mi Menor), solução melódica já consagrada em cabeças de refrão de sambasenredo. Essa escolha gera tensão e impacto imediato. A progressão evolui de forma ascendente até o quarto grau, C (Dó Maior).",
+   "O resultado é um refrão de caráter altamente enérgico e valente, com efeito emocional comparável a um gol em final de campeonato, reforçando a resposta do canto coletivo e levando o público ao êxtase.",
+   "2º momento – Primeira parte",
+   "Na primeira parte do samba, a melodia se mantém no campo harmônico maior, preservando a energia estabelecida pelo refrão. A linha melódica é direta, com desenho claro e previsível, favorecendo a assimilação pelo corpo de componentes e garantindo fluidez na evolução da escola. 3º momento – “A tropicalista”",
+   "Neste trecho, ocorre a modulação para Gm (Sol Menor), sem perda de intensidade melódica. O samba assume uma condução mais dramática e envolvente, e a permanência no modo menor amplia a expressividade, criando um contraste narrativo eficiente.",
+   "Essa condução em menor se estende até o refrão do meio, na frase “agora só falta você”, referência direta a outra obra da homenageada. Nesse ponto, o samba atinge novo pico de intensidade, promovendo uma segunda explosão melódica.",
+   "4º momento – “Sou independente”",
+   "A melodia retorna ao modo maior com grande força, direcionando-se ao quarto grau da tônica, C (Dó Maior), alternando-se com o relativo Em (Mi Menor). Esse jogo harmônico gera sensação de movimento contínuo e reforça o caráter afirmativo do trecho.",
+   "Trata-se de uma melodia marcante, de desenho simples e altamente eficaz — elemento essencial para uma memorização impactante e funcional no contexto do desfile.",
+   "5º momento – “Amor é pra sempre”",
+   "O samba promove novo deslocamento para o relativo, oferecendo um momento de repouso harmônico, fundamental na segunda metade de um samba-enredo. Esse trecho equilibra emoção e descanso vocal.",
+   "A passagem “dedilha a guitarra” utiliza uma diminuta de forma precisa e funcional, atuando como ponte harmônica e preparando a próxima entrada em modo menor.",
+   "6º momento – “Se é caso sério”",
+   "Há o retorno para Gm (Sol Menor), mantendo a leveza adquirida na metade da segunda parte do samba e preparando o terreno para um ataque seguinte forte e marcante. No trecho “vem”, o samba retorna ao modo maior, mantendo a presença do relativo antes de nova passagem pelo menor, reforçando o jogo de contrastes que sustenta o interesse musical.",
+   "7º momento – “Sou voz feminina plural”",
+   "A melodia percorre novamente Gm (Sol Menor) de forma mais contida, funcionando como preparação estrutural para o retorno do refrão principal. Essa escolha aumenta a expectativa e potencializa o impacto do clímax final:",
+   "“Mocidade ê ê ê ê ê”",
+   "Conclusão",
+   "Trata-se de um samba com construção melódica sólida, variedade harmônica bem distribuída e transições eficientes entre os modos maior e menor. Os compositores, abençoados pela Padroeira da Liberdade, entregam um samba com múltiplos pontos de impacto, elevado poder de canto coletivo e plena capacidade de prender a atenção do público e dos julgadores."
+  ]
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Mestre Dudu",
+   "Outros Diretores de Bateria",
+   "Paulo Vitor Alan Rocha Arthur Assis Carlos Alexandre Dani Giovane Paulo Cesar Uilton Jesus",
+   "Leandro Oliveira Leandro Bicho Milton Peterson Rodrigo Gomes Romulo Rubinho Rodrigo Dias",
+   "Wendel Alexandre",
+   "Total de Componentes da Bateria",
+   "270 (duzentos e setenta ritmistas)",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Reco-Reco",
+   "Ganzá",
+   "13",
+   "13",
+   "14",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "90",
+   "38",
+   "40",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Chocalho",
+   "Pandeiro",
+   "12",
+   "25",
+   "24",
+   "1",
+   "PARTICULARIDADES DA BATERIA",
+   "Agogô duas bocas. Levada de Caixa. Afinação dos surdos invertidas. Chocalho Cascavél."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Sandro de Menezes",
+   "Outros Diretores de Harmonia",
+   "Cássio Vieira do Nascimento",
+   "Marcos Paulo Carvalho Silva",
+   "Cristiane Araujo da Paixão",
+   "Geraldo Guilherme da Costa",
+   "Priscila dos Santos Mesquita",
+   "Juliana Teixeira de Souza lomba",
+   "Eduardo de França Cunha",
+   "Renata Salles Pinna Cunha",
+   "Danilo Bispo dos Santos",
+   "Rodrigo dos Santos Nunes",
+   "Marcelo dos Santos Marinho",
+   "Pedro Henrique Dutra",
+   "Total de Componentes da Direção de Harmonia",
+   "70 (Setenta)",
+   "Puxador(es) do Samba-Enredo",
+   "Igor Viana",
+   "Roni Caetano",
+   "Igor Pitta",
+   "Viviane Santos",
+   "Roberta Barreto",
+   "Raphael",
+   "Milena",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Cavaco 01 Jotinha",
+   "Cavaco 02 Leandro Paiva",
+   "Violão Victor Alves"
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Sandro de Menezes",
+   "Outros Diretores de Evolução",
+   "Cássio Vieira do Nascimento",
+   "Marcos Paulo Carvalho Silva",
+   "Cristiane Araujo da Paixão",
+   "Geraldo Guilherme da Costa",
+   "Priscila dos Santos Mesquita",
+   "Juliana Teixeira de Souza lomba",
+   "Eduardo de França Cunha",
+   "Renata Salles Pinna Cunha",
+   "Danilo Bispo dos Santos",
+   "Rodrigo dos Santos Nunes",
+   "Marcelo dos Santos Marinho",
+   "Pedro Henrique Dutra.",
+   "Total de Componentes da Direção de Evolução",
+   "70 (setenta)"
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Marcelo Misailidis",
+   "Coreógrafo(a) e Diretor(a)",
+   "Coreógrafo associado: Alan Keller",
+   "Coordenação: Dani Marie",
+   "Assistentes: Aloani Bastos e Eliomar Bonavita",
+   "Cenografo: Pedro Almeida",
+   "Figurino: Marcelo Oliveira e Cristiano Morato",
+   "Produção: Romero Santana",
+   "Total de Componentes da",
+   "Mínimo de Componentes",
+   "Comissão de Frente",
+   "15",
+   "15",
+   "(quinze)",
+   "(quinze)",
+   "Máximo de Componentes",
+   "15",
+   "(quinze)",
+   "Título: Canto Rock e Sampa",
+   "Rita Lee, é sinônimo de tudo aquilo que não tem limite no imaginário do que representa uma",
+   "mulher livre, independente e contestadora, foi alguém que se permitiu viver fora de padrões préestabelecidos, enfrentou a resistência e desafiou o sistema político e de comportamento social.",
+   "Não atoa, iniciou sua trajetória artística num grupo chamado Mutantes, e tal como uma legítima",
+   "mutante, transgrediu o tempo, viveu a geração tropicalista o movimento hype dos anos 70, e fez",
+   "da sua música instrumento para dar voz a mulher brasileira, símbolo de várias gerações abriu",
+   "portas para uma verdadeira revolução de um feminismo sem rótulo ideológico, desfiando",
+   "estigmas sociais, como certa vez afirmou: \"Existem duas maneiras de uma mulher envelhecer: a",
+   "das peruas, que correm atrás da fonte da juventude e veem o tempo como inimigo, e a",
+   "das feiticeiras, que veem o tempo como um aliado para aprender e valorizar a experiência,",
+   "aceitando a naturalidade do envelhecimento e a sabedoria que ele traz\".",
+   "Aqui a Comissão de Frente, propõe uma abertura falando da artista, relacionando a mulher real e",
+   "sua história, ao ficcional de sua obra, suas paixões pela música, a cidade de São Paulo, o seu Jeep",
+   "inseparável, carro de família que comprou de seu pai, seu misticismo e fascínio pelos mistérios do",
+   "universo, assim amparamos esta apresentação parafraseando uma frase do nosso samba enredo,",
+   "“Canto Rock e Samba” em “Canto Rock e Sampa”, como uma síntese das ferramentas que ela",
+   "usou para se expressar e enfrentar o mundo."
+  ],
+  "profissionais": [
+   "PROFISSIONAIS DA ESCOLA",
+   "ALEGORIAS",
+   "Sidney - Chefe de Equipe Eletricista",
+   "Gilberto- Pintor",
+   "Rossevet -Mecânico",
+   "Baiano-Auxiliar de Mecanica",
+   "Gilberto,Esmael e Luiz- Pintura de Arte Esculturas",
+   "Reginaldo-Aderecista",
+   "Anderson-Aderecista",
+   "Wellington-Aderecista",
+   "Phillip-Ferragem",
+   "Caprichoso-Ferragem e Movimentos",
+   "Bryan Pinheiro-Carpintaria",
+   "Paulo Bolinha-Fibra",
+   "Levi-Esculturas",
+   "Simone-Esculturas",
+   "Léo-Esculturas",
+   "Fuca e Serginho-Iluminação",
+   "Rafael-Estruturas em Led",
+   "Iran-Neon e Led",
+   "Willian-Gerador",
+   "Efeitos Especiais",
+   "Anselmo-Vidraçaria",
+   "FANTASIAS",
+   "Highor Pfaltzgraff de Oliveira - Diretor Responsável pelo Ateliê",
+   "Layone Ventura,André de Paula,Juan Rosa,Laércio,Edson Keyros,Luis Claudio,Valdir Malet Chefe de Equipe Chapeleiro(a)",
+   "Layone Ventura,André de Paula,Juan Rosa,Laércio,Edson Keyros,Luis Claudio,Valdir Malet- Chefe",
+   "de Equipe Aderecista",
+   "Zé Sapateiro - Chefe de Equipe Sapateiro(a)",
+   "Roberta Ibraim,Rafaela,Ana,Isabel,Rosane,Cleia - Costureiras",
+   "André de Paula e Layine Ventura - Arte em espuma",
+   "OUTROS PROFISSIONAIS",
+   "Marcelo Plácido -Diretor de Carnaval",
+   "Wallace Capoeira-Diretor de Carnaval",
+   "Kevin -Auxiliar de Compras",
+   "Felipe-Almoxarifado",
+   "Elton-Auxiliar de Almoxarifado",
+   "Willian-Diretor de Barracão",
+   "Vitor-Logistica",
+   "Guto-Assistente Carnavalesco",
+   "Bryan Clen-Diretor de Marketing",
+   "Pituca-Diretora de Relações Públicas",
+   "Tia Graça-Diretora Comunidade",
+   "George-Diretor Artístico",
+   "André Felix-Diretor Musical",
+   "Damasceno-Loucutor",
+   "Fabiane-Coreógrafa de Alas",
+   "Thiago-Diretor Alegoria",
+   "Renato-Diretor Cultural",
+   "Tia Nilda-Coordenadora das Baianas",
+   "Arnaldo-Diretor da Velha Guarda",
+   "Valdir Mallet e Pai Jorge-Diretores Sociais",
+   "Nádia-Administração de Quadra",
+   "Octávio-Zelador de Quadra",
+   "Eliomar e Aloane-Coreógrafos dos Casais",
+   "Marcos Mendonça-Equipe Barracão"
+  ]
+ },
+ "links": {},
+ "noite": "segunda",
+ "noiteNome": "Segunda-feira",
+ "ordem": 1,
+ "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf"
+}
