@@ -114,7 +114,6 @@ function festa() {
 async function renderLanding(anos) {
   document.title = "Acervo Carnaval";
   clearSchoolColors();
-  const nAnos = anos.length;
   app.innerHTML = `
   <section class="welcome inicio">
     ${festa()}
@@ -124,7 +123,7 @@ async function renderLanding(anos) {
     ${CIDADES.map(c => `
     <a class="cidade-row" href="#/${c.slug}" style="--cc:${c.cor}">
       <span class="cid-txt"><span class="cid-nome">${esc(c.nome)}</span>
-        <span class="cid-comps">${c.competicoes.length ? c.competicoes.map(k => `<span class="cid-comp"><i></i>${esc(k.nome)} · ${nAnos} ${nAnos === 1 ? "carnaval" : "carnavais"}</span>`).join("") : `<span class="cid-comp"><i></i>Em breve</span>`}</span></span>
+        <span class="cid-comps">${c.competicoes.length ? c.competicoes.map(k => `<span class="cid-comp"><i></i>${esc(k.nome)}</span>`).join("") : `<span class="cid-comp"><i></i>Em breve</span>`}</span></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>`).join("")}
   </section>`;
@@ -148,9 +147,9 @@ async function renderCidade(cid, anos) {
       const esc_ = i.noites.flatMap(n => n.escolas);
       const camp = esc_.find(e => e.slug === campeas[a]);
       return `
-      <a class="year-row" href="#/${a}">
+      <a class="year-row so-campea" href="#/${a}">
         <span class="year-num">${a}</span>
-        <span class="year-info"><strong>${esc_.length} escolas</strong></span>
+        
         ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>Campeã</small><strong>${esc(camp.nome)}</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; }).join("")}

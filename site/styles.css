@@ -415,3 +415,7 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .cidade-head h1{color:var(--cc)}
 @media (prefers-color-scheme:dark){.cidade-head h1{color:color-mix(in srgb,var(--cc) 55%,#fff)}}
 .cid-barra{height:4px;width:64px;background:var(--cc);border-radius:4px;margin:12px 0 0}
+.year-row.so-campea{grid-template-columns:auto 1fr auto}
+.year-row.so-campea .year-champ{grid-column:2;grid-row:1;align-items:flex-start;text-align:left;flex-direction:column;gap:2px}
+.year-row.so-campea .arrow{grid-column:3;grid-row:1}
+.year-row.so-campea .year-num{grid-row:1}
