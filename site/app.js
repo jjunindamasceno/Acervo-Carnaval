@@ -106,7 +106,7 @@ async function renderYear() {
   <section class="year-head">
     <div class="crumbs"><a href="#/">Acervo</a> › ${year}</div>
     <h1>Carnaval ${year}</h1>
-    <p class="lead">Grupo Especial do Rio de Janeiro · ${total} escolas, na ordem dos desfiles. Escolha uma escola para abrir o enredo.</p>
+    <p class="lead">Grupo Especial do Rio de Janeiro · ${total} escolas, na ordem dos desfiles.</p>
   </section>
   ${idx.noites.map(n => `
   <section class="night">
