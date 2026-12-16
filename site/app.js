@@ -73,7 +73,7 @@ async function renderHome() {
   <section class="hero">
     <div class="kicker">Grupo Especial · Rio de Janeiro</div>
     <h1>Livro Abre-Alas <span>${year}</span></h1>
-    <p>As ${total} escolas do Grupo Especial como se apresentaram aos jurados — sinopse, justificativa, alas, alegorias e samba. Toque em <b>Ouvir</b> para escutar.</p>
+    <p>As ${total} escolas do Grupo Especial como se apresentaram aos jurados — sinopse, justificativa, alas, alegorias e samba. Sinopses e justificativas têm narração em áudio.</p>
   </section>
   ${idx.noites.map(n => `
   <section class="night">
@@ -152,7 +152,7 @@ function pSinopse(e) {
   <div class="sec-head"><h2>Sinopse</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`}</div>
   ${source(e, e.paginas.sinopse || e.paginas.historico)}
-  ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2>${listenBtn("historico")}</div>
+  ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
     <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${source(e, e.paginas.historico)}` : ""}`;
 }
 function pJust(e) {
@@ -175,7 +175,6 @@ function card(e, c, kind, i) {
       <div class="txt clamp" data-read="${id}" data-title="${esc(c.tipo)}: ${esc(c.titulo)}">${c.texto.map(p => `<p>${esc(p)}</p>`).join("")}</div>
       <div class="row-actions">
         <button class="linkbtn" data-more>Ler tudo</button>
-        ${c.texto.length ? `<button class="linkbtn" data-listen="${id}">${ICON.play} Ouvir</button>` : ""}
         <a class="linkbtn" href="${e.pdf}#page=${c.pagina}" target="_blank" rel="noopener">PDF p. ${c.pagina}</a>
       </div>
     </div>
@@ -185,7 +184,7 @@ function pCards(e, tab) {
   const list = tab === "alas" ? e.fantasias : e.alegorias;
   const label = tab === "alas" ? "Fantasias (ala por ala)" : "Alegorias e tripés";
   return `
-  <div class="sec-head"><h2>${label}</h2>${list.length ? listenBtn(`all-${tab}`, "Ouvir todas em sequência") : ""}</div>
+  <div class="sec-head"><h2>${label}</h2></div>
   <div class="filterbar"><input type="search" id="cardFilter" placeholder="Filtrar por nome, tipo ou palavra…"><span class="muted small" id="cardCount">${list.length} itens</span></div>
   <div class="cards">${list.map((c, i) => card(e, c, tab, i)).join("") || `<p class="empty">Nada identificado automaticamente.</p>`}</div>
   ${source(e, e.paginas[tab === "alas" ? "fantasias" : "alegorias"])}`;
@@ -194,7 +193,7 @@ function pCasais(e) {
   return `
   <div class="sec-head"><h2>Mestre-sala e porta-bandeira</h2></div>
   <div class="cards">${e.casais.map((c, i) => card(e, c, "casais", i)).join("") || `<p class="empty">Não identificado.</p>`}</div>
-  <div class="sec-head"><h2>Comissão de frente</h2>${listenBtn("comissao")}</div>
+  <div class="sec-head"><h2>Comissão de frente</h2></div>
   <div class="reading" data-read="comissao" data-title="Comissão de frente · ${esc(e.nome)}">${toPara(reflow(e.ficha.comissao))}</div>
   ${source(e, e.paginas.comissao)}`;
 }
@@ -235,7 +234,7 @@ function pSamba(e) {
     </div>
   </div>
   ${s.justificativa.length ? `
-  <div class="sec-head"><h2>Justificativa do samba</h2>${listenBtn("justSamba")}</div>
+  <div class="sec-head"><h2>Justificativa do samba</h2>${listenBtn("justSamba", "Ouvir justificativa")}</div>
   <div class="reading" data-read="justSamba" data-title="Justificativa do samba · ${esc(e.nome)}">${toPara(s.justificativa, "clickable")}</div>` : ""}
   ${s.notas.length ? `<div class="sec-head"><h2>Notas e glossário</h2></div><div class="reading">${toPara(s.notas)}</div>` : ""}
   ${source(e, e.paginas.justSamba || e.paginas.samba)}`;
@@ -272,22 +271,15 @@ function wirePanel(e, tab, panel) {
       const lb = $("#lightbox"); $("img", lb).src = t.src; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal();
     } else if (t.closest("[data-listen]")) {
       const id = t.closest("[data-listen]").dataset.listen;
-      if (id.startsWith("all-")) {
-        const blocks = $$(".ala .txt[data-read]", panel).filter(b => b.closest(".ala").style.display !== "none");
-        tts.playBlocks(blocks, `${tab === "alas" ? "Fantasias" : "Alegorias"} · ${e.nome}`, id);
-      } else {
-        const block = panel.querySelector(`[data-read="${id}"]`);
-        if (block && e.audio[id]) tts.playAudio(e.audio[id], block, block.dataset.title, id);
-        else if (block) { block.classList.remove("clamp"); tts.playBlocks([block], block.dataset.title, id); }
-      }
+      const block = panel.querySelector(`[data-read="${id}"]`);
+      if (block && e.audio[id]) tts.playAudio(e.audio[id], block, block.dataset.title, id);
     } else if (t.matches(".reading p.clickable") && tts.active) {
       const block = t.closest("[data-read]"), id = block.dataset.read;
       if (e.audio[id]) tts.playAudio(e.audio[id], block, block.dataset.title, id, +t.dataset.i);
-      else tts.playBlocks([block], block.dataset.title, id, +t.dataset.i);
     }
   });
   const fmt = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min` : `${Math.max(1, Math.round(sec / 60))} min`;
-  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()}</span>`; b.title = "Narração com voz de IA"; } });
+  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()}</span>`; b.title = "Narração com voz de IA"; } else b.remove(); });
   const f = $("#cardFilter", panel);
   if (f) f.addEventListener("input", () => {
     const q = f.value.trim().toLowerCase(); let n = 0;
