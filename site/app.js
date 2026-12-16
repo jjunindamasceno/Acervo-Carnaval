@@ -4,6 +4,7 @@
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const ICON = {"play": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\" stroke=\"none\"><path d=\"M8 5.5v13a.6.6 0 0 0 .9.5l10.2-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z\"/></svg>", "pause": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\" stroke=\"none\"><rect x=\"6.5\" y=\"5\" width=\"3.6\" height=\"14\" rx=\"1\"/><rect x=\"13.9\" y=\"5\" width=\"3.6\" height=\"14\" rx=\"1\"/></svg>", "prev": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 5v14\"/><path d=\"M18 6l-8.5 6L18 18z\"/></svg>", "next": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 5v14\"/><path d=\"M6 6l8.5 6L6 18z\"/></svg>", "sliders": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h10M18 7h2M4 17h4M12 17h8\"/><circle cx=\"16\" cy=\"7\" r=\"2\"/><circle cx=\"10\" cy=\"17\" r=\"2\"/></svg>", "close": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg>", "search": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"M20 20l-4.2-4.2\"/></svg>", "doc": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5\"/></svg>", "head": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 15v-3a8 8 0 0 1 16 0v3\"/><rect x=\"3.5\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/><rect x=\"16.5\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/></svg>"};
 const app = $("#app");
 const cache = new Map();
 const getJSON = async (url) => {
@@ -36,7 +37,7 @@ const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.te
 const toPara = (arr, cls = "") => arr.map((p, i) =>
   `<p data-i="${i}" class="${isSub(p) ? "sub " : ""}${cls}">${esc(p)}</p>`).join("");
 const pdfLink = (esc_, page, label = "PDF original") =>
-  `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">📄 ${label}${page ? ` · p. ${page}` : ""}</a>`;
+  `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
 const source = (e, page) =>
   `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${year}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a>.</p>`;
 
@@ -75,7 +76,7 @@ async function renderHome() {
   </section>
   ${idx.noites.map(n => `
   <section class="night">
-    <div class="night-head"><h2>${esc(n.nome)}</h2><a class="pill" href="${n.pdf}" target="_blank" rel="noopener">📄 Livro da noite (PDF)</a></div>
+    <div class="night-head"><h2>${esc(n.nome)}</h2><a class="pill" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite</a></div>
     <div class="grid">
       ${n.escolas.map(e => `
       <a class="school-card" href="#/${year}/${e.slug}" style="--sc1:${coresDe(e.slug, e.cores)[0]}">
@@ -141,7 +142,7 @@ async function renderSchool(slug, tab, item) {
   tts.attachView(e);
 }
 
-const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">▶ ${label}</button>`;
+const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">${ICON.play} <span>${label}</span></button>`;
 
 function pSinopse(e) {
   const sin = e.sinopse.length ? e.sinopse : e.historico;
@@ -173,7 +174,7 @@ function card(e, c, kind, i) {
       <div class="txt clamp" data-read="${id}" data-title="${esc(c.tipo)}: ${esc(c.titulo)}">${c.texto.map(p => `<p>${esc(p)}</p>`).join("")}</div>
       <div class="row-actions">
         <button class="linkbtn" data-more>Ler tudo</button>
-        ${c.texto.length ? `<button class="linkbtn" data-listen="${id}">▶ Ouvir</button>` : ""}
+        ${c.texto.length ? `<button class="linkbtn" data-listen="${id}">${ICON.play} Ouvir</button>` : ""}
         <a class="linkbtn" href="${e.pdf}#page=${c.pagina}" target="_blank" rel="noopener">PDF p. ${c.pagina}</a>
       </div>
     </div>
@@ -219,12 +220,12 @@ function pSamba(e) {
     </div>
     <div>
       <div class="listen-box">
-        <h3>🎧 Ouvir o samba</h3>
+        <h3>Ouvir o samba</h3>
         ${yt ? `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${esc(yt)}" height="215" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" title="Samba no YouTube"></iframe></div>` : ""}
         ${sp ? `<div class="embed"><iframe src="https://open.spotify.com/embed/${esc(sp)}" height="152" allow="encrypted-media" loading="lazy" title="Samba no Spotify"></iframe></div>` : ""}
         <div class="actions">
-          <a class="pill" href="${yt ? `https://www.youtube.com/watch?v=${esc(yt)}` : `https://www.youtube.com/results?search_query=${q}`}" target="_blank" rel="noopener">▶ YouTube</a>
-          <a class="pill" href="${sp ? `https://open.spotify.com/${esc(sp).replace(":", "/")}` : `https://open.spotify.com/search/${q}`}" target="_blank" rel="noopener">● Spotify</a>
+          <a class="pill" href="${yt ? `https://www.youtube.com/watch?v=${esc(yt)}` : `https://www.youtube.com/results?search_query=${q}`}" target="_blank" rel="noopener">YouTube</a>
+          <a class="pill" href="${sp ? `https://open.spotify.com/${esc(sp).replace(":", "/")}` : `https://open.spotify.com/search/${q}`}" target="_blank" rel="noopener">Spotify</a>
         </div>
       </div>
       <div class="facts" style="margin-top:14px">
@@ -285,7 +286,7 @@ function wirePanel(e, tab, panel) {
     }
   });
   const fmt = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min` : `${Math.max(1, Math.round(sec / 60))} min`;
-  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `🎧 ${b.textContent.replace("▶", "").trim()} · ${fmt(a.dur)}`; b.title = "Narração com voz de IA"; } });
+  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()} · ${fmt(a.dur)}</span>`; b.title = "Narração com voz de IA"; } });
   const f = $("#cardFilter", panel);
   if (f) f.addEventListener("input", () => {
     const q = f.value.trim().toLowerCase(); let n = 0;
@@ -314,7 +315,7 @@ const tts = (() => {
     au.playbackRate = rate;
     const go = () => { au.currentTime = aMarks[startPara] || 0; au.play().catch(() => {}); };
     au.readyState >= 1 ? go() : au.addEventListener("loadedmetadata", go, { once: true });
-    player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true;
+    player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true; $(".player-kicker").textContent = "Ouvindo";
     playing = true; paint();
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Abre-Alas Digital · narração" });
   }
@@ -323,7 +324,7 @@ const tts = (() => {
     const t = au.currentTime; let i = 0; while (i + 1 < aMarks.length && aMarks[i + 1] <= t + 0.05) i++;
     if (i !== aIdx && aEls[i]) { aIdx = i; highlight({ el: aEls[i] }); }
     $("#playerBar").style.width = `${(t / (au.duration || 1)) * 100}%`;
-    $("#playerTitle").textContent = `${title} · ${mmss(t)} / ${mmss(au.duration || 0)}`;
+    $(".player-kicker").textContent = `Ouvindo · ${mmss(t)} / ${mmss(au.duration || 0)}`;
   });
   au.addEventListener("ended", () => { if (mode === "audio") finish(); });
   au.addEventListener("pause", () => { if (mode === "audio" && playing && !au.ended) { playing = false; paint(); } });
@@ -378,7 +379,7 @@ const tts = (() => {
   function playBlocks(blocks, t, k, startPara = 0) {
     if (!supported) { alert("Seu navegador não oferece leitura em voz alta. Tente Chrome, Edge ou Safari atualizados."); return; }
     if (mode === "speech" && playing && key === k && startPara === 0) { pause(); return; }
-    if (mode === "audio") { au.pause(); mode = "speech"; } $("#pVoice").hidden = false;
+    if (mode === "audio") { au.pause(); mode = "speech"; } $("#pVoice").hidden = false; $(".player-kicker").textContent = "Ouvindo · voz do aparelho";
     stopSpeech();
     queue = build(blocks, startPara); pos = 0; title = t; key = k;
     if (!queue.length) return;
@@ -426,7 +427,7 @@ const tts = (() => {
   function finish() { playing = false; paint(); $("#playerBar").style.width = "100%"; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); }
   function close() { au.pause(); mode = "speech"; stopSpeech(); playing = false; queue = []; player.hidden = true; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); paint(); }
   function paint() {
-    $("#pPlay").textContent = playing ? "⏸" : "▶"; $("#pPlay").setAttribute("aria-label", playing ? "Pausar" : "Continuar");
+    $("#pPlay").innerHTML = playing ? ICON.pause : ICON.play; $("#pPlay").setAttribute("aria-label", playing ? "Pausar" : "Continuar");
     $("#pRate").textContent = `${(+rate).toFixed(rate % 1 ? 2 : 0).replace(/0$/, "")}×`;
     $$("[data-listen]").forEach(b => b.classList.toggle("playing", playing && b.dataset.listen === key));
   }
