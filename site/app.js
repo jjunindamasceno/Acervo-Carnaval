@@ -106,7 +106,7 @@ async function renderLanding(anos) {
 
 /* ---------- ano ---------- */
 async function renderYear() {
-  const [idx, imgs] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json")]);
+  const [idx, imgs, ap] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json"), getJSON(`data/${year}/apuracao.json`).catch(() => null)]);
   const fotos = imgs[year] || {};
   document.title = `Carnaval ${year} · Acervo Carnaval`;
   clearSchoolColors();
@@ -132,8 +132,127 @@ async function renderYear() {
         <span class="arrow" aria-hidden="true">→</span>
       </a></li>`; }).join("")}
     </ol>
-  </section>`).join("")}`;
+  </section>`).join("")}
+  ${ap ? resultadoHTML(ap, idx, fotos) : ""}`;
+  if (ap) ligarBump();
   window.scrollTo(0, 0);
+}
+
+/* ---------- resultado: classificação e apuração ---------- */
+const ICO_TROFEU = `<svg class="ic-res" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5.5a2.5 2.5 0 0 0 2.6 3.6M16 6h2.5a2.5 2.5 0 0 1-2.6 3.6"/><path d="M12 13v3.5M9 20h6M10 16.5h4l.5 3.5h-5z"/></svg>`;
+const ICO_DESCE = `<svg class="ic-res" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/></svg>`;
+const NOME_CURTO = { "academicos-de-niteroi": "Niterói", "imperatriz-leopoldinense": "Imperatriz", "portela": "Portela", "mangueira": "Mangueira", "mocidade": "Mocidade", "beija-flor": "Beija-Flor", "viradouro": "Viradouro", "unidos-da-tijuca": "Tijuca", "paraiso-do-tuiuti": "Tuiuti", "vila-isabel": "Vila Isabel", "grande-rio": "Grande Rio", "salgueiro": "Salgueiro" };
+const fmtPts = (v) => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const corLinha = (slug, cores) => { const c = coresDe(slug, cores); return lum(c[0]) > .45 ? (c.find(x => lum(x) < .45) || "#16140f") : c[0]; };
+
+/* posição de cada escola depois de cada quesito lido (desempate pela ordem oficial, entre os quesitos já lidos) */
+function etapasApuracao(ap, ordemDesfile) {
+  const slugs = Object.keys(ap.escolas), dec = (x) => Math.round(x * 10);
+  let prev = slugs.slice().sort((a, b) => ordemDesfile[a] - ordemDesfile[b]);
+  return ap.quesitos.map((_, k) => {
+    const pts = Object.fromEntries(slugs.map(s => [s, ap.escolas[s].totais.slice(0, k + 1).reduce((a, b) => a + dec(b), 0)]));
+    const lidos = ap.desempate.filter(i => i <= k);
+    const ord = slugs.slice().sort((a, b) => (pts[b] - pts[a])
+      || lidos.reduce((r, i) => r || dec(ap.escolas[b].totais[i]) - dec(ap.escolas[a].totais[i]), 0)
+      || prev.indexOf(a) - prev.indexOf(b));
+    prev = ord;
+    return { ord, pts: Object.fromEntries(slugs.map(s => [s, pts[s] / 10])), pos: Object.fromEntries(ord.map((s, i) => [s, i + 1])) };
+  });
+}
+
+const larguraUtil = () => { const cs = getComputedStyle(app); return (app.clientWidth || 360) - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0); };
+function resultadoHTML(ap, idx, fotos) {
+  const escolas = Object.fromEntries(idx.noites.flatMap(n => n.escolas).map(e => [e.slug, e]));
+  const ordemDesfile = {}; idx.noites.forEach((n, ni) => n.escolas.forEach(e => { ordemDesfile[e.slug] = ni * 100 + e.ordem; }));
+  const final = Object.keys(ap.escolas).sort((a, b) => ap.escolas[a].posicao - ap.escolas[b].posicao);
+  const ultimo = final[final.length - 1];
+  const et = etapasApuracao(ap, ordemDesfile);
+  const nomeQ = (i) => ap.quesitos[i];
+  /* desempates da classificação final */
+  const desempate = (s) => {
+    const e = ap.escolas[s], i = final.indexOf(s), viz = final[i + 1];
+    if (!viz || ap.escolas[viz].total !== e.total) return "";
+    const q = ap.desempate.find(k => e.totais[k] !== ap.escolas[viz].totais[k]);
+    return q != null ? ` · desempate em ${nomeQ(q)}` : "";
+  };
+  const linhas = final.map((s, i) => {
+    const e = ap.escolas[s], esc1 = (fotos[s] || {}).escudo, info = escolas[s] || { nome: s };
+    const marca = i === 0 ? `<span class="r-marca champ" title="Campeã">${ICO_TROFEU}<span class="sr">Campeã</span></span>`
+      : s === ultimo ? `<span class="r-marca down" title="Rebaixada">${ICO_DESCE}<span class="sr">Rebaixada</span></span>` : `<span class="r-marca"></span>`;
+    return `<li><a class="r-row" href="#/${year}/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
+      <span class="r-pos">${e.posicao}º</span>
+      ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
+      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${fmtPts(e.total)} pontos${desempate(s)}${s === ultimo ? " · rebaixada" : ""}</span></span>
+      ${marca}
+    </a></li>`;
+  }).join("");
+
+  /* gráfico */
+  const n = final.length, nq = ap.quesitos.length;
+  /* desenhado na largura real da tela (1 unidade = 1 px), para o texto não encolher no celular */
+  const W = Math.round(Math.min(760, Math.max(320, larguraUtil() - 8))), estreito = W < 520;
+  const padL = estreito ? 34 : 46, padR = estreito ? 112 : 140, padT = 18, rowH = estreito ? 30 : 34, H = padT + (n - 1) * rowH + (estreito ? 84 : 72);
+  const stepX = (W - padL - padR) / (nq - 1);
+  const X = (k) => padL + k * stepX, Y = (p) => padT + (p - 1) * rowH;
+  const lines = final.map(s => {
+    const info = escolas[s] || {}, cor = corLinha(s, info.cores), esc1 = (fotos[s] || {}).escudo;
+    const pts = et.map((e, k) => [X(k), Y(e.pos[s])]);
+    const d = pts.map((p, k) => (k ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
+    const dots = et.map((e, k) => `<circle cx="${X(k).toFixed(1)}" cy="${Y(e.pos[s])}" r="3.4"><title>${esc(info.nome)} · depois de ${esc(nomeQ(k))}: ${e.pos[s]}º, ${fmtPts(e.pts[s])} pts</title></circle>`).join("");
+    const p0 = et[0].pos[s], pf = et[nq - 1].pos[s];
+    const bola = (x, y, r, id) => esc1 ? `<clipPath id="${id}"><circle cx="${x}" cy="${y}" r="${r}"/></clipPath><circle class="b-ring" cx="${x}" cy="${y}" r="${r + 1.5}"/><image href="${esc(esc1)}" x="${x - r}" y="${y - r}" width="${2 * r}" height="${2 * r}" clip-path="url(#${id})" preserveAspectRatio="xMidYMid meet"/>` : "";
+    return `<g class="b-esc" data-bump="${s}" style="--sc1:${cor}" tabindex="0">
+      <path class="b-hit" d="${d}"/><path class="b-line" d="${d}"/>${dots}
+      ${bola(estreito ? 15 : 18, Y(p0), estreito ? 12 : 13, `bl-${s}`)}
+      ${bola(X(nq - 1) + (estreito ? 18 : 22), Y(pf), estreito ? 9 : 11, `br-${s}`)}
+      <text class="b-nome" x="${X(nq - 1) + (estreito ? 31 : 40)}" y="${Y(pf) + 4}">${pf}º ${esc(NOME_CURTO[s] || info.nome)}</text>
+    </g>`;
+  }).join("");
+  const eixo = ap.curtos.map((q, k) => `<text class="b-eixo" x="${X(k) + 4}" y="${Y(n) + 12}" transform="rotate(${estreito ? -55 : -35} ${X(k) + 4} ${Y(n) + 12})"><title>${esc(nomeQ(k))}</title>${esc(q)}</text>`).join("");
+  const grade = ap.quesitos.map((_, k) => `<line class="b-grade" x1="${X(k)}" x2="${X(k)}" y1="${padT - 8}" y2="${Y(n) - rowH + 8}"/>`).join("");
+  const resumo = Object.fromEntries(final.map(s => {
+    const ps = et.map(e => e.pos[s]), best = Math.min(...ps), worst = Math.max(...ps);
+    return [s, `<strong>${esc((escolas[s] || {}).nome || s)}</strong>: ${ps[0]}º depois de ${esc(nomeQ(0))}, terminou em ${ps[nq - 1]}º. Melhor posição: ${best}º (após ${esc(nomeQ(ps.indexOf(best)))}); pior: ${worst}º (após ${esc(nomeQ(ps.indexOf(worst)))}).`];
+  }));
+  window.__bumpResumo = resumo;
+
+  const tabela = `<div class="notas-wrap"><table class="notas">
+    <thead><tr><th>Escola</th>${ap.curtos.map((q, k) => `<th title="${esc(nomeQ(k))}">${esc(q)}</th>`).join("")}<th>Total</th></tr></thead>
+    <tbody>${final.map(s => `<tr><th>${ap.escolas[s].posicao}º ${esc(NOME_CURTO[s] || s)}</th>${ap.escolas[s].totais.map(v => `<td>${fmtPts(v)}</td>`).join("")}<td><strong>${fmtPts(ap.escolas[s].total)}</strong></td></tr>`).join("")}</tbody>
+  </table></div>`;
+
+  return `
+  <section class="night resultado">
+    <div class="night-head"><h2>Classificação final</h2><a class="pill" href="${esc(ap.mapa)}" target="_blank" rel="noopener">${ICON.doc} Mapa de notas</a></div>
+    <ol class="ranking">${linhas}</ol>
+  </section>
+  <section class="night apuracao">
+    <div class="night-head"><h2>A apuração, quesito a quesito</h2></div>
+    <p class="small-lead">Posição de cada escola depois de cada quesito lido, na ordem da leitura. Toque numa escola para destacar a trajetória dela.</p>
+    <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolução das posições durante a apuração">${grade}${lines}${eixo}</svg></div>
+    <p class="bump-resumo" aria-live="polite"></p>
+    <details class="notas-det"><summary>Ver pontos por quesito</summary>${tabela}</details>
+    <p class="fonte">Fontes: <a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a> (em cada quesito vale a soma das três maiores notas; a menor é descartada) · ordem de leitura: <a href="${esc(ap.fonteOrdem)}" target="_blank" rel="noopener">SRzd, 18/02/2026</a>. Pontos iguais no meio da apuração foram ordenados pelos critérios oficiais de desempate entre os quesitos já lidos.</p>
+  </section>`;
+}
+
+function ligarBump() {
+  const svg = app.querySelector(".bump"); if (!svg) return;
+  const out = app.querySelector(".bump-resumo");
+  let fixo = null;
+  const marcar = (s) => {
+    svg.classList.toggle("foco", !!s);
+    svg.querySelectorAll(".b-esc").forEach(g => g.classList.toggle("on", g.dataset.bump === s));
+    if (s) { const g = svg.querySelector(`.b-esc[data-bump="${s}"]`); g.parentNode.appendChild(g); }
+    out.innerHTML = s ? window.__bumpResumo[s] : "";
+  };
+  svg.addEventListener("click", ev => { const g = ev.target.closest(".b-esc"); const s = g ? g.dataset.bump : null; fixo = s === fixo ? null : s; marcar(fixo); });
+  svg.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); const g = ev.target.closest(".b-esc"); if (g) { fixo = g.dataset.bump === fixo ? null : g.dataset.bump; marcar(fixo); } } });
+  if (matchMedia("(hover:hover) and (pointer:fine)").matches) {
+    svg.addEventListener("pointerover", ev => { const g = ev.target.closest(".b-esc"); if (g && !fixo) marcar(g.dataset.bump); });
+    svg.addEventListener("pointerleave", () => marcar(fixo));
+    app.querySelectorAll(".ranking [data-bump]").forEach(a => { a.addEventListener("pointerenter", () => !fixo && marcar(a.dataset.bump)); a.addEventListener("pointerleave", () => marcar(fixo)); });
+  }
 }
 
 /* ---------- escola ---------- */
