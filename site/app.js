@@ -286,7 +286,7 @@ function wirePanel(e, tab, panel) {
     }
   });
   const fmt = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min` : `${Math.max(1, Math.round(sec / 60))} min`;
-  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()} · ${fmt(a.dur)}</span>`; b.title = "Narração com voz de IA"; } });
+  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()}</span>`; b.title = "Narração com voz de IA"; } });
   const f = $("#cardFilter", panel);
   if (f) f.addEventListener("input", () => {
     const q = f.value.trim().toLowerCase(); let n = 0;
