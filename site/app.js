@@ -117,10 +117,15 @@ async function renderYear() {
     <h1>Carnaval ${year}</h1>
     <p class="lead">Grupo Especial do Rio de Janeiro · ${total} escolas, na ordem dos desfiles.</p>
   </section>
-  ${idx.noites.map(n => `
-  <section class="night">
-    <div class="night-head"><h2>${esc(n.nome)}</h2><a class="pill" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite</a></div>
-    <ol class="topics">
+  <section class="bloco">
+    <h2 class="bloco-tit">Desfiles</h2>
+    ${idx.noites.map(n => `
+    <details class="sub">
+      <summary><span class="sub-tit"><strong>${esc(n.nome)}</strong><span>${n.escolas.length} escolas</span></span>
+        <span class="sub-escudos" aria-hidden="true">${n.escolas.map(e => { const f = (fotos[e.slug] || {}).escudo; return f ? `<img src="${esc(f)}" alt="" loading="lazy">` : ""; }).join("")}</span>
+        <span class="sub-chev" aria-hidden="true"></span></summary>
+      <div class="sub-corpo">
+      <ol class="topics">
       ${n.escolas.map(e => {
         const c = coresDe(e.slug, e.cores);
         const esc1 = (fotos[e.slug] || {}).escudo;
@@ -131,8 +136,11 @@ async function renderYear() {
         <span class="t-txt"><strong>${esc(e.nome)}</strong><span>${esc(e.enredo)}</span></span>
         <span class="arrow" aria-hidden="true">→</span>
       </a></li>`; }).join("")}
-    </ol>
-  </section>`).join("")}
+      </ol>
+      <a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>
+      </div>
+    </details>`).join("")}
+  </section>
   ${ap ? resultadoHTML(ap, idx, fotos) : ""}`;
   if (ap) ligarBump();
   window.scrollTo(0, 0);
@@ -230,17 +238,21 @@ function resultadoHTML(ap, idx, fotos) {
   <p class="notas-leg"><span class="desc-ex">9,8</span> nota descartada: em cada quesito, a menor das quatro notas sai e as outras três são somadas. Quando há notas iguais, só uma delas é descartada. Arraste a tabela para o lado para ver todos os quesitos.</p>`;
 
   return `
-  <section class="night resultado">
-    <div class="night-head"><h2>Classificação final</h2><a class="pill" href="${esc(ap.mapa)}" target="_blank" rel="noopener">${ICON.doc} Mapa de notas</a></div>
+  <section class="bloco resultado">
+    <h2 class="bloco-tit">Classificação final</h2>
     <ol class="ranking">${linhas}</ol>
   </section>
-  <section class="night apuracao">
-    <div class="night-head"><h2>A apuração, quesito a quesito</h2></div>
+  <section class="bloco apuracao">
+    <h2 class="bloco-tit">Apuração nota a nota</h2>
+    <details class="sub">
+      <summary><span class="sub-tit"><strong>Tabela</strong><span>As 36 notas de cada escola</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
+      <div class="sub-corpo">${tabela}</div>
+    </details>
+    <h3 class="sub-h">Gráfico</h3>
     <p class="small-lead">Posição de cada escola depois de cada quesito lido, na ordem da leitura. Toque numa escola para destacar a trajetória dela.</p>
     <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${nq}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
     <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>
     <p class="bump-resumo" aria-live="polite"></p>
-    <details class="notas-det"><summary>Ver todas as notas dos jurados</summary>${tabela}</details>
     <p class="fonte">Fonte: <a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>.</p>
   </section>`;
 }
