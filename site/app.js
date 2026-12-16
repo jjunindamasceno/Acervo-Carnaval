@@ -180,7 +180,7 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
-        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}${e.fotos.capaFonte ? ` · Fonte: ${esc(e.fotos.capaFonte)}` : ""}">${e.fotos.capaFonte ? `<figcaption>Arte: ${esc(e.fotos.capaFonte)}</figcaption>` : ""}</figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
+        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>
