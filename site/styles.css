@@ -257,3 +257,16 @@ a:hover .arrow{transform:translateX(4px);color:var(--ink)}
 .placing .pos{font-family:var(--serif);font-weight:700;font-size:1.05rem;padding:3px 12px;border-radius:999px;border:1px solid currentColor}
 .placing.champ .pos{background:var(--on-c1);color:var(--c1);border-color:var(--on-c1)}
 .placing .pts{font-size:.85rem;opacity:.85}
+
+.small-lead{font-size:.95rem;margin-bottom:22px}
+.quesitos{display:grid;gap:26px}
+.quesito h3{font-family:var(--serif);font-weight:600;font-size:1.2rem;margin:0 0 10px}
+.jurados{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.jurado{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--paper);text-decoration:none;transition:border-color .2s,transform .2s}
+.jurado:hover{border-color:var(--c1);transform:translateY(-1px)}
+.jurado .j-k{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.jurado strong{font-weight:600;font-size:.98rem}
+.jurado .j-go{font-size:.8rem;color:var(--c1);display:inline-flex;align-items:center;gap:5px;margin-top:6px}
+@media (prefers-color-scheme:dark){.jurado .j-go{color:color-mix(in srgb,var(--c1) 55%,#fff)}}
+.actions-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+@media (max-width:640px){.jurados{grid-template-columns:1fr 1fr}.jurado{padding:12px}}

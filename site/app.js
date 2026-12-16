@@ -131,13 +131,17 @@ async function renderYear() {
 /* ---------- escola ---------- */
 const TABS = [
   ["sinopse", "Sinopse"], ["justificativa", "Justificativa"], ["alas", "Alas"], ["alegorias", "Alegorias"],
-  ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"],
+  ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
 ];
 async function renderSchool(slug, tab, item) {
   const [e, links, imgs] = await Promise.all([getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json")]);
   e.audio = await getJSON(`data/${year}/audio.json`).then(m => m[slug] || {}).catch(() => ({}));
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
+  [e.jurados, e.noiteIdx] = await Promise.all([
+    getJSON(`data/${year}/jurados.json`).catch(() => null),
+    getJSON(`data/${year}/index.json`).then(ix => ix.noites.findIndex(n => n.escolas.some(x => x.slug === slug))),
+  ]);
   e.classif = await getJSON(`data/${year}/classificacao.json`).then(m => m[slug]).catch(() => null);
   document.title = `${e.nome} · Carnaval ${year} · Acervo Carnaval`;
   const cores = coresDe(slug, e.cores);
@@ -174,7 +178,7 @@ async function renderSchool(slug, tab, item) {
   $("#tabs").innerHTML = TABS.map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
   const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
   const panel = $("#panel");
-  const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa }[tab] || pSinopse;
+  const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
   panel.innerHTML = R(e, tab);
   wirePanel(e, tab, panel);
   if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
@@ -292,6 +296,32 @@ function pFicha(e) {
   <div class="sec-head"><h2>Ficha técnica</h2>${pdfLink(e, e.paginas.bateria)}</div>
   <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Profissionais da escola", f.profissionais)}</div>
   ${source(e, e.paginas.bateria)}`;
+}
+function pJurados(e) {
+  const J = e.jurados;
+  if (!J || e.noiteIdx < 0) return `<p class="empty">Justificativas dos jurados ainda não disponíveis para este ano.</p>`;
+  const par = Math.floor((e.ordem - 1) / 2);
+  return `
+  <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
+  <p class="lead small-lead">As justificativas são manuscritas pelos julgadores e publicadas pela LIESA. Cada botão abre o PDF oficial do jurado direto na página desta escola.</p>
+  <div class="quesitos">
+    ${J.quesitos.map(q => `
+    <section class="quesito">
+      <h3>${esc(q.nome)}</h3>
+      <div class="jurados">
+        ${q.jurados.map((j, k) => `<a class="jurado" href="${j.pdf}#page=${j.paginas[e.noiteIdx][par]}" target="_blank" rel="noopener">
+          <span class="j-k">Jurado ${k + 1}</span>
+          <strong>${esc(j.nome)}</strong>
+          <span class="j-go">Ver justificativa ${ICON.doc}</span>
+        </a>`).join("")}
+      </div>
+    </section>`).join("")}
+  </div>
+  <div class="actions-row">
+    <a class="pill" href="${J.mapa}" target="_blank" rel="noopener">${ICON.doc} Mapa geral de notas</a>
+    <a class="pill" href="${J.pagina}" target="_blank" rel="noopener">Página oficial da LIESA</a>
+  </div>
+  <p class="source">Fonte: LIESA – Justificativas dos julgadores, Carnaval ${year}. Os PDFs abrem no site oficial da LIESA.</p>`;
 }
 function pPesquisa(e) {
   return `
