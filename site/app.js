@@ -34,6 +34,7 @@ const PAVILHAO = { "mocidade-alegre": ["#7a1f2b", "#0b7a3b"],
   "estrela-do-terceiro-milenio": ["#1f5aa6", "#c8102e"], /* azul do escudo como cor principal */
   "mocidade-unida-da-mooca": ["#d7262e", "#0b8a2e"], /* vermelho e verde */
   "rosas-de-ouro": ["#1f4fa8", "#e85d9e"],
+  "independente-tricolor": ["#e30613", "#ffffff", "#16140f"], /* vermelho, branco e preto */
 };
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
 const DESTAQUE = { "rosas-de-ouro": "#f4b8cf" }; /* cor de destaque ao passar o cursor, quando difere da principal (Rosas de Ouro: rosa-bebê do escudo) */
