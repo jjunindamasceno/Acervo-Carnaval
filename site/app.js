@@ -141,7 +141,7 @@ async function renderLanding(anos) {
 
 /* ---------- academia ---------- */
 /* link do Google Forms para envio de trabalhos; enquanto vazio, a caixa avisa que o formulário vem em breve */
-const FORM_ACADEMIA = "";
+const FORM_ACADEMIA = "https://tally.so/r/rDKKPl";
 const COR_ACAD = "#6b4fa0";
 const ICO_EXT = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>`;
 const ICO_COPIA = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>`;
