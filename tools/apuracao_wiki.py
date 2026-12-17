@@ -243,7 +243,7 @@ def classif_de(ap):
     for i, s in enumerate(fin):
         e = ap["escolas"][s]; c = {"pos": e["posicao"], "pontos": f"{e['total']:.1f}".replace(".", ",").replace(",0", "")}
         if s in ap.get("rebaixadas", []): c["rebaixada"] = True
-        if s in ap.get("campeas", []) and c["pos"] > 1: c["campea"] = True
+        if s in ap.get("campeas", []): c["campea" if c["pos"] > 1 else "dividido"] = True
         for v in (fin[i - 1] if i else None, fin[i + 1] if i + 1 < len(fin) else None):
             if v and ap["escolas"][v]["total"] == e["total"]:
                 q = next((k for k in ap["desempate"] if ap["escolas"][v]["totais"][k] != e["totais"][k]), None)

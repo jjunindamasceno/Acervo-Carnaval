@@ -380,7 +380,7 @@ function resultadoHTML(ap, idx, fotos) {
     return `<li><a class="r-row" href="#/escola/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
       <span class="r-pos">${e.posicao}º</span>
       ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
-      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${fmtPts(e.total)} pontos${i > 0 && (ap.campeas || []).includes(s) ? " · campeã (título dividido)" : desempate(s)}${rebaixadas.includes(s) ? " · rebaixada" : ""}</span></span>
+      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${fmtPts(e.total)} pontos${(ap.campeas || []).includes(s) ? " · campeã (título dividido)" : desempate(s)}${rebaixadas.includes(s) ? " · rebaixada" : ""}</span></span>
       ${marca}
     </a></li>`;
   }).join("");
@@ -584,7 +584,7 @@ async function renderSchool(slug, tab, item) {
           <p class="enredo">“${esc(e.enredo)}”</p>
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
             <span class="pos">${e.classif.pos === 1 || e.classif.campea ? "Campeã" : `${e.classif.pos}º lugar`}</span>
-            <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
+            <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
           </div>` : ""}
           <dl>
             <div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>
