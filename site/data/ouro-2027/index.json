@@ -3,7 +3,7 @@
  "competicao": "ouro",
  "fonte": "SRZD / Liga RJ",
  "grupo": "Série Ouro",
- "nota": "Carnaval ainda não aconteceu: a ordem de desfile vem do sorteio da Liga RJ (27/4/2026), publicado pelo SRZD. São 17 escolas: além das que seguiram de 2026, desce a Acadêmicos de Niterói, sobe a Acadêmicos de Santa Cruz (campeã da Série Prata) e voltam, por convite da Liga RJ, a Inocentes de Belford Roxo e a São Clemente. Enredos e sambas entram à medida que forem reunidos.",
+ "nota": "Carnaval ainda não aconteceu: a ordem de desfile vem do sorteio da Liga RJ (27/4/2026), publicado pelo SRZD. São 17 escolas: além das que seguiram de 2026, desce a Acadêmicos de Niterói, sobe a Acadêmicos de Santa Cruz (campeã da Série Prata) e voltam, por convite da Liga RJ, a Inocentes de Belford Roxo e a São Clemente. Enredos conforme o CARNAVALESCO (15/11/2026); sambas entram à medida que forem reunidos.",
  "previa": true,
  "noites": [
   {
@@ -15,8 +15,8 @@
     {
      "slug": "sao-clemente",
      "nome": "São Clemente",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Crialogia: Gambiarra à Brasileira",
+     "carnavalesco": "Annik Salmon",
      "cores": [
       "#f2c200",
       "#16140f"
@@ -27,8 +27,8 @@
     {
      "slug": "unidos-do-jacarezinho",
      "nome": "Unidos do Jacarezinho",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Ajodún Oxumarê: O Dia em Que o Arco-Íris Tocou a Terra",
+     "carnavalesco": "Carlos Eduardo (Cadu)",
      "cores": [
       "#0b7a3b",
       "#ffffff",
@@ -40,8 +40,8 @@
     {
      "slug": "porto-da-pedra",
      "nome": "Unidos do Porto da Pedra",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Porto Kalunga",
+     "carnavalesco": "Caio Cidrini e Alex Carvalho",
      "cores": [
       "#c8102e",
       "#ffffff"
@@ -52,8 +52,8 @@
     {
      "slug": "academicos-de-vigario-geral",
      "nome": "Acadêmicos de Vigário Geral",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "No Bonde da Alegria, Partiu Vigário Geral!",
+     "carnavalesco": "Márcio Puluker e Robson Goulart",
      "cores": [
       "#c8102e",
       "#1f4fa8",
@@ -66,7 +66,7 @@
      "slug": "academicos-de-niteroi",
      "nome": "Acadêmicos de Niterói",
      "enredo": "A Rosa do Impossível",
-     "carnavalesco": "",
+     "carnavalesco": "Tiago Martins",
      "cores": [
       "#1f4fa8",
       "#ffffff"
@@ -77,8 +77,8 @@
     {
      "slug": "uniao-da-ilha",
      "nome": "União da Ilha do Governador",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Um “Amor” de Carnaval – Getúlio Marinho",
+     "carnavalesco": "Guilherme Estevão",
      "cores": [
       "#c8102e",
       "#1f4fa8",
@@ -90,8 +90,8 @@
     {
      "slug": "unidos-da-ponte",
      "nome": "Unidos da Ponte",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Tybyras",
+     "carnavalesco": "Nícolas Gonçalves",
      "cores": [
       "#1f4fa8",
       "#ffffff"
@@ -102,8 +102,8 @@
     {
      "slug": "unidos-de-bangu",
      "nome": "Unidos de Bangu",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "A Outra Ceia",
+     "carnavalesco": "Ester Domingos e Ariel Portes",
      "cores": [
       "#c8102e",
       "#ffffff"
@@ -122,8 +122,8 @@
     {
      "slug": "academicos-de-santa-cruz",
      "nome": "Acadêmicos de Santa Cruz",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Daomé, a Esparta Negra das Agojiê",
+     "carnavalesco": "Alexandre Louzada",
      "cores": [
       "#0b7a3b",
       "#ffffff"
@@ -134,8 +134,8 @@
     {
      "slug": "inocentes-de-belford-roxo",
      "nome": "Inocentes de Belford Roxo",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Anarriê, Alavantu: O Grande Auto de Maracanaú",
+     "carnavalesco": "Wagner Gonçalves",
      "cores": [
       "#c8102e",
       "#1f4fa8",
@@ -147,7 +147,7 @@
     {
      "slug": "estacio-de-sa",
      "nome": "Estácio de Sá",
-     "enredo": "",
+     "enredo": "Centenário do Berço do Samba: Onde o Samba Virou Escola e o Brasil se Fez Carnaval",
      "carnavalesco": "",
      "cores": [
       "#c8102e",
@@ -159,7 +159,7 @@
     {
      "slug": "unidos-de-padre-miguel",
      "nome": "Unidos de Padre Miguel",
-     "enredo": "",
+     "enredo": "Yèyé Omó Ejá – A Coroação das Rainhas das Águas",
      "carnavalesco": "",
      "cores": [
       "#c8102e",
@@ -171,8 +171,8 @@
     {
      "slug": "arranco",
      "nome": "Arranco",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Olodum – A Força do Tambor que Ecoa das Ladeiras de Salvador",
+     "carnavalesco": "Driko Rodrigues",
      "cores": [
       "#1f4fa8",
       "#ffffff",
@@ -184,8 +184,8 @@
     {
      "slug": "imperio-serrano",
      "nome": "Império Serrano",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Seja Marginal, Seja Herói – A Revolução em Sua Legítima Razão",
+     "carnavalesco": "Renato Esteves",
      "cores": [
       "#0b7a3b",
       "#ffffff"
@@ -196,7 +196,7 @@
     {
      "slug": "em-cima-da-hora",
      "nome": "Em Cima da Hora",
-     "enredo": "",
+     "enredo": "Luzia Pinta – Da Calunga Grande aos Calundus da Cura",
      "carnavalesco": "",
      "cores": [
       "#1f4fa8",
@@ -208,8 +208,8 @@
     {
      "slug": "botafogo-samba-clube",
      "nome": "Botafogo Samba Clube",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Basta! Você Vai Se Arrepender de Levantar a Mão pra Mim!",
+     "carnavalesco": "Alexandre Rangel e Raphael Torres",
      "cores": [
       "#16140f",
       "#ffffff"
@@ -220,8 +220,8 @@
     {
      "slug": "uniao-do-parque-acari",
      "nome": "União do Parque Acari",
-     "enredo": "",
-     "carnavalesco": "",
+     "enredo": "Se Não Fosse o Samba, o Que Seria da Favela? – Bezerra da Silva",
+     "carnavalesco": "Rodrigo Marques e Guilherme Diniz",
      "cores": [
       "#f2c200",
       "#ffffff",
