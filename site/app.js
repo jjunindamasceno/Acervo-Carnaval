@@ -333,7 +333,7 @@ async function renderYear() {
   <section class="year-head">
     <div class="crumbs">${trilhaAno(year, false)}</div>
     <h1>Carnaval ${anoNum(year)}${compIdx(year) ? ` <span class="h1-comp">${esc(compDe(year).nome)}</span>` : ""}</h1>
-    ${(idx.grupo || "Grupo Especial") === compDe(year).nome || (idx.nota || "").includes("se chamava") ? "" : compIdx(year) ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}${/^(Grupo|Série)/.test(idx.grupo || "") ? `; em ${anoNum(year)} o grupo se chamava ${esc(idx.grupo)}` : ` (${esc(idx.grupo || "")})`}.</p>` : `<p class="lead">${esc(idx.grupo || "Grupo Especial")}</p>`}
+    ${compIdx(year) && !(idx.nota || "").includes("se chamava") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
     ${idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : ""}
   </section>
   ${year === "2027" || year === "sp-2027" ? `<a class="palp-cta" href="#/palpite/${year === "2027" ? "rj" : "sp"}"><span class="k">Bolão 2027</span><strong>Quem vai ser campeã?</strong><span>Monte o seu ${year === "2027" ? "G6" : "G5"}, aposte ${year === "2027" ? "na rebaixada" : "nas rebaixadas"} e compartilhe →</span></a>` : ""}
@@ -807,7 +807,7 @@ function historicoHTML(slug, l, cor, anos) {
   ord.forEach(r => (dec[Math.floor(anoNum(r.a) / 10) * 10] ||= []).push(r));
   const nEsp = l.filter(r => compIdx(r.a) === 0 && !r.pv).length, nAc = l.filter(r => compIdx(r.a) === 1 && !r.pv).length;
   const linha = r => {
-    const comp = compIdx(r.a) ? (r.g && !r.g.includes(compDe(r.a).nome) ? `${compDe(r.a).nome} (${r.g})` : r.g || compDe(r.a).nome) : (r.g && !/especial|desfile oficial|^$/i.test(r.g) ? `Grupo Especial (${r.g})` : "Grupo Especial");
+    const comp = compDe(r.a).nome; /* sempre o nome atual da divisão (Grupo Especial, Série Ouro, Acesso 1), não o da época */
     const pos = r.pv ? `<span class="hc-pos hc-pv">em breve</span>` : r.p ? `<span class="hc-pos${r.c ? " hc-camp" : ""}${r.r ? " hc-reb" : ""}">${r.p}º</span>` : `<span class="hc-pos hc-sem">–</span>`;
     return `<li class="${compIdx(r.a) ? "hc-ac" : ""}">
       ${pos}
@@ -819,7 +819,7 @@ function historicoHTML(slug, l, cor, anos) {
   return `${acesso.length ? `<h2 class="hc-tit">Títulos no acesso</h2>
   <p class="small-lead">Campeonatos ${SPde(acesso[0].a) ? "do" : "da"} ${esc(compDe(acesso[0].a).nome)} e das divisões equivalentes de cada época, que valem a subida ao Grupo Especial.</p>
   <ol class="titulos">${acesso.sort((x, y) => anoNum(y.a) - anoNum(x.a)).map(r => `<li style="--sc1:${cor}"><span class="tit-trofeu">${ICO_TROFEU}</span><span class="tit-ano">${anoNum(r.a)}</span>
-    <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(r.g || compDe(r.a).nome)}${r.pt ? ` · ${esc(r.pt)} pontos` : ""}</span></span></li>`).join("")}</ol>` : ""}
+    <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(compDe(r.a).nome)}${r.pt ? ` · ${esc(r.pt)} pontos` : ""}</span></span></li>`).join("")}</ol>` : ""}
   <h2 class="hc-tit">Todos os carnavais no acervo</h2>
   <p class="small-lead">${nEsp} ${nEsp === 1 ? "desfile" : "desfiles"} no Grupo Especial${nAc ? ` e ${nAc} na divisão de acesso` : ""}, com colocação e pontos quando a apuração está no acervo.</p>
   <div class="hc" style="--sc1:${cor}">${Object.keys(dec).sort((a, b) => b - a).map((d, i) => `<details class="hc-dec"${i === 0 ? " open" : ""}><summary><span>Anos ${d}</span><span class="hc-n">${dec[d].length}</span></summary><ol class="hc-lista">${dec[d].map(linha).join("")}</ol></details>`).join("")}</div>`;
