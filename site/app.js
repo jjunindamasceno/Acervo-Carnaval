@@ -537,8 +537,8 @@ const ICON_SHARE = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill=
 async function desenhaPalpite(cfg, st, porSlug, fotos) {
   const W = 1080, H = 1920, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
   const x = cv.getContext("2d");
-  const SER = "Fraunces, Georgia, serif", SAN = "Inter, system-ui, sans-serif";
-  await Promise.all(["800 80px Fraunces", "700 60px Fraunces", "500 40px Fraunces", "600 40px Inter", "700 30px Inter", "500 30px Inter"].map(f => document.fonts.load(f).catch(() => {})));
+  const SER = '"J reto", Fraunces, Georgia, serif' /* mesmo J reto do site */, SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(["800 80px Fraunces", '800 80px "J reto"', '700 60px "J reto"', "700 60px Fraunces", "500 40px Fraunces", "600 40px Inter", "700 30px Inter", "500 30px Inter"].map(f => document.fonts.load(f, "J Aa").catch(() => {}))  /* o texto "J" faz baixar a fonte do J reto (unicode-range só cobre o J) */);
   const carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
   const lista = st.top.concat(st.cai);
   const [logo, ...esc_] = await Promise.all([carrega("icon.svg"), ...lista.map(s => carrega(escudoP(s, fotos)))]);
@@ -561,7 +561,7 @@ async function desenhaPalpite(cfg, st, porSlug, fotos) {
   /* título */
   espaco("4px"); x.fillStyle = MUT; x.font = `700 28px ${SAN}`; x.fillText("MEU PALPITE · CARNAVAL 2027", 90, 350); espaco("0px");
   x.fillStyle = INK; cabe(cfg.nome, 800, SER, 96, W - 180); x.fillText(cfg.nome, 90, 450);
-  x.fillStyle = MUT; x.font = `500 34px ${SAN}`; x.fillText(`Grupo Especial · ${cfg.topNome} e ${cfg.cai > 1 ? "rebaixadas" : "rebaixada"}`, 90, 505);
+  x.fillStyle = MUT; x.font = `500 34px ${SAN}`; x.fillText("Grupo Especial", 90, 505);
   /* campeã */
   const c0 = porSlug[st.top[0]], cor0 = coresDe(c0.slug, c0.cores);
   const cy = 560, ch = 330;
