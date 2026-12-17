@@ -1,5 +1,5 @@
 /* Service worker do Acervo Carnaval: busca a versão nova na rede; se a rede demorar ou faltar, usa a cópia guardada. */
-const V = "acervo-v67";
+const V = "acervo-v68";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "data/anos.json", "fonts/j-reto.woff2?v=2"];
 const LIMITE_MS = 3500;
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });
