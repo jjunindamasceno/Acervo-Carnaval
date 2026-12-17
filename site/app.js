@@ -926,6 +926,29 @@ async function buildIndex() {
   return all;
 }
 const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+/* ---------- tema: dia → leitura → noite ---------- */
+const TEMAS = {
+  claro: { nome: "Dia", cor: "#f7f5f0", ico: `<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>` },
+  leitura: { nome: "Leitura", cor: "#f3ead6", ico: `<path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5z"/><path d="M12 6.5v13"/>` },
+  escuro: { nome: "Noite", cor: "#121110", ico: `<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>` },
+};
+const ORDEM_TEMAS = ["claro", "leitura", "escuro"];
+function aplicaTema(t) {
+  document.documentElement.dataset.tema = t;
+  const prox = TEMAS[ORDEM_TEMAS[(ORDEM_TEMAS.indexOf(t) + 1) % 3]];
+  const b = $("#temaBtn");
+  b.innerHTML = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${TEMAS[t].ico}</svg>`;
+  b.title = `Tema: ${TEMAS[t].nome} (tocar muda para ${prox.nome})`;
+  b.setAttribute("aria-label", b.title);
+  document.querySelector('meta[name="theme-color"]').content = TEMAS[t].cor;
+}
+aplicaTema(document.documentElement.dataset.tema || "claro");
+$("#temaBtn").onclick = () => {
+  const t = ORDEM_TEMAS[(ORDEM_TEMAS.indexOf(document.documentElement.dataset.tema) + 1) % 3];
+  localStorage.setItem("aa.tema", t); aplicaTema(t);
+};
+matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", e => { if (!localStorage.getItem("aa.tema")) aplicaTema(e.matches ? "escuro" : "claro"); });
+
 $("#searchBtn").onclick = async () => {
   const dlg = $("#searchDlg"); dlg.showModal(); $("#searchInput").focus();
   if (!searchIndex || searchIndex.year !== year) { $("#searchResults").innerHTML = `<p class="muted">Carregando índice…</p>`; searchIndex = { year, items: await buildIndex() }; doSearch(); }

@@ -7,9 +7,11 @@
   --serif:"J reto","Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   --maxw:1080px; --r:14px;
 }
-@media (prefers-color-scheme:dark){
-  :root{--bg:#121110;--paper:#1a1917;--ink:#f1ede4;--muted:#a19b8f;--line:#2c2a26;--soft:#22201d}
-}
+/* tema noturno */
+:root[data-tema=escuro]{--bg:#121110;--paper:#1a1917;--ink:#f1ede4;--muted:#a19b8f;--line:#2c2a26;--soft:#22201d}
+/* tema leitura: fundo amarelado, contraste suave */
+:root[data-tema=leitura]{--bg:#f3ead6;--paper:#faf4e4;--ink:#352c20;--muted:#756650;--line:#e2d4b5;--soft:#ebdfc3}
+:root[data-tema=escuro]{color-scheme:dark}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
@@ -217,7 +219,7 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .t-txt{display:flex;flex-direction:column;min-width:0}
 .t-txt strong{font-family:var(--serif);font-size:clamp(1.12rem,2.6vw,1.32rem);font-weight:700;line-height:1.2;color:var(--sc1)}
 .t-txt span{font-size:.86rem;color:var(--muted);line-height:1.4;margin-top:2px;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-@media (prefers-color-scheme:dark){.t-txt strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}}
+[data-tema=escuro] .t-txt strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
 .school-hero .logo{object-fit:contain;background:#fff}
 @media (max-width:640px){
   .about{grid-template-columns:1fr}
@@ -231,7 +233,7 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .year-champ{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:1px}
 .year-champ small{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .year-champ strong{font-family:var(--serif);font-weight:700;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--sc1);line-height:1.2}
-@media (prefers-color-scheme:dark){.year-champ strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}}
+[data-tema=escuro] .year-champ strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
 @media (max-width:640px){
   .year-row{row-gap:6px}
   .year-champ{grid-column:2;grid-row:2;align-items:flex-start;text-align:left;flex-direction:row;align-items:baseline;gap:8px}
@@ -257,7 +259,7 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .jurado .j-k{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .jurado strong{font-weight:600;font-size:.98rem}
 .jurado .j-go{font-size:.8rem;color:var(--c1);display:inline-flex;align-items:center;gap:5px;margin-top:6px}
-@media (prefers-color-scheme:dark){.jurado .j-go{color:color-mix(in srgb,var(--c1) 55%,#fff)}}
+[data-tema=escuro] .jurado .j-go{color:color-mix(in srgb,var(--c1) 55%,#fff)}
 .actions-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 @media (max-width:640px){.jurados{grid-template-columns:1fr 1fr}.jurado{padding:12px}}
 
@@ -295,13 +297,13 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .r-pos{font-family:var(--serif);font-weight:700;font-size:1.15rem;color:var(--ink)}
 .r-nome{display:flex;flex-direction:column;gap:2px;min-width:0}
 .r-nome strong{font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--sc1);line-height:1.25}
-@media (prefers-color-scheme:dark){.r-nome strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}}
+[data-tema=escuro] .r-nome strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
 .r-nome span{font-size:.85rem;color:var(--muted)}
 .r-marca{display:flex;justify-content:flex-end}
 .ic-res{width:24px;height:24px}
 .r-marca.champ{color:#b8901c}
 .r-marca.down{color:#c8102e}
-@media (prefers-color-scheme:dark){.r-marca.champ{color:#e0b93a}.r-marca.down{color:#ff5a6e}}
+[data-tema=escuro] .r-marca.champ{color:#e0b93a}[data-tema=escuro] .r-marca.down{color:#ff5a6e}
 
 .bump-wrap{margin:0}
 .bump{display:block;width:100%;height:auto;font-family:inherit}
@@ -348,7 +350,7 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .notas .n-sub{font-weight:600;color:var(--ink)}
 .notas .n-tot{border-left:1px solid var(--line);padding-right:12px}
 .notas td.desc,.desc-ex{color:var(--muted);text-decoration:underline;text-decoration-color:#c8102e;text-decoration-thickness:2px;text-underline-offset:4px}
-@media (prefers-color-scheme:dark){.notas td.desc,.desc-ex{text-decoration-color:#ff5a6e}}
+[data-tema=escuro] .notas td.desc,[data-tema=escuro] .desc-ex{text-decoration-color:#ff5a6e}
 .notas-leg{font-size:.8rem;color:var(--muted);margin:10px 0 0;line-height:1.5}
 .desc-ex{color:var(--ink);font-variant-numeric:tabular-nums}
 
@@ -377,12 +379,12 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .tit-id{display:flex;align-items:center;gap:18px;margin:14px 0 18px}
 .tit-escudo{width:88px;height:88px;border-radius:50%;background:#fff;object-fit:contain;padding:4px;box-shadow:0 0 0 1px var(--line);flex:none}
 .tit-id h1{font-family:var(--serif);font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.08;margin:0;color:var(--sc1)}
-@media (prefers-color-scheme:dark){.tit-id h1{color:color-mix(in srgb,var(--sc1) 55%,#fff)}}
+[data-tema=escuro] .tit-id h1{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
 .tit-conta{margin:6px 0 0;color:var(--muted);font-size:.95rem}
 .titulos{list-style:none;margin:28px 0 0;padding:0;border-top:1px solid var(--line)}
 .titulos li{display:grid;grid-template-columns:26px 4.2em minmax(0,1fr);align-items:baseline;gap:12px;padding:14px 4px;border-bottom:1px solid var(--line)}
 .tit-trofeu{color:#b8901c;align-self:center;display:flex}
-@media (prefers-color-scheme:dark){.tit-trofeu{color:#e0b93a}}
+[data-tema=escuro] .tit-trofeu{color:#e0b93a}
 .tit-ano{font-family:var(--serif);font-weight:700;font-size:1.3rem;color:var(--ink);font-variant-numeric:tabular-nums}
 .tit-txt{display:flex;flex-direction:column;gap:3px;min-width:0}
 .tit-enredo{font-size:1rem;line-height:1.4;color:var(--ink)}
@@ -415,7 +417,7 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 @media (hover:hover) and (pointer:fine){.cidade-row:hover .arrow{transform:translateX(4px)}.cidade-row:hover .cid-nome{color:var(--cc)}}
 @media (hover:none){.cidade-row:active{background:var(--soft)}}
 .cidade-head h1{color:var(--cc)}
-@media (prefers-color-scheme:dark){.cidade-head h1{color:color-mix(in srgb,var(--cc) 55%,#fff)}}
+[data-tema=escuro] .cidade-head h1{color:color-mix(in srgb,var(--cc) 55%,#fff)}
 .cid-barra{height:4px;width:64px;background:var(--cc);border-radius:4px;margin:12px 0 0}
 .year-row.so-campea{grid-template-columns:auto 1fr auto}
 .year-row.so-campea .year-champ{grid-column:2;grid-row:1;align-items:flex-start;text-align:left;flex-direction:column;gap:2px}
@@ -431,7 +433,7 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .acad-lista{list-style:none;margin:0;padding:0 0 12px}
 .acad-lista a{display:flex;flex-direction:column;gap:3px;padding:14px 4px 14px 14px;border-left:2px solid #6b4fa0;margin:0 0 10px;text-decoration:none;color:var(--ink)}
 .acad-tema{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#6b4fa0;font-weight:600}
-@media (prefers-color-scheme:dark){.acad-tema{color:#b9a3e6}.acad-lista a{border-left-color:#8d72c6}}
+[data-tema=escuro] .acad-tema{color:#b9a3e6}[data-tema=escuro] .acad-lista a{border-left-color:#8d72c6}
 .acad-tit{font-family:var(--serif);font-weight:600;font-size:1.06rem;line-height:1.35}
 .acad-meta{font-size:.84rem;color:var(--muted)}
 @media (hover:hover) and (pointer:fine){.acad-lista a:hover{background:var(--soft)}.acad-lista a:hover .acad-tit{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}}

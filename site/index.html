@@ -12,12 +12,15 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>/* tema: escolha salva (dia, leitura, noite) ou o do sistema; aplicado antes de pintar a página */
+(function(){var t=localStorage.getItem("aa.tema");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro";document.documentElement.dataset.tema=t;})();</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <header class="topbar">
   <a href="#/" class="brand">Acervo <em>Carnaval</em></a>
   <nav class="topnav">
+    <button id="temaBtn" class="icon-btn" aria-label="Mudar cor do fundo"></button>
     <button id="searchBtn" class="icon-btn" aria-label="Buscar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg></button>
   </nav>
 </header>
