@@ -452,3 +452,17 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .abnt{display:flex;flex-direction:column;align-items:flex-start;gap:12px;margin-top:14px;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--paper)}
 .abnt p{margin:0;font-size:.9rem;line-height:1.6;overflow-wrap:anywhere}
 .abnt-copia{font-size:.8rem;padding:5px 12px}
+
+/* início: seções, bolinhas neutras e rodapé colado ao fim da tela */
+.inicio-sec{margin:0 0 12px}
+.cid-comp i{background:#9a958c}
+.cid-comp.breve{color:color-mix(in srgb,var(--muted) 70%,transparent)}
+.cid-comp.breve i{background:transparent;box-shadow:inset 0 0 0 1.5px #b5b0a7}
+.cid-comp small{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;margin-left:2px;opacity:.85}
+.academia-entrada{margin-top:0}
+.acad-sec{margin-top:clamp(44px,10vw,72px)}
+body.pg-inicio{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+body.pg-inicio main{flex:1 0 auto;width:100%;box-sizing:border-box}
+body.pg-inicio>header{width:100%;box-sizing:border-box}
+body.pg-inicio .site-foot{margin:48px auto 0;width:100%;box-sizing:border-box;border-top:0;position:relative;font-size:.72rem;padding-top:18px;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+body.pg-inicio .site-foot::before{content:"";position:absolute;top:0;left:clamp(18px,4vw,36px);right:clamp(18px,4vw,36px);height:2px;border-radius:2px;background:linear-gradient(90deg,#d6a419,#d6457a,#2457c5,#0e8a4f,#c8102e)}

@@ -50,6 +50,7 @@ async function route() {
   if (!year || !anos.includes(year)) year = anos[anos.length - 1];
   if (parts[0] && anos.includes(parts[0])) year = parts[0];
   localStorage.setItem("aa.year", year);
+  document.body.classList.toggle("pg-inicio", !parts.length);
   try {
     const cid = CIDADES.find(c => c.slug === parts[0]);
     if (cid && parts.length === 1) await renderCidade(cid, anos);
@@ -86,8 +87,9 @@ const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspect
 </svg>`;
 /* cidades e competições do acervo; novas competições (Série Ouro, Acesso…) entram em "competicoes" */
 const CIDADES = [
-  { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", anos: "todos" }] },
-  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [] },
+  /* ok: true quando a competição já tem carnavais no acervo; as demais aparecem como "em breve" */
+  { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", ok: true }, { nome: "Série Ouro" }] },
+  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial" }, { nome: "Acesso 1" }] },
 ];
 const cidadeDoAno = () => CIDADES[0]; /* por enquanto todos os anos do acervo são do Rio */
 
@@ -119,16 +121,17 @@ async function renderLanding(anos) {
   app.innerHTML = `
   <section class="welcome inicio">
     ${festa()}
-    <p class="kicker">Escolas de samba</p>
   </section>
+  <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
     ${CIDADES.map(c => `
     <a class="cidade-row" href="#/${c.slug}" style="--cc:${c.cor}">
       <span class="cid-txt"><span class="cid-nome">${esc(c.nome)}</span>
-        <span class="cid-comps">${c.competicoes.length ? c.competicoes.map(k => `<span class="cid-comp"><i></i>${esc(k.nome)}</span>`).join("") : `<span class="cid-comp"><i></i>Em breve</span>`}</span></span>
+        <span class="cid-comps">${c.competicoes.map(k => `<span class="cid-comp${k.ok ? "" : " breve"}"><i></i>${esc(k.nome)}${k.ok ? "" : ` <small>em breve</small>`}</span>`).join("")}</span></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>`).join("")}
   </section>
+  <h2 class="label inicio-sec acad-sec">Pesquisa</h2>
   <section class="cidades academia-entrada">
     <a class="cidade-row" href="#/academia" style="--cc:#6b4fa0">
       <span class="cid-txt"><span class="cid-nome">Academia</span>
@@ -245,7 +248,7 @@ async function renderCidade(cid, anos) {
     <h1>${esc(cid.nome)}</h1>
     <div class="cid-barra"></div>
   </section>
-  ${cid.competicoes.length ? cid.competicoes.map(k => `
+  ${cid.competicoes.some(k => k.ok) ? cid.competicoes.filter(k => k.ok).map(k => `
   <section class="years">
     <h2 class="label">${esc(k.nome)}</h2>
     ${idxs.slice().reverse().map(([a, i]) => {
