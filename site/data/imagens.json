@@ -7586,16 +7586,34 @@
  },
  "1996": {
   "mocidade": {
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "desfile": {
+    "src": "img/1996/mocidade/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996_%282%29.jpg"
+   }
   },
   "imperatriz-leopoldinense": {
-   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp"
+   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
+   "desfile": {
+    "src": "img/1996/imperatriz-leopoldinense/desfile.webp",
+    "autor": "Eric Menada",
+    "licenca": "CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AAlegoria_da_Imperatriz_Leopoldinense_em_1996.jpg"
+   }
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp"
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "desfile": {
+    "src": "img/1996/mangueira/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AEsta%C3%A7%C3%A3o_Primeira_de_Mangueira_1996_-_Wigder_Frota.jpg"
+   }
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
@@ -7607,13 +7625,25 @@
    }
   },
   "imperio-serrano": {
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "desfile": {
+    "src": "img/1996/imperio-serrano/desfile.webp",
+    "autor": "Júlio Cesar Guimarães from brasil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_do_Imp%C3%A9rio_Serrano_1996.jpg"
+   }
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp"
   },
   "portela": {
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "desfile": {
+    "src": "img/1996/portela/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996.jpg"
+   }
   },
   "porto-da-pedra": {
    "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
@@ -7631,13 +7661,31 @@
    }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "desfile": {
+    "src": "img/1996/uniao-da-ilha/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Uni%C3%A3o_da_Ilha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996_%282%29.jpg"
+   }
   },
   "viradouro": {
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "desfile": {
+    "src": "img/1996/viradouro/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_do_Viradouro_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996.jpg"
+   }
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
+   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
+   "desfile": {
+    "src": "img/1996/unidos-da-tijuca/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AUnidos_da_Tijuca_1996_-_Wigder_Frota.jpg"
+   }
   },
   "caprichosos-de-pilares": {
    "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
