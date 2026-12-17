@@ -7705,7 +7705,13 @@
    "escudo": "fotos/2026/viradouro/escudo.webp"
   },
   "mocidade": {
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "desfile": {
+    "src": "img/1997/mocidade/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1997.jpg"
+   }
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
