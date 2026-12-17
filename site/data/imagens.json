@@ -7598,7 +7598,13 @@
    "escudo": "fotos/2026/mangueira/escudo.webp"
   },
   "salgueiro": {
-   "escudo": "fotos/2026/salgueiro/escudo.webp"
+   "escudo": "fotos/2026/salgueiro/escudo.webp",
+   "desfile": {
+    "src": "img/1996/salgueiro/desfile.webp",
+    "autor": "Sandra de Souza from Salvador, Brasil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ACarnaval_1996_Salgueiro_RJ.jpg"
+   }
   },
   "imperio-serrano": {
    "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
@@ -7616,7 +7622,13 @@
    "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
   },
   "grande-rio": {
-   "escudo": "fotos/2026/grande-rio/escudo.webp"
+   "escudo": "fotos/2026/grande-rio/escudo.webp",
+   "desfile": {
+    "src": "img/1996/grande-rio/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AAcad%C3%AAmicos_do_Grande_Rio_1996_-_Wigder_Frota.jpg"
+   }
   },
   "uniao-da-ilha": {
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
@@ -11937,7 +11949,13 @@
    "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp"
   },
   "unidos-do-jacarezinho": {
-   "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp"
+   "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1995/unidos-do-jacarezinho/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_do_Jacarezinho_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995.jpg"
+   }
   },
   "dificil-e-o-nome": {
    "escudo": "fotos/acervo/dificil-e-o-nome/escudo.webp"
