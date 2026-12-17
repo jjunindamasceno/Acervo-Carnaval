@@ -7708,7 +7708,13 @@
    "escudo": "fotos/2026/mocidade/escudo.webp"
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "desfile": {
+    "src": "img/1997/mangueira/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1997.jpg"
+   }
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp"
@@ -7717,10 +7723,22 @@
    "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
   },
   "imperatriz-leopoldinense": {
-   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp"
+   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
+   "desfile": {
+    "src": "img/1997/imperatriz-leopoldinense/desfile.webp",
+    "autor": "Orlando Abrunhosa / Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1997-IMPERATRIZ%28365-7895%29.jpg"
+   }
   },
   "salgueiro": {
-   "escudo": "fotos/2026/salgueiro/escudo.webp"
+   "escudo": "fotos/2026/salgueiro/escudo.webp",
+   "desfile": {
+    "src": "img/1997/salgueiro/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AAcad%C3%AAmicos_do_Salgueiro_1997_-_Wigder_Frota.jpg"
+   }
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp"
@@ -7729,7 +7747,13 @@
    "escudo": "fotos/2026/vila-isabel/escudo.webp"
   },
   "grande-rio": {
-   "escudo": "fotos/2026/grande-rio/escudo.webp"
+   "escudo": "fotos/2026/grande-rio/escudo.webp",
+   "desfile": {
+    "src": "img/1997/grande-rio/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AAcad%C3%AAmicos_do_Grande_Rio_1997_-_Wigder_Frota.jpg"
+   }
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
@@ -12030,7 +12054,13 @@
  },
  "ouro-1996": {
   "academicos-de-santa-cruz": {
-   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
+   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1996/academicos-de-santa-cruz/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Acad%C3%AAmicos_de_Santa_Cruz_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996_%282%29.jpg"
+   }
   },
   "academicos-da-rocinha": {
    "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp"
@@ -12042,16 +12072,34 @@
    "escudo": "fotos/acervo/vizinha-faladeira/escudo.webp"
   },
   "unidos-do-cabucu": {
-   "escudo": "fotos/acervo/unidos-do-cabucu/escudo.webp"
+   "escudo": "fotos/acervo/unidos-do-cabucu/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1996/unidos-do-cabucu/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_do_Cabu%C3%A7u_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996.jpg"
+   }
   },
   "em-cima-da-hora": {
-   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp"
+   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1996/em-cima-da-hora/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Em_Cima_da_Hora_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996.jpg"
+   }
   },
   "arrastao-de-cascadura": {
    "escudo": "fotos/acervo/arrastao-de-cascadura/escudo.webp"
   },
   "academicos-do-engenho-da-rainha": {
-   "escudo": "fotos/acervo/academicos-do-engenho-da-rainha/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-engenho-da-rainha/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1996/academicos-do-engenho-da-rainha/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Acad%C3%AAmicos_do_Engenho_da_Rainha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1996.jpg"
+   }
   },
   "academicos-do-cubango": {
    "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp"
