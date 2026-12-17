@@ -1,0 +1,139 @@
+{
+ "ano": 1988,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1988-02-13",
+   "nome": "Sábado, 13/02/1988",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1988/resultado/",
+   "escolas": [
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "E agora, José?",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Filho de branco é menino, filho de negro é moleque",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Nosso Sinhô, rei do samba",
+     "carnavalesco": "José Félix e Darcy Giorno",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-1988/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Pra ver a banda passar",
+     "carnavalesco": "Carlinhos de Andrade, Roberto Costa e César Azevedo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "De sete em sete, pintando o sete",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Primavera é tempo de saudade, tributo a Zinco e Caxambu",
+     "carnavalesco": "José Eugênio Silva",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Parabéns pra Vocês",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Como se bebe nesta terra",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-1988/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "independentes-de-cordovil",
+     "nome": "Independentes de Cordovil",
+     "enredo": "Burle Marx",
+     "carnavalesco": "Paulo César Cardoso",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Na Ginga do Samba, aí vem Ataulfo",
+     "carnavalesco": "Ney Roriz, Sid Camilo e Sancler Boiron",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "ano": 1965,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1965-02-28",
+   "nome": "Domingo, 28/02/1965",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1965/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Rio de 400 janeiros",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Outros carnavais",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-do-centenario",
+     "nome": "União do Centenário",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aprendizes-da-gavea",
+     "nome": "Aprendizes da Gávea",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "O IV centenário do Rio de Janeiro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Rio Antigo",
+     "carnavalesco": "Marco Aurélio Guimarães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Epopéia do Teatro Municipal",
+     "carnavalesco": "Gabriel do Nascimento",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Viagem através do Rio",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Exaltação ao IV centenário do Rio de Janeiro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Rio através da história",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Quatro séculos de glória",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Relíquias e Memórias do Rio",
+     "carnavalesco": "Ivo da Rocha Gomes",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Rio, quatro séculos de glórias",
+     "carnavalesco": "Abílio Correia de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    }
+   ]
+  }
+ ]
+}

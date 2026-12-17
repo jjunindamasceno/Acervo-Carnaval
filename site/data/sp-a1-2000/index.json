@@ -1,0 +1,91 @@
+{
+ "ano": 2000,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2000 o grupo se chamava Grupo 1.",
+ "noites": [
+  {
+   "id": "2000-03-05",
+   "nome": "Domingo, 05/03/2000",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2000",
+   "escolas": [
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Herdeiros de Uma Raça, Caciques, Reis ou Cangas... (Brasil 500 Anos - Formação do Povo Brasileiro e Sua Cultura)",
+     "carnavalesco": "Raimundo Sérgio dos Santos e Eduardo Félix",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "São Caetano, Brasil 500 Anos, Viva a Vida",
+     "carnavalesco": "Paulo Trindade",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Descobrimento ou Invasão? Eis a Questão!",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Saga de Reis em Terras Brasileiras",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Canta Brasil... A Tropicália no Ano 2000",
+     "carnavalesco": "Gelson Coelho",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Esses, São Outros 500!",
+     "carnavalesco": "Vaníria Nejelschi",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    }
+   ]
+  }
+ ]
+}

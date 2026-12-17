@@ -1,0 +1,102 @@
+{
+ "ano": 1973,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 2",
+ "nota": "Segunda divisão do carnaval paulistano; em 1973 o grupo se chamava Grupo 2.",
+ "noites": [
+  {
+   "id": "1973-03-05",
+   "nome": "Segunda-feira, 05/03/1973",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1973",
+   "escolas": [
+    {
+     "slug": "nene-de-vila-ede",
+     "nome": "Nenê de Vila Ede",
+     "enredo": "O Circo Chegou na Cidade",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "campos-eliseos",
+     "nome": "Campos Elíseos",
+     "enredo": "Memória Eterna",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "flor-de-maio",
+     "nome": "Flor de Maio",
+     "enredo": "Dois Pintores Geniais - Debret e Rugendas",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-peruche",
+     "nome": "Acadêmicos do Peruche",
+     "enredo": "Um Batizado na Senzala",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "lavapes",
+     "nome": "Lavapés",
+     "enredo": "Bahia de Todo Sempre",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "cabecoes-de-vila-prudente",
+     "nome": "Cabeções de Vila Prudente",
+     "enredo": "Dança Folclórica de Quatro Estados",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Brasil, Amor e Paz",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

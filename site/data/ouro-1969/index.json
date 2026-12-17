@@ -1,0 +1,187 @@
+{
+ "ano": 1969,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1969-02-16",
+   "nome": "Domingo, 16/02/1969",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1969/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-do-centenario",
+     "nome": "União do Centenário",
+     "enredo": "Barão de Mauá",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "O mundo da poesia de Olavo Bilac",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Três lendas de amor",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aprendizes-da-gavea",
+     "nome": "Aprendizes da Gávea",
+     "enredo": "Último baile imperial",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O paquete do exílio",
+     "carnavalesco": "Cabana",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "A imperatriz das rosas",
+     "carnavalesco": "José Félix Garcez Netto",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Memórias históricas do Primeiro lmpério",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Vila Rica do Pilar",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "O Rio dos Vice-Reis",
+     "carnavalesco": "Wilson Paixão e Abílio Correia de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Tijuca sempre jovem",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Senzala em festa - Desfile foi suspenso por problemas no som",
+     "carnavalesco": "Gabriel e Poti",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O negro na civilização brasileira - Desfile foi suspenso por problemas no som",
+     "carnavalesco": "Arnaldo Pederneira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Baile das Rosas - Desfile foi suspenso por problemas no som",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Assim dança o Brasil - Desfile foi suspenso por problemas no som",
+     "carnavalesco": "Ivo da Rocha Gomes",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}

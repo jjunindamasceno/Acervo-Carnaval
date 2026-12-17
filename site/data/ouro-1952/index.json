@@ -1,0 +1,329 @@
+{
+ "ano": 1952,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Campeonato",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1952-02-24",
+   "nome": "Domingo, 24/02/1952",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1952/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-indaia",
+     "nome": "Unidos do Indaiá",
+     "enredo": "Regresso da primavera",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "cada-ano-sai-melhor",
+     "nome": "Cada Ano Sai Melhor",
+     "enredo": "O samba nasceu no morro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Encouraçado São Paulo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-piedade",
+     "nome": "Unidos da Piedade",
+     "enredo": "Impressa e seus Progressos",
+     "carnavalesco": "Lino Martins Pereira",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "Grito do Ipiranga",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-maranga",
+     "nome": "Unidos do Marangá",
+     "enredo": "Isto acima de tudo",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Homenagem a Benjamin Constant",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "independentes-do-rio",
+     "nome": "Independentes do Rio",
+     "enredo": "Santos Dumont",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "coracoes-unidos-da-favela",
+     "nome": "Corações Unidos da Favela",
+     "enredo": "Escola de Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-de-campo-grande",
+     "nome": "Império de Campo Grande",
+     "enredo": "Riquezas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-da-congonha",
+     "nome": "Unidos da Congonha",
+     "enredo": "Paraíso das Flores",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "unidos-do-barao",
+     "nome": "Unidos do Barão",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "fiquei-firme",
+     "nome": "Fiquei Firme",
+     "enredo": "Recordações de um passado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "independentes-de-turiacu",
+     "nome": "Independentes de Turiaçu",
+     "enredo": "Exaltação a Música Popular Brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Homenagem a Saldanha da Gama",
+     "carnavalesco": "Miguel Moura",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "unidos-da-mocidade",
+     "nome": "Unidos da Mocidade",
+     "enredo": "Uma homenagem à imprensa",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "cartolinhas-de-caxias",
+     "nome": "Cartolinhas de Caxias",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "imperio-do-grotao",
+     "nome": "Império do Grotão",
+     "enredo": "A bandeira",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "recreio-de-sao-carlos",
+     "nome": "Recreio de São Carlos",
+     "enredo": "Bailado da Colombina",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "unidos-do-jacare",
+     "nome": "Unidos do Jacaré",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "recreio-de-inhauma",
+     "nome": "Recreio de Inhaúma",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "paraiso-da-floresta",
+     "nome": "Paraíso da Floresta",
+     "enredo": "Melodias brasileiras",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "unidos-do-outeiro",
+     "nome": "Unidos do Outeiro",
+     "enredo": "Musa sertaneja",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "unidos-do-morro-azul",
+     "nome": "Unidos do Morro Azul",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "unidos-dos-arcos",
+     "nome": "Unidos dos Arcos",
+     "enredo": "Glórias imortais",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 26
+    }
+   ]
+  }
+ ]
+}

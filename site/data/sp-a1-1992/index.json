@@ -1,0 +1,138 @@
+{
+ "ano": 1992,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 1992 o grupo se chamava Grupo 1.",
+ "noites": [
+  {
+   "id": "desfile",
+   "nome": "Desfile",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1992",
+   "escolas": [
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Tia Ciata",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "O Samba Pede Passagem",
+     "carnavalesco": "Dorinho Marques",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Felicidade",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Mesmo na Folia o Plantão Vai Funcionar",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "A Magia do Som / E o Som Deu Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "O Beijo, Bem Mais que uma História de Amor",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-sao-miguel",
+     "nome": "Unidos de São Miguel",
+     "enredo": "Os Sinos da Praça da Sé",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-independente-da-vila-prudente",
+     "nome": "União Independente da Vila Prudente",
+     "enredo": "Solano Trindade - o Sonho não Acabou",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Domingo",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "Palácio da Aclimação",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

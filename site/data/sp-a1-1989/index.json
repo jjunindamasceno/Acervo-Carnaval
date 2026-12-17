@@ -1,0 +1,174 @@
+{
+ "ano": 1989,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 1989 o grupo se chamava Grupo 1.",
+ "noites": [
+  {
+   "id": "1989-02-05",
+   "nome": "Domingo, 05/02/1989",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1989",
+   "escolas": [
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Preto e Branco na Avenida",
+     "carnavalesco": "Caio, Minoru e Tina",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "É Com Esse Que Eu Vou",
+     "carnavalesco": "",
+     "cores": [
+      "#e85d9e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "primeira-do-itaim-paulista",
+     "nome": "Primeira do Itaim Paulista",
+     "enredo": "O Sol da Liberdade",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Brincando o Sete",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Ilha Bela, \"Lendas e Mistérios\"",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "alegria-alegria",
+     "nome": "Alegria Alegria",
+     "enredo": "Alegria Mais Alegria",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Tributo à Pirituba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Sambafro",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Sonho de Valsa (Zequinha de Abreu)",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Casé e a Caixa Mágica de Lápis de Cor",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Astrologia, Ciência e Arte",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "uniao-independente-da-vila-prudente",
+     "nome": "União Independente da Vila Prudente",
+     "enredo": "Apoteose do Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Alô, Alô Ilusão, no País das Maravilhas a Sorte é Sua",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    }
+   ]
+  }
+ ]
+}

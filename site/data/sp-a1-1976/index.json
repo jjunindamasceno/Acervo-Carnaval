@@ -1,0 +1,138 @@
+{
+ "ano": 1976,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 2",
+ "nota": "Segunda divisão do carnaval paulistano; em 1976 o grupo se chamava Grupo 2.",
+ "noites": [
+  {
+   "id": "1976-03-01",
+   "nome": "Segunda-feira, 01/03/1976",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1976",
+   "escolas": [
+    {
+     "slug": "meninos-la-de-casa",
+     "nome": "Meninos Lá de Casa",
+     "enredo": "O Caçador de Esmeraldas",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "O Sonho de Palmares",
+     "carnavalesco": "",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Cobra Grande",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "lavapes",
+     "nome": "Lavapés",
+     "enredo": "Um Século de Estadão",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "cabecoes-de-vila-prudente",
+     "nome": "Cabeções de Vila Prudente",
+     "enredo": "Histórias e Lendas do Rio Grande do Sul",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "fio-de-ouro",
+     "nome": "Fio de Ouro",
+     "enredo": "Bixiga, Seu Passado e Suas Glórias",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "A Feira",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "paulistano-da-gloria",
+     "nome": "Paulistano da Glória",
+     "enredo": "Porto Feliz - Berço das Monções",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "falcao-do-morro-itaquerense",
+     "nome": "Falcão do Morro Itaquerense",
+     "enredo": "Lenda das Estrelas",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Mamãe Sereia - Nos Braços de Iemanjá",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "ano": 2005,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2005 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2005-02-06",
+   "nome": "Domingo, 06/02/2005",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2005",
+   "escolas": [
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "De Todos os Aromas, o Sublime Cheiro da Vida",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Do Caminho do Mar à Industrialização. Salve São Bernardo do Campo, Pedaço do Meu Brasil!",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Diamantina, Berço da Mineração",
+     "carnavalesco": "Pedro Luiz Pinoti",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Trabalhadores Unidos",
+     "carnavalesco": "Hernani Siqueira",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Na Terra, no Mar, no Infinito, Somos Todos Irmãos",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Renasce, Sacode a Poeira e dá a Volta por Cima",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Brasil Terra Papagalis",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

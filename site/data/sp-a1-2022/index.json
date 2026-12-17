@@ -1,0 +1,115 @@
+{
+ "ano": 2022,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2022 o grupo se chamava Grupo de Acesso 1.",
+ "noites": [
+  {
+   "id": "2022-04-21",
+   "nome": "Quinta-feira, 21/04/2022",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2022",
+   "escolas": [
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Sob a proteção de Oxalá, festa no terreiro de bambas para caçador, curandeiro e padroeiro",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Rezadeiras, na fé do trevo te benzo! Na fé do trevo de curo!",
+     "carnavalesco": "Leno Vidal e Renan Ribeiro",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Aruanda - O Eterno Retorno",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Brava gente é hora de acordar",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Ô abre alas que elas vão passar",
+     "carnavalesco": "Murilo Lobo",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Arapuca Tupi  A reconquista de uma terra sem dono",
+     "carnavalesco": "Igor Carneiro",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "No ecoar dos tamborins, e no feitiço da Leandro  de Dahomé as terras de encantaria  O cortejo da rainha Jeje e os segredos de Xelegbtá",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "O mergulho nos rios sagrados em busca da cura, do corpo e da alma",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

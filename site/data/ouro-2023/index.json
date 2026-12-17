@@ -1,0 +1,209 @@
+{
+ "ano": 2023,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Ouro",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2023-02-17",
+   "nome": "Sexta-feira, 17/02/2023",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2023/resultado/",
+   "escolas": [
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Zé Espinguela – Chão do meu terreiro",
+     "carnavalesco": "Antônio Gonzaga",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2023/arranco/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Madame Satã: Resistir para existir!",
+     "carnavalesco": "Eduardo Gonçalves e Raí Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/ouro-2023/lins-imperial/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "A fantástica fábrica da alegria",
+     "carnavalesco": "Alexandre Costa, Marcus do Val e Lino Sales",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/academicos-de-vigario-geral/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "São João, São Luís, Maranhão! Acende a fogueira do meu coração!",
+     "carnavalesco": "Mauro Leite",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/estacio-de-sa/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Baião de Mouros",
+     "carnavalesco": "Edson Pereira e Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-de-niteroi",
+     "nome": "Acadêmicos de Niterói",
+     "enredo": "O carnaval da vitória",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/academicos-de-niteroi/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "O achamento do Velho Mundo",
+     "carnavalesco": "Jorge Silveira",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": "img/ouro-2023/sao-clemente/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2023-02-18",
+   "nome": "Sábado, 18/02/2023",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2023/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Manoel Congo, Mariana Crioula - Heróis da liberdade no Vale do Café",
+     "carnavalesco": "Lucas Lopes e Rodrigo Meiners",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/uniao-de-jacarepagua/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Liberte nosso sagrado: O legado ancestral de Mãe Meninazinha de Oxum",
+     "carnavalesco": "Guilherme Diniz e Rodrigo Marques",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Aganjú… A visão do fogo, a voz do trovão no Reino de Oyó",
+     "carnavalesco": "Robson Goulart",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Esperança, presente!",
+     "carnavalesco": "Marcos Antônio Falleiros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "A Invenção da Amazônia - Um delírio do imaginário de Julio Verne",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/porto-da-pedra/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "O encontro das Águias no templo de Momo",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/uniao-da-ilha/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Cores do Axé",
+     "carnavalesco": "Júnior Pernambucano e Ricardo Hessez",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Mulheres de Barro",
+     "carnavalesco": "Lucas Milato",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2023/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "ano": 2011,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2011-03-05",
+   "nome": "Sábado, 05/03/2011",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2011/resultado/",
+   "escolas": [
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Os doze obás de Xangô",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Águas de março",
+     "carnavalesco": "Paulo Barros e Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Quem sou eu sem você?",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/viradouro/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Paz e amor, o sonho não acabou...",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O Mundo em Carnaval - Um olhar sobre a cultura dos povos",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "De Guarulhos para o palco da folia, sonhos, irreverência e alegria. Mamonas para sempre!",
+     "carnavalesco": "Cristiano Bara",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "A emoção está no ar!",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Rosas",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/estacio-de-sa/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "A benção, Vinícius",
+     "carnavalesco": "Alexandre Colla",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/imperio-serrano/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Rocinha, estou vidrado em você",
+     "carnavalesco": "Luiz Carlos Bruno",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Gente humilde",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2011/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 11
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "ano": 1976,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1976-02-29",
+   "nome": "Domingo, 29/02/1976",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1976/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "O negro em três tempos",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Ajuricaba, um herói amazonense",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Mar em tempo de carnaval",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Ídolos do rádio brasileiro",
+     "carnavalesco": "Adolfo Sodré",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "independentes-do-zumbi",
+     "nome": "Independentes do Zumbi",
+     "enredo": "Símbolos e cenários do carnaval carioca",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Glórias do Teatro Municipal",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "Maranhão em tempo de bumba-meu-boi",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Piaburú, o caminho da montanha do sol",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Sonho de pierrot",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "independentes-de-cordovil",
+     "nome": "Independentes de Cordovil",
+     "enredo": "Recordar é viver, o passado manda lembrança",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "No mundo encantado dos deuses afro-brasileiros",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "folioes-de-botafogo",
+     "nome": "Foliões de Botafogo",
+     "enredo": "Festa do Bonfim",
+     "carnavalesco": "Jorge Fontoura",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Recife, nosso amor distante",
+     "carnavalesco": "Ivo da Rocha Gomes",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Festas e tradições de nossa gente",
+     "carnavalesco": "Carlos de Azevedo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Brasília, sonho imperial, realidade nacional",
+     "carnavalesco": "Wilaon Paixão",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Cobra Norato",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Canudos, sua história, sua gente",
+     "carnavalesco": "Jesué da Silva e Moryd Baimaceda",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Reisado da terra das Alagoas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Acalanto para Uiara",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Guerreiro das Alagoas",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    }
+   ]
+  }
+ ]
+}

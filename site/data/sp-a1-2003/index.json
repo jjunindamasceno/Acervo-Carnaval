@@ -1,0 +1,114 @@
+{
+ "ano": 2003,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2003 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2003-03-02",
+   "nome": "Domingo, 02/03/2003",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2003",
+   "escolas": [
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Nuances, Maravilhas da Verde Cor, Um Universo de Esplendor",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Prova de Fogo na Barca do Inferno",
+     "carnavalesco": "Sidney Vaz",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "A Magia dos Arcanos do Tarô",
+     "carnavalesco": "Gelson Coelho",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Manaus, A Paris da Selva",
+     "carnavalesco": "Toninho Pita",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Abram Alas Para o Rei Abacaxi",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Sorria! O Imperador da Alegria Chegou!",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Uma História Sem Fim... Pois o Mundo Não Se Acabou",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "São Lucas Canta Adoniran Barbosa",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

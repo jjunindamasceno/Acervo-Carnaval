@@ -1,0 +1,235 @@
+{
+ "ano": 1975,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1975-02-09",
+   "nome": "Domingo, 09/02/1975",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1975/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "O folclore carioca",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Congada do Rei David",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "folioes-de-botafogo",
+     "nome": "Foliões de Botafogo",
+     "enredo": "Glória em pedra-sabão",
+     "carnavalesco": "Jorge Fontoura",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Resplendor de um grande festival",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Acaiaca, esplendor do Tijuco",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Eleição e coroação da boneca do café",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Magia africana no Brasil e seus mistérios",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Emília no país da gramática",
+     "carnavalesco": "John Ruben Ide",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Dona Flor e seus dois maridos",
+     "carnavalesco": "José Félix Garcez Netto",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Muiraquitã, o amuleto do amor",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Obra e Vida de Cecília Meireles",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "independentes-de-cordovil",
+     "nome": "Independentes de Cordovil",
+     "enredo": "O mestiço predestinado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Bahia de São Salvador, tenda dos milagres",
+     "carnavalesco": "Wilson Paixão",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Uiara a Deusa da Terra Grande",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Catarina Mina",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Quem Quebrou meu Violão - Tra-Lá-Lá",
+     "carnavalesco": "Ivo da Rocha Gomes e Carlos Gil",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Reais pessoas - chegada de D. João VI",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Brasil, glória e integração",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    }
+   ]
+  }
+ ]
+}

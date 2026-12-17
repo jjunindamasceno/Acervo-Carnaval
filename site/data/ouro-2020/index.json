@@ -1,0 +1,197 @@
+{
+ "ano": 2020,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2020-02-21",
+   "nome": "Sexta-feira, 21/02/2020",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "O conto do vigário",
+     "carnavalesco": "Alexandre Costa, Marcus do Val e Lino Sales",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/academicos-de-vigario-geral/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "A guerreira negra que dominou os dois mundos",
+     "carnavalesco": "Marcos Paulo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Elos da eternidade",
+     "carnavalesco": "Lucas Milato",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "O que é que a baiana tem? Do Bonfim à Sapucaí",
+     "carnavalesco": "Annik Salmon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/porto-da-pedra/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "A voz da liberdade",
+     "carnavalesco": "Alexandre Rangel e Raphael Torres",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Eu que te benzo, Deus que te cura",
+     "carnavalesco": "Ney Júnior e Cristiano Plácido",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Lugar de mulher é onde ela quiser!",
+     "carnavalesco": "Juninho Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/imperio-serrano/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2020-02-22",
+   "nome": "Sábado, 22/02/2020",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Os tambores de Olokun",
+     "carnavalesco": "Marco Antônio Falleiros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Marta do Brasil - Chorar no começo para sorrir no fim!",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Memórias de um Griô: a diáspora africana numa idade nada moderna e muito menos contemporânea",
+     "carnavalesco": "Bruno Rocha",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Santa Cruz de Barbalha – Um conto popular no Cariri Cearense",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Só dá Lalá",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Ginga",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Quimeras de um eterno aprendiz",
+     "carnavalesco": "Guilherme Estevão",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2020/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "ano": 2003,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2003-03-01",
+   "nome": "Sábado, 01/03/2003",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2003/resultado/",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Mangaratiba, uma História de Lutas para todos que Amam a Terra e a Liberdade",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Oscar Niemeyer, o arquiteto no Recanto da Princesa",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Cândido Mendes, um século de paixão na história da educação",
+     "carnavalesco": "Beto Reis",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "inocentes-da-baixada",
+     "nome": "Inocentes da Baixada",
+     "enredo": "O gênio da Inocentes e a lâmpada maravilhosa",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Tuiuti desfila o Brasil nas Telas de Portinari",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "De Graham Bell à Sérgio Motta - Um Salto para a Modernidade",
+     "carnavalesco": "Edgley Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Nas asas da realização entre glórias e tradições. A Rocinha faz a festa dos 100 anos de um clube campeão. Sou Tricolor de Coração!",
+     "carnavalesco": "Lucianno Costa",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Beleza: a Eterna Busca do Ser",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Em 500 Anos de Glórias, Cabo Frio conta sua História",
+     "carnavalesco": "Cláudio de Jesus",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Um Banho da Natureza. Cachoeiras de Macacu",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "O cupim é do capim",
+     "carnavalesco": "Waldecyr Rosas",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Chega em seu cavalinho azul uma bruxinha boa. A Ilha trouxe do céu Maria Clara Machado",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

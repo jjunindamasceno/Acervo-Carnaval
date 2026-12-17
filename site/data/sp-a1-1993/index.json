@@ -1,0 +1,138 @@
+{
+ "ano": 1993,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 1993 o grupo se chamava Grupo 1.",
+ "noites": [
+  {
+   "id": "1993-02-21",
+   "nome": "Domingo, 21/02/1993",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1993",
+   "escolas": [
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Meio-dia, Barriga Vazia",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Do Império à Imperial",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Juventude, Caminhos Abertos",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "Oh! Linda",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Os Feios que me Desculpem Mas Beleza é Fundamental",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Identidade Brasil (Resgate da Identidade Cultural)",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "Se Me Der Eu Como",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-independente-da-vila-prudente",
+     "nome": "União Independente da Vila Prudente",
+     "enredo": "Dinheiro Vai, Dinheiro Vem e o Mundo Gira ao Meu Redor",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "A Saga do Melaço",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-sao-miguel",
+     "nome": "Unidos de São Miguel",
+     "enredo": "Sonho de Momo",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,199 @@
+{
+ "ano": 1963,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1963-02-24",
+   "nome": "Domingo, 24/02/1963",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1963/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "O Último baile imperial da Ilha Fiscal",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Do Oiapoque ao Chuí",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Três acontecimentos históricos",
+     "carnavalesco": "Gabriel do Nascimento",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Brasil turístico",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Vinte anos a serviço do carnaval",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-do-centenario",
+     "nome": "União do Centenário",
+     "enredo": "Uma página da história do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Ilusão de um bandeirante (A lenda da pedra verde)",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-de-bento-ribeiro",
+     "nome": "Acadêmicos de Bento Ribeiro",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-capela",
+     "nome": "Unidos da Capela",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Exaltação ao Barão do Rio Branco",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Reminiscências da música popular brasileira",
+     "carnavalesco": "Jorge Melodia e Pequenino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Costumes e tradição do Rio Grande do Sul",
+     "carnavalesco": "Válter Monteiro",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "As Três Capitais",
+     "carnavalesco": "Amaury Jório e Maurílio Silva",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    }
+   ]
+  }
+ ]
+}

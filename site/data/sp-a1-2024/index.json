@@ -1,0 +1,114 @@
+{
+ "ano": 2024,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2024 o grupo se chamava Grupo de Acesso 1.",
+ "noites": [
+  {
+   "id": "2024-02-11",
+   "nome": "Domingo, 11/02/2024",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2024",
+   "escolas": [
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Um causo arretado de um povo pra lá de valente... O cordel de um nordeste independente!",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Raiz afro mãe, meu Brasil bantu",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Cirandando a vida pra lá e pra cá. Sou Lia, sou Nenê, sou de Itamaracá",
+     "carnavalesco": "Fábio Gouveia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Pérola no encanto dos balaios das quebradeiras",
+     "carnavalesco": "André Marins",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Os encantos da raiz do Mandacaru",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Forjados na luta, guiados na coragem e sincretizados na fé: A Vila canta Ogum!",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Vovó Cici conta e o Grajaú canta: \" O mito da criação\"",
+     "carnavalesco": "Murilo Lobo",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Oyá Helena",
+     "carnavalesco": "Caio Araújo",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

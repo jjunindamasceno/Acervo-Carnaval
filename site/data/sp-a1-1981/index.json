@@ -1,0 +1,162 @@
+{
+ "ano": 1981,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 2",
+ "nota": "Segunda divisão do carnaval paulistano; em 1981 o grupo se chamava Grupo 2.",
+ "noites": [
+  {
+   "id": "1981-03-02",
+   "nome": "Segunda-feira, 02/03/1981",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1981",
+   "escolas": [
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "As Quatro Estações do Ano",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Revista Musicada",
+     "carnavalesco": "Vasco Ferrão",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "O Nosso Calendário",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "O Eldorado e as Amazonas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "O Sonho de um Imperador",
+     "carnavalesco": "",
+     "cores": [
+      "#e85d9e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "No País do Carnaval, um Carnaval de Fantasias",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Dorival Caymmi, \"O Cancioneiro da Bahia\"",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "paulistano-da-gloria",
+     "nome": "Paulistano da Glória",
+     "enredo": "Ecologia, Reino da Vida é Esplendor",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "principe-negro",
+     "nome": "Príncipe Negro",
+     "enredo": "Hoje Tem Feijoada",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-ipiranga",
+     "nome": "Acadêmicos do Ipiranga",
+     "enredo": "Maria, Maria na Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Moço de Prata, Vitória-régia no Carnaval",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Poromonhangaba, O Senhor dos Sonhos",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

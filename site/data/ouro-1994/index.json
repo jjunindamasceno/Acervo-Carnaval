@@ -1,0 +1,221 @@
+{
+ "ano": 1994,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1994-02-11",
+   "nome": "Sexta-feira, 11/02/1994",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1994/resultado/",
+   "escolas": [
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Assim caminha a humanidade",
+     "carnavalesco": "Beto Maia e Lu Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "independentes-de-cordovil",
+     "nome": "Independentes de Cordovil",
+     "enredo": "Garotinho vem... Sacudindo a Sapucaí",
+     "carnavalesco": "Paulo Cavalcanti e Robson Goulart",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "E agora eu, ao vivo e a cores",
+     "carnavalesco": "Reinaldo Valença",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Brajiru, meu Japão brasileiro",
+     "carnavalesco": "Paula Vannier",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "A rota dos mercadores",
+     "carnavalesco": "Albeci Pereira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Ao mestre com carinho (Homenagem a Fernando Pamplona)",
+     "carnavalesco": "Etevaldo Brandão e Sônia Regina",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Uma andorinha só não faz verão ou Aonde vai a corda vai a caçamba",
+     "carnavalesco": "Roberto Costa",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Magos da oitava maravilha",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1994-02-12",
+   "nome": "Sábado, 12/02/1994",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1994/resultado/",
+   "escolas": [
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Sapucaia Oroca",
+     "carnavalesco": "Márcio Billo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "canarios-das-laranjeiras",
+     "nome": "Canários das Laranjeiras",
+     "enredo": "Quem é bom já nasce feito",
+     "carnavalesco": "Sérgio Kautzman e Armando Martins",
+     "cores": [
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Copacabana, meu amor",
+     "carnavalesco": "Antônio Sérgio Carvalho e Maria José Fonseca (Zezé)",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Nélson Rodrigues, um beijo na Sapucaí",
+     "carnavalesco": "Miguel Falabella",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Humor pra dar e vender",
+     "carnavalesco": "Luis Fernando Abreu",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Entre festas e fitas",
+     "carnavalesco": "Jaime Cesário",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Conservatória, cidade serenata sambando na Sapucaí",
+     "carnavalesco": "Leandro Barbosa e José do Rio",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Da França tropical a Orfeu do Carnaval",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "nome": "Imperial",
+ "slug": "imperial",
+ "nomeLivro": "Imperial",
+ "presidente": "",
+ "cores": [
+  "#16140f",
+  "#ffffff"
+ ],
+ "enredo": "Feitiço e Magia",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [],
+  "autores": "",
+  "interprete": "",
+  "letra": [],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Resultado: 4º lugar"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=4508",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1990 (Grupo 1) – Imperial",
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "1990-02-25",
+ "noiteNome": "Domingo, 25/02/1990",
+ "ordem": 5
+}

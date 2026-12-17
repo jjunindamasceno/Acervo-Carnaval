@@ -1,0 +1,114 @@
+{
+ "ano": 2012,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2012 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2012-02-19",
+   "nome": "Domingo, 19/02/2012",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2012",
+   "escolas": [
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Um maluco do rock no samba beleza",
+     "carnavalesco": "Diego Tadeu",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Quem sabe muitas vezes não diz. Quem diz muitas vezes não sabe. Sabedoria é o segredo da vida !",
+     "carnavalesco": "Eduardo Félix",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Vamos fugir do juízo final...ainda há tempo ! Vamos ter juízo, afinal.",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Chica convida...no palácio da Nenê, a festa é para você !",
+     "carnavalesco": "Fernando Dias",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Guerreiros não morrem jamais ! São Jorge, olhai por nós... Salve Morro da Casa Verde, 50 anos de glória !!!",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Tente alcançar a lua, que no mínimo alcançará as estrelas",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Da arte do samba, nasci para a comunidade, defesa e essência. Sou guerreira !",
+     "carnavalesco": "Mauro Xuxa",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Meio ambiente  um caminho de solidariedade e sustentabilidade",
+     "carnavalesco": "Orlando Junior",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

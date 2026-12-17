@@ -1,0 +1,366 @@
+{
+ "ano": 1959,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Campeonato",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1959-02-08",
+   "nome": "Domingo, 08/02/1959",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1959/resultado/",
+   "escolas": [
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Homenagem à Saldanha da Gama",
+     "carnavalesco": "Gabriel do Nascimento",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Marechal Rondon",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aprendizes-da-gavea",
+     "nome": "Aprendizes da Gávea",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "alem-do-horizonte",
+     "nome": "Além do Horizonte",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-morro-azul",
+     "nome": "Unidos do Morro Azul",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-jacare",
+     "nome": "Unidos do Jacaré",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "uniao-do-catete",
+     "nome": "União do Catete",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-favela",
+     "nome": "Unidos da Favela",
+     "enredo": "Quatro vultos da Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "aprendizes-da-boca-do-mato",
+     "nome": "Aprendizes da Boca do Mato",
+     "enredo": "Machado de Assis",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Homenagem aos bombeiros",
+     "carnavalesco": "Henrique Cândido, Ulisses Burlamaque e Pequenino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "universitaria-de-rocha-miranda",
+     "nome": "Universitária de Rocha Miranda",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Lampião",
+     "carnavalesco": "Valter Monteiro",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "independentes-de-mesquita",
+     "nome": "Independentes de Mesquita",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "unidos-do-coqueiro",
+     "nome": "Unidos do Coqueiro",
+     "enredo": "Exaltação a Barão de Mauá",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Três Páginas da História do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "aprendizes-da-penha-circular",
+     "nome": "Aprendizes da Penha Circular",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "imperio-de-campo-grande",
+     "nome": "Império de Campo Grande",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "unidos-da-piedade",
+     "nome": "Unidos da Piedade",
+     "enredo": "Noite de núpcias",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Revista brasileira",
+     "carnavalesco": "Carmelita Brasil",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "unidos-da-vila-sao-luis",
+     "nome": "Unidos da Vila São Luís",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 26
+    },
+    {
+     "slug": "unidos-de-bento-ribeiro",
+     "nome": "Unidos de Bento Ribeiro",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 27
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 28
+    },
+    {
+     "slug": "unidos-da-congonha",
+     "nome": "Unidos da Congonha",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 29
+    }
+   ]
+  }
+ ]
+}

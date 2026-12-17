@@ -1,0 +1,115 @@
+{
+ "ano": 2026,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2026 o grupo se chamava Grupo de Acesso 1.",
+ "noites": [
+  {
+   "id": "2026-02-15",
+   "nome": "Domingo, 15/02/2026",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2026",
+   "escolas": [
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Princesas Nagô, rainhas do Brasil - A origem da fé, herança de Ketu!",
+     "carnavalesco": "Delmo de Moraes",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Do chão que alimenta à culinária que encanta: Brasil um banquete de sabores",
+     "carnavalesco": "Vinicius Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Anti-herói Brasil",
+     "carnavalesco": "Nicolas Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Pelas Mãos do Mensageiro do Axé, a Lição de Odu Obará: A Humildade",
+     "carnavalesco": "Rodrigo Meiners",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Encruzas: Nenê de corpo e alma no coração de São Paulo",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Valei-me Cangaceira Arretada, Maria que Abala a Gira Valente e Bonita que Vence Demanda",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Mariama, Mãe de todas as raças, de todas as cores, mãe de todos os cantos da Terra",
+     "carnavalesco": "Fabio Gouveia",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Ngoma, a primeira festa na manhã do mundo",
+     "carnavalesco": "Léo Cabral e Yuri Aguiar",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

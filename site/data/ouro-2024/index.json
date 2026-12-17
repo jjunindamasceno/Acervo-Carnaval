@@ -1,0 +1,223 @@
+{
+ "ano": 2024,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Ouro",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2024-02-09",
+   "nome": "Sexta-feira, 09/02/2024",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2024/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-do-parque-acari",
+     "nome": "União do Parque Acari",
+     "enredo": "Ilê Aiyê, 50 anos de luta e de resistência",
+     "carnavalesco": "André Trabuquine",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Sou Lia de Itamaracá cirandando a vida na beira do mar",
+     "carnavalesco": "Júnior Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Maracanaú: Bem-vindos ao maior São João do Planeta!",
+     "carnavalesco": "Alexandre Costa, Marcus do Val e Lino Sales",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Debret pintou, camelô gritou: compre 2 leve 3! Tudo para agradar o freguês!",
+     "carnavalesco": "Marcos Antonio Faleiros e Cristiano Bara",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Chão de devoção: orgulho ancestral",
+     "carnavalesco": "Marcos Paulo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "O esperançar do poeta",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-niteroi",
+     "nome": "Acadêmicos de Niterói",
+     "enredo": "Catopês – Um céu de fitas",
+     "carnavalesco": "Tiago Martins",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Tendendém - O axé do epô pupá",
+     "carnavalesco": "Renato Esteves,",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "2024-02-10",
+   "nome": "Sábado, 10/02/2024",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2024/resultado/",
+   "escolas": [
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "4 de dezembro",
+     "carnavalesco": "Thiago Avis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "A nossa luta continua",
+     "carnavalesco": "Rodrigo Almeida e Ricardo Hessez",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Nise - Reimaginação da loucura!",
+     "carnavalesco": "Nícolas Gonçalves",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Doum e Amora: crianças para transformar o mundo!",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "O Redentor do Sertão",
+     "carnavalesco": "Edson Pereira e Lucas Milato",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Que grande destino reservam pra você!",
+     "carnavalesco": "Bruno de Oliveira",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Jorge da Capadócia",
+     "carnavalesco": "Robson Goulart",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Ilú-ọba Ọ̀yọ́: a gira dos ancestrais",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

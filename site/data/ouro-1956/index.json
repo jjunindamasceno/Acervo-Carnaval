@@ -1,0 +1,281 @@
+{
+ "ano": 1956,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Campeonato",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1956-02-12",
+   "nome": "Domingo, 12/02/1956",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1956/resultado/",
+   "escolas": [
+    {
+     "slug": "alem-do-horizonte",
+     "nome": "Além do Horizonte",
+     "enredo": "Os Três Imortais",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "Exaltação a Princesa Isabel, a Redentora da Escravidão",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "cartolinhas-de-caxias",
+     "nome": "Cartolinhas de Caxias",
+     "enredo": "Sonho e Realidade",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Glória a Carlos Gomes",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Constituição de uma raça",
+     "carnavalesco": "Mário Pereira e Lilinho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Glória aos imortais do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Benfeitores da cidade em 1902",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "General Rondon, bandeirante do século XX",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "aprendizes-da-boca-do-mato",
+     "nome": "Aprendizes da Boca do Mato",
+     "enredo": "Principais riquezas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-do-barao",
+     "nome": "Unidos do Barão",
+     "enredo": "Brasil e seu Progresso",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Urbanização das Favelas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "recreio-de-inhauma",
+     "nome": "Recreio de Inhaúma",
+     "enredo": "Glória a Santos Dumont",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "indios-do-acau",
+     "nome": "Índios do Acaú",
+     "enredo": "Descoberta do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "imperio-de-jacarepagua",
+     "nome": "Império de Jacarepaguá",
+     "enredo": "Indígenas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "uniao-do-catete",
+     "nome": "União do Catete",
+     "enredo": "Três Páginas da História",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "Lei Áurea",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "imperio-de-campo-grande",
+     "nome": "Império de Campo Grande",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "unidos-do-jacare",
+     "nome": "Unidos do Jacaré",
+     "enredo": "Saudação aos Jornalistas Brasileiros",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "recreio-de-rocha-miranda",
+     "nome": "Recreio de Rocha Miranda",
+     "enredo": "Esperança do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "uniao-do-centenario",
+     "nome": "União do Centenário",
+     "enredo": "Palheta no Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Três Épocas",
+     "carnavalesco": "Gabriel Pena",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 22
+    }
+   ]
+  }
+ ]
+}

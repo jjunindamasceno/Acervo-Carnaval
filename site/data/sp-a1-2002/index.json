@@ -1,0 +1,114 @@
+{
+ "ano": 2002,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2002 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2002-02-10",
+   "nome": "Domingo, 10/02/2002",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2002",
+   "escolas": [
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Máscara o Símbolo do Imaginário Mágico da Face",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Baiana Guia: Festa, Lenda e Magia. Salvador Capital da Alegria",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Passo a Passo da Seda, O Caminhar",
+     "carnavalesco": "Pedro Luis Pinotti",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "A Magia dos Jardins da Verde e Rosa",
+     "carnavalesco": "Mauro de Oliveira e José Maria Zolesi",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Um Canto de Amor a Negra Mulher",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Automóvel \"A Máquina do Tempo\"",
+     "carnavalesco": "Eduardo Caetano e Jadir",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "A Verde Guerrilha da Paz",
+     "carnavalesco": "Hernani Siqueira e José Carlos Lisboa",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Monteiro Lobato, Da Fazenda Buquira (Taubaté-SP) Para o Mundo \"Um Homem Além do Seu Tempo\"",
+     "carnavalesco": "Gelson Coelho",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

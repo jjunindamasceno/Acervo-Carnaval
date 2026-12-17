@@ -1,0 +1,114 @@
+{
+ "ano": 1999,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 1999 o grupo se chamava Grupo 1.",
+ "noites": [
+  {
+   "id": "1999-02-14",
+   "nome": "Domingo, 14/02/1999",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1999",
+   "escolas": [
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Coisa Boa Todo Mundo Gosta",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Incas - Filhos do Império Sol",
+     "carnavalesco": "Henry Domingues Filho e Wagner Colzatto",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Lua, Luar... Conduza o Meu Caminhar",
+     "carnavalesco": "Adão Bahia Gonçalves",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Em Busca da Verdade e do Equilíbrio Surge uma Nova Era",
+     "carnavalesco": "José Vicente Pompeu dos Santos",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Viagens Extraordinárias",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Nosso Jardim de Cada Dia",
+     "carnavalesco": "José Maria Zolezi",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Os Fantasmas na Ópera do Theatro Municipal",
+     "carnavalesco": "Nilson Lourenço - \"Nilsinho\"",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Uma Lenda de Amor",
+     "carnavalesco": "Eduardo Félix",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

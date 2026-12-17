@@ -1,0 +1,212 @@
+{
+ "ano": 2026,
+ "competicao": "ouro",
+ "fonte": "Wikipédia / SRZD",
+ "grupo": "Série Ouro",
+ "nota": "O Galeria do Samba ainda não publicou as páginas das escolas de 2026: enredos, carnavalescos, ordem de desfile e classificação vêm da Wikipédia (Resultados do Carnaval do Rio de Janeiro em 2026), conferidos com o SRZD. Sinopses e sambas não estão disponíveis.",
+ "noites": [
+  {
+   "id": "2026-02-13",
+   "nome": "Sexta-feira, 13/02/2026",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2026",
+   "escolas": [
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "O Ar que Se Respira Agora Inspira Novos Tempos",
+     "carnavalesco": "Bruno de Oliveira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "O Sonho de um tal Pagode Russo nos Frevos do Meu Pernambuco",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-do-parque-acari",
+     "nome": "União do Parque Acari",
+     "enredo": "Brasiliana",
+     "carnavalesco": "Guilherme Estevão",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "As Coisas que Mamãe me Ensinou",
+     "carnavalesco": "Alexandre Costa, Lino Salles e Marcus do Val",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Kunhã-Eté, o Sopro Sagrado da Jurema",
+     "carnavalesco": "Lucas Milato",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Viva o Hoje! O Amanhã? Fica Pra Depois!",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Brasil Incógnito - O Que Os Seus Olhos Não Veem, A Minha Imaginação Reinventa",
+     "carnavalesco": "Alex Carvalho e Caio Cidrini",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2026-02-14",
+   "nome": "Sábado, 14/02/2026",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2026",
+   "escolas": [
+    {
+     "slug": "botafogo-samba-clube",
+     "nome": "Botafogo Samba Clube",
+     "enredo": "O Brasil que Floresce em Arte",
+     "carnavalesco": "Raphael Torres e Alexandre Rangel",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Salve Todas as Marias – Laroyê, Pombagiras!",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "A Gargalhada É o Xamego da Vida",
+     "carnavalesco": "Annik Salmon",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Ponciá Evaristo, Flor do Mulungu",
+     "carnavalesco": "Renato Esteves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Tata Tancredo - O Papa Negro no Terreiro do Estácio",
+     "carnavalesco": "Marcus Paulo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "Berenguendéns e Balangandãs",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Das Mais Antigas da Vida, o Doce e Amargo Beijo da Noite",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Tamborzão – O Rio é Baile! O Poder é Black!",
+     "carnavalesco": "Nicolas Gonçalves",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

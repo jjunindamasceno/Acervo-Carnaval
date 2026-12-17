@@ -1,0 +1,116 @@
+{
+ "ano": 2027,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2027 o grupo se chamava Grupo de Acesso 1. Carnaval ainda não aconteceu: ordem, enredos e sambas vêm da SASP; o resultado entra depois dos desfiles.",
+ "noites": [
+  {
+   "id": "2027-02-07",
+   "nome": "Domingo, 07/02/2027",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2027",
+   "escolas": [
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Se o Rio Muda de Curso Poderá Mudar o Curso da História (Reedição de 2003)",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "O Auto do Boi  Morte e Ressurreição da Lenda do Touro Negro no Reino de Guaré  histórias de resistência do boi que pintou a cara de preto, colocou a estrela na testa e foi farrar em noite de São João",
+     "carnavalesco": "Fábio Gouveia",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Mar de Rosas (Reedição de 2005)",
+     "carnavalesco": "Yago Duarte e Bruno de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Águia na Encantaria de Fés, Folguedos e Milagres que Deságuam no Sertão",
+     "carnavalesco": "Leandro Barboza",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Sonho e Realidade no Circo da Vida (Reedição de 2005)",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Ruth Rocha - A Palavra que ensina a criança a voar!",
+     "carnavalesco": "Rodrigo Meiners",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Reconto Minha Fé: O Conto de um Ponto Catimbozeiro",
+     "carnavalesco": "Ulisses Bará",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Sob As Bençãos de Xangô a Coroação do Príncipe Reinaldo",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ],
+ "previa": true
+}

@@ -1,0 +1,234 @@
+{
+ "ano": 1953,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Campeonato",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1953-02-15",
+   "nome": "Domingo, 15/02/1953",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1953/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Glória à música brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "independentes-do-rio",
+     "nome": "Independentes do Rio",
+     "enredo": "A história do café no Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "paraiso-das-baianas",
+     "nome": "Paraíso das Baianas",
+     "enredo": "Glória à música popular brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-piedade",
+     "nome": "Unidos da Piedade",
+     "enredo": "Abençoada terra",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "independentes-da-serra",
+     "nome": "Independentes da Serra",
+     "enredo": "Regresso da FEB",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-congonha",
+     "nome": "Unidos da Congonha",
+     "enredo": "Cadetes da Escola Naval",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Benjamin Constant",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-dos-arcos",
+     "nome": "Unidos dos Arcos",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "coracoes-da-liberdade",
+     "nome": "Corações da Liberdade",
+     "enredo": "Chico Viola",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-do-jacare",
+     "nome": "Unidos do Jacaré",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-do-barao",
+     "nome": "Unidos do Barão",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "verde-e-amarelo",
+     "nome": "Verde e Amarelo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "mocidade-de-um-paraiso",
+     "nome": "Mocidade de Um Paraíso",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-do-leme",
+     "nome": "Unidos do Leme",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "A voz do violão",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "imperio-do-grotao",
+     "nome": "Império do Grotão",
+     "enredo": "Pedro I",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "recreio-da-mocidade",
+     "nome": "Recreio da Mocidade",
+     "enredo": "O artifício de Anhanguera",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "unidos-do-maranga",
+     "nome": "Unidos do Marangá",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    }
+   ]
+  }
+ ]
+}

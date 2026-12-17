@@ -1,0 +1,139 @@
+{
+ "ano": 1996,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1996-02-17",
+   "nome": "Sábado, 17/02/1996",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1996/resultado/",
+   "escolas": [
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Yara cigana, canta, dança e toca, é Rio, é rua, é Carioca",
+     "carnavalesco": "Colaboarra, André Machado, Salomé e Reinaldo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Anjo azul",
+     "carnavalesco": "Luis Fernando Abreu",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "As Icamiabas",
+     "carnavalesco": "Jerônimo Guimarães e Orlando Júnior",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Elba Popular Brasileira",
+     "carnavalesco": "Jorge Nova",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Dos brasões do reino de Portugal, ao esplendor da bandeira nacional",
+     "carnavalesco": "Rosângela e Renato Dias",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Do reclame ao merchandising, a história da propaganda no Brasil",
+     "carnavalesco": "Paula Vannier",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Ribalta - Luz, Sonho e Ilusão",
+     "carnavalesco": "Albeci Pereira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Se a Canoa não Virar, a São Clemente Chega Lá",
+     "carnavalesco": "Roberto Costa",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Bahia com muito amor",
+     "carnavalesco": "Gil Ricon",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "A Lavagem do Bonfim - Escola não desfilou",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

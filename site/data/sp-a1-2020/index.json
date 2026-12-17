@@ -1,0 +1,115 @@
+{
+ "ano": 2020,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2020 o grupo se chamava Grupo de Acesso 1.",
+ "noites": [
+  {
+   "id": "2020-02-23",
+   "nome": "Domingo, 23/02/2020",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2020",
+   "escolas": [
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "No coração da floresta nascem estrelas que brilham no meu carnaval",
+     "carnavalesco": "Murilo Lobo",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "O Presente da Deusa e o Brinde da Águia",
+     "carnavalesco": "Zilkson Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Utopia - É preciso acreditar",
+     "carnavalesco": "Fábio Gouveia",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Das Savanas Africanas Às Savanas de Itaquera Sou África! O Berço do Mundo. Leões de Uma Força Abençoada",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "A Ópera negra de Abdias Nascimento",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Faces de Anysio, o Eterno Chico. sorrir é E sempre será o melhor remédio",
+     "carnavalesco": "Dione Leite",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Ajayô Carlinhos Brown - \"Candomblés\" Tambores e batuques ancestrais",
+     "carnavalesco": "Cláudio Cavalcante - \"Cebola\"",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Vai-Vai de corpo e álamo",
+     "carnavalesco": "Chico Spinoza",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

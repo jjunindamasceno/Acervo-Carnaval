@@ -1,0 +1,139 @@
+{
+ "ano": 2008,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2008-02-02",
+   "nome": "Sábado, 02/02/2008",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2008/resultado/",
+   "escolas": [
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "A história do futuro",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2008/estacio-de-sa/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "É hoje o dia!",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2008/uniao-da-ilha/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Mercedes Baptista, de passo a passo, um passo",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2008/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Apresento-lhes com louvor, meu pai querido, D. João VI",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/ouro-2008/lins-imperial/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Duzentos anos da corte real nos jardins da família imperial",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2008/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "De Santo Antônio de Sá ao pólo petroquímico, Itaboraí... Uma terra abençoada!",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2008/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Da abertura dos Portos à cidade do porto, Itaguaí - uma história real",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "É chegado a Portugal o tempo de padecer, se te oprime a cruel França, sorte melhor hás de ter",
+     "carnavalesco": "Léo Morais e Sérgio Silva",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Rocinha é minha vida... Nordeste é minha história",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2008/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Taí, eu fiz tudo pra você gostar de mim",
+     "carnavalesco": "Márcia Lávia",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2008/imperio-serrano/capa-enredo.webp",
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,183 @@
+{
+ "ano": 2018,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2018-02-09",
+   "nome": "Sexta-feira, 09/02/2018",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "A travessia da Calunga Grande e a nobreza negra no Brasil",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Olubajé - Um banquete para o rei",
+     "carnavalesco": "Jorge Caribé e Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Ritualis",
+     "carnavalesco": "Petterson Alves",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Rainhas do rádio - Nas ondas da emoção, o Tigre coroa as divas da canção!",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/porto-da-pedra/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Renascer de flechas e de lobos",
+     "carnavalesco": "Raphael Torres e Alexandre Rangel",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "No pregão da folia sou comerciante da alegria e com a Estácio boto banca na Avenida!",
+     "carnavalesco": "Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/estacio-de-sa/capa-enredo.webp",
+     "ordem": 6
+    }
+   ]
+  },
+  {
+   "id": "2018-02-10",
+   "nome": "Sábado, 10/02/2018",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/",
+   "escolas": [
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Bravos Malês! A Saga de Luiza Mahin",
+     "carnavalesco": "Marco Antônio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "No voo mágico da esperança, quem acredita, sempre alcança!",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Vira a cabeça, pira o coração – Loucos gênios da criação",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/viradouro/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Madeira matriz",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "O rei que bordou o mundo",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Mojú, Magé, Majubá - Sinfonias e Batuques",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Eldorado submerso: Delírio Tupi-Parintintin",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2018/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

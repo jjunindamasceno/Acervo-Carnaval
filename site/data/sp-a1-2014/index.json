@@ -1,0 +1,114 @@
+{
+ "ano": 2014,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2014 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2014-03-02",
+   "nome": "Domingo, 02/03/2014",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2014",
+   "escolas": [
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "De onde vem a alegria dessa gente?",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "O bicho vai pegar... medos",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "A beleza é imperfeita e a loucura é genial !",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "O quilombo Camisa Verde e Branco está em festa! \"Vamos celebrar 100 anos de histórias, lutas e glórias\"",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Os quatro deuses encantados sob as bençãos de São Caetano do Sul",
+     "carnavalesco": "Fernando Dias",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Nos meus 60 anos de alegria, sou Vila Maria e faço a festa resgatando do passado brinquedos e brincadeiras de criança",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Bem Aventurados sejam os perseguidos pela justiça dos homens, pois deles será o reino dos céus",
+     "carnavalesco": "Troy Olivieri",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Xirê! Louvação aos orixás",
+     "carnavalesco": "Eduardo Félix",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

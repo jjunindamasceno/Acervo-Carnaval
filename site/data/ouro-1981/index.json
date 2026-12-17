@@ -1,0 +1,162 @@
+{
+ "ano": 1981,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1B",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1981-03-02",
+   "nome": "Segunda-feira, 02/03/1981",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1981/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Mauricéia em noite de festa",
+     "carnavalesco": "Edson Machado",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Amazonas, verde que te quero verde",
+     "carnavalesco": "José Lima Galvão",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Amor, sublime amor",
+     "carnavalesco": "Roberto D'Rodrigues",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "De Daomé a São Luis, a pureza Mina Jêje",
+     "carnavalesco": "Luiz Fernando Reis, Therezinha Monte e Ricardo Luiz",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Ou isto ou aquilo",
+     "carnavalesco": "Geraldo Cavalcanti",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Cataratas do Iguaçu",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Rudá, o deus do amor",
+     "carnavalesco": "Adalberto Sampaio",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "É hoje, a história do carnaval",
+     "carnavalesco": "Ernesto Nascimento",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Meu padim pade Ciço",
+     "carnavalesco": "José Félix Garcez Netto",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "O imperador de Parada de Lucas",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Quem diria, da monarquia à boemia ao esplendor da Praça Tiradentes",
+     "carnavalesco": "Ney Ayan e Gil Costa",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Dos balões aos aviões",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

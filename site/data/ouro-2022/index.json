@@ -1,0 +1,208 @@
+{
+ "ano": 2022,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Ouro",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2022-04-20",
+   "nome": "Quarta-feira, 20/04/2022",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/",
+   "escolas": [
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "33, Destino Dom Pedro II",
+     "carnavalesco": "Marco Antonio Falleiros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Onilé Cubango",
+     "carnavalesco": "João Vítor Araújo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2022/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Santa Dulce dos Pobres – O anjo bom da Bahia",
+     "carnavalesco": "Guilherme Diniz e Rodrigo Marques",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Meu tempo é agora!",
+     "carnavalesco": "Annik Salmon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "O vendedor de orações",
+     "carnavalesco": "Cahe Rodrigues e Severo Luzardo",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2022/uniao-da-ilha/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Deu Castor na cabeça!",
+     "carnavalesco": "Clécio Régis e Marcus Paulo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Visões Xamânicas",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2022-04-21",
+   "nome": "Quinta-feira, 21/04/2022",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/",
+   "escolas": [
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Mussum pra sempris - Traga o mé que hoje com a Lins vai ter muito samba no pé!",
+     "carnavalesco": "Eduardo Gonçalves e Ray Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "A meia-noite dos tambores silenciosos",
+     "carnavalesco": "Lucas Milato",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Cobra-coral, Papagaio Vintém vesti Rubro Negro não tem pra ninguém!",
+     "carnavalesco": "Wagner Gonçalves e Mauro Leite",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Axé Milton Gonçalves! No Catupé da Santa Cruz",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Iroko – é tempo de Xirê",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2022/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Pequena África: da escravidão ao pertencimento, camadas de memórias entre o mar e o morro",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Samba de Quilombo: a resistência pela raiz",
+     "carnavalesco": "Guilherme Estevão",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Mangangá",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2022/imperio-serrano/capa-enredo.webp",
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

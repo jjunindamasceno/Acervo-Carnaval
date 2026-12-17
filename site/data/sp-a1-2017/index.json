@@ -1,0 +1,115 @@
+{
+ "ano": 2017,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2017 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2017-02-26",
+   "nome": "Domingo, 26/02/2017",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2017",
+   "escolas": [
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Para bom entendedor um pingo é letra e o símbolo uma palavra!",
+     "carnavalesco": "Eduardo Félix",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Babalotim - A História dos Afoxés (Reedição de 1989)",
+     "carnavalesco": "Rodrigo Cadete",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "A Revolta da Chibata: Luta, Coragem e Bravura! João Cândido um Sonho de Liberdade",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "É Mentira!",
+     "carnavalesco": "Vinícius Freitas",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Vim, vi e venci! A Saga Artística de um Semideus",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Ipiranga, Berço Esplêndido de um Povo Heroico",
+     "carnavalesco": "Mauro Xuxa",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Luz, câmera, ação... A Colorado apresenta a roliúde no sertão",
+     "carnavalesco": "Leonardo Catta Preta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Pérola Negra Ergue as Mangas e Coloca as Mãos na Massa",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

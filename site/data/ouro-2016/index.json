@@ -1,0 +1,196 @@
+{
+ "ano": 2016,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2016-02-05",
+   "nome": "Sexta-feira, 05/02/2016",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Nova Roma é Brasil, Brasil é Rocinha!",
+     "carnavalesco": "Alex de Oliveira",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Ogum",
+     "carnavalesco": "Marco Antônio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Palhaço Carequinha, paixão e orgulho de São Gonçalo. Tá certo ou não tá?",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/porto-da-pedra/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Diz mata! Digo verde. A natureza veste a incerteza. E o amanhã?",
+     "carnavalesco": "Lucas Pinto e Lane Santana",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "O Alabê de Jerusalém, a saga de Ogundana!",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Ibejís - Nas brincadeiras de criança: os orixás que viraram santos no Brasil",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O tempo ruge, A Sapucaí é grande e o Império aplaude o Felomenal!",
+     "carnavalesco": "Junior Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2016-02-06",
+   "nome": "Sábado, 06/02/2016",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Corações mamulengos!",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "A farra do boi",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2016/paraiso-do-tuiuti/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Cacá Diegues - Retratos de um Brasil em cena!",
+     "carnavalesco": "Márcio Puluker",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Silas canta Serrinha!",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/imperio-serrano/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Tem gringo no samba!",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "O quinto dos infernos!",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Um banho de mar à fantasia",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2016/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "ano": 1999,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1999-02-13",
+   "nome": "Sábado, 13/02/1999",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1999/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "O meu cabelo não nega",
+     "carnavalesco": "Jorge Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Jacarezinho canta e se encanta com os mistérios do Senhor da Luz",
+     "carnavalesco": "Cláudio Domingos e Everton Jesus",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Abraham Medina em noite de gala",
+     "carnavalesco": "Fábio Ancillotti e Lucas Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "No palco da alegria, Molejão é rei nesta folia",
+     "carnavalesco": "Eduardo Silva",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Sargentelli, Lenda Viva do Ziriguidum",
+     "carnavalesco": "Nêgo Wando e Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "O dono da terra",
+     "carnavalesco": "Oswaldo Jardim",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Horas... Eras de glórias... E outras histórias...",
+     "carnavalesco": "Alex de Sousa e Ernesto Nascimento",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "E na farofa do confete, tem limão, tem serpentina",
+     "carnavalesco": "Gilberto Muniz",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Tempero, uma pitada na história",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "No passo do Compasso, a Estácio no Sapatinho",
+     "carnavalesco": "Lilian Rabelo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "O Samba é a Minha Voz",
+     "carnavalesco": "Edigley Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    }
+   ]
+  }
+ ]
+}

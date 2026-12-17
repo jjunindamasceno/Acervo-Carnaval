@@ -1,0 +1,183 @@
+{
+ "ano": 2019,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2019-03-01",
+   "nome": "Sexta-feira, 01/03/2019",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2019/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Oferendas!",
+     "carnavalesco": "Guilherme Diniz e Rodrigo Marques",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Saravá, Umbanda!",
+     "carnavalesco": "Marco Antônio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Bananas para o preconceito",
+     "carnavalesco": "Juninho Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Ruth de Souza – Senhora liberdade, abre as asas sobre nós",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Qualquer semelhança não terá sido mera coincidência",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "O frasco do bandoleiro (baseado num causo com a boca na botija)",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Não se meta com minha fé, acredito em quem quiser",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2019-03-02",
+   "nome": "Sábado, 02/03/2019",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2019/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Do ventre da terra, raízes para o mundo",
+     "carnavalesco": "Alex de Oliveira e Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Dois de fevereiro no Rio Vermelho",
+     "carnavalesco": "Raphael Torres e Alexandre Rangel",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "A fé que emerge das águas",
+     "carnavalesco": "Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/estacio-de-sa/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Antônio Pitanga, um negro em movimento",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/porto-da-pedra/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Império do Café, o Vale da Esperança!",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Igbá Cubango – a alma das coisas e a arte dos milagres",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2019/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 6
+    }
+   ]
+  }
+ ]
+}

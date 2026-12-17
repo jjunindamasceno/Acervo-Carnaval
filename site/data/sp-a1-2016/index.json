@@ -1,0 +1,127 @@
+{
+ "ano": 2016,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2016 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2016-02-07",
+   "nome": "Domingo, 07/02/2016",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2016",
+   "escolas": [
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Bakhita",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Travessias de Milton Nascimento - todo artista tem de ir aonde o povo está",
+     "carnavalesco": "Cláudio Cavalcante - \"Cebola\"",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Transformando a quimica da Vida",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Mvemba-a-Nzinga  Dom Afonso I, um Rei Cristão no Império Africano do Congo",
+     "carnavalesco": "Marcello Portella",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Nas águas sagradas de Oxum, Iemanjá e Oxalá, Camisa Verde dá um banho de alegria !",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Mato Grosso - Uma Mancha Verde no coração do Brasil",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "A Imperador reluz esperança com Dom Quixote de La Mancha",
+     "carnavalesco": "Fábio Gouveia",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Rainhas de todos nós, mulheres guerreiras! Ê, Baiana... Com suas bênçãos, a Leandro conta sua história e celebra o centenário do samba.",
+     "carnavalesco": "Rodrigo Cadete",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "O que conta no faz de conta",
+     "carnavalesco": "Alex Fão",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 9
+    }
+   ]
+  }
+ ]
+}

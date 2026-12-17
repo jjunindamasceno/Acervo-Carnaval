@@ -1,0 +1,164 @@
+{
+ "ano": 2001,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2001-02-24",
+   "nome": "Sábado, 24/02/2001",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2001/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Em Azul e Branco, Meu Coração se Deixou Levar",
+     "carnavalesco": "Edigley Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Allah-la-ô, um Carnaval das Arábias",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Goiá tacá amopí - O campo das delícias",
+     "carnavalesco": "Luiz Marques",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Estado maravilhoso cheios de encantos mil",
+     "carnavalesco": "Ricardo Pavão, depois Jorge Caribé",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Mário Lago, na Rolança do Tempo, uma Vida de Histórias",
+     "carnavalesco": "Fernando Alvarez",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "E aí Tem Patrocínio ? Tenho, José",
+     "carnavalesco": "Jorge Cunha e Paulo Trabachini",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Região dos Lagos, a Inocentes é folia na terra do sal e do sol",
+     "carnavalesco": "Cristiane Costa",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "A São Clemente Mostrou, e Nada Mudou nesse Brasil Gigante",
+     "carnavalesco": "Sônia Regina",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Um sonho possível: crescer e viver! Agora é lei",
+     "carnavalesco": "Caê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Macaé, a princesinha do Atlântico",
+     "carnavalesco": "Arialdo Vilaça",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Da Vila Olímpica à Villa Rica, Chiquinho da Mangueira, um Exemplo de Vida",
+     "carnavalesco": "Paula Vannier",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Orun-Ayê",
+     "carnavalesco": "Guilherme Alexandre",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

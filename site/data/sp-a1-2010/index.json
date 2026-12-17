@@ -1,0 +1,115 @@
+{
+ "ano": 2010,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2010 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2010-02-14",
+   "nome": "Domingo, 14/02/2010",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2010",
+   "escolas": [
+    {
+     "slug": "flor-de-liz",
+     "nome": "Flor de Liz",
+     "enredo": "Sete",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "O Vôo da Águia Sobre as Terras do Uirapuru",
+     "carnavalesco": "José Carlos Lisboa",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "O Beijo",
+     "carnavalesco": "Sidinho Ramos",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "De Quem é Essa Bola?",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "A Água Nossa de Cada Dia. A Pureza da Águia é a Essência de Nossas Vidas!",
+     "carnavalesco": "Delmo Moraes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Renovação... Assim Caminha a Humanidade",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Tô no Jogo, Me Respeite!",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "São Paulo, Olhai Por Nós",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

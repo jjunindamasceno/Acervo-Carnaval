@@ -1,0 +1,162 @@
+{
+ "ano": 1979,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 2",
+ "nota": "Segunda divisão do carnaval paulistano; em 1979 o grupo se chamava Grupo 2.",
+ "noites": [
+  {
+   "id": "1979-02-26",
+   "nome": "Segunda-feira, 26/02/1979",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1979",
+   "escolas": [
+    {
+     "slug": "filhotes-da-x-9",
+     "nome": "Filhotes da X-9",
+     "enredo": "Tia Inês, Minha Querida Madrinha",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "renascenca-da-lapa",
+     "nome": "Renascença da Lapa",
+     "enredo": "A Fé de Deus Com Alegria",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-lapeano",
+     "nome": "Império Lapeano",
+     "enredo": "Datas Imortais",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Homenagem ao Rei da Voz",
+     "carnavalesco": "",
+     "cores": [
+      "#e85d9e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "folha-azul-dos-marujos",
+     "nome": "Folha Azul dos Marujos",
+     "enredo": "Festa dos Orixás",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "A Lavagem do Bonfim - a Maior Festa Baiana",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "principe-negro",
+     "nome": "Príncipe Negro",
+     "enredo": "O Ajuricaba Filho da Amazônia",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Embu no Tempo da Assombração",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Estou falando de Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-ipiranga",
+     "nome": "Acadêmicos do Ipiranga",
+     "enredo": "Festas Populares da Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Folguedos de uma Raça",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "falcao-do-morro-itaquerense",
+     "nome": "Falcão do Morro Itaquerense",
+     "enredo": "Alma Sonora Brasileira - Maestro Villa Lobos",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

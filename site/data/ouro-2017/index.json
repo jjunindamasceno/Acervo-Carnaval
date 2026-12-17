@@ -1,0 +1,196 @@
+{
+ "ano": 2017,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2017-02-24",
+   "nome": "Sexta-feira, 24/02/2017",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Zezé Motta - A deusa de ébano!",
+     "carnavalesco": "Márcio Puluker",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Vou festejar com Beth Carvalho, a Madrinha do Samba",
+     "carnavalesco": "Marco Antônio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "E todo menino é um Rei",
+     "carnavalesco": "Jorge Silveira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/viradouro/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O último dos profetas",
+     "carnavalesco": "Junior Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "O importante é ser feliz e mais nada!",
+     "carnavalesco": "Leandro Mourão e Vitor Mourão",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "É! O moleque desceu o São Carlos, pegou um sonho e partiu com a Estácio!",
+     "carnavalesco": "Chico Spinoza e Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/estacio-de-sa/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Vou levar somente o que couber no bolso e no coração... uma viagem de sabedoria além da imaginação",
+     "carnavalesco": "Lane Santana, Munir Nicolau e Wladimir Morellembaum",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2017-02-25",
+   "nome": "Sábado, 25/02/2017",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "No saçarico do Marquês, tem mais um freguês. Viriato Ferreira",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Versando Nogueira nos cem anos do ritmo que é nó na madeira!",
+     "carnavalesco": "Lucio Sampaio",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Vilões - o verso do inverso",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Meu quintal é maior do que o mundo",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/imperio-serrano/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Ossaim: o poder da cura",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "O papel e o mar",
+     "carnavalesco": "Raphael Torres e Alexandre Rangel",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "O Abre-alas que as Marchinhas vão passar! Porto da Pedra é quem vai ganhar... seu coração!",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2017/porto-da-pedra/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

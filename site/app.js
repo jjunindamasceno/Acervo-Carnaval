@@ -88,7 +88,7 @@ document.addEventListener("pointerdown", ev => {
   const [y, slug] = a.getAttribute("href").replace(/^#\/?/, "").split("/");
   if (y === "escola") { getJSON(cidadeDoAno().slug === "sp" ? "data/titulos-sp.json" : "data/titulos.json").catch(() => {}); return; }
   if (y === "academia") { getJSON("data/academia.json").catch(() => {}); return; }
-  if (!/^(sp-)?\d{4}$/.test(y || "")) return;
+  if (!RX_CHAVE.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
   if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
 }, { passive: true });
@@ -105,13 +105,19 @@ const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspect
 /* cidades e competições do acervo; novas competições (Série Ouro, Acesso…) entram em "competicoes" */
 const CIDADES = [
   /* ok: true quando a competição já tem carnavais no acervo; as demais aparecem como "em breve" */
-  { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", ok: true }, { nome: "Série Ouro" }] },
-  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial", ok: true }, { nome: "Acesso 1" }] },
+  { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", ok: true, prefixo: "" }, { nome: "Série Ouro", ok: true, prefixo: "ouro-", desde: "2ª divisão" }] },
+  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial", ok: true, prefixo: "sp-" }, { nome: "Acesso 1", ok: true, prefixo: "sp-a1-", desde: "2ª divisão" }] },
 ];
-/* anos de SP usam a chave "sp-AAAA" (pasta data/sp-AAAA); os do Rio são só o número */
+/* chaves de ano (pasta data/<chave>): RJ Grupo Especial "AAAA", Série Ouro "ouro-AAAA";
+   SP Grupo Especial "sp-AAAA", Acesso 1 "sp-a1-AAAA" */
 const cidadeDe = a => String(a).startsWith("sp-") ? CIDADES[1] : CIDADES[0];
 const cidadeDoAno = () => cidadeDe(year);
-const anoNum = a => String(a).replace(/^sp-/, "");
+const compIdx = a => /^(ouro-|sp-a1-)/.test(String(a)) ? 1 : 0;
+const compDe = a => cidadeDe(a).competicoes[compIdx(a)];
+const anoNum = a => String(a).replace(/^(sp-)?(a1-|ouro-)?/, "");
+const RX_CHAVE = /^(sp-(a1-)?|ouro-)?\d{4}$/;
+/* trilha: Acervo › Cidade › [competição de acesso] › ano */
+const trilhaAno = (a, link = true) => `<a href="#/">Acervo</a> › <a href="#/${cidadeDe(a).slug}">${cidadeDe(a).nome}</a> › ${compIdx(a) ? `${esc(compDe(a).nome)} › ` : ""}${link ? `<a href="#/${a}">${anoNum(a)}</a>` : anoNum(a)}`;
 
 /* serpentinas em movimento contínuo + confetes caindo */
 function festa() {
@@ -292,7 +298,7 @@ async function renderCidade(cid, anos) {
     <div class="cid-barra"></div>
   </section>
   <section class="years comps">
-    ${cid.competicoes.map(k => { if (!k.ok) return `
+    ${cid.competicoes.map((k, ki) => { if (!k.ok) return `
     <div class="sub comp breve"><div class="comp-sum"><span class="sub-tit"><strong>${esc(k.nome)}</strong><span>em breve no acervo</span></span></div></div>`;
       const row = ([a, i]) => {
       const esc_ = i.noites.flatMap(n => n.escolas);
@@ -303,7 +309,7 @@ async function renderCidade(cid, anos) {
         ${camps.length ? `<span class="year-champ" style="--sc1:${coresDe(camps[0].slug, camps[0].cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : i.previa ? `<span class="year-champ breve"><small>Campeã</small><strong>em breve</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; };
-      const todos = idxs.slice().reverse(), recentes = [], antigos = todos;
+      const todos = idxs.filter(([a]) => compIdx(a) === ki).reverse(), recentes = [], antigos = todos;
       const dec = a => Math.floor(+anoNum(a) / 10) * 10, decadas = [...new Set(antigos.map(([a]) => dec(a)))];
       const corpo = recentes.map(row).join("") + decadas.map((d, n) => { const l = antigos.filter(([a]) => dec(a) === d);
         return `<details class="sub decada"${n === 0 ? " open" : ""}><summary><span class="sub-tit"><strong>Anos ${d}</strong><span>${l.length} ${l.length > 1 ? "carnavais" : "carnaval"} · ${anoNum(l[l.length - 1][0])}–${anoNum(l[0][0])}</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo">${l.map(row).join("")}</div></details>`; }).join("");
@@ -323,9 +329,9 @@ async function renderYear() {
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
   app.innerHTML = `
   <section class="year-head">
-    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › ${anoNum(year)}</div>
-    <h1>Carnaval ${anoNum(year)}</h1>
-    <p class="lead">${esc(idx.grupo || "Grupo Especial")}</p>
+    <div class="crumbs">${trilhaAno(year, false)}</div>
+    <h1>Carnaval ${anoNum(year)}${compIdx(year) ? ` <span class="h1-comp">${esc(compDe(year).nome)}</span>` : ""}</h1>
+    ${(idx.grupo || "Grupo Especial") !== compDe(year).nome ? `<p class="lead">${esc(idx.grupo || "Grupo Especial")}</p>` : ""}
     ${idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : ""}
   </section>
   <section class="bloco">
@@ -508,17 +514,23 @@ function resultadoHTML(ap, idx, fotos) {
 async function renderTitulos(slug, anos) {
   const SP = cidadeDoAno().slug === "sp";
   const [tit, imgs, idx] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`)]);
-  const info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
+  let info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
+  for (const a of anos.slice().reverse()) {
+    if (info) break;
+    if (cidadeDe(a) !== cidadeDoAno()) continue;
+    const ix = await getJSON(`data/${a}/index.json`).catch(() => null);
+    info = ix && ix.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
+  }
   if (!info) throw new Error("escola não encontrada");
   const lista = (tit.escolas[slug] || []).slice().sort((a, b) => b.ano - a.ano);
   const c = coresDe(slug, info.cores), cor = corLinha(slug, info.cores);
-  const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => (SP ? /^sp-\d+$/ : /^\d+$/).test(a)).sort().reverse().map(a => (imgs[a][slug] || {}).escudo).find(Boolean);
+  const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno()).sort((x, y) => anoNum(y) - anoNum(x)).map(a => (imgs[a][slug] || {}).escudo).find(Boolean);
   document.title = `${info.nome} · títulos · Acervo Carnaval`;
   clearSchoolColors();
   const nAnos = new Set(lista.map(t => t.ano)).size;
   app.innerHTML = `
   <section class="tit-head" style="--sc1:${cor}">
-    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › <a href="#/${year}">${anoNum(year)}</a> › Títulos</div>
+    <div class="crumbs">${trilhaAno(year)} › Títulos</div>
     <div class="tit-id">
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
@@ -627,12 +639,12 @@ async function renderSchool(slug, tab, item) {
     <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2}">
       <section class="school-hero"><div class="inner">
         <div>
-          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › <a href="#/${year}">${anoNum(year)}</a> › ${esc(e.noiteNome)}${e.ordem ? ` · ${e.ordem}ª escola` : ""}</div>
+          <div class="crumbs">${trilhaAno(year)} › ${esc(e.noiteNome)}${e.ordem ? ` · ${e.ordem}ª escola` : ""}</div>
           <h1>${esc(e.nome)}</h1>
           <p class="enredo">“${esc(e.enredo)}”</p>
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
             <span class="pos">${e.classif.pos === 1 || e.classif.campea ? "Campeã" : `${e.classif.pos}º lugar`}</span>
-            <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
+            <span class="pts">${e.classif.pontos ? `${esc(e.classif.pontos)} pontos` : ""}${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 && !compIdx(year) && +anoNum(year) >= 1984 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
           </div>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
           <dl>
             ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>` : ""}

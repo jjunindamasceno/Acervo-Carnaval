@@ -1,0 +1,53 @@
+{
+ "nome": "Fio de Ouro",
+ "slug": "fio-de-ouro",
+ "nomeLivro": "Fio de Ouro",
+ "presidente": "",
+ "cores": [
+  "#3a3a3a",
+  "#ffffff"
+ ],
+ "enredo": "São Paulo, Rei do Café",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [],
+  "autores": "",
+  "interprete": "",
+  "letra": [],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Resultado: 1º lugar, 9 pontos"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14910",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1977 (Grupo 2) – Fio de Ouro",
+  "fonteLetra": "da página da escola no acervo da SASP (1977)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "desfile",
+ "noiteNome": "Desfile",
+ "ordem": 11
+}

@@ -25,7 +25,7 @@ def escola(html):
         if l == "FICHA TÉCNICA": sec = "ficha"; k += 1; continue
         if l == "SAMBA DE ENREDO": sec = "samba"; k += 1; continue
         if l == "SINOPSE DO ENREDO": sec = "sinopse"; k += 1; continue
-        if l.startswith("OUTRAS PÁGINAS"): break
+        if l.startswith("OUTRAS PÁGINAS") or l == "Resultado do Carnaval": break  # barra lateral: fim do conteúdo da escola
         if sec == "campos" and l.lower() in CAMPOS and k + 1 < len(L):
             d["campos"][l.lower()] = L[k + 1]; k += 2; continue
         if sec == "ficha" and k + 1 < len(L) and l == l.lower() and L[k + 1] not in FIM:
@@ -38,10 +38,16 @@ def escola(html):
         elif sec == "sinopse": d["sinopse"].append(l)
         k += 1
     return d
-def resultado(html):
-    """Primeira tabela (grupo principal): título do grupo, linha liga/datas/local, nota de contexto, linhas."""
-    i = html.find("<table"); j = html.find("</table>", i)
-    antes = linhas(html[:i]); tab = html[i:j]
+def resultado(html, n=0):
+    """Tabela n da página de resultado (0 = grupo principal; 1 = segunda divisão, em geral):
+    título do grupo, linha liga/datas/local, nota de contexto, linhas."""
+    i, ini = -1, 0
+    for _ in range(n + 1):
+        ini = html.find("</table>", i) + 8 if i >= 0 else 0
+        i = html.find("<table", ini)
+        if i < 0: return {"antes": [], "rows": []}
+    j = html.find("</table>", i)
+    antes = linhas(html[:i]) if n == 0 else linhas(html[ini:i]); tab = html[i:j]
     rows = []
     for tr in re.findall(r"<tr.*?</tr>", tab, re.S):
         tds = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)

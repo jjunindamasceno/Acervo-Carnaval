@@ -1,0 +1,165 @@
+{
+ "ano": 2002,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2002-02-09",
+   "nome": "Sábado, 09/02/2002",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2002/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Asas: sonho de muitos, privilégio de poucos, tecnologia de todos",
+     "carnavalesco": "Jorge Mendes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Na Rocinha, o povo é sempre notícia",
+     "carnavalesco": "Luciano Costa",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Do Esplendor Diamantino aos Sonhos Dourados de Juscelino",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Folias de Caxias: de João a João... É o carnaval da União",
+     "carnavalesco": "Mário Borriello",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "O glorioso Nilton Santos... Sua bola, sua vida, nossa Vila...",
+     "carnavalesco": "João Luis de Moura",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Sou Rio, sou Grande, sou Villa Rica do Norte",
+     "carnavalesco": "Verônica Almeida",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Nos Braços do Povo, na Passarela do Samba... Cinqüenta Anos de O Dia",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Boi da Ilha é Holambra, a Tulipa Brasileira",
+     "carnavalesco": "Marco Antônio",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Vossa excelência: feijão com arroz",
+     "carnavalesco": "Guilherme Alexandre",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "De Minas para o Brasil, o Mártir da Nova República",
+     "carnavalesco": "Edigley Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Papel - Das Origens à Folia - História, Arte e Magia",
+     "carnavalesco": "Fernando Alvarez",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Arlindo, Arlequins e Querubins: Um Carnaval no Paraíso",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

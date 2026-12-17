@@ -1,0 +1,140 @@
+{
+ "ano": 2009,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2009-02-21",
+   "nome": "Sábado, 21/02/2009",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2009/resultado/",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "O beijo moleque da São Clemente",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": "img/ouro-2009/sao-clemente/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Que chita bacana",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2009/estacio-de-sa/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Do Rio Grande do Sul ao Rio de Janeiro a Inocentes canta: Brizola, a voz do povo brasileiro",
+     "carnavalesco": "Fran Sérgio e Cristiano Bara",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2009/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "O Cassino da Urca",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2009/paraiso-do-tuiuti/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O mundo de barro de Mestre Vitalino",
+     "carnavalesco": "Fábio Santos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2009/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Viajar é preciso - viagens extraordinárias através de mundos conhecidos e desconhecidos",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Tem francesinha no salão... O Rio no meu coração!",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2009/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Como vai, vai bem? Veio a pé ou veio de trem?",
+     "carnavalesco": "Paulo Barros e Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2009/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "S.O.S Planeta Terra – Santuário da vida",
+     "carnavalesco": "Rosele Nicolau, André Marins e Munir Nicolau",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2009/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "No transporte da alegria... Me leva Caprichosos a caminho da folia",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2009/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

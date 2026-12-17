@@ -1,0 +1,115 @@
+{
+ "ano": 2019,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2019 o grupo se chamava Grupo de Acesso 1.",
+ "noites": [
+  {
+   "id": "2019-03-03",
+   "nome": "Domingo, 03/03/2019",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2019",
+   "escolas": [
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Manto Sagrado, a História que o Tempo Bordou",
+     "carnavalesco": "Rodrigo Meiners",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Para Sempre Vou te Amar",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Okê Arô!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "A Majestade do Samba Chegou. Corri pra lá, pra ver quem era. Chegando lá, era a Nenê e a Portela",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Ubatuba, o Reencontro do Caboclo Sob a Luz do Luar",
+     "carnavalesco": "Fabinho Flisch",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Orin, Orin. Uma Viagem Sem Fim. Quando os Tambores Ecoam na Floresta, a Barra Funda Está em Festa",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Nascem do Ventre Africano os Valores do Mundo. África, um Passado Presente no Futuro da Humanidade",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Da majestosa África, tu és negra mulher guerreira a verdadeira Pérola Negra",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

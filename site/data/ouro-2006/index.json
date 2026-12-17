@@ -1,0 +1,141 @@
+{
+ "ano": 2006,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2006-02-25",
+   "nome": "Sábado, 25/02/2006",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2006/resultado/",
+   "escolas": [
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "A Alegria é show de bola",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Quem é você?",
+     "carnavalesco": "Paulo Barros, Sandro Carvalho e Edgley Cunha",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Na magia da escrita, a viagem do saber",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Liberdade, igualdade e fraternidade - Um sonho chamado França",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "A divina comédia brasileira",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "De Gonzagão a Gonzaquinha: em vida de viajante",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Guelédés, o retrato das almas",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "As minas Del Rei São João",
+     "carnavalesco": "Jack Vasconcellos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Adorável loucura na cidade do encantamento",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Bahia de todos os deuses",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "ano": 1993,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1993-02-19",
+   "nome": "Sexta-feira, 19/02/1993",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1993/resultado/",
+   "escolas": [
+    {
+     "slug": "mocidade-unida-da-cidade-de-deus",
+     "nome": "Mocidade Unida da Cidade de Deus",
+     "enredo": "Dona Zica e Dona Neuma, enredos de verdade",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Do fogo às águas, recriando a terra",
+     "carnavalesco": "José Luiz Melo e Ronaldo Silva",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Quem canta seus males espanta",
+     "carnavalesco": "Leonardo Alegria e Valdemiro de Castro",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Império Serrano, um ato de amor",
+     "carnavalesco": "Cid Camilo e Sancler Boiron",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Tristão e Isolda, uma ópera no asfalto",
+     "carnavalesco": "Carlinhos Andrade",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "O pão nosso de cada dia",
+     "carnavalesco": "José Félix e Roberto Costa",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Mangueira, beleza que a natureza criou",
+     "carnavalesco": "Flávio Tavares",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Não me leve a mal, hoje é carnaval",
+     "carnavalesco": "Lícia Lacerda",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1993-02-20",
+   "nome": "Sábado, 20/02/1993",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1993/resultado/",
+   "escolas": [
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Acredite se quiser",
+     "carnavalesco": "Renato Dias e Rosângela Aquino",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "No mundo encantado de Beto Carrero",
+     "carnavalesco": "Jerônimo Guimarães",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Vitis vinífera, o Império é uma uva",
+     "carnavalesco": "Miguel Falabella e Jonas Eduardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "De quadrinho em quadrinho, lá vai meu recado... Maurício de Souza",
+     "carnavalesco": "Alfredo Sá e Maurício Dubois",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "O Galo cantou e Lucas saboreou",
+     "carnavalesco": "Ney Roriz",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Quo vadis, meu negro de ouro",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "O que é que a Baixada tem",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Ciranda, cirandinha, vamos todos sonhar",
+     "carnavalesco": "Jaime Cesário e Luis Carlos Almeida",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

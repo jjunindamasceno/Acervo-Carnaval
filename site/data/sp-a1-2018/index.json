@@ -1,0 +1,114 @@
+{
+ "ano": 2018,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 1",
+ "nota": "Segunda divisão do carnaval paulistano; em 2018 o grupo se chamava Grupo de Acesso 1.",
+ "noites": [
+  {
+   "id": "2018-02-11",
+   "nome": "Domingo, 11/02/2018",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2018",
+   "escolas": [
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Carnavale... A magia da folia",
+     "carnavalesco": "Mauro Xuxa",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "A celebração da solidariedade no mundo. Onde há necessidade, há um leão",
+     "carnavalesco": "Orlando Junior",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "A Epopéia de uma deusa africana",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Axé - Caminhos que levam a fé",
+     "carnavalesco": "Leonardo Catta Preta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "100% Camisa Verde e Branco carnavalizando Mário de Andrade, o berço do samba, o poeta e o herói na Paulicéia Desvairada",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Mercadores de sonhos",
+     "carnavalesco": "Sergio Caputo Gall e Vinicius Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Numa viagem arretada por terras nordestinas, a Jóia Rara do Samba embarca no Trem do Forró rumo ao maior São João do Mundo: Campina Grande",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Solidariedade. A Explícita Magia de Sonhar, Amar e Viver em Prol do Bem",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

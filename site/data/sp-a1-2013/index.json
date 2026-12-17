@@ -1,0 +1,114 @@
+{
+ "ano": 2013,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2013 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2013-02-10",
+   "nome": "Domingo, 10/02/2013",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2013",
+   "escolas": [
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Era uma vez, outra vez",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "Bem-vindos ao reino da gentileza",
+     "carnavalesco": "Anderson Paulino, Hugo Passos, Cassia Lima e Jair de Souza",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Os tambores anunciam ! O povo da floresta está em festa. A tribo da Peruche vai passar !",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Ouviram do Ipiranga um grito de esperança",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "O leão guerreiro mostra sua força! É a garra e a bravura do negro no quilombo Leandro de Itaquera",
+     "carnavalesco": "Rodrigo Cadete",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "O espetáculo vai começar, Pérola Negra apresenta: O Auto da Compadecida",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Reluz na constelação da Terceiro Milênio uma maravilha de estrela chamada Elke - o carnaval materializado numa pessoa !",
+     "carnavalesco": "Eduardo Félix",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Ecoou no Morro... É festa no grito da liberdade!",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

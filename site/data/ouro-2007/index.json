@@ -1,0 +1,141 @@
+{
+ "ano": 2007,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2007-02-17",
+   "nome": "Sábado, 17/02/2007",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2007/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "O gigante mundo dos pequenos",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2007/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "A sinfonia brasileira das quatro estações",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Ripa na tulipa, Ilha!",
+     "carnavalesco": "André Marins, Jack Vasconcelos e Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2007/uniao-da-ilha/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Jacarepaguá - Fábrica de sonhos",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Barrados no baile",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O intrépido Santo Guerreiro",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2007/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "O tempo que o tempo tem",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2007/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "De fio a fio na Real, pra lá pra lí. Paracambi",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2007/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Passarinho, passorala quero ver voar",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Com todo o gás, a Caprichosos acende a chama do carnaval",
+     "carnavalesco": "Marcos Januário",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2007/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

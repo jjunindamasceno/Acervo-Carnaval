@@ -1,0 +1,127 @@
+{
+ "ano": 2012,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2012-02-18",
+   "nome": "Sábado, 18/02/2012",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/",
+   "escolas": [
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Clara Nunes - A tal mineira",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2012/paraiso-do-tuiuti/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Vou colocar teu nome na praça",
+     "carnavalesco": "Luiz Carlos Bruno",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Luma de Oliveira: coração de um país em festa!",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/estacio-de-sa/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Corumbá – Ópera Tupi Guaikuru",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Utopias - viagens aos confins da imaginação",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "A vida como ela é, bonitinha, mas ordinária... Assim falou Nelson Rodrigues",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/viradouro/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Nas ondas do rádio... Acorda Brasil para escutar! O show do Antônio Carlos está no ar!",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Dona Ivone Lara: O enredo do meu samba",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/imperio-serrano/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Barão de Mauá — Sonho de um Brasil moderno",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2012/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 9
+    }
+   ]
+  }
+ ]
+}

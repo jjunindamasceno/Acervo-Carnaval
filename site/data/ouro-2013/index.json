@@ -1,0 +1,257 @@
+{
+ "ano": 2013,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2013-02-08",
+   "nome": "Sexta-feira, 08/02/2013",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Puxador, não. Intérprete! Por Mestre Jamelão!",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/ouro-2013/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Me digas o que calças e eu te direis quem és!",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/porto-da-pedra/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "O dragão do mar e a lenda do Ceará",
+     "carnavalesco": "Sylvio Cunha e Munir Nicolau",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Axé - No caminho das águas sagradas",
+     "carnavalesco": "Guilherme Alexandre",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/unidos-da-vila-santa-tereza/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Quando o samba era samba",
+     "carnavalesco": "Paulo Brasil",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Rildo Hora: A ópera de um menino... O toque do realejo rege o seu destino!",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/estacio-de-sa/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Quem não chora, não mama...",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Mistura de sabores e raças: uma feijoada à brasileira",
+     "carnavalesco": "Luiz Carlos Bruno",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Nem melhor nem pior, que não sai da minha mente. Inspiração para o meu samba, eu também sou diferente!",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/viradouro/capa-enredo.webp",
+     "ordem": 9
+    }
+   ]
+  },
+  {
+   "id": "2013-02-09",
+   "nome": "Sábado, 09/02/2013",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Dos Barões do café à cidade universitária. Vassouras, ouro verde do Brasil!",
+     "carnavalesco": "Jorge Caribé e Ney Júnior",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/uniao-de-jacarepagua/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Ao mestre do riso com carinho: as caras do Brasil",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2013/paraiso-do-tuiuti/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Das maravilhas do mar, fez-se o esplendor de uma noite",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2013/tradicao/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Caxambu - O milagre das águas na fonte do samba",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/imperio-serrano/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Teimosias da imaginação",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "Na busca da paz, equilíbrio e harmonia. Bem aventurados sejam os que ouvem a voz de Deus!",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/sereno-de-campo-grande/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Negra, pérola mulher",
+     "carnavalesco": "Junior Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Fanatismo... Enigma da mente humana",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "O reencontro entre o céu e a terra no reino de Aláàfin Óyo",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Rio, uma viagem alucinante",
+     "carnavalesco": "Louzada, Tatiana Salomão e Paulo Barros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2013/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

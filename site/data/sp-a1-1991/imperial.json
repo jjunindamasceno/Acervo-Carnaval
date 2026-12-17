@@ -1,0 +1,53 @@
+{
+ "nome": "Imperial",
+ "slug": "imperial",
+ "nomeLivro": "Imperial",
+ "presidente": "",
+ "cores": [
+  "#16140f",
+  "#ffffff"
+ ],
+ "enredo": "O Sol e a Lua",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [],
+  "autores": "",
+  "interprete": "",
+  "letra": [],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Resultado: 7º lugar"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=4509",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1991 (Grupo 1) – Imperial",
+  "fonteLetra": "da página da escola no acervo da SASP (1991)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "1991-02-10",
+ "noiteNome": "Domingo, 10/02/1991",
+ "ordem": 9
+}

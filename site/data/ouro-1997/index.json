@@ -1,0 +1,140 @@
+{
+ "ano": 1997,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1997-02-08",
+   "nome": "Sábado, 08/02/1997",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1997/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-dende",
+     "nome": "Acadêmicos do Dendê",
+     "enredo": "Do pasto, fantasia, do gado, alegoria",
+     "carnavalesco": "Edson Siqueira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Chico Anísio, 50 anos de Humor",
+     "carnavalesco": "Nilson Ramam e Jorge de Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Lan, a cara alegre e colorida do Rio",
+     "carnavalesco": "Sílvio Cunha",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "A São Clemente Botafogo na Sapucaí",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Da lata de lixo ao luxo da lata",
+     "carnavalesco": "Jerônimo Navajas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Todas as Marias de nossa terra",
+     "carnavalesco": "Paula Vannier",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Sérgio Cabral, a cara do Rio",
+     "carnavalesco": "André Machado e Fernando Pamplona",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Do tambor ao computador",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Os balagandãs",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "A coroa do perdão na terra de Oyó",
+     "carnavalesco": "Eduardo Silva",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

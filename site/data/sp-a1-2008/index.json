@@ -1,0 +1,115 @@
+{
+ "ano": 2008,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2008 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2008-02-03",
+   "nome": "Domingo, 03/02/2008",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2008",
+   "escolas": [
+    {
+     "slug": "unidos-do-vale-encantado",
+     "nome": "Unidos do Vale Encantado",
+     "enredo": "Passo a Passo, Assim Caminha a Humanidade",
+     "carnavalesco": "Mário Sérgio Cardoso",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Cem Anos de Imigração Japonesa, Prova de Fogo é Okinawa (a Terra da Cortesia) Neste Carnaval",
+     "carnavalesco": "Elizandro Alves (Chuchu)",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Fé, Ciência e Compromisso Social: a Dragões se veste de luz neste Carnaval",
+     "carnavalesco": "Paulo Fuhro",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Por Mares Naveguei, Em Águas Claras Eu Cheguei. Tatuapé, de Felicidade, Transbordei!",
+     "carnavalesco": "Hernane Siqueira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Quilombos, Quilombolas, Kizomba, Meu Quilombo é Peruche!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Afro Bahia - da Revolta dos Malês ao esplendor de um novo dia - a Roma Negra invade Itaquera neste dia de alegria",
+     "carnavalesco": "Anderson Paulino, Babú Energia e Mauro Xuxa",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "A salvação do planeta é o bicho",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Artistas Viajantes num País Romântico",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

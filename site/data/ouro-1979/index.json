@@ -1,0 +1,114 @@
+{
+ "ano": 1979,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1B",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1979-02-26",
+   "nome": "Segunda-feira, 26/02/1979",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1979/resultado/",
+   "escolas": [
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Uruçumirim, paraíso tupinambá",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Sonho da vovó",
+     "carnavalesco": "Mário Barcelos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "O Rio de Janeiro em Tempo de Debret",
+     "carnavalesco": "José Alves do Rio",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Gigante negro da Abolição à República",
+     "carnavalesco": "Wivaldo Antunes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Da Lapinha ao coreto, um folguedo popular",
+     "carnavalesco": "Ricardo Aquino e Cláudio de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Os Dourados Anos de Carlos Machado",
+     "carnavalesco": "Fernando Costa e Sílvio Cunha",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Municipal maravilhoso, 70 anos de glória",
+     "carnavalesco": "Evandro Castro Lima, Jorge Segundo e Di Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-1979/imperio-serrano/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Quem conta um conto aumenta um ponto",
+     "carnavalesco": "Geraldo Cavalcanti",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

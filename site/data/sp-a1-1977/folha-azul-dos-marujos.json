@@ -1,0 +1,73 @@
+{
+ "nome": "Folha Azul dos Marujos",
+ "slug": "folha-azul-dos-marujos",
+ "nomeLivro": "Folha Azul dos Marujos",
+ "presidente": "",
+ "cores": [
+  "#16140f",
+  "#ffffff"
+ ],
+ "enredo": "Recordar é Viver",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Gaúcho/ maloca/ gabriel"
+  ],
+  "autores": "Gaúcho/ maloca/ gabriel",
+  "interprete": "",
+  "letra": [
+   "VAMOS JOGAR FLORES",
+   "VAMOS JOGAR ROSAS",
+   "VAMOS SAUDAR O POETA NOEL ROSA",
+   "NA CIDADE MARAVILHOSA",
+   "LÁ NO RIO DE JANEIRO",
+   "NUM PEQUENO CHALÉ NASCIA",
+   "O NOSSO POETA BRASILEIRO",
+   "PARABÉNS, PARABÉNS",
+   "VILA ISABEL",
+   "TERRA DO SAMBA",
+   "ONDE NASCEU NOEL",
+   "QUE HOJE TEM O SEU NOME GRAVADO",
+   "ATRAVÉS DO ESPAÇO",
+   "JUNTO COM AS ESTRELAS",
+   "QUE BRILHAM NO CÉU",
+   "QUANTAS SAUDADES QUE ME DÁ",
+   "DAQUELE GRANDE SERESTEIRO",
+   "DESTE POETA VIOLEIRO",
+   "DO NOSSO SAMBA POPULAR",
+   "LAIÁ, LAIÁ, LAIÁ, LAIÁ, LAIÁ",
+   "LAIÁ, LAIÁ, LAIÁ, LAIÁ, LAIÁ..."
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {},
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=7810",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1977 (Grupo 2) – Folha Azul dos Marujos",
+  "fonteLetra": "da página da escola no acervo da SASP (1977)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "desfile",
+ "noiteNome": "Desfile",
+ "ordem": 10
+}

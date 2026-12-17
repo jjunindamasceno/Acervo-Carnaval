@@ -1,0 +1,79 @@
+{
+ "nome": "Pérola Negra",
+ "slug": "perola-negra",
+ "nomeLivro": "Pérola Negra",
+ "presidente": "",
+ "cores": [
+  "#1f4fa8",
+  "#ffffff"
+ ],
+ "enredo": "Quem Viveu Sabe, Quem não Viu, Vai Sonhar",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Grego",
+   "Intérprete: Edson Barbosa"
+  ],
+  "autores": "Grego",
+  "interprete": "Edson Barbosa",
+  "letra": [
+   "LÁ VEM O TREM EU NÃO POSSO ME ATRASAR",
+   "PORQUE EM CASA TEM MAMÃE A ME ESPERAR",
+   "SAUDADE, ILUMINANDO O SORRISO",
+   "SONHAR É BOM, É PRECISO",
+   "PARA VIVER BEM MELHOR",
+   "PALHAÇO QUEM É QUE NÃO FOI UM DIA",
+   "ABRE A TELA DA FOLIA",
+   "PARA ALEGRAR O CARNAVAL",
+   "NA BATALHA DE CONFETES",
+   "VOU PINTANDO O SETE COM O MEU AMOR",
+   "CANTA VILA MADALENA",
+   "MINHA FLOR MORENA QUERO SEU CALOR",
+   "E NO JOGO DA VIDA",
+   "EU CORRO ATRÁS",
+   "É UMA CORRIDA EM BUSCA DE PAZ",
+   "VAIDADE DE MAIS",
+   "É PURA ILUSÃO",
+   "A BELEZA QUE CONTA",
+   "VEM DO CORAÇÃO."
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Intérprete: Edson Barbosa",
+   "Resultado: 4º lugar"
+  ]
+ },
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/22/samba/1994/samba.mp3"
+ },
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2221",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1994 (Grupo 1) – Pérola Negra",
+  "fonteLetra": "da página da escola no acervo da SASP (1994)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "desfile",
+ "noiteNome": "Desfile",
+ "ordem": 4
+}

@@ -1,0 +1,85 @@
+{
+ "nome": "Tom Maior",
+ "slug": "tom-maior",
+ "nomeLivro": "Tom Maior",
+ "presidente": "Marko Antonio da Silva",
+ "cores": [
+  "#d6a419",
+  "#c8102e"
+ ],
+ "enredo": "Trânsito... Sinal de Alerta",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Carlinhos/ Valmir/ Paulinho do Cavaco",
+   "Intérprete: Jadir"
+  ],
+  "autores": "Carlinhos/ Valmir/ Paulinho do Cavaco",
+  "interprete": "Jadir",
+  "letra": [
+   "ACENDA OS FARÓIS",
+   "OI ABRAM ALAS QUE EU QUERO DESFILAR",
+   "RESPEITE A VIDA",
+   "OLHA AÍ \"PINTOU\" O VERDE",
+   "SINAL DE ALERTA",
+   "QUANDO A TOM MAIOR PASSAR",
+   "EM ROMA ANTIGA PRINCIPIA CONFUSÃO",
+   "VOA TEMPO VOA...",
+   "E SEGUE O HOMEM A BUSCAR A SOLUÇÃO",
+   "PRA ALIVIAR ESSA TERRA DA GAROA",
+   "ANJO BOM, DÁ-ME A SUA PROTEÇÃO",
+   "QUE O \"NAVALHA\" ESTÁ NA RUA",
+   "AGITA A \"MASSA\", ARRUMANDO CONFUSÃO",
+   "E VAI FISCALIZAR O DIA A DIA",
+   "BATALHÕES DE ENGENHARIA",
+   "CONTROLANDO A CONTRA MÃO",
+   "SE A FAIXA É O SEU DIREITO",
+   "SE \"MARCHAR\" VEM O PREFEITO",
+   "E A MULTA NÃO É \"MOLE\" NÃO",
+   "\"MARCOU\" BOBEIRA",
+   "\"QUEIMOU\" A FAIXA",
+   "E O GUARDA APITOU ÔÔÔÔ",
+   "É NA PARADA OBRIGATÓRIA",
+   "QUE EU ENCONTRO COM MEU AMOR."
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Presidente: Marko Antonio da Silva",
+   "Intérprete: Jadir",
+   "Resultado: 5º lugar"
+  ]
+ },
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/19/samba/1994/samba.mp3"
+ },
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1921",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1994 (Grupo 1) – Tom Maior",
+  "fonteLetra": "da página da escola no acervo da SASP (1994)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "desfile",
+ "noiteNome": "Desfile",
+ "ordem": 5
+}

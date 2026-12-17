@@ -1,0 +1,207 @@
+{
+ "ano": 2015,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2015-02-13",
+   "nome": "Sexta-feira, 13/02/2015",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Imperium",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "No coração da cidade, uma história das Mil e Uma Noites: O Rio das Arábias",
+     "carnavalesco": "Marco Antônio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Poema aos peregrinos da fé!",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/imperio-serrano/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Curumim chama Cunhantã que eu vou contar...",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2015/paraiso-do-tuiuti/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Os três tenores... do samba!",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Há uma luz que nunca se apaga!",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/porto-da-pedra/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Na minha mão é mais barato!",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2015-02-14",
+   "nome": "Sábado, 14/02/2015",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/",
+   "escolas": [
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Kari’Oka",
+     "carnavalesco": "Eduardo Minucci",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Um pequeno menino se tonou um Grande Otelo!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Nelson Sargento - Samba, inocente pé no chão!",
+     "carnavalesco": "Márcio Puluker",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "O cavaleiro armorial mandacariza o Carnaval",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O Império nas águas doces de Oxum",
+     "carnavalesco": "Junior Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Candeia! Manifesto ao povo em forma de arte!",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Cubango, a realeza africana de Niterói!",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "De braços abertos, de janeiro à janeiro. Sorrio, sou Rio, sou Estácio de Sá!",
+     "carnavalesco": "Amauri Santos e Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2015/estacio-de-sa/capa-enredo.webp",
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

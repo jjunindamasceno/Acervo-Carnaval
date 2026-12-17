@@ -1,0 +1,170 @@
+{
+ "ano": 1984,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1B",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1984-03-02",
+   "nome": "Sexta-feira, 02/03/1984",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1984/resultado/",
+   "escolas": [
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Águas Lendárias",
+     "carnavalesco": "Carlos Albert e Walter Nogueira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "O conto lendário de Marabá",
+     "carnavalesco": "Ailton Oliveira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Não Corra, não Mate, não Morra - O Diabo está Solto no Asfalto",
+     "carnavalesco": "Carlinhos Andrade e Roberto Costa",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "O Tucá Juê",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Ziguezagueando no Zum Zum da Fantasia",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Atrás do trio elétrico",
+     "carnavalesco": "Yubiratan Corrêa (Lacerda) e José Eugênio da Silva",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "1984 - um Ano de Otimismo",
+     "carnavalesco": "Billy Acioli",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Só vale quem tem dinheiro",
+     "carnavalesco": "Poty e René Amaral",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "33, destino D. Pedro II",
+     "carnavalesco": "José Leonídio e Regina Celi",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Dança Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  },
+  {
+   "id": "1984-03-10",
+   "nome": "Sábado, 10/03/1984",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1984/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Acima da coroa de um rei, só um Deus",
+     "carnavalesco": "José Lima Galvão e Gil Ricon",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Beth Carvalho, a enamorada do samba",
+     "carnavalesco": "Lula Carvalho",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    }
+   ]
+  }
+ ]
+}

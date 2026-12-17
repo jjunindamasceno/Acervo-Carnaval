@@ -1,0 +1,163 @@
+{
+ "ano": 2010,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2010-02-13",
+   "nome": "Sábado, 13/02/2010",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2010/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Aço - Universo presente na riqueza da Terra - O futuro a ti pertence!",
+     "carnavalesco": "Edward Moraes e Guilherme Alexandre",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "João das ruas do Rio",
+     "carnavalesco": "Rosa Magalhães, Mauro Leite e Andréa Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/imperio-serrano/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Suprema Jinga - Senhora do trono Brazngola",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Eneida, o pierrôt está de volta!",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2010/paraiso-do-tuiuti/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Água para prover a vida",
+     "carnavalesco": "Roberto Szaniecki e Cristiano Bara",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Aquaticópolis",
+     "carnavalesco": "Paulo Barros e Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "E por falar em saudade",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Choque de ordem na folia",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": "img/ouro-2010/sao-clemente/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Nos passos do compasso",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Ykamiabas",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Deixa falar. A Estácio é isso ai! Eu visto esse manto e vou por ai...",
+     "carnavalesco": "Chico Spinosa e Gebran Smera",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/estacio-de-sa/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Os loucos da praia chamada saudade",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2010/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

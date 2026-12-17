@@ -1,0 +1,128 @@
+{
+ "ano": 2006,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2006 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2006-02-26",
+   "nome": "Domingo, 26/02/2006",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2006",
+   "escolas": [
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Algodão do Tesouro Branco, A Riqueza Colorida",
+     "carnavalesco": "Mi Benassi",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "O Homem Há de Voar - Um Sonho Que Virou Realidade",
+     "carnavalesco": "Horácio",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Da Essência à Fragrância: História e Evolução do Perfume",
+     "carnavalesco": "Fabio Rocha",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Doce Veneno",
+     "carnavalesco": "Eduardo Félix",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Luz, Câmera, Ação  Camisa 12 Orgulhosamente apresenta: do Circo as Telas e em Taubaté a consagração. Mazzaropi E a Hollywood caipira.",
+     "carnavalesco": "Rodrigo Dias",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "O Sertão Não Virou Mar, Virou Pomar",
+     "carnavalesco": "Carlos Negri",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Deus salve as rainhas!",
+     "carnavalesco": "Pedro Luiz Pinoti",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "No Balançar dos Balangandãs",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "O Mundo Encantado dos Espelhos",
+     "carnavalesco": "Joel de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    }
+   ]
+  }
+ ]
+}

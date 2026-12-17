@@ -1,0 +1,224 @@
+{
+ "ano": 2025,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Ouro",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2025-02-28",
+   "nome": "Sexta-feira, 28/02/2025",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/",
+   "escolas": [
+    {
+     "slug": "botafogo-samba-clube",
+     "nome": "Botafogo Samba Clube",
+     "enredo": "Uma gloriosa história em Preto e Branco",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/botafogo-samba-clube/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Mães que alimentam o Sagrado",
+     "carnavalesco": "Annik Salmon",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2025/arranco/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Ewe, a cura vem da floresta",
+     "carnavalesco": "Cristiano Bara",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Antropoceno – Ecos de Abya Yala em Meriti´yba",
+     "carnavalesco": "Rodrigo Marques e Guilherme Diniz",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "O Leão se engerou em Encantado Amazônico",
+     "carnavalesco": "Marcus Paulo de Oliveira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/estacio-de-sa/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "O Cavalo de Santíssimo e a Coroa do Seu 7",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2025/uniao-de-marica/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Ópera dos Terreiros – O Canto do Encanto da Alma Brasileira",
+     "carnavalesco": "Rodrigo Almeida e Ricardo Hessez",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "BA-DER-NA! Maria do Povo",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "2025-03-01",
+   "nome": "Sábado, 01/03/2025",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/",
+   "escolas": [
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Reza",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2025/tradicao/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "uniao-do-parque-acari",
+     "nome": "União do Parque Acari",
+     "enredo": "Cordas de Prata: o Retrato Musical do Povo",
+     "carnavalesco": "André Trabuquine",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/ouro-2025/uniao-do-parque-acari/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Ecos de um Vagalume",
+     "carnavalesco": "Alexandre Costa, Marcus do Val e Lino Sales",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Maraka’Anandê, Resistência Ancestral",
+     "carnavalesco": "Robson Goulart",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "A História que a Borracha do Tempo Não Apagou",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/porto-da-pedra/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "A São Clemente Dá Voz a Quem Não Tem",
+     "carnavalesco": "Bruno de Oliveira",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-niteroi",
+     "nome": "Acadêmicos de Niterói",
+     "enredo": "Vixe Maria",
+     "carnavalesco": "Tiago Martins",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2025/academicos-de-niteroi/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "O Que Espanta Miséria é Festa",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

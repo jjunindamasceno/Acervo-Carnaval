@@ -1,0 +1,165 @@
+{
+ "ano": 2004,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2004-02-21",
+   "nome": "Sábado, 21/02/2004",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2004/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Com pandeiro ou sem pandeiro... Eu brinco. Com dinheiro ou sem dinheiro... Eu também brinco!",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2004/uniao-da-ilha/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "75 anos da Mangueira. É bom se segurar que a poeira vai subir!",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "A Estácio é dez, o Brasil é mil e a fome é zero",
+     "carnavalesco": "Sílvio Cunha",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Dorival Caymi, o mar e o tempo nas areias de Copacabana",
+     "carnavalesco": "Oswaldo Luís e Carlos André",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Insone planeta insano",
+     "carnavalesco": "Mauro Quintaes e Gilberto Muniz",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Rio de Janeiro, o Rio que o mundo inteiro ama",
+     "carnavalesco": "Shangai",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Cubango é shopping no mundo do toma lá, dá cá",
+     "carnavalesco": "Antônio Sérgio e Beto Reis",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "inocentes-da-baixada",
+     "nome": "Inocentes da Baixada",
+     "enredo": "Sorria! Sou Rio, sou Inocentes, sou Pan, serei Olimpíadas",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Nas páginas do Brasil, Santa Cruz escreve sua história",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "A Vila é para ti...",
+     "carnavalesco": "João Luiz de Moura",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "O mago do novo, João do povo",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Olha que coisa mais linda, o poeta está no Paraíso",
+     "carnavalesco": "Jaime Cesário",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

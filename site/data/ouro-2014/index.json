@@ -1,0 +1,233 @@
+{
+ "ano": 2014,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2014-02-28",
+   "nome": "Sexta-feira, 28/02/2014",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/",
+   "escolas": [
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Os sertões",
+     "carnavalesco": "Marco Antonio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Os Iorubás - A história do povo nagô",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/uniao-de-jacarepagua/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Do paraíso sonhado um sonho realizado...",
+     "carnavalesco": "Luiz Carlos Bruno",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Olhar caricato. Simplesmente, Lan!",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Majestades do Samba: os defensores do meu pavilhão!",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Kizomba - A festa da raça",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": "img/ouro-2014/paraiso-do-tuiuti/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "O triunfo da América - o canto lírico de Joaquina Lapinha",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Angra com os Reis",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/imperio-serrano/capa-enredo.webp",
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "2014-03-01",
+   "nome": "Sábado, 01/03/2014",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/",
+   "escolas": [
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Sonhar com rei dá leão!",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Sacopenapã",
+     "carnavalesco": "Flávio Mello, Leandro Mourão e Eduardo Minucci",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Na garrafa, no barril, salve a cachaça, patrimônio cultural do Brasil",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Dos malandros e das madames: Lapa, a estrela da noite carioca",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Sou a terra de Ismael. Guanabaran vou cruzar, para você tiro o chapéu, Rio eu vim te abraçar",
+     "carnavalesco": "João Victor Araújo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/viradouro/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Um Rio à beira-mar: ventos do passado em direção ao futuro!",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/estacio-de-sa/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Do toque do criador à cidade saudável do Brasil – Jundiaí, uma referência nacional",
+     "carnavalesco": "Sylvio Cunha e Munir Nicolau",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Decifra-me ou te devoro: enigmas da vida!",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Continente Negro - uma epopeia africana",
+     "carnavalesco": "Marcio Puluker",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/ouro-2014/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 9
+    }
+   ]
+  }
+ ]
+}

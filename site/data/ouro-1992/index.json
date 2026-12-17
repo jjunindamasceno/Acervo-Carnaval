@@ -1,0 +1,189 @@
+{
+ "ano": 1992,
+ "competicao": "ouro",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1992-02-29",
+   "nome": "Sábado, 29/02/1992",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1992/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-campinho",
+     "nome": "Unidos de Campinho",
+     "enredo": "Passa, passa o tempo",
+     "carnavalesco": "Sérgio Kauzman e Armando Martins",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Para não dizer que não falei das flores",
+     "carnavalesco": "Carlinhos Andrade",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Mãe Terra: e o homem refez a criação. O mito do Engenho da Rainha",
+     "carnavalesco": "Luis Carlos Almeida",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Baía com I",
+     "carnavalesco": "Sid Camilo e Sancler Boiron",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Mandacaru, fruta-flor do querer",
+     "carnavalesco": "Sylvio Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Da cor do pecado",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Rio - Eco 92",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Águas claras para um rei negro",
+     "carnavalesco": "Lucas Pinto e Sonia Regina Correia de Almeida",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "E o salário Ó ...",
+     "carnavalesco": "Luiz Fernando Reis e José Félix",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "independentes-de-cordovil",
+     "nome": "Independentes de Cordovil",
+     "enredo": "Um negro chamado felicidade, Neguinho da Beija-Flor",
+     "carnavalesco": "Eduardo Silva",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Xuxa, a realidade vira sonho no xou da Cabuçu",
+     "carnavalesco": "Paulo Afonso de Lima e Mara Alves",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "A visita do Jacarezinho ao reino encantado de Maria Clara Machado",
+     "carnavalesco": "Carlos Feijó e Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Um mistério chamado Brasil (Homenagem a Sinval Silva)",
+     "carnavalesco": "Jorge Luiz Vilela",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Fala Serrinha, a voz do samba sou eu mesmo, sim senhor",
+     "carnavalesco": "Paulo Resende, Luiz Rangel e Wanderley Silva",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}

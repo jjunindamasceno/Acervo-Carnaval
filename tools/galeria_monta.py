@@ -7,6 +7,9 @@ sys.path.insert(0, os.path.dirname(__file__))
 import galeria_parse as G
 
 CACHE, SITE, A0, A1 = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
+# PREFIXO=ouro- monta a segunda divisão (Série Ouro e antecessoras) em data/ouro-AAAA
+PREFIXO = os.environ.get("PREFIXO", "")
+def tabela(ano): return 0 if not PREFIXO else (2 if ano == 1984 else 1)  # 1984: a 2ª tabela é o Supercampeonato
 B = "https://www.galeriadosamba.com.br/"
 SLUG = {"beija-flor-de-nilopolis": "beija-flor", "academicos-do-salgueiro": "salgueiro", "estacao-primeira-de-mangueira": "mangueira",
         "mocidade-independente-de-padre-miguel": "mocidade", "unidos-do-viradouro": "viradouro", "unidos-de-vila-isabel": "vila-isabel",
@@ -59,7 +62,7 @@ im = json.load(open(f"{SITE}/data/imagens.json"))
 campeas = json.load(open(f"{SITE}/data/campeas.json"))
 anos = json.load(open(f"{SITE}/data/anos.json"))
 escudos = {}
-for a in sorted((k for k in im if k.isdigit()), reverse=True):
+for a in sorted((k for k in im if re.fullmatch(r"(ouro-)?\d{4}", k)), key=lambda k: k[-4:], reverse=True):
     for s, v in im[a].items():
         if v.get("escudo") and s not in escudos: escudos[s] = v["escudo"]
 os.makedirs(f"{CACHE}/img", exist_ok=True)
@@ -68,7 +71,8 @@ cores_cache = {}
 for ano in range(A0, A1 + 1):
     rp = f"{CACHE}/res/{ano}.html"
     if not os.path.exists(rp): continue
-    R = G.resultado(open(rp, encoding="utf-8", errors="ignore").read())
+    R = G.resultado(open(rp, encoding="utf-8", errors="ignore").read(), tabela(ano))
+    chave = f"{PREFIXO}{ano}"
     rows = [r for r in R["rows"] if r["g"]]
     if not rows: print(ano, "sem tabela"); continue
     antes = R["antes"]
@@ -76,7 +80,7 @@ for ano in range(A0, A1 + 1):
     except ValueError: base = 0
     titulo = next((l for l in reversed(antes) if len(l) > 3 and l == l.upper() and re.search(r"[A-Z]", l)), "Grupo principal")
     nota = max((l for l in antes[base:] if len(l) > 150), key=len, default="")
-    ddir = f"{SITE}/data/{ano}"; os.makedirs(ddir, exist_ok=True)
+    ddir = f"{SITE}/data/{chave}"; os.makedirs(ddir, exist_ok=True)
     escolas, classif, vistos = [], {}, set()
     for k, r in enumerate(rows):
         hp = f"{CACHE}/esc/{r['g']}-{ano}.html"
@@ -112,11 +116,11 @@ for ano in range(A0, A1 + 1):
                      "fonteLetra": f"da página da escola no Galeria do Samba ({ano})",
                      "nota": "Dados reunidos pelo acervo Galeria do Samba."}}
         # imagens
-        v = im.setdefault(str(ano), {}).setdefault(slug, {})
+        v = im.setdefault(chave, {}).setdefault(slug, {})
         if d["logo"]:
             ext = d["logo"].rsplit(".", 1)[-1]; loc = baixa(d["logo"], f"{CACHE}/img/{ano}-{slug}.{ext}")
             if loc:
-                rel = f"img/{ano}/{slug}/capa-enredo.webp"; webp(loc, f"{SITE}/{rel}")
+                rel = f"img/{chave}/{slug}/capa-enredo.webp"; webp(loc, f"{SITE}/{rel}")
                 e["capa"] = rel; v["capa"] = rel; v["capaFonte"] = f"Arte do enredo {ano} · acervo Galeria do Samba"
         if not v.get("escudo"):
             if slug in escudos: v["escudo"] = escudos[slug]
@@ -154,16 +158,16 @@ for ano in range(A0, A1 + 1):
         e.pop("_data"); e.pop("_ordem")
         json.dump(e, open(f"{ddir}/{e['slug']}.json", "w"), ensure_ascii=False, indent=1)
     grupo_nome = titulo.title().replace(" De ", " de ").replace(" Do ", " do ").replace(" Da ", " da ")
-    json.dump({"ano": ano, "fonte": "Galeria do Samba", "grupo": grupo_nome, "nota": nota, "noites": noites},
+    json.dump({"ano": ano, **({"competicao": "ouro"} if PREFIXO else {}), "fonte": "Galeria do Samba", "grupo": grupo_nome, "nota": nota, "noites": noites},
               open(f"{ddir}/index.json", "w"), ensure_ascii=False, indent=1)
     classif["_fonte"] = f"Classificação: Galeria do Samba, Resultado do Carnaval de {ano} ({grupo_nome})."
     json.dump(classif, open(f"{ddir}/classificacao.json", "w"), ensure_ascii=False, indent=1)
     camp = [s for s, c in classif.items() if not s.startswith("_") and c["pos"] == 1]
-    if camp: campeas[str(ano)] = camp[0] if len(camp) == 1 else camp
-    if str(ano) not in anos: anos.append(str(ano))
+    if camp: campeas[chave] = camp[0] if len(camp) == 1 else camp
+    if chave not in anos: anos.append(chave)
     print(ano, grupo_nome, len(escolas), "escolas,", sum(1 for e in escolas if e["sinopse"]), "com sinopse,",
           sum(1 for e in escolas if e["samba"]["letra"]), "com samba,", sum(1 for e in escolas if e["capa"]), "com arte", flush=True)
 
-anos.sort(); json.dump(anos, open(f"{SITE}/data/anos.json", "w"), ensure_ascii=False)
+anos = sorted([a for a in anos if not a.startswith("sp-")]) + sorted(a for a in anos if a.startswith("sp-")); json.dump(anos, open(f"{SITE}/data/anos.json", "w"), ensure_ascii=False)
 json.dump(dict(sorted(campeas.items())), open(f"{SITE}/data/campeas.json", "w"), ensure_ascii=False, indent=1)
 json.dump(im, open(f"{SITE}/data/imagens.json", "w"), ensure_ascii=False, indent=1)

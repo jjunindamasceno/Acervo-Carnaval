@@ -1,0 +1,139 @@
+{
+ "ano": 2007,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2007 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2007-02-18",
+   "nome": "Domingo, 18/02/2007",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2007",
+   "escolas": [
+    {
+     "slug": "flor-de-liz",
+     "nome": "Flor de Liz",
+     "enredo": "Vai Brasil festeiro, dançando o ano inteiro, revivendo o folclore brasileiro",
+     "carnavalesco": "Rosivaldo Reis",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Brazil com Z",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Sou Leandro, Sou Feliz, Sou Batuque, Minha Força é Minha Raiz, 25 Anos, Minha História Uma Locomotiva de Emoções",
+     "carnavalesco": "Hernani Siqueira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Muitos Com, Milhares Sem",
+     "carnavalesco": "Joel de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Anchieta, José do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Morro da Casa Verde, um triunfo entre as pérolas",
+     "carnavalesco": "Quim Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Cana de Açúcar - O Doce Sabor do Prazer",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Aportei nesta avenida em busca do nosso seguro",
+     "carnavalesco": "Marcelo Jorgge",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Das sete curvas de um rio nasce a rua da cultura, religião, comércio e festas populares: 25 de Março, isso é Brasil!",
+     "carnavalesco": "Rodrigo Siqueira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Uirapuru, Deus do Mundo Alado, Pássaro Encantado",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

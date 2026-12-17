@@ -1,0 +1,115 @@
+{
+ "ano": 2009,
+ "cidade": "sp",
+ "competicao": "a1",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso",
+ "nota": "Segunda divisão do carnaval paulistano; em 2009 o grupo se chamava Grupo de Acesso.",
+ "noites": [
+  {
+   "id": "2009-02-22",
+   "nome": "Domingo, 22/02/2009",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2009",
+   "escolas": [
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Da Pré-História ao Meu Carnaval. O Sapopemba Mostra Suas Caras",
+     "carnavalesco": "Léo Santos e Magoo",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Abram-alas para esta cultura popular ! Da terra do chão rachado ao rei do cangaço",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "A comunidade na fé em São Jorge Guerreiro contra os dragões da maldade",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "No Swing da Pompéia, Águia de Ouro Te Convida Pra Dançar",
+     "carnavalesco": "Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Guerreiros ! Camisa Verde faz a festa e prega a paz universal",
+     "carnavalesco": "Hernani Siqueira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Alô São Paulo! Eis a fantástica e fabulosa história desse paraíso do pecado... Um verdadeiro jardim das delícias. A selva de pedra da América Latina que ama Gregos e Troianos... Aqui tudo acontece",
+     "carnavalesco": "Sidinho Ramos",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Tatuapé Somos Nós!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Bem-vindos a Idade Mídia",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#e30613",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}
