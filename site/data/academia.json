@@ -60,6 +60,12 @@
    "cidade": "Campinas",
    "uf": "SP"
   },
+  "puccamp": {
+   "sigla": "PUC-Campinas",
+   "nome": "Pontifícia Universidade Católica de Campinas",
+   "cidade": "Campinas",
+   "uf": "SP"
+  },
   "pucsp": {
    "sigla": "PUC-SP",
    "nome": "Pontifícia Universidade Católica de São Paulo",
@@ -3803,6 +3809,47 @@
    "url": "https://hdl.handle.net/11422/2382",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRJ_767a5b5c0001c0fe09e38a7a0519cfa7"
+  },
+  {
+   "id": "bull-2016-quantas-vidas-vive",
+   "uni": "puccamp",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Quantas vidas vive um trabalhador? Trabalho e cultura popular",
+   "autor": "Sandra Büll",
+   "autorAbnt": "BÜLL, Sandra",
+   "orientador": "Márcia Hespanhol Bernardo",
+   "curso": "Psicologia",
+   "ano": 2016,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "A presente pesquisa parte da premissa de que o trabalho, além de ser ontologicamente a categoria responsável pela constituição do homem enquanto ser social, é o grande organizador da vida cotidiana na contemporaneidade. Além disso, é a organização social do trabalho que termina por demarcar os lugares na macroestrutura bem como definir a possibilidade de trânsito e pertencimento social. Assim, partindo do princípio de que as sociedades ocidentais contemporâneas tornaram-se sobretudo sociedades formadas por trabalhadores, que têm no trabalho o grande alicerce objetivo e simbólico de suas vidas, ou seja, para além de uma atividade que garanta a subsistência, o trabalho tornou-se a categoria responsável pela ancoragem identitária do homem contemporâneo.",
+    "Diante disso, a presente proposta dedicou-se a pensar a vida de trabalhadores pobres, tendo como objetivo entender a possibilidade de construção de pertencimento social, material e simbólico, de pessoas que desenvolvam atividades em categorias profissionais consideradas socialmente desqualificadas e que participem sistemática e ativamente em atividades ligadas à cultura popular.",
+    "Foi desenvolvida por meio do chamado enfoque biográfico, a partir da pergunta disparadora; \"Conte-me sua história de vida?\", as narrativas foram áudio gravadas e, posteriormente, transcritas na íntegra, tendo sido então analisadas à luz das proposições da Psicologia Social e áreas afins. Foram entrevistados dois homens, ao longo de dois anos, o primeiro deles de 25 anos e presidente de uma Escola de Samba do interior paulista; o segundo um embaixador de \"Folia dos Reis\", de 78 anos. Foram realizadas cinco entrevistas com cada um deles.",
+    "Como resultado pode-se apontar qua a inserção na cultura popular serviu como suporte a vivências que fogem à submissão e ao adoecimento mental e físico dos trabalhadores , bem como pode-se afirmar que ambos os sujeitos mantém-se ativos e desenvolvem atividades consideradas socialmente relevantes, ainda que sejam pungentes as dificuldades econômicas e sociais vivenciadas por ambos."
+   ],
+   "url": "https://repositorio.sis.puc-campinas.edu.br/handle/123456789/4246",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_CAMP-5_32d21346cc1193eb9b4d213a43975f93"
+  },
+  {
+   "id": "fedre-2013-politicas-publicas-educacao",
+   "uni": "puccamp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Políticas públicas em educação profissional: estudo da cultura educacional na \"Cidade do Samba\" no Rio de Janeiro",
+   "autor": "Júlio Penna Fedre",
+   "autorAbnt": "FEDRE, Júlio Penna",
+   "orientador": "Artur José Renda Vitorino",
+   "curso": "Educação",
+   "ano": 2013,
+   "tema": "Educação",
+   "escolas": [],
+   "resumo": [],
+   "url": "https://repositorio.sis.puc-campinas.edu.br/handle/123456789/1238",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_CAMP-5_1ce79fd13cc21d5cbd57663fd1d459b9"
   }
  ],
  "fonte": "Metadados e resumos da Biblioteca Digital Brasileira de Teses e Dissertações (BDTD/IBICT) e dos repositórios institucionais. Quando o resumo em português não pôde ser recuperado com segurança, a ficha remete ao repositório.",
