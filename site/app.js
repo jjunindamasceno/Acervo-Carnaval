@@ -331,7 +331,7 @@ async function renderYear() {
   <section class="year-head">
     <div class="crumbs">${trilhaAno(year, false)}</div>
     <h1>Carnaval ${anoNum(year)}${compIdx(year) ? ` <span class="h1-comp">${esc(compDe(year).nome)}</span>` : ""}</h1>
-    ${(idx.grupo || "Grupo Especial") !== compDe(year).nome ? `<p class="lead">${esc(idx.grupo || "Grupo Especial")}</p>` : ""}
+    ${(idx.grupo || "Grupo Especial") === compDe(year).nome || (idx.nota || "").includes("se chamava") ? "" : compIdx(year) ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}${/^(Grupo|Série)/.test(idx.grupo || "") ? `; em ${anoNum(year)} o grupo se chamava ${esc(idx.grupo)}` : ` (${esc(idx.grupo || "")})`}.</p>` : `<p class="lead">${esc(idx.grupo || "Grupo Especial")}</p>`}
     ${idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : ""}
   </section>
   <section class="bloco">
@@ -689,7 +689,7 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
-        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
+        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.desfile ? `<figure class="capa desfile"><img src="${esc(e.fotos.desfile.src)}" alt="Desfile de ${esc(e.nome)} em ${esc(String(e.ano || year).slice(-4))}" data-zoom data-cap="${esc(e.enredo)}"><figcaption>Foto do desfile${e.fotos.desfile.autor ? ` · ${esc(e.fotos.desfile.autor)}` : ""}${e.fotos.desfile.licenca ? ` · ${esc(e.fotos.desfile.licenca)}` : ""} · <a href="${esc(e.fotos.desfile.link)}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>

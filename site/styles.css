@@ -369,7 +369,7 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .sub-tit{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
 .sub-tit strong{font-family:var(--serif);font-weight:600;font-size:1.25rem;color:var(--ink)}
 .sub-tit span{font-size:.82rem;color:var(--muted)}
-.sub-escudos{display:flex}
+.sub-escudos{display:flex;flex:0 1 auto;min-width:0;overflow:hidden;padding-left:8px}
 .sub-escudos img{width:30px;height:30px;border-radius:50%;background:#fff;border:1.5px solid var(--bg);object-fit:contain;margin-left:-8px;box-shadow:0 0 0 1px var(--line)}
 .sub-chev{width:10px;height:10px;border-right:1.6px solid var(--muted);border-bottom:1.6px solid var(--muted);transform:rotate(45deg) translate(-3px,-3px);transition:transform .2s;flex:none;margin:0 6px}
 .sub[open] .sub-chev{transform:rotate(225deg) translate(-2px,-2px)}
@@ -377,6 +377,7 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .sub-pdf{margin-top:14px;font-size:.8rem;padding:5px 12px;color:var(--muted)}
 .sub-h{font-family:var(--serif);font-weight:600;font-size:1.25rem;margin:30px 0 4px}
 .apuracao .sub{border-bottom:1px solid var(--line)}
+@media (max-width:640px){.sub summary{flex-wrap:wrap;row-gap:8px}.sub-tit{flex:1 1 calc(100% - 40px)}.sub-escudos{order:3;flex:1 1 100%;flex-wrap:wrap;row-gap:4px}}
 @media (max-width:420px){.sub-escudos img{width:26px;height:26px}}
 
 /* ---------- títulos ---------- */
