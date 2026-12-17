@@ -60,12 +60,6 @@
    "cidade": "Campinas",
    "uf": "SP"
   },
-  "puccamp": {
-   "sigla": "PUC-Campinas",
-   "nome": "Pontifícia Universidade Católica de Campinas",
-   "cidade": "Campinas",
-   "uf": "SP"
-  },
   "pucsp": {
    "sigla": "PUC-SP",
    "nome": "Pontifícia Universidade Católica de São Paulo",
@@ -270,11 +264,41 @@
    "cidade": "Belém",
    "uf": "PA"
   },
+  "ufpe": {
+   "sigla": "UFPE",
+   "nome": "Universidade Federal de Pernambuco",
+   "cidade": "Recife",
+   "uf": "PE"
+  },
+  "uel": {
+   "sigla": "UEL",
+   "nome": "Universidade Estadual de Londrina",
+   "cidade": "Londrina",
+   "uf": "PR"
+  },
+  "unifei": {
+   "sigla": "UNIFEI",
+   "nome": "Universidade Federal de Itajubá",
+   "cidade": "Itajubá",
+   "uf": "MG"
+  },
+  "cp2": {
+   "sigla": "CPII",
+   "nome": "Colégio Pedro II",
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ"
+  },
   "ufam": {
    "sigla": "UFAM",
    "nome": "Universidade Federal do Amazonas",
    "cidade": "Manaus",
    "uf": "AM"
+  },
+  "puccamp": {
+   "sigla": "PUC-Campinas",
+   "nome": "Pontifícia Universidade Católica de Campinas",
+   "cidade": "Campinas",
+   "uf": "SP"
   }
  },
  "trabalhos": [
@@ -343,6 +367,49 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_e8a76a461029ea78d3662e3dcb4fa65c"
   },
   {
+   "id": "gomes-2025-portela-querida-es",
+   "uni": "ufmg",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "\"Portela querida és tudo na vida pra mim\": o \"ser portelense\" e suas múltiplas experiências de pertencimento",
+   "autor": "André Silveira Gomes",
+   "autorAbnt": "GOMES, André Silveira",
+   "orientador": null,
+   "curso": null,
+   "ano": 2025,
+   "tema": "Sociedade",
+   "escolas": [
+    "portela"
+   ],
+   "resumo": [],
+   "url": "https://hdl.handle.net/1843/2232",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFMG_af920d057372fcdc61f66c85e71bfd51"
+  },
+  {
+   "id": "francisco-2025-as-criancas-que",
+   "uni": "ufrrj",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "As crianças que sambam na verde e rosa: educação e saberes ancestrais",
+   "autor": "Maiza da Silva Francisco",
+   "autorAbnt": "FRANCISCO, Maiza da Silva",
+   "orientador": "Renato Noguera",
+   "curso": "Educação, Contextos Contemporâneos e Demandas Populares",
+   "ano": 2025,
+   "tema": "Educação",
+   "escolas": [
+    "mangueira"
+   ],
+   "resumo": [
+    "A presente tese investiga as práticas educativas pluriversais (dança, música, aulas de percussão) desenvolvidas na Escola de Samba Mangueira do Amanhã, escola mirim da Estação Primeira de Mangueira. O objetivo é analisar as atividades educativas que ocorrem nesse espaço. O problema desta pesquisa está voltado para a seguinte questão: como a Escola de Samba Mangueira do Amanhã contribui para a construção do conhecimento sobre a história da cultura africana? A partir dessa questão central, surge uma segunda indagação: de que maneira as crianças experimentam esse aprendizado? Para responder a esse problema, elencamos as seguintes questões de estudo: Qual é o papel da música e da dança na escola de samba mirim e na educação sobre a cultura africana? Como a escola de samba mirim pode servir como espaço de aprendizado e reflexão sobre a herança africana? De que forma a participação da comunidade na escola de samba mirim fortalece a memória histórica do continente africano? Dentro dessa perspectiva, busco direcionar o olhar para as práticas educativas na Escola de Samba Mangueira do Amanhã a partir das narrativas das crianças.",
+    "Para a viabilização da pesquisa, realizamos consultas no Banco de Dados da Capes e na Biblioteca Digital Brasileira de Teses e Dissertações, além de periódicos acadêmicos, a fim de compreender como ocorre esse processo educativo, foi necessário recorrer aos estudos de Afroperspectiva e aos valores civilizatórios afro-brasileiros. Como aporte metodológico, trata-se de uma pesquisa qualitativa, na qual utilizamos a etnografia. Os resultados alcançados podem ser encontrados nas conclusões finais"
+   ],
+   "url": "https://rima.ufrrj.br/jspui/handle/20.500.14407/23329",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRRJ-1_603616595a2adf9073d2ed9953dbe993"
+  },
+  {
    "id": "dal-forno-2025-carnaval-memoria-e",
    "uni": "ufpel",
    "tipo": "Tese de doutorado",
@@ -363,6 +430,30 @@
    "url": "http://guaiaca.ufpel.edu.br/xmlui/handle/prefix/16530",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFPL_dd92973ae5a986568bff299f186bb6aa"
+  },
+  {
+   "id": "goncalves-2025-culture-co-optation-and",
+   "uni": "fgv",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Culture, co-optation, and resistance: samba schools and electoral behavior under Brazil’s military dictatorship",
+   "autor": "Caio Andrade de Souza Gonçalves",
+   "autorAbnt": "GONÇALVES, Caio Andrade de Souza",
+   "orientador": "César Zucco Júnior",
+   "curso": null,
+   "ano": 2025,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "Em que medida a participação em práticas culturais coletivas e em organizações sociais culturais afeta o comportamento eleitoral? Em particular, podem práticas ostensivamente culturais ajudar a sustentar a oposição política sob regimes autoritários? Teorias sobre capital social em regimes autoritários geram previsões opostas. Essas teorias divergem sobre se instituições culturais de base comunitária difundem a dissidência ou facilitam a coordenação política sob regimes repressivos.",
+    "Avalio essas teorias examinando o comportamento eleitoral durante a ditadura militar brasileira (1964–1985), que manteve eleições legislativas regulares durante grande parte do período, focando em como as escolas de samba podem ter influenciado o comportamento de seus membros. As escolas de samba são organizações comunitárias que competem nos desfiles oficiais de carnaval, mas permanecem ativas durante todo o ano através de atividades coletivas, como a escolha de enredos, a composição de sambas-enredo e a preparação de desfiles.",
+    "Sob a ditadura, a maioria das organizações sociais foi reprimida, mas as escolas de samba foram uma exceção notável, em parte por não serem abertamente políticas e também por poderem servir como instrumentos de cooptação estatal. Usando dados detalhados em nível de seção eleitoral das eleições de 1974 e 1978 no Rio de Janeiro, testo se áreas próximas a escolas de samba votaram de forma diferente de áreas comparáveis sem elas, e se o conteúdo do enredo anual de cada escola modera esses efeitos.",
+    "Para garantir a comparabilidade, utilizo dados sociodemográficos do Censo de 1970, disponíveis em nível inframunicipal apenas para o Rio de Janeiro, e digitalizo e georreferencio milhares de seções eleitorais históricas. Também coleto e classifico letras de sambas-enredo remanescentes desde a década de 1930 e geolocalizo cada escola para identificar seções próximas. Aplicando estratégias de pareamento, constato que a proximidade a uma escola de samba aumenta a votação na oposição em cerca de quatro pontos percentuais.",
+    "Esse efeito é mais forte onde as escolas mobilizam temas de resistência cultural e entre organizações sem um legado pró-regime."
+   ],
+   "url": "https://hdl.handle.net/10438/38155",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/FGV_1ce0f2d7a0e3cf771e715cfffeb16b35"
   },
   {
    "id": "silva-2025-de-beija-flor-a",
@@ -411,6 +502,28 @@
    "url": "https://app.uff.br/riuff/handle/1/41239",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_1ba4231bdd677693290e688bc8be651a"
+  },
+  {
+   "id": "guimaraes-2025-fala-mangueira-representacoes",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Fala Mangueira: representações sobre o morro da Mangueira nos sambas (1926 - 2014)",
+   "autor": "Claudio Sebastião Barbosa Guimarães",
+   "autorAbnt": "GUIMARÃES, Claudio Sebastião Barbosa",
+   "orientador": "Mariana Araujo Lamego",
+   "curso": "Geografia",
+   "ano": 2025,
+   "tema": "História",
+   "escolas": [
+    "mangueira"
+   ],
+   "resumo": [
+    "A partir disso, 182 fonogramas foram identificados, gravados entre 1926 a 2014. Para análisar esse acervo utilizamos da Análise de Conteúdo, codificando e categorizando todos os sambas do corpus, criando 12 categorias e 59 subcategorias. Ao observar todas essas canções foi possível perceber uma concentração de temas sobre o Grêmio Recreativo Escola de Samba Estação Primeira de Mangueira e suas alas, Carnaval, ao morro da Mangueira, atos cotidianos, como ir ao samba, dançar, cantar, tensões sociais, relação com o asfalto, moradia e músicas com foco no feminino."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/23729",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_8fb2ac2eee062286c89af8e9d7b577c8"
   },
   {
    "id": "santos-2025-governanca-na-rede",
@@ -498,6 +611,27 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRJ_7af20942f6faead12b455564fd609b5d"
   },
   {
+   "id": "lacerda-2025-o-maior-espetaculo",
+   "uni": "uerj",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "O maior espetáculo das telas: abrindo alas para as ciberescolas de samba",
+   "autor": "Thiago Saldanha Lacerda",
+   "autorAbnt": "LACERDA, Thiago Saldanha",
+   "orientador": "Luiz Felipe Ferreira",
+   "curso": "História da Arte",
+   "ano": 2025,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "Este trabalho tem como objetivo traçar uma história do carnaval virtual, entendido como uma expressão artística visual reunindo elementos com identidades próprias. É um espaço de conflitos e negociações em que, assim como no carnaval real, seus integrantes precisam ajustar diferentes posições para chegarem a um consenso. Buscamos demonstrar que os afetos, as identidades e as subjetividades do mundo físico acabam se reconfigurando no campo virtual.",
+    "A rede assim constituída promove novas trocas e diálogos e a elaboração de novos laços sociais, contribuindo para a formação de novas modalidades carnavalescas que tomam forma nos espaços virtualizados de desfiles."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/26159",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_d21922062b17ed708fe9b31fe9a2a20e"
+  },
+  {
    "id": "soares-2025-os-sambas-enredo-das",
    "uni": "ufba",
    "tipo": "Tese de doutorado",
@@ -521,6 +655,98 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFBA-2_7a86fbbded06cad07dadd256a25af1a5"
   },
   {
+   "id": "silva-2025-praticas-de-ensino-aprendizagem",
+   "uni": "ufpe",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Práticas de Ensino-Aprendizagem Musicais Comunitárias no Contexto do G.R.E.S. Preto Velho: Sob um olhar decolonial",
+   "autor": "José Everson da Silva",
+   "autorAbnt": "SILVA, José Everson da",
+   "orientador": "Climério de Oliveira Santos",
+   "curso": "Música",
+   "ano": 2025,
+   "tema": "Bateria e música",
+   "escolas": [],
+   "resumo": [
+    "Esta dissertação analisa as práticas musicais comunitárias desenvolvidas no G.R.E.S. Preto Velho, em Olinda (Pe), a partir de uma perspectiva decolonial. O estudo, de caráter etnográfico, busca compreender como os processos de ensino e aprendizagem musical se constituem como formas de resistência e afirmação identitária em grupos de cultura participativa afrodiaspórica. A pesquisa dialoga com campos como a educação musical, a antropologia e a etnomusicologia, explorando as relações entre música, corpo, ancestralidade e comunidade.",
+    "A análise revela que as práticas pedagógicas da escola de samba operam como um espaço de (re)existência cultural, no qual o aprendizado ocorre pela vivência, pela coletividade e pela oralidade, propondo caminhos para a construção de uma educação musical decolonial e antirracista no Brasil."
+   ],
+   "url": "https://repositorio.ufpe.br/handle/123456789/71097",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFPE_3dd899b70213d8eeb4d2977a599146cd"
+  },
+  {
+   "id": "moraes-2025-tem-mulher-na",
+   "uni": "pucrio",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Tem mulher na bateria?: dinâmicas de gênero e liderança nas baterias de escolas de samba do Grupo Especial do Rio de Janeiro",
+   "autor": "Olidirenne Rodrigues de Moraes",
+   "autorAbnt": "MORAES, OLIDIRENNE RODRIGUES DE",
+   "orientador": "Alessandra de sa Mello da Costa",
+   "curso": null,
+   "ano": 2025,
+   "tema": "Gênero",
+   "escolas": [],
+   "resumo": [
+    "Este estudo explora a evolução histórica da presença feminina nas diretorias das baterias das Escolas de Samba do Grupo Especial do Rio de Janeiro, assim como as dinâmicas de gênero relacionadas à liderança feminina. Embora as mulheres tenham desempenhado papéis fundamentais na formação do samba, sua presença em cargos de liderança nas baterias tem sido historicamente invisibilizada. A base teórica foi fundamentada nas teorias da divisão sexual do trabalho, na interseccionalidade, no conceito de teto de vidro, e o feminismo negro.",
+    "Essas teorias permitiram a análise das barreiras de gênero, raça e classe que limitam a ascensão das mulheres nesse espaço. O objetivo principal foi compreender a evolução histórica da presença feminina na diretoria das baterias das Escolas de Samba do Grupo Especial do Rio de Janeiro e os principais desafios e oportunidades, relatados pelas mulheres, para ocuparem posições de liderança nas baterias das Escolas de Samba do Grupo Especial do Rio de Janeiro.",
+    "Trata-se de uma pesquisa qualitativa, desenvolvida em três etapas: pesquisa documental, pesquisa audiovisual e análise temática. A triangulação de informações entre as etapas permitiu identificar padrões de exclusão e inclusão. Os resultados mostraram um aumento na visibilidade das mulheres nas baterias, especialmente na última década, com mais mulheres assumindo cargos de diretoria. No entanto, as barreiras estruturais persistem, como o preconceito de gênero e o apagamento histórico de suas contribuições.",
+    "O estudo destaca que a promoção de um ambiente mais inclusivo, com políticas de equidade de gênero, é essencial para aumentar a participação feminina nas lideranças das baterias. A pesquisa revelou que, apesar da competência feminina, as barreiras estruturais, como o preconceito de gênero e a falta de reconhecimento, ainda limitam o acesso das mulheres a cargos de destaque, especialmente o de Mestra de Bateria, que permanece majoritariamente masculino.",
+    "O estudo também destacou as dinâmicas de gênero que moldam a participação feminina, muitas vezes relegando as mulheres a funções de suporte ou instrumentos vistos como menores. As propostas de medidas práticas, como cotas de gênero e campanhas de combate ao assédio, podem transformar o Carnaval em um espaço mais justo e equitativo. Por fim, a pesquisa alcançou seus objetivos através da compreensão, tanto dos desafios quanto das oportunidades para as mulheres nas baterias.",
+    "Estudos futuros podem explorar a inclusão de Escolas de Samba de outras divisões e o aprofundamento de questões de performance de gênero, contribuindo para uma maior equidade no Carnaval."
+   ],
+   "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=69572&idi=1",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_RIO-1_62a91b984fa978b0136bc60791a5ad17"
+  },
+  {
+   "id": "silva-2025-uma-ideia-de",
+   "uni": "pucrio",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Uma ideia de brasilidade negra nos anos 1970",
+   "autor": "Raquel Bauer Gomes da Silva",
+   "autorAbnt": "SILVA, RAQUEL BAUER GOMES DA",
+   "orientador": "Frederico Oliveira Coelho",
+   "curso": null,
+   "ano": 2025,
+   "tema": "Cultura afro-brasileira",
+   "escolas": [],
+   "resumo": [
+    "A década de 1970 foi um momento divisor de águas da militância negra no Brasil. Muitos movimentos ocorreram no debate da cultura e resistência do negro no país e na sua identificação - entre eles, a criação do Movimento Negro Unificado - MNU em 1978. A reivindicação de uma música brasileira pura se inicia nesse mesmo momento, quando ocorre, em 1975, a fundação do Grêmio Recreativo de Arte Negra e Escola de Samba Quilombo, pelo compositor e cantor Candeia (Antônio Candeia Filho).",
+    "Nessa iniciativa, buscou-se, de alguma forma, o retorno a um lugar em que a questão negra é tratada como brasileira, e não afrodiaspórica. Nesta dissertação, serão estudadas as bases práticas e intelectuais da defesa de um lugar de nação atrelado à ideia de tradição nacional. Como nacionalista, Candeia também se recusava a incorporar em seus discursos e sua produção uma influência da música americana, em voga durante a primeira metade dos anos 70, com a entrada de uma perspectiva politizada da questão negra a partir do paradigma norteamericano do black power.",
+    "É com essa perspectiva que o compositor se une a outros sambistas e se coloca contrário à disseminação de uma deturpação da perspectiva do homem negro e de como ser negro no Brasil. Ele entendeu todo esse movimento e não apenas recusou a invenção de negritude vinda dos Estados Unidos como a relação do jovem negro brasileiro com aquela concepção, em prol de uma brasilidade negra fora dos dois paradigmas internacionais que se constituíam naquele momento.",
+    "Aos buscar construir uma ideia de ser um preto brasileiro, e com o viés de resistência, a fundação da Quilombo reflete em um momento que as escolas de samba saiam do controle dos sambistas fundadores das agremiações, em mais um apagamento da história do povo preto. Esta dissertação apresenta, portanto, um debate ao redor da arte negra, sua importância na formação da história do Brasil e como isso foi feito através de uma música que pregou a resistência do preto brasileiro, recuperando fatos do passado para que essa narrativa seja escrita através da intelectualidade preta."
+   ],
+   "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=70615&idi=1",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_RIO-1_d9e8e48f83266fbfc81f2443e26ad096"
+  },
+  {
+   "id": "vieira-2025-eu-quero-um",
+   "uni": "udesc",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "“Eu quero um país que não está no retrato”: tensões sociais, memória e história no desfile da Estação Primeira de Mangueira - 2019",
+   "autor": "Fabiolla Falconi Vieira",
+   "autorAbnt": "VIEIRA, Fabiolla Falconi",
+   "orientador": "Rogerio Rosa Rodrigues",
+   "curso": null,
+   "ano": 2025,
+   "tema": "História",
+   "escolas": [
+    "mangueira"
+   ],
+   "resumo": [
+    "Este trabalho versa sobre o papel das escolas de samba nas discussões sociais sobre história, historiografia e memória histórica no espaço público brasileiro. Para isso, toma como objeto de análise o desfile História para Ninar Gente Grande, da escola de samba Estação Primeira de Mangueira, ocorrido em 2019, no Rio de Janeiro. A partir da análise da produção do desfile, de sua transmissão televisionada e das repercussões derivadas dele nos meios de comunicação digitais, defende-se a tese de que a atualização do passado, presente nos desfiles das escolas de samba, é realizada a partir de um regime de existência próprio a elas, cujos princípios, pautados na cosmopolítica afro-brasileira, são performados durante o desfile e (re)apropriados por aqueles que participam dele direta ou indiretamente.",
+    "Essa performance, evidencia não só uma maneira peculiar de representar o tempo passado, como também determinadas tensões e embates relativos à história ensinada e a memória histórica de nossa sociedade atual, durante a ascensão da extrema direita a presidência do nosso país. A pesquisa filia-se ao campo da História do Tempo Presente."
+   ],
+   "url": "https://repositorio.udesc.br/handle/UDESC/23299",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UDESC-2_7545ad89ba793a186d0b3360189ac101"
+  },
+  {
    "id": "marchiori-2024-meu-nome-e",
    "uni": "uem",
    "tipo": "Dissertação de mestrado",
@@ -539,6 +765,30 @@
    "url": "http://repositorio.uem.br:8080/jspui/handle/1/8343",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UEM-10_ecec4141509fae1b38ceb0997e6de6e8"
+  },
+  {
+   "id": "silva-2024-e-dende-e",
+   "uni": "ufjf",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "\"É dendê, é catiço\" macumbas, narrativas, Joãozinho da Gomeia e resistências: um estudo do livro abre-alas da GRES acadêmicos do Grande Rio em 2020",
+   "autor": "Samara Miranda da Silva",
+   "autorAbnt": "SILVA, Samara Miranda da",
+   "orientador": "Cláudia de Albuquerque Thomé",
+   "curso": "Comunicação",
+   "ano": 2024,
+   "tema": "Mídia",
+   "escolas": [
+    "grande-rio"
+   ],
+   "resumo": [
+    "Com origem nos povos Iorubás, Daonicianos, Mandingas e Bantus, o samba de roda tem na sua espinha dorsal a cultura das tribos do continente africano. As primeiras manifestações datam do século XIX, ganhando nas casas das tias baianas, no início da XX, a legitimação, a força e a organização conhecidas contemporaneamente. Veículos comunicacionais (nos seus enredos, suas manifestações e nos seus toques de tambor), as escolas de samba, nascidas do samba de roda, são meio de informação, perpetuação e oposição a narrativas hegemônicas.",
+    "O livro abre-alas sobre os desfiles das escolas de samba é o material entregue aos jurados e à imprensa que norteia o julgamento e a cobertura jornalística, onde estão contidas a ficha técnica, o enredo, a justificativa e a letra do samba. Após os festejos, são fontes ricas de pesquisa e investigação. A partir da metodologia de Luiz Gonzaga Motta (2013), a pesquisa analisa a narrativa concebida pelo Grêmio Recreativo Escola de Samba Acadêmicos do Grande para o desfile de 2020, no livro abre alas, investigando o narrar resistente e a eclosão da memória subterrânea do sacerdote do Candomblé de Angola João Alves de Torres Filho, o Joãozinho da Gomeia.",
+    "A pesquisa detectou que a narrativa concebida agremiação é resistente, tanto pelos temas que concebem as narrativas, tanto pelas maneiras como as fazem, reforçando o seu posicionamento contra o racismo, preconceito e intolerância religiosa. O resgaste da memória da Escola através da eclosão da memória subterrânea do personagem, a criação de novas narrativas e potência comunicativa da agremiação também foram resultados encontrados."
+   ],
+   "url": "https://repositorio.ufjf.br/jspui/handle/ufjf/18265",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFJF_8fe3554566607f7eaa6c66c99c9c16d8"
   },
   {
    "id": "goncalves-2024-a-encruzilhada-de",
@@ -582,6 +832,51 @@
    "url": "http://repositorio.ufc.br/handle/riufc/78484",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFC-7_9bd1c097c49e33848d59b34311669d84"
+  },
+  {
+   "id": "pereira-2024-a-escola-tambem",
+   "uni": "cp2",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "A escola também dá samba: uma proposta de letramentos na educação básica",
+   "autor": "Luciana da Silva Ramos Pereira",
+   "autorAbnt": "PEREIRA, Luciana da Silva Ramos",
+   "orientador": "Aira Suzana Ribeiro Martins",
+   "curso": null,
+   "ano": 2024,
+   "tema": "Educação",
+   "escolas": [],
+   "resumo": [
+    "Os materiais didáticos, na área de Língua Portuguesa, necessitam de abordagem mais ampla no que se refere ao carnaval no Brasil, embora seja uma das maiores manifestações culturais do país. Esta pesquisa, assim, pretende elucidar a seguinte questão: como o gênero samba de enredo e os elementos figurativos do carnaval, trabalhados de maneira transdisciplinar, podem promover a criticidade dos alunos do Ensino Fundamental II? O objetivo geral é formar leitores e escritores críticos por meio da utilização de um caderno pedagógico em que o samba de enredo e outros signos do carnaval sejam levados às salas de aula.",
+    "Como objetivos específicos destacam-se: apresentar letras de sambas de enredo que expressam temáticas sociais, raciais, históricas e identitárias; desenvolver multiletramentos por meio de discussões e produções textuais, a partir de aspectos explorados pelos sambas de enredo do carnaval carioca; fazer uso da semiótica na construção de sentido; e avaliar, com base em uma entrevista, o impacto dos elementos trabalhados nas percepções dos alunos participantes.",
+    "Diante do problema apresentado, levantam-se as seguintes questões de estudo: como o uso de letras de sambas de enredo, nas aulas de Língua Portuguesa, pode proporcionar maior percepção da realidade que circunda o aluno da Escola Básica? De que maneira um material didático voltado para temáticas abordadas pelas escolas de samba pode fazer com que os estudantes sejam capazes desenvolver leitura e escrita críticas? Trata-se de uma pesquisa-ação, de cunho qualitativo, realizada com estudantes do nono ano, do Ensino Fundamental, de uma escola municipal localizada no bairro de Manguinhos, o CIEP Juscelino Kubitschek.",
+    "Como instrumento de geração de dados, foram utilizados questionário e entrevista, cujos resultados serviram como direcionamento para a construção do Produto Educacional, o Sambaletrando. Esse Produto Educacional consiste em um caderno pedagógico, com características de transdisciplinaridade, criado a partir da temática carnaval, com foco na interpretação de elementos verbais e não verbais e com propostas de produções textuais."
+   ],
+   "url": "https://petrus.cp2.g12.br/handle/123456789/3498",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/CP2-3_69ccdabe62fb380a0fbef4839f1313a7"
+  },
+  {
+   "id": "barbosa-2024-a-transmutacao-de",
+   "uni": "uel",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "A transmutação de formas e o jogo de linguagens no processo de criação do carnaval 2007: a Viradouro vira o jogo",
+   "autor": "Juliana dos Santos Barbosa",
+   "autorAbnt": "BARBOSA, Juliana dos Santos",
+   "orientador": "Edina Regina Pugas Panichi",
+   "curso": null,
+   "ano": 2024,
+   "tema": "Arte e criação",
+   "escolas": [
+    "viradouro"
+   ],
+   "resumo": [
+    "A produção de um desfile carnavalesco é um contínuo movimento tradutório: um texto vira imagem, que vira música, que se transforma em coreografia Neste trabalho observamos a transmutação de formas e o diálogo de linguagens inerentes a esse processo Trata-se de um estudo sobre os bastidores do carnaval de 27 da Escola de Samba Unidos do Viradouro, do Rio de Janeiro A agremiação carnavalesca levou o mundo dos jogos para a Marquês de Sapucaí, com o enredo: \"A Viradouro vira o jogo\" Em nossa pesquisa, averiguamos a intertextualidade entre a sinopse do enredo e os quatro sambas-enredo finalistas do concurso realizado pela Escola, avaliando a eficácia de cada composição para comunicar a temática desenvolvida pela Viradouro Em seguida, verificamos a expressividade da linguagem utilizada pelos compositores do samba vencedor, identificando os recursos estilísticos que conferem valor poético à referida composição Fantasias e alegorias são averiguadas a partir do percurso criador Resgatamos a riqueza dos bastidores do desfile produzido sob a coordenação do carnavalesco Paulo Barros, a partir dos pressupostos teóricos da Crítica Genética, expondo a criação artística como uma ação dinâmica, marcada por transformações que envolvem seleções e combinações provenientes da interação do artista com o seu espaço e tempo sociais"
+   ],
+   "url": "https://repositorio.uel.br/handle/123456789/11068",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UEL_c5b5cc131d894f25b12dccc928dd4cc2"
   },
   {
    "id": "agostinho-2024-apenas-uma-escola",
@@ -849,6 +1144,26 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_f7197ba7d1989e4952b2caf3df6e9356"
   },
   {
+   "id": "goncalves-2024-um-olhar-sobre",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Um olhar sobre o artista do Morro do Coruja: Júlio Mattos, o Julinho da Mangueira",
+   "autor": "Eduardo José Gonçalves",
+   "autorAbnt": "GONÇALVES, Eduardo José",
+   "orientador": "Luiz Felipe Ferreira",
+   "curso": "História da Arte",
+   "ano": 2024,
+   "tema": "Arte e criação",
+   "escolas": [
+    "mangueira"
+   ],
+   "resumo": [],
+   "url": "http://www.bdtd.uerj.br/handle/1/26220",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_87529b54cff5e2fe5f8c397363d2a2ca"
+  },
+  {
    "id": "scotton-2024-o-abre-alas",
    "uni": "ufjf",
    "tipo": "Tese de doutorado",
@@ -1042,6 +1357,28 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_SP-1_8c42337f4826d988cbf611d33fd179bb"
   },
   {
+   "id": "almeida-2023-fazedoras-de-carnavais",
+   "uni": "pucrio",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Fazedoras de carnavais: o trabalho feminino nas escolas de samba do Grupo Especial do Rio de Janeiro",
+   "autor": "Desiree Bastos de Almeida",
+   "autorAbnt": "ALMEIDA, DESIREE BASTOS DE",
+   "orientador": "Nilton Goncalves Gamba Junior",
+   "curso": null,
+   "ano": 2023,
+   "tema": "Gênero",
+   "escolas": [],
+   "resumo": [
+    "Esta tese reflete sobre as circunstâncias do trabalho desenvolvido pelas mulheres nas Escolas de Samba do Rio de Janeiro. O caminho percorrido para a discussão dos paradigmas femininos nessas agremiações parte do contexto de origem das Escolas de Samba cariocas e das inclusões e exclusões femininas neste processo, assim como dos seus atravessamentos por sistemas como o Estado, Indústria Cultural e criminalidade, que explicam muito das formas de construção e manutenção do feminino nestes espaços.",
+    "Da mesma forma, a cultura de massa, com as transmissões televisivas, é utilizada como objeto de análise na investigação de uma consolidação do feminino no imaginário social, cujos impactos se dão não somente no âmbito objetivo – na forma como essas trabalhadoras são tratadas nos barracões – mas também no âmbito subjetivo, ao fomentar mitologias femininas que endossam, nessas mulheres, uma alienação em relação à própria condição. Além disso, a observação em campo do espaço ocupado por mulheres nos barracões e as formas de divisão sexual do trabalho existentes nestes locais, servem para refletirmos sobre a condição contemporânea do trabalho feminino que produz os desfiles das Escolas de Samba do Rio de Janeiro.",
+    "Por fim, através de um trabalho prático, que envolve um registro fílmico em campo de algumas trabalhadoras e seus ofícios nos barracões das Escolas de Samba, pretende-se não somente registrar a presença feminina nestes espaços, mas também valorizar seus saberes e, assim, apontar possíveis alternativas de sustentabilidade para estas fazedoras de carnaval descoladas dos sistemas valorativos que regem o feminino nas Escolas de Samba, revelando outras práticas sociais de trabalho na relação artista/artesão, fazedor trabalhador."
+   ],
+   "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=65359&idi=1",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_RIO-1_e38f6ea559e7a34319c5b870db737015"
+  },
+  {
    "id": "pinheiro-2023-na-roda-das",
    "uni": "usp",
    "tipo": "Tese de doutorado",
@@ -1136,6 +1473,26 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_0e3fa9cb133aab2cbee8e7006b3d309e"
   },
   {
+   "id": "colombo-2023-rosa-magalhaes-historiografias",
+   "uni": "usp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Rosa Magalhães: historiografias que passaram na avenida",
+   "autor": "Rodolfo Colombo",
+   "autorAbnt": "COLOMBO, Rodolfo",
+   "orientador": "Ana Paula Cavalcanti Simioni",
+   "curso": null,
+   "ano": 2023,
+   "tema": "História",
+   "escolas": [],
+   "resumo": [
+    "A parir de levantamento de fragmentos que movimentaram e moldaram o universo dos desfiles das escolas de samba do Rio de Janeiro, caracterizada pela combinação de diversas formas artísticas e de linguagens múltiplas, levantamos especificidades da obra de Rosa Magalhães, atentando para a recriação de um imaginário nacional exposto por meio da fatos históricos, fantásticos, lúdicos e potentes, influenciando diretamente a arte carnavalesca"
+   ],
+   "url": "https://bdtd.ibict.br/vufind/Record/USP_55b2188458399f0f442216e26f9f07fc",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/USP_55b2188458399f0f442216e26f9f07fc"
+  },
+  {
    "id": "coelho-2023-samba-enredo-carioca-e",
    "uni": "uerj",
    "tipo": "Tese de doutorado",
@@ -1198,6 +1555,50 @@
    "url": "https://saberaberto.uneb.br/handle/20.500.11896/4431",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UNEB-8_1231c5988618d2e36e76530c1c904e1a"
+  },
+  {
+   "id": "martins-2023-foi-nesse-chao",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "“Foi nesse chão que me criei”: Letramentos baluartes da Galeria da Velha Guarda do G.R.E.S Unidos do Viradouro",
+   "autor": "Danielle da Silva Martins",
+   "autorAbnt": "MARTINS, Danielle da Silva",
+   "orientador": "Marcia Lisboa Costa de Oliveira",
+   "curso": "Letras e Linguística",
+   "ano": 2023,
+   "tema": "Arte e criação",
+   "escolas": [
+    "viradouro"
+   ],
+   "resumo": [
+    "Esta pesquisa, realizada no campo da Linguística Aplicada, objetiva investigar os letramentos que são construídos no carnaval das escolas de samba do Rio de Janeiro, compreendidos como letramentos carnavalescos, e, especialmente, as práticas da Velha Guarda do G.R.E.S Unidos do Viradouro, entendidas como letramentos baluartes. Concebem-se os letramentos como sentidos socioculturalmente construídos e situados, com base em concepções de Kleiman (1995), Rojo (2013), Souza (2011), Street (2014), Kress (2010), entre outros.",
+    "A hipótese da pesquisa é que as escolas de sambas configuram comunidades de prática (WENGER, 1999) que geram letramentos multimodais e também são geradas por eles, em uma relação de interação social-político-cotidiana. Desse modo, a pesquisa que também é multimodal procura enfocar a Velha Guarda, visando refletir sobre a memória, a ancestralidade, os cotidianos, bem como outros saberes e conhecimentos que habitam o carnaval das escolas de samba, que acontece o ano inteiro através dos eventos como feijoadas, visitas a outros espaços culturais, disputas de samba-enredo, festas, ensaios, entre outros.",
+    "A pesquisa qualitativa, de perfil etnográfico, desenvolve-se por meio de conversas e observações diretas de gestos, como entrada no ônibus, sinalização durante os ensaios, uso do leque e bastão, além de práticas e interações, tais como o uso do pavilhão em cortejos fúnebres, festas, danças e ritos."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/20604",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_1ddbcb6a01bb376f282a88357389a977"
+  },
+  {
+   "id": "soares-2023-um-sarava-pra",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "“Um saravá pra folia”: o carnaval da Grande Rio como enfrentamento à ascensão do racismo religioso no Rio de Janeiro em 2020",
+   "autor": "Giulia da Silva Soares",
+   "autorAbnt": "SOARES, Giulia da Silva",
+   "orientador": "Alexandre Fabiano Mendes",
+   "curso": "Direito",
+   "ano": 2023,
+   "tema": "Religiosidade",
+   "escolas": [
+    "grande-rio"
+   ],
+   "resumo": [],
+   "url": "http://www.bdtd.uerj.br/handle/1/20695",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_14b75b94854ab1034f25baba1e0a7f9e"
   },
   {
    "id": "concagh-2022-a-nova-morada",
@@ -1528,6 +1929,27 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_8eb5a41bb3e23e43caac884c7f8c57da"
   },
   {
+   "id": "farias-2021-socialismo-moreno-cai",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Socialismo Moreno cai no samba: a construção da Passarela Professor Darcy Ribeiro",
+   "autor": "Gustavo de Queiroz Mesquita Farias",
+   "autorAbnt": "FARIAS, Gustavo de Queiroz Mesquita",
+   "orientador": "Mariana Cavalcanti Rocha dos Santos",
+   "curso": "Sociologia",
+   "ano": 2021,
+   "tema": "Cidade e território",
+   "escolas": [],
+   "resumo": [
+    "Esta dissertação pretende investigar a construção, entre 1983 a 1984, da Passarela Professor Darcy Ribeiro, popularmente apelidada por Sambódromo, na Avenida Marquês de Sapucaí, Centro do Rio de Janeiro. A partir da pesquisa com notícias do Jornal do Brasil, entre o período de 1977 a 1984, busco compreender como o carnaval carioca foi alvo de disputas e negociações em torno de definir os rumos, sentidos e formas da festa. Para mais, busco compreender como um momento da vida social, cujo imaginário coletivo é marcado pela ideia de inversão ou subversão da ordem cotidiana, vem sendo alvo de amplas discussões em torno de seu ordenamento.",
+    "Desde a demolição da antiga Praça Onze de Julho, em 1941, as escolas de samba ficaram sem um espaço fixo para seus desfiles."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/19830",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_73e7e1361d2a1a77916309f165fdafd2"
+  },
+  {
    "id": "silva-2021-uso-de-letras",
    "uni": "ufs",
    "tipo": "Dissertação de mestrado",
@@ -1636,13 +2058,62 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UNICAMP-30_1a29eec3636ef444de76abbccdbf78c0"
   },
   {
+   "id": "braga-2020-quando-penso-no",
+   "uni": "uff",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Quando penso no futuro, não esqueço o meu passado: tradição nas Velhas Guardas da Portela e da Mangueira",
+   "autor": "Tatiane de Andrade Braga",
+   "autorAbnt": "BRAGA, Tatiane de Andrade",
+   "orientador": "Claudia Neiva de Matos",
+   "curso": null,
+   "ano": 2020,
+   "tema": "Sociedade",
+   "escolas": [
+    "portela",
+    "mangueira"
+   ],
+   "resumo": [
+    "Esta tese investiga algumas noções de tradição que permeiam a poética das Velhas Guardas da Mangueira e Portela. Em geral, ao sambachamado “tradicional” se atrelam noções como raiz, pureza e autenticidade, muito difundidas nas escolas de samba. Essa visão, por vezes, se confronta com outras, mais receptivas à inovação. A demanda por uma imagem identitária singular entre as escolas de samba é reforçada pelo quadro de disputa do carnaval. Sambistas pioneiros e veteranos servem de inspiração e modelo para os mais jovens.",
+    "A sociabilidade entre sambistas favorece a construção de uma expressão poético-musical gestada e amadurecida dentro dos grupos, resultando numa poética comunitária eficaz, que os engrandece. A relação entre sujeito e lugar também é fundamental para compreender as noções de tradição no samba, pois o sambista formado nos redutos devolve à sua escola os louros de sua experiência. As Velhas Guardas são formadas pelos sambistas mais reconhecidos desses redutos, ou a eles prestam tributo, sendo consideradas guardiãs da tradição do samba"
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/15330",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_31633d4d23ca84be34d5ae068de443f7"
+  },
+  {
+   "id": "silva-2020-raca-cultura-e",
+   "uni": "usp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Raça, cultura e disputa territorial: o caso do Príncipe Negro da cidade Tiradentes",
+   "autor": "Gleuson Pinheiro Silva",
+   "autorAbnt": "SILVA, Gleuson Pinheiro",
+   "orientador": "Ana Claudia Castilho Barone",
+   "curso": null,
+   "ano": 2020,
+   "tema": "Cultura afro-brasileira",
+   "escolas": [
+    "principe-negro"
+   ],
+   "resumo": [
+    "Esse trabalho trata da história da Escola de Samba Príncipe Negro, uma agremiação atualmente sediada no bairro de Cidade Tiradentes e que disputa a quinta divisão do carnaval paulistano. A Escola foi fundada no bairro de Vila Prudente, na década de 1960, e devido a saída de boa parte dos moradores negros do bairro, não pode permanecer nele. No decorrer da década de 1980, a agremiação mudou-se para Cidade Tiradentes, acompanhando parte de seus componentes que, desalojados da Vila Prudente, foram se estabelecer no bairro da extrema periferia leste da cidade.",
+    "O processo de construção da Avenida Professor Luís Ignácio de Anhaia Mello, na Vila Prudente, foi identificado como um episódio bastante significativo para a transformação do bairro e para a consequente saída dos componentes da agremiação daquela localidade. A história da agremiação não estava documentada e esse trabalho apoia-se em história oral e no levantamento de documentos produzidos durante a trajetória da Escola no carnaval da cidade, e também em registros realizados pela imprensa.",
+    "Da mesma maneira, o processo de construção da Avenida Anhaia Mello, não estava registrado e recorremos aos Anais da Câmara e a imprensa para compreender as origens do projeto, e também aos arquivos de processos do Departamento de Desapropriações da prefeitura para conhecimento do contexto de implantação. A fundação do Príncipe Negro na Vila Prudente se apresenta como um importante indicio da presença da população negra na constituição de diversos bairros.",
+    "Esta presença é omitida pela historiografia oficial e pelas narrativas dominantes sobre a formação da cidade. Além disso, a trajetória da agremiação de Vila Prudente para Cidade Tiradentes nos permite observar uma relação entre a localização das agremiações na hierarquia dos espaços da cidade e sua posição na hierarquia do carnaval."
+   ],
+   "url": "https://bdtd.ibict.br/vufind/Record/USP_e1da8590146326f8f07b5efd7356d166",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/USP_e1da8590146326f8f07b5efd7356d166"
+  },
+  {
    "id": "junior-2020-samba-enredo-e-trajetorias",
    "uni": "pucrio",
    "tipo": "Tese de doutorado",
    "nivel": "D",
    "titulo": "Samba-enredo e trajetórias negras: uma proposta de sequência didática para o ensino de história e cultura afro-brasileira",
    "autor": "Lourival Mendonca Silva Junior",
-   "autorAbnt": "JUNIOR, LOURIVAL MENDONCA SILVA",
+   "autorAbnt": "SILVA JUNIOR, Lourival Mendonca",
    "orientador": "Ivana Stolze Lima",
    "curso": null,
    "ano": 2020,
@@ -1697,6 +2168,27 @@
    "url": "http://app.uff.br/riuff/handle/1/25648",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_9c2ddb53e71374608fb5617443dc025f"
+  },
+  {
+   "id": "fonseca-2019-a-cidade-e",
+   "uni": "ufjf",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "A cidade e a festa: uma abordagem geográfica sobre o carnaval de Juiz de Fora - MG",
+   "autor": "Daniel Estevão da Fonseca",
+   "autorAbnt": "FONSECA, Daniel Estevão da",
+   "orientador": "Maria Lucia Pires Menezes",
+   "curso": "Geografia",
+   "ano": 2019,
+   "tema": "Cidade e território",
+   "escolas": [],
+   "resumo": [
+    "O presente trabalho tem como objetivo analisar o carnaval da cidade de Juiz de Fora, em Minas Gerais, por meio de uma abordagem geográfica. Nosso ponto de partida são as contradições observadas na relação entre a cidade e a realização da tradicional festa brasileira, quando nas últimas décadas algumas manifestações carnavalescas têm entrado em declínio, culminando em anos de não realização de desfiles de escolas de samba ou de pouco incentivo a blocos carnavalescos.",
+    "Diante desse quadro, buscamos os movimentos históricos e espaciais do carnaval de Juiz de Fora, desde os primeiros registros no periódico O Pharol, pesquisas acadêmicas e jornais atuais. Entendemos que a captação da historicidade contém espacialidades que devem ser abordadas com a mesma dedicação. Assim, utilizamos dos recursos colocados pelas ciências geográficas para apreender a realidade carnavalesca juizforana, percorridos três séculos de história e diversas formas de manifestação carnavalescas"
+   ],
+   "url": "https://repositorio.ufjf.br/jspui/handle/ufjf/12486",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFJF_507779bebf962456dfe18b9c843ef97b"
   },
   {
    "id": "raymundo-2019-a-construcao-de",
@@ -1889,6 +2381,24 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/USP_9a1f86acf89e29e46a3305a6e70d9ba2"
   },
   {
+   "id": "biagio-2019-representatividade-negra-no",
+   "uni": "pucsp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Representatividade negra no carnaval da Tiradentes: memória e imprensa (1977-1990)",
+   "autor": "Thiago José Teixeira Soares de Biagio",
+   "autorAbnt": "BIAGIO, Thiago José Teixeira Soares de",
+   "orientador": "Maria do Rosário da Cunha Peixoto",
+   "curso": "História",
+   "ano": 2019,
+   "tema": "Mídia",
+   "escolas": [],
+   "resumo": [],
+   "url": "https://tede2.pucsp.br/handle/handle/22805",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_SP-1_7b1d044460273827bd72627e56e1e8de"
+  },
+  {
    "id": "silva-2019-samba-lugar-e",
    "uni": "ufes",
    "tipo": "Dissertação de mestrado",
@@ -1907,6 +2417,29 @@
    "url": "http://repositorio.ufes.br/handle/10/13752",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFES_2eabf942e898f1369b422b62c318f5da"
+  },
+  {
+   "id": "galli-2019-um-longo-caminho",
+   "uni": "ufrgs",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Um longo caminho até o Porto Seco: lutas e disputas por espaço no carnaval de Porto Alegre (1994-2004)",
+   "autor": "Laura Spritzer Galli",
+   "autorAbnt": "GALLI, Laura Spritzer",
+   "orientador": "Alessander Mario Kerber",
+   "curso": null,
+   "ano": 2019,
+   "tema": "História",
+   "escolas": [],
+   "resumo": [
+    "Esta dissertação aborda o processo que desencadeou na transferência dos desfiles de Carnaval das escolas de samba do centro de Porto Alegre para a área do Porto Seco, na Zona Norte da cidade. Durante mais de dez anos, diversos projetos de uma “Pista de Eventos” foram elaborados pela prefeitura municipal, buscando construir um espaço adequado para os desfiles das escolas de samba, que vinham crescendo em tamanho e qualidade. Os projetos foram feitos para diferentes locais: o Parque da Harmonia, Parque Marinha do Brasil, bairro Humaitá e posteriormente o Porto Seco, tendo como objetivo primeiro sediar os desfiles de Carnaval, mas também eventos como o desfile da Independência do Brasil, no 7 de setembro, e as comemorações alusivas à Guerra dos Farrapos, do Movimento Tradicionalista Gaúcho.",
+    "Este trabalho trata dos motivos pelos quais as propostas de projetos não foram realizadas, quais segmentos da sociedade estiveram envolvidos nas discussões e quais argumentos foram utilizados para impedir a concretização de cada projeto, até a inauguração do Complexo Cultural do Porto Seco. Para isso, analisei notícias de dois jornais, o Correio do Povo e a Zero Hora, entre 1994 e 2004, e processos internos da Câmara Municipal de Vereadores. Procurei identificar como as discussões em torno da \"Pista de Eventos\" foram abordadas nas matérias jornalísticas e também como o tema foi tratado nas tramitações internas dos projetos no Legislativo porto-alegrense.",
+    "Através dessas fontes, foi possível perceber uma ideia de Carnaval que estava posta nas discussões públicas travadas em torno da “Pista de Eventos”, de que os desfiles das escolas de samba trariam confusão e violência para a área onde fossem acontecer. Essa ideia de Carnaval está fortemente baseada em uma noção racista de que o Carnaval das escolas de samba não faz parte de uma identidade cultural de Porto Alegre e do Rio Grande do Sul, sendo visto como um outro no espaço da cidade.",
+    "Assim, embora diversos esforços tenham sido feitos na direção de atender às demandas dos carnavalescos de construir um local para os desfiles das escolas de samba, uma ideia de Carnaval expressada por moradores de diferentes bairros, representantes de órgãos federais, tradicionalistas, ambientalistas e membros do Poder Judiciário, impediu que a “Pista de Eventos” fosse edificada em áreas centrais de Porto Alegre."
+   ],
+   "url": "http://hdl.handle.net/10183/211513",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_25c68b989d73d28d4517e5c14207e882"
   },
   {
    "id": "barbosa-2018-a-escola-de",
@@ -2034,6 +2567,28 @@
    "url": "http://www.bdtd.uerj.br/handle/1/7403",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_a9c278913d3527db0f97e13c54a143f3"
+  },
+  {
+   "id": "ferreira-2018-sou-da-negritude",
+   "uni": "pucsp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "“Sou da negritude, o fruto e a raiz”: os sambas afro brasileiros da Nenê de Vila Matilde como recurso didático à Lei 10.639/03",
+   "autor": "Emerson Porto Ferreira",
+   "autorAbnt": "FERREIRA, Emerson Porto",
+   "orientador": "Helenice Ciampi",
+   "curso": "Educação: História, Política, Sociedade",
+   "ano": 2018,
+   "tema": "Educação",
+   "escolas": [
+    "nene-de-vila-matilde"
+   ],
+   "resumo": [
+    "A pesquisa se insere no amplo campo de ações que contemplam recursos didáticos para implementação e discussão da Lei 10.639/03. Nosso questionamento será perceber se e como o samba enredo de temática afro brasileira da Nenê de Vila Matilde pode ser usado como documento em sala de aula, auxiliando no trabalho pedagógico e na implementação da referida lei. A pesquisa em questão tem como fonte os sambas enredos afro brasileiros da escola, com destaque aos sambas: “Chica da Silva”, de 1959; “Sonho de um Rei Negro”, de 1978; “Palmares, raízes da liberdade”, de 1982; “Eu tenho origem”, de 1989; “Narciso Negro”, de 1997 e “Chica convida... No palácio da Nenê, a festa é para você!”, de 2012. Esses sambas, junto às fontes escritas e às entrevistas realizados com três membros da agremiação, fazem nascer a hipótese de que tais sambas enredo podem constituir valor simbólico e imaginativo na prática do ensino de história, em especial, na inserção de novas discussões acerca da história do negro e do racismo no Brasil."
+   ],
+   "url": "https://tede2.pucsp.br/handle/handle/21404",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_SP-1_a1b2c395465a6013acd2456f72f5acc0"
   },
   {
    "id": "silva-2017-o-poder-da",
@@ -2184,6 +2739,49 @@
    "url": "https://repositorio.ufjf.br/jspui/handle/ufjf/4513",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFJF_2f29a85c8f4e21df624f7361f13ec163"
+  },
+  {
+   "id": "souza-2017-o-processo-de",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O processo de institucionalização do Grêmio Recreativo Unidos do Porto da Pedra",
+   "autor": "Bruno Cesar Santos de Souza",
+   "autorAbnt": "SOUZA, Bruno Cesar Santos de",
+   "orientador": "Joana D'arc do Valle Bahia",
+   "curso": "História Social",
+   "ano": 2017,
+   "tema": "Sociedade",
+   "escolas": [
+    "porto-da-pedra"
+   ],
+   "resumo": [
+    "Neste sentido, utilizamo-nos de fontes orais, a fim de analisar as narrativas dos personagens que construíram tal coletividade. Além disso, ponderamos sobre os grupos sociais implicados com as transformações ocorridas no seio desta instituição ao longo do tempo/espaço, visando também explicar os impactos causados pela Porto da Pedra na vida social dos lugares por onde esta se estabeleceu."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/13611",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_832d01d4ba7b6324451bab2a997320c5"
+  },
+  {
+   "id": "silva-2017-quando-o-tempo",
+   "uni": "unifei",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Quando o tempo ruge e a Sapucaí é longe: desenvolvimento e cultura “em enredo” no samba carioca",
+   "autor": "Geraldo Camilo da Silva",
+   "autorAbnt": "SILVA, Geraldo Camilo da",
+   "orientador": null,
+   "curso": "Desenvolvimento, Tecnologias e Sociedade",
+   "ano": 2017,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "Esta dissertação estuda o tema Desenvolvimento e Cultura, levando em consideração as problemáticas de acesso entre os diversos grupos de escolas de samba do Rio de Janeiro e, mais especificamente, entre aquelas que desfilam no Sambódromo da Marquês de Sapucaí e a as desfilantes na Estrada Intendente Magalhães. A proposta se justifica pela problematização de como os processos de desenvolvimento da cidade interferem sobre as experiências dos sambistas que transitam pelos Grupos de Acesso.",
+    "Objetivando apreender tais experiências por meio de observações assistemáticas e entrevistas dialogais, as estruturas de sentimento são utilizadas como meios de análise das soluções práticas destes sambistas frente ao seu tempo social. Levando em conta o desenvolvimento do Rio de Janeiro no último século, considera-se que tais processos possibilitaram o encaixe das escolas de samba que desfilam na Sapucaí num projeto turístico de Rio de Janeiro. Os mesmos processos, porém, têm reforçado as fronteiras do samba na cidade, situando os sambistas da Intendente num papel residual no “Mundo do Samba” carioca e os desafiando a articular e rearticular, ora soluções dominantes, ora emergentes, como formas alternativas de se ser e ser percebidos na vida cultural da cidade."
+   ],
+   "url": "https://repositorio.unifei.edu.br/jspui/handle/123456789/944",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFEI_472e34394c5bbc0e71bfe7ae54943005"
   },
   {
    "id": "santos-2017-tem-mas-acabou",
@@ -2370,6 +2968,51 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFMG_446a526455f5170ddc23876ebb38af0c"
   },
   {
+   "id": "campos-2016-e-e-assim",
+   "uni": "pucrio",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "E é assim que o samba vai vencendo: os Unidos da Tijuca e as estratégias de ascensão das escolas de samba do Rio de Janeiro na década de 1930",
+   "autor": "Renata Bulcao Lassance Campos",
+   "autorAbnt": "CAMPOS, RENATA BULCAO LASSANCE",
+   "orientador": "Leonardo Affonso de Miranda Pereira",
+   "curso": null,
+   "ano": 2016,
+   "tema": "História",
+   "escolas": [
+    "unidos-da-tijuca"
+   ],
+   "resumo": [
+    "Esta dissertação tem como objeto a História da formação de um grupo carnavalesco na região da Tijuca: o Grêmio Recreativo Escola de Samba Unidos da Tijuca, no início da década de 1930. Percorrendo essa história, pretendemos analisar o modelo de Carnaval que as agremiações autodenominadas Escolas de Samba produziram, procurando desnaturalizar algumas análises bastante comuns na bibliografia acerca desse tema. Por um lado, as Escolas costumam ser percebidas como um modelo completo que representa a verdadeira cultura popular brasileira.",
+    "Por outro lado, os sambistas são percebidos também como sujeitos passivos, que se deixam levar por uma ideologia propagandeada pelo Estado, sendo incapazes de agir e pensar por conta própria. São essas noções que pretendemos combater neste trabalho."
+   ],
+   "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=28417&idi=1",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_RIO-1_4a1867ef03f690b3e35b96ae83a2d284"
+  },
+  {
+   "id": "soares-2016-entre-confetes-e",
+   "uni": "ufrgs",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Entre confetes e serpentinas: é a ciência pedindo passagem",
+   "autor": "Alessandro Cury Soares",
+   "autorAbnt": "SOARES, Alessandro Cury",
+   "orientador": "Rochele de Quadros Loguercio",
+   "curso": null,
+   "ano": 2016,
+   "tema": "Educação",
+   "escolas": [],
+   "resumo": [
+    "Esta pesquisa desenvolve uma análise de temáticas sobre a ciência junto aos desfiles das escolas de samba carioca e os seus desdobramentos. Para tanto, engendramos o andamento da pesquisa em cinco momentos distintos que percorrem nosso movimento no campo de pesquisa, bem como as análises para que se possa contar sobre a ciência que se encontra nesses desfiles. No primeiro artigo, buscou-se analisar a legitimidade, sinalizando para como a ciência e o desfile têm se imbricado, criando categorias de temas identificados como “temáticas científicas” junto aos desfiles das escolas de samba cariocas, com a intenção de observar como esses foram pedagogizados/enredados para dar conta do evento e de seu entendimento pelos atores/sujeitos envolvidos.",
+    "O segundo movimento dá conta de sinalizar para a importância da Marquês de Sapucaí, que é tomada como documento (na perspectiva foucaultina), que fala, que vê, que estabelece os tempos, que educa e cria maneiras de desfilar, de contar as temáticas sobre a ciência. O terceiro artigo aborda os principais aspectos que compõem o desfile de uma escola de samba, tendo como objeto o emblemático desfile da Unidos da Tijuca no carnaval de 2004, com o enredo “O sonho da criação e a criação do sonho: a arte da ciência no tempo do impossível”, analisando as diferentes fases de elaboração do desfile, destacando suas linguagens e observando o potencial de cada uma delas, para discutir as questões relacionadas à Ciência.",
+    "O quarto artigo coloca em evidência a fala dos internautas que acompanham os desfiles das escolas de samba, dos trabalhadores dos barracões do grupo especial carioca e dos membros da academia (pesquisadores) que dirão o quão legítimo e potente é (ou não) este ambiente para que possamos constituir a Ciência que se encontra presente. No quinto e último artigo mostra alguns outros monumentos por nós selecionados que visibilizam outros ditos sobre a ciência para além dos muros da Sapucaí e a potência das escolhas que fazemos para constituirmos nossas aprendizagens."
+   ],
+   "url": "http://hdl.handle.net/10183/141315",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_fb0fbc9397f572377897cb31023c613b"
+  },
+  {
    "id": "castro-2016-funcao-importancia-e",
    "uni": "unesp",
    "tipo": "Dissertação de mestrado",
@@ -2428,6 +3071,29 @@
    "url": "https://repositorio.ufsc.br/xmlui/handle/123456789/177345",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFSC_c06c64db92f295be8533a11345343d73"
+  },
+  {
+   "id": "bull-2016-quantas-vidas-vive",
+   "uni": "puccamp",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Quantas vidas vive um trabalhador? Trabalho e cultura popular",
+   "autor": "Sandra Büll",
+   "autorAbnt": "BÜLL, Sandra",
+   "orientador": "Márcia Hespanhol Bernardo",
+   "curso": "Psicologia",
+   "ano": 2016,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "A presente pesquisa parte da premissa de que o trabalho, além de ser ontologicamente a categoria responsável pela constituição do homem enquanto ser social, é o grande organizador da vida cotidiana na contemporaneidade. Além disso, é a organização social do trabalho que termina por demarcar os lugares na macroestrutura bem como definir a possibilidade de trânsito e pertencimento social. Assim, partindo do princípio de que as sociedades ocidentais contemporâneas tornaram-se sobretudo sociedades formadas por trabalhadores, que têm no trabalho o grande alicerce objetivo e simbólico de suas vidas, ou seja, para além de uma atividade que garanta a subsistência, o trabalho tornou-se a categoria responsável pela ancoragem identitária do homem contemporâneo.",
+    "Diante disso, a presente proposta dedicou-se a pensar a vida de trabalhadores pobres, tendo como objetivo entender a possibilidade de construção de pertencimento social, material e simbólico, de pessoas que desenvolvam atividades em categorias profissionais consideradas socialmente desqualificadas e que participem sistemática e ativamente em atividades ligadas à cultura popular.",
+    "Foi desenvolvida por meio do chamado enfoque biográfico, a partir da pergunta disparadora; \"Conte-me sua história de vida?\", as narrativas foram áudio gravadas e, posteriormente, transcritas na íntegra, tendo sido então analisadas à luz das proposições da Psicologia Social e áreas afins. Foram entrevistados dois homens, ao longo de dois anos, o primeiro deles de 25 anos e presidente de uma Escola de Samba do interior paulista; o segundo um embaixador de \"Folia dos Reis\", de 78 anos. Foram realizadas cinco entrevistas com cada um deles.",
+    "Como resultado pode-se apontar qua a inserção na cultura popular serviu como suporte a vivências que fogem à submissão e ao adoecimento mental e físico dos trabalhadores , bem como pode-se afirmar que ambos os sujeitos mantém-se ativos e desenvolvem atividades consideradas socialmente relevantes, ainda que sejam pungentes as dificuldades econômicas e sociais vivenciadas por ambos."
+   ],
+   "url": "https://repositorio.sis.puc-campinas.edu.br/handle/123456789/4246",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_CAMP-5_32d21346cc1193eb9b4d213a43975f93"
   },
   {
    "id": "sousa-2016-vestidos-para-brilhar",
@@ -2571,6 +3237,27 @@
    "url": "https://hdl.handle.net/10438/14217",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/FGV_c63b685b112677767bbc3b2361fb9272"
+  },
+  {
+   "id": "cattani-2015-g-r-e-s-porto-alegre",
+   "uni": "ufrgs",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "G.R.E.S. Porto Alegre: o processo de cariocarização do carnaval de Porto Alegre (1962-1973)",
+   "autor": "Helena Cancela Cattani",
+   "autorAbnt": "CATTANI, Helena Cancela",
+   "orientador": "Carla Simone Rodeghero",
+   "curso": null,
+   "ano": 2015,
+   "tema": "História",
+   "escolas": [],
+   "resumo": [
+    "A presente dissertação analisou a cariocalização do carnaval de Porto Alegre no período em que era instituído e consolidado no calendário cultural da capital gaúcha – entre os anos de 1962 e 1973. A partir da premissa de que existe um modelo carioca de fazer carnaval, observou-se como este modelo foi adotado conforme os festejos foram oficializados pelo poder público local, com a instituição do concurso de desfile de Escolas de Samba bem como elementos comuns às agremiações cariocas, tais como enredo definido e alas prédefinidas.",
+    "Com a utilização de fontes orais e impressas, a pesquisa buscou elucidar as questões referentes a escolha e adaptação do modelo carioca de fazer carnaval, adotado em Porto Alegre."
+   ],
+   "url": "http://hdl.handle.net/10183/132667",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_b111df10f6594c27cfbe440708365a8a"
   },
   {
    "id": "miranda-2015-samba-global-o",
@@ -2783,6 +3470,28 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_9bbd905ca3aea5524bf83fdfcc010279"
   },
   {
+   "id": "goncalves-2014-o-lugar-samba-no",
+   "uni": "unesp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O lugar-samba no Bixiga: memória e identidade",
+   "autor": "Thiago Rodrigues Gonçalves",
+   "autorAbnt": "GONÇALVES, Thiago Rodrigues",
+   "orientador": "Lívia de Oliveira",
+   "curso": null,
+   "ano": 2014,
+   "tema": "Cidade e território",
+   "escolas": [
+    "vai-vai"
+   ],
+   "resumo": [
+    "Este trabalho objetiva compreender uma das várias formas de relacionamento com o lugar: aquele que se dá através da memória enquanto tempo vivido, que permanece na experiência presente do mundo, conferindo ao lugar um sentido de passado específico. A memória de que tratamos aqui é a memória do samba paulista e sua permanência está inscrita no bairro do Bixiga, em São Paulo. O sentido de passado que engendram memória e permanência é o que chamamos lugar-samba - o Grêmio Recreativo Cultural Social Escola de Samba Vai-Vai"
+   ],
+   "url": "http://hdl.handle.net/11449/123968",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNSP_b7ea4f0d7b58928cf86b8b841a225485"
+  },
+  {
    "id": "pinto-2013-corpo-discursos-e",
    "uni": "ufu",
    "tipo": "Dissertação de mestrado",
@@ -2845,6 +3554,30 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/USP_2998b2dfa77bba5bafc2109340824e7a"
   },
   {
+   "id": "junior-2013-foi-um-rio",
+   "uni": "pucrio",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Foi um rio que passou em minha vida: Portela, representações e sustentabilidades em Madureira",
+   "autor": "Marco Antonio Martins Junior",
+   "autorAbnt": "MARTINS JUNIOR, Marco Antonio",
+   "orientador": "Augusto Cesar Pinheiro da Silva",
+   "curso": null,
+   "ano": 2013,
+   "tema": "Cidade e território",
+   "escolas": [
+    "portela"
+   ],
+   "resumo": [
+    "O objetivo deste trabalho é compreender o Grêmio Recreativo Escola de Samba Portela como uma das principais representações do bairro suburbano de Madureira. As escolas de samba são importantes instrumentos de identidade e representação nos lugares onde estão sediadas e a Portela é um símbolo de Madureira que lhe confere uma identidade singular, a partir da sua velha guarda (seus guardiões), sua quadra, o Portelão, suas cores e símbolos (como a águia) que congregam a identidade portelense.",
+    "Há uma forte simbiose entre Madureira e a Portela, pois há uma reflexividade entre a agremiação azul e branco e o bairro do subúrbio carioca, em que um lugar vai se apropriar do outro. Nesse sentido, as escolas de samba podem ser promotoras de sustentabilidades, pois as agremiações são atores potenciais para realização de projetos sociais, beneficiando a comunidade que está no entorno da agremiação. Esses projetos também são financiados por atores públicos e privados em parceria com as escolas de samba.",
+    "Na Portela se destaca o Projeto Gente Que Samba É Feliz, que atua nas comunidades de Oswaldo Cruz e Madureira."
+   ],
+   "url": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=21043&idi=1",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_RIO-1_df851fe17115b52f17b61f9fcfe67b94"
+  },
+  {
    "id": "aguiar-2013-paisagens-sonoras-a",
    "uni": "ufam",
    "tipo": "Dissertação de mestrado",
@@ -2866,6 +3599,24 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFAM_2091ce72ef1672fca993145e56f275c3"
   },
   {
+   "id": "fedre-2013-politicas-publicas-educacao",
+   "uni": "puccamp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Políticas públicas em educação profissional: estudo da cultura educacional na \"Cidade do Samba\" no Rio de Janeiro",
+   "autor": "Júlio Penna Fedre",
+   "autorAbnt": "FEDRE, Júlio Penna",
+   "orientador": "Artur José Renda Vitorino",
+   "curso": "Educação",
+   "ano": 2013,
+   "tema": "Educação",
+   "escolas": [],
+   "resumo": [],
+   "url": "https://repositorio.sis.puc-campinas.edu.br/handle/123456789/1238",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_CAMP-5_1ce79fd13cc21d5cbd57663fd1d459b9"
+  },
+  {
    "id": "kiffer-2013-samba-e-coca-cola",
    "uni": "uerj",
    "tipo": "Dissertação de mestrado",
@@ -2882,6 +3633,27 @@
    "url": "http://www.bdtd.uerj.br/handle/1/7547",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_993306935ff2ed00a6c56d10784b38df"
+  },
+  {
+   "id": "almeida-2013-um-samba-de",
+   "uni": "uff",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Um samba de várias notas: estado, imprensa e povo no Brasil (1932-1935)",
+   "autor": "Paula Cresciulo de Almeida",
+   "autorAbnt": "ALMEIDA, Paula Cresciulo de",
+   "orientador": "Jorge Luiz Ferreira",
+   "curso": null,
+   "ano": 2013,
+   "tema": "Mídia",
+   "escolas": [],
+   "resumo": [
+    "Durante esses anos iniciou-se a tentativa de institucionalizar o carnaval. As escolas de samba se reuniram numa organização, a União das Escolas de Samba, para buscar seu reconhecimento e lutar pela oficialização dos desfiles. Esta organização tinha interesses em comum com a prefeitura do Rio de Janeiro. A investigação abrangeu o período entre 1932, ano em que o carnaval foi oficializado pela prefeitura do Rio de Janeiro, passando a fazer parte do calendário oficial da cidade e 1935, mesmo ano em que as escolas de samba foram oficializadas, e como consequência começaram a receber auxilio financeiro.",
+    "O estudo se justifica por entender ser importante analisar como as classes populares não permaneceram passivas frente às discriminações sociais e culturais ao longo do século XIX. Os “homens do samba” usaram como estratégia para conseguir apoio a sua música e sua festa, que, ao final, se tornaram símbolos culturais do país. Os sambistas buscaram reconhecimento oficial e contaram com apoio capaz de incentivar suas manifestações, ajudando na divulgação de seu trabalho; Este apoio foi fornecido pela imprensa"
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/235",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_4ef9115ba89f63470375ea77ab416d93"
   },
   {
    "id": "madruga-2012-a-criacao-de",
@@ -3033,6 +3805,29 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UPF_b5c276fce640a1d0177c33d99f5f922a"
   },
   {
+   "id": "bezerra-2012-os-carnavais-do",
+   "uni": "unesp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Os carnavais do Rio de Janeiro e os limites da oficialização e da nacionalização (1934-1945)",
+   "autor": "Danilo Alves Bezerra",
+   "autorAbnt": "BEZERRA, Danilo Alves",
+   "orientador": "Zélia Lopes da Silva",
+   "curso": null,
+   "ano": 2012,
+   "tema": "História",
+   "escolas": [],
+   "resumo": [
+    "Este trabalho discute os carnavais brincados na cidade do Rio de Janeiro entre os anos de 1934-1945 e a relação deles com o poder público. Para tanto, reportagens e imagens produzidas pelo jornal Correio da Manhã e pela revista O Cruzeiro – importantes órgãos da imprensa do período – foram analisadas no intuito de rastrear as diversas manifestações dessas folganças na cidade e os interesses destes e do poder público em demarcar os seus sentidos, articulados à brasilidade sonhada, ideário que era amplamente disseminado.",
+    "Essa perspectiva se projeta na imprensa que se engaja, à sua maneira, para sua consecução. O Correio da Manhã participou ativamente desse processo na condição de intermediário entre poder público e agremiações carnavalescas a partir da coluna No Limiar da Folia, que emitiu durante todo o período um posicionamento nacionalista quanto ao tema dos enredos das Grandes Sociedades, ranchos, blocos e escolas de samba, tendo em vista mostrar a festa com aura de brasilidade.",
+    "No mesmo sentido, O Cruzeiro promoveu uma intensa cobertura fotográfica, mais voltada às escolas de samba, dos diversos redutos festivos das décadas de 1930 e 1940, além de reportagens especiais que açambarcavam desde os bailes elegantes até os redutos simples das escolas de samba. Inseridos e pensados no contexto social e político, esses carnavais têm recortes específicos, a exemplo de 1934 a 1937, período de oficialização da festa dentro do projeto do Departamento de Turismo.",
+    "Em seguida (1938-1942) os festejos são lançados em meio às diversas proibições outorgadas pelo Estado Novo. Por fim (19431945), a entrada do Brasil na Segunda Mundial provocará um arrefecimento intenso dos carnavais brincados na cidade do Rio de Janeiro"
+   ],
+   "url": "http://hdl.handle.net/11449/93324",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNSP_5685d0696466de060ebe0aff8f907ae5"
+  },
+  {
    "id": "vargues-2012-sambando-e-lutando",
    "uni": "uerj",
    "tipo": "Tese de doutorado",
@@ -3053,6 +3848,49 @@
    "url": "http://www.bdtd.uerj.br/handle/1/15468",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_52a73a42d56dc5e3bd3b2cba5043fab8"
+  },
+  {
+   "id": "silva-2011-quem-gosta-de",
+   "uni": "ufpe",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "\"Quem gosta de samba, bom pernambucano não é?\" (1955-1972)",
+   "autor": "Augusto Neves da Silva",
+   "autorAbnt": "SILVA, Augusto Neves da",
+   "orientador": "Isabel Cristina Martins Guillen",
+   "curso": null,
+   "ano": 2011,
+   "tema": "História",
+   "escolas": [],
+   "resumo": [
+    "As escolas de samba estão presentes nos festejos momescos recifenses há muitos anos, provavelmente, datam da década de 1930. No entanto, durante o período de 1955 a 1972, foram consideradas práticas condenadas por parte dos intelectuais por estarem, segundo salientavam, associadas a um fenômeno pertencente ao Rio de Janeiro. Os sambistas, por sua vez, imersos numa complexa rede de poder, lutavam pelo direito de significar sua prática cultural. Nesse contexto, o presente trabalho se propõe a analisar e interpretar quais os motivos que levaram parcela significativa dos intelectuais atuantes na cidade do Recife a condenarem a presença das escolas de samba em seu carnaval entre os anos de 1955 a 1972, observando os começos dessas manifestações culturais na cidade e como os sambistas portavam-se diante desse cenário de condenação.",
+    "Para tanto, elegi para esta pesquisa fontes como as matérias de jornais que circulavam na capital pernambucana e os relatos orais de memória. Os jornais da cidade, durante o carnaval, estavam repletos de notícias sobre os embates travados entre os defensores do frevo como o ritmo da terra , e os sambistas, entendidos por alguns intelectuais como pertencentes a uma cultura externa , alienígena e deformante da tradição carnavalesca local . Já os relatos de memória de alguns sambistas permitiram-me compreender como estes indivíduos vivenciavam aquelas experiências e significavam sua prática.",
+    "Sendo assim, analiso neste trabalho o posicionamento dos intelectuais sobre a participação das escolas de samba no carnaval da cidade e interpreto o movimento dos sambistas para garantir o acesso do público a sua prática cultural, bem como a defesa de sua música e história"
+   ],
+   "url": "https://repositorio.ufpe.br/handle/123456789/7662",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFPE_9351e9957a29e8bd6f115db94d56ad12"
+  },
+  {
+   "id": "santos-2011-a-trajetoria-da",
+   "uni": "pucrs",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "A trajetória da S.R.B. Estado Maior da Restinga e seu papel na constituição da identidade e visibilidade do bairro Restinga (Porto Alegre - 1977 a 2002)",
+   "autor": "Tavama Nunes Santos",
+   "autorAbnt": "SANTOS, Tavama Nunes",
+   "orientador": "Charles Monteiro",
+   "curso": "História",
+   "ano": 2011,
+   "tema": "Cidade e território",
+   "escolas": [],
+   "resumo": [
+    "O presente estudo tem como tema de investigação a trajetória da entidade carnavalesca Sociedade Recreativa e Beneficiente Estado Maior da Restinga entre 1977 e 2002, seu papel na construção da identidade e visibilidade do bairro Restinga. Para tanto, analiso os processos de segregação espacial na cidade de Porto Alegre e as políticas públicas de habitação. Além disto, traço um panorama geral a partir de uma revisão bibliográfica que trata transformações do carnaval em Porto Alegre.",
+    "O processo de fundação da escola de samba, bem como sua estruturação e consolidação, a partir das entrevistas junto aos membros da comunidade e componentes da escola, e de matérias publicadas em jornais da época"
+   ],
+   "url": "http://tede2.pucrs.br/tede2/handle/tede/2382",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/P_RS_a80e5414167737d6fe4d99ff4a50cba7"
   },
   {
    "id": "duarte-2011-o-carnaval-espetaculo",
@@ -3202,6 +4040,31 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_de9bea56ffe4a96cb2592fbd9abb6d18"
   },
   {
+   "id": "bezerra-2010-a-familia-beija-flor",
+   "uni": "uff",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "A família Beija-Flor",
+   "autor": "Luiz Anselmo Bezerra",
+   "autorAbnt": "BEZERRA, Luiz Anselmo",
+   "orientador": "Marcos Alvito Pereira de Souza",
+   "curso": null,
+   "ano": 2010,
+   "tema": "História",
+   "escolas": [
+    "beija-flor"
+   ],
+   "resumo": [
+    "O trabalho apresenta uma análise das relações institucionais entre jogo do bicho e escola de samba enquanto suporte do esquema de poder familiar montado no município de Nilópolis durante a ditadura militar e que se encontra em pleno vigor ainda nos dias atuais. Abordamos num primeiro momento visões macro-políticas que relacionam a projeção dos dois ramos do poder familiar à interferência militar na Baixada Fluminense. Entretanto, o estudo aprofunda a reflexão sobre a adesão ao regime por parte das lideranças das famílias Sessim e Abraão na medida em que se assenta nos pressupostos de um modelo epistemológico atento à relevância de dados fragmentários, ou seja, indícios soltos que foram identificados no exame de fontes jornalísticas, de arquivo e fontes orais, estas produzidas mediante a realização de entrevistas de acordo com a metodologia da história oral.",
+    "Em função disso, a pesquisa aponta para um conjunto mais amplo de fatores que teriam contribuído para a consolidação, pelas referidas famílias, de uma tradição de atuação política baseada no lugar. A relação dos chefes do esquema com setores da comunidade local é tratada considerando-se a dimensão simbólica do sistema de trocas que se centralizou na figura do banqueiro do bicho e presidente de hora da Beija-Flor, Anísio Abraão David, e foi estruturado através da organização carnavalesca na forma de uma economia do dom.",
+    "Portanto, o universo simbólico do esquema político é analisado no trabalho com a demonstração de que se compõe também pela interligação de elementos da memória dos imigrantes de origem libanesa estabelecidos na localidade e de um conjunto de valores incorporados do sistema do jogo do bicho. Seguindo a proposta etnográfica do olhar de perto e de dentro, tomamos a visão de antigos moradores de Nilópolis vinculados à Beija-Flor acerca do contexto em que estão inseridos e das práticas que desenvolvem como ponto de partida para explicação dos mecanismos que articulam as redes sociais responsáveis pela sustentação da estrutura de poder estudada.",
+    "Em síntese, argumenta se que a vitalidade do esquema familiar está associada à capacidade de articulação desenvolvida por suas lideranças através do controle de organizações que permitem a manutenção, e reprodução, de vínculos estabelecidos tanto nas redes de sociabilidade de âmbito local quanto em setores externos à esfera do município e ao mundo do samba."
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/16907",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_f456dc8e12a0d49f29254ab266a1881c"
+  },
+  {
    "id": "cruz-2010-as-escolas-de",
    "uni": "uff",
    "tipo": "Dissertação de mestrado",
@@ -3322,6 +4185,49 @@
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_5462869beedfc4115a2a699a285fd49c"
   },
   {
+   "id": "cunha-2009-o-quilombo-de",
+   "uni": "fgv",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O Quilombo de Candeia: um teto para todos os sambistas",
+   "autor": "Ana Cláudia Cunha",
+   "autorAbnt": "CUNHA, Ana Cláudia",
+   "orientador": "Marly Silva da Motta",
+   "curso": null,
+   "ano": 2009,
+   "tema": "Cultura afro-brasileira",
+   "escolas": [],
+   "resumo": [
+    "Para tal, tomei como objeto de estudo o Grêmio Recreativo Arte Negra Escola de Samba Quilombo (GRANES Quilombo). Por meio da análise de como se constituiu a agremiação, no período entre 1975 e 1978, procurei observar como se representava o Quilombo e concluí que, sob os aspectos simbólicos, construiu seus discursos por meio das relações sociais dos seus participantes, que montaram uma ampla rede de sociabilidade na cidade do Rio de Janeiro. O Quilombo estava ligado ao universo das escolas de samba e do samba e operava com discursos que entrecruzavam concepções sobre 'arte negra', 'cultura brasileira', samba, identidade nacional e tradição.122 f.porTodo cuidado foi dispensado para respeitar os direitos autorais deste trabalho."
+   ],
+   "url": "https://hdl.handle.net/10438/2696",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/FGV_097d7b985501894be140df6f82b4c566"
+  },
+  {
+   "id": "paiva-2009-palmeira-do-mangue",
+   "uni": "unesp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Palmeira do mangue não vive na areia de Copacabana: o samba do Estácio e a formação de uma esfera pública popular em fins dos anos 1920",
+   "autor": "Carlos Eduardo Amaral de Paiva",
+   "autorAbnt": "PAIVA, Carlos Eduardo Amaral de",
+   "orientador": "Eliana Maria de Melo Souza",
+   "curso": null,
+   "ano": 2009,
+   "tema": "Sociedade",
+   "escolas": [
+    "estacio-de-sa"
+   ],
+   "resumo": [
+    "Este trabalho estuda a produção musical dos sambistas que faziam parte do grupo que ficou conhecido como “pessoal do Estácio”, criadores da Deixa Falar, considerada a primeira escola de samba no Rio de Janeiro, fundada no ano de 1928, e responsáveis pela modificação rítmica e temática do samba no fim da década de 1920. Utilizando-se da idéia de formação de uma “esfera pública popular” almejamos demonstrar de que forma essas transformações, fundamentais para a demarcação do samba como gênero musical urbano, estiveram intrinsecamente vinculadas às formas de organização e sociabilidade das classes não burguesas do Brasil republicano.",
+    "Desta forma, a análise da sócio-gênese do samba como gênero musical passa por uma interpretação do significado de diversas práticas dentro dessa esfera pública, tais como formas de religiosidade, processo de profissionalização e relações de gênero, que apontam para uma visão de mundo das classes populares divergente à das classes dominantes."
+   ],
+   "url": "http://hdl.handle.net/11449/98966",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNSP_153d744447862e95edcbea323b369d72"
+  },
+  {
    "id": "oliveira-2009-sistema-de-controle",
    "uni": "uerj",
    "tipo": "Dissertação de mestrado",
@@ -3356,6 +4262,29 @@
    "url": "https://hdl.handle.net/1843/ALDR-7LTQGK",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFMG_64360f53a392655c2b843444e95927f1"
+  },
+  {
+   "id": "oliveira-neto-2008-diga-espelho-meu",
+   "uni": "uff",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Diga espelho meu, se há na avenida alguém mais feliz que eu!: estudo sobre identidade e memória da G. R. E. S. União da Ilha do Governador",
+   "autor": "Paulo Cordeiro de Oliveira Neto",
+   "autorAbnt": "OLIVEIRA NETO, Paulo Cordeiro de",
+   "orientador": "José Sávio Leopoldi",
+   "curso": "Antropologia",
+   "ano": 2008,
+   "tema": "História",
+   "escolas": [
+    "uniao-da-ilha"
+   ],
+   "resumo": [
+    "Para esta pesquisa, proponho continuar a análise que realizo no G.R.E.S. União da Ilha do Governador desde 2003, quando ainda era estudante de graduação em Ciências Sociais. O estudo consiste em verificar como os componentes percebem sua identidade coletiva dentro do universo carnavalesco e estabelecem uma relação com seu passado e suas tradições, trazendo símbolos e valores que os caracterizam como um grupo social diferenciado. A hipótese é que a identidade desta agremiação é constituída fundamentalmente pela memória coletiva ativada através de seus sambas-enredo de maior aceitação, tanto por seus componentes denominados como comunidade quanto pelo grande público.",
+    "Esta hipótese suscita várias questões a serem consideradas durante a investigação, e levará em conta a utilização desses sambas pela escola, de que forma eles são superdimensionados pelos desfiles e como estes são legitimados como elementos identitários da agremiação, sendo assim uma forma de representação coletiva."
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/20178",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_3c0fb43e560ea8d85226b03f699106d8"
   },
   {
    "id": "matos-2008-o-sistema-produtivo",
@@ -3809,47 +4738,6 @@
    "url": "https://hdl.handle.net/11422/2382",
    "repositorio": null,
    "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRJ_767a5b5c0001c0fe09e38a7a0519cfa7"
-  },
-  {
-   "id": "bull-2016-quantas-vidas-vive",
-   "uni": "puccamp",
-   "tipo": "Tese de doutorado",
-   "nivel": "D",
-   "titulo": "Quantas vidas vive um trabalhador? Trabalho e cultura popular",
-   "autor": "Sandra Büll",
-   "autorAbnt": "BÜLL, Sandra",
-   "orientador": "Márcia Hespanhol Bernardo",
-   "curso": "Psicologia",
-   "ano": 2016,
-   "tema": "Sociedade",
-   "escolas": [],
-   "resumo": [
-    "A presente pesquisa parte da premissa de que o trabalho, além de ser ontologicamente a categoria responsável pela constituição do homem enquanto ser social, é o grande organizador da vida cotidiana na contemporaneidade. Além disso, é a organização social do trabalho que termina por demarcar os lugares na macroestrutura bem como definir a possibilidade de trânsito e pertencimento social. Assim, partindo do princípio de que as sociedades ocidentais contemporâneas tornaram-se sobretudo sociedades formadas por trabalhadores, que têm no trabalho o grande alicerce objetivo e simbólico de suas vidas, ou seja, para além de uma atividade que garanta a subsistência, o trabalho tornou-se a categoria responsável pela ancoragem identitária do homem contemporâneo.",
-    "Diante disso, a presente proposta dedicou-se a pensar a vida de trabalhadores pobres, tendo como objetivo entender a possibilidade de construção de pertencimento social, material e simbólico, de pessoas que desenvolvam atividades em categorias profissionais consideradas socialmente desqualificadas e que participem sistemática e ativamente em atividades ligadas à cultura popular.",
-    "Foi desenvolvida por meio do chamado enfoque biográfico, a partir da pergunta disparadora; \"Conte-me sua história de vida?\", as narrativas foram áudio gravadas e, posteriormente, transcritas na íntegra, tendo sido então analisadas à luz das proposições da Psicologia Social e áreas afins. Foram entrevistados dois homens, ao longo de dois anos, o primeiro deles de 25 anos e presidente de uma Escola de Samba do interior paulista; o segundo um embaixador de \"Folia dos Reis\", de 78 anos. Foram realizadas cinco entrevistas com cada um deles.",
-    "Como resultado pode-se apontar qua a inserção na cultura popular serviu como suporte a vivências que fogem à submissão e ao adoecimento mental e físico dos trabalhadores , bem como pode-se afirmar que ambos os sujeitos mantém-se ativos e desenvolvem atividades consideradas socialmente relevantes, ainda que sejam pungentes as dificuldades econômicas e sociais vivenciadas por ambos."
-   ],
-   "url": "https://repositorio.sis.puc-campinas.edu.br/handle/123456789/4246",
-   "repositorio": null,
-   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_CAMP-5_32d21346cc1193eb9b4d213a43975f93"
-  },
-  {
-   "id": "fedre-2013-politicas-publicas-educacao",
-   "uni": "puccamp",
-   "tipo": "Dissertação de mestrado",
-   "nivel": "M",
-   "titulo": "Políticas públicas em educação profissional: estudo da cultura educacional na \"Cidade do Samba\" no Rio de Janeiro",
-   "autor": "Júlio Penna Fedre",
-   "autorAbnt": "FEDRE, Júlio Penna",
-   "orientador": "Artur José Renda Vitorino",
-   "curso": "Educação",
-   "ano": 2013,
-   "tema": "Educação",
-   "escolas": [],
-   "resumo": [],
-   "url": "https://repositorio.sis.puc-campinas.edu.br/handle/123456789/1238",
-   "repositorio": null,
-   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_CAMP-5_1ce79fd13cc21d5cbd57663fd1d459b9"
   }
  ],
  "fonte": "Metadados e resumos da Biblioteca Digital Brasileira de Teses e Dissertações (BDTD/IBICT) e dos repositórios institucionais. Quando o resumo em português não pôde ser recuperado com segurança, a ficha remete ao repositório.",
