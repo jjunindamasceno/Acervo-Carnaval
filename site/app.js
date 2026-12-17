@@ -19,19 +19,18 @@ const PAVILHAO = {
   "academicos-de-niteroi": ["#1d3f9a", "#ffffff"],
   "imperatriz-leopoldinense": ["#0a7a3d", "#ffffff", "#c9a227"],
   "portela": ["#1a4fb3", "#ffffff"],
-  "mangueira": ["#00813f", "#e4569b"],
+  "mangueira": ["#e4569b", "#00813f"], /* rosa como cor principal, para distinguir das escolas verdes */
   "mocidade": ["#0b7a3b", "#ffffff"],
   "beija-flor": ["#1b4aa0", "#ffffff"],
   "viradouro": ["#c8102e", "#ffffff"],
-  "unidos-da-tijuca": ["#0a5c8a", "#e9b10c"],
+  "unidos-da-tijuca": ["#c99400", "#0a5c8a"], /* amarelo-ouro como cor principal, para distinguir das escolas azuis */
   "paraiso-do-tuiuti": ["#1f4fa8", "#f2c200"],
   "vila-isabel": ["#1e7fd6", "#ffffff"],
   "grande-rio": ["#8c1c2b", "#0a7a3b", "#ffffff"], /* grená como cor principal, para distinguir das escolas verdes */
   "salgueiro": ["#c8102e", "#ffffff"],
 };
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
-/* cor de destaque ao passar o cursor/tocar: escolas com cor principal parecida com a vizinha usam a segunda cor */
-const DESTAQUE = { "mangueira": "#e4569b", "unidos-da-tijuca": "#e9b10c" };
+const DESTAQUE = {}; /* cor de destaque própria, se alguma escola precisar (hoje a cor principal já resolve) */
 const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#16140f", "#ffffff"];
 const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
 
