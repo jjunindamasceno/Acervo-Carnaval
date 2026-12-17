@@ -46,7 +46,7 @@ select,input[type=search]{background:var(--paper);color:var(--ink);border:1px so
 .pill.listen.playing{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 
 main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:none}
-.site-foot{max-width:var(--maxw);margin:48px auto 120px;padding:20px clamp(18px,4vw,36px);color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+.site-foot{max-width:var(--maxw);padding:20px clamp(18px,4vw,36px);color:var(--muted)}
 .site-foot a{color:var(--muted)}
 
 /* início */
@@ -497,11 +497,13 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .cid-comp small{font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;margin-left:2px;opacity:.85}
 .academia-entrada{margin-top:0}
 .acad-sec{margin-top:clamp(44px,10vw,72px)}
-body.pg-inicio{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
-body.pg-inicio main{flex:1 0 auto;width:100%;box-sizing:border-box}
-body.pg-inicio>header{width:100%;box-sizing:border-box}
-body.pg-inicio .site-foot{margin:48px auto 0;width:100%;box-sizing:border-box;border-top:0;position:relative;font-size:.72rem;padding-top:18px;padding-bottom:max(18px,env(safe-area-inset-bottom))}
-body.pg-inicio .site-foot::before{content:"";position:absolute;top:0;left:clamp(18px,4vw,36px);right:clamp(18px,4vw,36px);height:2px;border-radius:2px;background:linear-gradient(90deg,#d6a419,#d6457a,#2457c5,#0e8a4f,#c8102e)}
+/* rodapé igual em todo o site: linha colorida e texto colado ao fim da tela */
+body{display:flex;flex-direction:column;min-height:100vh;min-height:100svh}
+body>main{flex:1 0 auto;width:100%;box-sizing:border-box}
+body>header{width:100%;box-sizing:border-box}
+.site-foot{margin:48px auto 0;width:100%;box-sizing:border-box;border-top:0;position:relative;font-size:.72rem;padding-top:18px;padding-bottom:max(18px,env(safe-area-inset-bottom))}
+.site-foot::before{content:"";position:absolute;top:0;left:clamp(18px,4vw,36px);right:clamp(18px,4vw,36px);height:2px;border-radius:2px;background:linear-gradient(90deg,#d6a419,#d6457a,#2457c5,#0e8a4f,#c8102e)}
+body:has(#player:not([hidden])) .site-foot{padding-bottom:110px}
 @media (max-width:760px){.acad-temas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc(-1*var(--pad,20px));padding-bottom:4px}.acad-temas::-webkit-scrollbar{display:none}.acad-temas .chip{flex:none}}
 .notas .n-tot small{display:block;font-size:.7rem;color:#b3261e;font-weight:500}
 .res-nota{margin-top:14px}
