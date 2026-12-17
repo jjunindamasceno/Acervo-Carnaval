@@ -7,6 +7,9 @@ on:
       anos:
         description: "Anos separados por espaço"
         default: "2025 2024 2023 2022 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007"
+      tag:
+        description: "Release que guarda os MP3 (cada release aceita até 1000 arquivos)"
+        default: "narracoes"
 permissions:
   contents: write
   actions: write
@@ -14,7 +17,7 @@ concurrency:
   group: narracoes
   cancel-in-progress: false
 env:
-  TAG: narracoes
+  TAG: ${{ inputs.tag }}
 jobs:
   preparar:
     runs-on: ubuntu-latest
@@ -29,7 +32,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target main --title "Narrações em áudio" \
-            --notes "Narrações geradas por voz de IA (Kokoro, voz pm_alex) a partir dos textos dos Livros Abre-Alas da LIESA. Uso pessoal e acadêmico, sem fins lucrativos; os textos pertencem às escolas e à LIESA."
+            --notes "Narrações geradas por voz de IA (Kokoro, voz pm_alex) a partir das sinopses e justificativas publicadas pelas escolas (Livros Abre-Alas da LIESA, Galeria do Samba, SASP, Liga-SP). Uso pessoal e acadêmico, sem fins lucrativos; os textos pertencem às escolas e às fontes citadas no site."
 
   gerar:
     needs: preparar
@@ -59,7 +62,7 @@ jobs:
       - name: Gerar ${{ matrix.ano }}
         env:
           AUDIO_OUT: out
-          AUDIO_BASE: https://github.com/${{ github.repository }}/releases/download/narracoes/
+          AUDIO_BASE: https://github.com/${{ github.repository }}/releases/download/${{ inputs.tag }}/
         run: mkdir -p out && python tools/gerar_audio.py kmodel/kokoro-v1.0.onnx kmodel/voices-v1.0.bin site ${{ matrix.ano }}
       - name: Enviar MP3 para a release
         env:
@@ -84,11 +87,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for d in baixados/audio-json-*; do a=${d##*-}; cp "$d/audio.json" "site/data/$a/audio.json"; done
+          for d in baixados/audio-json-*; do a=${d#baixados/audio-json-}; cp "$d/audio.json" "site/data/$a/audio.json"; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data/*/audio.json
           git diff --cached --quiet && exit 0
-          git commit -m "Narrações em áudio: $(ls baixados | sed 's/audio-json-//' | sort | tr '\n' ' ')"
+          git commit -m "Narrações em áudio: $(ls baixados | sed 's/audio-json-//' | sort | tr '\n' ' ' | cut -c1-200)"
           git pull --rebase -q && git push
           gh workflow run pages.yml
