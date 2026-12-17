@@ -5979,13 +5979,25 @@
    "escudo": "fotos/2026/beija-flor/escudo.webp"
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "desfile": {
+    "src": "img/1978/mangueira/desfile.webp",
+    "autor": "Luiz Pinto from Rio de Janeiro, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_1978.jpg"
+   }
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp"
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "desfile": {
+    "src": "img/1978/uniao-da-ilha/desfile.webp",
+    "autor": "Nicolau Drei",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile-Carnaval-Rio_%28Uni%C3%A3o_da_Ilha_1978%29.jpg"
+   }
   },
   "portela": {
    "capa": "img/1978/portela/capa-enredo.webp",
@@ -6010,16 +6022,34 @@
  },
  "1979": {
   "mocidade": {
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "desfile": {
+    "src": "img/1979/mocidade/desfile.webp",
+    "autor": "Nicolau Drei",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile-Carnaval-Rio_%28Mocidade_1979%29.jpg"
+   }
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp"
   },
   "portela": {
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "desfile": {
+    "src": "img/1979/portela/desfile.webp",
+    "autor": "Luiz Pinto from Rio de Janeiro, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Portela_-_1979_%2802%29.jpg"
+   }
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "desfile": {
+    "src": "img/1979/mangueira/desfile.webp",
+    "autor": "Nicolau Drei",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile-Carnaval-Rio_%28Mangueira_1979_2%29.jpg"
+   }
   },
   "uniao-da-ilha": {
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
