@@ -28,9 +28,16 @@ const PAVILHAO = { "mocidade-alegre": ["#7a1f2b", "#0b7a3b"],
   "vila-isabel": ["#1e7fd6", "#ffffff"],
   "grande-rio": ["#8c1c2b", "#0a7a3b", "#ffffff"], /* grená como cor principal, para distinguir das escolas verdes */
   "salgueiro": ["#c8102e", "#ffffff"],
+  /* São Paulo */
+  "barroca-zona-sul": ["#e2468f", "#1e7a3c"], /* verde e rosa; rosa como cor principal */
+  "dragoes-da-real": ["#e30613", "#16140f", "#ffffff"], /* vermelho, preto e branco */
+  "estrela-do-terceiro-milenio": ["#1f5aa6", "#c8102e"], /* azul do escudo como cor principal */
+  "mocidade-unida-da-mooca": ["#d7262e", "#0b8a2e"], /* vermelho e verde */
+  "rosas-de-ouro": ["#1f4fa8", "#e85d9e"],
 };
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
-const DESTAQUE = {}; /* cor de destaque própria, se alguma escola precisar (hoje a cor principal já resolve) */
+const DESTAQUE = { "rosas-de-ouro": "#f4b8cf" }; /* cor de destaque ao passar o cursor, quando difere da principal (Rosas de Ouro: rosa-bebê do escudo) */
+const LETRA_DESTAQUE = { "rosas-de-ouro": "#1f4fa8" }; /* cor da letra sobre o destaque */
 const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#16140f", "#ffffff"];
 const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
 
@@ -333,7 +340,7 @@ async function renderYear() {
         const c = coresDe(e.slug, e.cores);
         const esc1 = (fotos[e.slug] || {}).escudo;
         return `
-      <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--sh:${DESTAQUE[e.slug] || c[0]};--on-sh:${lum(DESTAQUE[e.slug] || c[0]) > 0.3 ? "#111" : "#fff"}">
+      <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--sh:${DESTAQUE[e.slug] || c[0]};--on-sh:${LETRA_DESTAQUE[e.slug] || (lum(DESTAQUE[e.slug] || c[0]) > 0.3 ? "#111" : "#fff")}">
         <span class="t-ord">${e.ordem ? `${e.ordem}ª` : ""}</span>
         ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
         <span class="t-txt"><strong>${esc(e.nome)}</strong><span>${esc(e.enredo)}</span></span>
