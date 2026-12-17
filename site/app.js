@@ -57,6 +57,7 @@ const source = (e, page) => e.web ?
 /* ---------- roteador ---------- */
 async function route() {
   tts.detachView();
+  app.onclick = null;
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
   const anos = await getJSON("data/anos.json");
   if (!year || !anos.includes(year)) year = anos.filter(a => /^\d/.test(a)).pop();
@@ -66,6 +67,7 @@ async function route() {
   try {
     const cid = CIDADES.find(c => c.slug === parts[0]);
     if (cid && parts.length === 1) await renderCidade(cid, anos);
+    else if (parts[0] === "palpite") await renderPalpite(parts[1] || "rj", parts[2] === "ver" ? parts[3] : null);
     else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos);
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
@@ -334,6 +336,7 @@ async function renderYear() {
     ${(idx.grupo || "Grupo Especial") === compDe(year).nome || (idx.nota || "").includes("se chamava") ? "" : compIdx(year) ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}${/^(Grupo|Série)/.test(idx.grupo || "") ? `; em ${anoNum(year)} o grupo se chamava ${esc(idx.grupo)}` : ` (${esc(idx.grupo || "")})`}.</p>` : `<p class="lead">${esc(idx.grupo || "Grupo Especial")}</p>`}
     ${idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : ""}
   </section>
+  ${year === "2027" || year === "sp-2027" ? `<a class="palp-cta" href="#/palpite/${year === "2027" ? "rj" : "sp"}"><span class="k">Bolão 2027</span><strong>Quem vai ser campeã?</strong><span>Monte o seu ${year === "2027" ? "G6" : "G5"}, aposte ${year === "2027" ? "na rebaixada" : "nas rebaixadas"} e compartilhe →</span></a>` : ""}
   <section class="bloco">
     <h2 class="bloco-tit">Desfiles</h2>
     ${idx.noites.map(n => `
@@ -361,6 +364,241 @@ async function renderYear() {
   ${ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : idx.previa ? `<section class="bloco resultado"><h2 class="bloco-tit">Classificação final</h2><p class="empty">Em breve. A apuração acontece depois dos desfiles.</p></section>` : ""}`;
   if (ap) ligarBump();
   window.scrollTo(0, 0);
+}
+
+/* ---------- bolão 2027: palpite de classificação (só para carnavais que ainda não aconteceram) ---------- */
+const PALP = {
+  rj: { ano: "2027", top: 6, cai: 1, nome: "Rio de Janeiro", sigla: "RJ", topNome: "G6" },
+  sp: { ano: "sp-2027", top: 5, cai: 2, nome: "São Paulo", sigla: "SP", topNome: "G5" },
+};
+/* nomes como a torcida chama; o nome oficial fica no title */
+const CURTO = { "mocidade": "Mocidade", "mangueira": "Mangueira", "grande-rio": "Grande Rio", "imperatriz-leopoldinense": "Imperatriz", "beija-flor": "Beija-Flor",
+  "salgueiro": "Salgueiro", "vila-isabel": "Vila Isabel", "viradouro": "Viradouro", "paraiso-do-tuiuti": "Paraíso do Tuiuti",
+  "estrela-do-terceiro-milenio": "Estrela do 3º Milênio", "imperio-de-casa-verde": "Império de Casa Verde" };
+const curto = e => CURTO[e.slug] || e.nome;
+/* escudos recortados sem fundo (os originais destas vêm sobre fundo branco ou colorido) */
+const SEMFUNDO = new Set(["uniao-de-marica", "beija-flor", "paraiso-do-tuiuti", "vila-isabel", "mocidade", "unidos-da-tijuca", "salgueiro",
+  "imperatriz-leopoldinense", "portela", "viradouro", "grande-rio", "mangueira", "gavioes-da-fiel"]);
+const escudoP = (slug, fotos) => SEMFUNDO.has(slug) ? `fotos/palpite/${slug}.webp` : (fotos[slug] || {}).escudo || "";
+const PKEY = "aa.palpite2027";
+const pLoad = () => { try { return JSON.parse(localStorage.getItem(PKEY)) || {}; } catch (e) { return {}; } };
+const pSave = p => localStorage.setItem(PKEY, JSON.stringify(p));
+const ordinal = i => `${i + 1}º`;
+/* código curto do palpite para o link: posição de cada escola na lista alfabética de slugs, em base 36 */
+const pCodigo = (st, slugs) => st.top.map(s => slugs.indexOf(s).toString(36)).join("") + "-" + st.cai.map(s => slugs.indexOf(s).toString(36)).join("");
+const pDecod = (cod, slugs, cfg) => { const [a = "", b = ""] = String(cod).split("-"); const m = c => slugs[parseInt(c, 36)] || null;
+  const st = { top: [...a].slice(0, cfg.top).map(m), cai: [...b].slice(0, cfg.cai).map(m) };
+  return st.top.length === cfg.top && st.cai.length === cfg.cai && st.top.concat(st.cai).every(Boolean) && new Set(st.top.concat(st.cai)).size === cfg.top + cfg.cai ? st : null; };
+const pUrl = (cid, cod) => `${location.origin}${location.pathname}#/palpite/${cid}/ver/${cod}`;
+
+async function renderPalpite(cid, cod) {
+  if (!PALP[cid]) cid = "rj";
+  const cfg = PALP[cid];
+  const [idx, imgs] = await Promise.all([getJSON(`data/${cfg.ano}/index.json`), getJSON("data/imagens.json")]);
+  const fotos = imgs[cfg.ano] || {};
+  const escolas = idx.noites.flatMap(n => n.escolas);
+  const porSlug = Object.fromEntries(escolas.map(e => [e.slug, e]));
+  const slugs = escolas.map(e => e.slug).sort();
+  document.title = `Bolão 2027 · ${cfg.nome} · Acervo Carnaval`;
+  clearSchoolColors();
+  const visto = cod ? pDecod(cod, slugs, cfg) : null;
+  const tabs = `<nav class="palp-tabs" aria-label="Estado">${Object.entries(PALP).map(([k, c]) => `<a href="#/palpite/${k}" class="${k === cid ? "on" : ""}">${c.nome}</a>`).join("")}</nav>`;
+  const slotHTML = (g, i, s, ro) => {
+    const e = s && porSlug[s], c = e ? coresDe(e.slug, e.cores) : null, camp = g === "top" && i === 0;
+    const rot = g === "cai" ? "↓" : ordinal(i);
+    const vazio = camp ? "Quem leva o título?" : g === "cai" ? "Quem cai?" : "Toque numa escola";
+    return `<li><${ro ? "div" : "button"} class="palp-slot ${g === "cai" ? "cai" : ""} ${camp ? "campea" : ""} ${e ? "cheio" : ""}" data-g="${g}" data-i="${i}"${c ? ` style="--sc1:${c[0]}"` : ""}${ro ? "" : ` type="button" aria-label="${camp ? "Campeã" : g === "cai" ? "Rebaixada" : `${i + 1}º lugar`}${e ? `: ${esc(curto(e))} (toque para tirar)` : ""}"`}>
+      <span class="ps-n">${rot}</span>
+      ${e ? `<img src="${esc(escudoP(e.slug, fotos))}" alt=""><span class="ps-nome" title="${esc(e.nome)}">${camp ? `<span class="ps-k">★ Campeã</span>` : ""}${esc(curto(e))}</span>${ro ? "" : `<span class="ps-x" aria-hidden="true">×</span>`}`
+        : `<span class="ps-vazio">${camp ? `<span class="ps-k">★ Campeã</span>` : ""}${vazio}</span>`}
+    </${ro ? "div" : "button"}></li>`;
+  };
+  const quadro = (st, ro) => `
+    <h2 class="bloco-tit">${cfg.topNome} <small>em ordem</small></h2>
+    <ol class="palp-slots">${st.top.map((s, i) => slotHTML("top", i, s, ro)).join("")}</ol>
+    <h2 class="bloco-tit palp-cai-tit">${cfg.cai > 1 ? "Rebaixadas" : "Rebaixada"}</h2>
+    <ol class="palp-slots">${st.cai.map((s, i) => slotHTML("cai", i, s, ro)).join("")}</ol>`;
+
+  if (cod) {  /* palpite recebido por link */
+    app.innerHTML = `
+    <section class="year-head palp-head">
+      <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cfg.ano}">${cfg.nome} 2027</a> › Bolão</div>
+      <h1>Palpite 2027</h1>
+      <p class="lead">${visto ? `Alguém apostou assim no Grupo Especial ${cid === "rj" ? "do Rio" : "de São Paulo"}. Concorda?` : "Este link de palpite não é válido."}</p>
+    </section>
+    ${visto ? `<section class="palp palp-ro"><div class="palp-board">${quadro(visto, true)}</div></section>` : ""}
+    <p class="palp-acoes"><a class="pill solid palp-go" href="#/palpite/${cid}">Fazer o meu palpite</a></p>`;
+    window.scrollTo(0, 0); return;
+  }
+
+  const todos = pLoad();
+  const st = todos[cid] && todos[cid].top ? todos[cid] : { top: Array(cfg.top).fill(null), cai: Array(cfg.cai).fill(null) };
+  st.top = st.top.slice(0, cfg.top).map(s => porSlug[s] ? s : null); st.cai = st.cai.slice(0, cfg.cai).map(s => porSlug[s] ? s : null);
+  while (st.top.length < cfg.top) st.top.push(null); while (st.cai.length < cfg.cai) st.cai.push(null);
+  let foco = null, ultimo = null;
+  const proxVazio = () => { const i = st.top.indexOf(null); if (i >= 0) return { g: "top", i }; const j = st.cai.indexOf(null); return j >= 0 ? { g: "cai", i: j } : null; };
+  const onde = s => { let i = st.top.indexOf(s); if (i >= 0) return { g: "top", i }; i = st.cai.indexOf(s); return i >= 0 ? { g: "cai", i } : null; };
+  const completo = () => !st.top.includes(null) && !st.cai.includes(null);
+
+  app.innerHTML = `
+  <section class="year-head palp-head">
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cfg.ano}">${cfg.nome} 2027</a> › Bolão</div>
+    <h1>Bolão 2027</h1>
+    <p class="lead">Monte o ${cfg.topNome} ${cid === "rj" ? "do Rio" : "de São Paulo"} na ordem e aposte ${cfg.cai > 1 ? `nas ${cfg.cai} escolas que vão cair` : "na escola que vai cair"}. Depois é só compartilhar.</p>
+    ${tabs}
+  </section>
+  <section class="palp">
+    <div class="palp-board" id="palpBoard"></div>
+    <div class="palp-pool">
+      <h2 class="bloco-tit">Escolas <small>${escolas.length}</small></h2>
+      <p class="muted small palp-dica">Toque numa escola para pô-la na posição destacada. Toque de novo para tirar.</p>
+      <p class="palp-prox" id="palpProx" aria-live="polite"></p>
+      <ul id="palpPool"></ul>
+    </div>
+  </section>
+  <dialog id="palpDlg" class="dlg palp-dlg"><form method="dialog">
+    <h3>Seu palpite</h3>
+    <div class="palp-prev"><img alt="Imagem do seu palpite"></div>
+    <div class="palp-redes"></div>
+    <menu><button value="ok" class="pill">Fechar</button></menu>
+  </form></dialog>`;
+
+  const pinta = () => {
+    const f = foco || proxVazio();
+    $("#palpBoard").innerHTML = quadro(st, false) + `
+      <div class="palp-acoes">
+        <button type="button" class="pill solid palp-share" id="palpShare" ${completo() ? "" : "disabled"}>${ICON_SHARE} Compartilhar</button>
+        <button type="button" class="pill" id="palpLimpar" ${st.top.concat(st.cai).some(Boolean) ? "" : "disabled"}>Limpar</button>
+        <span class="palp-prog muted small">${completo() ? "Palpite completo!" : `${st.top.concat(st.cai).filter(Boolean).length} de ${cfg.top + cfg.cai}`}</span>
+      </div>`;
+    if (f) { const el = $(`.palp-slot[data-g="${f.g}"][data-i="${f.i}"]`); if (el) el.classList.add("foco"); }
+    $("#palpProx").innerHTML = f ? `Escolhendo: <strong>${f.g === "cai" ? (cfg.cai > 1 ? "rebaixada" : "a rebaixada") : f.i === 0 ? "a campeã" : `o ${f.i + 1}º lugar`}</strong>` : `<strong>Tudo escolhido.</strong> <a href="#palpBoard" class="palp-ir">Compartilhar ↑</a>`;
+    if (ultimo) { const el = $(`.palp-slot[data-g="${ultimo.g}"][data-i="${ultimo.i}"]`); if (el) el.classList.add("pop"); ultimo = null; }
+    $("#palpPool").innerHTML = escolas.map(e => { const o = onde(e.slug);
+      return `<li><button type="button" class="palp-esc ${o ? "usada" : ""} ${o && o.g === "cai" ? "caiu" : ""}" data-s="${e.slug}" title="${esc(e.nome)}" aria-pressed="${o ? "true" : "false"}">
+        <img src="${esc(escudoP(e.slug, fotos))}" alt="" loading="lazy"><span>${esc(curto(e))}</span>${o ? `<b>${o.g === "cai" ? "↓" : ordinal(o.i)}</b>` : ""}</button></li>`; }).join("");
+    todos[cid] = st; pSave(todos);
+  };
+  pinta();
+
+  app.onclick = async ev => {
+    const slot = ev.target.closest(".palp-slot"), escB = ev.target.closest(".palp-esc");
+    if (slot && slot.tagName === "BUTTON") {
+      const g = slot.dataset.g, i = +slot.dataset.i;
+      if (st[g][i]) st[g][i] = null;
+      foco = { g, i }; pinta(); return;
+    }
+    if (escB) {
+      const s = escB.dataset.s, o = onde(s);
+      if (o) { st[o.g][o.i] = null; foco = o; pinta(); return; }
+      const f = (foco && !st[foco.g][foco.i]) ? foco : proxVazio();
+      if (!f) { const p = $(".palp-prog"); if (p) { p.textContent = "Tire uma escola para trocar."; } return; }
+      st[f.g][f.i] = s; ultimo = f; foco = null; pinta();
+      if (completo()) { const b = $("#palpShare"); b.classList.add("pulsa"); }
+      return;
+    }
+    if (ev.target.closest("#palpLimpar")) { st.top.fill(null); st.cai.fill(null); foco = null; pinta(); return; }
+    if (ev.target.closest("#palpShare")) abreShare();
+  };
+
+  async function abreShare() {
+    const dlg = $("#palpDlg"), img = $(".palp-prev img", dlg), redes = $(".palp-redes", dlg);
+    redes.innerHTML = `<p class="muted small">Gerando a imagem…</p>`; img.removeAttribute("src"); dlg.showModal();
+    const codigo = pCodigo(st, slugs), url = pUrl(cid, codigo);
+    const camp = porSlug[st.top[0]];
+    const texto = `Meu palpite pro Carnaval 2027 (${cfg.sigla}): ${curto(camp)} campeã! ${cfg.topNome}: ${st.top.map((s, i) => `${i + 1}º ${curto(porSlug[s])}`).join(", ")}. ${cfg.cai > 1 ? "Caem" : "Cai"}: ${st.cai.map(s => curto(porSlug[s])).join(" e ")}. Faça o seu:`;
+    let blob;
+    try { blob = await desenhaPalpite(cfg, st, porSlug, fotos); } catch (err) { console.error(err); }
+    const nomeArq = `palpite-2027-${cid}.png`;
+    const file = blob ? new File([blob], nomeArq, { type: "image/png" }) : null;
+    if (blob) img.src = URL.createObjectURL(blob);
+    const enc = encodeURIComponent;
+    const podeArq = file && navigator.canShare && navigator.canShare({ files: [file] });
+    redes.innerHTML = `
+      ${podeArq ? `<button type="button" class="pill solid" data-a="nativo">${ICON_SHARE} Compartilhar imagem</button>` : ""}
+      ${blob ? `<a class="pill" href="${img.src}" download="${nomeArq}">Baixar imagem</a>` : ""}
+      <a class="pill" target="_blank" rel="noopener" href="https://wa.me/?text=${enc(texto + " " + url)}">WhatsApp</a>
+      <a class="pill" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${enc(texto)}&url=${enc(url)}">X</a>
+      <a class="pill" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${enc(url)}">Facebook</a>
+      <a class="pill" target="_blank" rel="noopener" href="https://t.me/share/url?url=${enc(url)}&text=${enc(texto)}">Telegram</a>
+      <button type="button" class="pill" data-a="copiar">Copiar link</button>
+      <p class="muted small palp-nota">${podeArq ? "No Instagram, use “Compartilhar imagem” e escolha Stories." : "Para o Instagram, baixe a imagem e publique nos Stories."}</p>`;
+    redes.onclick = async e => {
+      const a = e.target.closest("[data-a]"); if (!a) return;
+      if (a.dataset.a === "nativo") { try { await navigator.share({ files: [file], title: "Meu palpite 2027", text: `${texto} ${url}` }); } catch (er) { /* cancelado */ } }
+      if (a.dataset.a === "copiar") { try { await navigator.clipboard.writeText(url); a.textContent = "Link copiado"; } catch (er) { prompt("Copie o link:", url); } }
+    };
+  }
+  window.scrollTo(0, 0);
+}
+const ICON_SHARE = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>`;
+
+/* imagem 1080×1920 (formato Stories), no visual do site: fundo creme, serpentinas, escudos sem moldura */
+async function desenhaPalpite(cfg, st, porSlug, fotos) {
+  const W = 1080, H = 1920, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const x = cv.getContext("2d");
+  const SER = "Fraunces, Georgia, serif", SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(["800 80px Fraunces", "700 60px Fraunces", "500 40px Fraunces", "600 40px Inter", "700 30px Inter", "500 30px Inter"].map(f => document.fonts.load(f).catch(() => {})));
+  const carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  const lista = st.top.concat(st.cai);
+  const [logo, ...esc_] = await Promise.all([carrega("icon.svg"), ...lista.map(s => carrega(escudoP(s, fotos)))]);
+  const img = Object.fromEntries(lista.map((s, i) => [s, esc_[i]]));
+  const INK = "#16140f", MUT = "#6f6a60", LINE = "#e4dfd4", BG = "#f7f5f0";
+  x.fillStyle = BG; x.fillRect(0, 0, W, H);
+  /* serpentinas no topo e no rodapé */
+  const serp = (y0, inv) => { const c = [["#d6a419", 0], ["#d6457a", 18], ["#2457c5", -16], ["#0e8a4f", 34]];
+    x.lineWidth = 7; x.lineCap = "round";
+    c.forEach(([cor, d], k) => { x.strokeStyle = cor; x.beginPath(); const y = y0 + d * (inv ? -1 : 1);
+      x.moveTo(-20, y); for (let px = -20; px <= W + 20; px += 10) x.lineTo(px, y + 22 * Math.sin(px / 150 + k * 1.3) + 9 * Math.sin(px / 70 + k)); x.stroke(); }); };
+  serp(70, false); serp(H - 70, true);
+  const contem = (im, cx, cy, box) => { if (!im) return; const r = Math.min(box / im.width, box / im.height); const w = im.width * r, h = im.height * r; x.drawImage(im, cx - w / 2, cy - h / 2, w, h); };
+  const cabe = (t, peso, fam, tam, max, min = 20) => { let s = tam; do { x.font = `${peso} ${s}px ${fam}`; if (x.measureText(t).width <= max) break; s -= 2; } while (s > min); return s; };
+  const espaco = (v) => { try { x.letterSpacing = v; } catch (e) {} };
+  /* marca */
+  if (logo) x.drawImage(logo, 90, 160, 92, 92);
+  x.textBaseline = "alphabetic"; x.fillStyle = INK; x.font = `700 50px ${SER}`; x.fillText("Acervo", 204, 222);
+  const wA = x.measureText("Acervo ").width; x.fillStyle = MUT; x.font = `500 50px ${SER}`; x.fillText("Carnaval", 204 + wA, 222);
+  /* título */
+  espaco("4px"); x.fillStyle = MUT; x.font = `700 28px ${SAN}`; x.fillText("MEU PALPITE · CARNAVAL 2027", 90, 350); espaco("0px");
+  x.fillStyle = INK; cabe(cfg.nome, 800, SER, 96, W - 180); x.fillText(cfg.nome, 90, 450);
+  x.fillStyle = MUT; x.font = `500 34px ${SAN}`; x.fillText(`Grupo Especial · ${cfg.topNome} e ${cfg.cai > 1 ? "rebaixadas" : "rebaixada"}`, 90, 505);
+  /* campeã */
+  const c0 = porSlug[st.top[0]], cor0 = coresDe(c0.slug, c0.cores);
+  const cy = 560, ch = 330;
+  x.fillStyle = "#ffffff"; x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.roundRect(90, cy, W - 180, ch, 28); x.fill(); x.stroke();
+  x.save(); x.beginPath(); x.roundRect(90, cy, W - 180, ch, 28); x.clip();
+  cor0.forEach((c, k) => { x.fillStyle = c; x.fillRect(90 + k * 12, cy, 12, ch); }); x.restore();
+  contem(img[c0.slug], 90 + 40 + cor0.length * 12 + 110, cy + ch / 2, 230);
+  const tx = 90 + cor0.length * 12 + 300, tw = W - 90 - 40 - tx;
+  espaco("3px"); x.fillStyle = "#b0841a"; x.font = `700 28px ${SAN}`; x.fillText("★ CAMPEÃ", tx, cy + 110); espaco("0px");
+  x.fillStyle = INK;
+  const nome0 = curto(c0), pal = nome0.split(" ");
+  let s0 = cabe(nome0, 800, SER, 74, tw, 52), linhas = [nome0];
+  if (x.measureText(nome0).width > tw && pal.length > 1) { const m = Math.ceil(pal.length / 2); linhas = [pal.slice(0, m).join(" "), pal.slice(m).join(" ")]; s0 = Math.min(cabe(linhas[0], 800, SER, 70, tw, 40), cabe(linhas[1], 800, SER, 70, tw, 40)); }
+  x.font = `800 ${s0}px ${SER}`; linhas.forEach((l, k) => x.fillText(l, tx, cy + 190 + k * (s0 * 1.08)));
+  /* demais colocações */
+  let y = cy + ch + 40; const rh = 118;
+  st.top.slice(1).forEach((s, k) => {
+    const e = porSlug[s];
+    x.fillStyle = MUT; x.font = `700 52px ${SER}`; x.fillText(`${k + 2}º`, 100, y + rh / 2 + 18);
+    contem(img[s], 270, y + rh / 2, rh - 26);
+    x.fillStyle = INK; cabe(curto(e), 600, SAN, 46, W - 90 - 350); x.fillText(curto(e), 350, y + rh / 2 + 16);
+    x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(100, y + rh); x.lineTo(W - 90, y + rh); x.stroke();
+    y += rh;
+  });
+  /* rebaixadas */
+  y += 44;
+  espaco("3px"); x.fillStyle = "#c8102e"; x.font = `700 28px ${SAN}`; x.fillText(cfg.cai > 1 ? "↓ VÃO CAIR" : "↓ VAI CAIR", 100, y + 10); espaco("0px");
+  y += 30;
+  st.cai.forEach(s => { const e = porSlug[s];
+    x.globalAlpha = .9; contem(img[s], 150, y + 50, 84); x.globalAlpha = 1;
+    x.fillStyle = INK; cabe(curto(e), 600, SAN, 42, W - 90 - 230); x.fillText(curto(e), 220, y + 65); y += 98; });
+  /* rodapé */
+  x.fillStyle = MUT; x.font = `500 28px ${SAN}`; x.textAlign = "center";
+  x.fillText("Faça o seu palpite no Acervo Carnaval", W / 2, H - 170);
+  x.fillStyle = INK; x.font = `600 28px ${SAN}`; x.fillText(location.host + location.pathname.replace(/index\.html$/, "").replace(/\/$/, ""), W / 2, H - 128);
+  x.textAlign = "left";
+  return new Promise(ok => cv.toBlob(ok, "image/png"));
 }
 
 /* ---------- classificação sem mapa de notas (anos antigos) ---------- */

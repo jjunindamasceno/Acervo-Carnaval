@@ -7170,7 +7170,13 @@
    }
   },
   "mocidade": {
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "desfile": {
+    "src": "img/1992/mocidade/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Mocidade_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992_%283%29.jpg"
+   }
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
@@ -7191,7 +7197,13 @@
    }
   },
   "portela": {
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "desfile": {
+    "src": "img/1992/portela/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992_%282%29.jpg"
+   }
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
@@ -7209,19 +7221,43 @@
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
   },
   "viradouro": {
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "desfile": {
+    "src": "img/1992/viradouro/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_do_Viradouro_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992.jpg"
+   }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "desfile": {
+    "src": "img/1992/uniao-da-ilha/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Uni%C3%A3o_da_Ilha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992_%282%29.jpg"
+   }
   },
   "caprichosos-de-pilares": {
    "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
   },
   "vila-isabel": {
-   "escudo": "fotos/2026/vila-isabel/escudo.webp"
+   "escudo": "fotos/2026/vila-isabel/escudo.webp",
+   "desfile": {
+    "src": "img/1992/vila-isabel/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Vila_Isabel_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992_%282%29.jpg"
+   }
   },
   "leao-de-nova-iguacu": {
-   "escudo": "fotos/acervo/leao-de-nova-iguacu/escudo.webp"
+   "escudo": "fotos/acervo/leao-de-nova-iguacu/escudo.webp",
+   "desfile": {
+    "src": "img/1992/leao-de-nova-iguacu/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Le%C3%A3o_de_Nova_Igua%C3%A7u_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992_%282%29.jpg"
+   }
   },
   "tradicao": {
    "escudo": "fotos/acervo/tradicao/escudo.webp"
@@ -7232,51 +7268,129 @@
  },
  "1993": {
   "salgueiro": {
-   "escudo": "fotos/2026/salgueiro/escudo.webp"
+   "escudo": "fotos/2026/salgueiro/escudo.webp",
+   "desfile": {
+    "src": "img/1993/salgueiro/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AAcad%C3%AAmicos_do_Salgueiro_1993_-_Wigder_Frota_%2810%29.jpg"
+   }
   },
   "imperatriz-leopoldinense": {
-   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp"
+   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
+   "desfile": {
+    "src": "img/1993/imperatriz-leopoldinense/desfile.webp",
+    "autor": "Orlando Abrunhosa / Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1993-IMPERATRIZ%28310-0139%29.jpg"
+   }
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp"
   },
   "mocidade": {
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "desfile": {
+    "src": "img/1993/mocidade/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1993.jpg"
+   }
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "desfile": {
+    "src": "img/1993/mangueira/desfile.webp",
+    "autor": "Orlando Abrunhosa / Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1993-MANGUEIRA%28789-4562%29.jpg"
+   }
   },
   "estacio-de-sa": {
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "desfile": {
+    "src": "img/1993/estacio-de-sa/desfile.webp",
+    "autor": "Orlando Abrunhosa / Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1993-EST%C3%81CIO%28409-1215%29.jpg"
+   }
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp"
   },
   "vila-isabel": {
-   "escudo": "fotos/2026/vila-isabel/escudo.webp"
+   "escudo": "fotos/2026/vila-isabel/escudo.webp",
+   "desfile": {
+    "src": "img/1993/vila-isabel/desfile.webp",
+    "autor": "Orlando Abrunhosa / Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1993-VILA_ISABEL%28134-7845%29.jpg"
+   }
   },
   "grande-rio": {
-   "escudo": "fotos/2026/grande-rio/escudo.webp"
+   "escudo": "fotos/2026/grande-rio/escudo.webp",
+   "desfile": {
+    "src": "img/1993/grande-rio/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Acad%C3%AAmicos_do_Grande_Rio_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1993.jpg"
+   }
   },
   "portela": {
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "desfile": {
+    "src": "img/1993/portela/desfile.webp",
+    "autor": "Orlando Abrunhosa / Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1993-PORTELA%28123-1587%29.jpg"
+   }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "desfile": {
+    "src": "img/1993/uniao-da-ilha/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Uni%C3%A3o_da_Ilha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1993.jpg"
+   }
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
+   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
+   "desfile": {
+    "src": "img/1993/unidos-da-tijuca/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AUnidos_da_Tijuca_1993_-_Wigder_Frota_%282%29.jpg"
+   }
   },
   "caprichosos-de-pilares": {
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp",
+   "desfile": {
+    "src": "img/1993/caprichosos-de-pilares/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Caprichosos_de_Pilares_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1993.jpg"
+   }
   },
   "unidos-da-ponte": {
-   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp"
+   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp",
+   "desfile": {
+    "src": "img/1993/unidos-da-ponte/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_da_Ponte_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1993.jpg"
+   }
   }
  },
  "1994": {
   "imperatriz-leopoldinense": {
-   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp"
+   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
+   "desfile": {
+    "src": "img/1994/imperatriz-leopoldinense/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Imperatriz_Leopoldinense_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%282%29.jpg"
+   }
   },
   "salgueiro": {
    "capa": "img/1994/salgueiro/capa-enredo.webp",
@@ -7293,37 +7407,91 @@
    "escudo": "fotos/2026/beija-flor/escudo.webp"
   },
   "tradicao": {
-   "escudo": "fotos/acervo/tradicao/escudo.webp"
+   "escudo": "fotos/acervo/tradicao/escudo.webp",
+   "desfile": {
+    "src": "img/1994/tradicao/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Tradi%C3%A7%C3%A3o_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg"
+   }
   },
   "portela": {
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "desfile": {
+    "src": "img/1994/portela/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Portela_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%282%29.jpg"
+   }
   },
   "mocidade": {
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "desfile": {
+    "src": "img/1994/mocidade/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg"
+   }
   },
   "vila-isabel": {
-   "escudo": "fotos/2026/vila-isabel/escudo.webp"
+   "escudo": "fotos/2026/vila-isabel/escudo.webp",
+   "desfile": {
+    "src": "img/1994/vila-isabel/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AUnidos_de_Vila_Isabel_1994_-_Wigder_Frota_%282%29.jpg"
+   }
   },
   "caprichosos-de-pilares": {
    "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "desfile": {
+    "src": "img/1994/mangueira/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%282%29.jpg"
+   }
   },
   "grande-rio": {
-   "escudo": "fotos/2026/grande-rio/escudo.webp"
+   "escudo": "fotos/2026/grande-rio/escudo.webp",
+   "desfile": {
+    "src": "img/1994/grande-rio/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Grande_Rio_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg"
+   }
   },
   "estacio-de-sa": {
    "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
+   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
+   "desfile": {
+    "src": "img/1994/unidos-da-tijuca/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AUnidos_da_Tijuca_1994_-_Wigder_Frota.jpg"
+   }
   },
   "unidos-da-ponte": {
-   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp"
+   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp",
+   "desfile": {
+    "src": "img/1994/unidos-da-ponte/desfile.webp",
+    "autor": "Sandra de Souza from Salvador, Brasil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ACarnaval_1994_Unidos_da_Ponte_Homenageia_Dona_Zica_em_Desfile_na_Sapuca%C3%AD_no_Rio_de_Janeiro.jpg"
+   }
   },
   "imperio-serrano": {
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "desfile": {
+    "src": "img/1994/imperio-serrano/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Imp%C3%A9rio_Serrano_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%283%29.jpg"
+   }
   }
  },
  "1996": {
@@ -11432,7 +11600,13 @@
  },
  "ouro-1992": {
   "grande-rio": {
-   "escudo": "fotos/2026/grande-rio/escudo.webp"
+   "escudo": "fotos/2026/grande-rio/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1992/grande-rio/desfile.webp",
+    "autor": "Cezar Loureiro",
+    "licenca": "CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_1992.jpg"
+   }
   },
   "unidos-da-ponte": {
    "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp"
@@ -11450,7 +11624,13 @@
    "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp"
   },
   "sao-clemente": {
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1992/sao-clemente/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_S%C3%A3o_Clemente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992.jpg"
+   }
   },
   "unidos-do-cabucu": {
    "escudo": "fotos/acervo/unidos-do-cabucu/escudo.webp"
@@ -11459,7 +11639,13 @@
    "escudo": "fotos/acervo/unidos-de-lucas/escudo.webp"
   },
   "imperio-da-tijuca": {
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1992/imperio-da-tijuca/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Imp%C3%A9rio_da_Tijuca_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1992.jpg"
+   }
   },
   "lins-imperial": {
    "escudo": "fotos/acervo/lins-imperial/escudo.webp"
@@ -11478,7 +11664,13 @@
    "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
   },
   "unidos-do-cabucu": {
-   "escudo": "fotos/acervo/unidos-do-cabucu/escudo.webp"
+   "escudo": "fotos/acervo/unidos-do-cabucu/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1993/unidos-do-cabucu/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_do_Cabu%C3%A7u_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1993.jpg"
+   }
   },
   "academicos-de-santa-cruz": {
    "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
@@ -11490,10 +11682,22 @@
    "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp"
   },
   "sao-clemente": {
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1993/sao-clemente/desfile.webp",
+    "autor": "Orlando Abrunhosa / Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADESFILE_DAS_ESCOLAS_DE_SAMBA_NA_MARQU%C3%8AS_DE_SAPUCAI-1993-S%C3%83O-CLEMENTE%28125-3265%29.jpg"
+   }
   },
   "imperio-da-tijuca": {
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1993/imperio-da-tijuca/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Imp%C3%A9rio_da_Tijuca_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1993.jpg"
+   }
   },
   "lins-imperial": {
    "escudo": "fotos/acervo/lins-imperial/escudo.webp"
@@ -11502,19 +11706,37 @@
    "escudo": "fotos/acervo/academicos-do-engenho-da-rainha/escudo.webp"
   },
   "academicos-do-cubango": {
-   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1993/academicos-do-cubango/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AAcad%C3%AAmicos_do_Cubango_1993_-_Wigder_Frota.jpg"
+   }
   },
   "unidos-de-lucas": {
    "escudo": "fotos/acervo/unidos-de-lucas/escudo.webp"
   },
   "unidos-do-jacarezinho": {
-   "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp"
+   "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1993/unidos-do-jacarezinho/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3A1993_JACAREZINHO.jpg"
+   }
   },
   "arranco": {
    "escudo": "fotos/acervo/arranco/escudo.webp"
   },
   "arrastao-de-cascadura": {
-   "escudo": "fotos/acervo/arrastao-de-cascadura/escudo.webp"
+   "escudo": "fotos/acervo/arrastao-de-cascadura/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1993/arrastao-de-cascadura/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AArrast%C3%A3o_de_Cascadura_1993_-_Wigder_Frota.jpg"
+   }
   },
   "mocidade-unida-da-cidade-de-deus": {
    "escudo": "fotos/acervo/mocidade-unida-da-cidade-de-deus/escudo.webp"
