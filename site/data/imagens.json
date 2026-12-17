@@ -7398,10 +7398,22 @@
    "escudo": "fotos/2026/salgueiro/escudo.webp"
   },
   "viradouro": {
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "desfile": {
+    "src": "img/1994/viradouro/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_do_Viradouro_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%282%29.jpg"
+   }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "desfile": {
+    "src": "img/1994/uniao-da-ilha/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Uni%C3%A3o_da_Ilha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994_%282%29.jpg"
+   }
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp"
@@ -11750,7 +11762,13 @@
    "escudo": "fotos/acervo/sao-clemente/escudo.webp"
   },
   "academicos-da-rocinha": {
-   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp"
+   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1994/academicos-da-rocinha/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Rocinha_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg"
+   }
   },
   "imperio-da-tijuca": {
    "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
