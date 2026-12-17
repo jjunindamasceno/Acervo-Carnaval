@@ -2,7 +2,7 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -24,30 +24,65 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Clarice/ Thiago Lee/ Grupo Relíquia/ Sandrinha"
+  ],
+  "autores": "Clarice/ Thiago Lee/ Grupo Relíquia/ Sandrinha",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "Ô, Ô,Ô",
+   "EU VIM DE LONGE, CRUZEI MARES, QUEM DIRIA",
+   "Ô, Ô, Ô",
+   "SOU AFOXÉ IRRADIANDO ENERGIA",
+   "A BENÇÃO PAI OXALÁ",
+   "OS TAMBORES VÃO RUFAR",
+   "HOJE É DIA DE FESTA",
+   "O CORTEJO VAI PASSAR",
+   "OLHA O PADÊ",
+   "EXU É GUARDA NA AVENIDA",
+   "ESPANTA INTRIGAS",
+   "DEIXA O POVO VADEAR",
+   "Ê POEIRA, POEIRA, POEIRA",
+   "VAI LEVANTAR POEIRA",
+   "IGEXÁ",
+   "BANGULEANDO TODO O POVO SE INCENDEIA",
+   "BABALOTIM",
+   "ABRA OS CAMINHOS DESSA GENTE",
+   "QUE TÃO CONTENTE VEM DESFILAR",
+   "ORNADAS EM LOUVOR",
+   "A TODOS ORIXÁS",
+   "NUM CANTO QUE ECOA PELO AR",
+   "CHEGOU",
+   "EM FORMA DE AFOXÉ NA PASSARELA",
+   "OS FILHOS DA LEANDRO DE ITAQUERA",
+   "AXÉ PRA QUEM TEM FÉ, E QUEM NÃO TEM",
+   "AXÉ PRA VOCÊ TAMBÉM."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
    "Resultado: 7ª colocada no Grupo Especial com 257,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/1989/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1989",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1989\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1989)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1407",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1407"
  },
- "noite": "1989",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1989-02-04",
+ "noiteNome": "Sábado, 04/02/1989",
+ "ordem": 2
 }

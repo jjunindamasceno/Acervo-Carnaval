@@ -1,0 +1,67 @@
+{
+ "nome": "Unidos da Tijuca",
+ "slug": "unidos-da-tijuca",
+ "nomeLivro": "Unidos da Tijuca",
+ "presidente": "",
+ "cores": [
+  "#1f4fa8",
+  "#f2c200",
+  "#c9a227"
+ ],
+ "enredo": "O mundo do samba",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Nelson de Moraes",
+   "Intérprete: Alceu Maranhão"
+  ],
+  "autores": "Nelson de Moraes",
+  "interprete": "Alceu Maranhão",
+  "letra": [
+   "Somos Unidos da Tijuca",
+   "E cantamos o samba brasileiro",
+   "Cantamos com harmonia e alegria",
+   "O samba nascido no terreiro",
+   "Não queremos abafar",
+   "Nem também desacatar",
+   "Viemos cantar o nosso samba",
+   "Que é nascido no terreiro",
+   "Perante o luar"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Desfile: 20ª escola a desfilar | 26/02/33 | Praça XI",
+   "Resultado: 3ª colocada no Desfile organizado pelo \"O Globo\""
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.galeriadosamba.com.br/escolas-de-samba/unidos-da-tijuca/1933/",
+  "rotulo": "Página no Galeria do Samba",
+  "fonte": "Galeria do Samba, Carnaval de 1933 – Unidos da Tijuca",
+  "fonteLetra": "da página da escola no Galeria do Samba (1933)",
+  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+ },
+ "noite": "1933-02-26",
+ "noiteNome": "Domingo, 26/02/1933",
+ "ordem": 20
+}

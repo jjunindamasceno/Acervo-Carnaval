@@ -1,0 +1,470 @@
+{
+ "ano": 1938,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Oficial",
+ "nota": "O desfile oficial, com início marcado para às 19 horas, aconteceu debaixo de fortes chuvas, o que fez com que a comissão julgadora designada pela Diretoria de Turismo não estivesse presente. Apesar da falta de julgamento, desfilaram 37 escolas de samba.",
+ "noites": [
+  {
+   "id": "1938-02-27",
+   "nome": "Domingo, 27/02/1938",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1938/resultado/",
+   "escolas": [
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "fiquei-firme",
+     "nome": "Fiquei Firme",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "ultima-hora",
+     "nome": "Última Hora",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "papagaio-linguarudo",
+     "nome": "Papagaio Linguarudo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-barao-da-gamboa",
+     "nome": "União Barão da Gamboa",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "cada-ano-sai-melhor",
+     "nome": "Cada Ano Sai Melhor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-tuiuti",
+     "nome": "Unidos do Tuiuti",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-louca-de-sao-cristovao",
+     "nome": "Mocidade Louca de São Cristóvão",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "paraiso-do-grotao",
+     "nome": "Paraíso do Grotão",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "uniao-de-sampaio",
+     "nome": "União de Sampaio",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-mangueira",
+     "nome": "Unidos da Mangueira",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "modelo-unidos-do-riachuelo",
+     "nome": "Modelo Unidos do Riachuelo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-do-salgueiro",
+     "nome": "Unidos do Salgueiro",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "deixa-malhar",
+     "nome": "Deixa malhar",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "Dêem Asas ao Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "depois-eu-digo",
+     "nome": "Depois eu digo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "uniao-parada-de-lucas",
+     "nome": "União Parada de Lucas",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "uniao-do-colegio",
+     "nome": "União do Colégio",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "recreio-de-ramos",
+     "nome": "Recreio de Ramos",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "nao-e-o-que-dizem",
+     "nome": "Não é o que dizem",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "unidos-da-capela",
+     "nome": "Unidos da Capela",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "uniao-entre-nos",
+     "nome": "União entre nós",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "unidos-de-cavalcante",
+     "nome": "Unidos de Cavalcante",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "uniao-da-mocidade",
+     "nome": "União da Mocidade",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 26
+    },
+    {
+     "slug": "paraiso-de-campo-grande",
+     "nome": "Paraíso de Campo Grande",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 27
+    },
+    {
+     "slug": "baianinhas-brasileiras",
+     "nome": "Baianinhas Brasileiras",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 28
+    },
+    {
+     "slug": "paz-e-amor",
+     "nome": "Paz e Amor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 29
+    },
+    {
+     "slug": "na-hora-e-que-se-ve",
+     "nome": "Na hora é que se vê",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 30
+    },
+    {
+     "slug": "uniao-de-madureira",
+     "nome": "União de Madureira",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 31
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Democracia no samba",
+     "carnavalesco": "Paulo Benjamin de Oliveira (Paulo da Portela)",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 32
+    },
+    {
+     "slug": "prazer-da-serrinha",
+     "nome": "Prazer da Serrinha",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 33
+    },
+    {
+     "slug": "coracoes-unidos-de-jacarepagua",
+     "nome": "Corações Unidos de Jacarepaguá",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 34
+    },
+    {
+     "slug": "lira-do-amor",
+     "nome": "Lira do Amor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 35
+    },
+    {
+     "slug": "rainha-das-pretas",
+     "nome": "Rainha das Pretas",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 36
+    }
+   ]
+  },
+  {
+   "id": "outras",
+   "nome": "Data não informada",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1938/resultado/",
+   "escolas": [
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Homenagem",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    }
+   ]
+  }
+ ]
+}

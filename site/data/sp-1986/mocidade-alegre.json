@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Apesar de Tudo, é Isso Aí",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Roberto da Tijuca/ Nenê Capitão/ Wagner do Cavaco",
+   "Intérprete: Juscelino"
+  ],
+  "autores": "Roberto da Tijuca/ Nenê Capitão/ Wagner do Cavaco",
+  "interprete": "Juscelino",
+  "letra": [
+   "APESAR",
+   "APESAR DE TUDO É ISSO AÍ",
+   "NOSSA MOCIDADE ALEGRE",
+   "VEM AÍ",
+   "NEM BRANCO, NEM ÍNDIO",
+   "NEM OURO, NEM PRATA",
+   "JOGA NO PRETO QUE VAI DAR MULATA",
+   "NA EXPOSIÇÃO",
+   "DO FOLCLORE BRASILEIRO",
+   "ONDE O NOSSO POVO",
+   "VIBRA O ANO INTEIRO",
+   "LENDÁRIAS SÃO SUAS MAGIAS",
+   "COM DANÇAS, CRENÇAS E FANTASIAS",
+   "NUMA SINFONIA RITUAL",
+   "DANDO UM COLORIDO SEM IGUAL",
+   "ME LEVA DE ENCONTRO À NATUREZA",
+   "ONDE O VERDE É UMA BELEZA",
+   "SINTA O PERFUME NO AR",
+   "NESTA TERRA QUE É TÃO RICA",
+   "MARAVILHOSA ELA FICA",
+   "QUANDO O POVO FOR MORAR",
+   "NO MEU PAÍS TANTA EMOÇÃO",
+   "FUTEBOL É ATRAÇÃO",
+   "FAZ A TORCIDA DELIRAR",
+   "QUALHADA GELA NO BANCO",
+   "VÉIO ZUZA IMPLORANDO",
+   "AOS SEUS ORIXÁS",
+   "NA BEIRA DA PRAIA",
+   "GAROTAS DE TANGA",
+   "SURFISTAS NAS ONDAS, BRINCANDO NO MAR",
+   "UMA CERVA GELADA, BATUQUE NA LATA",
+   "SAMBISTA VAI SE EMBRIAGAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Comissão de Carnaval",
+   "Presidente: Juarez da Cruz",
+   "Intérprete: Juscelino",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 86,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1986/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1986",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1986\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1986)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=319",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=319"
  },
- "noite": "1986",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1986-02-09",
+ "noiteNome": "Domingo, 09/02/1986",
+ "ordem": 9
 }

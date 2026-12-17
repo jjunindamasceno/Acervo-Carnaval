@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Solange Cruz Bichara Rezende",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "A voz Marrom que não deixa o samba morrer",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,75 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Biro Biro, Gui Cruz, Imperial, Luciano Rosa, Portuga, Rafael Falanga, Rodrigo Minuetto e Vitor Gabriel",
+   "Intérprete: Tiganá e Ito Melodia"
+  ],
+  "autores": "Biro Biro, Gui Cruz, Imperial, Luciano Rosa, Portuga, Rafael Falanga, Rodrigo Minuetto e Vitor Gabriel",
+  "interprete": "Tiganá e Ito Melodia",
+  "letra": [
+   "MÃE NEGRA, BAILA SEU SONHO NO AR",
+   "EXALA O CANTO DA FLOR MAIS BELA",
+   "“O SOL HÁ DE BRILHAR MAIS UMA VEZ”",
+   "O POVO DESCE O MORRO PARA CONSAGRAR",
+   "A VOZ QUE ETERNIZA A FORÇA DO NOSSO CANTAR",
+   "NA GIRA DO JONGO QUE INVADE O TERREIRO",
+   "FAZ DO SAMBA DE RODA, UM BATUQUE FEITICEIRO",
+   "NUMA LINDA “AQUARELA”",
+   "MARROM É O TOM DA NOSSA CANÇÃO",
+   "É RAIZ DA RESISTÊNCIA, A NEGRA INSPIRAÇÃO",
+   "SÃO LUÍS DO MARANHÃO, ILHA DO AMOR",
+   "ONDE O CANTO DA MENINA... ECOOU",
+   "A BATIDA DO TAMBOR, É PRO SANTO ABENÇOAR",
+   "BUMBA MEU BOI, FESTANÇA POPULAR",
+   "MULHER,",
+   "TODA FORMA DE AMAR SE TRADUZ EM VOCÊ",
+   "O DOM DE TOCAR CORAÇÕES",
+   "ENCANTAR, PROVOCAR EMOÇÕES",
+   "“À FLOR DA PELE” DECLAMA “DELÍRIOS DE AMOR”",
+   "MANGUEIRA, SUA PAIXÃO, ESTAÇÃO PRIMEIRA",
+   "NO CHÃO DE ESMERALDAS EM MANGUEIRA",
+   "REFLORESCE A CADA CARNAVAL",
+   "NO “AMANHÃ” VERDE E ROSA,",
+   "AO SAMBISTA MAIS NOVO,",
+   "DEIXA UM PEDIDO FINAL",
+   "NÃO DEIXE O SAMBA MORRER",
+   "NÃO DEIXE O SAMBA ACABAR",
+   "NA MOCIDADE, VEM VER, O NOSSO POVO CANTAR",
+   "A POESIA SORRIU AO FALAR DE EMOÇÃO",
+   "EM SUA VOZ, MARROM!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Comissão de Carnaval",
+   "Presidente: Solange Cruz Bichara Rezende",
+   "Mestre de Bateria: Mestre Sombra",
+   "Intérprete: Tiganá e Ito Melodia",
+   "Rainha de Bateria: Aline Oliveira",
+   "Mestre-Sala: Emerson Ramires",
+   "Porta-bandeira: Karina Zamparolli",
    "Resultado: 2ª colocada no Grupo Especial com 270 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/2018/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2018",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2018\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2018)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23785",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23785"
  },
- "noite": "2018",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "2018-02-10",
+ "noiteNome": "Sábado, 10/02/2018",
+ "ordem": 3
 }

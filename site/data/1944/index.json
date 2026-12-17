@@ -1,0 +1,40 @@
+{
+ "ano": 1944,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Oficial",
+ "nota": "No carnaval de 1944, a prefeitura do Rio resolveu não promover qualquer desfile oficial. Em consequência disso, não houve o pagamento de subvenção para qualquer \"sociedade carnavalesca\". A União Geral das Escolas de Samba do Brasil liberou suas filiadas da obrigação de desfilar. Os parcos relatos que existem sobre o desfile (não houve cobertura da imprensa) informam que ele se realizou na Av. Rio Branco, na altura do obelisco, e contou com a participação de apenas nove escolas.",
+ "noites": [
+  {
+   "id": "1944-02-20",
+   "nome": "Domingo, 20/02/1944",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1944/resultado/",
+   "escolas": [
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Brasil glorioso",
+     "carnavalesco": "Liga de Defesa Nacional",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Glória ao samba",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    }
+   ]
+  }
+ ]
+}

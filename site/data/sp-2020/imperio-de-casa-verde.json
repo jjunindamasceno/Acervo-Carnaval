@@ -2,13 +2,13 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre Furtado",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Marhaba Lubnãn",
- "carnavalesco": "",
+ "carnavalesco": "Flávio Campello",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcelo Casa Nossa/ Carlos Jr./ Gui Cruz/ Armênio Poesia/ Darlan Alves/ Fredy Vianna/ Rodrigo Minuetto/ Rodolfo Minuetto/ Xandinho Nocera",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Marcelo Casa Nossa/ Carlos Jr./ Gui Cruz/ Armênio Poesia/ Darlan Alves/ Fredy Vianna/ Rodrigo Minuetto/ Rodolfo Minuetto/ Xandinho Nocera",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "VEM DAS MÃOS DO CRIADOR",
+   "O CEDRO QUE A HISTÓRIA PRESERVOU",
+   "GUARDIÕES DA TERRA PROMETIDA",
+   "REVELAM MAGIAS, O SOPRO DA VIDA",
+   "NAÇÃO MILENAR, O SOL NÃO SE ESCONDE",
+   "GUERREIROS AO MAR, ALÉM DO HORIZONTE",
+   "SEGUEM AO TOQUE DO VENTO",
+   "AS DOBRAS DO TEMPO NA IMENSIDÃO",
+   "DAS DIVINDADES, A FÉ E A PROTEÇÃO",
+   "TANTAS EMOÇÕES AO LUTAR",
+   "PRA TE DEFENDER, POR TE AMAR",
+   "SE A LÁGRIMA ROLAR, FAZ PARTE DA MISSÃO",
+   "A FORÇA DE UMA NAÇÃO",
+   "HERANÇA QUE AO MUNDO SEDUZIA",
+   "A BRISA SE ESPALHAVA PELO AR",
+   "DAS CINZAS UMA LENDA RENASCIA",
+   "O SONHO PARA IMORTALIZAR",
+   "OH, MEU BRASIL!",
+   "HOJE SUA ALMA É LIBANESA",
+   "UM ELO DE AMOR QUE NÃO DESFAZ",
+   "MEU TIGRE GUERREIRO NUM CANTO DE PAZ",
+   "TÁ ESCRITO NAS ESTRELAS QUE DEUS É POR NÓS",
+   "A CASA VERDE É A NOSSA VOZ",
+   "EU SOU IMPÉRIO, MAIS UM FILHO DESSE CHÃO",
+   "SÃO DUAS BANDEIRAS, UM SÓ CORAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Flávio Campello",
+   "Presidente: Alexandre Furtado",
+   "Diretor de Carnaval: Celsinho e Tiguês",
+   "Diretoria de Harmonia: Serginho Oliveira",
+   "Mestre de Bateria: Mestre Zoinho",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Coreógrafo da Comissão de Frente: André Almeida",
+   "Rainha de Bateria: Valeska Reis",
+   "Mestre-Sala: Rodrigo Antônio",
+   "Porta-bandeira: Jéssica Gioz",
    "Resultado: 9ª colocada no Grupo Especial com 269,2 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24002",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24002"
  },
  "noite": "2020-02-21",
  "noiteNome": "Sexta-feira, 21/02/2020",

@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Atecilio Henrique Fernandes Filho - \"Bira\"",
  "cores": [
   "#d6a419",
   "#111111"
  ],
  "enredo": "Alegria está no ar",
- "carnavalesco": "",
+ "carnavalesco": "Valter Dias da Silva (Valtinho)",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Tião Oliveira/ Léo/ Waldemar/ Bezerra/ Douglas/ Maurinho",
+   "Intérprete: Serginho K.T."
+  ],
+  "autores": "Tião Oliveira/ Léo/ Waldemar/ Bezerra/ Douglas/ Maurinho",
+  "interprete": "Serginho K.T.",
+  "letra": [
+   "ALEGRIA, É CARNAVAL",
+   "VAI BRILHAR NA PASSARELA",
+   "A COROA IMPERIAL",
+   "NOVAMENTE",
+   "A ALEGRIA ESTÁ NO AR",
+   "NO EMBALO DA FOLIA",
+   "NAS RIMAS DA POESIA",
+   "MINHA ESCOLA VAI PASSAR",
+   "ENCANTAR A PASSARELA",
+   "LEVANTAR A GALERA",
+   "É GOL...",
+   "NO GOL A EMOÇÃO",
+   "EXPLODE CORAÇÃO",
+   "QUATRO VEZES CAMPEÃO",
+   "NAS CORES A ILUSÃO",
+   "AMOR E DEVOÇÃO",
+   "EM LOUVOR A SÃO JOÃO",
+   "DO ALTO EU VI",
+   "AS COISAS BELAS QUE EXISTEM POR AÍ",
+   "O ALVORECER, JARDINS EM FLOR",
+   "A ALEGRIA DO PRIMEIRO AMOR",
+   "O PAPO DA RAPAZIADA",
+   "UM CERVA BEM GELADA",
+   "PRA RIMAR COM MADRUGADA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Valter Dias da Silva (Valtinho)",
+   "Nº de Componentes: 2500",
+   "Presidente: Atecilio Henrique Fernandes Filho - \"Bira\"",
+   "Mestre de Bateria: Mestre Badaró",
+   "Intérprete: Serginho K.T.",
+   "Mestre-Sala: Carlinhos",
+   "Porta-bandeira: Heleninha",
    "Resultado: 10ª colocada no Grupo Especial com 259,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/1995/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1995",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1995\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1995)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1227",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1227"
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",

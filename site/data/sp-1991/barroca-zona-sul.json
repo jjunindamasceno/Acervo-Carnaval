@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Geraldo Sampaio Neto - \"Borjão\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Nilton da Flor/ Cajá/ Filipin",
+   "Intérprete: Trhu"
+  ],
+  "autores": "Nilton da Flor/ Cajá/ Filipin",
+  "interprete": "Trhu",
+  "letra": [
+   "VESTINDO A MODA",
+   "NESTA FESTA COLORIDA",
+   "MOSTRANDO QUE SABE, E SABE",
+   "A BARROCA VEM",
+   "CONTANDO HISTÓRIA DE NAÇÕES",
+   "AO QUE HOJE A MODA TEM",
+   "ENTRE SEDAS E BROCADOS",
+   "DOS VELUDOS AOS CETINS",
+   "TEMPO INDUSTRIALIZADO",
+   "DO ALGODÃO DO FIO DE NÁILON",
+   "E DO BLUE JEANS",
+   "CARMEM MIRANDA",
+   "LEVOU MEU SAMBA LÁ PRAS TERRAS DO TIO SAN",
+   "VESTINDO A MODA BRASILEIRA",
+   "COM LINDOS BALANGANDÃS",
+   "FRAQUE, CARTOLA",
+   "E O ALMOFADINHA ESTÃO FORA DE CARTAZ",
+   "E A MELINDROSA?",
+   "JÁ NEM ME LEMBRO SE USAVA PEGA-RAPAZ",
+   "NA ELEGÂNCIA DE 50",
+   "A ALTA MODA IMPEROU",
+   "APESAR DE TRANSITÓRIA",
+   "SOMENTE A NOIVA SEU COSTUME CONSERVOU",
+   "COMO SERÁ O AMANHÃ",
+   "QUANDO O FUTURO ACONTECER",
+   "MEU PENSAMENTO VOA LONGE",
+   "PREVENDO UM NOVO AMANHECER",
+   "O MAIÔ VIROU BIQUÍNI",
+   "NAS PRAIAS DO LITORAL",
+   "E O BUMBUM FICOU DE FORA",
+   "COM O TAL DO FIO DENTAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Geraldo Sampaio Neto - \"Borjão\"",
+   "Mestre de Bateria: Mestre Bolão",
+   "Intérprete: Trhu",
    "Resultado: 7ª colocada no Grupo Especial com 251,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1991/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1991",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1991\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1991)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=617",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=617"
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",

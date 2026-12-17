@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Tucuruvi",
  "slug": "academicos-do-tucuruvi",
  "nomeLivro": "Acadêmicos do Tucuruvi",
- "presidente": "",
+ "presidente": "Hussein Abdo ElSelam - \"Seu Jamil\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -15,7 +15,14 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Carnavalescos",
+  "Carnavalesco: Lucas Pinto",
+  "O Carnaval de uma Escola de Samba é a prova viva daquilo que pode classificar como \"Renovação\".",
+  "Ele nasce, como semente (Enredo), semeado em sua quadra, Floresce em seus projetos (Alegorias, Harmonia, Evolução) dá frutos culturais através de seus integrantes (Fantasias, Bateria, Letra e Melodia do Samba, Mestre Sala e Porta Bandeira, Comissão de Frente), que serão colhidos por todos e saboreados na avenida dos desfiles.",
+  "Plantado e colhido no tempo certo (cronometragem, concentração e dispersão) seu fruto deixará saudades. Após isso e retornado ao solo de sua quadra, esta, será trabalhada e adubada por sua diretoria que a manterá fértil (essência do trabalho comunitário associado ao carnaval) para que no próximo ano possa ser plantada uma nova semente cultural.",
+  "Assim é, e sempre será."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +31,77 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores:",
+   "Intérprete: Fred Viana"
+  ],
+  "autores": "Compositores:",
+  "interprete": "Fred Viana",
+  "letra": [
+   "Luís Ferracini/Murillo TK/Sérgio/Ferreira/Chumbinho",
+   "Tucuruvi eu sou",
+   "De coração feliz",
+   "Vem renovar amor",
+   "Meu samba é raça, é força é raiz",
+   "A energia está no ar...",
+   "Amor me leva",
+   "Sobrevoando o mundo na magia do universo",
+   "A vida a se transformar",
+   "Divino é ver",
+   "Das cinzas ressurgir um novo ser",
+   "Das mãos de um anjo a vida renascer",
+   "Trazendo a esperança",
+   "Oh! Senhor",
+   "Muito obrigado por nos contemplar",
+   "Com a natureza à se recriar",
+   "E renovando em harmonia",
+   "A noite anunciando o novo dia",
+   "É Carnaval, vou me acabar",
+   "Em qualquer estação eu vou sambar",
+   "O combustível da nossa alegria é o samba",
+   "Vem festejar",
+   "Com muito orgulho a ciência caminha",
+   "Aprimorando a tecnologia",
+   "O sol é uma fonte tão irradiante",
+   "De luz e calor",
+   "E o soprar do vento, energia gerou",
+   "Na terra, no céu e no mar",
+   "Alternativas o homem buscou",
+   "Nos elementos, a renovação",
+   "Sem poluição",
+   "É natural, produto 100% nacional",
+   "Nosso país criando soluções",
+   "Pra novas gerações"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Lucas Pinto",
+   "Presidente: Hussein Abdo ElSelam - \"Seu Jamil\"",
+   "Mestre de Bateria: Mestre Adamastor",
+   "Intérprete: Fred Viana",
+   "Mestre-Sala: Naldinho",
+   "Porta-bandeira: Thaís",
    "Resultado: 9ª colocada no Grupo Especial com 291,25 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/9/samba/2007/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2007",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2007\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2007)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22035",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22035",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22035"
  },
  "noite": "2007-02-16",
  "noiteNome": "Sexta-feira, 16/02/2007",

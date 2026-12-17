@@ -2,7 +2,7 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Atecilio Henrique Fernandes Filho - \"Bira\"",
  "cores": [
   "#d6a419",
   "#111111"
@@ -24,28 +24,77 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Tião Oliveira/ Waldemar/ Serjão/ Amaro Nunes",
+   "Intérprete: Serginho K.T."
+  ],
+  "autores": "Tião Oliveira/ Waldemar/ Serjão/ Amaro Nunes",
+  "interprete": "Serginho K.T.",
+  "letra": [
+   "É MEIA NOITE",
+   "OLHA A IMPERADOR AÍ",
+   "VAI ARREPIAR, ASSOMBRAR O ANHEMBI",
+   "HOJE É DIA DE FESTA",
+   "NO CASTELO IMPERIAL",
+   "ASSOMBRAÇÕES SE MANIFESTAM",
+   "E FAZEM SEU CARNAVAL",
+   "EU QUERO VER, EU QUERO CRER",
+   "NESSA FOLIA TUDO PODE ACONTECER",
+   "TEM FANTASMAS? TEM SIM",
+   "TEM VAMPIROS? TEM TAMBÉM",
+   "MÚMIAS E CAVEIRAS",
+   "SAMBANDO NA MAIOR ANIMAÇÃO",
+   "E UMA BRUXA FAZENDO FEITIÇARIA",
+   "PARA MELHORAR SEU DIA A DIA",
+   "QUEM NÃO VIU VAI VER",
+   "MULA SEM CABEÇA COM UM SACI PERERÊ",
+   "CUCA MALVADA RODANDO QUE NEM PIÃO",
+   "PRA ASSUSTAR AS CRIANCINHAS",
+   "ANTES DO BICHO PAPÃO",
+   "ASSOMBRAÇÕES DE CADA DIA",
+   "DE UM POVO ILUDIDO E MAL PAGO",
+   "COM MENOR ABANDONADO",
+   "E VELHO SEM PROTEÇÃO",
+   "CORRUPÇÃO, IMPUNIDADE, INFLAÇÃO",
+   "E A GOELA DO LEÃO",
+   "É NA VERDADE MINHA GENTE",
+   "A PIOR ASSOMBRAÇÃO",
+   "VEM BRINCAR",
+   "ALEGRIA É GERAL",
+   "ESPANTANDO A TRISTEZA",
+   "PORQUE HOJE É CARNAVAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Nº de Componentes: 2300",
+   "Nº de Alegorias: 12",
+   "Nº de Alas: 18",
+   "Presidente: Atecilio Henrique Fernandes Filho - \"Bira\"",
+   "Mestre de Bateria: Mestre Badaró",
+   "Intérprete: Serginho K.T.",
+   "Rainha de Bateria: Cidinha",
+   "Mestre-Sala: Rubinho",
+   "Porta-bandeira: Tia Aninha",
    "Resultado: 11ª colocada no Grupo Especial com 82,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1225",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1225"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

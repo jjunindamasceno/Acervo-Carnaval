@@ -6,95 +6,11 @@
  "nota": "",
  "noites": [
   {
-   "id": "1981",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1981-03-01",
+   "nome": "Domingo, 01/03/1981",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1981",
    "escolas": [
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Acredite se quiser",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "Visungo \"Canto de Riqueza\"",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Amor, Sublime Amor",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Axé - Sonho de Candeia",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "Do Caminho do Mar à Ilha do Tesouro",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#e85d9e"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "barroca-zona-sul",
-     "nome": "Barroca Zona Sul",
-     "enredo": "Uma Hora na Amazônia",
-     "carnavalesco": "",
-     "cores": [
-      "#c8102e",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "imperador-do-ipiranga",
-     "nome": "Imperador do Ipiranga",
-     "enredo": "Acaiaca - A Sacerdotisa do Sol",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#111111"
-     ],
-     "capa": null,
-     "ordem": null
-    },
     {
      "slug": "renascenca-da-lapa",
      "nome": "Renascença da Lapa",
@@ -105,19 +21,7 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "perola-negra",
-     "nome": "Pérola Negra",
-     "enredo": "Quem Não Pode, Pode No 1º de Abril ou A Visita do Reino de Mentira ao País da Verdade",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "cabecoes-de-vila-prudente",
@@ -129,7 +33,103 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Quem Não Pode, Pode No 1º de Abril ou A Visita do Reino de Mentira ao País da Verdade",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Amor, Sublime Amor",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Uma Hora na Amazônia",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Do Caminho do Mar à Ilha do Tesouro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Acredite se quiser",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Acaiaca - A Sacerdotisa do Sol",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Axé - Sonho de Candeia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Visungo \"Canto de Riqueza\"",
+     "carnavalesco": "Pedro Luiz Pinotti",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

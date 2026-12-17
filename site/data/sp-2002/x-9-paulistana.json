@@ -2,13 +2,13 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "José Manoel Gaspar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Aceito Tudo, Quem Sou Eu?... O Papel",
- "carnavalesco": "",
+ "carnavalesco": "Lucas Pinto",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Neco Paulicéia/ Luís Ferracini/ Pê",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Neco Paulicéia/ Luís Ferracini/ Pê",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "VEM ME DAR UM BEIJO AMOR",
+   "COM A X9 VOU SAMBAR A VIDA INTEIRA",
+   "LEVANDO A PAZ E ALEGRIA",
+   "VOU CAIR NESSA FOLIA",
+   "QUEM SOU EU?",
+   "MINHA HISTÓRIA VOU CONTAR (EU VOU CONTAR)",
+   "UM SEGREDO TÃO ANTIGO",
+   "QUE NASCEU LÁ NO EGITO",
+   "NA CHINA FUI ME TRANSFORMAR",
+   "ME ESPALHEI NO MUNDO INTEIRO",
+   "COM GUTEMBERG A EVOLUÇÃO",
+   "DIA A DIA SOU NOTÍCIA",
+   "MENSAGEIRO DA EMOÇÃO",
+   "SOU CARTA PRA VOCÊ, PAIXÃO",
+   "DECIFRA-ME OU DEVORO-TE",
+   "SÓ NÃO ME JOGUE NO CHÃO",
+   "JÁ PASSEI DE MÃO EM MÃO",
+   "CAI NAS GARRAS DO LEÃO",
+   "VOU BAILANDO PELO AR",
+   "EM FORMA DE CONFETE E SERPENTINA",
+   "SOU ESSENCIAL",
+   "COM A ZONA NORTE VIREI CARNAVAL",
+   "VIRANDO MAIS UMA PÁGINA DA HISTÓRIA",
+   "CONTO MINHA TRAJETÓRIA",
+   "EDUCANDO A NAÇÃO",
+   "MAS PENSE ENTÃO",
+   "PRA NÃO FALTAR",
+   "É PRECISO RECICLAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Lucas Pinto",
+   "Nº de Componentes: 3500",
+   "Presidente: José Manoel Gaspar",
+   "Mestre de Bateria: Mestre Augusto e Mestre Tornado",
+   "Intérprete: Royce do Cavaco",
+   "Rainha de Bateria: Priscila Tornado",
+   "Mestre-Sala: Gerson",
+   "Porta-bandeira: Rosely",
    "Resultado: 10ª colocada no Grupo Especial com 194,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=127",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=127"
  },
  "noite": "2002-02-08",
  "noiteNome": "Sexta-feira, 08/02/2002",

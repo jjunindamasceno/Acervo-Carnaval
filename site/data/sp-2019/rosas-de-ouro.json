@@ -2,13 +2,13 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Angelina Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Viva Hayastan!",
- "carnavalesco": "",
+ "carnavalesco": "André Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Vini Carvalho/Didi Pinheiro/Marcinho Jk/Bolt Mascarenhas/Rafael Pinah/Sandra Miranda e Fernando de Paula",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Vini Carvalho/Didi Pinheiro/Marcinho Jk/Bolt Mascarenhas/Rafael Pinah/Sandra Miranda e Fernando de Paula",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "GANHEI O MUNDO",
+   "O DESTINO ESCOLHEU ASSIM",
+   "O SENTIMENTO MAIS PROFUNDO",
+   "ESTÁ GUARDADO EM MIM",
+   "TU ÉS O SOL QUE FAZ BRILHAR O MEU SORRISO",
+   "REFLETE O ESPLENDOR DO PARAÍSO",
+   "SÍMBOLO DE FORÇA E CORAGEM",
+   "DEUS LEVOU TODO PECADO EM SUAS ÁGUAS",
+   "BERÇO DE GUERREIROS FASCINANTES",
+   "ONDE A VIDA TEVE OUTRA CHANCE",
+   "A FÉ QUE ILUMINA O MEU CAMINHAR",
+   "FEZ O POVO ACREDITAR",
+   "MUDOU A HISTÓRIA, FOI PRECISO SEGUIR",
+   "VENCER BATALHAS, NÃO DESISTIR",
+   "PALAVRAS BORDADAS NO TEMPO",
+   "REVELAM O AMOR QUE EU SINTO POR TI",
+   "ORGULHO ESTAMPADO NO PEITO",
+   "QUE HOJE RELUZ E FLORESCE AQUI",
+   "TEUS FILHOS TE ABRAÇAM, OH MÃE SOBERANA",
+   "SOMOS HERANÇA DA TUA RAIZ",
+   "A ARTE QUE CORRE NAS VEIAS",
+   "FAZ NOSSA GENTE FELIZ",
+   "A ROSAS ERGUE A BANDEIRA DA SUPERAÇÃO",
+   "E CANTA ARMÊNIA NESSE CARNAVAL",
+   "CELEBRANDO A UNIÃO",
+   "TEM QUE RESPEITAR A MINHA IDENTIDADE",
+   "ROSEIRA É FELICIDADE",
+   "A ESPERANÇA DE UM NOVO AMANHÃ",
+   "VIVA, HAYASTAN!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: André Machado",
+   "Presidente: Angelina Basílio",
+   "Mestre de Bateria: Mestre Rafael Gordinho",
+   "Intérprete: Royce do Cavaco",
+   "Coreógrafo da Comissão de Frente: Helena Figueira",
+   "Mestre-Sala: Edgar Carobina",
+   "Porta-bandeira: Isabel Casagrande",
    "Resultado: 3ª colocada no Grupo Especial com 269,9 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/2019/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2019",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2019\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2019)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23879",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23879"
  },
  "noite": "2019-03-02",
  "noiteNome": "Sábado, 02/03/2019",

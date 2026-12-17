@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "Sólon Tadeu Pereira",
  "cores": [
   "#111111",
   "#ffffff"
@@ -15,7 +15,16 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Carnavalescos",
+  "Carnavalesco: Raul Diniz",
+  "NAVEGAR É PRECISO",
+  "De costas para Castela e de frente para o mar, a única forma de Portugal expandir seus domínios era transpor a imensidão dos perigosos e solitários oceanos que separavam esses dois mundos.",
+  "O Brasil fez 500 anos. São mais de meio século de descobertas, lutas, invasões, batalhas, conquistas, crescimento e transformações. Esse país jovem e promissor, que já foi colônia, teve seu período de império e se transformou em república, até ser o que é hoje: uma grande nação.",
+  "Nossa história começou muito antes desses 500 anos. Começa do outro lado do Atlântico, numa época em que ninguém sabia da existência do continente americano.Tem início na Idade Média, durante a formação do reino de Portugal. Durante as guerras de Reconquista da península Ibérica aos mouros, que atravessaram séculos. A soberania do novo reino seria confirmada pela habilidade política dos governantes portugueses que tiveram como recompensa, a independência do poderoso reino de Castela.",
+  "Com a face voltada para o mar, num momento de profundas crises econômicas, Portugal soube evitar o naufrágio. Sua única saída, no entanto, era um oceano imenso e desconhecido, que o imaginário povoava com monstros e mitos. Portugal precisava navegar para sobreviver, e lançou-se ao Mar Tenebroso, como chamavam o oceano Atlântico, com uma habilidade que o colocou na frente de outros povos: conquistou o litoral africano em busca de um caminho para a Ásia, chamada, na época de, Índias.",
+  "Quando o Almirante Pedro Álvares Cabral, em 1500, navegou a sudoeste da África, para depois sair na direção do cabo da Boa Esperança, ele e sua tripulação sabiam muito bem o que estavam fazendo. Não sabiam, a dimensão do gigante que se escondia por detrás daqueles portos seguros. Este gigante chamado Brasil tem uma belíssima história para contar. Se lá em Porto Seguro o Brasil foi descoberto, aqui na Baixada Santista, na região de São Vicente foi que a nossa pátria começou."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +33,75 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Zé Carlinhos/ Naio Denay/ Benson/ Wagner Almeida/ Marcinho Z.S./ Loirinho do Cavaco",
+   "Intérprete: Agnaldo Amaral"
+  ],
+  "autores": "Zé Carlinhos/ Naio Denay/ Benson/ Wagner Almeida/ Marcinho Z.S./ Loirinho do Cavaco",
+  "interprete": "Agnaldo Amaral",
+  "letra": [
+   "Vem, vem meu amor",
+   "Nesse Balanço eu vou",
+   "Amor eu vou, vem navegar",
+   "Nas ondas desse mar",
+   "Vai-Vai nos levará à viajar.....",
+   "Terra à vista",
+   "Depois de atravessar o tenebroso mar",
+   "Bela Vista,um paraíso de beleza singular",
+   "A primeira cidade do nosso Brasil",
+   "Na força das raças unidas surgiu",
+   "Foi dessa união o início da nossa nação",
+   "Salve os bandeirantes",
+   "Que exploraram este chão",
+   "Para semear e construir",
+   "As bases da economia",
+   "Se a cana de açúcar foi fundamental",
+   "O meu Bexiga, é combústivel nesse carnaval....",
+   "Divina Luz que vem do ceu clareia,",
+   "Deixa Clarear",
+   "Nossa mistura de pele",
+   "Deu samba na veia, Incendia!",
+   "Cartão postal",
+   "A Ponte Pensil é monumental",
+   "Cruzou o mar, veio o pregresso",
+   "E São Vicente floresceu",
+   "Cidade berçi cultural",
+   "Nascente da democracia",
+   "A natureza tem o seu real valor (ÔÔÔ)",
+   "Meus tamborins em alto astral!",
+   "Sacode a ilha noite e dia",
+   "É nessa praia que o Vai-Vai chegou"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Raul Diniz",
+   "Presidente: Sólon Tadeu Pereira",
+   "Mestre de Bateria: Mestre Tadeu",
+   "Intérprete: Agnaldo Amaral",
+   "Rainha de Bateria: Elisabeth Santos",
+   "Mestre-Sala: Reginaldo Pingo",
+   "Porta-bandeira: Paula Penteado",
    "Resultado: 2ª colocada no Grupo Especial com 298,25 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/2006/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2006\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2006)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21903",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21903",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21903"
  },
  "noite": "2006-02-24",
  "noiteNome": "Sexta-feira, 24/02/2006",

@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "Edmar Thobias - \"Thobias da Vai-Vai\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,29 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores: Zé Carlinhos/ Nayo Denai/ Vagner Almeida/ Danilo Alves",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Compositores: Zé Carlinhos/ Nayo Denai/ Vagner Almeida/ Danilo Alves",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "DESPERTA GIGANTE É NOVO AMANHECER",
+   "A LEVADA DO MEU SAMBA, VAI TE ENLOUQUECER (MEU BRASIL)",
+   "ESBANJA TALENTOS MUSICAIS, HERANÇA DE GÊNIOS IMORTAIS",
+   "DO CÉU ECOAM MELODIAS, EM SINFONIAS, QUE EMBALAM MEU CANTAR",
+   "E CARINHOSAMENTE A BELA VISTA A DESFILAR, VEM MOSTRAR",
+   "QUE UM LINDO SONHO, NESTA VIDA SE TORNA REAL",
+   "PRA QUEM LUTAR, ACREDITAR, BUSCAR UM IDEAL",
+   "UM LINDO SONHO, NESTA VIDA SE TORNA REAL",
+   "PRA QUEM LUTAR, ACREDITAR NUM IDEAL",
+   "ALÔ BRASIL, O NOSSO POVO QUER MAIS",
+   "EDUCAÇÃO PRA SER FELIZ!",
+   "COM UNIÃO, VENCER A CORRUPÇÃO",
+   "PASSAR A LIMPO ESTE PAÍS!",
+   "BRILHOU NA ARTE A ESPERANÇA",
+   "ILUMINOU AS NOSSAS VIDAS COM O DOCE AFÃ",
+   "DE TOCAR, ENCANTAR, TRANSFORMAR AS MENTES DO AMANHÃ",
+   "COM O DOM DA MUSICALIDADE, ACORDES COM DIGNIDADE",
+   "VEM VER, NA GRANDE ÓPERA DO CARNAVAL",
+   "O BEM VENCENDO O MAL É A FORÇA DA CIDADANIA A TRILHAR",
+   "VAMOS GRITAR AOS QUATRO CANTOS DESTA PÁTRIA MÃE GENTIL",
+   "PRA SEMPRE VOU TE AMAR, ACORDA BRASIL",
+   "EU SOU GUERREIRO DE FÉ",
+   "MEU SAMBA É NO PÉ, SOU VAI-VAI",
+   "SE QUERO AXÉ MEU MANTO TRAZ",
+   "NO BRANCO A PAZ, NO PRETO AMOR.",
+   "SOU BRASILEIRO E TENHO MEU VALOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Chico Spinoza",
+   "Nº de Alas: 30",
+   "Presidente: Edmar Thobias - \"Thobias da Vai-Vai\"",
+   "Mestre de Bateria: Mestre Tadeu",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Coreógrafo da Comissão de Frente: Irineu Nogueira",
+   "Rainha de Bateria: Ivi Mesquita",
+   "Mestre-Sala: Reginaldo Pingo",
+   "Porta-bandeira: Paula Penteado",
    "Resultado: 1ª colocada no Grupo Especial com 90,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/2008/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2008",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2008\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2008)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22153",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22153"
  },
  "noite": "2008-02-02",
  "noiteNome": "Sábado, 02/02/2008",

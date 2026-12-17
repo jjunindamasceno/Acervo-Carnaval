@@ -2,7 +2,7 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -15,7 +15,13 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Introdução A comunidade de Sapopemba",
+  "Carnavalesco: Anderson Paulino",
+  "NA PASSARAGUA DO SAMBA ORGULHOSAMENTE VAMOS APRESENTAR FESTAS E TRADIÇÕES PAULISTAS SOBRE AS ÁGUAS DE UM NOVO TIÊTE HOJE A BARRA ESTÁ BONITA E O MEU PORTO ESTÁ FELIZ VOU TOCANDO MINHA VIOLA CAIPIRA, DO INTERIOR DA MINHA SAUDADE E O MEU BARQUINHO VAI NAVEGANDO NO VERMELHO E BRANCO DESTA GRANDE FOLIA DA CAPITAL PARA O INTERIOR DO INTERIOR PARA A CAPITAL. MOSTRANDO A ALEGRIA DESSA GENTE TRABALHADORA E GUERREIRA QUE TRAZ A BANDEIRA DA FÉ EM NOSSA SENHORA E A DEVOÇÃO EM NOSSO SENHOR PASSARAGUA É FOLIA, PASSARAGUA É CARNAVAL NO BALANCO DO MEU BARCO VEJO UM SONHO SEM IGUAL SOU CAIPIRA PIRAPORA DO BOM JESUS.",
+  "TENHO FÉ QUE ESSE POVO NAVEGA PELAS AGUAS DE DEUS PESCANDO PARA A PROSPERIDADE DESBRAVANDO PARA ENCONTRAR OS SEUS TESOUROS SOU LEANDRO DE ITAQUERA VOU CANTANDO A DOCE ALEGRIA E DESSE RIO FAÇO AGORA A MINHA FANTASIA E NESSA FESTA TEM CONGADA, SALVE SÃO BENEDITO, SALVE TODOS OS SANTOS SÃO PAULO É A CAPITAL DA FÉ E A PROCISSÃO VAI DESAGUANDO ORÁ IÊ IÊ MAMÃE OXUM EM SUAS ÁGUAS VOU ME BANHAR NO CANTO E NA DANÇA DA NOSSA NEGRITUDE A PRAIA É GRANDE PARA MAMÃE IEMANJÁ.",
+  "E A PASSARAGUA SEGUE ASSIM NÃO HÁ TEMPESTADE QUE TE FAÇA APORTAR NESSE CARNAVAL DE OUSADIAS SEJA NOITE OU SEJA DIA TODO O ESTADO DE SÃO PAULO VAI MERGULHAR VAI DESFILANDO CONHECENDO CIDADES, EM CADA PASSAGEM UMA SAUDADE MUITO GRANDE VAI DEIXAR. MOSTRANDO AS CULTURAS DIFERENTES QUE FORMOU TODA ESSA GENTE, UM POVO DE GRANDE VALOR FLORES DE HOLAMBRA, O FOLCLORE EM OLIMPIA É NACIONAL E O LOBISOMEM QUE O JECA VAI ASSUSTAR, É DE JOANÓPOLIS, ONDE O BICHO É O MORADOR PRINCIPAL UM CIRCUITO DE FRUTAS EM MINHA EMBARCAÇÃO E MUITAS AVENTURAS NO MEU CORAÇÃO COM BOA MÚSICA E UM FRIOZINHO EM CAMPOS DO JORDÃO VIAJE COM A LEANDRO DE ITAQUERA POIS NOSSO BARCO NUNCA VAI AFUNDAR UM NOVO TIETÊ ESTÁ SURGINDO QUE TUDO, QUE LINDO É A PASSARAGUA DESFILANDO NO FUTURO ABRA AS BARREIRAS DE SEU CORAÇÃO DESAGUANDO NESTA NOVA PASSARELA É ANHEMBI É TIETÊ, É A PASSARAGUA DE ITAQUERA."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +30,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Rubão/ Cariocada Leandro/ Hildo Rodrigues/ Anderson/ Schumi/ Hermes C.",
+   "Intérprete: Betto Muniz, Anderson e Juninho"
+  ],
+  "autores": "Rubão/ Cariocada Leandro/ Hildo Rodrigues/ Anderson/ Schumi/ Hermes C.",
+  "interprete": "Betto Muniz, Anderson e Juninho",
+  "letra": [
+   "Vou navegar por esse rio de fantasias",
+   "Desfilar na Passaragua que explendor",
+   "Nesse tom vermelho e branco",
+   "Me leva, me leva nesse barco de amor",
+   "Flutuei por entres festas, tradições",
+   "Respirando emoções",
+   "São Paulo emoldurando sua raiz",
+   "Sobre as águas de um novo Tiête",
+   "Vejo a Barra mais Bonita e o Porto mais Feliz",
+   "Pirapora Bom Jesus o milagreiro,",
+   "Desse povo tão guerreiro",
+   "Que traz fé no coração",
+   "Que iluminou águas passadas navegadas",
+   "Pelos desbravadores do sertão",
+   "É no toque da viola sertanejo faz festança",
+   "Na congada o negro dança para o seu Rei coroar",
+   "A Praia é Grande Odoya Mamãe Sereia",
+   "Mamãe Oxum não deixa o meu barco virar",
+   "Holambra traz pureza em suas flores",
+   "Com suas cores e fragancias sensuais",
+   "As frutas também tem o seu Circuito",
+   "Que é tão bonito, com sabores naturais",
+   "Campos do Jordão é tradição,",
+   "Em qualquer das estações",
+   "O seu clima é ideal",
+   "E a Leandro de Itaquera contagia",
+   "Dá um banho de alegria,",
+   "Desaguando neste Pólo Cultural"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Anderson Paulino",
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
+   "Mestre de Bateria: Mestre Dinei",
+   "Intérprete: Betto Muniz, Anderson e Juninho",
+   "Mestre-Sala: Paulinho",
+   "Porta-bandeira: Karin",
    "Resultado: 14ª colocada no Grupo Especial com 286,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/2006/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2006\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2006)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21915",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21915",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21915"
  },
  "noite": "2006-02-25",
  "noiteNome": "Sábado, 25/02/2006",

@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,65 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Paulistinha"
+  ],
+  "autores": "Paulistinha",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "OLHAI O PROGRESSO DESTA TERRA",
+   "SÃO PAULO GIGANTE",
+   "QUE TANTAS GLÓRIAS ENCERRA",
+   "NAS PLANÍCIES DE PIRATININGA",
+   "DA CAPELINHA HUMILDE",
+   "QUE ANCHIETA CONSTRUIU",
+   "NASCEU ESTA CIDADE BANDEIRANTE",
+   "RETRATO DO NOSSO BRASIL",
+   "TEM O CAFÉ COMO BASE DA SUA RIQUEZA",
+   "TEM O OURO BRANCO E O ALGODÃO",
+   "É O ESTADO LÍDER COM NOBREZA",
+   "ORGULHO INCOMPARÁVEL DA NAÇÃO",
+   "A SUA VOCAÇÃO PARA A LIBERDADE",
+   "O SEU HEROÍSMO, PATRIOTISMO E HONESTIDADE",
+   "O SEU UFANISMO, AMOR AO TRABALHO",
+   "O SEU GRANDE PARQUE INDUSTRIAL",
+   "SÃO MOSTRAS VIVAS DE CINISMO",
+   "Ô Ô Ô LÁ LÁ IÁ",
+   "SUA BANDEIRA, ALTIVA E GRACIOSA",
+   "O SEU POVO TÃO HOSPITALEIRO",
+   "ABREM OS SEUS BRAÇOS ORGULHOSO",
+   "AOS POVOS DO MUNDO INTEIRO",
+   "ALTOS EDIFÍCIOS RASGANDO O CÉU",
+   "DOMINANDO TODA A CIDADE",
+   "DE UM POVO QUE NÃO ADORMECE",
+   "ORGULHO DA NAÇÃO QUE CRESCE",
+   "Ô Ô Ô Ô LÁ LÁ IÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 91,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1972/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1972",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1972\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1972)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1524",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1524"
  },
- "noite": "1972",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1972-02-13",
+ "noiteNome": "Domingo, 13/02/1972",
+ "ordem": 8
 }

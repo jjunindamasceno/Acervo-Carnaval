@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Osmar Cezar de Carvalho",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,30 +24,62 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: João Mota/ Batucada/ Cláudio"
+  ],
+  "autores": "João Mota/ Batucada/ Cláudio",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VIVA A COLOMBINA",
+   "VIVA O PIERROT (ÔÔÔÔ)",
+   "HOJE O NOSSO CARNAVAL",
+   "É DO JEITO QUE O REI MANDOU",
+   "CARNAVAL (CARNAVAL)",
+   "RECORDAMOS AGORA",
+   "NAS BACANADAS, AS FESTAS DOS POVOS OUTRORA",
+   "BARROCA LEVE DESPONTA",
+   "NA AVENIDA A EXALTAR",
+   "DAS HISTÓRIAS DOS DEUSES",
+   "TRAZENDO ESTA FIGURA POPULAR",
+   "FALOU DE MOMOS",
+   "SOBRE A MITOLOGIA",
+   "ZOMBADOR E FOLIÃO, O REI DA ALEGRIA",
+   "FOI NO BRASIL",
+   "A SUA NOMEAÇÃO",
+   "BENJAMIM DE OLIVEIRA",
+   "QUE FEZ CORO EM APRESENTAÇÃO",
+   "DRUMMONT, VIU A FIGURA IDEAL",
+   "ESCOLHEU PARA COMANDAR NOSSO CARNAVAL",
+   "E COROANDO COMO REI, O TORNOU TRADICIONAL",
+   "O REI MANDOU, MANDOU VADIAR",
+   "DO JEITO QUE O REI MANDOU, VAMOS BRINCAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Osmar Cezar de Carvalho",
+   "Mestre de Bateria: Mestre Fubá",
    "Resultado: 7ª colocada no Grupo Especial (à época, Grupo 1) com 80,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1979/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1979",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1979\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1979)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=605",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=605"
  },
- "noite": "1979",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1979-02-25",
+ "noiteNome": "Domingo, 25/02/1979",
+ "ordem": 11
 }

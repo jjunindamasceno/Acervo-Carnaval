@@ -2,7 +2,7 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "José Manoel Gaspar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Armenio Poesia/ Diego Poesia/ Kadu",
+   "Intérprete: Royce do Cavaco e Edson Dino"
+  ],
+  "autores": "Armenio Poesia/ Diego Poesia/ Kadu",
+  "interprete": "Royce do Cavaco e Edson Dino",
+  "letra": [
+   "O REI MANDOU CONVIDAR",
+   "É FESTA NA MINHA CIDADE",
+   "SEJA BEM VINDO, VENHA SORRINDO",
+   "PARTICIPAR DESSA HOMENAGEM",
+   "X-9, SEU BANQUETE É A MISTURA DAS MASSAS",
+   "É O ENCONTRO DE TODAS AS RAÇAS",
+   "QUE O NEGRO TEMPEROU",
+   "GASTRONOMIA HOJE É CARNAVAL",
+   "TÁ NO MOLHO DA MULATA, NA ESSÊNCIA DO CASAL",
+   "É DE DAR ÁGUA NA BOCA, AMOR",
+   "VEM PROVAR MINHA ALEGRIA, O MEU SABOR",
+   "TIRA O GOSTO DA TRISTEZA, PODE CHEGAR",
+   "VOU SERVIR O MEU JANTAR!",
+   "E NO MEU SAMBA A RECEITA",
+   "NÃO HÁ BARRIGA VAZIA",
+   "GARÇOM ANUNCIA A MESA",
+   "EM CADA PRATO A FANTASIA",
+   "DO SONHO, O PRAZER DE COMER E SER FELIZ",
+   "MINHA SÃO PAULO A LA PARIS",
+   "A CAPITAL DO PALADAR",
+   "APLAUSOS, FELICIDADES!",
+   "FRUTAS E DOCES À VONTADE",
+   "E O CAFEZINHO NÃO PODE FALTAR",
+   "SOU X-9",
+   "CHEGOU A HORA VOU BRINDAR COM A MULTIDÃO",
+   "E NESSE SACODE",
+   "É PAULISTANA TODA A MINHA EMOÇÃO!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Lucas Pinto",
+   "Nº de Alas: 20",
+   "Presidente: José Manoel Gaspar",
+   "Mestre de Bateria: Mestre Augusto e Mestre Tornado",
+   "Intérprete: Royce do Cavaco e Edson Dino",
+   "Rainha de Bateria: Camila",
+   "Mestre-Sala: Moreno Mathias",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 2ª colocada no Grupo Especial com 199,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/2004/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2004",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2004\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2004)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=129",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=129"
  },
  "noite": "2004-02-20",
  "noiteNome": "Sexta-feira, 20/02/2004",

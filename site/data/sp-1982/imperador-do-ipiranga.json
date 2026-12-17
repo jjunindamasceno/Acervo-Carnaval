@@ -24,10 +24,43 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Di Galvão/ Raimundo/ Rochinha/ Cecília"
+  ],
+  "autores": "Di Galvão/ Raimundo/ Rochinha/ Cecília",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "NUM REINO GOVERNADO COM SABEDORIA",
+   "MORA A FELICIDADE",
+   "NAS RIMAS DA MAIS BELA POESIA",
+   "NASCE A FANTASIA E O AMOR",
+   "NAS MONTANHAS A BRILHAR",
+   "FADAS ENCANTADAS",
+   "BORDAM EM AQUARELA O ESPLENDOR",
+   "ÔÔÔÔÔÔ",
+   "QUE BELEZA FASCINANTE",
+   "ESTE MANANCIAL DE LUZ E COR",
+   "(DESCEU)",
+   "DESCEU",
+   "DA COLINA MAIS ESCURA",
+   "TÃO MALDOSA CRIATURA",
+   "QUE A LINDA PRINCESINHA CARREGOU",
+   "DEIXOU (AH DEIXOU)",
+   "A CLARIDADE",
+   "UM GESTO NOBRE DE BONDADE",
+   "DE UM CAMPONÊS QUE A SALVOU",
+   "(MARIA)",
+   "MARIA DA LUA",
+   "NO AR FLUTUA",
+   "A EMOÇÃO",
+   "O PRÍNCIPE ENCANTADO",
+   "APAIXONADO",
+   "LHE ENTREGA O CORAÇÃO",
+   "ALEGRIA",
+   "A FESTA É REAL",
+   "O POVO CANTA",
+   "NO CORTEJO NUPCIAL."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,18 +69,21 @@
    "Resultado: 8ª colocada no Grupo Especial (à época, Grupo 1) com 75,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/1982/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1982",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1982\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1982)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1214"
  },
- "noite": "1982",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1982-02-21",
+ "noiteNome": "Domingo, 21/02/1982",
+ "ordem": 3
 }

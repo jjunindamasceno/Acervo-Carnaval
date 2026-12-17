@@ -2,13 +2,13 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Luz, Divina Luz",
- "carnavalesco": "",
+ "carnavalesco": "Oswaldinho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Santaninha/ Clóvis/ Barbosinha/ Tubens Gordinho/ Baby",
+   "Intérprete: Baby"
+  ],
+  "autores": "Santaninha/ Clóvis/ Barbosinha/ Tubens Gordinho/ Baby",
+  "interprete": "Baby",
+  "letra": [
+   "QUANDO O MUNDO DEUS CRIOU",
+   "FEZ-SE A LUZ DO CRIADOR",
+   "DANDO VIDA AO UNIVERSO",
+   "AO CONCEBER A OBRA PRIMA (DIVINA LUZ)",
+   "LUZ, DIVINA LUZ",
+   "NA PLENITUDE DOS SENTIDOS",
+   "FEZ O HOMEM PRIMITIVO",
+   "QUE MAIS TARDE O FOGO DESCOBRIU",
+   "BRILHA NO CÉU O ASTRO REI",
+   "AS CONSTELAÇÕES CELESTIAIS",
+   "A LUZ DA LUA HOJE SEI",
+   "FAZ ENAMORADOS OS CASAIS",
+   "CLAREOU GERAL O MEU CARNAVAL",
+   "O ARCO-ÍRIS COLORIU A LUZ DA VIDA",
+   "NO VERSO QUE RELUZ, DA LUZ QUE NOS SEDUZ",
+   "ME DIGA QUEM SOU EU NESSA AVENIDA?",
+   "SOU A LUZ DAS VAIDADES",
+   "SOU A LUMINOSIDADE QUE CLAREIA A ESCURIDÃO",
+   "SOU A NOITE ENLUARADA, SOU MANHÃ ENSOLARADA",
+   "SOU A LUZ DOS LAMPIÕES, QUE ACENDE OS CORAÇÕES",
+   "SOU A FONTE DE ENERGIA E A TECNOLOGIA",
+   "DO POR DO SOL À ALVORADA",
+   "(É SOU APOGEU), TAMBÉM SOU GLÓRIA",
+   "DOS ILUMINADOS DA HISTÓRIA",
+   "SOU A LUZ DA FÉ DAS MULTIDÕES",
+   "SINTO-ME EM DELÍRIO LUZ DA INSPIRAÇÃO",
+   "EU SOU CHAMA QUE CLAREIA",
+   "NA AVENIDA ILUMINADA, SOU NENÊ",
+   "SOU SAMBA, SOU RAIZ QUE INCENDEIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Oswaldinho",
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre de Bateria: Mestre Claudemir Romano",
+   "Intérprete: Baby",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 6ª colocada no Grupo Especial com 287,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1992/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1992",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1992\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1992)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1544",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1544"
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",

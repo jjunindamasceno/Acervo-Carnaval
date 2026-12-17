@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "José Jambo Filho - \"Chiclé\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,30 +24,59 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: papeti/ Osvaldinho da cuíca",
+   "Intérprete: Oswaldinho da Cuíca, Papeti e Sol da Vai-Vai"
+  ],
+  "autores": "papeti/ Osvaldinho da cuíca",
+  "interprete": "Oswaldinho da Cuíca, Papeti e Sol da Vai-Vai",
+  "letra": [
+   "IÊ, GUARACI CLAREOU ESSA TERRA DE TUPÃ",
+   "IÊ, PERI, GUERREIRO LIVRE COMO A BRISA DA MANHÃ",
+   "COM A MORTE DO MORUBIXABA",
+   "POR SER O MAIS VALENTE, DO PAI ELE HERDOU",
+   "A LIDERANÇA DA TABA E AQUELE ARCO QUE NINGUÉM JAMAIS QUEBROU",
+   "DEFENDENDO A HONRA DOS GUERREIROS",
+   "CERTO DIA ELE SONHOU COM UMA LINDA SENHORA",
+   "DE PELE BRANCA COMO A LUA",
+   "E O SEU SORRISO ERA LINDO COMO A AURORA",
+   "IÊ, GUARACI CLAREOU ESSA TERRA DE TUPÃ",
+   "IÊ, PERI, GUERREIRO LIVRE COMO A BRISA DA MANHÃ",
+   "FINALMENTE ELE A ENCONTROU",
+   "ELA ESTAVA COM SEU PAI DOM ANTONIO DE MARIZ",
+   "PELO BRAVO ELA SE APAIXONOU",
+   "JAMAIS PERI SE SENTIRIA TÃO FELIZ",
+   "DELA FOI O AMOR TÃO VERDADEIRO",
+   "QUE A CIDADE ABANDONOU PRA COM ELE SE UNIR",
+   "E PELAS MATAS DESTE SOLO BRASILEIRO",
+   "FOI QUE VIVEU O GUERREIRO COM SUA AMADA CECI."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: José Jambo Filho - \"Chiclé\"",
+   "Intérprete: Oswaldinho da Cuíca, Papeti e Sol da Vai-Vai",
    "Resultado: 5ª colocada no Grupo Especial (à época, Grupo 1) com 67,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1975/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1975",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1975\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1975)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=208",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=208"
  },
- "noite": "1975",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1975-02-09",
+ "noiteNome": "Domingo, 09/02/1975",
+ "ordem": 5
 }

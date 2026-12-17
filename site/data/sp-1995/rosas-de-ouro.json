@@ -2,13 +2,13 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Paixão Nacional",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Almir/ Eric/ Edson/ Franco",
+   "Intérprete: Edú da Rosas"
+  ],
+  "autores": "Almir/ Eric/ Edson/ Franco",
+  "interprete": "Edú da Rosas",
+  "letra": [
+   "VEM AMOR! VEM PRA CÁ!",
+   "DEIXE O AMOR BRINDAR",
+   "É CARNAVAL! EU TO LEGAL!",
+   "ROSAS DE OURO, PAIXÃO NACIONAL!",
+   "BAIANA CHEIRO DE FLOR! OI, FAZ O MUNDO GIRAR",
+   "MAMÃE, ME LEVA PRA BRINCAR",
+   "BOLA DE GUDE JOGUEI, BOLA DE MEIA CHUTEI!",
+   "A BOLA ROLA EM QUALQUER LUGAR",
+   "MULHER BONITA, ROSA MAIS BELA",
+   "A VIDA DELE É BEM MELHOR COM ELA",
+   "EU QUERO PRAZER, NUM SOL DE VERÃO",
+   "VIVER NA PRAIA DO TEU CORAÇÃO",
+   "EU QUERO FEIJOADA E CERVA BEM GELADA",
+   "EU VOU TOMAR UM PORRE NESSA MADRUGADA",
+   "VEM! VEM, MEU BEM",
+   "MEU ARRASTÃO TEM OLODUM TAMBÉM",
+   "FILHOS DE GANDHI E MARACATU",
+   "TEM SAMBA, FREVO E BACALHAU",
+   "VEM NAÇÃO! FELICIDADE INVADE O CORAÇÃO",
+   "É NOSTALGIA! É ZECA! É EMOÇÃO!",
+   "A GRANDE PAIXÃO!",
+   "SOU EU! SOU EU! O DEUS DA FOLIA",
+   "SOU EU! SOU EU! QUEM TRAZ ALEGRIA",
+   "EU VOU BEBER, EU VOU BEBER ATÉ CAIR",
+   "VOU ZOAR NESSE ANHEMBI!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Tito Arantes",
+   "Nº de Componentes: 3200",
+   "Presidente: Eduardo Basílio",
+   "Mestre de Bateria: Mestre Zuca e Mestre Romildo",
+   "Intérprete: Edú da Rosas",
+   "Mestre-Sala: Jorge Luiz",
+   "Porta-bandeira: Rosângela",
    "Resultado: 2ª colocada no Grupo Especial com 288,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1995/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1995",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1995\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1995)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=425",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=425"
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",

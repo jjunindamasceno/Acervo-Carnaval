@@ -6,23 +6,11 @@
  "nota": "",
  "noites": [
   {
-   "id": "1968",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1968-02-25",
+   "nome": "Domingo, 25/02/1968",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1968",
    "escolas": [
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Vendaval Maravilhoso",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
     {
      "slug": "unidos-do-peruche",
      "nome": "Unidos do Peruche",
@@ -33,7 +21,19 @@
       "#1f4fa8"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 1
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Vendaval Maravilhoso",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
     },
     {
      "slug": "lavapes",
@@ -45,7 +45,7 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 3
     }
    ]
   }

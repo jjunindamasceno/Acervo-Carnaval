@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Roberto Munhoz",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: André Ricardo, Luciano Oliveira e Vaguinho.",
+   "Intérprete: Vagner Mariano - \"Vaguinho\""
+  ],
+  "autores": "André Ricardo, Luciano Oliveira e Vaguinho.",
+  "interprete": "Vagner Mariano - \"Vaguinho\"",
+  "letra": [
+   "HOJE ESTENDO MEU MANTO",
+   "AZUL E BRANCO PRA VÊ-LA PASSAR",
+   "CARIOCA DA GEMA, SUA VIDA É UM POEMA",
+   "ESTRELA QUE NASCEU PARA BRILHAR",
+   "AO SOM DOS ACORDES DO SEU VIOLÃO",
+   "QUE NÃO SE CALOU DIANTE DA OPRESSÃO",
+   "MUSICALIDADE VERDADEIRA (ME LEVA)",
+   "EM SUAS \"ANDANÇAS\" POR MANGUEIRA (ME LEVA AMOR)",
+   "CANTOU \"FOLHAS SECAS\" PRA ME EMOCIONAR",
+   "\"AS ROSAS NÃO FALAM\" EXALAM PERFUME NO AR",
+   "UM GRITO DE GOL, EXPLODE A PAIXÃO",
+   "BOTAFOGO NO SEU CORAÇÃO",
+   "CHORA É O BRASIL INTEIRO A CANTAR",
+   "SAMBA... DEBAIXO DA TAMARINEIRA",
+   "\"DE PÉ NO CHÃO\", NA PALMA DA MÃO",
+   "VAI \"CACIQUEANDO A NOITE INTEIRA",
+   "BETH... GRANDES SAMBISTAS REVELOU",
+   "BETH... COM SEUS SAMBAS ENCANTOU",
+   "NOS VERSOS DE TANTOS POETAS",
+   "DESPERTA ORGULHO E EMOÇÃO",
+   "DO MUNDO VEIO A CONSAGRAÇÃO",
+   "SUA VOZ ECOOU NO ESPAÇO SIDERAL",
+   "DISCOS DE OURO, PRÊMIOS CONQUISTOU",
+   "A DIVA DO MEU CARNAVAL",
+   "AO SOM DO AGOGÔ, É \"QUALIDADE ESPECIAL\"",
+   "VEM SACODE JÁ É... TATUAPÉ",
+   "O POVO TODO TE ACLAMA",
+   "BETH CARVALHO A MADRINHA DO SAMBA",
+   "BETH CARVALHO A MADRINHA DO SAMBA"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Mauro Xuxa",
+   "Presidente: Roberto Munhoz",
+   "Diretoria de Harmonia: Edu Sambista",
+   "Mestre de Bateria: Mestre Higor",
+   "Intérprete: Vagner Mariano - \"Vaguinho\"",
+   "Coreógrafo da Comissão de Frente: Mônica Oliveira",
+   "Rainha de Bateria: Eliane Beretta",
+   "Mestre-Sala: Diego Campos",
+   "Porta-bandeira: Jussara Souza",
    "Resultado: 11ª colocada no Grupo Especial com 267,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/7/samba/2013/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2013",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2013\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2013)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23360",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23360"
  },
  "noite": "2013-02-08",
  "noiteNome": "Sexta-feira, 08/02/2013",

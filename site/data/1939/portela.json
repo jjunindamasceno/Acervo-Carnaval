@@ -1,0 +1,76 @@
+{
+ "nome": "Portela",
+ "slug": "portela",
+ "nomeLivro": "Portela",
+ "presidente": "Alberto Machado",
+ "cores": [
+  "#1f4fa8",
+  "#ffffff"
+ ],
+ "enredo": "Teste ao samba",
+ "carnavalesco": "Paulo Benjamin de Oliveira (Paulo da Portela)",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Paulo da Portela"
+  ],
+  "autores": "Paulo da Portela",
+  "interprete": "",
+  "letra": [
+   "Vou começar a aula",
+   "Perante a comissão",
+   "Muita atenção, eu quero ver",
+   "Se diplomá-los posso",
+   "Salve o fessor",
+   "Dá nota a ele senhor",
+   "Quatorze com dois, doze",
+   "Noves fora tudo é nosso",
+   "Cem divididos por mil",
+   "Cada um com quanto fica?",
+   "Não pergunte à caixa surda",
+   "Não peça cola à cuíca",
+   "Lá no morro",
+   "Vamos vivendo de amor",
+   "Estudando com carinho",
+   "O que nos passa o professor"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Presidente: Alberto Machado",
+   "Direção de bateria: Adalberto Ferreira (Betinho)",
+   "1º casal de mestre-sala e porta-bandeira: Dodô e Manoel Bam-Bam-Bam",
+   "Autor do enredo: Paulo Benjamin de Oliveira (Paulo da Portela)",
+   "Desfile: 19/02/39 | Praça XI",
+   "Resultado: Campeã do Desfile oficial (UGESB)"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1939/",
+  "rotulo": "Página no Galeria do Samba",
+  "fonte": "Galeria do Samba, Carnaval de 1939 – Portela",
+  "fonteLetra": "da página da escola no Galeria do Samba (1939)",
+  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+ },
+ "noite": "1939-02-19",
+ "noiteNome": "Domingo, 19/02/1939",
+ "ordem": 1
+}

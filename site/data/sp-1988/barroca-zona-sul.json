@@ -2,13 +2,13 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Eumar Meirelles",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "Nova Mente",
- "carnavalesco": "",
+ "carnavalesco": "Edson Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Dorinho Marques/ Márcio Madrugada",
+   "Intérprete: Zé Maria"
+  ],
+  "autores": "Dorinho Marques/ Márcio Madrugada",
+  "interprete": "Zé Maria",
+  "letra": [
+   "MEU SAMBA",
+   "VIDA E ARTE DESSA GENTE",
+   "A BARROCA NOVAMENTE",
+   "NUM CENÁRIO MULTICOR",
+   "MÃE ÁFRICA",
+   "SEU MISTÉRIO E MAGIA",
+   "SOB A LUZ DA POESIA",
+   "É BELEZA E ESPLENDOR",
+   "OIA ZUMBI",
+   "COLHI O FRUTO QUE ELE DEIXOU",
+   "LIBERDADE A SEMENTE",
+   "GERMINOU A \"NOVA MENTE\"",
+   "OXALÁ ILUMINOU",
+   "AI MINHA MÃE MENININHA",
+   "OLHAI POR NÓS",
+   "CLEMENTINA DE JESUS",
+   "NO CÉU ECOA SUA VOZ",
+   "NEGRAS RAÍZES",
+   "QUE SEDUÇÃO PRIMAVERIL",
+   "CASA GRANDE E SENZALA",
+   "OBRA DE GILBERTO FREIRE",
+   "UM RETRATO DO BRASIL",
+   "QUE REI SOU EU?",
+   "NUM PAÍS COR DE CANELA",
+   "ALEGRIA DE MILHARES",
+   "JÁ CRUZEI OS SETE MARES",
+   "SOU O REI DA PASSARELA",
+   "VEM A BARROCA",
+   "EM ALTO ASTRAL",
+   "COROANDO O NEGRO",
+   "É FESTA ORIGINAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Edson Machado",
+   "Presidente: Eumar Meirelles",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Zé Maria",
    "Resultado: 7ª colocada no Grupo Especial com 175,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1988/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1988",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1988\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1988)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=614",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=614"
  },
- "noite": "1988",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1988-02-13",
+ "noiteNome": "Sábado, 13/02/1988",
+ "ordem": 2
 }

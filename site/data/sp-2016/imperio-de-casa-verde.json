@@ -2,13 +2,13 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre Furtado",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "O Império dos Mistérios",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Freitas",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Carlos Jr/ Fabiano Sorriso/ Fabinho Ls",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Carlos Jr/ Fabiano Sorriso/ Fabinho Ls",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "VEM MEU SAMBA DESVENDAR",
+   "MEU CORPO ARREPIAR SOU CAÇADOR DE EMOÇÕES",
+   "TRAGO NO PEITO UM SENTIMENTO SEM MISTÉRIO",
+   "BATE FORTE CORAÇÃO MINHA PAIXÃO, TE AMO IMPÉRIO",
+   "DELIRANTE...ALÉM DA IMAGINAÇÃO",
+   "O MUNDO É MESMO INEXPLICÁVEL, QUE FASCINAÇÃO !",
+   "TERRA SAGRADA, ABENÇOADA, ENSINA DECIFRAR O SEU VALOR",
+   "OURO DE RARA BELEZA…ELDORADO ENCANTADOR",
+   "A FÉ NA MINHA VIDA É ESPERANÇA",
+   "FORÇA PRO MEU CAMINHAR",
+   "SIGO A LANÇA DO DESTINO…CADA UM COM SUA CRENÇA",
+   "CRENDO NA CURA DA ALMA E NO PODER DIVINO",
+   "DIGA ONDE ANDARÁ...NOSSO JARDIM",
+   "PARAÍSO A ENCONTRAR…RIQUEZA SEM FIM",
+   "NO EGITO A PERFEIÇÃO E SUTILEZA",
+   "O MAR DE ILUSÕES...ATLÂNTIDA",
+   "MISTÉRIOS DESSAS CIVILIZAÇÕES",
+   "SINAIS EM PEDRA...O DOM DE CURAR",
+   "CAMINHO TRAÇADO A OUTRO LUGAR",
+   "POVO ILUMINADO O TEMPO DIRÁ",
+   "E O AMANHÃ O QUE SERÁ ?",
+   "QUANDO A SAUDADE ME ABRAÇA EU OLHO PRO CÉU",
+   "VEJO A LUZ QUE ME ACALMA NA IMENSIDÃO",
+   "SINTO A VIDA EM OUTRA DIMENSÃO",
+   "CHEGOU...DO ESPAÇO SIDERAL...UMA NAÇÃO GUERREIRA",
+   "A GRANDE ESTRELA DESSE CARNAVAL"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Freitas",
+   "Presidente: Alexandre Furtado",
+   "Diretor de Carnaval: Tiguês e Celsinho",
+   "Diretoria de Harmonia: Comissão de Harmonia",
+   "Mestre de Bateria: Mestre Zoinho",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Coreógrafo da Comissão de Frente: André Almeida",
+   "Rainha de Bateria: Valeska Reis",
+   "Mestre-Sala: Marlon Lamar",
+   "Porta-bandeira: Jéssica Gioz",
    "Resultado: 1ª colocada no Grupo Especial com 269.4 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2016/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2016",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2016\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2016)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23597",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23597"
  },
  "noite": "2016-02-06",
  "noiteNome": "Sábado, 06/02/2016",

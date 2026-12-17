@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Antônio Alan Souza Silva - \"Donizete\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,29 +24,75 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: José Rifai, Ernesto Teixeira, André União, Fadico, Murillo Sanches, Alex e Bruno Muleki.",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "José Rifai, Ernesto Teixeira, André União, Fadico, Murillo Sanches, Alex e Bruno Muleki.",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "VEM VER,",
+   "A NAÇÃO CORINTHIANA",
+   "A FORÇA DA NOSSA UNIÃO",
+   "ETERNA PAIXÃO, PROPAGA A CHAMA",
+   "ORGULHOS QUE NÃO SE COMPARA, NÃO PARA!!! É RELIGIÃO",
+   "QUE PULSA FORTE EM CADA CORAÇÃO",
+   "TERRA A VISTA, SÃO NOVOS ARES",
+   "CAMINHA A NOTÍCIA, SINGRANDO OS MARES",
+   "OH MEU BRASIL, UM PARAISO DE ENCANTOS MIL",
+   "PAPAGAIO VIRA ARARA DE VERDADE",
+   "O ÍNDIO E SUA CRIATIVIDADE",
+   "A GAZETA INFORMAVA: TEM ESCRAVO SIM, SENHÔ!!!",
+   "O AMBULANTE VINDO LÁ DO ORIENTE",
+   "PRA ALEGRIA DESSA GENTE, O MASCATE ANUNCIOU",
+   "CORREM VEM VER, TÔ NA TELA DA TV",
+   "NAS ONDAS DO RÁDIO, TÔ LIGADO EM VOCÊ",
+   "RODA E AVISA É CARNAVAL",
+   "UM MINUTO DE COMERCIAL",
+   "SE A CIGANA TE ENGANOU",
+   "E NÃO TROUXE O SEU AMOR",
+   "TOME CUIDADO!!! PRESTE ATENÇÃO!!!",
+   "É TURBINADO ESSE AVIÃO",
+   "O POVO ELEGE, MAS É ENGANADO",
+   "NÃO CAIA NO CONTO DE MAIS UM VIGÁRIO",
+   "O NOSSO PAÍS MERECE UM FUTURO FELIZ",
+   "EU VOU BRILHAR NA CONSTELAÇÃO",
+   "SOU A ESTRELA, FIEL GAVIÃO",
+   "É NOVA ERA, LEÃO DE OURO UM SONHO QUE IMPERA",
+   "MINHA ALMA É FIEL... NAÇÃO",
+   "SEM LIMITES CRUZO O CÉU... SOU GAVIÃO",
+   "UM BANDO DE LOUCOS, AMOR DE VERDADE",
+   "EU VOU PUBLICAR NOSSA FELICIDADE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Max Lopes",
+   "Presidente: Antônio Alan Souza Silva - \"Donizete\"",
+   "Mestre de Bateria: Mestre Pantchinho",
+   "Intérprete: Ernesto Teixeira",
+   "Rainha de Bateria: Tati Minerato",
+   "Mestre-Sala: Bozó",
+   "Porta-bandeira: Gisleine",
    "Resultado: 9ª colocada no Grupo Especial com 268,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/2013/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2013",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2013\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2013)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23348",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23348"
  },
  "noite": "2013-02-09",
  "noiteNome": "Sábado, 09/02/2013",

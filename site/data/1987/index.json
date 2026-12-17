@@ -1,0 +1,219 @@
+{
+ "ano": 1987,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1987-03-01",
+   "nome": "Domingo, 01/03/1987",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1987/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Lupicínio Rodrigues, a dor de cotovelo",
+     "carnavalesco": "Flávio Tavares",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Viva o povo brasileiro",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "O tititi do sapoti",
+     "carnavalesco": "Rosa Magalhães e Lícia Lacerda",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Ajoelhou tem que rezar... ou Eu prometo",
+     "carnavalesco": "Luiz Fernando Reis e Wany Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "E por que não?",
+     "carnavalesco": "Renato Lage e Lilian Rabelo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/1987/salgueiro/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "As mágicas luzes da ribalta",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Estrela Dalva de Oliveira",
+     "carnavalesco": "Arlindo Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1987/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "No reino das palavras, Carlos Drummond de Andrade",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1987-03-02",
+   "nome": "Segunda-feira, 02/03/1987",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1987/resultado/",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Capitães do Asfalto",
+     "carnavalesco": "Carlinhos Andrade e Roberto Costa",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "G.R.E.S. Saudade",
+     "carnavalesco": "Orlando Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Roberto Carlos na cidade da fantasia",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Com a boca no mundo, quem não se comunica se trumbica",
+     "carnavalesco": "Ney Ayan",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Raízes",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Extra! Extra!",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Adelaide, a pomba da paz",
+     "carnavalesco": "Geraldo Cavalcante",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Tupinicópolis",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

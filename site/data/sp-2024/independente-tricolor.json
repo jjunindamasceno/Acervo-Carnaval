@@ -2,13 +2,13 @@
  "nome": "Independente Tricolor",
  "slug": "independente-tricolor",
  "nomeLivro": "Independente Tricolor",
- "presidente": "",
+ "presidente": "Alessandro Oliveira Santana - \"Batata\"",
  "cores": [
   "#c8102e",
   "#111111"
  ],
  "enredo": "Agojie, A Lâmina da Liberdade!",
- "carnavalesco": "",
+ "carnavalesco": "Amauri Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Maradona/ André Diniz/ Evandro Bocão/ Chitão Martins",
+   "Intérprete: Chitão Martins"
+  ],
+  "autores": "Maradona/ André Diniz/ Evandro Bocão/ Chitão Martins",
+  "interprete": "Chitão Martins",
+  "letra": [
+   "NA COR DA PELE O CLAMOR DA IGUALDADE",
+   "TODA ANCESTRALIDADE",
+   "QUE MÃE ÁFRICA NOS ENTREGOU",
+   "ESSE ENCANTO RONCA EM MEU TAMBOR",
+   "NA ESSÊNCIA DE GUERREIRAS, ANCIÃS E FEITICEIRAS",
+   "GUARDIÃS DA NOSSA GENTE",
+   "VOZ QUE NUNCA SE CALOU",
+   "FEITO O CANTO INDEPENDENTE",
+   "AGOJIE, NETA DO AXÉ DE AMANI",
+   "FILHA DA FÉ DA GINGA, AMINA E AGOTIME",
+   "AGOJIE, LANÇA DA LIBERDADE",
+   "A DIGNIDADE, MÃE DA FORÇA MAIS SUBLIME",
+   "GHEZO, SUA GUARDA FEMININA",
+   "O VODUM E A SERPENTE PROTEGIAM DAOMÉ",
+   "ESCUDO PARA MIL ESCRAVIZADOS",
+   "O ESPANTO DOS SOLDADOS",
+   "RESISTÊNCIA DE MULHER",
+   "A VITÓRIA E O LEGADO, É RESISTÊNCIA DE MULHER",
+   "A LUTA E O FUNDAMENTO VIERAM DE LÁ",
+   "A LÂMINA É O EXEMPLO PRO FUTURO QUE VIRÁ",
+   "PRETA, TENHA CABEÇA SEMPRE ERGUIDA",
+   "SEJA VALENTE E DESTEMIDA EM TEU VALOR",
+   "ORGULHO DESSA COR",
+   "ILU AYÊ É GINGA QUE VEM DE LÁ",
+   "É FORÇA QUE VEM DE CÁ, AFRICANIDADE",
+   "SOU INDEPENDENTE QUEBRANDO CORRENTE",
+   "UM GRITO DE LIBERDADE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Amauri Santos",
+   "Presidente: Alessandro Oliveira Santana - \"Batata\"",
+   "Diretor de Carnaval: Luciana Moreira",
+   "Diretoria de Harmonia: Douglas Neto, Arnaldo, Aguinaldo e Douglas Silva",
+   "Mestre de Bateria: Mestre Cassiano Andrade",
+   "Intérprete: Chitão Martins",
+   "Coreógrafo da Comissão de Frente: Arthur Rozas",
+   "Mestre-Sala: Jeff Antony",
+   "Porta-bandeira: Graci Araújo",
    "Resultado: 14ª colocada no Grupo Especial com 268,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/277/samba/2024/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2024",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2024\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2024)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14805",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14805"
  },
  "noite": "2024-02-09",
  "noiteNome": "Sexta-feira, 09/02/2024",

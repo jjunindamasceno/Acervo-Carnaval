@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Visungo \"Canto de Riqueza\"",
- "carnavalesco": "",
+ "carnavalesco": "Pedro Luiz Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Ademir Arantes",
+   "Intérprete: Portela"
+  ],
+  "autores": "Ademir Arantes",
+  "interprete": "Portela",
+  "letra": [
+   "ALVORADA",
+   "DE UM TEMPO NOVO",
+   "DE UM NOVO DIA",
+   "COM SEU MISTÉRIO A NATUREZA",
+   "UMA NOVA VIDA PRINCIPIA",
+   "E NOS SERTÕES OS DESBRAVADORES",
+   "COM GENTE DE TODAS AS PARAGENS",
+   "NO CÉU NUVENS VIAJAM",
+   "VISSUNGO LHES TRAZ MENSAGEM",
+   "AI SENHÊ, AI SENHÊ",
+   "DO IMBANDA",
+   "FURA BURAQUIM SENHÊ",
+   "E LÁ DAS MINAS",
+   "NAS MINAS GERAIS",
+   "GARIMPA GENTE GARIMPA",
+   "QUE O ARCO-ÍRIS VAI LHE TRANSPORTAR",
+   "POR CAMINHO DE CRISTAL",
+   "SOB UM LINDO CÉU DE DIAMANTE",
+   "NESTE REINO ENCANTADO",
+   "COM CASTELOS DE BRILHANTES",
+   "LUAR DE PRATA, DIA DOURADO",
+   "DE CANÇÃO MAR E CASCATAS",
+   "BELO SONHO IMAGINADO",
+   "BATE BATEIA PRA LÁ E PRA CÁ",
+   "SE HOJE NÃO TEM, AMANHÃ TERÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Pedro Luiz Pinotti",
+   "Presidente: Juarez da Cruz",
+   "Intérprete: Portela",
+   "Mestre-Sala: Hudson",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 2ª colocada no Grupo Especial (à época, Grupo 1) com 97,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1981/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1981",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1981\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1981)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=314",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=314"
  },
- "noite": "1981",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1981-03-01",
+ "noiteNome": "Domingo, 01/03/1981",
+ "ordem": 10
 }

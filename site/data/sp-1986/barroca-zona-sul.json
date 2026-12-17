@@ -2,13 +2,13 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Eumar Meirelles",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "Foi Assim e aí Vem Mais",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,79 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Bêm Bêm",
+   "Intérprete: Abner"
+  ],
+  "autores": "Bêm Bêm",
+  "interprete": "Abner",
+  "letra": [
+   "BUM BUM",
+   "QUEM NÃO VIU VAI VER",
+   "ATÉ O ANO 2000 O QUE PODE ACONTECER",
+   "QUANDO O MUNDO COMEÇOU",
+   "EU NÃO VI E NEM VOCÊ, PODE CRER",
+   "SURGIU O MAR, A LUA, AS ESTRELAS, O SOL VEIO AQUECER",
+   "VOVÓ DIZIA: ANTIGAMENTE O MUNDO ERA BEM MELHOR",
+   "HOJE SÓ EXISTE GUERRA",
+   "FOME E SECA DEIXA O POVO NA PIOR",
+   "O HOMEM CHEGOU À LUA",
+   "SUA INTELIGÊNCIA FOI PROVAR",
+   "TEM UM DITADO BEM ANTIGO E VERDADEIRO",
+   "ATÉ 2000 O QUE SERÁ?",
+   "POIS ATÉ JÁ INVENTARAM, A TAL DA USINA NUCLEAR",
+   "E AS MULHERES NA POLÍCIA IMPEROU MEU AMOR",
+   "FOI PASSEAR NA CIDADE",
+   "MINHA CARTEIRA O TROMBADINHA LEVOU, QUE HORROR",
+   "FUI FAZER JOGO DE BICHO, QUASE A POLÍCIA ME PEGOU",
+   "POR ISSO VOU PEGAR UM ÔNIBUS ESPACIAL",
+   "E VOU MORAR NA LUA QUE ESTE MUNDO ANDA MAL",
+   "VEM BARROCA SAMBAR NO CARNAVAL",
+   "PORQUE O SAMBA NÃO ENTRA EM GREVE GERAL",
+   "ATÉ O HOMEM ESTÁ PERDENDO SEU VALOR",
+   "JÁ NÃO EXISTE MAIS EMPREGO",
+   "QUEM TRABALHA HOJE EM DIA É ROBÔ E COMPUTADOR",
+   "A INFLAÇÃO E A GASOLINA",
+   "SOBE MAIS QUE O DISCO VOADOR",
+   "ENTROU EM ÓRBITA MINHA CABEÇA, DEIXA AO MENOS VIAJAR",
+   "ENTROU EM ÓRBITA MINHA CABEÇA, UM DIA A MINHA NAVE VAI CHEGAR",
+   "PIERRÔ E COLOMBINA",
+   "ME DÁ SAUDADE DOS ANTIGOS CARNAVAIS",
+   "PIERRÔ E COLOMBINA",
+   "ISTO SÃO COISAS QUE A GENTE NÃO VÊ MAIS",
+   "SERÁ, SERÁ",
+   "QUE O MUNDO VAI ACABAR",
+   "JÁ PEDI AO CRIADOR",
+   "PARA VIR NOS AJUDAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
+   "Presidente: Eumar Meirelles",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Abner",
    "Resultado: 9ª colocada no Grupo Especial (à época, Grupo 1) com 66,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1986/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1986",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1986\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1986)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=612",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=612"
  },
- "noite": "1986",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1986-02-09",
+ "noiteNome": "Domingo, 09/02/1986",
+ "ordem": 6
 }

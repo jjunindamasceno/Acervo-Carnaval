@@ -2,13 +2,13 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "Laurentino Borges Marques - \"Lauro\"",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Estive Aqui! Lembrei-me de Você! Me Leva Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Lucas Pinto",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Abelha/ Zinho do Tempero/ CÉsar Rodrigues/ Primo",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Abelha/ Zinho do Tempero/ CÉsar Rodrigues/ Primo",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "SOU X-9 QUERO VER",
+   "ZONA NORTE VEM AÍ (SACUDIR)",
+   "A ROSA DOS VENTOS ME LEVA",
+   "A VIAJAR NO ANHEMBI",
+   "SOUVENIR DA NATUREZA",
+   "GIGANTE DE ENCANTOS MIL",
+   "A MÃO DIVINA ESCULPIU ESSA BELEZA",
+   "PÁTRIA AMADA COM CERTEZA",
+   "O BRASIL NÃO CONHECE O BRASIL",
+   "COLCHA DE RETALHOS, PARAÍSO SEM IGUAL",
+   "O ARTISTA POPULAR É GENIAL",
+   "VEM COMIGO GALERA, BATE NA PALMA DA MÃO",
+   "ARREBENTA BATERIA, EXPLODE POVÃO",
+   "ARTISTAS QUE VIVEM NO ANONIMATO",
+   "VEM MOSTRANDO DE FATO",
+   "A HISTÓRIA DO MEU PAÍS",
+   "FAZENDO DO BARRO, DA PALHA E DAS PEDRAS",
+   "LEMBRANÇAS TÃO BELAS",
+   "DEIXANDO O TURISTA FELIZ",
+   "HOJE, MEU ENREDO VEM MOSTRAR",
+   "A NOSSA MAIOR RIQUEZA",
+   "JÓIA DE RARA BELEZA",
+   "É A CULTURA POPULAR",
+   "MINHA ESCOLA É ALEGRIA",
+   "DÁ UM SHOW NO CARNAVAL",
+   "NA PASSARELA É CARTÃO POSTAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Lucas Pinto",
+   "Presidente: Laurentino Borges Marques - \"Lauro\"",
+   "Mestre de Bateria: Mestre Augusto e Mestre Tornado",
+   "Intérprete: Royce do Cavaco",
+   "Mestre-Sala: Gerson",
+   "Porta-bandeira: Rosely",
    "Resultado: 5ª colocada no Grupo Especial com 198,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=126",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=126"
  },
  "noite": "2001-02-23",
  "noiteNome": "Sexta-feira, 23/02/2001",

@@ -1,0 +1,40 @@
+{
+ "ano": 1945,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Oficial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1945-02-11",
+   "nome": "Domingo, 11/02/1945",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1945/resultado/",
+   "escolas": [
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Motivos patrióticos",
+     "carnavalesco": "Liga de Defesa Nacional",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "A nossa história",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    }
+   ]
+  }
+ ]
+}

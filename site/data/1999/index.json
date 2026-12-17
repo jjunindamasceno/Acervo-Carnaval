@@ -1,0 +1,196 @@
+{
+ "ano": 1999,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1999-02-14",
+   "nome": "Domingo, 14/02/1999",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1999/resultado/",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "A São Clemente comemora e traz Rui Barbosa para os braços do povo",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Barbosa Lima, 101 anos do Sobrinho do Brasil",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "De Volta aos Caminhos de Minas Gerais",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Salgueiro é sol e sal nos quatrocentos anos de Natal",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/1999/salgueiro/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "João Pessoa, onde o sol brilha mais cedo",
+     "carnavalesco": "João Luis de Moura e Jorge Freitas",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Uma rua chamada Brasil",
+     "carnavalesco": "Mário Borriello",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Anita Garibaldi, Heroína das Sete Magias",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "1999-02-15",
+   "nome": "Segunda-feira, 15/02/1999",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1999/resultado/",
+   "escolas": [
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Nos braços da história, Jacarepaguá, quatro séculos de glórias",
+     "carnavalesco": "Orlando Junior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Ei, ei, ei, Chatô é nosso rei!",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "No universo da beleza, Mestre Pitanguy",
+     "carnavalesco": "Etevaldo Brandão",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "O século do samba",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Villa-Lobos e a apoteose brasileira",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Araxá, lugar alto onde primeiro se avista o sol",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Brasil mostra a sua cara em... Theatrum Rerum Naturalium Brasiliae",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1999/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

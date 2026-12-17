@@ -1,0 +1,221 @@
+{
+ "ano": 1994,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1994-02-13",
+   "nome": "Domingo, 13/02/1994",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1994/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Marrom da cor do samba",
+     "carnavalesco": "Washington Luiz",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Uma festa brasileira",
+     "carnavalesco": "Cid Camilo e Sancler Boiron",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "SóRio... É verão",
+     "carnavalesco": "Sylvio Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Tereza de Benguela, uma rainha negra no Pantanal",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Atrás da Verde e Rosa só não vai quem já morreu",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Muito prazer! Isabel de Bragança e Drumond Rosa da Silva, mas pode me chamar de Vila",
+     "carnavalesco": "Oswaldo Jardim",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Avenida Brasil, tudo passa, quem não viu?",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Catarina de Médicis na corte dos tupinambôs e tabajeres",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1994-02-14",
+   "nome": "Segunda-feira, 14/02/1994",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1994/resultado/",
+   "escolas": [
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Estou amando loucamente uma coroa de quase 90 anos",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Passarinho, passarola, quero ver voar",
+     "carnavalesco": "Lícia Lacerda",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Abrakadabra, o despertar dos mágicos",
+     "carnavalesco": "Chiquinho Spinoza",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Os santos que a África não viu",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Margareth Mee, a dama das bromélias",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Rio de lá pra cá",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/1994/salgueiro/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "S.A.A.R.A. A Estácio chegou no iê iê iê de alalaô",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Quando o samba era samba",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

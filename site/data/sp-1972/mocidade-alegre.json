@@ -2,7 +2,7 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Salvador Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
@@ -24,30 +24,65 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Beto"
+  ],
+  "autores": "Beto",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "A EPOPÉIA VIBRANTE",
+   "SÃO PAULO ÉS COLOSSAL",
+   "QUATRO TEMAS DE TEATRO AMBULANTE",
+   "EXALTAMOS NESTE CARNAVAL",
+   "QUEM TE VIU, JAMAIS PODERÁ RECONHECER",
+   "ESSE TORRÃO DE ANCHIETA, QUE NOS ORGULHA",
+   "SUA RIQUEZA, SOBERANA ARQUITETURA",
+   "QUEM NÃO VIU",
+   "QUEM NÃO VIU, VAI VER LAIÁ LAIÁ LAIÁ",
+   "SERESTA E SAMBA AMANHECER",
+   "SÃO PAULO, COM SEUS VASTOS CAFEZAIS",
+   "ORGULHO DOS BANDEIRANTES",
+   "SEU PARQUE INDUSTRIAL",
+   "Ê Ê Ê Ê SÃO PAULO",
+   "CANTAREMOS EM SEU LOUVOR",
+   "Ê Ê Ê Ê SÃO PAULO",
+   "CANTAREMOS EM SEU LOUVOR",
+   "UNIVERSO RECONHECE SEU VALOR",
+   "SÃO PAULO TRABALHO, SERESTA E SAMBA",
+   "IREMOS EXALTAR",
+   "LOUVOR A ELE",
+   "O POVO VEM À RUA PRA CANTAR",
+   "SAMBA, O SAMBA",
+   "VIOLEIROS EM SERESTA A RECORDAR",
+   "A RECORDAR",
+   "SAMBA, O SAMBA",
+   "MOCIDADE CANTA ATÉ O SOL RAIAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Salvador Cruz",
    "Resultado: 1ª colocada no Grupo Especial (à época, Grupo 1) com 106,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1972/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1972",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1972\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1972)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=305",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=305"
  },
- "noite": "1972",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1972-02-13",
+ "noiteNome": "Domingo, 13/02/1972",
+ "ordem": 10
 }

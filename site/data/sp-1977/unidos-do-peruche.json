@@ -24,10 +24,36 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: COMPOSITORES: Nenê/ Favela"
+  ],
+  "autores": "COMPOSITORES: Nenê/ Favela",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "É A FESTA MAIS LINDA DO ANO",
+   "É O POVO CANTANDO É CARNAVAL, É CARNAVAL",
+   "O PERUCHE VEM LEMBRAR, NESTA FESTA POPULAR, NESTA NOITE DE EUFORIA",
+   "É CARNAVAL, É FESTA DO POVO, VEJA ESTA HISTÓRIA QUE AGORA EU VOU CONTAR",
+   "RELEMBRANDO, É DISTANTE, ERA DA MONARQUIA, NO TEMPO DE DOM PEDRO O IMPERADOR",
+   "ERA TRISTE VER NO CÉU TODO DESLUMBRANTE",
+   "CORTINAS DE FUMAÇA DEMONSTRANDO A SUA DOR",
+   "ERA O FOGO O TERROR DA NATUREZA",
+   "DESTRUINDO A BELEZA",
+   "DEVASTANDO NO MEU BRASIL",
+   "E NO REINADO, SURGIA A GRANDE PREOCUPAÇÃO",
+   "POIS DOM PEDRO EM VISITA A SÃO PAULO",
+   "SENTIA O PROBLEMA DA POPULAÇÃO",
+   "E JUNTO AO GOVERNADOR, AO GOVERNADOR",
+   "AUTORIDADE EXCLAMAVA PROVIDENCIA",
+   "MAS OS TEMPOS SE PASSARAM E ESTA FASE SE ACABOU",
+   "E O BRASIL FOI CRESCENDO",
+   "E O (...) COMPANHIA ENTÃO SURGIU",
+   "SOBERANA E TALENTOSA",
+   "CONTAGIANTE VARONIL",
+   "CANTAMOS COM ALEGRIA",
+   "SAUDAMOS COM EMOÇÃO",
+   "O CORPO DE BOMBEIROS DA NOSSA NAÇÃO"
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,16 +62,19 @@
    "Resultado: 10ª colocada no Grupo Especial (à época, Grupo 1) com 58,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/11/samba/1977/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1977",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1977\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1977)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1122"
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",

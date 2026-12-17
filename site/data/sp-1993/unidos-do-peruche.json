@@ -2,7 +2,7 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Walter Guariglio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Ideval Anselmo",
+   "Intérprete: Bernadete"
+  ],
+  "autores": "Ideval Anselmo",
+  "interprete": "Bernadete",
+  "letra": [
+   "MEU PERUCHE É",
+   "MERCADOR DE ILUSÃO (PORQUE)",
+   "SEMPRE FOI DIFERENTE",
+   "QUEM VÊ LOGO SENTE",
+   "O SEU CORAÇÃO",
+   "FORAM OS FENÍCIOS",
+   "QUE DERAM INÍCIO É FEITIÇO A BARGANHA",
+   "UM TREMENDO REBOLIÇO",
+   "ERA MESMO UM AGITO",
+   "NO PERDE E GANHA",
+   "NAVEGOU, Ô,Ô,Ô",
+   "OUTRAS TERRAS ENCONTRAR, ENCONTRAR",
+   "FOI NA ROTA DO OCEANO",
+   "SEDA PURA LINDOS PANOS",
+   "PEDRAS PRECIOSAS FAZ SONHAR",
+   "CANA CAIANA DE AÇÚCAR, TEM, TEM, TEM",
+   "CRAVO E CANELA PIMENTA TAMBÉM TEM",
+   "ESPELHO MEU, ESPELHO MEU",
+   "EXISTE PREGOEIRO MAIS QUE EU",
+   "ESPELHO MEU ESPELHO MEU",
+   "FOI ASSIM QUE TUDO ACONTECEU",
+   "PROPAGOU, Ô, Ô, Ô",
+   "EM CADA CANTO UM MERCADO CONSTRUÍA",
+   "LÁ EM SALVADOR",
+   "PONTO DE ENCONTRO DA MAIS FINA BURGUESIA",
+   "É DE PORCELANA MADAME",
+   "É LUXO SÓ",
+   "TEM ÁGUA DE CHEIRO, TAPETE É OURO EM PÓ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Nº de Componentes: 2300",
+   "Nº de Alegorias: 9",
+   "Nº de Alas: 18",
+   "Presidente: Walter Guariglio",
+   "Mestre de Bateria: Mestre Magui e Mestre Carlucci",
+   "Intérprete: Bernadete",
+   "Rainha de Bateria: Sandra",
+   "Mestre-Sala: Moreno",
+   "Porta-bandeira: Lídia",
    "Resultado: 9ª colocada no Grupo Especial com 89,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/11/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1138",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1138"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

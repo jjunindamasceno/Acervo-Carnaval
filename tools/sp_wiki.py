@@ -89,6 +89,7 @@ def classificacao(s):
         ix = lambda *ks: next((k for k, h in enumerate(hd) if any(h.startswith(x) for x in ks)), None)
         ce, cen, cca, cpt = ix("escola"), ix("enredo"), ix("carnavalesc"), ix("pontos", "total", "pts")
         cob = ix("classificacao ou", "rebaixamento", "situacao", "observ", "desempate")
+        cde = cob is not None and hd[cob].startswith("desempate")
         out = []
         for r in g[hk + 1:]:
             if len(r) <= ce: continue
@@ -99,7 +100,7 @@ def classificacao(s):
             linha = " ".join(c[2] for c in r)
             out.append({"pos": int(p.group(1)), "nome": nm, "enredo": r[cen][0] if cen is not None and cen < len(r) else "",
                         "carnavalesco": r[cca][0] if cca is not None and cca < len(r) else "",
-                        "pontos": r[cpt][0] if cpt is not None and cpt < len(r) else "", "obs": "" if ob in ("-", "—") else ob,
+                        "pontos": r[cpt][0] if cpt is not None and cpt < len(r) else "", "obs": "" if ob in ("-", "—") or cde else ob, "desempate": ob if cde and ob not in ("-", "—", "") else "",
                         "rebaixada": bool(re.search(r"rebaixad", ob, re.I))})
         if out: return out
     return []
@@ -173,6 +174,8 @@ def total_por(ns, regra):
     if regra == "descarte": return round(sum(ns) - min(ns), 2)
     if regra == "descarte2": s = sorted(ns); return round(sum(s[1:-1]), 2)
 
+# critério de desempate quando a fonte detalha mais que a tabela (2024: as duas escolas tiraram 30 em todos os quesitos)
+DESEMPATE = {"2024": {"Mocidade Alegre": "Harmonia, pelas notas descartadas", "Dragões da Real": "Harmonia, pelas notas descartadas"}}
 def fmt(v): return (f"{v:.2f}".rstrip("0").rstrip(".")).replace(".", ",")
 
 def main():
@@ -245,6 +248,7 @@ def main():
         for c in cl:
             x = {"pos": c["pos"], "pontos": c["pontos"]}
             if c["obs"]: x["obs"] = c["obs"]
+            if DESEMPATE.get(ano, {}).get(c["nome"]) or c["desempate"]: x["desempate"] = DESEMPATE.get(ano, {}).get(c["nome"]) or c["desempate"]
             if c["rebaixada"]: x["rebaixada"] = True
             classif[sl(c["nome"])] = x
         json.dump(classif, open(os.path.join(D, key, "classificacao.json"), "w"), ensure_ascii=False, indent=1)
@@ -269,6 +273,8 @@ def main():
                     if abs(calc - of) > 0.06: difs.append(nm)
                     ap["escolas"][sl(nm)] = {"notas": d["notas"], "totais": tot, "penalidade": d["penalidade"], "total": of, "posicao": por[nm]["pos"]}
                     ap["nomes"][sl(nm)] = nm
+                    dt = DESEMPATE.get(ano, {}).get(nm) or por[nm]["desempate"]
+                    if dt: ap.setdefault("desempateTexto", {})[sl(nm)] = dt
                 falta = [x for x in nomes if x not in dados]
                 if falta: ap["nota"] = f"Sem notas por julgador na fonte para: {', '.join(falta)}. "
                 if difs: ap["nota"] = ap.get("nota", "") + f"Em {len(difs)} escola(s) ({', '.join(difs)}), a soma das notas transcritas na Wikipédia difere do total oficial; prevalece o total oficial da classificação."

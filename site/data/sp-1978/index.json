@@ -6,118 +6,22 @@
  "nota": "",
  "noites": [
   {
-   "id": "1978",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1978-02-05",
+   "nome": "Domingo, 05/02/1978",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1978",
    "escolas": [
     {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Na Arca de Noel Quem Entrou não Saiu Mais",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Semana de Arte Moderna e os Contemporâneos do Futuro",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "Sonhando nos Braços de Morfeu",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "Salamanca do Jarau",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#e85d9e"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Sonho de um Rei Negro",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "perola-negra",
-     "nome": "Pérola Negra",
-     "enredo": "Dia-a-Dia",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "barroca-zona-sul",
-     "nome": "Barroca Zona Sul",
-     "enredo": "Cantos e Danças de um Povo",
-     "carnavalesco": "",
-     "cores": [
-      "#c8102e",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "paulistano-da-gloria",
-     "nome": "Paulistano da Glória",
-     "enredo": "Epopéia de Glória",
+     "slug": "imperio-lapeano",
+     "nome": "Império Lapeano",
+     "enredo": "Fernão Dias, \"O Hércules do Sertão\"",
      "carnavalesco": "",
      "cores": [
       "#3a3a3a",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "Di Cavalcanti \"Dos Carnavais e das Mulatas\"",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "imperio-do-cambuci",
@@ -129,7 +33,55 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Di Cavalcanti \"Dos Carnavais e das Mulatas\"",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Sonho de um Rei Negro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "paulistano-da-gloria",
+     "nome": "Paulistano da Glória",
+     "enredo": "Epopéia de Glória",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Sonhando nos Braços de Morfeu",
+     "carnavalesco": "Edson Machado",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 6
     },
     {
      "slug": "tom-maior",
@@ -141,19 +93,67 @@
       "#c8102e"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 7
     },
     {
-     "slug": "imperio-lapeano",
-     "nome": "Império Lapeano",
-     "enredo": "Fernão Dias, \"O Hércules do Sertão\"",
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Salamanca do Jarau",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Dia-a-Dia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 9
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Na Arca de Noel Quem Entrou não Saiu Mais",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Cantos e Danças de um Povo",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Semana de Arte Moderna e os Contemporâneos do Futuro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
     }
    ]
   }

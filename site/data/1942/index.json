@@ -1,0 +1,317 @@
+{
+ "ano": 1942,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Oficial",
+ "nota": "O concurso oficial de 1942 aconteceu na Praça XI, belamente ornamentada, com as cercanias bastante modificadas pelas demolições para a construção da futura Av. Presidente Vargas. O desfile contou com a participação de cerca de 30 escolas, nem todas participantes do certame oficial. Desfilaram sem caráter oficial, entre outras escolas, Filhos do Deserto, Unidos da Mangueira e Unidos de Inhaúma.",
+ "noites": [
+  {
+   "id": "1942-02-15",
+   "nome": "Domingo, 15/02/1942",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1942/resultado/",
+   "escolas": [
+    {
+     "slug": "cada-ano-sai-melhor",
+     "nome": "Cada Ano Sai Melhor",
+     "enredo": "O Homem que Sonhou com o Baile",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "A Vida do Samba",
+     "carnavalesco": "Lino Manuel dos Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "fiquei-firme",
+     "nome": "Fiquei Firme",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "paz-e-amor",
+     "nome": "Paz e Amor",
+     "enredo": "Brasil, Joia Fraternal da América",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "deixa-malhar",
+     "nome": "Deixa malhar",
+     "enredo": "Homenagem aos Jangadeiros",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "A vitória do samba nas Américas",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade-louca-de-sao-cristovao",
+     "nome": "Mocidade Louca de São Cristóvão",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-do-sampaio",
+     "nome": "União do Sampaio",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-do-tuiuti",
+     "nome": "Unidos do Tuiuti",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "prazer-da-serrinha",
+     "nome": "Prazer da Serrinha",
+     "enredo": "Cais dourado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "flor-da-infancia-de-bras-de-pina",
+     "nome": "Flor da Infância de Brás de Pina",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "vai-se-quiser",
+     "nome": "Vai se quiser",
+     "enredo": "Riquezas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "uniao-de-colegio",
+     "nome": "União de Colégio",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "paraiso-do-grotao",
+     "nome": "Paraíso do Grotão",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "depois-eu-digo",
+     "nome": "Depois eu digo",
+     "enredo": "Uma noite feliz",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "paraiso-de-anchieta",
+     "nome": "Paraíso de Anchieta",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "nao-e-o-que-dizem",
+     "nome": "Não é o que dizem",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "unidos-de-riachuelo",
+     "nome": "Unidos de Riachuelo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "papagaio-linguarudo",
+     "nome": "Papagaio Linguarudo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "unidos-do-salgueiro",
+     "nome": "Unidos do Salgueiro",
+     "enredo": "A Rainha e a Baiana",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "mocidade-de-um-paraiso",
+     "nome": "Mocidade de Um Paraíso",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "unidos-da-mangueira",
+     "nome": "Unidos da Mangueira",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 25
+    }
+   ]
+  }
+ ]
+}

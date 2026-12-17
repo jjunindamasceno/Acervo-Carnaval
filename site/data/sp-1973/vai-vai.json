@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "José Jambo Filho - \"Chiclé\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -33,6 +33,8 @@
  },
  "ficha": {
   "profissionais": [
+   "Presidente: José Jambo Filho - \"Chiclé\"",
+   "Intérprete: Zenaide",
    "Resultado: 3ª colocada no Grupo Especial (à época, Grupo 1) com 84,0 pontos"
   ]
  },
@@ -44,10 +46,11 @@
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1973\"",
   "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=206"
  },
- "noite": "1973",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1973-03-04",
+ "noiteNome": "Domingo, 04/03/1973",
+ "ordem": 6
 }

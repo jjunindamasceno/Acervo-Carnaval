@@ -2,13 +2,13 @@
  "nome": "Unidos de São Lucas",
  "slug": "unidos-de-sao-lucas",
  "nomeLivro": "Unidos de São Lucas",
- "presidente": "",
+ "presidente": "Marcos César Politi",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Humor, Humoral, Humorizado - Nóbrega e os Filhos do Riso",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Nilton/ Zé Português/ Nino Miau",
+   "Intérprete: Vânia Cordeiro"
+  ],
+  "autores": "Nilton/ Zé Português/ Nino Miau",
+  "interprete": "Vânia Cordeiro",
+  "letra": [
+   "SAUDADE HOJE APERTOU MEU PEITO",
+   "E O TEU SORRISO NUNCA MAIS SE APAGARÁ",
+   "MANOEL DE NÓBREGA",
+   "AQUARIANO QUE NASCEU PARA BRILHAR",
+   "VIAJEI NAS ONDAS DO RÁDIO",
+   "VI NO CINEMA E NA TELEVISÃO",
+   "COMO ERA GRANDE SEU TALENTO",
+   "EM TODO CANTO ELE BUSCAVA INSPIRAÇÃO",
+   "FOI NUMA TARDE TÃO LINDA EM BUENOS AIRES",
+   "QUE SUA IDÉIA SE IMORTALIZOU, E AÍ",
+   "E AÍ FOI NUM BANCO LÁ DA PRAÇA",
+   "FAZENDO GRAÇA LIA SEU JORNAL",
+   "FOI PAI DO HUMOR, QUE FELICIDADE",
+   "BRINCANDO EU VOU MATAR SAUDADE",
+   "NA MESMA PRAÇA, NO MESMO BANCO",
+   "UMA EMOÇÃO QUE NÃO TEM FIM",
+   "TUDO É IGUAL E NÃO SOU TRISTE",
+   "PORQUE EU TENHO VOCÊS PERTO DE MIM",
+   "A SAGA DA FAMÍLIA CONTINUA",
+   "FILHOS DO RISO VIERAM PRA FICAR",
+   "ENCENANDO SEUS PAPÉIS",
+   "SÃO GIGANTES MENESTRÉIS",
+   "AH! COMO É BOM SORRIR",
+   "HOJE A PRAÇA É NOSSA ESTOU FELIZ, ESTÁ TODO MUNDO AÍ",
+   "RODA BAIANA, EXALA TEU PERFUME, MANTÉM A TRADIÇÃO",
+   "E A BATERIA VEM NO PIQUE DA CANÇÃO",
+   "ME LEVA AMOR, ME LEVA NESSA EMOÇÃO",
+   "MINHA SÃO LUCAS DÁ UM SHOW DE ALEGRIA",
+   "E FAZ MORADA NO MEU CORAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Tito Arantes",
+   "Nº de Componentes: 3500",
+   "Presidente: Marcos César Politi",
+   "Mestre de Bateria: Mestre Pelé",
+   "Intérprete: Vânia Cordeiro",
+   "Rainha de Bateria: Ângela Maria",
+   "Mestre-Sala: Ednei",
+   "Porta-bandeira: Suzana",
    "Resultado: 14ª colocada no Grupo Especial com 185,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/20/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2022",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2022"
  },
  "noite": "2002-02-08",
  "noiteNome": "Sexta-feira, 08/02/2002",

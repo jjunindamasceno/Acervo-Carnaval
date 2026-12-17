@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Magali dos Santos",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -15,7 +15,18 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O Grêmio Recreativo",
+  "Autor:",
+  "Em toda história da humanidade sempre existiram homens que, com idéias mirabolantes e ideais revolucionários, transformaram o rumo das civilizações. Muitas vezes considerados loucos em seu tempo, foram de encontro a tudo e a todos, acreditando em suas próprias convicções.",
+  "Muitos não viveram para ver seus sonhos realizados, mas contribuíram enormemente para a melhoria da qualidade de vida da humanidade.",
+  "Com seus empreendimentos solitários, encurtaram espaços de tempo, promoveram o progresso de civilizações, determinaram o fim da opressão de povos, defenderam direitos individuais, promoveram a integração total do planeta, engrandecendo o que a humanidade tem de melhor: A própria vida.",
+  "Gente como Marconi responsável pela primeira transmissão de mensagens através de Código Morse pelo telégrafo sem fio, Santos Dumont que surpreendeu o mundo com seus balões dirigíveis e o 14 BIS, ou ainda como Grahan Bell inventor do telefone e Joham Gutenberg inventor da primeira impressora, melhoraram a qualidade de vida da humanidade.",
+  "A história da humanidade registra o nome de milhares de pessoas que pela força com que defenderam suas inspirações, tornaram o mundo melhor. Gente como Tiradentes que deu sua própria vida na luta por um ideal: a libertação do Brasil do jugo português. Homens como Simon Bolivar, principal líder da luta dos povos da América do Sul. Ou ainda mulheres como Joana D'Arc em sua luta para livrar a França do domínio inglês no século XV.",
+  "Muitos profetizaram descobertas e modificaram costumes. Gente como Monteiro Lobato que travou uma das maiores lutas em favor da exploração do petróleo em nosso país. Ou Leila Diniz em sua luta contra os preconceitos de sua época, responsável por conquistas obtidas pela mulher brasileira nos últimos 30 anos.",
+  "O espírito que inspira alguns homens e mulheres abençoados, não se esgotou. Em um mundo onde pensamos já ter visto tudo, surgem todos os dias novidades. Seres que se levantam contra as dificuldades, facilitando e melhorando a vida de povos e da humanidade como um todo.",
+  "São inventos maravilhosos e, as vezes, idéias simples que engrandecem o ser humano, mostrando que é possível viver em paz e harmonia sobre a face da Terra."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,28 +35,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Silvinho/ Turko",
+   "Intérprete: Queixinho e Birinha"
+  ],
+  "autores": "Silvinho/ Turko",
+  "interprete": "Queixinho e Birinha",
+  "letra": [
+   "ABALANDO TODAS AS ESTRUTURAS",
+   "VEM A CORTE DA LOUCURA",
+   "DE VERDE E BRANCO NUM DELÍRIO SEM IGUAL",
+   "CANTANDO CRIAÇÕES E CRIATURAS",
+   "CAMISA É PURA EMOÇÃO DO CARNAVAL",
+   "TANTAS MENTES PRIVILEGIADAS",
+   "QUE FIZERAM O ACONTECER",
+   "VEM TAMBÉM NESTA VIAGEM",
+   "TELEGRAFEI ESTA MENSAGEM PRA VOCÊ",
+   "SINTONIZA O RÁDIO, NOTICIANDO QUE UM SONHADOR",
+   "VOOU COM A REALIDADE, QUE FELICIDADE",
+   "ME ESPERA QUE EU VOU",
+   "ME LIGA MEU AMOR",
+   "RAZÃO QUE ME INSPIROU",
+   "É TÃO FORTE A EMOÇÃO",
+   "QUE EXPLODE NO MEU CORAÇÃO",
+   "ESTÁ IMPRESSA A HISTÓRIA",
+   "VALEU A GARRA DESTE POVO CRIADOR",
+   "GENTE GUERREIRA, O IDEAL E A LIBERDADE CONQUISTOU",
+   "FOI GRAÇAS AO PROFETA",
+   "QUE O MEU PAÍS DE OURO NEGRO SE BANHOU Ô Ô Ô",
+   "LEILA DINIZ SEU NOME DIZ, INDEPENDÊNCIA DE MULHER",
+   "SEMPRE HAVERÁ UM SER",
+   "ILUMINANDO UM NOVO AMANHECER",
+   "Ô JÁ CLAREOU, A BARRA FUNDA VEM PRA SACUDIR",
+   "PISA FORTE NESTE CHÃO, ESTREMECE O ANHEMBI."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Magali dos Santos",
+   "Mestre de Bateria: Mestre Neno",
+   "Intérprete: Queixinho e Birinha",
+   "Mestre-Sala: Gabi",
+   "Porta-bandeira: Vivi",
    "Resultado: 9ª colocada no Grupo Especial com 270,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/16/samba/1996/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1996",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1996\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1996)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1629",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1629",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1629"
  },
  "noite": "1996-02-17",
  "noiteNome": "Sábado, 17/02/1996",

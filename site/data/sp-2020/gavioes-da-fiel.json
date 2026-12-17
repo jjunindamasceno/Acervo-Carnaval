@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Um não sei que, que nasce não sei onde, vem não sei como e explode não sei porquê...",
- "carnavalesco": "",
+ "carnavalesco": "Paulo Barros e Paulo Menezes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Rafael Falanga/ Luciano Rosa/ Biro-Biro/ Portuga/ William Tadeu",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Rafael Falanga/ Luciano Rosa/ Biro-Biro/ Portuga/ William Tadeu",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "O QUE É ESSE APERTO NO PEITO?",
+   "INVADE A ALMA, NÃO DÁ PRA NEGAR",
+   "É A MAIS SUBLIME INSPIRAÇÃO DE UM CRIADOR",
+   "QUE O SONHO EM SUAS MÃOS MOLDOU (É O AMOR, É O AMOR)",
+   "EU QUERO VIVER ROMANCES PROIBIDOS",
+   "DOCE DELÍRIO QUE DESPERTA OS SENTIDOS",
+   "QUANDO DISPARA O INSENSATO CORAÇÃO",
+   "SE A ALMA ETERNIZAR... VAI MUITO ALÉM DA RAZÃO",
+   "QUANTOS SENTIMENTOS... ME LEVAM",
+   "À LUTA POR UM IDEAL",
+   "CHAMA QUE NINGUÉM PODE APAGAR",
+   "É A LIBERDADE DE PODER SONHAR",
+   "É, NÃO EXISTEM FRONTEIRAS",
+   "NEM MESMO BARREIRAS VÃO NOS SEPARAR",
+   "SE A VIDA IMITA A ARTE",
+   "NUMA DOCE ILUSÃO, VOU MERGULHAR",
+   "EU SOU O OLHAR QUE TE ENCONTRA PELAS RUAS",
+   "UM ACORDE QUE SEDUZ À LUZ DA LUA",
+   "SOU O CANTO QUE ECOA PELO AR",
+   "E SE EU ENLOUQUECER",
+   "SERÁ DE TANTO AMAR",
+   "VAI ARREPIAR... ABRA O SEU CORAÇÃO",
+   "VEM SE APAIXONAR, EXPLODIR DE EMOÇÃO",
+   "UM SENTIMENTO QUE ARRASTA MULTIDÕES",
+   "CANTA, GAVIÕES."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Paulo Barros e Paulo Menezes",
+   "Mestre de Bateria: Mestre Ciro Castilho",
+   "Intérprete: Ernesto Teixeira",
+   "Coreógrafo da Comissão de Frente: Edgar Junior",
+   "Mestre-Sala: Wagner Araujo",
+   "Porta-bandeira: Gabriela Mondjian",
    "Resultado: 11ª colocada no Grupo Especial com 268,9 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23997",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23997"
  },
  "noite": "2020-02-22",
  "noiteNome": "Sábado, 22/02/2020",

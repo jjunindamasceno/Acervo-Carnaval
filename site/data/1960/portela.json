@@ -1,0 +1,79 @@
+{
+ "nome": "Portela",
+ "slug": "portela",
+ "nomeLivro": "Portela",
+ "presidente": "Joãozinho Calça Curta",
+ "cores": [
+  "#1f4fa8",
+  "#ffffff"
+ ],
+ "enredo": "Rio, capital eterna do samba ou Rio, cidade eterna",
+ "carnavalesco": "Djalma Wogel",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Walter Rosa"
+  ],
+  "autores": "Walter Rosa",
+  "interprete": "",
+  "letra": [
+   "Cidade de São Sebastião do Rio de Janeiro",
+   "Rainha das paisagens",
+   "Maravilha do mundo inteiro",
+   "O teu cenário histórico",
+   "O passado a ilustrar",
+   "O sonho de teu fundador Estácio de Sá",
+   "Simbolizando em cânticos alegres",
+   "Aqui viemos exaltar",
+   "Estão consumados",
+   "Cidade, teus ideais",
+   "Apologia a teus vultos imortais",
+   "Rio, dádiva da natureza",
+   "Aquarela universal",
+   "Os sambistas elegeram ao som da música",
+   "A nova Guanabara",
+   "Esta é a capital de encantos mil",
+   "Lá lá lá...",
+   "Orgulho do meu Brasil"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Presidente: Joãozinho Calça Curta",
+   "Direção de bateria: Adalberto Ferreira (Betinho)",
+   "Ritmistas: 130",
+   "1º casal de mestre-sala e porta-bandeira: Vilma e Benício",
+   "Autor do enredo: Djalma Wogel",
+   "Desfile: 5ª escola a desfilar | 28/02/60 | Av. Rio Branco",
+   "Resultado: Campeã do Supercampeonato (AESB e CBES) com 100 pontos"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.galeriadosamba.com.br/escolas-de-samba/portela/1960/",
+  "rotulo": "Página no Galeria do Samba",
+  "fonte": "Galeria do Samba, Carnaval de 1960 – Portela",
+  "fonteLetra": "da página da escola no Galeria do Samba (1960)",
+  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+ },
+ "noite": "1960-02-28",
+ "noiteNome": "Domingo, 28/02/1960",
+ "ordem": 5
+}

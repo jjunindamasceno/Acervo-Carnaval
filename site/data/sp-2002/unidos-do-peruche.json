@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Elizabete Maria Míssio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "Guarujá, A Pérola do Atlântico",
- "carnavalesco": "",
+ "carnavalesco": "Jeronimo Guimarães",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Arnaldo Teixeira/ Fred Viana/ Rodrigo Misturinha/ Willians do Violão",
+   "Intérprete: Eliana de Lima"
+  ],
+  "autores": "Arnaldo Teixeira/ Fred Viana/ Rodrigo Misturinha/ Willians do Violão",
+  "interprete": "Eliana de Lima",
+  "letra": [
+   "A POESIA ME LEVOU",
+   "A MERGULHAR NESSA HISTÓRIA AMOR",
+   "VEM NO BALANÇO DESSE MAR",
+   "SOU PERUCHE A NAVEGAR, QUE MARAVILHA SONHAR",
+   "PÉROLA DO ATLÂNTICO",
+   "ILHA DE BELEZA NATURAL",
+   "E O SEU ENCANTO FAZ BRILHAR MEU CARNAVAL",
+   "COM A ORDEM DO REI, OS PORTUGUESES CHEGAM AO SEU IDEAL",
+   "COLONIZARAM E DEFENDERAM A TERRA, CONTRA A INVASÃO",
+   "O TEMPO PASSA A NOITE VAI TRILHAR",
+   "NOS SALÕES DO CASA GRANDE VOU ME ACABAR",
+   "QUANDO A ROLETA GIRAR, NA SORTE VÃO APOSTAR",
+   "NO MEU CASSINO PODEM JOGAR, AGORA TODOS VOCÊS",
+   "BATAM NA PALMA DA MÃO, QUE EMOÇÃO",
+   "HOJE EM DIA",
+   "O ESPORTE PELAS PRAIAS CONTAGIA",
+   "ESSA ONDA QUE ME TRAZ FELICIDADE",
+   "QUE BOM É O ACQUAMUNDO PRA CIDADE",
+   "COM CRESCIMENTO O FUTURO",
+   "SERÁ MELHOR PRA VOCÊ",
+   "EDUCAÇÃO PERMANENTE E LAZER",
+   "A MATA DOS BRASILEIROS VAMOS PRESERVAR",
+   "E O PLANETA AGRADECERÁ",
+   "É LÁ VOU EU (EU VOU, EU VOU)",
+   "VOU FESTEJAR, COMEMORAR",
+   "500 ANOS DE AMOR",
+   "DEIXA GALERA GRITAR GUARUJÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jeronimo Guimarães",
+   "Presidente: Elizabete Maria Míssio",
+   "Mestre de Bateria: Mestre Xandão",
+   "Intérprete: Eliana de Lima",
+   "Rainha de Bateria: Denise",
+   "Mestre-Sala: Sérgio Lucas",
+   "Porta-bandeira: Lídia",
    "Resultado: 12ª colocada no Grupo Especial com 193,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/11/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1147",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1147"
  },
  "noite": "2002-02-09",
  "noiteNome": "Sábado, 09/02/2002",

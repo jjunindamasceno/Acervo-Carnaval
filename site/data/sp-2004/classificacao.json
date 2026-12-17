@@ -7,22 +7,22 @@
  "x-9-paulistana": {
   "pos": 2,
   "pontos": "199,50",
-  "obs": "Bateria (20,00 pts)"
+  "desempate": "Bateria (20,00 pts)"
  },
  "imperio-de-casa-verde": {
   "pos": 3,
   "pontos": "199,50",
-  "obs": "Bateria (19,50 pts)"
+  "desempate": "Bateria (19,50 pts)"
  },
  "nene-de-vila-matilde": {
   "pos": 4,
   "pontos": "199,00",
-  "obs": "Evolução (20,00 pts)"
+  "desempate": "Evolução (20,00 pts)"
  },
  "rosas-de-ouro": {
   "pos": 5,
   "pontos": "199,00",
-  "obs": "Evolução (19,00 pts)"
+  "desempate": "Evolução (19,00 pts)"
  },
  "unidos-de-vila-maria": {
   "pos": 6,
@@ -39,12 +39,12 @@
  "academicos-do-tatuape": {
   "pos": 9,
   "pontos": "196,50",
-  "obs": "Harmonia (20,00 pts)"
+  "desempate": "Harmonia (20,00 pts)"
  },
  "camisa-verde-e-branco": {
   "pos": 10,
   "pontos": "196,50",
-  "obs": "Harmonia (19,50 pts)"
+  "desempate": "Harmonia (19,50 pts)"
  },
  "vai-vai": {
   "pos": 11,

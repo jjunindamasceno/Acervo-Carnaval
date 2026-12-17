@@ -1,0 +1,221 @@
+{
+ "ano": 1997,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1997-02-09",
+   "nome": "Domingo, 09/02/1997",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1997/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "A viagem fantástica do Zé Carioca à Disney",
+     "carnavalesco": "Flavio Tavares e Miguel Falabella",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Viagem pitoresca pelos cinco continentes num jardim",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "No reino da folia, cada louco com sua mania",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "O mundo dos sonhos de Beto Carrero",
+     "carnavalesco": "Jerônimo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Madeira-Mamoré, a volta dos que não goram lá no Guaporé",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "O Olimpo é verde e rosa",
+     "carnavalesco": "Oswaldo Jardim",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Eu sou da lira, não posso negar",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "De poeta, carnavalesco e louco... Todo mundo tem um pouco",
+     "carnavalesco": "Mário Borriello",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1997-02-10",
+   "nome": "Segunda-feira, 10/02/1997",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1997/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Não se vive sem bandeira",
+     "carnavalesco": "Albeci Pereira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Trevas! Luz! A explosão do universo",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Cidade maravilhosa, o sonho de Pereira Passos",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Através da fumaça, o mágico cheiro do carnaval",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "De corpo e alma na avenida",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Linda, eternamente Olinda",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "A Beija-Flor é festa na Sapucaí",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Não deixe o samba morrer",
+     "carnavalesco": "Jorge Freitas e Claudio Vieira",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

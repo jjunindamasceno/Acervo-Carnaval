@@ -2,13 +2,13 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "Sólon Tadeu Pereira",
  "cores": [
   "#111111",
   "#ffffff"
  ],
  "enredo": "Inã Gbe: Pegando Fogo",
- "carnavalesco": "",
+ "carnavalesco": "Rossi e Fábio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Tadeu de Mazzei/ Jacó/ André",
+   "Intérprete: Agnaldo Amaral"
+  ],
+  "autores": "Tadeu de Mazzei/ Jacó/ André",
+  "interprete": "Agnaldo Amaral",
+  "letra": [
+   "INÃGOE VAI-VAI INCENDEIA A PASSARELA",
+   "XANGÔ MEU PAI DAÍ PROTEÇÃO",
+   "ILUMINA MINHA INSPIRAÇÃO",
+   "NO INFINITO...",
+   "LÁ NO INFINITO ODUDUWÁ SE ENTREGA A OXALÁ",
+   "E NO CALOR DESTA PAIXÃO",
+   "EXPLODE A CRIAÇÃO DO MUNDO",
+   "DAS FAGULHAS SURGEM ESTRELAS, METEOROS E VULCÕES",
+   "APOTEOSE, SEDUÇÃO O UNIVERSO E A CRIAÇÃO",
+   "ARÊRÊ MEU PAI OGUM",
+   "SALVE TODOS ORIXÁS",
+   "TROUXE FOGO DE ARUANDA",
+   "HOJE É REI NO MEU CONGÁ",
+   "FOGO É LUZ É VIDA",
+   "É CLARIDADE E DEVOÇÃO",
+   "ESTÁ NA LIRA DO POETA",
+   "NA CRUELDADE NA DESTRUIÇÃO",
+   "MAS UM FOGO DE SAUDADE",
+   "NO CLARÃO DA LIBERDADE TRAZ A ESPERANÇA",
+   "É A BELA VISTA CHAMA VIVA DA ALEGRIA",
+   "INFLAMANDO O CARNAVAL",
+   "ESTE CANTO TEM MILONGA",
+   "TEM MAGIA",
+   "ABRAÇANDO A ILUSÃO",
+   "HOJE EU CAIO NA FOLIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Rossi e Fábio",
+   "Nº de Componentes: 4000",
+   "Nº de Alegorias: 7",
+   "Nº de Alas: 12",
+   "Presidente: Sólon Tadeu Pereira",
+   "Mestre de Bateria: Mestre Tadeu",
+   "Intérprete: Agnaldo Amaral",
+   "Rainha de Bateria: Patrícia e Kelly Cristina",
+   "Mestre-Sala: Serginho",
+   "Porta-bandeira: Enedir",
    "Resultado: 8ª colocada no Grupo Especial com 265,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1994/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1994",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1994\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1994)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=227",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=227"
  },
  "noite": "1994-02-12",
  "noiteNome": "Sábado, 12/02/1994",

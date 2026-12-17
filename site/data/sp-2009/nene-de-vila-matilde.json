@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva Filho - \"Betinho\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: CLÁUDIO RUSSO/ MARQUINHOs/ J. VElLOSO/ NEY DO CAVACO/ CLÁUDIO TRICOLOR",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "CLÁUDIO RUSSO/ MARQUINHOs/ J. VElLOSO/ NEY DO CAVACO/ CLÁUDIO TRICOLOR",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "NUM SHOW BRILHOU A INSPIRAÇÃO",
+   "ILUMINANDO O CORAÇÃO DE UM MENINO",
+   "E A MINHA ÁGUIA FAZ, SEU VÔO E TRAZ",
+   "A SUA HISTÓRIA, SEU PRESENTE, SEU DESTINO...",
+   "FALAR DE AMOR, ENCONTRAR A CANÇÃO",
+   "APLAUSOS AO MEU PAVILHÃO",
+   "QUILOMBO DO SAMBA A NASCER",
+   "FOI LÁ NA CASA GRANDE A SENZALA A SE ERGUER",
+   "A NEGRA HERANÇA QUE BALANÇA A POESIA",
+   "NO CULUGUNDUM DA BATERIA",
+   "EM SAMPA ECOA MEU CANTAR",
+   "DAS MÃOS DO CACIQUE VI BROTAR",
+   "SEMENTE DO SAMBA, VALENTE GUERREIRA",
+   "A MINHA ESCOLA NÃO É BRINCADEIRA",
+   "SAMBAS QUE MARCARAM SUA HISTÓRIA, VILA MATILDE",
+   "A BENÇÃO PORTELA, VALEU VERDE E ROSA",
+   "SOU DA NEGRITUDE O FRUTO E A RAIZ",
+   "CORINTHIANO, CORAÇÃO BATE FELIZ...",
+   "SABE PORQUE?",
+   "O SAMBA É O NOME E O SOBRENOME É NENÊ",
+   "A ZONA LESTE REFAZENDO O CARNAVAL",
+   "DO LARGO DO PEIXE AO ESPAÇO SIDERAL",
+   "MAIS QUE SESSENTA, MUITO MAIS!... A ETERNIDADE",
+   "AGORA AGÜENTA QUE É SÓ FELICIDADE",
+   "SAMBA AÍ QUE EU QUERO VER VOCÊ SAMBAR",
+   "VEM COMIGO FESTEJAR",
+   "ALÔ! VOCÊ QUE TODO ANO ME ESPERA",
+   "SESSENTA ANOS!... SOU NENÊ COM A GALERA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Lucas Pinto",
+   "Nº de Alegorias: 4",
+   "Presidente: Alberto Alves da Silva Filho - \"Betinho\"",
+   "Mestre de Bateria: Mestre Pelegrino",
+   "Intérprete: Royce do Cavaco",
+   "Rainha de Bateria: Simone Sampaio",
+   "Mestre-Sala: Nelsinho",
+   "Porta-bandeira: Rubia Angélica",
    "Resultado: 13ª colocada no Grupo Especial com 342,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/2009/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2009",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2009\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2009)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22287",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22287"
  },
  "noite": "2009-02-20",
  "noiteNome": "Sexta-feira, 20/02/2009",

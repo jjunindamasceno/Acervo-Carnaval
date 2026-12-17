@@ -2,13 +2,13 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "Luciana Silva",
  "cores": [
   "#d6a419",
   "#c8102e"
  ],
  "enredo": "É coisa de preto",
- "carnavalesco": "",
+ "carnavalesco": "André Marins",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Gui Cruz/ Rafael Falanga/ Vitor Gabriel/ Portuga/ Imperial/ Elias Aracati/ Luciano Rosa/ Reinaldo Marques/ Marçal/ Willian Tadeu",
+   "Intérprete: Bruno Ribas"
+  ],
+  "autores": "Gui Cruz/ Rafael Falanga/ Vitor Gabriel/ Portuga/ Imperial/ Elias Aracati/ Luciano Rosa/ Reinaldo Marques/ Marçal/ Willian Tadeu",
+  "interprete": "Bruno Ribas",
+  "letra": [
+   "BRASIL, NÃO VIM PRA SER ESCRAVO NEM SERVIL",
+   "SOU FILHO DESSA PÁTRIA MÃE GENTIL",
+   "QUE TRAZ A ESPERANÇA NO OLHAR",
+   "OH, MEU PAÍS... QUE TANTO SUSTENTEI EM MEUS BRAÇOS",
+   "ESPELHA TUA GRANDEZA NUM ABRAÇO",
+   "REVELA O MEU DOM DE ENCANTAR",
+   "NÃO É ESMOLA TEU RECONHECIMENTO",
+   "O MEU TALENTO É MAIS QUE SAMBA E CARNAVAL",
+   "NA LUZ DA RIBALTA",
+   "RETINTA BELEZA SE FEZ IMORTAL",
+   "A NEGRA INSPIRAÇÃO... É POESIA",
+   "A ARTE DE CRIAR... É QUEM ME GUIA",
+   "FLORESCE DE UM BAOBÁ UM PENSAMENTO DE AMOR",
+   "HERANÇA QUE A MORDAÇA NÃO CALOU",
+   "SE A VIDA DEIXOU CICATRIZES",
+   "IDEAIS SÃO RAÍZES DO MEU JEITO DE VIVER",
+   "FAÇO DA MINHA NEGRITUDE",
+   "UM LEGADO DE ATITUDE, INSPIRAÇÃO PRA VENCER",
+   "LUTAR... É PRECISO LUTAR POR IGUALDADE",
+   "LIBERDADE... FAZER DA RESISTÊNCIA UMA NOVA VERDADE",
+   "SOPRANDO A POEIRA DA HISTÓRIA",
+   "A NOBREZA EM MEUS OLHOS BRILHOU",
+   "É O DIA DA NOSSA VITÓRIA",
+   "CONQUISTADA SEM FAVOR",
+   "UM GUERREIRO DA COR",
+   "HERDEIRO DE PALMARES",
+   "SOU TOM MAIOR, A VOZ DA LIBERDADE",
+   "A MINHA FORÇA PRA CALAR O PRECONCEITO",
+   "É COISA DE PELE, É COISA DE PRETO!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: André Marins",
+   "Presidente: Luciana Silva",
+   "Mestre de Bateria: Mestre Carlão",
+   "Intérprete: Bruno Ribas",
+   "Coreógrafo da Comissão de Frente: Alex Darc",
+   "Mestre-Sala: Jairo Pereira",
+   "Porta-bandeira: Simone Gomes",
    "Resultado: 8ª colocada no Grupo Especial com 269,3 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/19/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24004",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24004"
  },
  "noite": "2020-02-21",
  "noiteNome": "Sexta-feira, 21/02/2020",

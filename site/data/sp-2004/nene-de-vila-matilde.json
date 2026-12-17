@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva Filho - \"Betinho\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -15,7 +15,16 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Carnavalescos",
+  "Carnavalesco: Raul Diniz",
+  "A Escola de Samba Nenê de Vila Matilde, sempre preocupados em enaltecer e apresentar o que há de melhor no carnaval de São Paulo, aproveita as comemorações dos 450 anos da cidade para sacudir o passado e olhar para o futuro mostrando no seu enredo um novo padrão cultural que, inseriu nossa selva de concreto no cenário internacional. Consolidando a descoberta do moderno e do contemporâneo. De buscar o intercâmbio, abrir-se aos ares do mundo, quebrar o provincianismo e o isolamento, olhar para o futuro e projetar culturalmente o país.",
+  "São Paulo não nega a mania pelo trabalho e a vocação para negócios. Com muito esforço, os paulistas conseguiram fazer de São Paulo o Estado mais importante economicamente da América Latina. Mas São Paulo não é só isso. As opções culturais, em especial na capital, são inúmeras e atendem a todos os gostos e bolsos. A agitação cultural de hoje deve-se, e muito, à miscigenação e ao espírito cosmopolita que sempre caracterizaram São Paulo.",
+  "A criação da Bienal, por Ciccillo Matarazzo, o grande mecenas brasileiro, foi sobretudo um criador e inovador cultural. Ele enriqueceu a experiência e a visão de artistas, historiadores de arte, críticos, colecionadores, de todos. Provocou o maior interesse da mídia, induzindo a diversificação e o alargamento do mercado. Suas iniciativas culturais nasceram do amor às artes, da grandeza de espírito, do desprendimento. Contribuiu para levar a arte para o povo, marcou sua presença na história, suas obras tem um significado para a sociedade maior do que ele próprio. Ciccillo esteve envolvido nos principais projetos que transformaram.",
+  "São Paulo da cidade provinciana do início da década de 1930 em um dos centros econômicos e culturais mais importantes do mundo.",
+  "A Bienal, criada em São Paulo, registra um importante momento da história cultural do país, não apenas de forma retrospectiva,, mas principalmente fiel a sua própria vocação, criando um momento de ebulição de novas idéias e de antecipação do futuro.",
+  "A cidade de São Paulo deu um passo de gigante no sentido de agregar à condição de pólo industrial e de serviços a de polo civilizador entre a elite e o povo."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +33,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Santaninha/ Baby/ Rubens Gordinho/ Marcelo Abreu",
+   "Intérprete: Baby"
+  ],
+  "autores": "Santaninha/ Baby/ Rubens Gordinho/ Marcelo Abreu",
+  "interprete": "Baby",
+  "letra": [
+   "RAIOU O DIA",
+   "A VILA VEM CANTAR A BIENAL",
+   "É POESIA",
+   "NENÊ É ARTE",
+   "DO MAIS PURO CARNAVAL",
+   "SÃO PAULO ME LEVA",
+   "HOJE EU VOU FESTEJAR CONTIGO",
+   "NESSE PALCO DEFINITIVO",
+   "QUANDO O MECENAS SONHADOR",
+   "CRIOU UM PÓLO CULTURAL",
+   "E A VISÃO DO MODERNISMO RELUZIU",
+   "A ARTE PROJETOU NOSSO BRASIL",
+   "OLHANDO O FUTURO",
+   "NOVOS TEMPO, TRANSFORMAÇÃO",
+   "ERA A CIDADE",
+   "NUM MOMENTO DE EBULIÇÃO",
+   "DEPOIS QUE A GUERRA ECLODIU",
+   "A NOVA ORDEM SURGIU",
+   "GANHAVAM O MUNDO CONCEITOS DA AMÉRICA",
+   "AS INSTITUIÇÕES, A ARTE EM COMUNHÃO",
+   "A VERDADEIRA EXPRESSÃO",
+   "NA PLENITUDE SE VIU",
+   "DIVERSOS ARTISTAS DE VARIAS TENDÊNCIAS",
+   "A RIQUEZA DA MISCIGENAÇÃO",
+   "A BATERIA TOCOU",
+   "BEM FORTE NO CORAÇÃO",
+   "COMUNIDADE É FORÇA, RAÇA, É PÉ NO CHÃO",
+   "MINHA CIDADE A SORRIR",
+   "AO VER MEU SAMBA PASSAR",
+   "E PÔS A ARTE NO CONTEXTO POPULAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Raul Diniz",
+   "Presidente: Alberto Alves da Silva Filho - \"Betinho\"",
+   "Mestre de Bateria: Mestre Pascoal",
+   "Intérprete: Baby",
+   "Rainha de Bateria: Amanda Barbosa",
+   "Mestre-Sala: Nelsinho",
+   "Porta-bandeira: Rubia Angélica",
    "Resultado: 4ª colocada no Grupo Especial com 199,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/2004/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2004",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2004\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2004)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1556",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1556",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1556"
  },
  "noite": "2004-02-21",
  "noiteNome": "Sábado, 21/02/2004",

@@ -2,13 +2,13 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Até Que Enfim... \"O Sábado \"",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,63 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Nei Melodia/ SantAnna/ Aurinho da Ilha"
+  ],
+  "autores": "Nei Melodia/ SantAnna/ Aurinho da Ilha",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "ATÉ QUE ENFIM CLAREOU",
+   "É SÁBADO SURGINDO DE VERDADE",
+   "A PAULICÉIA DESPERTOU",
+   "E O SOL QUE BRILHA VEM TRAZER FELICIDADE",
+   "TEM FAROFA NA AREIA",
+   "DESCE A SERRA É BEIRA MAR (BEIRA MAR)",
+   "OU NOS PARQUES DA CIDADE",
+   "LAZER PURO E A VONTADE",
+   "BAILAM PIPAS PELO AR",
+   "SABOREANDO FEIJOADA E CAIPIRINHA Ô",
+   "QUE A BAIANA PREPAROU",
+   "NONÔ, NOIVÁ, NOIVOU, CASOU",
+   "A NOITE É MINHA VEM COMIGO MEU AMOR",
+   "(VEM CURTIR)",
+   "CURTIR, SORRIR, CANTAR",
+   "E DANÇAR PELOS SALÕES (LA LAIA LA)",
+   "SOB O LUAR DEIXA ROLAR",
+   "AS NOSSA EMOÇÕES",
+   "DAMA DA NOITE GANHA A VIDA NO GINGADO",
+   "E O TAL CHOPP GELADO JÁ É TRADICIONAL",
+   "OLHA AMOR! A NOITE AINDA É UMA CRIANÇA",
+   "O POVO CANTA E NÃO SE CANSA",
+   "NESTE LINDO VISUAL",
+   "R COM O, S COM A",
+   "VAI GANHAR OURO",
+   "QUEM SOUBER O QUE É QUE DÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
+   "Presidente: Eduardo Basílio",
    "Resultado: 1ª colocada no Grupo Especial com 294,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=420",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=420"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

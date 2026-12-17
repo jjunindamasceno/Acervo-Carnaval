@@ -1,0 +1,138 @@
+{
+ "ano": 1973,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1973-03-04",
+   "nome": "Domingo, 04/03/1973",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1973/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Ameno Resedá",
+     "carnavalesco": "Mario Barcelos e Paco",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Assim dança o Brasil - Formação das danças brasileiras",
+     "carnavalesco": "Carlos de Andrade",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "O saber poético da literatura de cordel",
+     "carnavalesco": "Roberto Rodrigues",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Pasárgada, o amigo do rei",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "ABC do carnaval",
+     "carnavalesco": "Departamento Cultural e de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1973/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Eneida, amor e fantasia",
+     "carnavalesco": "Joãosinho Trinta e Maria Augusta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Lendas do Abaeté",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Zodíaco no samba",
+     "carnavalesco": "Gabriel do Nascimento e Dario Trindade",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Rio Zé Pereira",
+     "carnavalesco": "Clóvis Bornay",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Viagem encantada Pindorama adentro",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

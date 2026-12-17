@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Armando/ Miguelzinho da Vila/ Pilica/ Milton Filé/ Lume/ Ricardo"
+  ],
+  "autores": "Armando/ Miguelzinho da Vila/ Pilica/ Milton Filé/ Lume/ Ricardo",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "RECORDAR",
+   "O HERÓICO DESPERTAR",
+   "DO BRASIL COLONIAL",
+   "EM PERNAMBUCO",
+   "A INVASÃO DE NASSAU",
+   "NA LUTA PELA SOBERANIA",
+   "NOVE ANOS DE AGONIA",
+   "CONTRA UM INIMIGO FORTE",
+   "GUARARAPES CONSAGROU",
+   "PERNAMBUCO SE TORNOU",
+   "LEÃO DO NORTE",
+   "BRASIL, ONDE ESTÁ JOÃO FERNANDES",
+   "VIDAL NEGREIROS, ONDE ESTÁ",
+   "HERÓIS, CABRAS MACHOS DA HISTÓRIA",
+   "QUE FICARAM NA MEMÓRIA, CALABAR",
+   "VITALINO",
+   "CORDEL, TAMANHA RIQUEZA",
+   "RETRATANDO O NORDESTINO",
+   "DA NOSSA QUERIDA VENEZA",
+   "QUANDO OLHEI A TERRA ARDENTE",
+   "CHAMEGO MEU CORAÇÃO",
+   "OLHA, QUERO OUVIR LUIZ GONZAGA",
+   "REI DO BAIÃO",
+   "MARACATU",
+   "VAQUEJADA",
+   "BATERIA DA NENÊ",
+   "TOCA FREVO PRA MOÇADA",
+   "LAIA...LAIA...LAIA... NENÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre de Bateria: Mestre Claudemir Romano",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 263,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1987/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1987",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1987\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1987)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1539",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1539"
  },
- "noite": "1987",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1987-02-28",
+ "noiteNome": "Sábado, 28/02/1987",
+ "ordem": 10
 }

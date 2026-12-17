@@ -1,0 +1,138 @@
+{
+ "ano": 1978,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1978-02-05",
+   "nome": "Domingo, 05/02/1978",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1978/resultado/",
+   "escolas": [
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Sonho infantil",
+     "carnavalesco": "Hélio de Andrade",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Talaque, talaque, o romance da maria-fumaça",
+     "carnavalesco": "Luiz Fernandes e Ricardo de Aquino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "O amanhã",
+     "carnavalesco": "Maria Augusta",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Do Yorubá à luz, a aurora dos deuses",
+     "carnavalesco": "Fernando Pamplona",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Brasiliana",
+     "carnavalesco": "Arlindo Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Mulher à brasileira",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/1978/portela/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Dique, um mar de amor",
+     "carnavalesco": "Jorge Laureano e Silvio Cunha",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Oscarito, carnaval e samba, uma chanchada no asfalto",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "A criação do mundo na tradição nagô",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Dos carroceiros do Imperador ao Palácio do Samba",
+     "carnavalesco": "Júlio Matos e Kalma Murtinho",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

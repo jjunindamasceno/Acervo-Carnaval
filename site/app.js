@@ -362,7 +362,7 @@ function classifSimplesHTML(cl, idx, fotos) {
       return `<li><a class="r-row" href="#/${year}/${s}" style="--sc1:${corLinha(s, info.cores)}">
       <span class="r-pos">${c.pos}º</span>
       ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
-      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${c.pontos ? `${esc(c.pontos)} pontos` : ""}${c.obs ? `${c.pontos ? " · " : ""}${esc(c.obs)}` : ""}</span></span>
+      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${c.pontos ? `${esc(c.pontos)} pontos` : ""}${c.obs ? `${c.pontos ? " · " : ""}${esc(c.obs)}` : ""}${c.desempate ? ` · desempate em ${esc(c.desempate)}` : ""}</span></span>
       ${c.pos === 1 ? `<span class="r-marca champ" title="Campeã">${ICO_TROFEU}<span class="sr">Campeã</span></span>` : `<span class="r-marca"></span>`}
     </a></li>`; }).join("")}
     </ol>
@@ -406,6 +406,7 @@ function resultadoHTML(ap, idx, fotos) {
   const nomeQ = (i) => ap.quesitos[i];
   /* desempates da classificação final */
   const desempate = (s) => {
+    const dt = (ap.desempateTexto || {})[s]; if (dt) return ` · desempate em ${esc(dt)}`;
     const e = ap.escolas[s], i = final.indexOf(s), viz = final[i + 1];
     if (!viz || ap.escolas[viz].total !== e.total) return "";
     const q = ap.desempate.find(k => e.totais[k] !== ap.escolas[viz].totais[k]);
@@ -617,7 +618,7 @@ async function renderSchool(slug, tab, item) {
     <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2}">
       <section class="school-hero"><div class="inner">
         <div>
-          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${anoNum(year)}</a> › ${esc(e.noiteNome)}${e.ordem ? ` · ${e.ordem}ª escola` : ""}</div>
+          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › <a href="#/${year}">${anoNum(year)}</a> › ${esc(e.noiteNome)}${e.ordem ? ` · ${e.ordem}ª escola` : ""}</div>
           <h1>${esc(e.nome)}</h1>
           <p class="enredo">“${esc(e.enredo)}”</p>
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">

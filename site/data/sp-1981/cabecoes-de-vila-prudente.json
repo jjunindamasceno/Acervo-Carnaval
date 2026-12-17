@@ -24,10 +24,37 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Compositor: Dom Marcos"
+  ],
+  "autores": "Compositor: Dom Marcos",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "CONTAM OS ANTIGOS RITUAIS",
+   "QUE XANGÔ FOI REI E UM BELO DIA",
+   "DE OBATALÁ SEU PAI",
+   "PODEROSO ENCANTO RECEBIA",
+   "OYÁ DAMA PRENDADA DE RIQUEZA",
+   "OFERTAVA TODO SEU CALOR",
+   "ROUBANDO DO ENCANTO DA NOBREZA",
+   "CONTRARIOU A TRADIÇÃO DO AMOR",
+   "XANGÔ Ô Ô, Ô Ô",
+   "XANGÔ Ô Ô, Ô Ô",
+   "VALEI-ME MEU PAI, VALEI-ME XANGÔ",
+   "VALEI-ME MEU PAI, VALEI-ME XANGÔ",
+   "OYÓ O REINO DA BELEZA",
+   "TENDO EM XANGÔ O SEU SENHOR",
+   "QUE JÁ CANSADO COM CERTEZA",
+   "O SOLO EM MORADIA TRANSFORMOU",
+   "E HOJE COMO HERANÇA",
+   "CABEÇÕES CANTA EM SEU LOUVOR",
+   "AGANJÚ, KAÔ E LAIRA",
+   "BAIANI, AFONJÁ E AGADÔ",
+   "BAMBAQUERÊ",
+   "BAMBABARÁ",
+   "OI NO BANGULÊ",
+   "DEIXA O CORPO SE ARRASTAR."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,18 +63,21 @@
    "Resultado: 10ª colocada no Grupo Especial (à época, Grupo 1) com 67,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/145/samba/1981/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1981",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1981\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1981)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22658"
  },
- "noite": "1981",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1981-03-01",
+ "noiteNome": "Domingo, 01/03/1981",
+ "ordem": 2
 }

@@ -1,0 +1,137 @@
+{
+ "ano": 1971,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1971-02-21",
+   "nome": "Domingo, 21/02/1971",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1971/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "O samba do crioulo doido - Homenagem a Sérgio Porto",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O misticismo da África ao Brasil",
+     "carnavalesco": "Jorge Melodia e Chicão",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Roteiro turístico através do Brasil",
+     "carnavalesco": "José Coelho e Jorge Macadame",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Festa para um rei negro",
+     "carnavalesco": "Fernando Pamplona, Arlindo Rodrigues, Maria Augusta e Joãsinho Trinta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Barra de ouro, barra de rio, barra de saia",
+     "carnavalesco": "Departamento Cultural e de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Os modernos bandeirantes",
+     "carnavalesco": "Júlio Mattos e Carlinhos Sideral",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Rapsódia de saudades",
+     "carnavalesco": "Gabriel do Nascimento, Ari de Castro e Poty",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/1971/mocidade/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Ouro mascavo",
+     "carnavalesco": "Iomar Soares e a Turma da Praça 7",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Nordeste, seu povo, seu canto, sua gente",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Lapa em três tempos",
+     "carnavalesco": "Arnaldo Pederneiras",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

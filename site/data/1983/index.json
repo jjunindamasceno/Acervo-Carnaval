@@ -1,0 +1,163 @@
+{
+ "ano": 1983,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1983-02-13",
+   "nome": "Domingo, 13/02/1983",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1983/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "E eles verão a Deus",
+     "carnavalesco": "Geraldo Cavalcante",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Um cardápio à brasileira",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Os imortais",
+     "carnavalesco": "Fernando Costa",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Brasil: devagar com o andor que o santo é de barro",
+     "carnavalesco": "Yarema Ostrog",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Verde que te quero rosa, semente viva do samba",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Toma lá, dá cá",
+     "carnavalesco": "Viriato Ferreira e Wani Araújo",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Traços e troças",
+     "carnavalesco": "Augusto César Vannucci e Lan",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "A ressurreição das coroas - reisado, reino e reinado",
+     "carnavalesco": "Edmundo Braga e Paulino Espírito Santo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Mãe baiana mãe",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "O rei da Costa do Marfim visita Chica da Silva em Diamantina",
+     "carnavalesco": "Arlindo Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Como era verde meu Xingu",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "A grande constelação das estrelas negras",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

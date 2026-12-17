@@ -2,13 +2,13 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Simões de Araújo",
  "cores": [
   "#111111",
   "#ffffff"
  ],
  "enredo": "A Chave do Tempo",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Grego",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Grego",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "ABREM AS PORTAS DO CÉU",
+   "FELICIDADE, QUERO ENTRAR",
+   "SOU GAVIÕES DA FIEL",
+   "ABRAM ALAS QUE EU VOU DESFILAR",
+   "OLHO PRAS ESTRELAS",
+   "NUM DELÍRIO DE SAUDADE",
+   "DA SABEDORIA",
+   "DO PODER DA ANTIGUIDADE",
+   "DEUSES, MISTÉRIOS EMOÇÕES",
+   "A CHAVE NO TEMPO",
+   "GIROU SEM PARAR",
+   "ABRE MEUS CAMINHOS IEMANJÁ",
+   "VOU MERGULHAR NO MAR",
+   "É MARÉ CHEIA",
+   "QUEBRAR O ENCANTO",
+   "SALVE O CANTO DA SEREIA",
+   "LUZES, CASTELOS, RAINHAS",
+   "NO REINO DAS SOMBRAS",
+   "O SOL VAI BRILHAR",
+   "ILUMINANDO A FLORESTA",
+   "PRESERVE O QUE RESTA",
+   "PRA NÃO ACABAR",
+   "É MOMO ENTRANDO EM FESTA",
+   "SORRINDO E DANÇANDO",
+   "ME PONHO CANTAR",
+   "ME APERTA, ME ENROSCA, NO VAI E VEM",
+   "ME ABRAÇA E ME CHAMA DE MEU BEM."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
+   "Nº de Componentes: 1500",
+   "Nº de Alegorias: 8",
+   "Nº de Alas: 18",
+   "Presidente: Simões de Araújo",
+   "Mestre de Bateria: Mestre Roberto Daga",
+   "Intérprete: Ernesto Teixeira",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 6ª colocada no Grupo Especial com 95,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=518",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=518"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

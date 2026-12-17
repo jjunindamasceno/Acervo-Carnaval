@@ -6,83 +6,11 @@
  "nota": "",
  "noites": [
   {
-   "id": "1982",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1982-02-21",
+   "nome": "Domingo, 21/02/1982",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1982",
    "escolas": [
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Orun-Ayê - O Eterno Amanhecer",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Palmares, Raízes da Liberdade",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Negros Maravilhosos \"Mutuo Mundo Kitoko\"",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "Ainá, no Reino de Baobá",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#e85d9e"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "Malungos \"Guerreiros Negros\"",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "barroca-zona-sul",
-     "nome": "Barroca Zona Sul",
-     "enredo": "Futebol e Carnaval",
-     "carnavalesco": "",
-     "cores": [
-      "#c8102e",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
     {
      "slug": "unidos-do-peruche",
      "nome": "Unidos do Peruche",
@@ -93,7 +21,7 @@
       "#1f4fa8"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
     },
     {
      "slug": "imperador-do-ipiranga",
@@ -105,7 +33,79 @@
       "#111111"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 3
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Ainá, no Reino de Baobá",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Palmares, Raízes da Liberdade",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Futebol e Carnaval",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Malungos \"Guerreiros Negros\"",
+     "carnavalesco": "Pedro Luiz Pinotti",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Negros Maravilhosos \"Mutuo Mundo Kitoko\"",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Orun-Ayê - O Eterno Amanhecer",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

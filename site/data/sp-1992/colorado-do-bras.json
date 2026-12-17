@@ -24,10 +24,44 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Nilton da Flôr/ Filipin"
+  ],
+  "autores": "Nilton da Flôr/ Filipin",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "LÁ VOU EU",
+   "E DESSE JEITO EU VOU",
+   "VOU FAZER DA MINHA ESCOLA",
+   "O RETRATO DO QUE EU SOU",
+   "SOU O POBRE ASSALARIADO",
+   "SEM DINHEIRO, ABANDONADO ESTOU",
+   "NO HOSPITAL SOU SEMPRE MAL TRATADO",
+   "É FILA PRA TODO LADO",
+   "É O TREM LOTADO, ÔNIBUS, METRÔ",
+   "É A FOME MATANDO GENTE",
+   "FALTA DÁGUA, É ENCHENTE",
+   "O DIA-A-DIA É DIFÍCIL DE GANHAR",
+   "EU LEVO A VIDA VERDADEIRA DE UM SAMBISTA",
+   "QUE FAZ DAS TRIPAS CORAÇÃO PRA DESFILAR",
+   "IERERÊ, IERERÁ",
+   "ESQUEÇA AS MÁGOAS",
+   "MEU POVÃO E VEM CANTAR",
+   "QUANDO",
+   "CHEGA O FIM DE SEMANA",
+   "EU DOU UM LAÇO NA TRISTEZA POR AÍ",
+   "LÁ NO BOTECO EU PENDURO UMA CERVEJA",
+   "ROLA UM SAMBA DE MESA",
+   "É CACHAÇA E TI-TI-TI",
+   "E O SAMBA INVADE A MADRUGADA",
+   "NO DOMINGO TEM PELADA, É DIA DE FUTEBOL",
+   "E A CANTAR, E A SORRIR",
+   "EU VOU PRA QUADRA",
+   "NAMORAR, ME DIVERTIR",
+   "EU SOU VERMELHO E BRANCO",
+   "SOU O SAMBA, A COLORADO DO BRÁS",
+   "EU SOU CARA DA MÃE, CARA DO PAI."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,16 +70,19 @@
    "Resultado: 10ª colocada no Grupo Especial com 255,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/17/samba/1992/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1992",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1992\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1992)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1717"
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",

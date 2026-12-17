@@ -1,0 +1,342 @@
+{
+ "ano": 1954,
+ "fonte": "Galeria do Samba",
+ "grupo": "Supercampeonato",
+ "nota": "O desfile do grupo principal, realizado no tablado da Av. Presidente Vargas, que escolheria a escola de samba Super Campeã, teve a participação limitada a 27 agremiações. Pelo regulamento, cada uma delas poderia apresentar no máximo cinco \"carretas\". No dia do desfile, a ordem de apresentação das escolas foi diferente daquela previamente estabelecida em sorteio. \"Cada ano sai melhor\" e \"Corações Unidos de Jacarepaguá\", relacionadas para o desfile, não se apresentaram. No desfile da Praça XI, que elegeria a Campeã do Carnaval, não havia limite pré-estabelecido para o número de escolas participantes.",
+ "noites": [
+  {
+   "id": "1954-02-28",
+   "nome": "Domingo, 28/02/1954",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1954/resultado/",
+   "escolas": [
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Brasil primaveril - Floricultura",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "paraiso-das-baianas",
+     "nome": "Paraíso das Baianas",
+     "enredo": "Do Terço Velho ao Sampaio da FEB",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-grajau",
+     "nome": "Unidos do Grajaú",
+     "enredo": "Glória ao Passado, Homenagem aos Cronistas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Rio antigo e moderno",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "independentes-do-rio",
+     "nome": "Independentes do Rio",
+     "enredo": "Descoberta do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "indios-do-acau",
+     "nome": "Índios do Acaú",
+     "enredo": "Guarani de Carlos Gomes",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "floresta-do-andarai",
+     "nome": "Floresta do Andaraí",
+     "enredo": "Primavera Outra Vez",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Como o samba nasceu",
+     "carnavalesco": "Boca e Pequenino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-do-salgueiro",
+     "nome": "Unidos do Salgueiro",
+     "enredo": "Exaltação aos vultos militares do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Uma romaria na Bahia",
+     "carnavalesco": "Hildebrando Moura",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "uniao-do-catete",
+     "nome": "União do Catete",
+     "enredo": "Motivos históricos do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "aventureiros-da-matriz",
+     "nome": "Aventureiros da Matriz",
+     "enredo": "Homenagem às Forças Armadas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "vai-se-quiser",
+     "nome": "Vai se quiser",
+     "enredo": "Glória a Santos Dumont",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Relíquias do Rio Antigo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Gigante pela própria natureza",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Ordem e Progresso",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "400 anos de lutas e glórias - Homenagem ao 4º Centenário de São Paulo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "unidos-da-capela",
+     "nome": "Unidos da Capela",
+     "enredo": "Brasil antigo e Brasil moderno",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "unidos-da-tamarineira",
+     "nome": "Unidos da Tamarineira",
+     "enredo": "Coroação de Pedro II",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "O Guarani de Carlos Gomes",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "paz-e-amor",
+     "nome": "Paz e Amor",
+     "enredo": "Honra a três vultos da História - Caxias, Tamandaré e Santos Dumont",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "São Paulo quatrocentão (O despertar do gigante)",
+     "carnavalesco": "Lino Manuel dos Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "unidos-do-indaia",
+     "nome": "Unidos do Indaiá",
+     "enredo": "Brasil colônia",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Descoberta do rio Amazonas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "aprendizes-de-lucas",
+     "nome": "Aprendizes de Lucas",
+     "enredo": "Exaltação a São Paulo",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "cada-ano-sai-melhor",
+     "nome": "Cada Ano Sai Melhor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 26
+    },
+    {
+     "slug": "coracoes-unidos-de-jacarepagua",
+     "nome": "Corações Unidos de Jacarepaguá",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 27
+    }
+   ]
+  }
+ ]
+}

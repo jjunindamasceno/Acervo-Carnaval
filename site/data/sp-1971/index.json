@@ -6,47 +6,11 @@
  "nota": "",
  "noites": [
   {
-   "id": "1971",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1971-02-21",
+   "nome": "Domingo, 21/02/1971",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1971",
    "escolas": [
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "São Paulo e Seus Carnavais",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "Festa da Pirapora",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "O Brasil em festa no sonho de Aladino",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
     {
      "slug": "imperio-do-cambuci",
      "nome": "Império do Cambuci",
@@ -57,19 +21,7 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "academicos-do-tatuape",
-     "nome": "Acadêmicos do Tatuapé",
-     "enredo": "Amador Bueno, Rei Por Um Dia",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "unidos-de-vila-maria",
@@ -81,7 +33,19 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Amador Bueno, Rei Por Um Dia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
     },
     {
      "slug": "lavapes",
@@ -93,7 +57,43 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Festa da Pirapora",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "São Paulo e Seus Carnavais",
+     "carnavalesco": "",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "O Brasil em festa no sonho de Aladino",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
     }
    ]
   }

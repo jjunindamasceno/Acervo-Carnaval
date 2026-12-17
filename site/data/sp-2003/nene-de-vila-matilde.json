@@ -2,13 +2,13 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva Filho - \"Betinho\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "É Melhor ler... O Mundo Colorido de Um Maluco Genial",
- "carnavalesco": "",
+ "carnavalesco": "Augusto de Oliveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Paulinho Sampagode/ Fabiano Sorriso/ Pedrinho Sem Braço/ Edy",
+   "Intérprete: Baby"
+  ],
+  "autores": "Paulinho Sampagode/ Fabiano Sorriso/ Pedrinho Sem Braço/ Edy",
+  "interprete": "Baby",
+  "letra": [
+   "AMOR HOJE É DIA DE FESTA",
+   "FAÇO UM CONVITE COLORIDO VEM BRINCAR",
+   "DO DESENHO À LEITURA, UNIVERSO DE TERNURA",
+   "A SUPERMÃE, O MALUQUINHO E O SACI",
+   "VEM DE LÁ...",
+   "DE CARATINGA PRO CENÁRIO MUNDIAL",
+   "ZIRALDO, O MULTIMÍDIA, DÁ SAMBA NA AVENIDA",
+   "NESSE CARNAVAL",
+   "SUA VOZ NÃO SE CALOU",
+   "ESSE \"A.I.\" NÃO É PRA MIM",
+   "JEREMIAS NEM LIGOU",
+   "A TURMA DO PERERÊ, A LUA HOJE TEM COR",
+   "QUE BRILHA NESSA NOITE DE ESPLENDOR",
+   "O MUNDO COLORIDO",
+   "DE UM MALUCO GENIAL",
+   "QUE AMOU, SE DEU, PARTICIPOU",
+   "PINTOU, BORDOU, CRESCEU ÔÔ...",
+   "O SEU PASQUIM VIVE ATÉ HOJE, É IMORTAL",
+   "APLAUSO, É GOL, É SHOW DE BOLA, É NACIONAL",
+   "LÁ VEM MINHA VILA",
+   "TRAZENDO A MAGIA... DO SABER",
+   "SE LER É SONHAR, APRENDER, VIAJAR",
+   "NESSA VIAGEM EU SOU MAIS NENÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Augusto de Oliveira",
+   "Nº de Componentes: 3500",
+   "Presidente: Alberto Alves da Silva Filho - \"Betinho\"",
+   "Mestre de Bateria: Mestre Pascoal",
+   "Intérprete: Baby",
+   "Mestre-Sala: Nelsinho",
+   "Porta-bandeira: Rubia Angélica",
    "Resultado: 4ª colocada no Grupo Especial com 198,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/2003/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2003",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2003\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2003)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1555",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1555"
  },
  "noite": "2003-03-01",
  "noiteNome": "Sábado, 01/03/2003",

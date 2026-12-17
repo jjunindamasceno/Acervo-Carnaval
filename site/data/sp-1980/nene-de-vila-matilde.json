@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,58 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Oswaldinho Babão/ Coquinho/ Pirulito"
+  ],
+  "autores": "Oswaldinho Babão/ Coquinho/ Pirulito",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "ACASALANDO AS CULTURAS AFRICANAS",
+   "NA SENZALA HUMILDE O SAMBA NASCEU, NASCEU",
+   "NENÊ VEM DEMONSTRAR NA PASSARELA",
+   "COMO O POETA DESCREVEU",
+   "VALENTE SUBIU O MORRO",
+   "DESTEMIDO PÉ NO CHÃO VEIO PARA O ASFALTO",
+   "ALCANÇANDO O SEU IDEAL",
+   "CHEGANDO AO CENÁRIO INTERNACIONAL",
+   "ÔÔÔÔ HOJE É REI SUA BRIGADA DE BAMBA",
+   "ÔÔÔÔ INFANTARIAS ESCOLAS DE SAMBA",
+   "COROA CRAVEJADA DE BRILHANTES",
+   "COLHIDOS NAS MINAS DA POESIA",
+   "SEU CETRO UMA BAQUETA DOURADA",
+   "VINDA DO PAÍS DA RITMIA",
+   "E O MANTO REAL TIA CIATA BORDOU",
+   "DONGA SEMENTE DEU FRUTOS E FLORES",
+   "ABRINDO CAMINHOS PARA GRANDES VALORES",
+   "PRAÇA ONZE, SENZALA, MUCAMBA",
+   "MAGNITUDE DO SAMBA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 5ª colocada no Grupo Especial (à época, Grupo 1) com 76 ,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1980/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1980",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1980\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1980)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1532",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1532"
  },
- "noite": "1980",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1980-02-17",
+ "noiteNome": "Domingo, 17/02/1980",
+ "ordem": 6
 }

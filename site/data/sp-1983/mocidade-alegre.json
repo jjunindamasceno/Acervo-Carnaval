@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Ilusão do Fantástico Eldorado",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marco Antonio",
+   "Intérprete: Sargento Garcia"
+  ],
+  "autores": "Marco Antonio",
+  "interprete": "Sargento Garcia",
+  "letra": [
+   "DE REPENTE TEU ENCANTO SE FEZ CANTO",
+   "TEU MISTÉRIO À MAGIA",
+   "NOS VERSOS DA POESIA",
+   "OH! DOCE ILUSÃO",
+   "ALUCINAÇÃO DOURADA",
+   "SEDUZ MEU CORAÇÃO",
+   "E NUM CORTEJO FAISCANTE DE RIQUEZA",
+   "ÉS O FANTÁSTICO SONHO",
+   "NESTA NOITE DE NOBREZA",
+   "GUAINACAP É O REI",
+   "DO TESOURO ENCANTADO",
+   "SATÃ GÊNIO DO MAL",
+   "BRILHA O SOL NO ELDORADO",
+   "EXTASIADOS PELAS TUAS MARAVILHAS",
+   "AVENTUREIROS DESBRAVARAM O SERTÃO",
+   "ENTRE PIRÂMIDES, MURALHAS E ARMADURAS",
+   "VIAJA A MINHA IMAGINAÇÃO",
+   "QUANTA REALEZA, NA CIVILIZAÇÃO",
+   "DELEITADA EM ROMANTISMO",
+   "NAVEGANDO NA BELEZA A TUA LENDA",
+   "A MOCIDADE FAZ CONTAR",
+   "SONHEI, SONHEI",
+   "COM UMA VIDA BOA",
+   "COM MUITO OURO",
+   "VIVENDO EM MANOA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
+   "Presidente: Juarez da Cruz",
+   "Mestre de Bateria: Mestre Feijoada",
+   "Intérprete: Sargento Garcia",
+   "Mestre-Sala: Hudson",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 277,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1983/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1983",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1983\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1983)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=316",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=316"
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",

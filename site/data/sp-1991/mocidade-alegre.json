@@ -2,7 +2,7 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
@@ -24,28 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Xavier/ Baixinho do Banjo/ Deolindo/ Luiz Carlos da Vila/ Carlão Maneiro",
+   "Intérprete: Carlão Maneiro"
+  ],
+  "autores": "Xavier/ Baixinho do Banjo/ Deolindo/ Luiz Carlos da Vila/ Carlão Maneiro",
+  "interprete": "Carlão Maneiro",
+  "letra": [
+   "POVO É POVO E VALE OURO",
+   "PARA O BEM DESSA NAÇÃO",
+   "VALE MAIS TER \"UM\" NO BOLSO",
+   "DO QUE \"DOIS\" FORA DA MÃO",
+   "SURGE A CADA PLANO UMA ESPERANÇA ÔÔ ÔÔ ÔÔ",
+   "DESDE O TEMPO DO IMPÉRIO \"A HISTÓRIA SE REPETE\"",
+   "É SEMPRE ASSIM",
+   "É UM SURURU DANADO, VAI AO BANCO É FERIADO",
+   "NA MUDANÇA DO PODER",
+   "E O POVO VAI TOCANDO COMO PODE",
+   "QUEM NÃO PODE SE SACODE, DEIXA ACONTECER",
+   "A CIRANDA DO DINHEIRO É FATAL",
+   "FAZ DANÇAR A SOCIEDADE",
+   "E O TESOURO NACIONAL",
+   "Ô Ô, ALGUÉM PASSOU \"UM CONTO\" NO PASSADO",
+   "DIZEM QUE FOI D. JOÃO, LÁ SE FOI NOSSO TOSTÃO",
+   "VEIO D.PEDRO, COM ELE NOVAS INSTITUIÇÕES",
+   "O TEMPO PASSA A HISTÓRIA CONTINUA",
+   "ATRAVÉS DE GERAÇÕES",
+   "CRUZEIROS E CRUZADOS",
+   "TUDO BEM EMPACOTADO",
+   "E O POVO RESISTIU",
+   "E HOJE A MOCIDADE",
+   "FAZ CULTURA NA CIDADE",
+   "COISAS DO BRASIL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Juarez da Cruz",
+   "Mestre de Bateria: Mestre Donela",
+   "Intérprete: Carlão Maneiro",
+   "Mestre-Sala: Murillo",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 6ª colocada no Grupo Especial com 257,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1991/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1991",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1991\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1991)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=324",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=324"
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",

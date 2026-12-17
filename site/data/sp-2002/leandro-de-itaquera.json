@@ -2,13 +2,13 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Mário Covas - São Paulo - Brasil Meu Orgulho, Meu Amor",
- "carnavalesco": "",
+ "carnavalesco": "Anderson Paulino",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: André Ricardo/ Braulino-7/ Dado/ Medonha/ Pequeno da Leste/ Rafa do Cavaco",
+   "Intérprete: Xixa, José Carlos, Beto Muniz e André Ricardo"
+  ],
+  "autores": "André Ricardo/ Braulino-7/ Dado/ Medonha/ Pequeno da Leste/ Rafa do Cavaco",
+  "interprete": "Xixa, José Carlos, Beto Muniz e André Ricardo",
+  "letra": [
+   "LIBERDADE PAZ E AMOR NO CORAÇÃO",
+   "APLAUSOS A MÁRIO COVAS",
+   "O ORGULHO DA NOSSA NAÇÃO",
+   "AMANHECEU",
+   "DE VERMELHO E BRANCO VENHO HOMENAGEAR",
+   "A HISTÓRIA DE UM POLÍTICO GUERREIRO E PROFESSOR",
+   "TAURINO, SANTISTA, CIDADÃO TRABALHADOR",
+   "DEMOCRACIA A LUTA DE UM POVO SONHADOR",
+   "ALMA DE QUEM AMA",
+   "EXEMPLO DE VIDA EU CONTO AGORA",
+   "SAUDOSO VELHO ZUZA",
+   "O POVO CANTA EM SUA MEMÓRIA",
+   "Ô, Ô, Ô, Ô, SACODE MINHA BATERIA",
+   "MOSTRA A FORÇA DO LEÃO",
+   "SOU LEANDRO DE ITAQUERA E CAIO NA FOLIA",
+   "DONA LILA SUA ETERNA COMPANHEIRA",
+   "NO ESPORTE A PAIXÃO",
+   "SANTOS SUPER CAMPEÃO",
+   "ELEITO DEPUTADO FEDERAL",
+   "TEVE GRANDE ATUAÇÃO NO CONGRESSO NACIONAL",
+   "SOFREU COM A DITADURA",
+   "E O SILÊNCIO NÃO PODE ACATAR",
+   "COMO DEFENSOR ELE APOIOU AS \"DIRETAS JÁ\"",
+   "PREFEITO, SENADOR, GOVERNADOR",
+   "EM SUA TRAJETÓRIA",
+   "OBRAS DE GRANDE VALOR",
+   "SÃO PAULO TEU ORGULHO, TEU AMOR",
+   "DIGNIDADE A MISSÃO, EM SUA PÁTRIA O AMOR",
+   "CANTA LEANDRO SOBRE A LUZ DO VENCEDOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Anderson Paulino",
+   "Nº de Componentes: 4000",
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
+   "Mestre de Bateria: Mestre Adamastor",
+   "Intérprete: Xixa, José Carlos, Beto Muniz e André Ricardo",
+   "Rainha de Bateria: Valéria de Oliveira",
+   "Mestre-Sala: Edson",
+   "Porta-bandeira: Karin",
    "Resultado: 6ª colocada no Grupo Especial com 198,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1420",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1420"
  },
  "noite": "2002-02-09",
  "noiteNome": "Sábado, 09/02/2002",

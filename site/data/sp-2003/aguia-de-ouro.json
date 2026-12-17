@@ -2,13 +2,13 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
  ],
  "enredo": "Quem Tem Olho Grande Já Entra na China",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Ala de Compositores",
+   "Intérprete: Douglinhas e Serginho do Porto"
+  ],
+  "autores": "Ala de Compositores",
+  "interprete": "Douglinhas e Serginho do Porto",
+  "letra": [
+   "ÁGUIA DE OURO É O MEU TESOURO",
+   "E MOSTRA A CHINA PARA O MUNDO ADMIRAR",
+   "TODA A MAGIA E MISTICISMO DESTE POVO",
+   "SABEDORIA DA CULTURA MILENAR",
+   "OS DEUSES ABENÇOARAM AQUELE CHÃO",
+   "TERRA DE REIS FILHOS DO CÉU, QUE PROSPEROU",
+   "ASSIM SURGIA O IMPERADOR",
+   "SEU POVO ENFRENTOU FORTES BATALHAS",
+   "E PARA PROTEGER SEU AMANHÃ",
+   "ERGUEU-SE A GRANDE MURALHA",
+   "E A TERRA COTA DE XIAN",
+   "ÔÔÔÔ, ÔÔÔÔ O QUE NA CHINA SE PLANTAVA",
+   "NO MUNDO INTEIRO GERMINOU",
+   "A PERFEIÇÃO DO CORPO, DA MENTE E DA ALMA",
+   "MEDITAÇÃO UM ELO COM OS ANJOS ACALMA",
+   "BRILHOU ENTÃO, MARCO PÓLO AVENTUREIRO",
+   "CRUZANDO ENFIM A ROTA DA SEDA PRIMEIRO",
+   "ASSIM ATRAVÉS DAS INVENÇÕES, NAVEGAÇÕES",
+   "CABRAL NOS DESCOBRIU",
+   "CANTA, HOJE É FESTA NO ORIENTE",
+   "O DRAGÃO DANÇA CONTENTE",
+   "AQUI NO MEU BRASIL É CARNAVAL",
+   "A FELICIDADE VAI TE CONQUISTAR",
+   "AO SOM DA MINHA BATERIA",
+   "POMPÉIA CHEGOU, PODE APLAUDIR",
+   "É SHOW DE ALEGRIA NO ANHEMBI."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Comissão de Carnaval",
+   "Nº de Componentes: 3200",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca e Mestre Lolo",
+   "Intérprete: Douglinhas e Serginho do Porto",
+   "Rainha de Bateria: Thaise",
+   "Mestre-Sala: José Sidney",
+   "Porta-bandeira: Luana",
    "Resultado: 12ª colocada no Grupo Especial com 195,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2003/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2003",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2003\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2003)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1028",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1028"
  },
  "noite": "2003-02-28",
  "noiteNome": "Sexta-feira, 28/02/2003",

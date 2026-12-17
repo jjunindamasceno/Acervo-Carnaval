@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Solange Cruz Bichara Rezende",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Do canto das Yabás renasce uma nova Morada",
- "carnavalesco": "",
+ "carnavalesco": "Edson Pereira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Biro Biro/ Fabio Souza/ Luis Jorge/ Maradona/ Rafa Do Cavaco/ Ratinho/ Silas Augusto/ Turko/ Zé Paulo Sierra",
+   "Intérprete: Igor Sorriso"
+  ],
+  "autores": "Biro Biro/ Fabio Souza/ Luis Jorge/ Maradona/ Rafa Do Cavaco/ Ratinho/ Silas Augusto/ Turko/ Zé Paulo Sierra",
+  "interprete": "Igor Sorriso",
+  "letra": [
+   "OLORUM, SUPREMO CRIADOR DO UNIVERSO",
+   "SEUS OLHOS SOFREM COM MEUS GESTOS",
+   "OH, MEU SENHOR",
+   "AGÔ, MEU PAI MAIOR... TANTO CAOS, DESTRUIÇÃO",
+   "NO AIYÊ, O TAMBOR VAI ECOAR",
+   "É PRECISO ACREDITAR NA GRANDEZA DE OBATALÁ",
+   "YAÔ, BELA MENINA... YAÔ (ÔÔ), A ESPERANÇA",
+   "ENTREGUE NOS BRAÇOS DE YEMANJÁ",
+   "NAS ÁGUAS PURIFICAR... ODOYÁ",
+   "DEUSA DO AMOR... MAMÃE OXUM",
+   "VENTO SOPRA E TRAZ A FORÇA DE OYÁ",
+   "NA PUREZA DE EWÁ, UM NOVO AMANHÃ",
+   "A CORAGEM VEM DE OBÁ, O SABER VEM DE NANÃ",
+   "Ê MULHER 'FEITA' NO PODER DA CRIAÇÃO",
+   "DAS ÁGUAS, DO SOLO, DA CHAMA SAGRADA",
+   "SOPRANDO OS SEGREDOS DA RENOVAÇÃO",
+   "COM A BÊNÇÃO DE ORUM, CLAREOU, CLAREOU",
+   "RITUAL, FEITIÇARIA NO AIYÊ UM NOVO DIA",
+   "SANTUÁRIO QUE DAS CINZAS RESSURGIU",
+   "NATUREZA EM HARMONIA ENTÃO SORRIU",
+   "LÁ VEM ELAS... GUERREIRAS... PODEROSAS YABÁS...",
+   "CARREGADA DE AXÉ",
+   "NOSSA MORADA RENASCERÁ",
+   "YABÁ CANTOU, O CHÃO ESTREMECEU",
+   "O CORPO ARREPIOU, A LÁGRIMA CORREU",
+   "OH! MÃE RAINHA, TE OFEREÇO NA AVENIDA",
+   "A MOCIDADE, EMOÇÃO DA MINHA VIDA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Edson Pereira",
+   "Presidente: Solange Cruz Bichara Rezende",
+   "Diretor de Carnaval: Comissão de Carnaval",
+   "Diretoria de Harmonia: Magno Oliveira",
+   "Mestre de Bateria: Mestre Sombra",
+   "Intérprete: Igor Sorriso",
+   "Coreógrafo da Comissão de Frente: Renan Rodrigues",
+   "Rainha de Bateria: Aline Oliveira",
+   "Mestre-Sala: Uilian Cesário",
+   "Porta-bandeira: Karina Zamparolli",
    "Resultado: 3ª colocada no Grupo Especial com 269,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23995",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23995"
  },
  "noite": "2020-02-22",
  "noiteNome": "Sábado, 22/02/2020",

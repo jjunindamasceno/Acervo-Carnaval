@@ -1,0 +1,162 @@
+{
+ "ano": 1975,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1975-02-09",
+   "nome": "Domingo, 09/02/1975",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1975/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Cidades feitas de memórias",
+     "carnavalesco": "Odair Leocádio (Capixaba)",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Nos confins de Vila Monte",
+     "carnavalesco": "Mário Barcellos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Quatro séculos de paixão - História do teatro brasileiro",
+     "carnavalesco": "Flávio Rangel",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "A festa do Círio de Nazaré",
+     "carnavalesco": "Almir Silva",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "O mundo fantástico do Uirapurú",
+     "carnavalesco": "Arlindo Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Macunaíma, herói de nossa gente",
+     "carnavalesco": "Hiran Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/1975/portela/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Imagens poéticas de Jorge de Lima",
+     "carnavalesco": "Alcione Barreto, José Rodrigues e Elói Machado",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Personagens marcantes dos carnavais cariocas",
+     "carnavalesco": "Sebastião Souza de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Zaquia Jorge, a vedete do subúrbio, estrela de Madureira",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/1975/imperio-serrano/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "O segredo das minas do Rei Salomão",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "A morte da porta-estandarte",
+     "carnavalesco": "Fernando Leão",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1975/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O grande decênio",
+     "carnavalesco": "Manuel Antônio Barroso",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

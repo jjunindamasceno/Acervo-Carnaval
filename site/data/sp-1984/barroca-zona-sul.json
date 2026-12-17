@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Antonio Canallonga",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,30 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Toninho de Carvalho"
+  ],
+  "autores": "Toninho de Carvalho",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VIAJEI",
+   "NOS MARES DA MINHA ILUSÃO",
+   "VI UM MUNDO ENCANTADO",
+   "QUE FASCINOU MEU CORAÇÃO",
+   "UM REINADO DE PUREZA",
+   "E SEUS PEIXES VOADORES",
+   "LINDAS MULHERES AO LUAR",
+   "OUVINDO OS POETAS TROVADORES",
+   "O PROFETA VIVIA",
+   "SEMPRE A DIZER",
+   "QUE ATLÂNTIDA UM DIA",
+   "IA DESAPARECER",
+   "UM MENSAGEIRO CANTOU",
+   "A PROFECIA SE REALIZOU",
+   "MAREOU, MAREOU",
+   "NO CANTAR DE JANAÍNA",
+   "O PARAÍSO DESPONTOU",
+   "LINDA BAHIA",
+   "O MANTO DA SUBLIME DIVINDADE",
+   "Ó MÃE AFRICANA SUA BELEZA",
+   "VIVERÁ ETERNIDADE",
+   "ABAETÉ, ITAPUÃ",
+   "VEM MOSTRAR SEU ESPLENDOR",
+   "O SEU CANTO SE FAZ CANTO",
+   "NA FORÇA DA MAGIA",
+   "A BATIDA DO TAMBOR",
+   "É HORA, É HORA",
+   "ESTRELA GUIOU",
+   "SIMBORA MEU POVO",
+   "A BARROCA CHEGOU."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Antonio Canallonga",
+   "Mestre de Bateria: Mestre Fubá",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 177,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1984/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1984",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1984\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1984)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=610",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=610"
  },
- "noite": "1984",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1984-03-04",
+ "noiteNome": "Domingo, 04/03/1984",
+ "ordem": 6
 }

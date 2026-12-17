@@ -1,0 +1,207 @@
+{
+ "ano": 1986,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1986-02-09",
+   "nome": "Domingo, 09/02/1986",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1986/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Herivelto Martins, tá na hora do samba que fala mais alto, que fala primeiro",
+     "carnavalesco": "Orlando Pereira e Milton Siqueira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Prata da noite - Homenagem a Grande Otelo",
+     "carnavalesco": "Oswaldo Jardim",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Bruxarias e estórias do arco da velha",
+     "carnavalesco": "Edmundo Braga e Paulino Espírito Santo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Eu quero",
+     "carnavalesco": "Renato Lage e Lílian Rabelo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "De alegria cantei, de alegria pulei, de três em três, pelo mundo rodei",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": "img/1986/vila-isabel/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Brazil com Z não seremos jamais, ou seremos?",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Morfeu no carnaval, a utopia brasileira",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "1986-02-10",
+   "nome": "Segunda-feira, 10/02/1986",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1986/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Cama, mesa e banho de gato",
+     "carnavalesco": "Wani Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O mundo é uma bola",
+     "carnavalesco": "Joãosinho Trinta e Viriato Ferreira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Assombrações",
+     "carnavalesco": "Arlindo Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Tijuca, cantos, recantos e encantos",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Caymmi mostra ao mundo o que a Bahia tem e a Mangueira também",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Tem que se tirar da cabeça aquilo que não se tem no bolso - Tributo a Fernando Pamplona",
+     "carnavalesco": "Ney Ayan, Mário Monteiro e Yarema Ostrower",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Deu a louca na História! E agora Stanislaw, como é que fica?",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Um jeito pra ninguém botar defeito",
+     "carnavalesco": "Fernando Alvarez",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1986/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

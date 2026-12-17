@@ -2,13 +2,13 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Angelina Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Pelas estradas da vida, sonhos e aventuras de um herói brasileiro",
- "carnavalesco": "",
+ "carnavalesco": "André Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Aquiles da Vila, Guiga Oliveira, Fabiano Sorriso, Jc Castilho, Marcus Boldrini, Rafa Crepaldi, Rapha Sp, Salgado Luz e Vaguinho",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Aquiles da Vila, Guiga Oliveira, Fabiano Sorriso, Jc Castilho, Marcus Boldrini, Rafa Crepaldi, Rapha Sp, Salgado Luz e Vaguinho",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "CANTA O GALO AO DESPERTAR, CHEGOU A HORA",
+   "ADEUS, JÁ VOU ME DESPEDIR, AMOR NÃO CHORA",
+   "CADA RETRATO QUE CARREGO NO PAINEL",
+   "TRAZ A SAUDADE QUE DEIXEI PELA DISTÂNCIA",
+   "ÔÔ ÔÔ MEU SÃO CRISTÓVÃO, SUAS MÃOS VÃO ME GUIAR",
+   "ÔÔ ÔÔ VIRGEM MARIA VENHA NOS ABENÇOAR",
+   "E NO VOLANTE O VENTO SOPRA O MEU ROSTO",
+   "FEITO UM AMANTE, AMENIZA MINHA DOR",
+   "EU LEVO SONHOS DO ASFALTO PARA O CAMPO",
+   "O HORIZONTE DE UM FUTURO PROMISSOR",
+   "VEM VER... A POEIRA LEVANTAR",
+   "NOS CAMINHOS DESSE CHÃO, MEU IRMÃO",
+   "PÉ NA ESTRADA VAMOS JUNTOS POR AÍ",
+   "PISA FUNDO QUE O DESTINO É LOGO ALI",
+   "CAI A NOITE, O CORPO PADECE",
+   "A LUA SEDUZ A RAZÃO",
+   "OLHO NO ESPELHO, VEJO A DAMA DE VERMELHO",
+   "TANTOS PERIGOS NAS \"CARONAS DA ILUSÃO\"",
+   "SIGO ADIANTE MESMO TÃO DISTANTE",
+   "CARREGO NA BAGAGEM A HERANÇA",
+   "TANTAS PROSAS VIVI, LINDAS ROSAS COLHI",
+   "\"ETA\" POVO FESTEIRO, CHORA VIOLA",
+   "SOMOS HERÓIS A DESBRAVAR ESSE MUNDÃO",
+   "AMOR... ABRA A PORTA \"PREU\" ENTRAR",
+   "CHAME AS CRIANÇAS, TÔ DE VOLTA AO NOSSO LAR",
+   "LÁ VOU EU (EU VOU), NAS CURVAS DESSE MEU BRASIL",
+   "LEVANDO NA BOLEIA A FLOR",
+   "RAZÃO DO MEU VIVER, VOU TE EMOCIONAR",
+   "QUANDO A ROSEIRA PASSAR"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: André Machado",
+   "Presidente: Angelina Basílio",
+   "Mestre de Bateria: Mestre Rafael Gordinho",
+   "Intérprete: Royce do Cavaco",
+   "Mestre-Sala: Marquinhos Costa",
+   "Porta-bandeira: Isabel Casagrande",
    "Resultado: 8ª colocada no Grupo Especial com 269,6 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/2018/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2018",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2018\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2018)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23786",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23786"
  },
- "noite": "2018",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "2018-02-09",
+ "noiteNome": "Sexta-feira, 09/02/2018",
+ "ordem": 6
 }

@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Uma Vida no Palco - Procópio Ferreira",
- "carnavalesco": "",
+ "carnavalesco": "Edson Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,64 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Carioca",
+   "Intérprete: Jaburu"
+  ],
+  "autores": "Carioca",
+  "interprete": "Jaburu",
+  "letra": [
+   "NUM REINO ENCANTADO",
+   "UMA LINDA FADA APARECEU",
+   "BATENDO SUA VARINHA NUMA PEDRA",
+   "UM NOVO ASTRO NASCEU",
+   "PARA O MUNDO TEATRAL",
+   "NUM TURBILHÃO DE ALEGRIA",
+   "ONDE TUDO É DIVINAL",
+   "ONDE TUDO É FANTASIA",
+   "JOÃO ÁLVARO DE JESUS QUENTAL FERREIRA",
+   "SÍMBOLO DA COMUNICAÇÃO",
+   "GLÓRIA DA CULTURA BRASILEIRA",
+   "A ARTE FEZ MORADA EM SEU CORAÇÃO",
+   "EM CADA ATO QUE VIVIA",
+   "SEU DESEMPENHO SE MODIFICAVA",
+   "EM PÉ A PLATÉIA O APLAUDIA",
+   "SEU CARINHO COM O PÚBLICO AUMENTAVA",
+   "HOJE EM PLENO CARNAVAL",
+   "DESCEMOS A AVENIDA COLORIDA",
+   "DEUS LHE PAGUE FOI SENSACIONAL",
+   "PROCÓPIO FERREIRA HOJE É RELICÁRIO NACIONAL",
+   "LÁ, LÁ, LÁ, LÁ, LÁ, LÁ",
+   "LÁ, LÁ, LÁ, LÁ, LÁ, LÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Edson Machado",
+   "Presidente: Juarez da Cruz",
+   "Mestre de Bateria: Mestre Gilberto Bonga",
+   "Intérprete: Jaburu",
+   "Mestre-Sala: Lima",
+   "Porta-bandeira: Olga",
    "Resultado: 3ª colocada no Grupo Especial (à época, Grupo 1) com 90,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1977/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1977",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1977\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1977)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=310",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=310"
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",

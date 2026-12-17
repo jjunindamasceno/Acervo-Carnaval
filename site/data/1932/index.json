@@ -1,0 +1,77 @@
+{
+ "ano": 1932,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Organizado Pelo \"Mundo Sportivo\"",
+ "nota": "O jornal \"Mundo Sportivo\", dirigido pelo jornalista Mário Filho, resolve organizar o primeiro torneio de escolas de samba. Como os corsos passavam no domingo, os ranchos na segunda e as grandes sociedades na terça, não havia local para as escolas na avenida Rio Branco, local oficial dos desfiles de carnaval. Escolheu-se então a Praça XI.",
+ "noites": [
+  {
+   "id": "1932-02-07",
+   "nome": "Domingo, 07/02/1932",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1932/resultado/",
+   "escolas": [
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Na Floresta",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "segunda-linha-do-estacio",
+     "nome": "Segunda Linha do Estácio",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "vai-como-pode",
+     "nome": "Vai como pode",
+     "enredo": "Carnaval Moderno",
+     "carnavalesco": "Antônio Caetano",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "para-o-ano-sai-melhor",
+     "nome": "Para o ano sai melhor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    }
+   ]
+  }
+ ]
+}

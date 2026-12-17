@@ -1,0 +1,196 @@
+{
+ "ano": 2002,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2002-02-10",
+   "nome": "Domingo, 10/02/2002",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2002/resultado/",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Guapimirim, paraíso ecológico abençoado pelo Dedo de Deus",
+     "carnavalesco": "Sônia Regina, Lane Santana, Nonato Trinta e Edvar Rachid",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Deu pra ti! Tô em alto astral! Tô com Porto Alegre, trilegal!",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "O sol brilha eternamente sobre o mundo de língua portuguesa",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": "img/2002/unidos-da-tijuca/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Os papagaios amarelos nas terras encantadas do Maranhão",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2002/grande-rio/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Os encantos da Costa do Sol",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Asas de um sonho. Viajando com o Salgueiro, o orgulho de ser brasileiro...",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2002/salgueiro/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O Brasil dá o ar da sua graça. De Ícaro a Rubem Berta, o ímpeto de voar",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2002-02-11",
+   "nome": "Segunda-feira, 11/02/2002",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2002/resultado/",
+   "escolas": [
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Serra acima, rumo a terra dos Coroados",
+     "carnavalesco": "Caê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Brazil com Z é pra cabra da peste, Brasil com S é nação do Nordeste",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Aclamação e coroação do Imperador da Pedra do Reino: Ariano Suassuna",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "O Grande Circo Místico",
+     "carnavalesco": "Renato Lage e Márcia Lávia",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Goitacazes... Tupi or not tupi in a south american way",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Viradouro, Viramundo, rei do mundo",
+     "carnavalesco": "Chiquinho Spinoza",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Amazonas, esse desconhecido. Delírios e verdades do Eldorado Verde",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

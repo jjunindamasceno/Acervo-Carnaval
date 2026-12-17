@@ -2,7 +2,7 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "José Manoel Gaspar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: COMPOSITORES: DidI/ Turko/ Paulinho Miranda",
+   "Intérprete: Daniel Collete"
+  ],
+  "autores": "COMPOSITORES: DidI/ Turko/ Paulinho Miranda",
+  "interprete": "Daniel Collete",
+  "letra": [
+   "VEM PRA VER",
+   "NOSSA FAMÍLIA REUNIDA",
+   "EU E VOCÊ, COM A X9 NA AVENIDA",
+   "NA FESTA DO CARNAVAL",
+   "FAZENDO UM ALERTA GERAL",
+   "PARA O PLANETA NÃO AQUECER",
+   "NOSSAS FLORESTAS, NOSSO PULMÃO",
+   "DESTRUIÇÃO PRA QUÊ!",
+   "ALTERAÇÕES QUE TRANSFORMARAM NOSSO CLIMA",
+   "CAUSANDO TANTAS CONSEQÜÊNCIAS",
+   "À NOSSA EXISTÊNCIA",
+   "NÃO POLUIR O NOSSO AR... Ô, Ô, Ô, Ô",
+   "ÁGUA DA FONTE PRA BEBER",
+   "UM SOLO DE PLANTAR, BOM DE COLHER",
+   "É MELHOR PARAR",
+   "NÃO CUSTA NADA REFLETIR",
+   "O MAL QUE SEMPRE VAI CAUSAR",
+   "JOGANDO LIXO POR AÍ",
+   "É TEMPO SIM DE RECICLAR",
+   "PARA SALVAR O AMANHÃ",
+   "A SOLUÇÃO ESTÁ NA MENTE SÃ",
+   "EM NÃO DESPERDIÇAR, A ÁGUA PODE TER UM FIM",
+   "SABEDORIA AO EXPLORAR, PRA ENERGIA PRODUZIR",
+   "DEPENDE SÓ DE NÓS O EQUILÍBRIO AMBIENTAL",
+   "RESPONSABILIDADE SOCIAL",
+   "OH! MÃE TERRA, PERDOAI",
+   "OS SEUS FILHOS SEM AMOR",
+   "É PRECISO PRESERVAR",
+   "O MUNDO QUE DEUS CRIOU."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Raul Diniz",
+   "Nº de Alas: 25",
+   "Presidente: José Manoel Gaspar",
+   "Mestre de Bateria: Mestre Augusto",
+   "Intérprete: Daniel Collete",
+   "Rainha de Bateria: Priscila Reis",
+   "Mestre-Sala: João Carlos Camargo",
+   "Porta-bandeira: Ana Paula Reis",
    "Resultado: 6ª colocada no Grupo Especial com 88,75 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/2008/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2008",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2008\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2008)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22152",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22152"
  },
  "noite": "2008-02-02",
  "noiteNome": "Sábado, 02/02/2008",

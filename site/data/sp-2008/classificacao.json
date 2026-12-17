@@ -3,22 +3,22 @@
  "vai-vai": {
   "pos": 1,
   "pontos": "90,00",
-  "obs": "Harmonia (30,00 pts)"
+  "desempate": "Harmonia (30,00 pts)"
  },
  "mocidade-alegre": {
   "pos": 2,
   "pontos": "90,00",
-  "obs": "Harmonia (29,75 pts)"
+  "desempate": "Harmonia (29,75 pts)"
  },
  "unidos-de-vila-maria": {
   "pos": 3,
   "pontos": "89,75",
-  "obs": "Harmonia (30,00 pts)"
+  "desempate": "Harmonia (30,00 pts)"
  },
  "rosas-de-ouro": {
   "pos": 4,
   "pontos": "89,75",
-  "obs": "Harmonia (29,75 pts)"
+  "desempate": "Harmonia (29,75 pts)"
  },
  "tom-maior": {
   "pos": 5,
@@ -31,12 +31,12 @@
  "mancha-verde": {
   "pos": 7,
   "pontos": "88,50",
-  "obs": "Bateria (30,00 pts)"
+  "desempate": "Bateria (30,00 pts)"
  },
  "nene-de-vila-matilde": {
   "pos": 8,
   "pontos": "88,50",
-  "obs": "Bateria (29,75 pts)"
+  "desempate": "Bateria (29,75 pts)"
  },
  "imperio-de-casa-verde": {
   "pos": 9,
@@ -45,12 +45,12 @@
  "perola-negra": {
   "pos": 10,
   "pontos": "87,50",
-  "obs": "Harmonia (29,25 pts)"
+  "desempate": "Harmonia (29,25 pts)"
  },
  "gavioes-da-fiel": {
   "pos": 11,
   "pontos": "87,50",
-  "obs": "Harmonia (29,00 pts)"
+  "desempate": "Harmonia (29,00 pts)"
  },
  "academicos-do-tucuruvi": {
   "pos": 12,

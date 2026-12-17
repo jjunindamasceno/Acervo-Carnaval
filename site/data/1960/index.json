@@ -1,0 +1,160 @@
+{
+ "ano": 1960,
+ "fonte": "Galeria do Samba",
+ "grupo": "Supercampeonato",
+ "nota": "O carnaval de 1960, que seria o último a ter o Rio de Janeiro como Capital da República, trouxe mudanças para o desfile das escolas de samba. Em virtude de os desfiles em 1959 terem terminado por volta das 13h da segunda-feira de carnaval, a AESB (Associação das Escolas de Samba do Brasil) resolveu dividir as escolas em três grupos. O primeiro, ainda chamado Supercampeonato, com as doze principais escolas, foi realizado na Av. Rio Branco. Um grupo intermediário - chamado oficialmente de Campeonato \"Câmara do Distrito Federal - contou com a participação das últimas colocadas no Supercampeonato anterior e das primeiras classificadas no campeonato da Praça XI em 59. Essas escolas desfilaram na A.v Presidente vargas, num tablado armado entre a Rua Uruguaiana e Av. Rio Branco. O desfile do grupo inferior, com as demais escolas de samba, foi chamado de Campeonato \"Departamento de Turismo e Certames\", e aconteceu na Praça XI. A apuração das notas do julgamento do Supercampeonato aconteceu no dia 03 de março. A informação de que, de acordo com o regulamento, todas as escolas, com exceção do Acadêmicos do Salgueiro, perderiam pontos por terem atrasado o início de seus desfiles gerou uma enorme briga, envolvendo sambistas, funcionários do Departamento de Turismo e a polícia presente. Acalmados os ânimos, resolveu-se apurar somente os pontos positivos, deixando a questão dos pontos negativos para uma ocasião posterior. Dessa forma, a Portela foi declarada campeã, lugar que caberia ao Salgueiro, caso o regulamento fosse aplicado. No dia seguinte, em nova reunião, as cinco primeiras colocadas decidiram em consenso anular o julgamento e dividir entre elas, em partes iguais, a premiação do concurso.",
+ "noites": [
+  {
+   "id": "1960-02-28",
+   "nome": "Domingo, 28/02/1960",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1960/resultado/",
+   "escolas": [
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Quilombo dos Palmares",
+     "carnavalesco": "Fernando Pamplona, Arlindo Rodrigues e Newton de Sá",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "aprendizes-da-boca-do-mato",
+     "nome": "Aprendizes da Boca do Mato",
+     "enredo": "Rui Barbosa na conferência de Haia",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Jóias da primavera",
+     "carnavalesco": "Maza",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Frases Célebres da História",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Rio, capital eterna do samba ou Rio, cidade eterna",
+     "carnavalesco": "Djalma Wogel",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Medalhas e brasões",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-capela",
+     "nome": "Unidos da Capela",
+     "enredo": "Produtos e Costumes de Nossa Terra",
+     "carnavalesco": "João Moleque",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "aprendizes-de-lucas",
+     "nome": "Aprendizes de Lucas",
+     "enredo": "José Bonifácio, Patriarca da Independência",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "A um passo da glória",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Regência prima",
+     "carnavalesco": "Augusto de Almeida",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Carnaval de Todos os Tempos ou Glória ao Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Ato da aclamação",
+     "carnavalesco": "João Jerônimo (Moreno)",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

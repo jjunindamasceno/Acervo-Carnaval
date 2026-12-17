@@ -1,0 +1,195 @@
+{
+ "ano": 1984,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1984-03-03",
+   "nome": "Sábado, 03/03/1984",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1984/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Salamaleikum, a epopéia dos insubmissos malês",
+     "carnavalesco": "Luiz Carlos Cruz",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "9215",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "A visita da nobreza do riso a Chico Rei, num palco nem sempre iluminado",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Skindô, skindô",
+     "carnavalesco": "Arlindo Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Quem Pode, Pode, quem não Pode ...",
+     "carnavalesco": "Geraldo Cavalcante",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Contos de Areia",
+     "carnavalesco": "Edmundo Braga e Paulino Espírito Santo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Foi malandro, é",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "1984-03-04",
+   "nome": "Domingo, 04/03/1984",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1984/resultado/",
+   "escolas": [
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Quem é você?",
+     "carnavalesco": "Sílvio Cunha",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Oferendas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Mamãe eu quero Manaus",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Pra tudo se acabar na quarta-feira",
+     "carnavalesco": "Fernando Costa",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Alô Mamãe",
+     "carnavalesco": "Rosa Magalhães e Lícia Lacerda",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O gigante em berço esplêndido",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Yes, Nós Temos Braguinha",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

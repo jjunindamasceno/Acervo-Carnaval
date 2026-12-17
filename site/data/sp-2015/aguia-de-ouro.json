@@ -2,13 +2,13 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
  ],
  "enredo": "Brasil e Japão: 120 anos de união!",
- "carnavalesco": "",
+ "carnavalesco": "Cebola e Amarildo de Mello",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: SERGINHO DO PORTO, CHANEL DA VILA, IVANZINHO, PELEZINHO AHA e DOUGLINHAS",
+   "Intérprete: Douglinhas Aguiar"
+  ],
+  "autores": "SERGINHO DO PORTO, CHANEL DA VILA, IVANZINHO, PELEZINHO AHA e DOUGLINHAS",
+  "interprete": "Douglinhas Aguiar",
+  "letra": [
+   "SUPERAÇÃO",
+   "RENASCEU DAS CINZAS A NOVA NAÇÃO",
+   "HOJE É MODERNIDADE",
+   "GUERREIROS DA CRIAÇÃO",
+   "NO CORPO SE GUARDA O TESOURO, CUIDAR É PRESERVAR",
+   "COLHER E SEMEAR OS FRUTOS DA MÃE NATUREZA",
+   "E COM LEVEZA PARA SEMPRE DESFRUTAR",
+   "É O ELO PRA PURIFICAR",
+   "RITUAIS DE FÉ A MEDITAR",
+   "A MENTE E A ALMA EQUILIBRAR",
+   "RESPEITO À VIDA RELIGIÃO",
+   "É PAZ NO CORAÇÃO",
+   "AGRADECER AOS DEUSES",
+   "LOUVAR E SEMPRE CELEBRAR",
+   "EM FORMA DE ARTE UNINDO O FOLCLORE",
+   "É CULTURA POPULAR",
+   "E ASSIM DE GOL EM GOL",
+   "VIROU PAIXÃO, ETERNIZOU",
+   "OS LAÇOS DESSA UNIÃO",
+   "FESTEJAR",
+   "E MOSTRAR AO MUNDO INTEIRO",
+   "MAIS UM SAMBA VERDADEIRO",
+   "NO CARNAVAL DE ASAKUSA",
+   "EXPLODE ALEGRIA NUM SÓ CORAÇÃO",
+   "ETERNA ALIANÇA BRASIL E JAPÃO",
+   "VOA ÀGUIA VAI BUSCAR",
+   "O SONHO DE SER CAMPEÃ"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Cebola e Amarildo de Mello",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Douglinhas Aguiar",
+   "Coreógrafo da Comissão de Frente: Robson Bernardino",
+   "Rainha de Bateria: Cinthia Santos",
+   "Mestre-Sala: Kawan Alcides",
+   "Porta-bandeira: Ana Paula Reis",
    "Resultado: 4ª colocada no Grupo Especial com 269.3 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2015/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2015",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2015\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2015)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23518",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23518"
  },
  "noite": "2015-02-13",
  "noiteNome": "Sexta-feira, 13/02/2015",

@@ -1,0 +1,473 @@
+{
+ "ano": 1949,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Oficial",
+ "nota": "O desfile considerado oficial, com apoio do governo do DF, o das escolas filiadas à Federação Brasileira das Escolas de Samba, aconteceu na Av. Presidente Vargas, em frente à escola Rivadávia Corrêa. Trinta e seis escolas se apresentaram para a comissão julgadora. Um segundo desfile, este sem apoio oficial, aconteceu na Praça XI, no mesmo dia 27 de fevereiro, reunindo as escolas filiadas à União Geral das Escolas de Samba do Brasil. A escola de samba Cada Ano Sai Melhor não participou de qualquer desfile em virtude de um acidente no morro de São Carlos que deixou cerca de 20 feridos.",
+ "noites": [
+  {
+   "id": "1949-02-27",
+   "nome": "Domingo, 27/02/1949",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1949/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-itambi",
+     "nome": "Unidos do Itambí",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-lagoa",
+     "nome": "Unidos da Lagoa",
+     "enredo": "Favela dos meus amores",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "vitoria-de-bento-ribeiro",
+     "nome": "Vitória de Bento Ribeiro",
+     "enredo": "Progresso de Volta Redonda",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "paraiso-das-morenas",
+     "nome": "Paraíso das Morenas",
+     "enredo": "Conferência de Haia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-dos-casados",
+     "nome": "União dos Casados",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-santo-amaro",
+     "nome": "Unidos de Santo Amaro",
+     "enredo": "Primavera do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "coracoes-da-liberdade",
+     "nome": "Corações da Liberdade",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "irmaos-unidos-do-catete",
+     "nome": "Irmãos Unidos do Catete",
+     "enredo": "Música e poesia",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-da-colina",
+     "nome": "Império da Colina",
+     "enredo": "Marcílio Dias",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "coracoes-unidos-da-favela",
+     "nome": "Corações Unidos da Favela",
+     "enredo": "Professores do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "floresta-do-andarai",
+     "nome": "Floresta do Andaraí",
+     "enredo": "Tudo é Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "aprendizes-de-lucas",
+     "nome": "Aprendizes de Lucas",
+     "enredo": "Salve o pandeiro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "azul-e-branco-de-bonsucesso",
+     "nome": "Azul e Branco de Bonsucesso",
+     "enredo": "Asas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "trovadores-do-maracana",
+     "nome": "Trovadores do Maracanã",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "imperio-do-andarai",
+     "nome": "Império do Andaraí",
+     "enredo": "Tudo é possível",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "unidos-do-grajau",
+     "nome": "Unidos do Grajaú",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Pedro Américo, a glória da pintura brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "uniao-primeira",
+     "nome": "União Primeira",
+     "enredo": "Homenagem aos heróis da aviação brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "unidos-do-salgueiro",
+     "nome": "Unidos do Salgueiro",
+     "enredo": "Maravilhas do Brasil ou Despedida da primavera",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "O samba no Rio de Janeiro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "Ouro Negro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "unidos-de-cordovil",
+     "nome": "Unidos de Cordovil",
+     "enredo": "Homenagem a Barroso",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "unidos-do-outeiro",
+     "nome": "Unidos do Outeiro",
+     "enredo": "Brasil de outrora",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Exaltação à Tiradentes",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "recreio-de-sao-carlos",
+     "nome": "Recreio de São Carlos",
+     "enredo": "Uma lavagem na igreja do Senhor do Bonfim",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "uniao-da-braz-de-pina",
+     "nome": "União da Braz de Pina",
+     "enredo": "Pesca Nordeste",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 26
+    },
+    {
+     "slug": "manda-quem-pode",
+     "nome": "Manda quem pode",
+     "enredo": "Festa da uva no Rio Grande",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 27
+    },
+    {
+     "slug": "orgulho-de-cordovil",
+     "nome": "Orgulho de Cordovil",
+     "enredo": "Morreu mas venceu",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 28
+    },
+    {
+     "slug": "imperio-do-quitungo",
+     "nome": "Império do Quitungo",
+     "enredo": "Execução de Tiradentes",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 29
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Proclamador da República",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 30
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "Noite de samba",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 31
+    },
+    {
+     "slug": "boemios-do-andarai",
+     "nome": "Boêmios do Andaraí",
+     "enredo": "Uma história do Amazonas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 32
+    },
+    {
+     "slug": "indios-do-acau",
+     "nome": "Índios do Acaú",
+     "enredo": "Romance de Ubirajara, a história de um índio",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 33
+    },
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Homenagem à Marinha",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 34
+    },
+    {
+     "slug": "unidos-de-campo-grande",
+     "nome": "Unidos de Campo Grande",
+     "enredo": "O sertão carioca em foco",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 35
+    },
+    {
+     "slug": "estrela-de-ouro",
+     "nome": "Estrela de Ouro",
+     "enredo": "Trovadores cariocas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 36
+    },
+    {
+     "slug": "sem-voce-vivo-bem",
+     "nome": "Sem Você Vivo Bem",
+     "enredo": "Uma dama num paraíso",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 37
+    },
+    {
+     "slug": "cada-ano-sai-melhor",
+     "nome": "Cada Ano Sai Melhor",
+     "enredo": "Orgulho-me de ser brasileiro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 38
+    }
+   ]
+  }
+ ]
+}

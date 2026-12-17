@@ -2,13 +2,13 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Serdan",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Bahia, da Fé ao Profano",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Wladi Nascimento/ Edinho Gomes/ Myngal/ Felipe Mussili/ Gilson Bernini",
+   "Intérprete: Fredy Vianna"
+  ],
+  "autores": "Wladi Nascimento/ Edinho Gomes/ Myngal/ Felipe Mussili/ Gilson Bernini",
+  "interprete": "Fredy Vianna",
+  "letra": [
+   "AXÉ... ABRE OS CAMINHOS",
+   "NO BALANÇO DESSE MAR",
+   "NOSSO CORTEJO TEM ENCANTO E MAGIA",
+   "\"MAINHA\" VEIO ME ABENÇOAR",
+   "NA PAZ DE OXALÁ, SAGRADA BAHIA",
+   "REZEI PRO SANTO, PEDI NO GONGÁ",
+   "DEIXEI AS VELAS PRO MEU ORIXÁ",
+   "EU TÔ COM A GUIA NO PESCOÇO",
+   "E O PATUÁ NO BOLSO",
+   "MINHA FÉ VAI ME GUIAR",
+   "EPARREY OYÁ ODOYÁ... EPARREY OYÁ ODOYÁ",
+   "ORAIEIÊ Ô MAMÃE OXUM",
+   "TEM BAIANA ENFEITADA, PERFUMADA PRA SAMBAR",
+   "LAROYÊ EXU EMOJUBÁ... LAROYÊ EXU EMOJUBÁ",
+   "ÁGUA DE CHEIRO NA LAVAGEM DO BONFIM",
+   "BOM JESUS DO NAVEGANTES",
+   "FIRMEI PONTO NO ALTAR",
+   "TEM ENERGIA NO BATUQUE DO TAMBOR",
+   "É UM LEGADO MINHA ANCESTRALIDADE",
+   "AS DIVINDADES CONDUZINDO A EMBARCAÇÃO",
+   "FESTEJAR É TRADIÇÃO \"BAIANIDADE\"",
+   "BOTA DENDÊ QUE MEU SAMBA VEM NO CHEIRO",
+   "É SABOROSO O TABULEIRO DE IAIÁ",
+   "VEM BRINDAR, PURIFICAR A ALMA E O CORAÇÃO",
+   "SENTIR NA PELE A PURA EMOÇÃO",
+   "\"DESCER SAMBANDO\" A SWINGUEIRA",
+   "JÁ ME BENZI, EMBARQUEI NESSA LEVADA",
+   "MEU AMULETO É A \"FITINHA ABENÇOADA\"",
+   "FELICIDADE TÁ NO SOM DE SALVADOR",
+   "O CORPO GINGA NAS LADEIRAS DO PELÔ",
+   "MEU VERDE BRANCO É PAIXÃO PRA VIDA INTEIRA",
+   "MANCHA GUERREIRA!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Comissão de Carnaval",
+   "Presidente: Serdan",
+   "Intérprete: Fredy Vianna",
+   "Mestre-Sala: Marcelo Silva",
+   "Porta-bandeira: Adriana Gomes",
    "Resultado: 14ª colocada no Grupo Especial com 268,9 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/21/samba/2025/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2025",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2025\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2025)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24483",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24483"
  },
  "noite": "2025-02-28",
  "noiteNome": "Sexta-feira, 28/02/2025",

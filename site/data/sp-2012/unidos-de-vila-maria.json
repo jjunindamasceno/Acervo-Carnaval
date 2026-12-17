@@ -2,7 +2,7 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "Paulo Sérgio Ferreira - \"Serginho\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Nininho/ Yhai/ Professor Wal/ Russo/ Moleque Pará",
+   "Intérprete: Nego"
+  ],
+  "autores": "Nininho/ Yhai/ Professor Wal/ Russo/ Moleque Pará",
+  "interprete": "Nego",
+  "letra": [
+   "DIVINO ARTESÃO",
+   "O CRIADOR DO UNIVERSO",
+   "FEZ O PRIMEIRO HOMEM, A SUBLIME CRIAÇÃO",
+   "DA POEIRA DAS ESTRELAS, FILHOS DESTE CHÃO",
+   "CHAMA ARDENTE É FOGO, CLAREIA A EVOLUÇÃO",
+   "PRA SEMEAR, COLHER, COMPARTILHAR",
+   "E DIZER NÃO À COVARDIA",
+   "VAMOS DAR AS MÃOS NOSSA FAMÍLIA",
+   "FAZER NA AVENIDA A CORRENTE DE FÉ",
+   "BATE FORTE NO TAMBOR, AXÉ!",
+   "NO SOM DO BATUQUE, EU VOU",
+   "NO COMPASSO DO SAMBA, EU “TÔ”... PODE APLAUDIR!",
+   "A MÃO QUE FAZ A GUERRA",
+   "LEVANTA A BANDEIRA DA PAZ E DO AMOR",
+   "MÃOS QUE FALAM, CONDUZEM",
+   "ENGRANDECEM O MEU VIVER",
+   "O FUTURO EM NOSSAS MÃOS",
+   "NA INTERNET ON-LINE COM VOCÊ",
+   "RETALHOS VÃO SE TRANSFORMAR",
+   "NO ARTESANATO BRASILEIRO",
+   "TRAGO BORDADO NO MEU PAVILHÃO",
+   "UM GESTO DE IGUALDADE E UNIÃO",
+   "Ó PAI, ABENÇOAI AS MÃOS QUE FAZEM CARNAVAL",
+   "E QUE A MAGIA DO ARTISTA",
+   "CONQUISTE A ALMA DO SAMBISTA",
+   "QUEM É VILA MARIA, LEVANTE AS MÃOS",
+   "É A FORÇA INFINITA DA CRIAÇÃO",
+   "A BATUCADA É RAIZ VERDADEIRA",
+   "SOU COMUNIDADE VALENTE, GUERREIRA"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Chico Spinoza",
+   "Presidente: Paulo Sérgio Ferreira - \"Serginho\"",
+   "Mestre de Bateria: Mestre Mi",
+   "Intérprete: Nego",
+   "Rainha de Bateria: Priscila Bonifácio",
+   "Mestre-Sala: Rodrigo",
+   "Porta-bandeira: Marina",
    "Resultado: 5ª colocada no Grupo Especial com 159,5 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/2012/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2012",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2012\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2012)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23265",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23265"
  },
  "noite": "2012-02-18",
  "noiteNome": "Sábado, 18/02/2012",

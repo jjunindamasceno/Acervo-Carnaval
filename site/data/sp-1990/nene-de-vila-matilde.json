@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Ney do Cavaco/ Filé/ Ricardo/ Jowilson"
+  ],
+  "autores": "Ney do Cavaco/ Filé/ Ricardo/ Jowilson",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VIAJANDO",
+   "E ABRAÇANDO A IMAGINAÇÃO",
+   "ME TRANSPORTEI A UM MUNDO ENCANTADO",
+   "COM TANTAS MARAVILHAS DEPAREI",
+   "CAMINHANDO ATRAVÉS DOS TEMPOS",
+   "QUE FASCINAÇÃO!",
+   "O HOMEM RESPEITANDO A VIDA",
+   "DESDE SUA CRIAÇÃO",
+   "EU DIVAGUEI...",
+   "PELA TERRA, PELO CÉU E PELO MAR",
+   "E COM O FOGO QUE O HOMEM DESCOBRIU",
+   "ILUMINEI MEU CAMINHAR",
+   "E ENCONTREI MAIS ENCANTO E MAGIA",
+   "GLADIADORES QUE LUTAVAM PELA PAZ",
+   "NO AVANÇO DA TECNOLOGIA",
+   "PORÉM, SEM AGREDIR A NATUREZA",
+   "MAS QUE ORGULHO! QUE BELEZA!",
+   "O PROGRESSO RESPEITANDO A ECOLOGIA",
+   "SEM A FOME... SEM A GUERRA...",
+   "SÓ O AMOR",
+   "A MISCIGENAÇÃO EM TODA A TERRA",
+   "QUE ESPLENDOR!",
+   "AH! SE A HUMANIDADE",
+   "NA REALIDADE UNISSE OS CORAÇÕES",
+   "E COM A FORÇA DA ALEGRIA",
+   "FIZESSE NO MUNDO TAIS TRANSFORMAÇÕES",
+   "COMO O CARNAVAL A NOVA ERA",
+   "SERIA A FONTE DAS REALIZAÇÕES",
+   "E A NENÊ",
+   "SERIA DO MUNDO A ESTRELA GUIA",
+   "MOSTRANDO QUE RESPEITO É BOM!",
+   "E EU GOSTO",
+   "ATÉ MESMO NA FOLIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre de Bateria: Mestre Claudemir Romano",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 8ª colocada no Grupo Especial com 263,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1542",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1542"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

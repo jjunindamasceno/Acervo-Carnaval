@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Magali dos Santos",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores: Mumu/ Luciano/ Celson/ Xande",
+   "Intérprete: Marquinhos Trindade"
+  ],
+  "autores": "Compositores: Mumu/ Luciano/ Celson/ Xande",
+  "interprete": "Marquinhos Trindade",
+  "letra": [
+   "SOU EU, O TREVO QUE DESPONTA NA AVENIDA",
+   "NESTE CENÁRIO ATUA A MAIS QUERIDA",
+   "CONTANDO A VOCÊ",
+   "A INTRODUÇÃO DESTA LINGUAGEM",
+   "O ECOAR DO TAMBOR",
+   "REVELAVA O JEITO DOS AFRICANOS",
+   "E ATRAVÉS DA FUMAÇA",
+   "O ÍNDIO TAMBÉM SE EXPRESSAVA",
+   "DANDO INÍCIO À EVOLUÇÃO, ÔÔÔ",
+   "E ASSIM MUITO TEMPO PASSOU",
+   "GRAHAM BELL INVENTOU O TELEFONE",
+   "DOM PEDRO, ENCANTADO COM ESSA NOVIDADE",
+   "TROUXE AO BRASIL E VIROU REALIDADE",
+   "AÍ TODOS VIVEM A TELEFONAR",
+   "TRATANDO DE VÁRIOS ASSUNTOS SEM FIM",
+   "E HÁ QUEM FOFOQUE, PRO TEMPO PASSAR",
+   "NESSE PAPO A AMIZADE SE DÁ",
+   "HOJE MUITOS SERVIÇOS COM INFORMAÇÕES",
+   "UTILIDADES SEM LOCOMOÇÃO",
+   "BUSCAMOS MAIS PRATICIDADE",
+   "DISCAMOS ATÉ PRA DINHEIRO",
+   "PREVER FUTURO E SORTE NO AMOR",
+   "VOU CONECTAR...",
+   "PELA INTERNET FAZEMOS TUDO",
+   "PODEMOS ABRAÇAR O MUNDO",
+   "E VER O MEU TREVO LÁ",
+   "MAS SE QUISER OUVIR BOM SAMBA",
+   "DISQUE CAMISA GENTE BAMBA",
+   "QUE A BATERIA VAI TE CONQUISTAR",
+   "SE O TELEFONE TOCAR",
+   "E ALGUÉM PERGUNTAR",
+   "É SÓ RESPONDER",
+   "SOU VERDE E BRANCO, LINHA DIRETA COM VOCÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Armando Barbosa",
+   "Presidente: Magali dos Santos",
+   "Mestre de Bateria: Mestre Neno",
+   "Intérprete: Marquinhos Trindade",
    "Resultado: 11ª colocada no Grupo Especial"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/16/samba/2005/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2005",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2005\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2005)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1638",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1638"
  },
  "noite": "2005-02-05",
  "noiteNome": "Sábado, 05/02/2005",

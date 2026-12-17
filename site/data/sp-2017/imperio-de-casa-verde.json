@@ -2,13 +2,13 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre Furtado",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Paz. O Império da nova era",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Freitas",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Turko/ Aquiles da Vila/ Maradona/ Chanel/ Wagner/ Paulinho/ Jc Castilho/ Tinga/ Silas Augusto",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Turko/ Aquiles da Vila/ Maradona/ Chanel/ Wagner/ Paulinho/ Jc Castilho/ Tinga/ Silas Augusto",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "ECOOU...",
+   "ACORDE EM DUETOS MUSICAIS",
+   "VEM DO ARAUTO A MENSAGEM DE PAZ",
+   "É NOVA ERA...EM PLENA EVOLUÇÃO",
+   "UM ANJO QUE ME GUIA, VOU BUSCANDO A ENERGIA",
+   "NA LUZ VAI A NOITE VEM O DIA",
+   "SEDUZ OS CORAÇÕES",
+   "COM PROTEÇÃO DOS NOSSOS GUARDIÕES",
+   "MÃE NATUREZA SUA RIQUEZA, PRECISAMOS PRESERVAR",
+   "PROS NOSSOS FILHOS NO FUTURO DESFRUTAR",
+   "CONTAGIA O FOGO DA PAIXÃO",
+   "EM LINDAS ÁGUAS VOU ME BANHAR",
+   "TERRA ONDE BROTA PLANTAÇÃO",
+   "A PUREZA DESSE AR HARMONIZA MEU LUGAR",
+   "ABRA O CORAÇÃO",
+   "FAÇA O SEU LINDO GESTO DE AMOR",
+   "JUSTIÇA E IGUALDADE",
+   "PLANTANDO A SEMENTE DA FRATERNIDADE...",
+   "ASSIM HÁ DE BRILHAR UM NOVO MUNDO",
+   "FEITO UMA PRECE DE CRIANÇA",
+   "E DE ALMA LAVADA CANTAR, NUMA SÓ VOZ",
+   "IMPÉRIO...SEUS FILHOS DE MÃOS DADAS NA AVENIDA",
+   "MEU MAIOR TESOURO É A VIDA",
+   "E O DESEJO DO MEU CARNAVAL",
+   "SOU CASA VERDE PAIXÃO E AMOR",
+   "JUNTOS NUM SÓ IDEAL",
+   "VAMOS ERGUER ESSA BANDEIRA",
+   "CLAMANDO PELA PAZ UNIVERSAL"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Freitas",
+   "Presidente: Alexandre Furtado",
+   "Mestre de Bateria: Robson Zoinho",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Rainha de Bateria: Valeska Reis",
+   "Mestre-Sala: Rodrigo Antonio",
+   "Porta-bandeira: Jéssica Gioz",
    "Resultado: 4ª colocada no Grupo Especial com 269,4 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2017/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2017",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2017\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2017)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23689",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23689"
  },
  "noite": "2017-02-25",
  "noiteNome": "Sábado, 25/02/2017",

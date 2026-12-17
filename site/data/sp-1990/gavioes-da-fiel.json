@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Homem Nasceu Para Voar",
- "carnavalesco": "",
+ "carnavalesco": "Caio, Minoru e Tina",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Pantera/ Rogério P.C.",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Pantera/ Rogério P.C.",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "SONHEI, SONHEI VOANDO AMOR",
+   "ALÉM, NO ESPAÇO SIDERAL",
+   "SOU GAVIÕES, SOU MULTIDÃO, SOU CARNAVAL",
+   "SEM FRONTEIRAS, SEM LIMITES",
+   "SOLTO AS ASAS DA IMAGINAÇÃO",
+   "SOU PÁSSARO DOURADO",
+   "OU UM CONCORDE TURBINADO",
+   "PRA POUSAR NOS CORAÇÕES",
+   "IMAGINEI, COMO EU PODIA SER FELIZ",
+   "VOAR NO MUNDO TÃO BONITO",
+   "NO ESPAÇO INFINITO COMO UM LINDO BEIJA-FLOR",
+   "FLUTUAR COM A PASSARELA",
+   "NUM TAPETE VOADOR",
+   "EU ACORDEI, FOI TUDO ILUSÃO",
+   "NO ASFALTO O SAMBA É EMPOLGAÇÃO",
+   "VEM AMORÊ, LINDA MORENA",
+   "BALANÇAR COMIGO NO BALÃO",
+   "É ASSIM QUE EU VOU SAMBAR, CANTAR",
+   "COMO CRIANÇA COLOCAR PIPAS NO AR",
+   "NESTE PALCO DA EMOÇÃO",
+   "VOU DE NAVE E AVIÃO",
+   "COM O PAI DA AVIAÇÃO",
+   "E AS MÁQUINAS QUE CONSTRUÍ? VALEU!",
+   "DIGO QUE O BOM SOU EU",
+   "QUEM VAI À LUA VAI AO SOL",
+   "E AS ESTRELAS PORQUÊ?",
+   "LIVRE VOANDO, VIVO A ERA ESPACIAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Caio, Minoru e Tina",
+   "Intérprete: Ernesto Teixeira",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 9ª colocada no Grupo Especial com 261,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=515",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=515"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

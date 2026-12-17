@@ -2,13 +2,13 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "Marcelo Muller",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Intolerância Não! Viva e Deixe Viver!",
- "carnavalesco": "",
+ "carnavalesco": "Wagner Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Carlos de Jesus/ Dilai/ Maurinho de Jesus/ Márcio Swing/ Minho",
+   "Intérprete: André Pantera"
+  ],
+  "autores": "Carlos de Jesus/ Dilai/ Maurinho de Jesus/ Márcio Swing/ Minho",
+  "interprete": "André Pantera",
+  "letra": [
+   "VÊM DE LONGO TEMPO, TANTOS FATOS DA HISTÓRIA",
+   "VIVEM PRESENTES EM NOSSA MEMÓRIA",
+   "HOJE A VERDE E BRANCO SEM IMPOSIÇÃO",
+   "TRAZ UM MOMENTO DE REFLEXÃO",
+   "EM PROL DA LIBERDADE",
+   "RESPEITANDO AS OPINIÕES",
+   "MAS NÃO ACEITANDO A CRUELDADE",
+   "A MÃO INSENSATA QUE CRUCIFICOU",
+   "E A CONDENAÇÃO AO FOGO ARDENTE",
+   "APAGUEM O ESTOPIM! QUEREMOS NA VERDADE",
+   "A EXPLOSÃO QUE TRAZ FELICIDADE",
+   "O QUE PASSOU, PASSOU",
+   "MINHA VILA É SÓ AMOR (AMOR)",
+   "PERSEGUIÇÃO NUNCA MAIS!",
+   "QUEREMOS DIREITOS IGUAIS!",
+   "TANTOS SOFRENDO EM VÃO, QUANTA DESTRUIÇÃO",
+   "POR PRECONCEITOS",
+   "E NAS LUTAS DESIGUAIS, MUITOS IDEAIS",
+   "JAMAIS DESFEITOS",
+   "FIM DA DISCRIMINAÇÃO!",
+   "OS MEUS VERSOS TRAZEM A RENOVAÇÃO",
+   "SERÁ... SERÁ... QUE NOSSOS POVOS VÃO SE IRMANAR?",
+   "NA REALIDADE, O SONHO NÃO PODE ACABAR",
+   "VOU EXTRAVASAR!",
+   "E NINGUÉM PODE ME CONTER",
+   "SOU VILA MARIA!",
+   "VIVA E DEIXE VIVER!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Wagner Santos",
+   "Nº de Componentes: 3000",
+   "Presidente: Marcelo Muller",
+   "Mestre de Bateria: Mestre Colorado",
+   "Intérprete: André Pantera",
+   "Rainha de Bateria: Beatriz",
+   "Mestre-Sala: Everson",
+   "Porta-bandeira: Roseli",
    "Resultado: 11ª colocada no Grupo Especial com 194,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=835",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=835"
  },
  "noite": "2002-02-08",
  "noiteNome": "Sexta-feira, 08/02/2002",

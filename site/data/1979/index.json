@@ -1,0 +1,114 @@
+{
+ "ano": 1979,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1979-02-25",
+   "nome": "Domingo, 25/02/1979",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1979/resultado/",
+   "escolas": [
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Oxumaré, a lenda do arco-íris",
+     "carnavalesco": "Mário Barcellos e Caetano Costa",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1979/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Das trevas ao sol, uma odisséia dos Karajás",
+     "carnavalesco": "Roberto Nascimento, Célia Oliveira, Elizabeth Filipecki e Paulo Luís",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Avatar e a Selva Transformou-se em Ouro",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "O Que Será ?",
+     "carnavalesco": "Adalberto Sampaio",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "O reino encantado da mãe natureza contra o reino do mal",
+     "carnavalesco": "Stoessel Cândido e Renato Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "O descobrimento do Brasil",
+     "carnavalesco": "Arlindo Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Incrível, fantástico, extraordinário",
+     "carnavalesco": "Viriato Ferreira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O paraíso da loucura",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

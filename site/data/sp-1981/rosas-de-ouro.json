@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Norival Reis/ Vicente Mattos/ Tonicão"
+  ],
+  "autores": "Norival Reis/ Vicente Mattos/ Tonicão",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VOU ABRAÇADO À FOLIA",
+   "COM ROSAS DE OURO",
+   "NO CHÃO DESFILAR",
+   "E NO CAMINHO DO OURO",
+   "A ILHA DO TESOURO",
+   "EU TENHO DE ACHAR",
+   "AH! ESTA LINDA MORENA",
+   "DE OLHOS TÃO VERDES",
+   "DA COR DO MAR",
+   "SE TRANSFORMOU",
+   "NUMA LENDA",
+   "A DAMA DO CAFEZAIS",
+   "E ASSIM, SE FEZ",
+   "NOSSO TESOURO TROPICAL",
+   "QUE DESENHADA NASCEU",
+   "PELAS MÃOS DO CRIADOR",
+   "RIO, CACHOEIRAS E CASCATAS",
+   "FORMAM UM LINDO VÉU DE PRATA",
+   "COLORINDO AQUELE CHÃO",
+   "E SUAS MATAS VERDEJANTES",
+   "NÃO, EU NÃO QUERO DISTANTES",
+   "ILHA DO MEU CORAÇÃO",
+   "LINDAS PRAIAS DE AREIA BRANCA",
+   "É ALI QUE O MAR DESCANSA",
+   "DO SEU LONGO CAMINHAR",
+   "NÃO, NÃO PÁRA",
+   "DE ROLAR NA AREIA",
+   "ESPERANDO A LUA CHEIA",
+   "PARA O SEU SONHO SONHAR",
+   "GIRANDO VAI A BAIANA",
+   "NO GIRO DO CAIAPÓ",
+   "OI, NA CIRANDA",
+   "MEU SAMBA DEU NÓ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 5ª colocada no Grupo Especial (à época, Grupo 1) com 95,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1981/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1981",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1981\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1981)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=411",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=411"
  },
- "noite": "1981",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1981-03-01",
+ "noiteNome": "Domingo, 01/03/1981",
+ "ordem": 6
 }

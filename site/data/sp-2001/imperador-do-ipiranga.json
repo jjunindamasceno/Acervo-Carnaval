@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Antonio Carlos Pedro - \"Barata\"",
  "cores": [
   "#d6a419",
   "#111111"
  ],
  "enredo": "Sonhando, Brincando e Sambando. Toda Criança tem um Brinquedo no Coração",
- "carnavalesco": "",
+ "carnavalesco": "Amarildo Mello",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Moisés Santiago/ Dodô/ Richard/ Wanderley Alemão/ Jackson/ Amador",
+   "Intérprete: Moisés Santiago"
+  ],
+  "autores": "Moisés Santiago/ Dodô/ Richard/ Wanderley Alemão/ Jackson/ Amador",
+  "interprete": "Moisés Santiago",
+  "letra": [
+   "O DIA CLAREOU",
+   "A LUZ DO CÉU BRILHOU (BRILHOU, BRILHOU, BRILHOU)",
+   "VEJO NUVENS DE ESPERANÇA",
+   "NUM SORRISO DE CRIANÇA",
+   "NO SONHO UM ARCO-ÍRIS MULTICOR",
+   "SOU BORBOLETA A BAILAR",
+   "UM CATA-VENTO A GIRAR",
+   "VOU PELO MUNDO A RODAR",
+   "UM PAPAGAIO NO AR",
+   "BRINCANDO, SOU EMOÇÃO",
+   "FANTASIEI ILUSÃO",
+   "NO TEMPO BOM DA VOVÓ",
+   "AH DOCE RECORDAÇÃO",
+   "GIRA BAIANA, COLORIDA",
+   "SOU TEU BRINQUEDO NA AVENIDA",
+   "EU SOU ENCANTO, PAIXÃO",
+   "SAMBANDO NO TEU CORAÇÃO",
+   "NA ERA INDUSTRIAL, REVOLUCIONEI",
+   "MEXO COM A SABEDORIA",
+   "EDUCANDO DIA-A-DIA, TE PRESENTEEI",
+   "TE DEIXO PRESO EM FRENTE A TELA DO COMPUTADOR",
+   "EU DEITO E ROLO COM A TECNOLOGIA",
+   "COM A IMPERADOR NUM FURACÃO DE ALEGRIA",
+   "EU SOU A PILHA, SOU A BATERIA",
+   "VOU SACUDIR O ANHEMBI, VOU BRINCAR",
+   "A MINHA ESCOLA NA AVENIDA, VAI BALANÇAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Amarildo Mello",
+   "Presidente: Antonio Carlos Pedro - \"Barata\"",
+   "Mestre de Bateria: Mestre Dentinho",
+   "Intérprete: Moisés Santiago",
+   "Mestre-Sala: Fábio",
+   "Porta-bandeira: Edna",
    "Resultado: 13ª colocada no Grupo Especial com 183,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1233",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1233"
  },
  "noite": "2001-02-23",
  "noiteNome": "Sexta-feira, 23/02/2001",

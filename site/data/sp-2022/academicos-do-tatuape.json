@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Eduardo dos Santos",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Preto Velho Conta a Saga do Café num Canto de Fé",
- "carnavalesco": "",
+ "carnavalesco": "Wagner Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Fabiano Tenor/ Luiz Ramos/ Mike/ Dominguinhos/ Rafa do Cavaco/ Maradona/ Turko/ Valter filho/ Cláudio russo/ Silas Augusto/ Luiz Jorge/ Vitor Gabriel/ Reinaldo Marques/ Luciano Rosa/ Portuga/ Marçal/ Gui Cruz/ Rafael Falanga/ Imperial/ Willian Tadeu/ Rodolfo Minuetto/ Rodrigo Minuetto",
+   "Intérprete: Celson Mody - \"Celsinho\""
+  ],
+  "autores": "Fabiano Tenor/ Luiz Ramos/ Mike/ Dominguinhos/ Rafa do Cavaco/ Maradona/ Turko/ Valter filho/ Cláudio russo/ Silas Augusto/ Luiz Jorge/ Vitor Gabriel/ Reinaldo Marques/ Luciano Rosa/ Portuga/ Marçal/ Gui Cruz/ Rafael Falanga/ Imperial/ Willian Tadeu/ Rodolfo Minuetto/ Rodrigo Minuetto",
+  "interprete": "Celson Mody - \"Celsinho\"",
+  "letra": [
+   "INCORPOREI...",
+   "VELAS ACESAS NO SAGRADO CAZUÁ",
+   "INCORPOREI...",
+   "MESMO CANSADO VOU ABRIR MEU JAKUTÁ.... SARAVÁ",
+   "VENHO DE LONGE... ADORÊ... Ê Ê",
+   "VELAS NO CONGÁ... ADORÊ... Ê Ê",
+   "ARRUDA E GUINÉ BENZE FILHO DE AXÉ",
+   "PRETO VELHO CONTA A SAGA DO CAFÉ",
+   "“AH MEU FIO VAMO PROSEÁ”",
+   "O CAFÉ É MEU IRMÃO FRUTO DA MÃE ÁFRICA",
+   "GIRA MUNDO PELO MUNDO GIROU",
+   "VENDIDO, TROCADO, PILADO NA DOR",
+   "CHORAVA A SENZALA UM CANTO NEGRO ECOOU",
+   "TANACILÊ... TANASANÃ",
+   "INÁ INÊ... TANUOTÃ",
+   "LERÊ... LERÊ NA LABUTA DO CAFEZAL",
+   "CRESCE O MEU BRASIL MENINO",
+   "LERÊ... LERÊ O PROGRESSO TRILHOU",
+   "RELUZIU O OURO NEGRO “MEU SINHÔ“",
+   "ÊITA CHEIRO BOM... O VENTO LEVA",
+   "ESSA MIRONGA DO AMANHÃ O QUE SERÁ?",
+   "INSPIRA ARTE... POESIA, EMOLDURANDO A CULTURA POPULAR",
+   "ARUANDA... ARUANDA",
+   "EU VOU ME EMBORA... VOU NOS BRAÇOS DE IEMANJÁ",
+   "MAS DEIXO A PAZ E A ESPERANÇA",
+   "EU VOU ME EMBORA... VOU NOS BRAÇOS DE IEMANJÁ",
+   "ADEUS “MEU FIO” OXALÁ MANDOU CHAMAR",
+   "SARAVÁ... SARAVÁ...",
+   "PRETO VELHO... MIRONGUEIRO",
+   "SARAVÁ... É A LUZ DESSE TERREIRO",
+   "ADORÊ AS ALMAS, IRMÃO CAFÉ",
+   "ODARA Ê... TATUAPÉ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Wagner Santos",
+   "Presidente: Eduardo dos Santos",
+   "Mestre de Bateria: Mestre Higor",
+   "Intérprete: Celson Mody - \"Celsinho\"",
+   "Mestre-Sala: Diego Campos",
+   "Porta-bandeira: Jussara Souza",
    "Resultado: 12ª colocada no Grupo Especial com 269,3 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/7/samba/2022/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2022",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2022\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2022)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24240",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24240"
  },
  "noite": "2022-04-22",
  "noiteNome": "Sexta-feira, 22/04/2022",

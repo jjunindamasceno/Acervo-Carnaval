@@ -1,0 +1,245 @@
+{
+ "ano": 1996,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1996-02-18",
+   "nome": "Domingo, 18/02/1996",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1996/resultado/",
+   "escolas": [
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O reino unido independente do Nordeste",
+     "carnavalesco": "Miguel Falabella",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Na era dos Felipes o Brasil era espanhol",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Samba, sabor chocolate",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Anarquistas sim, mas nem todos",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "A Viagem da Pintada Encantada",
+     "carnavalesco": "Chiquinho Spinoza",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Essa gente bronzeada mostra seu valor",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Aquarela do Brasil Ano 2.000",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Criador e criatura",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "As Sombras da Folia em Alto Astral",
+     "carnavalesco": "Washington Luiz",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    }
+   ]
+  },
+  {
+   "id": "1996-02-19",
+   "nome": "Segunda-feira, 19/02/1996",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1996/resultado/",
+   "escolas": [
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "A Folia no Mundo - Um Carnaval dos Carnavais",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Verás que um filho teu não foge à luta",
+     "carnavalesco": "Ernesto Nascimento",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "De um Novo Mundo eu sou e uma Nova Cidade Será",
+     "carnavalesco": "Sílvio Cunha",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Ganga-Zumbi, Expressão de uma Raça",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "A heróica cavalgada de um povo",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Imperatriz Leopoldinense honrosamente apresenta \"Leopoldina, a Imperatriz do Brasil\"",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Aurora do povo brasileiro",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Do Barril ao Brasil",
+     "carnavalesco": "Lícia Lacerda",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Os Tambores da Mangueira na Terra da Encantaria",
+     "carnavalesco": "Oswaldo Jardim",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    }
+   ]
+  }
+ ]
+}

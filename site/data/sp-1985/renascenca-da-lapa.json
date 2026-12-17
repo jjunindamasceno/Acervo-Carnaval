@@ -24,10 +24,39 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Oswaldinho da Cuíca/ Sidney da Conceição"
+  ],
+  "autores": "Oswaldinho da Cuíca/ Sidney da Conceição",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "EU VOU ENTRAR NO AR",
+   "NAS CORES DA TELEVISÃO",
+   "DEIXAR O SAMBA ME LEVAR",
+   "NESTE MUNDO DE ILUSÃO",
+   "EU VOU BRINCAR, SORRIR, CANTAR, LAIÁ",
+   "EU QUERO É ME COMUNICAR",
+   "É CARNAVAL",
+   "CARNAVAL...",
+   "É A TV QUE ANUNCIA",
+   "CARNAVAL...",
+   "É A RENASCENÇA NO REINADO DA FOLIA",
+   "NO SÍTIO DO PICA-PAU, OLHA LÁ",
+   "NO BALÃO VOU VIAJAR",
+   "QUE BELEZA AS OLIMPÍADAS",
+   "OH! QUE FESTA COLORIDA",
+   "FAZ O MUNDO DELIRAR",
+   "EU VI, EU VI",
+   "MEU BRASIL TRICAMPEÃO",
+   "QUANDO VI JOÃO DO PULO",
+   "EU VIBREI DE EMOÇÃO",
+   "EU VI O HOMEM CHEGAR À LUA",
+   "E O COMÍCIO DAS DIRETAS NA RUA",
+   "OI LA ILA ILA ILA IÊ",
+   "EU VOU SAMBANDO NAS IMAGENS DA TV",
+   "OI LA ILA ILA ILA IÊ",
+   "É O SHOW DA VIDA NA AVENIDA PRA VOCÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,18 +65,21 @@
    "Resultado: 10ª colocada no Grupo Especial (à época, Grupo 1) com 71,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/140/samba/1985/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1985",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1985\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1985)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14010"
  },
- "noite": "1985",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1985-02-17",
+ "noiteNome": "Domingo, 17/02/1985",
+ "ordem": 1
 }

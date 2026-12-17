@@ -2,13 +2,13 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Sheila Mônaco",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Bartali Tcherain – A estrela cigana brilha na Pérola Negra!",
- "carnavalesco": "",
+ "carnavalesco": "Anselmo Brito",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Turko/ Silas Augusto/ Maradona/ Rafa do Cavaco/ Zé Paulo Sierra/ Luis Jorge/ Miguel Tyesco/ Abílio Junior/ Pixulé",
+   "Intérprete: Daniel Collete"
+  ],
+  "autores": "Turko/ Silas Augusto/ Maradona/ Rafa do Cavaco/ Zé Paulo Sierra/ Luis Jorge/ Miguel Tyesco/ Abílio Junior/ Pixulé",
+  "interprete": "Daniel Collete",
+  "letra": [
+   "SOU EU...",
+   "FILHO DO ORIENTE SOB A LUZ DO LUAR...",
+   "VALENTE, MESMO PERSEGUIDO, NÃO IREI ME CURVAR",
+   "CARREGO MEUS COSTUMES E HERANÇAS",
+   "A ESPERANÇA SEMPRE FOI MOTIVAÇÃO",
+   "SE A VIDA INSISTE EM DOR E SOFRIMENTO",
+   "LEVO NA BAGAGEM O TALENTO QUE CONDENA A INQUISIÇÃO",
+   "NO VELHO CONTINENTE, DEIXEI MARCAS NESSA GENTE",
+   "MINHA CULTURA AOS QUATRO CANTOS FLORESCIA",
+   "PAIXÃO QUE FEZ RAIZ EM ANDALUZIA",
+   "GIRA CIGANA, SAIA RODADA",
+   "O SEU BAILADO ACENDE A FOGUEIRA",
+   "TEM CASTANHOLAS, VIOLINOS E PANDEIROS",
+   "É FESTA PRA DANÇAR A NOITE INTEIRA",
+   "NA PALMA DA MÃO, DESTINO TRAÇADO",
+   "PRESENTE E FUTURO NOS LEVAM AO PASSADO",
+   "ENERGIA RELUZ NO CRISTAL",
+   "A CARTA DA SORTE ESPANTA O MAL",
+   "SOU UM BANDOLEIRO VAGANDO NA VIDA",
+   "COBERTO DE OURO, PAIXÃO COLORIDA",
+   "NAS MINHAS ANDANÇAS DE LONGAS JORNADAS",
+   "CHEGUEI AO BRASIL",
+   "A TERRA DE ENCANTOS MIL",
+   "OLHAI POR NÓS, OH SANTA SARA",
+   "OLHAI POR NÓS... SALVE A CIGANA MADALENA",
+   "A NOSSA VOZ",
+   "SOU A FORÇA DO BEM, EMOÇÃO IRRADIA",
+   "A ESTRELA DA SORTE É A LUZ E ME GUIA",
+   "MINHA PÉROLA É A ESCOLA QUE EU AMO",
+   "JOIA RARA DO SAMBA E DO POVO CIGANOÂ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Anselmo Brito",
+   "Presidente: Sheila Mônaco",
+   "Mestre de Bateria: Mestre Fernando Neninho",
+   "Intérprete: Daniel Collete",
+   "Coreógrafo da Comissão de Frente: Robério Theodoro",
+   "Mestre-Sala: Arthur Santos",
+   "Porta-bandeira: Eliana Sales",
    "Resultado: 14ª colocada no Grupo Especial com 267,6 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/22/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24006",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24006"
  },
  "noite": "2020-02-22",
  "noiteNome": "Sábado, 22/02/2020",

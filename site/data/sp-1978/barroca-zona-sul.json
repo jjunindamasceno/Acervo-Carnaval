@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Sebastião Eduardo Amaral Jr. - \"Pé Rachado\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,30 +24,60 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Afoxê"
+  ],
+  "autores": "Afoxê",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "QUEM CANTA SEUS MALES ESPANTA",
+   "DIZ UM DITO POPULAR",
+   "A BARROCA SE ENGALANA",
+   "PARA APRESENTAR",
+   "CANTOS E DANÇAS DE UM POVO",
+   "DO BRASIL VAMOS FALAR",
+   "EM VERDE E ROSA, VAMOS EXALTAR",
+   "OLHA A DANÇA DA CHULA",
+   "DO RIO GRANDE DO SUL",
+   "CANTO SAMBA, DANÇO FREVO",
+   "CONGADA E CAIAPÓ",
+   "DANÇA DAS FITAS",
+   "O MEU BOI-BUMBÁ",
+   "O CANDOMBLÉ DA BAHIA",
+   "E A ZABUMBA DO CEARÁ",
+   "QUE BARATO SENSACIONAL",
+   "É A BARROCA NESTE CARNAVAL",
+   "DE NORTE A SUL",
+   "HOJE VAMOS MOSTRAR",
+   "ESSE MEU BRASIL",
+   "A CANTAR E A DANÇAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Sebastião Eduardo Amaral Jr. - \"Pé Rachado\"",
+   "Mestre de Bateria: Mestre Binha",
    "Resultado: 7ª colocada no Grupo Especial (à época, Grupo 1) com 61,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1978/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1978",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1978\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1978)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=604",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=604"
  },
- "noite": "1978",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1978-02-05",
+ "noiteNome": "Domingo, 05/02/1978",
+ "ordem": 11
 }

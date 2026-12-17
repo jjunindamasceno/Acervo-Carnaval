@@ -2,7 +2,7 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Percival Maricato",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Léo/ Hugo Bispo/ Joel/ Wagner/ Toninho/ Odair/ Edilson",
+   "Intérprete: Serjão"
+  ],
+  "autores": "Léo/ Hugo Bispo/ Joel/ Wagner/ Toninho/ Odair/ Edilson",
+  "interprete": "Serjão",
+  "letra": [
+   "VOU VIAJAR Ô Ô Ô Ô",
+   "POR ESTE MUNDO DE ILUSÃO",
+   "MASCARANDO A TRISTEZA",
+   "ALEGRAR MEU CORAÇÃO",
+   "MERGULHAR NA UTOPIA",
+   "DAR UM TOQUE DE MAGIA",
+   "NA DANÇA DO DIA A DIA",
+   "VOU SORRIR, VOU CHORAR",
+   "VOU CANTAR, VOU GARGALHAR",
+   "A ARTE DA ILUSÃO",
+   "ALVORADA DE UM MUNDO NOVO",
+   "VEM DA GRÉCIA",
+   "PARA ENCANTAR O NOSSO POVO",
+   "QUE BELEZA VER A ÓPERA CHINESA",
+   "DE REPENTE O SOL SE FEZ NASCENTE",
+   "E O ORIENTE ME ENCANTOU",
+   "COM SUA CULTURA MILENAR",
+   "E TODA BELEZA MASCARADA",
+   "PRA DOCE MANHÃ SE EMOLDURAR",
+   "PELA ÁFRICA ANDEI ATÉ CHEGAR (CHEGUEI, CHEGUEI)",
+   "EM TERRAS BRASILEIRAS",
+   "ARUANÃ E DANÇAS CARAJÁS",
+   "É A FÉ EXPRESSADA NA MADEIRA",
+   "E AO DESPERTAR EU VI MEU SONHO REALIDADE",
+   "EUFORIA QUE ME INVADE VENDO A MINHA ESCOLA A DESFILAR",
+   "EU SOU, EU SOU PALHAÇO E NESTE PALCO SOU FOLIA",
+   "SOU O REI DESTA ALEGRIA HOJE EU QUERO É MAIS CANTAR",
+   "É CARNAVAL, VAI TRISTEZA, VEM FELICIDADE",
+   "É ALEGRIA, É COLORADO COLORINDO ESSA CIDADE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Nº de Componentes: 1600",
+   "Nº de Alegorias: 8",
+   "Nº de Alas: 14",
+   "Presidente: Percival Maricato",
+   "Mestre de Bateria: Mestre Odair e Mestre Aílton",
+   "Intérprete: Serjão",
+   "Rainha de Bateria: Dona Marta",
+   "Mestre-Sala: Luizinho",
+   "Porta-bandeira: Maria Lúcia",
    "Resultado: 12ª colocada no Grupo Especial com 80,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/17/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1718",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1718"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

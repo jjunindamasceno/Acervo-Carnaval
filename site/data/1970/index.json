@@ -1,0 +1,138 @@
+{
+ "ano": 1970,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1970-02-08",
+   "nome": "Domingo, 08/02/1970",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1970/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "O fabuloso mundo do circo",
+     "carnavalesco": "Mario Barcelos e Júlio Mattos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Bravura, Amor e Beleza da Mulher Brasileira",
+     "carnavalesco": "Joceil Vargas",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "O meu pé de laranja lima",
+     "carnavalesco": "Gabriel Nascimento e Dario de Castro",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/1970/mocidade/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Arte em tom maior",
+     "carnavalesco": "Luiz Fernandez",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Terra de Caruaru",
+     "carnavalesco": "José Coelho e Vivaldo Antunes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Oropa, França e Bahia",
+     "carnavalesco": "Departamento Cultural e de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Praça Onze, carioca da gema",
+     "carnavalesco": "Fernando Pamplona e Arlindo Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Um cântico à natureza",
+     "carnavalesco": "Júlio Mattos",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Glórias gaúchas",
+     "carnavalesco": "Castelo Branco, José Ribamar, Iomar Soares",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Lendas e mistérios da Amazônia",
+     "carnavalesco": "Clóvis Bornay e Arnaldo Pederneiras",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

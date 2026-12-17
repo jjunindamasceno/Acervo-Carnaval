@@ -8,7 +8,7 @@
   "#1f4fa8"
  ],
  "enredo": "De Roma Pagã ao Esplendor da Paulicéia",
- "carnavalesco": "",
+ "carnavalesco": "Joãosinho Trinta",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Vânia Zito/ Ligeirinho/ Beto Mousinho",
+   "Intérprete: Eliana de Lima"
+  ],
+  "autores": "Vânia Zito/ Ligeirinho/ Beto Mousinho",
+  "interprete": "Eliana de Lima",
+  "letra": [
+   "É PRIMAVERA",
+   "EM ROMA PAGÃ",
+   "SURGEM DA COLHEITA DA UVA",
+   "LOUVORES A DEUS BACO",
+   "DELÍRIOS DA LOUCURA SÃ",
+   "EVOÉ BACO, EVOÉ BACO",
+   "TODO IMPONENTE SOBRE O SEU CARRO NAVAL",
+   "EVOÉ BACO, EVOÉ BACO",
+   "HOJE É REI MOMO, É MAGIA, É CARNAVAL",
+   "E NOS BAILES EM VENEZA",
+   "O ESPLENDOR SE FAZ ASSIM",
+   "É PIERRÔ, É COLOMBINA, É ARLEQUIM",
+   "TEM AXÉ, O AFOXÉ DA BAHIA",
+   "PERNAMBUCO COM O FREVO CONTAGIA",
+   "E O RIO DE JANEIRO",
+   "TODO MÊS DE FEVEREIRO ARREPIA",
+   "SÃO PAULO EM FESTA",
+   "VIU A VIDA FLORESCER",
+   "DOS CORSOS E CORDÕES",
+   "AH! QUE SAUDADE TÃO MARCANTE",
+   "AS MINHAS FANTASIAS",
+   "QUE CUMPLICIDADE AMANTE",
+   "DOS BAILES E AMORES",
+   "AS CORES, QUE VISUAL",
+   "HOJE A MINHA ESCOLA NA AVENIDA",
+   "ENALTECE O APOGEU DO CARNAVAL",
+   "VEM BRILHAR",
+   "ENCANTAR",
+   "A PAULICÉIA É A MORADA DO ESPLENDOR",
+   "VEM PERUCHEAR",
+   "BANHAR A AVENIDA DE COR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Joãosinho Trinta",
+   "Mestre de Bateria: Mestre Divino",
+   "Intérprete: Eliana de Lima",
+   "Mestre-Sala: Serginho",
+   "Porta-bandeira: Lídia",
    "Resultado: 3ª colocada no Grupo Especial com 293,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/11/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1135",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1135"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

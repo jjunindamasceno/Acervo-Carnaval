@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Ideval/ Zelão"
+  ],
+  "autores": "Ideval/ Zelão",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "LÁ NO LARGO SÃO FRANCISCO",
+   "BEM NO CENTRO DE CIDADE",
+   "DIA 11 DE AGOSTO",
+   "PENDURA NA FACULDADE",
+   "ROSAS DE OURO",
+   "PARA O POVO VEM MOSTRAR",
+   "HÁ MUITO TEMPO",
+   "UM CONVENTO",
+   "FOI SE TRANSFORMAR",
+   "EM FACULDADE QUE FORMOU",
+   "EXPOENTES DA NAÇÃO",
+   "OURO PRETO O VISCONDE",
+   "RUI BARBOSA",
+   "RIO BRANCO O BARÃO",
+   "ZINGARELA, ZINGARELA",
+   "SAUDAÇÕES PARA OS PALMARES",
+   "NAVEGANDO EM VERDES MARES",
+   "VEM CHEGANDO O REI DA VELA",
+   "ARCADAS",
+   "O SEU NOME ESTÁ PRESENTE",
+   "NOS DEU TANTOS PRESIDENTES",
+   "COMANDANDO A NOSSA TERRA",
+   "ARCADAS",
+   "PRIMA EM TODO MOVIMENTO",
+   "ALERTA EM TODO MOMENTO",
+   "NA PAZ E NA GUERRA",
+   "BADALAR",
+   "É MOVIMENTO E TRADIÇÕES",
+   "BADALAR",
+   "DO SINO EM NOSSOS CORAÇÕES."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 1ª colocada no Grupo Especial (à época, Grupo 1) com 198,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1984/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1984",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1984\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1984)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=414",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=414"
  },
- "noite": "1984",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1984-03-04",
+ "noiteNome": "Domingo, 04/03/1984",
+ "ordem": 10
 }

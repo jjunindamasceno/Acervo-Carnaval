@@ -2,13 +2,13 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
  ],
  "enredo": "O Poder do Saber - Se Saber é Poder… Quem Sabe Faz a Hora, Não Espera Acontecer",
- "carnavalesco": "",
+ "carnavalesco": "Sidnei França",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcelo Casa Nossa/ Armênio Poesia/ Darlan Alves/ Fredy Vianna/ Xandinho Nocera/ Chanel",
+   "Intérprete: Douglinhas Aguiar, Tinga e Darlan Alves"
+  ],
+  "autores": "Marcelo Casa Nossa/ Armênio Poesia/ Darlan Alves/ Fredy Vianna/ Xandinho Nocera/ Chanel",
+  "interprete": "Douglinhas Aguiar, Tinga e Darlan Alves",
+  "letra": [
+   "ÁGUIA, EM SUAS ASAS VOU VOAR",
+   "E NO CAMINHO DA SABEDORIA",
+   "PÁGINAS DA HISTÓRIA DESVENDAR",
+   "SOU EU, NO ELO PERDIDO UM DESBRAVADOR!",
+   "O TEMPO É O MEU SENHOR",
+   "NA BUSCA DA EVOLUÇÃO...",
+   "CRIAR E SUPERAR LIMITES DA IMAGINAÇÃO",
+   "A MENTE \"DOMINAR\"",
+   "JAMAIS DEIXAR DE ACREDITAR!",
+   "BRINCAR DE DEUS... RECRIAR A VIDA",
+   "DESAFIAR, SURPREENDER",
+   "NA EXPLOSÃO A DOR, UMA LIÇÃO FICOU!",
+   "SOU APRENDIZ DO CRIADOR",
+   "EM CADA TRAÇO QUE RABISCO NO PAPEL",
+   "VOU DESENHANDO O MEU DESTINO",
+   "NO HORIZONTE, VEJO UM NOVO ALVORECER",
+   "AO MESTRE, MEU RESPEITO E CARINHO",
+   "É NOVA ERA, O FUTURO COMEÇOU",
+   "É TEMPO DE PAZ, RESGATAR O VALOR!",
+   "ÁGUIA... RAZÃO DO MEU VIVER",
+   "BERÇO QUE DEUS ABENÇOOU",
+   "NADA SE COMPARA A ESSE AMOR!",
+   "MEU CORAÇÃO É COMUNIDADE",
+   "FAZ O SONHO ACONTECER",
+   "POMPEIA GUERREIRA, CHEGOU SUA HORA",
+   "SEU MANTO RELUZ O PODER DO SABER."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Sidnei França",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Diretor de Carnaval: Laíla",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Douglinhas Aguiar, Tinga e Darlan Alves",
+   "Coreógrafo da Comissão de Frente: Anderson Rodrigues",
+   "Rainha de Bateria: Domênica, Vanessa e Marina",
+   "Mestre-Sala: João Carlos Camargo",
+   "Porta-bandeira: Ana Paula Reis",
    "Resultado: 1ª colocada no Grupo Especial com 269,9 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24001",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24001"
  },
  "noite": "2020-02-22",
  "noiteNome": "Sábado, 22/02/2020",

@@ -2,13 +2,13 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulo Serdan de Aquino",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Planeta Água",
- "carnavalesco": "",
+ "carnavalesco": "Não Informado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcio André Filho/ Marcelo Lepiane/ Lico Monteiro/ Rafael Ribeiro/ Richard Valença/ João Perigo/ Solano Mota/ Leandro Thomaz/ Telmo JB/ Lanza Muniz Moraes/ Rosali Carvalho",
+   "Intérprete: Fredy Vianna"
+  ],
+  "autores": "Marcio André Filho/ Marcelo Lepiane/ Lico Monteiro/ Rafael Ribeiro/ Richard Valença/ João Perigo/ Solano Mota/ Leandro Thomaz/ Telmo JB/ Lanza Muniz Moraes/ Rosali Carvalho",
+  "interprete": "Fredy Vianna",
+  "letra": [
+   "ÁGUA DE BENZER PURIFICAR",
+   "ÁGUA DA FONTE DO RIO QUE CORRE PRO MAR",
+   "PLANETA ÁGUA, NASCENTE DA VIDA",
+   "SOU MANCHA VERDE E MATO A SEDE NA AVENIDA",
+   "OH MÃE, EU VEJO A VIDA REFLETIR EM TEU ESPELHO",
+   "VIM PEDIR OS TEUS CONSELHOS",
+   "PRA ALMA LAVAR",
+   "EM PRECE, DEIXEI O MEU PRANTO",
+   "PARA O DEUS SOL QUARAR",
+   "EU PEDI QUE O CÉU LEVASSE",
+   "ESPERANÇA PRO SERTÃO, ACORDES DE VIOLA",
+   "PRA COLHER A PLANTAÇÃO",
+   "LUZ DOS OLHOS DOCES DE SEREIA",
+   "ENCONTRA O BALANÇO DA MARÉ",
+   "REVELA O ENCANTO",
+   "ESTENDE SEU MANTO NUM CANTO DE FÉ!",
+   "IEMANJÁ! IÊ-IEMANJÁ!",
+   "RAINHA DAS ONDAS, SENHORA DO MAR!",
+   "IEMANJÁ! IÊ-IEMANJÁ!",
+   "NO AZUL DOS TEUS MISTÉRIOS EU TAMBÉM QUERO MORAR",
+   "NEM TUDO QUE DESÁGUA É TEMPESTADE",
+   "NEM TODO CHORO É SAUDADE",
+   "VEJO O MUNDO EM OUTRAS CORES",
+   "LÁGRIMAS QUE ENCHARCAM ESSE CHÃO",
+   "FERTILIZAM A SEMENTE",
+   "SOB AS NUVENS DE ALGODÃO",
+   "CICLO DA VIDA MOVE MOINHOS",
+   "TANTOS CAMINHOS PRA UM DIA VOLTAR",
+   "À TERRA, DEIXANDO UM CLAMOR PRA HUMANIDADE",
+   "A NOBRE MISSÃO DE PRESERVAR",
+   "NOSSO FUTURO, NOSSO LAR!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Não Informado",
+   "Presidente: Paulo Serdan de Aquino",
+   "Mestre de Bateria: Mestre Guma Sena",
+   "Intérprete: Fredy Vianna",
+   "Mestre-Sala: Marcelo Silva",
+   "Porta-bandeira: Adriana Gomes",
    "Resultado: 1ª colocada no Grupo Especial com 269,9 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/21/samba/2022/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2022",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2022\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2022)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24247",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24247"
  },
  "noite": "2022-04-22",
  "noiteNome": "Sexta-feira, 22/04/2022",

@@ -1,0 +1,196 @@
+{
+ "ano": 2004,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2004-02-22",
+   "nome": "Domingo, 22/02/2004",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2004/resultado/",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Boi voador sobre o Recife: cordel da galhofa nacional",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Xuxa e seu reino encantado no carnaval da imaginação",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "O sonho da criação e a criação do sonho. A arte da ciência no tempo do impossível",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "A cana que aqui se planta, tudo dá... Até energia. álcool, o combustível do futuro",
+     "carnavalesco": "Renato Lage e Márcia Lávia",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2004/salgueiro/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Vamos vestir a camisinha, meu amor!",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2004/grande-rio/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Mangueira redescobre a Estrada Real... E deste Eldorado faz seu Carnaval",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Lendas e mistérios da Amazônia",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2004-02-23",
+   "nome": "Segunda-feira, 23/02/2004",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2004/resultado/",
+   "escolas": [
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Contos de Areia",
+     "carnavalesco": "Orlando Jr.",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Sou Tigre, sou Porto, da pedra à internet: o mensageiro na história da vida do leva e traz",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Breazail",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Aquarela brasileira",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Manõa, Manaus, Amazônia, Terra Santa: alimenta o corpo, equilibra a alma e transmite a paz",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Pediu pra Pará, parou! Com a Viradouro eu vou pro Círio de Nazaré",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2004/viradouro/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Não corra, não mate, não morra. Pegue carona com a Mocidade!",
+     "carnavalesco": "Chiquinho Spinoza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

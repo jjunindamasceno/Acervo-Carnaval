@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Antônio Carlos Borges - \"Ká\"",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Carolina, a Cinderela Negra do Canindé",
- "carnavalesco": "",
+ "carnavalesco": "André Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Thiago Sukata/ Turko/ Rafa Do Cavaco/ Claudio Mattos/ Maradona/ Valêncio/ Luan/ Thiago Meiners",
+   "Intérprete: Chitão Martins"
+  ],
+  "autores": "Thiago Sukata/ Turko/ Rafa Do Cavaco/ Claudio Mattos/ Maradona/ Valêncio/ Luan/ Thiago Meiners",
+  "interprete": "Chitão Martins",
+  "letra": [
+   "SALVE O POVO DA RUA",
+   "ABRE CAMINHOS, MINHA HISTÓRIA VOU CONTAR",
+   "SOU EU, CAROLINA DE JESUS",
+   "A VOZ DA PELE PRETA A ECOAR",
+   "BITITA... LIVRE FEITO UMA BORBOLETA",
+   "NO QUILOMBO DE FORÇA E CORAGEM",
+   "HÁ FOME DE ESPERANÇA E IGUALDADE",
+   "MENINA... POEMA DE ASFALTO À LUZ DO LUAR",
+   "EM CASA DE MADAME PRA GANHAR O PÃO",
+   "SONHOS ESCRITOS NÃO FORAM EM VÃO",
+   "LÁ VOU EU PRA BATALHA, NÃO TINHA O QUE COMER",
+   "FIZ VERSO E POESIA RETRATANDO MEU VIVER",
+   "QUANDO CHEGUEI EM SÃO PAULO SEM RUMO, NEM RENDA",
+   "FALEI DE JUSTIÇA PRA QUE O MUNDO ENTENDA",
+   "EXTRA! A NEGRA ENRIQUECEU",
+   "SOU EU... A MÃE PRETA RESISTÊNCIA",
+   "BORDANDO EM MEU QUARTO SENTIMENTOS",
+   "MAZELA QUE REFLETE A CONSCIÊNCIA",
+   "NAS FOLHAS DE CADERNO A VERDADE SE TRADUZ",
+   "EM MEU SOBRENOME UMA PRECE... JESUS!",
+   "SER A CINDERELA DO MEU CANINDÉ",
+   "A FLOR MAIS BELA QUEM É QUE NÃO QUER?",
+   "VENCER O PRECONCEITO... LUTAR É NOSSO DIREITO",
+   "NÃO DUVIDE DA BRAVURA DA MULHER",
+   "SAMBA DA FAVELA, NEGA BATUCADA",
+   "A COLORADO É A VOZ DA EMOÇÃO",
+   "UM GRITO DE CORAGEM PRA CANTAR O AMOR",
+   "RESPEITA A MINHA COR!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: André Machado",
+   "Presidente: Antônio Carlos Borges - \"Ká\"",
+   "Mestre de Bateria: Mestre Allan Meira",
+   "Intérprete: Chitão Martins",
+   "Mestre-Sala: Ruhanan Lucas Pontes",
+   "Porta-bandeira: Ana Paula Sgarbi",
    "Resultado: 13ª colocada no Grupo Especial com 269,1 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/17/samba/2022/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2022",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2022\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2022)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24245",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24245"
  },
  "noite": "2022-04-22",
  "noiteNome": "Sexta-feira, 22/04/2022",

@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Antônio Carlos Borges - \"Ká\"",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Hakuna Matata – Isso é viver",
- "carnavalesco": "",
+ "carnavalesco": "Leonardo Catta Preta",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcio Pessi/Edson Daffé/Evandro Bocão/Pereira e Marcelo",
+   "Intérprete: Chitão Martins"
+  ],
+  "autores": "Marcio Pessi/Edson Daffé/Evandro Bocão/Pereira e Marcelo",
+  "interprete": "Chitão Martins",
+  "letra": [
+   "ISSO É VIVER HAKUNA MATATA",
+   "É LINDO DIZER: HAKUNA MATATA",
+   "PULSA NOSSO POVO APAIXONADO",
+   "QUENIANO É O TAMBOR DA COLORADO",
+   "A CORRENTE SE QUEBROU",
+   "O CHÃO ESTREMECEU",
+   "LIBERDADE AMANHECEU",
+   "EM LINDO RAIO AVERMELHADO",
+   "A SAVANA ENTÃO BRILHOU O ATABAQUE ACOLHEU",
+   "O CANTO DA COLORADO",
+   "JAMBOW SINTA A FORÇA QUE TEM O ORIXÁ",
+   "É AMOR, A MAGIA DA FÉ PELO AR...",
+   "ESPÍRITOS GUERREIROS, GIRAM NOS TERREIROS",
+   "MÍSTICOS EM TRADIÇÕES E RITUAIS",
+   "QUE UNEM CONTINENTES, ABRIGAM SUA GENTE",
+   "ÁFRICA ORGULHA SEUS ANCESTRAIS",
+   "ÔÔÔ UM GRIOT CONTOU",
+   "A SOMBRA DO BAOBÁ",
+   "NUM TOQUE A LUA ILUMINOU",
+   "E A TEIA FORMOU O VENTRE DE TUDO QUE HÁ",
+   "NO MAR E RIOS DE ENCANTOS",
+   "HEI DE ENCONTRAR CAVALOS MARINHOS",
+   "ENTRE OS CRISTAIS NAVEGAM MEUS SONHOS",
+   "IEMANJÁ ABRINDO OS CAMINHOS",
+   "UM PARAÍSO FLORESCEU",
+   "PÁSSAROS CRUZARAM O CÉU",
+   "A NATUREZA SE CURVOU AO REI",
+   "NÃO HÁ PROBLEMAS SE APRENDER ASSIM EU SEI",
+   "CANÇÃO É SENTIMENTO",
+   "ALEGRIA QUE O POVO ECOOU",
+   "SUA ALMA SEU DESTINO SUA COR"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Leonardo Catta Preta",
+   "Presidente: Antônio Carlos Borges - \"Ká\"",
+   "Mestre de Bateria: Mestre Allan Meira",
+   "Intérprete: Chitão Martins",
+   "Mestre-Sala: Ruhanan Pontes",
+   "Porta-bandeira: Ana Paula Sgarbi",
    "Resultado: 11ª colocada no Grupo Especial com 269,3 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/17/samba/2019/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2019",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2019\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2019)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23886",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23886"
  },
  "noite": "2019-03-01",
  "noiteNome": "Sexta-feira, 01/03/2019",

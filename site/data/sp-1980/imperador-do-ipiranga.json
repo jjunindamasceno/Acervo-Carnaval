@@ -24,10 +24,36 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: João mota/ Cláudio/ batucada"
+  ],
+  "autores": "João mota/ Cláudio/ batucada",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "MUITAS MELODIAS REVIVEMOS",
+   "NOS CARNAVAIS",
+   "SÃO OBRAS TÃO FASCINANTES",
+   "QUE NÃO SE ESQUECE JAMAIS",
+   "É TÃO FANTÁSTICO",
+   "VAMOS RECORDAR",
+   "A IMPERADOR VEM COM MAIS VIDA",
+   "VEM MOSTRAR NA AVENIDA",
+   "ALEGRIA DE CANTA",
+   "MAMÃE EU QUERO",
+   "MAMÃE EU QUERO CANTAR",
+   "PRÁ MIM, PRÁ MIM, PRÁ MIM",
+   "AS PASTORINHAS CANTAVAM ASSIM",
+   "ERA BAILE NO MUNICIPAL",
+   "ALEGRIA SEM IGUAL",
+   "TODO MUNDO CANTANDO",
+   "QUE O PIERRÔ APAIXONADO",
+   "POR CAUSA DA COLOMBINA",
+   "ACABOU CHORANDO",
+   "VEM JARDINEIRA, VEM MEU AMOR",
+   "EU NÃO QUERO LHE VER TRISTE",
+   "ALEGRIA AINDA EXISTE",
+   "CANTE COM A IMPERADOR."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,18 +62,21 @@
    "Resultado: 7ª colocada no Grupo Especial (à época, Grupo 1) com 69,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/1980/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1980",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1980\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1980)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1212"
  },
- "noite": "1980",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1980-02-17",
+ "noiteNome": "Domingo, 17/02/1980",
+ "ordem": 7
 }

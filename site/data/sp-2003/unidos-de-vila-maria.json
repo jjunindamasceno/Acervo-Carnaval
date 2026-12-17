@@ -2,13 +2,13 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "Marcio Azevedo Alves",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "De Volta ao Passado: Uma Viagem Pela Rodovia do Futuro",
- "carnavalesco": "",
+ "carnavalesco": "Wagner Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Minho/ Marcinho/ XANDÃO",
+   "Intérprete: André Pantera"
+  ],
+  "autores": "Minho/ Marcinho/ XANDÃO",
+  "interprete": "André Pantera",
+  "letra": [
+   "VIAJEI NO TEMPO, DOCE É SONHAR",
+   "NESSA LONGA ESTRADA CAMINHAR",
+   "FEZ O ÍNDIO AS PRIMEIRAS TRILHAS",
+   "A AMBIÇÃO, O PODER E COBIÇA",
+   "MANCHARAM O CENÁRIO CONSTANTES GUERRILHAS",
+   "E NO APOGEU DO CICLO DO OURO E CAFÉ",
+   "MARCOU SUA HISTÓRIA",
+   "REVOLUCIONOU TODA A TRAJETÓRIA",
+   "O TEMPO PASSOU",
+   "SE MODERNIZOU (MEU AMOR)",
+   "A DUTRA GEROU PROGRESSO AO PAÍS",
+   "SOU FELIZ",
+   "OH! LUZ, NA PADROEIRA VOU BUSCAR A LUZ",
+   "COM O SEU MANTO AZUL QUE NOS CONDUZ",
+   "ILUMINAI NOSSO CAMINHO",
+   "E LÁ VOU EU POR ELA",
+   "CURTINDO PAISAGENS",
+   "CIDADES TÃO BELAS",
+   "GIGANTE CONFUSA NÃO PODE PARAR",
+   "O SEU ENCANTO NOS CONVIDA A VIAJAR",
+   "ENFIM CHEGUEI AO RIO DE JANEIRO",
+   "MEU CARNAVAL ENCANTA O MUNDO INTEIRO",
+   "VEM SENTIR O CALOR",
+   "SOU VILA MARIA",
+   "DE CARONA NA ILUSÃO",
+   "VOU LEVAR SEU CORAÇÃO QUE ALEGRIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Wagner Santos",
+   "Nº de Componentes: 3600",
+   "Presidente: Marcio Azevedo Alves",
+   "Mestre de Bateria: Mestre Colorado",
+   "Intérprete: André Pantera",
+   "Rainha de Bateria: Luisa Mell",
+   "Mestre-Sala: Everson",
+   "Porta-bandeira: Milena",
    "Resultado: 9ª colocada no Grupo Especial com 196,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/2003/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2003",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2003\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2003)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=836",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=836"
  },
  "noite": "2003-02-28",
  "noiteNome": "Sexta-feira, 28/02/2003",

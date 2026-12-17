@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,62 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Zeca da Casa Verde"
+  ],
+  "autores": "Zeca da Casa Verde",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "HÁ TANTO BRILHO NAS ESTRELAS",
+   "QUE A NOITE FICOU PRATEADA",
+   "É UM VENDAVAL DE ALEGRIA",
+   "DEIXANDO A BRISA PERFUMADA",
+   "É ROSAS DE OURO",
+   "SINTA O PERFUME DA FLOR",
+   "VEJA É UM MUNDO COLORIDO",
+   "CONSTRUÍDO SÓ DE AMOR",
+   "SALAMANCA DO JARAU",
+   "É LENDA DO RIO GRANDE DO SUL",
+   "FALA DA MENINA QUE FOI ENFEITIÇADA",
+   "SEU LINDO ROSTO VIROU UMA PEDRA AZUL",
+   "ANHANGAPITÃ O FEITICEIRO",
+   "SE APAIXONOU PELA PRINCESA",
+   "TRANSFORMOU-A NUM TEINIAGUA",
+   "PRA NINGUÉM VER SUA BELEZA",
+   "E O SACRISTÃO SEM SABER",
+   "LIBERTOU TEINIAGUA",
+   "VIU A COISA FEIA SE TRANSFORMAR",
+   "NUMA LINDA MOÇA, A MAIS BONITA DO LUGAR",
+   "MINHA NOSSA MÃE... Ê... Ê...",
+   "CADÊ O DITO VAQUEIRO CADÊ",
+   "ÊTA NEGO MANDINGUEIRO, AMARROU O FEITICEIRO",
+   "E SUMIU PRA NINGUÉM VÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 79,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1978/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1978",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1978\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1978)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=408",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=408"
  },
- "noite": "1978",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1978-02-05",
+ "noiteNome": "Domingo, 05/02/1978",
+ "ordem": 8
 }

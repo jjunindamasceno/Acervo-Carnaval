@@ -2,13 +2,13 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Angelina Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Ibira 70",
- "carnavalesco": "",
+ "carnavalesco": "Paulo Menezes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcus Boldrini/ Rapha SP/ Vaguinho",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Marcus Boldrini/ Rapha SP/ Vaguinho",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "BOM DIA, É CARNAVAL!",
+   "VEM VER A ESPERANÇA RENASCER",
+   "EU VI UM LINDO SONHO FLORESCER",
+   "NÓS TODOS SOMOS UM",
+   "TRAZER A PAZ NO CAOS",
+   "FAZER A NOSSA ESSÊNCIA SE EXPRESSAR",
+   "O “AVESSO DO AVESSO” SER NORMAL",
+   "NESSE SOLO ANCESTRAL",
+   "NASCE COM AS FLORES, QUASE PRIMAVERA",
+   "ÁRVORE DE AMORES, MEU IBIRAPUERA",
+   "É PRESENTE QUE O PASSADO NOS DEIXOU",
+   "FUTURO PARA SEMPRE A PRESERVAR",
+   "ESPAÇO VERDE ONDE O TEMPO PARA",
+   "TRANSFORMA TODA ENERGIA DO AR",
+   "REDUTO DO ESPORTE, DA ARTE, CULTURA",
+   "SAÚDE MAIS PURA, CORPO E MENTE SÃOS",
+   "É TÃO BONITO CONTEMPLAR O INFINITO",
+   "ROSAS PRA COMEMORAR, CANTAR PRA VOCÊ",
+   "CHEGOU A BRASILÂNDIA COM TODA HUMILDADE",
+   "MOSTRANDO A SUA IDENTIDADE",
+   "AMANHECEU QUE TAL A GENTE ERGUER AS MÃOS PRO CÉU E AGRADECER A DEUS O PRAZER DE ESTAR AQUI PREPARE O SEU CORAÇÃO SOU CAPAZ DE APOSTAR MINHA ROSEIRA VAI TE EMOCIONAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Paulo Menezes",
+   "Presidente: Angelina Basílio",
+   "Diretor de Carnaval: Leandro Lion, Evandro do Rosas e Victor Lebro",
+   "Diretoria de Harmonia: Fernando Rosa, Dante Baptista e Bruno Amaral",
+   "Mestre de Bateria: Mestre Rafa Oliveira",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Coreógrafo da Comissão de Frente: Helena Figueira",
+   "Rainha de Bateria: Ana Beatriz Godoi",
+   "Mestre-Sala: Uilian Cesário",
+   "Porta-bandeira: Isabel Casagrande",
    "Resultado: 11ª colocada no Grupo Especial com 269,1 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/2024/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2024",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2024\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2024)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14810",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14810"
  },
  "noite": "2024-02-09",
  "noiteNome": "Sexta-feira, 09/02/2024",

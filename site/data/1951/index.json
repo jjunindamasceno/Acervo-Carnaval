@@ -1,0 +1,521 @@
+{
+ "ano": 1951,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Oficial",
+ "nota": "Com as escolas ainda divididas, novamente aconteceram dois desfiles no Carnaval de 1951. O primeiro, considerado oficial pela prefeitura do DF, organizado pela Federação Brasileira das Escolas de Samba, aconteceu na Av. Presidente Vargas. O segundo, organizado pela União das Escolas de Samba, contou com a participação de vinte escolas, e foi realizado no mesmo dia, 04 de fevereiro, domingo de carnaval, na Praça XI.",
+ "noites": [
+  {
+   "id": "1951-02-04",
+   "nome": "Domingo, 04/02/1951",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1951/resultado/",
+   "escolas": [
+    {
+     "slug": "imperio-do-grotao",
+     "nome": "Império do Grotão",
+     "enredo": "Santos Dumont",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-dos-arcos",
+     "nome": "Unidos dos Arcos",
+     "enredo": "Homenagem à música e à literatura - Rui Barbosa e Carlos Gomes",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-barao",
+     "nome": "Unidos do Barão",
+     "enredo": "Desceu do morro para fundar a ABL - Machado de Assis",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-arapa",
+     "nome": "Unidos do Arapá",
+     "enredo": "Invasão do samba no universo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "recreio-da-mocidade",
+     "nome": "Recreio da Mocidade",
+     "enredo": "Cabral descobre o Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "De pé pelo Brasil",
+     "carnavalesco": "Silvio Pinto",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "coracoes-unidos-da-favela",
+     "nome": "Corações Unidos da Favela",
+     "enredo": "Primavera na favela",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-da-piedade",
+     "nome": "Unidos da Piedade",
+     "enredo": "O Brasil vanguardeiro na proteção à infância",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-do-itambi",
+     "nome": "Unidos do Itambí",
+     "enredo": "A Independência do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Homenagem aos soldados do fogo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-do-grajau",
+     "nome": "Unidos do Grajaú",
+     "enredo": "Os bandeirantes",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Reino do Mar",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "unidos-de-santo-amaro",
+     "nome": "Unidos de Santo Amaro",
+     "enredo": "Três imortais - Machado de Assis, Catulo da Paixão Cearense e Olavo Bilac",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-dos-telegrafos",
+     "nome": "Unidos dos Telégrafos",
+     "enredo": "Homenagem à marinha brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "unidos-de-campo-grande",
+     "nome": "Unidos de Campo Grande",
+     "enredo": "A corte do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "aprendizes-de-lucas",
+     "nome": "Aprendizes de Lucas",
+     "enredo": "Festa da Uva - Homenagem ao Rio Grande do Sul",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "recreio-de-sao-carlos",
+     "nome": "Recreio de São Carlos",
+     "enredo": "O futebol carioca ou Homenagem ao Vasco da Gama",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "unidos-do-outeiro",
+     "nome": "Unidos do Outeiro",
+     "enredo": "Homens de novembro - Proclamação da República",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "vitoria-de-bento-ribeiro",
+     "nome": "Vitória de Bento Ribeiro",
+     "enredo": "Soldado do fogo",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "unidos-de-santo-antonio",
+     "nome": "Unidos de Santo Antônio",
+     "enredo": "Evolução do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "indios-do-acau",
+     "nome": "Índios do Acaú",
+     "enredo": "Batalha do Tuiuti",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Sessenta e um anos de república",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "paz-e-amor",
+     "nome": "Paz e Amor",
+     "enredo": "Um só povo, uma só bandeira",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "depois-eu-digo",
+     "nome": "Depois eu digo",
+     "enredo": "Vitória do trabalhadores do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "unidos-de-cordovil",
+     "nome": "Unidos de Cordovil",
+     "enredo": "Homenagem a Municipalidade",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 26
+    },
+    {
+     "slug": "uniao-do-cruzeiro",
+     "nome": "União do Cruzeiro",
+     "enredo": "O pobre pescador",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 27
+    },
+    {
+     "slug": "mocidade-de-um-paraiso",
+     "nome": "Mocidade de Um Paraíso",
+     "enredo": "24 de maio - A Batalha do Tuiuti",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 28
+    },
+    {
+     "slug": "independentes-do-rio",
+     "nome": "Independentes do Rio",
+     "enredo": "Brasil cabloco",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 29
+    },
+    {
+     "slug": "floresta-do-andarai",
+     "nome": "Floresta do Andaraí",
+     "enredo": "Grito do Ipiranga",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 30
+    },
+    {
+     "slug": "irmaos-unidos-do-catete",
+     "nome": "Irmãos Unidos do Catete",
+     "enredo": "O Grito do Ipiranga",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 31
+    },
+    {
+     "slug": "paraiso-do-grotao",
+     "nome": "Paraíso do Grotão",
+     "enredo": "Jardim dos Namorados",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 32
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Retirada da Laguna",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 33
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "O sonho de um pescador",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 34
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "Reinado das margaridas",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 35
+    },
+    {
+     "slug": "vai-se-quiser",
+     "nome": "Vai se quiser",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 36
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "D. João VI",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 37
+    },
+    {
+     "slug": "unidos-do-maranga",
+     "nome": "Unidos do Marangá",
+     "enredo": "Relíquias do Império Brasileiro",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 38
+    },
+    {
+     "slug": "unidos-do-pecado",
+     "nome": "Unidos do Pecado",
+     "enredo": "José do Patrocínio",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 39
+    },
+    {
+     "slug": "estrela-de-ouro",
+     "nome": "Estrela de Ouro",
+     "enredo": "Benfeitores da cidade em 1902",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 40
+    },
+    {
+     "slug": "trovadores-do-maracana",
+     "nome": "Trovadores do Maracanã",
+     "enredo": "A Festa da Uva",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 41
+    },
+    {
+     "slug": "uniao-dos-casados",
+     "nome": "União dos Casados",
+     "enredo": "Bahia, berço da Águia de Haia - Rui Barbosa",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 42
+    }
+   ]
+  }
+ ]
+}

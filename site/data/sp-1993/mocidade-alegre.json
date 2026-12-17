@@ -2,7 +2,7 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Guy Caçula/ Dom Marcos/ Edinho/ Paulinho Imprensa",
+   "Intérprete: Carlão Maneiro"
+  ],
+  "autores": "Guy Caçula/ Dom Marcos/ Edinho/ Paulinho Imprensa",
+  "interprete": "Carlão Maneiro",
+  "letra": [
+   "EU SOU, ALEGREMENTE EU SOU",
+   "DO ORIENTE, A PÉROLA VIVAZ",
+   "BRILHANDO COM A MOCIDADE, NESSA CIDADE",
+   "QUE O TEMPO NÃO DESFAZ",
+   "DESEJANDO Á TODOS MUITA PAZ",
+   "DO VENTRE DA FENÍCIA FOI GERADO",
+   "ABENÇOADO DE RIQUEZAS NATURAIS",
+   "SEUS CEDROS CONTEMPLANDO AS VIDEIRAS",
+   "OLIVEIRAS E FIGUEIRAS",
+   "SAÚDAM OS SEUS MONTES SEM IGUAIS",
+   "UM POVO ORNADO DE CULTURA E BONDADE",
+   "FRATERNIDADE, AMOR E ALEGRIA",
+   "SE A TUA SINA FOI PERDER A LIBERDADE",
+   "TUA VERDADE É SEGUIR COM GALHARDIA",
+   "QUANTOS SONHOS PELO MAR (PELO MAR)",
+   "QUANTA LUTA PRA VIVER (PRA VIVER)",
+   "QUANTA FORÇA PRA LUTAR",
+   "QUANTA ARTE PRA ENSINAR",
+   "QUANTA SEDE DE APRENDER",
+   "E NESSE CHÃO PLANTOU",
+   "E UM NOVO SOL BRILHOU",
+   "É NO COMÉRCIO E NA INDÚSTRIA TRIUNFAL",
+   "RECEBA ENTÃO ESSA HOMENAGEM",
+   "NA IMAGEM DO NOSSO CARNAVAL",
+   "Ô Ô Ô Ô DELÍRIO, CORES, FANTASIAS",
+   "SE O CANTO QUE SE CANTA TE ENCANTA",
+   "NOS ALA ESSA ENERGIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Nº de Componentes: 2400",
+   "Nº de Alegorias: 8",
+   "Nº de Alas: 22",
+   "Presidente: Juarez da Cruz",
+   "Mestre de Bateria: Mestre Donela",
+   "Intérprete: Carlão Maneiro",
+   "Rainha de Bateria: Sandra Pretinha",
+   "Mestre-Sala: Murilo",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 4ª colocada no Grupo Especial com 97,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=326",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=326"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

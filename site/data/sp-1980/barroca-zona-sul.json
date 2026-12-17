@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Osmar Cezar de Carvalho",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,30 +24,62 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Ary Baianinho/ Jangada/ Talismã",
+   "Intérprete: Gloria Brasil"
+  ],
+  "autores": "Ary Baianinho/ Jangada/ Talismã",
+  "interprete": "Gloria Brasil",
+  "letra": [
+   "FALAMOS DE RAÍZES PLANTADAS NA ÁFRICA DISTANTE",
+   "QUE TRANSPORTADAS PARA O RINCÃO BRASILEIRO",
+   "NO PORÃO DO TUMBEIRO",
+   "DERAM FRUTO DESLUMBRANTE",
+   "TINHA OURO, FERRO E COBRE",
+   "O PRECIOSO MARFIM",
+   "NO ESPLENDOR DO REINO BANTO",
+   "A RIQUEZA ERA SEM FIM",
+   "A BARROCA VEM CANTAR",
+   "OS FORMADORES DA RIQUEZA DO BRASIL",
+   "ESCRAVOS QUE SOUBERAM TRANSFORMAR",
+   "A MATA VIRGEM EM JARDIM PRIMAVERIL",
+   "CANA DE AÇÚCAR, ALGODÃO E CAFÉ",
+   "SÃO UM MARCO FUNDAMENTAL",
+   "NO SERTÃO APAVORANTE",
+   "OURO, PRATA E DIAMANTE",
+   "HERANÇA MINERAL",
+   "Ô, Ô, Ô, Ô, Ô, Ô",
+   "MARAVILHOSA HERANÇA",
+   "Ô, Ô, Ô, Ô, Ô, Ô",
+   "E BANTO EM NOSSA LEMBRANÇA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Osmar Cezar de Carvalho",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Gloria Brasil",
    "Resultado: 8ª colocada no Grupo Especial (à época, Grupo 1) com 65,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1980/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1980",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1980\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1980)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=606",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=606"
  },
- "noite": "1980",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1980-02-17",
+ "noiteNome": "Domingo, 17/02/1980",
+ "ordem": 10
 }

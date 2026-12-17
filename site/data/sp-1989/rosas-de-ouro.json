@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Dom Marcos/ Royce do Cavaco"
+  ],
+  "autores": "Dom Marcos/ Royce do Cavaco",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "ABREM-SE AS CORTINAS DO PASSADO",
+   "NESSE PALCO ILUMINADO",
+   "OH! SAUDADE",
+   "A ROSAS É OURO E RELUZ (RELUZ)",
+   "ILUMINANDO A VERA CRUZ",
+   "O TEMPO PASSA MAS NÃO PASSA ESSA SAUDADE",
+   "POIS NA VERDADE SEI QUE UM DIA VAI VOLTAR",
+   "NUMA ESQUINA DA ILUSÃO",
+   "SEU CORAÇÃO VAI POR CERTO RELUTAR",
+   "E VIRÁ",
+   "MAIS FORTE QUE O VENENO DA SERPENTE",
+   "QUAL O CANGACEIRO MAIS VALENTE",
+   "SAI DA FRENTE QUEM NÃO ACREDITAR",
+   "FAZ SONHAR, ME FAZ CANTAR",
+   "O TICO-TICO OUTRA VEZ NO MEU FUBÁ",
+   "ALÔ CANDINHO A VEDETE VAI VOLTAR",
+   "SEM LERO LERO, TI TI TI NEM BLÁ BLÁ BLÁ",
+   "ÂNGELA, MULHER APASSIONATA",
+   "SINHÁ MOÇA",
+   "SÃO OBRAS DE BELEZA SEM IGUAL",
+   "E HOJE",
+   "A MINHA ESCOLA É AQUELA",
+   "QUE TRANSFORMA A PASSARELA",
+   "EM GRANDE TELA NESSE CARNAVAL",
+   "OYÁ, OYÁ",
+   "MUITAS LÉGUAS CAMINHEI",
+   "EPARREI!",
+   "PELA PROMESSA DA GRAÇA QUE ALCANCEI."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 3ª colocada no Grupo Especial com 282,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1989/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1989",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1989\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1989)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=419",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=419"
  },
- "noite": "1989",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1989-02-04",
+ "noiteNome": "Sábado, 04/02/1989",
+ "ordem": 3
 }

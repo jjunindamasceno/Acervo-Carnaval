@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,28 +24,61 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Astrogildo Silva"
+  ],
+  "autores": "Astrogildo Silva",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VIEMOS PRA CONTAR A HISTÓRIA DO BRASIL",
+   "COMO E QUEM DESCOBRIU NO ANO DE MIL E QUINHENTOS",
+   "UM HOMEM DE EMBARCAÇÃO",
+   "ERA CABRAL DESCOBRINDO A NAÇÃO",
+   "Ô Ô Ô, Ô Ô Ô, A VINTE E UM DE ABRIL",
+   "ALGUÉM ENFORCOU",
+   "A ALMA DA INCONFIDÊNCIA",
+   "MORREU PELA INDEPENDÊNCIA",
+   "COM AMOR, LEOPOLDINA REZOU",
+   "JOSÉ BONIFÁCIO LUTOU",
+   "E A MAÇONARIA AJUDOU, Ô Ô Ô",
+   "Ô Ô Ô, Ô Ô Ô, A SETE DE SETEMBRO",
+   "UMA ESTRELA BRILHOU",
+   "QUANDO D. PEDRO I",
+   "O GRITO BRADOU",
+   "INDEPENDÊNCIA OU MORTE",
+   "INDEPENDÊNCIA OU MORTE",
+   "EU FICO, FOI DO BRASILEIRO A SORTE",
+   "A TREZE DE MAIO A PRINCESA ISABEL LIBERTOU...",
+   "OS ESCRAVOS DA MÃO DO SENHOR",
+   "CASTRO ALVES NÃO VIU",
+   "MAS JOSÉ DO PATROCÍNIO VIBROU",
+   "OBRIGADO, OBRIGADO AQUELES QUE LUTARAM COM LOUVOR",
+   "Ô Ô Ô OBRIGADO O BRASIL HOJE É PROGRESSO E AMOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 5ª colocada no Grupo Especial (à época, Grupo 1) com 77,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1977/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1977",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1977\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1977)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1529",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1529"
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",

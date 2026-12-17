@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Royce do Cavaco/ Grupo Balancê"
+  ],
+  "autores": "Royce do Cavaco/ Grupo Balancê",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "SONHEI, SONHEI, SONHEI",
+   "FEITO UM MENINO SONHEI",
+   "VIAJANDO PELO TEMPO",
+   "AO SABOR DO VENTO",
+   "E LÁ VOU EU",
+   "A PASSEAR PELA CIDADE",
+   "NUM ALTO ASTRAL 2086",
+   "ME ENCANTEI",
+   "MAS É ESTRANHO VER SÃO PAULO SEM GAROA",
+   "SEM AQUELA VIDA BOA DO SÉCULO 20",
+   "ATÉ XIXI ESTÃO FAZENDO NAS ESTRELAS",
+   "E ATRÁS DA LUA SÓ PRÁ CHATEAR",
+   "OILÁ, OILÁ",
+   "DÓLAR NA MÃO DE PLEBEU",
+   "OILÁ, OILÁ",
+   "CRUZEIRO SÓ EM MUSEU",
+   "ÓH! MEU SÃO JORGE, GUERREIRO VALENTE",
+   "CADÊ A ESPADA, TRADIÇÃO",
+   "JÁ USA LASER PRÁ MATAR O SEU DRAGÃO",
+   "E A NATUREZA QUE ERA BELA",
+   "DA FLOR SINGELA, AGORA É ARTIFICIAL",
+   "E VI UM GÊNIO GENIAL, DE UM GOVERNO SIDERAL",
+   "ORGANIZANDO UM BAILE EM MULTICOR",
+   "SAUDADE DOS ANTIGOS CARNAVAIS",
+   "DA SAUDADE DE UMA ROSA QUE É DE OURO",
+   "E FEZ MEU POVO DELIRAR",
+   "O QUE SERÁ O AMANHÃ EU NÃO SEI",
+   "SÓ DEUS, SÓ DEUS",
+   "SABERÁ RESPONDER."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 82,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1986/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1986",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1986\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1986)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=416",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=416"
  },
- "noite": "1986",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1986-02-09",
+ "noiteNome": "Domingo, 09/02/1986",
+ "ordem": 4
 }

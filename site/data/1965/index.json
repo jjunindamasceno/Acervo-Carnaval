@@ -1,0 +1,137 @@
+{
+ "ano": 1965,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1965-02-28",
+   "nome": "Domingo, 28/02/1965",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1965/resultado/",
+   "escolas": [
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Homenagem ao Brasil no IV Centenário do Rio de Janeiro",
+     "carnavalesco": "Armando Iglesias, Antônio Carbonelli e Paulo dos Santos Freitas",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Apoteose ao Rio de Janeiro",
+     "carnavalesco": "Jorge Melodia, Gerson e Pequenino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "aprendizes-de-lucas",
+     "nome": "Aprendizes de Lucas",
+     "enredo": "Progresso e tradições do Rio",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-capela",
+     "nome": "Unidos da Capela",
+     "enredo": "Rio de Ontem e de Hoje",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Rio através dos séculos",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "História do Carnaval Carioca - Eneida",
+     "carnavalesco": "Fernando Pamplona e Arlindo Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Histórias e tradições do Rio quatrocentão, do morro Cara de Cão à Praça Onze",
+     "carnavalesco": "Nelson de Andrade",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Cinco bailes tradicionais na história do Rio",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Carnaval, alegria do Rio",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Parabéns pra Você, Rio (4º Centenário)",
+     "carnavalesco": "Luís Gardel",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

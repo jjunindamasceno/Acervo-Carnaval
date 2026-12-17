@@ -8,14 +8,22 @@
   "#ffffff"
  ],
  "enredo": "Quem Viver Verá o Vinte Virar",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O Grêmio Recreativo",
+  "Autor: Raul Diniz",
+  "Faltam menos de 4 anos para a virada do século e ainda nos deixamos levar pela imaginação, envolvendo o ano 2000 em uma aura de futurologia que mescla realidade com ficção científica. Acreditamos que o advento do segundo milênio revele surpresas, provoque drásticas mudanças na sociedade em que vivemos, tornando o real, o inacreditável. Um exemplo é o computador, que para muitos, é considerado um luxo desnecessário, acreditem, a automação torna-se vital em todos os setores de atividades da sociedade, a tal ponto de não se poder mais dispensá-la.",
+  "A revolução do computador é sem dúvida o mais rápido e fenomenal processo de transformação registrada na história do desenvolvimento do homem. Hoje muitas atividades corriqueiras já seriam impossíveis sem o uso da tecnologia avançada. Pelo jeito, no ano 2000 já estaremos totalmente automatizados e adaptados à vida de facilidades com as quais as máquinas nos brindarão.",
+  "Os velhos deuses nunca morrerão, permanecerão nos antigos templos, recebendo orações e oferendas que se repetem há muitos anos. A única diferença é que eles conviverão com o futuro. O mundo necessita cada vez mais de praticidades para o dia-a-dia, principalmente levando em conta, que voltamos a nossa vida para as novas gerações.",
+  "Deverá aos componentes da escola como se manipulados por uma varinha mágica de condão, sentir a respiração, o suor e juntos transbordando uma vontade comum. Ter apenas um desejo: fazer bonito e transmitir a mensagem que sua escola traz para as pessoas que assistem o nosso desfile, mesmo pelas exigências da expressividade dos sambistas através de seu canto, dança, alegria e desinibição.",
+  "Como as duas grandes guerras e pequenas também, a violência cotidiana, dos maus políticos, as poluições causadas pelo homem e diversos outros males que causamos a nós mesmos. Falta muito pouco para mais um novo século, este de número cabalístico: Ano 2000. Quem viver verá o vinte virar tudo outra vez. Todos se abraçarão e se beijarão como uma despedida. Pode parecer o fim do mundo, mas será apenas o começo do século XXI."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,28 +32,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Alemão do Cavaco/ Luis Carlos Lopes/ Luis Eduardo Gomes",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Alemão do Cavaco/ Luis Carlos Lopes/ Luis Eduardo Gomes",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "UMA NAVE ENCANTADA",
+   "VEM TRAZER PRA ESSA GALERA",
+   "IMAGENS CONSTRUÍDAS NUMA TELA",
+   "UM PAÍS COM MAIS JUSTIÇA",
+   "E UMA VIDA MAIS BELA",
+   "GAVIÕES COMANDA A FESTA",
+   "NUMA ETERNA EUFORIA",
+   "FAZ DA NOITE UM NOVO DIA",
+   "E NOVAMENTE EXPLODE A EMOÇÃO",
+   "(SOU GAVIÃO)",
+   "O MUNDO NÃO VAI ACABAR",
+   "VOU DELIRAR DE PRAZER",
+   "QUEM VIVER VERÁ",
+   "QUANDO O VINTE VIRAR",
+   "QUERO ESTAR COM VOCÊ",
+   "HOJE A TECNOLOGIA",
+   "É PARCEIRA DA FOLIA",
+   "NESSA ORGIA DIVINAL",
+   "EVOÉ CHAMOU PELO CELULAR",
+   "VEM BRINCAR!",
+   "BACO MANDOU CONVIDAR",
+   "MAS... O SAMBISTA DE VERDADE",
+   "NEM TODA MODERNIDADE",
+   "A SUA ALEGRIA TIROU",
+   "A LUA GIROU LÁ NO CÉU",
+   "O HOMEM SE PROGRAMOU",
+   "TIROU A GUERRA DA MEMÓRIA",
+   "POUCO A POUCO FEZ HISTÓRIA",
+   "EM UMA NOVA ERA DE AMOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
+   "Intérprete: Ernesto Teixeira",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 4ª colocada no Grupo Especial com 284,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/1996/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1996",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1996\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1996)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=521",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=521",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=521"
  },
  "noite": "1996-02-17",
  "noiteNome": "Sábado, 17/02/1996",

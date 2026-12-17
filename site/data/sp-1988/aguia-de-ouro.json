@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,30 +24,62 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Pindaia/ Cachaça/ Dengo"
+  ],
+  "autores": "Pindaia/ Cachaça/ Dengo",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "SARGENTELLI NOS MOSTROU Ô Ô",
+   "A SUA ARTE E A CRIAÇÃO",
+   "E NA LAPA ESTE MENINO",
+   "AO NASCER QUIS O DESTINO",
+   "LHE ENTREGAR À CANÇÃO POPULAR",
+   "UMA FORÇA CONCEDIDA",
+   "POR SEU TIO MESTRE LÁLÁ",
+   "E NO RIO \"VIVA MEU SAMBA\"",
+   "NO MEIO DE GENTE BAMBA",
+   "E A PORTELA À DESFILAR",
+   "SALVE A MULATA, BELA E FACEIRA",
+   "COM ORGULHO LEVA NOSSA BANDEIRA",
+   "O MUNDO INTEIRO JÁ CONHECEU",
+   "ESTE GINGADO DA MULATA BRASILEIRA",
+   "FOI AÍ QUE A VIDA LHE SORRIU",
+   "QUE FASCINAÇÃO",
+   "E FOI TÃO GRANDE O GRITO QUE LHE SURGIU",
+   "CINQUENTA ANOS DE RÁDIO E TELEVISÃO",
+   "IEMANJÁ SUA FÉ",
+   "QUE LHE DÁ MUITO AXÉ",
+   "E EMPOLGAÇÃO",
+   "NESTA AVENIDA COLORIDA",
+   "O ÁGUIA MOSTRA SUA VIDA",
+   "DE EMOÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Sidnei Carrioulo Antonio",
    "Resultado: 10ª colocada no Grupo Especial com 167,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/1988/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1988",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1988\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1988)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1013",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1013"
  },
- "noite": "1988",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1988-02-13",
+ "noiteNome": "Sábado, 13/02/1988",
+ "ordem": 3
 }

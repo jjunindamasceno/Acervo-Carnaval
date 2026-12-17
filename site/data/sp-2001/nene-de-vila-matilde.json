@@ -2,13 +2,13 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva Filho - \"Betinho\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Voei, voei, na Vila aportei, onde me deram uma coroa de rei",
- "carnavalesco": "",
+ "carnavalesco": "Augusto de Oliveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: SANTANINHA/ Baby/ Clóvis/ Rubens Gordinho",
+   "Intérprete: Baby"
+  ],
+  "autores": "SANTANINHA/ Baby/ Clóvis/ Rubens Gordinho",
+  "interprete": "Baby",
+  "letra": [
+   "Ó ÁGUIA GUERREIRA",
+   "EM TUAS ASAS EU VOEI",
+   "E SOBRE O MANTO AZUL E BRANCO PAIREI",
+   "ONDE ME DERAM UMA COROA DE REI",
+   "ENXERGUEI PELOS CONTINENTES",
+   "A TUA GRANDEZA FUNDAMENTAL",
+   "NO CENÁRIO MUNDIAL",
+   "NO ESPLENDOR Ô Ô",
+   "DA ARTE, A CULTURA E A NOBREZA",
+   "A VILA VEM MOSTRAR TODA BELEZA",
+   "AMANHECEU FELIZ",
+   "NEGRO TAMBÉM DOMINOU AS CIÊNCIAS",
+   "FOI ATÉ NAVEGADOR Ô Ô",
+   "ARTISTA, FOI POETA E PROFESSOR",
+   "ALMA DE TODO O POVO BRASILEIRO",
+   "SEMPRE IRREVERENTE E CRIADOR",
+   "E CRIOU A ESCOLA DE SAMBA, A ZONA DA PAZ",
+   "UNINDO RAÇAS E CLASSES SOCIAIS",
+   "VERDADE, TODOS NÓS SOMOS IGUAIS",
+   "BATERIA FAZ TREMER, O ANHEMBI",
+   "SE A VILA ME CHAMAR, TÔ AÍ",
+   "É A NENÊ FAZENDO O QUÊ",
+   "O SEU ZIRIGUIDUM",
+   "É SHOW DE SAMBA, É CARNAVAL 2001."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Augusto de Oliveira",
+   "Nº de Componentes: 3800",
+   "Nº de Alas: 22",
+   "Presidente: Alberto Alves da Silva Filho - \"Betinho\"",
+   "Mestre de Bateria: Mestre Pascoal",
+   "Intérprete: Baby",
+   "Coreógrafo da Comissão de Frente: Ricardo Dias",
+   "Rainha de Bateria: Rosemeire",
+   "Mestre-Sala: Nelsinho",
+   "Porta-bandeira: Rubia Angélica",
    "Resultado: 1ª colocada no Grupo Especial com 200,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1553",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1553"
  },
  "noite": "2001-02-24",
  "noiteNome": "Sábado, 24/02/2001",

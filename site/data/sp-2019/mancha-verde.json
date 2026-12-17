@@ -2,13 +2,13 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulo Serdan de Aquino",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Oxalá, salve a princesa! A saga de uma guerreira negra",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Freitas",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Sereno/Chefia/Darlan Alves/André Ricardo/Rodrigo/Rodolfo Minueto e Gui Cruz",
+   "Intérprete: Fredy Vianna"
+  ],
+  "autores": "Sereno/Chefia/Darlan Alves/André Ricardo/Rodrigo/Rodolfo Minueto e Gui Cruz",
+  "interprete": "Fredy Vianna",
+  "letra": [
+   "O ORA IÊ IÊO ... ORA IÊ IÊO MAMÃE OXUM",
+   "UM VENTRE DE LUZ, O FRUTO DO AMOR",
+   "KAÔ KABECILÊ XANGÔ",
+   "ÁFRICA, SUNTUOSA RIQUEZA",
+   "ÁFRICA, RELUZ O ENCANTO E A NOBREZA",
+   "A FÉ CONDUZ O POVO A LUTAR",
+   "TRISTEZA MAREJOU MEU OLHAR",
+   "OH SENHOR, TEM PIEDADE",
+   "DOS CORAÇÕES SEM LIBERDADE",
+   "A ALMA QUE CHORA, A PELE QUE SANGRA",
+   "QUAL SERÁ O MEU VALOR?",
+   "ENTREGO MINHA VIDA",
+   "RAINHA DO MAR, IEMANJÁ",
+   "APORTOU, NA TERRA DO SOL E DO MARACATU",
+   "VIDAS NO SUSPIRO DERRADEIRO",
+   "NA FRIA SOLIDÃO DO CATIVEIRO",
+   "MÃOS CALEJADAS A LAVOURAR",
+   "NÃO PERDI A FÉ NOS ORIXÁS",
+   "SENHORA DO ROSÁRIO, OH NOSSA SENHORA",
+   "AOS PÉS DO SEU ALTAR, CLAMO A IGUALDADE",
+   "PALMARES, VI UM CÉU DE LUZ E LIBERDADE",
+   "A FORÇA DE ZUMBI A NOS GUIAR",
+   "NAS BÊNÇÃOS DE OXALÁ",
+   "TAMBORES VÃO ECOAR, A FESTA VAI COMEÇAR",
+   "O MEU BATUQUE TRAZ A FORÇA DO TERREIRO",
+   "A MANCHA VERDE É KIZOMBA AMOR",
+   "SALVE A PRINCESA! VIVA O POVO NEGRO!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Freitas",
+   "Presidente: Paulo Serdan de Aquino",
+   "Mestre de Bateria: Mestre Maradona",
+   "Intérprete: Fredy Vianna",
+   "Coreógrafo da Comissão de Frente: Marcos Kazan e Wender Luciano",
+   "Rainha de Bateria: Viviane Araújo",
+   "Mestre-Sala: Marcelo Silva",
+   "Porta-bandeira: Adriana Gomes",
    "Resultado: 1ª colocada no Grupo Especial com 270 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/21/samba/2019/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2019",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2019\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2019)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23888",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23888"
  },
  "noite": "2019-03-01",
  "noiteNome": "Sexta-feira, 01/03/2019",

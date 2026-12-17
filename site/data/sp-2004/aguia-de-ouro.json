@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,29 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Serginho do Porto/ Douglinhas/ XUxa do Cavaco/ Mauro Pirata/ Regiano/ Michel/ Anderson/ Borracha/ Mariazinha",
+   "Intérprete: Douglinhas e Serginho do Porto"
+  ],
+  "autores": "Serginho do Porto/ Douglinhas/ XUxa do Cavaco/ Mauro Pirata/ Regiano/ Michel/ Anderson/ Borracha/ Mariazinha",
+  "interprete": "Douglinhas e Serginho do Porto",
+  "letra": [
+   "VEM VIAJAR, SABOREAR ESTA HISTÓRIA",
+   "NUMA PITADA DE ALEGRIA, HOJE TEM CHEIRO BOM NO AR",
+   "O ÍNDIO PRESERVOU A NATUREZA",
+   "A CAÇA E PESCA O ALIMENTO NATURAL",
+   "E DA EUROPA A INFLUÊNCIA",
+   "VEIO DO TRATADO ENTRE ESPANHA E PORTUGAL",
+   "ENRIQUECENDO COM SABOR ESPECIAL",
+   "É NA BATIDA DO TAMBOR, QUE O NEGRO FAZ A FESTA",
+   "A MÃE NEGRA TEMPEROU, A HORA É ESTA",
+   "O CALDEIRÃO VAI FERVER, VEM PRO TERREIRO",
+   "TEM FEIJOADA COM TEMPERO BRASILEIRO",
+   "EM BUSCA DE UMA NOVA TERRA",
+   "OS IMIGRANTES CHEGARAM",
+   "HERANÇAS DEIXARAM, UM VARIADO PALADAR",
+   "E A CULINÁRIA PAULISTANA, VIROU CARDÁPIO POPULAR",
+   "GANHOU PRESTÍGIO INTERNACIONAL",
+   "NA CAPITAL MUNDIAL, UNIVERSO DA GASTRONOMIA",
+   "PRA FOME ZERO QUE SURGIU",
+   "SEJA SÃO PAULO, A LOCOMOTIVA DO BRASIL",
+   "ESTOU NOS BRAÇOS DO POVO DE NOVO, GRAÇAS A DEUS",
+   "EU DEI A VOLTA POR CIMA, COM MUITO AMOR NO CORAÇÃO",
+   "SOU ANA MARIA BRAGA DE FÉ, FELIZ, ALEGRE, FACEIRA",
+   "VAIDOSA, TEIMOSA, SOU GUERREIRA",
+   "SOU MAIS SÃO PAULO PRA VIVER",
+   "ÁGUIA DE OURO É MAIS VOCÊ",
+   "QUE FELICIDADE",
+   "MINHA POMPÉIA VAI TE ENLOUQUECER."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
-   "Carnavalesco: Cebola e Tito Arantes Filho",
+   "Carnavalesco: Cláudio Cavalcante e Tito Arantes Filho",
+   "Nº de Alas: 23",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca e Mestre Lolo",
+   "Intérprete: Douglinhas e Serginho do Porto",
+   "Rainha de Bateria: Thaise",
+   "Mestre-Sala: João Carlos Carmargo",
+   "Porta-bandeira: Laís Moreira",
    "Resultado: 8ª colocada no Grupo Especial com 197,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2004/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2004",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2004\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2004)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1029",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1029"
  },
  "noite": "2004-02-20",
  "noiteNome": "Sexta-feira, 20/02/2004",

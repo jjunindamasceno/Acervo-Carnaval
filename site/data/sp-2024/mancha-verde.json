@@ -2,13 +2,13 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulo Serdan de Aquino",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Do Nosso Solo Para o Mundo: o Campo Que Preserva, o Campo Que Produz, o Campo Que Alimenta",
- "carnavalesco": "",
+ "carnavalesco": "André Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Lico Monteiro/ Tinga/ Marcelo Lepiane/ Leandro Thomaz/ Richard Valença/ Jeferson Oliveira/ Telmo Augusto/ João Perigo/ Lucas Macedo/ Ailson Picanço/ Rodrigo Peu/ David Gonçalves/ Tiago Caldeira/ Paulo Sergio",
+   "Intérprete: Fredy Vianna"
+  ],
+  "autores": "Lico Monteiro/ Tinga/ Marcelo Lepiane/ Leandro Thomaz/ Richard Valença/ Jeferson Oliveira/ Telmo Augusto/ João Perigo/ Lucas Macedo/ Ailson Picanço/ Rodrigo Peu/ David Gonçalves/ Tiago Caldeira/ Paulo Sergio",
+  "interprete": "Fredy Vianna",
+  "letra": [
+   "OCÔ, SUA FLAUTA ANUNCIOU",
+   "A COLHEITA VERDEJOU… NA TERRA",
+   "REGOU A MISSÃO DE OLORUM",
+   "JUNTO À FORJA DO SENHOR DA GUERRA",
+   "VAI O LEGADO… NO BALANÇO DESSE MAR",
+   "SOLO SAGRADO GERMINOU A PLANTAÇÃO",
+   "Ê, CAIANA LEVADA PRO CAIS",
+   "A FORÇA DOS CAFEZAIS",
+   "VEM DA FÉ QUE ERGUEU ESSA NAÇÃO",
+   "ESCORRE À ENXADA O SUOR QUE VEM DO POVO",
+   "EM CADA GRÃO A LIBERDADE NA RAIZ",
+   "ESCORRE À ENXADA O SUOR QUE VEM DO POVO",
+   "TRAZ NA SEMENTE O FUTURO DO PAÍS",
+   "BRASIL ONDE MORA O VERDE",
+   "BRASIL, TEU CELEIRO PARTILHA",
+   "CORAGEM NA BUSCA DE UM SONHO",
+   "NA MESA A UNIÃO DA FAMÍLIA",
+   "ORVALHO QUE TOCA A VIOLA",
+   "DÁ O TOM PRO MATUTO VERSAR",
+   "LEVANDO AOS CÉUS",
+   "AS BÊNÇÃOS DESSA NOITE DE LUAR",
+   "SE AS LÁGRIMAS MOLHAM A TERRA",
+   "EU FAÇO UM SAMBA EM ORAÇÃO",
+   "MEU SÃO JOSÉ, NOS DÊ A TUA PROTEÇÃO!",
+   "ANTES DO GALO CANTAR E A FLOR DO CAMPO NASCER",
+   "VEM SEMEAR A NOSSA ETERNA ALIANÇA",
+   "E DA SEMENTE O AMOR, A NOSSA GENTE PLANTOU:",
+   "MANCHA VERDE DE ESPERANÇA!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: André Machado",
+   "Presidente: Paulo Serdan de Aquino",
+   "Intérprete: Fredy Vianna",
+   "Coreógrafo da Comissão de Frente: Marcos Kazan e Wender Luciano",
+   "Mestre-Sala: Thiago Bispo",
+   "Porta-bandeira: Adriana Gomes",
    "Resultado: 5ª colocada no Grupo Especial com 269,6 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/21/samba/2024/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2024",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2024\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2024)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14727",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14727"
  },
  "noite": "2024-02-09",
  "noiteNome": "Sexta-feira, 09/02/2024",

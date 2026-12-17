@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "José Jambo Filho - \"Chiclé\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,28 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Ademir/ NeckS/ Showxão"
+  ],
+  "autores": "Ademir/ NeckS/ Showxão",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "O ÍNDIO QUER A TRIBO NUMA BOA",
+   "CANTAR, SORRIR À TODA",
+   "ILUMINADO PELO ASTRO-REI",
+   "LEVAR A VIDA MUITO MAIS FELIZ",
+   "PLANTAR, REGAR OS CAMPOS",
+   "OS PIRILAMPOS, BRILHANDO NA MATA",
+   "BANHO DE CASCATAS, CURTIR A MARÉ, (POIS É)",
+   "E CONVIVER COM O JACARÉ",
+   "MAS PRA ME LEVAR NO BICO",
+   "TEM QUE TER FILOSOFIA",
+   "NÃO TEM CARONA NO TRENZINHO DA ALEGRIA",
+   "ALEGRIA, ALEGRIA",
+   "TEM QUE TER FILOSOFIA",
+   "NÃO TEM CARONA NO TRENZINHO DA ALEGRIA",
+   "DE REPENTE LÁ NO CÉU, SURGIU UMA ÁGUIA",
+   "ESTRANHO PAPEL",
+   "COM UM PAPO FUTURISTA",
+   "DANDO UMA DE TURISTA, SÓ NA ABA DO CHAPÉU",
+   "TRAZENDO ENLATADOS, LEVANDO MINÉRIO",
+   "CORTANDO A MADEIRA, É UM CASO SÉRIO",
+   "BOTA A ALA DAS BAIANAS PRA RODAR",
+   "QUE EU QUERO VER",
+   "SE POR BAIXO DESSE PANO",
+   "TEM AZEITE DE DENDÊ",
+   "E O CRIOLÉO",
+   "TRAZENDO PAZ E HARMONIA",
+   "É ESPERANÇA, É PRETO E BRANCO",
+   "NO BALANCE DA BATERIA",
+   "TEM FUZUÊ, ZUM, ZUM, ZUM GENTE BAMBA",
+   "CAMBALACHO NO CACHO... POEIRA",
+   "VAI-VAI QUE PASSA SACUDINDO A BANANEIRA",
+   "VAI VAI QUE PASSA SACUDINDO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: José Jambo Filho - \"Chiclé\"",
    "Resultado: 4ª colocada no Grupo Especial com 291,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=223",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=223"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

@@ -6,35 +6,11 @@
  "nota": "",
  "noites": [
   {
-   "id": "1972",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1972-02-13",
+   "nome": "Domingo, 13/02/1972",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1972",
    "escolas": [
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "São Paulo, Trabalho, Seresta e Samba",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Passeando Pelo Brasil o Samba Mostra o que é Seu",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
     {
      "slug": "camisa-verde-e-branco",
      "nome": "Camisa Verde e Branco",
@@ -45,31 +21,7 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Olhai o Progresso de São Paulo",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-de-vila-maria",
-     "nome": "Unidos de Vila Maria",
-     "enredo": "São Paulo de Ontem, São Paulo de Hoje",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 2
     },
     {
      "slug": "unidos-do-peruche",
@@ -81,31 +33,19 @@
       "#1f4fa8"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 3
     },
     {
-     "slug": "academicos-do-tatuape",
-     "nome": "Acadêmicos do Tatuapé",
-     "enredo": "Festas Tradicionais do Brasil",
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Passeando Pelo Brasil o Samba Mostra o que é Seu",
      "carnavalesco": "",
      "cores": [
-      "#1f4fa8",
+      "#111111",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "fio-de-ouro",
-     "nome": "Fio de Ouro",
-     "enredo": "São Paulo, Chapadão de Glória",
-     "carnavalesco": "",
-     "cores": [
-      "#3a3a3a",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 4
     },
     {
      "slug": "imperio-do-cambuci",
@@ -117,7 +57,67 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "São Paulo de Ontem, São Paulo de Hoje",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Festas Tradicionais do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Olhai o Progresso de São Paulo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "fio-de-ouro",
+     "nome": "Fio de Ouro",
+     "enredo": "São Paulo, Chapadão de Glória",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "São Paulo, Trabalho, Seresta e Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

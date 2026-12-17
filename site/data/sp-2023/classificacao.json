@@ -7,27 +7,27 @@
  "mancha-verde": {
   "pos": 2,
   "pontos": "269,9",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "imperio-de-casa-verde": {
   "pos": 3,
   "pontos": "269,9",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "academicos-do-tatuape": {
   "pos": 4,
   "pontos": "269,9",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "dragoes-da-real": {
   "pos": 5,
   "pontos": "269,8",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "tom-maior": {
   "pos": 6,
   "pontos": "269,8",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "independente-tricolor": {
   "pos": 7,
@@ -36,12 +36,12 @@
  "aguia-de-ouro": {
   "pos": 8,
   "pontos": "269,6",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "gavioes-da-fiel": {
   "pos": 9,
   "pontos": "269,6",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "barroca-zona-sul": {
   "pos": 10,
@@ -58,11 +58,11 @@
  "unidos-de-vila-maria": {
   "pos": 13,
   "pontos": "269,1",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  },
  "estrela-do-terceiro-milenio": {
   "pos": 14,
   "pontos": "269,1",
-  "obs": "Fantasia"
+  "desempate": "Fantasia"
  }
 }

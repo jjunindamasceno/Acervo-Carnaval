@@ -2,7 +2,7 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "José Manoel Gaspar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,75 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores:",
+   "Intérprete: Karlinhos Madureira"
+  ],
+  "autores": "Compositores:",
+  "interprete": "Karlinhos Madureira",
+  "letra": [
+   "Armenio Poesia/Aquiles da Vila/Chanel/Maurício Paiva/Carlinhos Jeito Moleque",
+   "Sou X-9, sou emoção",
+   "Zona Norte é união",
+   "A força do povo, sacode de novo",
+   "Meu coração",
+   "Amor vem delirar",
+   "A arte nos revela a criação",
+   "Colorindo o seu olhar",
+   "A vida ganha forma e expressão",
+   "No calor a magia, o viver",
+   "A luz solar irradia o amanhecer",
+   "Visão da fantasia, a harmonia nas estações",
+   "Obras do homem, semente do nome,",
+   "Que floresceu das extrações",
+   "Brasil, sua bandeira espelha essa grandeza",
+   "No céu estrelas olham a natureza",
+   "Protegendo as riquezas do seu chão",
+   "Gigante, na cultura, na raça",
+   "Da mistura, da massa, a transformação",
+   "É tempo de renovar",
+   "Aplausos pra imaginação",
+   "Juntos iremos criar",
+   "E caminhar com a evolução",
+   "Segurança, pilar da esperança",
+   "Paz pra humanidade",
+   "O país que surge da tinta",
+   "Pinta a liberdade",
+   "No esporte, lazer e ciência",
+   "Com inteligência, determinação",
+   "Vai clarear, se o progresso acontecer",
+   "Iluminando o universo, no brilho da luz do saber"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Raul Diniz",
+   "Nº de Alas: 25",
+   "Presidente: José Manoel Gaspar",
+   "Mestre de Bateria: Mestre Augusto",
+   "Intérprete: Karlinhos Madureira",
+   "Rainha de Bateria: Priscila Reis",
+   "Mestre-Sala: João Carlos Camargo",
+   "Porta-bandeira: Ana Paula Reis",
    "Resultado: 10ª colocada no Grupo Especial com 290,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/2007/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2007",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2007\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2007)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22027",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22027"
  },
  "noite": "2007-02-16",
  "noiteNome": "Sexta-feira, 16/02/2007",

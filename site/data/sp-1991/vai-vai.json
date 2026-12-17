@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "José Jambo Filho - \"Chiclé\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,28 +24,65 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Mariano/ Showxão/ Afonsinho/ Sorriso"
+  ],
+  "autores": "Mariano/ Showxão/ Afonsinho/ Sorriso",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "TUMBA LAUÊ, TUMBA LAUÁ",
+   "SEMEOU ESTA SEMENTE, FEZ A ARTE GERMINAR",
+   "TUMBA LAUÊ, TUMBA LAUÁ",
+   "VEM DE KETO, DE ANGOLA, DE MALÊ E IGEXÁ",
+   "VINDA DE LONGÍNQUO CAFUNDÓ",
+   "A HISTÓRIA DESTA RAÇA MILENAR",
+   "DE TRIBOS E ETNIAS FASCINANTES",
+   "QUE FORMAM A CULTURA POPULAR",
+   "A ARTE ENTALHADA NA MADEIRA",
+   "EM PALHA, FERRO OU BARRO É TÃO REAL",
+   "RELIGIOSIDADE DESTA GENTE",
+   "TÃO SUTIL SE FAZ PRESENTE",
+   "NA COZINHA TUDO É FESTA",
+   "AZEITE DE DENDÊ",
+   "NO GUISADO DA VOVÓ",
+   "CARURU E ABARÁ",
+   "PÕE PIMENTA NO JILÓ",
+   "NA DANÇA O CORPO BALANÇA",
+   "NA GINGA QUE LEMBRA AS ONDAS DO MAR",
+   "A MÚSICA ROLA MAIS SOLTA",
+   "SE ENVOLVE NA BRISA, SE PERDE NO AR",
+   "PALMARES QUE SURGE DE NOVO",
+   "NOBRE E SOBERANO EM SEUS IDEAIS",
+   "DEIXA A NEGRA GRACIOSA E FACEIRA",
+   "MOSTRAR O SEU GINGADO NAS CADEIRAS",
+   "QUE O SAMBA SEMPRE FOI O IMORTAL",
+   "HOJE VAI-VAI ESPALHA O AXÉ DE SUA BANDEIRA",
+   "E NÓS VAMOS SAMBAR A NOITE INTEIRA",
+   "NUM LINDO E ALUCINANTE VISUAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: José Jambo Filho - \"Chiclé\"",
    "Resultado: 3ª colocada no Grupo Especial com 262,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1991/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1991",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1991\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1991)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=224",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=224"
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",

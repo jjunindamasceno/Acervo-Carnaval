@@ -2,13 +2,13 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre Furtado",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "O Império contra-ataca",
- "carnavalesco": "",
+ "carnavalesco": "Flávio Campello",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Acerola de Angola/Almir Mendonça/Luiz Jacaré/Rapha Maslionis/Leandro Rato/Marcelão e Pedro Carmo",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Acerola de Angola/Almir Mendonça/Luiz Jacaré/Rapha Maslionis/Leandro Rato/Marcelão e Pedro Carmo",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "VEM VER O MEU IMPÉRIO A BRILHAR",
+   "NUM FILME PRA TE EMOCIONAR",
+   "PREPARE O CORAÇÃO",
+   "E DEIXA O TIGRE TE LEVAR",
+   "A LUZ DA IMAGINAÇÃO",
+   "QUE GANHA PROJEÇÃO E SE ETERNIZA",
+   "RELUZ EM NOSSOS CORAÇÕES",
+   "TRANSBORDA EMOÇÕES NESSA AVENIDA",
+   "GUIADO PELO ENCANTO NUM MUNDO EM PRETO E BRANCO",
+   "DEIXA O VENTO ME LEVAR QUE EU VOU",
+   "PELOS JARDINS NUM LINDO TOQUE DE MAGIA",
+   "PODE CHOVER QUE EU VOU CANTAR DE ALEGRIA",
+   "ENCONTRO ALÉM DO ARCO ÍRIS UM CASTELO",
+   "SEGUINDO A ESTRADA DE TIJOLOS AMARELOS",
+   "A BATALHA DO BEM E DO MAL ENTRA EM CENA",
+   "TODA FANTASIA INVADE O CINEMA",
+   "TEM BRUXARIA NO AR, MIL MARAVILHAS CONTAR",
+   "É AVENTURA, NINGUÉM SEGURA",
+   "ROMANCES QUE TANTO MARCARAM",
+   "NÃO FORAM DEIXADOS NO FUNDO DO MAR",
+   "O FUTURO NÃO ESPERA, É A NOVA ERA NUMA ODISSEIA ESPACIAL",
+   "TUDO VAI SE TRANSFORMAR, TUDO PODE ACONTECER",
+   "IMPERIANO, QUE A FORÇA ESTEJA COM VOCÊ",
+   "E A CASA VERDE MAIS UMA VEZ VEM DESLUMBRAR A PASSARELA",
+   "O NOSSO ELENCO DANDO UM SHOW NA SUA TELA",
+   "SEJA VOCÊ UM PERSONAGEM",
+   "A GRANDE ESTRELA DA SÉTIMA ARTE"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Flávio Campello",
+   "Presidente: Alexandre Furtado",
+   "Diretoria de Harmonia: Serginho",
+   "Mestre de Bateria: Mestre Zoinho",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Coreógrafo da Comissão de Frente: André Almeida",
+   "Rainha de Bateria: Valeska Reis",
+   "Mestre-Sala: Rodrigo Antônio",
+   "Porta-bandeira: Jessica Gioz",
    "Resultado: 5ª colocada no Grupo Especial com 269,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2019/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2019",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2019\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2019)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23885",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23885"
  },
  "noite": "2019-03-01",
  "noiteNome": "Sexta-feira, 01/03/2019",

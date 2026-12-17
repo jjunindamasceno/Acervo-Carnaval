@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Armando da Mangueira"
+  ],
+  "autores": "Armando da Mangueira",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "RAIOU UM NOVO DIA",
+   "E O ASTRO REI ANUNCIOU",
+   "HOJE É ERA DE AQUÁRIOS",
+   "É A FELICIDADE QUE CHEGOU",
+   "QUERIDO PAVILHÃO AZUL E BRANCO",
+   "FASCINA O MEU CORAÇÃO",
+   "SÓ QUERO PAZ",
+   "CRIANÇAS SEM O REVÓLVER NA MÃO",
+   "VOU TORCER PRA SELEÇÃO",
+   "ESNOBAR A INFLAÇÃO",
+   "DO SALÁRIO EU VOU GARGALHAR",
+   "E A JUBA DO LEÃO EU VOU CORTAR",
+   "YAIA, YOIO",
+   "O RABO DO FOGUETE NÃO APAGOU",
+   "QUE RABUDA PRO POVÃO",
+   "JOSÉ VIRA MARIA",
+   "MARIA VIRA JOÃO",
+   "E MUDA",
+   "SEGUE EM FRENTE VAI A LUTA",
+   "MEU BRASIL",
+   "RAIOU A LUZ DA AURORA",
+   "E UMA NOVA ESPERANÇA SURGIU",
+   "BRASIL, BRASIL",
+   "OLHA UM CANTO DE FÉ ME DIZ",
+   "BRASIL, BRASIL",
+   "QUE AINDA SEREI FELIZ",
+   "O COMETA VAI PASSAR",
+   "TRAGA A LUNETA PRA VER",
+   "AS ESTRELAS LÁ NO CÉU",
+   "QUERENDO SAMBAR COM A NENÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre de Bateria: Mestre Claudemir Romano",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 3ª colocada no Grupo Especial (à época, Grupo 1) com 91,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1986/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1986",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1986\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1986)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1538",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1538"
  },
- "noite": "1986",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1986-02-09",
+ "noiteNome": "Domingo, 09/02/1986",
+ "ordem": 10
 }

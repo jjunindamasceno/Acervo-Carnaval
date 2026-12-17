@@ -2,13 +2,13 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "Adilson José de Souza",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Nas asas do grande pássaro o voo da Vila ao Império do Sol",
- "carnavalesco": "",
+ "carnavalesco": "Alexandre Louzada e Cristiano Bará",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Aquiles da Vila/Rapha Sp/Marcus Boldrini/Salgado Luz e Leandro Flecha",
+   "Intérprete: Wander Pires"
+  ],
+  "autores": "Aquiles da Vila/Rapha Sp/Marcus Boldrini/Salgado Luz e Leandro Flecha",
+  "interprete": "Wander Pires",
+  "letra": [
+   "ME LEVA, Ó , VENTO, ME LEVA!",
+   "A VILA VAI VIAJAR,",
+   "NAS ASAS DO CONDOR, AO SOM DA POESIA:",
+   "VOAR...VOAR...VOAR...",
+   "UM SOPRO ALÉM DA HISTÓRIA ,",
+   "A BRISA A BAILAR",
+   "REVIRAM OS GRÃOS DA NOSSA MEMÓRIA.",
+   "A ENERGIA DE UM LINDO LUGAR:",
+   "IMPÉRIO DO SOL, NO ALTO DOS ANDES,",
+   "ONDE O PRANTO DO CÉU FORMOU A NASCENTE.",
+   "FONTE DA VIDA, DAS ÁGUAS, EMANA!",
+   "VIVA A NAÇÃO PERUANA!",
+   "Ó, LUZ, QUE BANHA TODO ESSE CHÃO!",
+   "ESSE POVO DE PELE MORENA",
+   "TEM O SEU VALOR!",
+   "PODE ACREDITAR!",
+   "SEU TEMPERO EU QUERO PROVAR!",
+   "A FÉ EM SUAS DIVINDADES,",
+   "OS TEMPLOS E AS ORAÇÕES!",
+   "SAGRADAS CRENÇAS SEJAM LOUVADAS",
+   "EM SEUS ANDORES E PROCISSÕES.",
+   "SEU RITMO ARDENTE TEM ESSÊNCIA:",
+   "É CULTURA, \" FAMOSA CADÊNCIA!",
+   "ABRE AS ASAS SOBRE NÓS!",
+   "DUAS NAÇÕES, O MESMO NINHO,",
+   "O ELDORADO, UMA SÓ VOZ!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Alexandre Louzada e Cristiano Bará",
+   "Presidente: Adilson José de Souza",
+   "Mestre de Bateria: Mestre Moleza",
+   "Intérprete: Wander Pires",
+   "Coreógrafo da Comissão de Frente: Renan Banov",
+   "Mestre-Sala: Everson Sena",
+   "Porta-bandeira: Laís Moreira",
    "Resultado: 4ª colocada no Grupo Especial com 269,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/2019/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2019",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2019\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2019)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23883",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23883"
  },
  "noite": "2019-03-02",
  "noiteNome": "Sábado, 02/03/2019",

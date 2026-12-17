@@ -1,0 +1,197 @@
+{
+ "ano": 2000,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2000-03-05",
+   "nome": "Domingo, 05/03/2000",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2000/resultado/",
+   "escolas": [
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Ordem, progresso, amor e folia no milênio de fantasia",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Carnaval à vista - Não fomos catequizados, fizemos carnaval",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2000/grande-rio/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Academia indígena de letras - Eu sou índio, eu também sou imortal",
+     "carnavalesco": "Oswaldo Jardim",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Brasil, teu Espírito é Santo",
+     "carnavalesco": "Etevaldo Brandão",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Liberdade! Sou negro, raça e tradição",
+     "carnavalesco": "Orlando Junior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Verde, amarelo, branco, anil, colorem o Brasil no ano 2000",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Trabalhadores do Brasil, a época de Getúlio Vargas",
+     "carnavalesco": "José Félix",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2000-03-06",
+   "nome": "Segunda-feira, 06/03/2000",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2000/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Terra dos Papagaios... Navegar foi preciso!",
+     "carnavalesco": "Chiquinho Spinoza",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Dom Obá II - Rei dos esfarrapados, príncipe do povo",
+     "carnavalesco": "Alexandre Lousada",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Sou rei, sou Salgueiro, meu reinado é brasileiro",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Quem descobriu o Brasil, foi seu Cabral, no dia 22 de abril, dois meses depois do carnaval",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/2000/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Pra não dizer que não falei das flores",
+     "carnavalesco": "Mário Borriello",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Brasil, um coração que pulsa forte, pátria de todos ou terra de ninguém?",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Brasil: visões de paraísos e infernos",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

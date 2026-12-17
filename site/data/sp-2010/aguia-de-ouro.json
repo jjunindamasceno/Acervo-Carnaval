@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -15,7 +15,19 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O Grêmio Recreativo",
+  "Autor: Comissão de Carnaval",
+  "Conta uma lenda africana que Oxum, deusa do ouro e das águas doces, ao se banhar nas águas do ribeirão apaixonou-se perdidamente por Oxóssi, Deus da Mata. Esse intenso e fogoso amor fez abrir uma cratera, formando-se uma região de terra fértil, rica e abençoada.",
+  "Os negros escravos foram os primeiros trabalhadores das lavouras do café (rubiácea) e da cana de açúcar, que ai floresceram. A maçonaria arquitetou, nos bastidores da história, a libertação da escravatura antes da lei áurea.",
+  "Chegam os imigrantes, de inicio os italianos, trazendo novas idéias de trabalho e de contestação  anarquismo. Ao som do apito do trem da Estrada de Ferro Mogiana, e com a chegada da eletricidade, acontecem ali os primeiros movimentos influenciados pela cultura francesa: François Cassoulet monta o cabaré café cantante eldorado paulista, que além da moda e costumes, importava também os coquetes, prostitutas de alto nível a se rivalizar com as da Negra Etelvina, dona de um cabaré popular: A Gata Preta. Verdadeiro berço do carnaval surgem na região os primeiros movimentos carnavalescos: carros alegóricos (grandes sociedades), o entrudo e escolas de samba, sem a pioneira os bambas. Dentre os barões do café, a Família Dumont envia o filho Alberto  que sonhava voar com os pássaros  a estudar na França, onde criou balões (sem motor), 0 14 bis e o relógio de pulso ( para ajudá-lo a voar como Ícaro).",
+  "Aos imigrantes europeus se juntam os japoneses, e todos, com sua cultura e força de trabalho, ajudam ribeirão preto a se tornar um embrião de civilidade sempre renascendo como a fênix da mitologia grega: antes capital do café, da cana de açúcar, do chopp, hoje capital nacional do agronegócio, caminhando para ser a capital mundial do biocombustível. Como se vê, a cidade sempre contribuiu ativamente com o desenvolvimento econômico do país.",
+  "Ribeirão Preto é vitrine de eventos e turismo. Com suas atrações importantes do ponto de vista cultural, como o Teatro Pedro II, o Jardim Japonês, Palácio, Praças, Museus e Universidades, ou em termos de entretenimento, como a famosa Choperia Pinguim, alavancando a indústria, o comércio e as finanças.",
+  "Na saúde, pesquisas e desenvolvimentos importantes como os estudos sobre transplante de pele, sobre o avanço no uso do látex (borracha), incrementando a fabricação de preservativos.",
+  "Na política, inovadora com a 1ª mulher no comando da cidade, reunindo e liderando com responsabilidade, toda a região do norte paulista.",
+  "Perseverança, nobreza, caráter, idéias precursoras.",
+  "Essa é Ribeirão Preto, uma região visionária, sempre à frente de seu tempo e que pode ser considerada uma metrópole, ou seja, um lugar em que passado e presente se fundem na construção de um futuro promissor, de riqueza e liberdade."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +36,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Celso Guerra/ Formiga/ Xan/ Jairo/ André Ms/ Clayton/ Mig/ Drigo Atr/ Tadeu/ Waltinho",
+   "Intérprete: Serginho do Porto"
+  ],
+  "autores": "Celso Guerra/ Formiga/ Xan/ Jairo/ André Ms/ Clayton/ Mig/ Drigo Atr/ Tadeu/ Waltinho",
+  "interprete": "Serginho do Porto",
+  "letra": [
+   "ORA YÊ YÊ MAMÃE OXUM",
+   "EM TUAS ÁGUAS NASCE UM GRANDE AMOR",
+   "SURGINDO ASSIM ESTA CIDADE",
+   "ABENÇOADA PELAS MÃOS DO CRIADOR...",
+   "O NEGRO COM BRAÇO FORTE TRABALHOU",
+   "FEZ PROSPERAR A AGRICULTURA NESTE CHÃO",
+   "ENFIM A LIBERDADE COM A MAÇONARIA RAIOU",
+   "E OS SONHOS DA IMIGRAÇÃO SEGUEM OS TRILHOS DA EVOLUÇÃO",
+   "NO CABARÉ O GLAMOUR, A FRANÇA E SUA MAGIA",
+   "A RIVIERA NUM CENÁRIO MAGISTRAL: O BERÇO DO CARNAVAL",
+   "SANTOS DUMONT DEU ASAS À IMAGINAÇÃO",
+   "DESBRAVANDO A IMENSIDÃO",
+   "E SOB O CÉU DE PARIS",
+   "MARCOU O TEMPO NO 14 BIS",
+   "E NA ALIANÇA DOS POVOS RENASCE RUMO AO APOGEU",
+   "RIBEIRÃO PRETO SE TORNA A CAPITAL DO AGRONEGÓCIO NACIONAL",
+   "NO COMBUSTÍVEL A SOLUÇÃO PRA COMBATER A POLUIÇÃO",
+   "VITRINE CULTURAL REFLETE TEUS ENCANTOS E BELEZAS",
+   "NA EDUCAÇÃO A SAPIÊNCIA NA ESPERANÇA DE UM NOVO AMANHÃ",
+   "ÉS UMA GRANDE FONTE DE LAZER, NO CHOPP A REFERÊNCIA NACIONAL",
+   "NO COME-FOGO A VIBRAÇÃO É GERAL",
+   "NAS ONDAS DO RÁDIO TRAZ A COMUNICAÇÃO",
+   "E NA SAÚDE EVOLUÇÃO, EM BUSCA DE UM FUTURO PROMISSOR",
+   "A MINHA ÁGUIA É FELICIDADE",
+   "MEU ORGULHO MAIOR: PAIXÃO!",
+   "HOJE O CANTO DA POMPÉIA VAI ECOAR",
+   "RIBEIRÃO PRETO PARA SEMPRE VOU TE AMAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Victor Santos",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Serginho do Porto",
+   "Mestre-Sala: João Carlos Camargo",
+   "Porta-bandeira: Laís Moreira",
    "Resultado: 11ª colocada no Grupo Especial com 265,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2010/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2010",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2010\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2010)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23082",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23082",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23082"
  },
  "noite": "2010-02-13",
  "noiteNome": "Sábado, 13/02/2010",

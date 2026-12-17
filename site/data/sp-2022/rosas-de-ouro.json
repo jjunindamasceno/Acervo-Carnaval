@@ -2,13 +2,13 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Angelina Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Sanitatem",
- "carnavalesco": "",
+ "carnavalesco": "Paulo Menezes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Godoi/ Luciano Godoi/ Diego Nicolau/ André Ricardo/ Marcelo Adnet/ Douglas Chocolate/ Jacopetti/ Cacá Mascarenhas/ Liso/ Antonio Júnior/ Hudson Luiz/ Andréia Araújo",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Godoi/ Luciano Godoi/ Diego Nicolau/ André Ricardo/ Marcelo Adnet/ Douglas Chocolate/ Jacopetti/ Cacá Mascarenhas/ Liso/ Antonio Júnior/ Hudson Luiz/ Andréia Araújo",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "A BÊNÇÃO, MEU VELHO",
+   "MEU VELHO, OBALUAÊ",
+   "NO SEU XAXARÁ, A CURA",
+   "NA PALHA O SEU PODER",
+   "VISTO AZUL E ROSA",
+   "EVOCO OS ANCESTRAIS",
+   "PEÇO PROTEÇÃO",
+   "COMEÇAM OS RITUAIS...",
+   "COURO DO TAMBOR, CORAÇÃO XAMÃ",
+   "ÁGUA DO RIO, PURIFICAÇÃO",
+   "É FOGO QUE O TEMPO NÃO APAGA",
+   "ATABAQUE FIRMA O PONTO, REZADEIRA BENZE A ALMA",
+   "ATABAQUE FIRMA O PONTO, REZADEIRA BENZE A ALMA",
+   "DANÇA, PAJÉ… É MAGIA DA FLORESTA",
+   "DEIXA GIRAR… O POVO DE ARUANDA",
+   "AMÉM, PRO SANTO LOUVAR",
+   "CANTA ROSEIRA, DEIXA A FÉ TE GUIAR",
+   "APAGO A LUZ E ACENDO VELA PRA SAUDAR",
+   "DOBRO OS JOELHOS E ME CURVO PARA O PAI",
+   "PAI DE TANTAS FACES E CAMINHOS",
+   "EM TUAS MÃOS, ENTREGO O MEU DESTINO",
+   "DEUS ONIPOTENTE, ONIPRESENTE, SALVADOR",
+   "FAÇO MINHAS PRECES AO SENHOR",
+   "QUE A CIÊNCIA SEJA A FONTE DO SABER",
+   "A MEDICINA, ESPERANÇA PRA SALVAR",
+   "O POVO CANTANDO EM ORAÇÃO",
+   "A ALMA E O BRILHO NO OLHAR",
+   "ENTENDA QUE O SAMBA TAMBÉM TEM O DOM DE CURAR",
+   "VEM CELEBRAR, É FESTA NO TERREIRO",
+   "TEM IDENTIDADE, MEU BATUQUE CURANDEIRO",
+   "SAUDADE DE TE ABRAÇAR",
+   "ROSAS, A MAIS LINDA FLOR, NUM GESTO DE AMOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Paulo Menezes",
+   "Presidente: Angelina Basílio",
+   "Mestre de Bateria: Mestre Rafael Gordinho",
+   "Intérprete: Royce do Cavaco",
+   "Mestre-Sala: Everson Sena",
+   "Porta-bandeira: Isabel Casagrande",
    "Resultado: 9ª colocada no Grupo Especial com 269,5 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/2022/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2022",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2022\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2022)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24237",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24237"
  },
  "noite": "2022-04-23",
  "noiteNome": "Sábado, 23/04/2022",

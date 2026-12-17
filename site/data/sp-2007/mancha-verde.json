@@ -2,7 +2,7 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulo Serdan de Aquino",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores: Amos Tk/ Pinheiro/ Marco/ Luis",
+   "Intérprete: Celson Mody"
+  ],
+  "autores": "Compositores: Amos Tk/ Pinheiro/ Marco/ Luis",
+  "interprete": "Celson Mody",
+  "letra": [
+   "MANCHA VERDE",
+   "ENTRA EM CENA PARA APRESENTAR",
+   "A GRANDE PAIXÃO POPULAR",
+   "QUE FAZ EXPRESSAR... A ARTE",
+   "ASSIM CHEGARAM...",
+   "OS CAVALEIROS QUE ANUNCIARAM",
+   "A BATALHA ENTRE O BEM E O MAL",
+   "JÁ ESTAVAM ESCRITAS AS PROFECIAS",
+   "E TANTOS CÓDIGOS A DESCOBRIR",
+   "NUM DECIFRA-ME OU DEVORO-TE",
+   "SEGREDOS E APARIÇÕES",
+   "NOSSO FUTURO MARCADO POR REVELAÇÕES",
+   "Ó VIRGEM SANTA, ROGAI POR NÓS",
+   "NESSA PROCISSÃO DE FÉ, A MANCHA CANTA",
+   "E CLAMA EM UMA SÓ VOZ",
+   "O CRIADOR, QUE É O INÍCIO",
+   "E O FIM DA EXISTÊNCIA",
+   "AO VER O CAOS, DESTRUIÇÃO",
+   "CHORA DE TRISTEZA",
+   "ATÉ A LUA SE PARTIU",
+   "UM GRANDE ECLIPSE SURGIU",
+   "NA MAIS PROFUNDA ESCURIDÃO",
+   "O FIM DO MUNDO",
+   "NOSSA FAMÍLIA AGRADECE A DEUS",
+   "PELO PRESENTE QUE NOS CONCEDEU",
+   "ESTA MAGIA VAI CONTINUAR",
+   "EM VERDE E BRANCO RECOMEÇAR",
+   "A NAVE VAI PARTIR Ô Ô Ô",
+   "NUMA FESTA SEM IGUAL Ô Ô Ô",
+   "RESGATANDO A ALEGRIA DO SAMBA",
+   "NO PLANETA CARNAVAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
-   "Carnavalesco: Cebola",
+   "Carnavalesco: Cláudio Cavalcante - \"Cebola\"",
+   "Presidente: Paulo Serdan de Aquino",
+   "Mestre de Bateria: Mestres Caju e Mestre Moleza",
+   "Intérprete: Celson Mody",
+   "Rainha de Bateria: Viviane Araújo",
+   "Mestre-Sala: Fubá",
+   "Porta-bandeira: Silvéria Aparecida Nunes",
    "Resultado: 11ª colocada no Grupo Especial com 287,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/21/samba/2007/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2007",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2007\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2007)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22047",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22047"
  },
  "noite": "2007-02-17",
  "noiteNome": "Sábado, 17/02/2007",

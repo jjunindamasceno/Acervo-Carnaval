@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Antônio Carlos Borges - \"Ká\"",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Que rei sou eu?",
- "carnavalesco": "",
+ "carnavalesco": "Leonardo Catta Preta",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,45 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcio Pessi / Evandro Bocão / Moisés Santiago / Edson Dafféh / Marcelo Valença / André Diniz",
+   "Intérprete: Chitão Martins"
+  ],
+  "autores": "Marcio Pessi / Evandro Bocão / Moisés Santiago / Edson Dafféh / Marcelo Valença / André Diniz",
+  "interprete": "Chitão Martins",
+  "letra": [
+   "O LUAR DO MARANHÃO CLAREIAMEU SAMBA NA VEIAO SONHO SÓ COMEÇOU MEU POVO QUERENDO MAISEU SOU COLORADO DO BRÁS SE CADA UM ESCREVE SEU DESTINO O MEU FOI CONDUZIDO PELO CRIADORUM ÓRFÃO, UM GUERREIRO, UM MENINOO ESCOLHIDO, QUE REI EU SOU???NO CLAMOR DESEJADO CAPITÃO DE DEUSHERDEIRO ESPERADO POR TODA NAÇÃODE NOBRES E PLEBEUSAO SANTO FLECHADO MAIS QUE DEVOÇÃO MEU NOME VIROU UMA LENDAA COROA ME FEZ DOM SEBASTIÃO PODE ACREDITAR LOUCO EU NÃO SOUMISSIONÁRIO SONHADORMAREJADO NA RETINACONSAGRADO LUZ DIVINAABENÇOADO FIEL DESBRAVADOR LÁ NO MARROCOS SEGUI A MINHA MISSÃOSUMI DO MAPA, FICOU A INTERROGAÇÃOPOR ONDE ESTÁ NOSSA ALTEZA?NA ÍNDIA OU HABITANDO O MOSTEIROPRESO MISTERIOSO EM VENEZAÉ O POVO EM BUSCA DO MEU PARADEIRO MAS A REALIDADE É QUE SEMPRE ESTIVE AQUINO BELO MONTE OU NA PRAIA DOS LENÇÓISA ALEGRIA DO BRASIL EU DESCOBRIÉ O PRESENTE QUE HÁ EM CADA UM DE NÓSE O TOURO ENCANTADO É MINHA MAGIAVERMELHO E BRANCO ENCANTARIANUMA SÓ VOZ"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Leonardo Catta Preta",
+   "Presidente: Antônio Carlos Borges - \"Ká\"",
+   "Diretoria de Harmonia: Comissão de Harmonia",
+   "Mestre de Bateria: Mestre Allan Meira",
+   "Intérprete: Chitão Martins",
+   "Coreógrafo da Comissão de Frente: Kelson Barros",
+   "Mestre-Sala: Ruhanan Pontes",
+   "Porta-bandeira: Ana Paula Sgarbi",
    "Resultado: 12ª colocada no Grupo Especial com 268,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/17/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24003",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24003"
  },
  "noite": "2020-02-22",
  "noiteNome": "Sábado, 22/02/2020",

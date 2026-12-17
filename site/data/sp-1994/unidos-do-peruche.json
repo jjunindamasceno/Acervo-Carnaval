@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Walter Guariglio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "O Reino de Oyó Visto Pelos Olhos de Xangô",
- "carnavalesco": "",
+ "carnavalesco": "Albeci Pereira e Carlo Negri",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Paulinho Imprensa/ Robertinho da Tijuca/ Wagner do Cavaco",
+   "Intérprete: Jamelão"
+  ],
+  "autores": "Paulinho Imprensa/ Robertinho da Tijuca/ Wagner do Cavaco",
+  "interprete": "Jamelão",
+  "letra": [
+   "ODOYÁ, OKÊ, ATÔTÔ, OGUNHÊ",
+   "NOSSO PAI É OXALÁ, EPÁ BABÁ EPÁ",
+   "TOCA NO PEITO DO NEGRO BRASILEIRO",
+   "O SOM DOS ATABAQUES AFRICANOS",
+   "A PELE ESCURA BRILHA",
+   "SOB O CLARÃO DA LUA",
+   "E NO QUILOMBO TEM PERUCHE CONSCIENTE",
+   "QUE A LUTA CONTINUA",
+   "LAROYÊ ODARA PODE LEVAR",
+   "ESSE CONVITE AOS ORIXÁS",
+   "NOS QUATRO CANTOS, OS QUATRO VENTOS",
+   "DEVEM SOPRAR",
+   "JÁ FOI CONSULTADO O ODÚ IFÁ",
+   "NUM ARCO-ÍRIS, DESCE OXUMARÉ",
+   "IRRADIANDO ENERGIA, MEU DEUS! É OLODUMARÉ",
+   "OBA KOSSÔ E TERCEIRO AALAFÍN",
+   "KAWÔ XANGÔ VEM DERRAMAR",
+   "DERRAME SUA BENÇÃO SOBRE MIM",
+   "Ô Ô GUERREIRO NAGÔ, PROTETOR E JUSTICEIRO",
+   "VIGOROSO COMPANHEIRO DE OYÁ, OXUM E OBÁ",
+   "AS YABASSÉS",
+   "PREPARARAM O AJEUM",
+   "TEM ALAGUTAM, AJAPÁ E AMALÁ",
+   "NO GINGADO DA BAIANA EU TAMBÉM VOU BALANÇAR",
+   "PASSA DENÊ NO COURO BATUQUEIRO",
+   "A PASSARELA HOJE É TERREIRO",
+   "TÁ CONVOCADA A GALERA",
+   "AFRICANA AQUARELA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Albeci Pereira e Carlo Negri",
+   "Nº de Componentes: 3400",
+   "Nº de Alegorias: 9",
+   "Nº de Alas: 22",
+   "Presidente: Walter Guariglio",
+   "Mestre de Bateria: Mestre Magui e Mestre Carlucci",
+   "Intérprete: Jamelão",
+   "Rainha de Bateria: Ivonete",
+   "Mestre-Sala: Moreno",
+   "Porta-bandeira: Lídia",
    "Resultado: 7ª colocada no Grupo Especial com 272,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/11/samba/1994/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1994",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1994\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1994)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1139",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1139"
  },
  "noite": "1994-02-12",
  "noiteNome": "Sábado, 12/02/1994",

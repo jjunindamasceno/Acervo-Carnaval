@@ -24,10 +24,48 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Gagarin/ Claudinho Caju/ Mizimbinha"
+  ],
+  "autores": "Gagarin/ Claudinho Caju/ Mizimbinha",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "GIGANTE PELA PRÓPRIA NATUREZA",
+   "QUANTA BELEZA",
+   "NESTE SONHO ORIGINAL",
+   "DESPERTE PRÁ REALIDADE",
+   "NA IGUALDADE DESSE CARNAVAL",
+   "PORQUÊ?",
+   "ESTE É O AVESSO, DO AVESSO, DO AVESSO...",
+   "NÃO SEI MAIS, O QUE MEREÇO, MEU DEUS!",
+   "SEI QUE MEREÇO A SORTE",
+   "DE VIVER NESTE PAÍS",
+   "POVO EDUCADO FORTE",
+   "SATISFEITO E FELIZ",
+   "TODO O MUNDO PREOCUPADO",
+   "COM O VERDE E OS ANIMAIS",
+   "COMO É BOM VIVER EM PAZ",
+   "É UTOPIA, E EU QUERO É MAIS, PORQUE SOU:",
+   "SOU TUPINIQUIM",
+   "E A MINHA TERRA É O SHANGRILÁ",
+   "HABITAT VERDADEIRO, ESPECIAL",
+   "NÃO TEM MALDADE",
+   "A LIBERDADE É NATURAL!",
+   "DOMINGO TEM PRAIA",
+   "NO ANHANGABAÚ",
+   "NA SÉ, SE REZA",
+   "PRÁ QUEBRAR TABÚ!",
+   "EMPINANDO PAPAGAIO",
+   "JUNTO COM O POLICIAL",
+   "APOSENTADO NA PRAÇA",
+   "É O ORGULHO NACIONAL!",
+   "LINDAS CASCATAS",
+   "ÁGUAS CRISTALINAS...",
+   "PÉROLA NEGRA",
+   "CANTANDO ENSINA",
+   "NACIONALISMO OU NUDISMO",
+   "É TUDO IGUAL!"
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,16 +74,19 @@
    "Resultado: 10ª colocada no Grupo Especial com 221,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/22/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2217"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

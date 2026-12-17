@@ -1,0 +1,329 @@
+{
+ "ano": 1953,
+ "fonte": "Galeria do Samba",
+ "grupo": "Supercampeonato",
+ "nota": "No domingo de carnaval, aconteceram dois desfiles organizados em conjunto pela Associação das Escolas de Samba do Brasil e a Confederação Brasileiras das Escolas de Samba. O primeiro, no tablado da na Av. Presidente Vargas, reuniu as principais escolas de samba, que disputaram o Supercampeonato. O desfile, marcado para começar às 21 horas, somente teve início às 23:55 com a apresentação da Azul e Branco do Salgueiro. Um fato curioso marcou o desfile: a comissão julgadora se retirou antes da passagem da última escola, o Império da Tijuca, que ficou de fora do julgamento oficial. O segundo desfile, chamado Campeonato, aconteceu no mesmo dia na Praça XI. Nove escolas do Supercampeontao acabariam rebaixadas para o desfile da Praça XI, enquanto as três melhores do Campeonato subiriam para o desfile no tablado em 1954.",
+ "noites": [
+  {
+   "id": "1953-02-15",
+   "nome": "Domingo, 15/02/1953",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1953/resultado/",
+   "escolas": [
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "Exaltação ao Exército Brasileiro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "aventureiros-da-matriz",
+     "nome": "Aventureiros da Matriz",
+     "enredo": "Fundação da Cidade do Rio de Janeiro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "floresta-do-andarai",
+     "nome": "Floresta do Andaraí",
+     "enredo": "Descobrimento do Brasil e Primeira Missa",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "O último baile da corte imperial",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-indaia",
+     "nome": "Unidos do Indaiá",
+     "enredo": "Comemoração ao Dia do Trabalho",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "filhos-do-deserto",
+     "nome": "Filhos do Deserto",
+     "enredo": "Incentivo à cultura do trigo",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-salgueiro",
+     "nome": "Unidos do Salgueiro",
+     "enredo": "Apoteose aos Heróis da Batalha de Guararapes",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-da-tamarineira",
+     "nome": "Unidos da Tamarineira",
+     "enredo": "Os três maiores artistas do Brasil Colonial",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "paz-e-amor",
+     "nome": "Paz e Amor",
+     "enredo": "Rio de Janeiro, Jóia Universal",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Seis Datas Magnas",
+     "carnavalesco": "Lino Manuel dos Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "indios-do-acau",
+     "nome": "Índios do Acaú",
+     "enredo": "Os Grandes Vultos de Nossa História",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "cada-ano-sai-melhor",
+     "nome": "Cada Ano Sai Melhor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Bandeiras, armas e fardas do Brasil Antigo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "tres-mosqueteiros",
+     "nome": "Três Mosqueteiros",
+     "enredo": "Aquarela do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "vai-se-quiser",
+     "nome": "Vai se quiser",
+     "enredo": "Páginas gloriosas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Unidade do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "depois-eu-digo",
+     "nome": "Depois eu digo",
+     "enredo": "Os Três Vultos Imortais da Poesia Brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "aprendizes-de-lucas",
+     "nome": "Aprendizes de Lucas",
+     "enredo": "Exaltação a Recife",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Também temos nossos heróis : Caxias, Barroso e Santos Dumont",
+     "carnavalesco": "Miguel Moura",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "uniao-do-catete",
+     "nome": "União do Catete",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "unidos-da-capela",
+     "nome": "Unidos da Capela",
+     "enredo": "As quatro estações do ano",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Primeira cultura do café no Brasil",
+     "carnavalesco": "Ismael, Doca e Mimosa",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "combinado-do-amor",
+     "nome": "Combinado do Amor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "coracoes-unidos-de-jacarepagua",
+     "nome": "Corações Unidos de Jacarepaguá",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "Os jangadeiros",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Ordem e Progresso",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 26
+    }
+   ]
+  }
+ ]
+}

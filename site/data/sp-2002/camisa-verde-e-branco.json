@@ -2,13 +2,13 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Magali dos Santos",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "4, Vamos Pensar... Isso Vai Dar o Que Falar!",
- "carnavalesco": "",
+ "carnavalesco": "Armando Barbosa e Rodrigo Siqueira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Carlos Jr./ Didi/ Peu Cavalcante",
+   "Intérprete: Carlão"
+  ],
+  "autores": "Carlos Jr./ Didi/ Peu Cavalcante",
+  "interprete": "Carlão",
+  "letra": [
+   "VEM VEM, VER AMOR",
+   "A BARRA FUNDA ESTÁ EM FESTA",
+   "A BATERIA SACUDIU, QUEM NÃO OUVIU",
+   "VEM COM A VERDE E BRANCO A HORA É ESSA",
+   "NO MUNDO ANTIGO O \"4\" JÁ FAZIA HISTÓRIA",
+   "E HOJE É TEMA PARA O NOSSO CARNAVAL",
+   "OS ELEMENTOS NATURAIS, AS ESTAÇÕES",
+   "OS PONTOS CARDEAIS E A LUA DOS POETAS GENIAIS",
+   "TIRANDO ONDA EU VOU",
+   "VOU ARRISCAR, PEGA O BARALHO E VEM JOGAR",
+   "COM AS OPERAÇÕES VOU CALCULAR",
+   "NA CERTEZA DE GANHAR",
+   "VAI BRASIL, COM SEU TESOURO",
+   "NAS OLIMPÍADAS QUE VALEM OURO",
+   "TEM GRANDE DESTAQUE INTERNACIONAL",
+   "A NOSSA PAIXÃO NACIONAL",
+   "4 CAVALEIROS, VEM ANUNCIANDO",
+   "QUE O SHOW VAI COMEÇAR",
+   "E NESSA FOLIA VOU ME DIVERTIR",
+   "BEBENDO TODAS FAÇO O \"4\" SEM CAIR",
+   "MEU TREVO VAI TE LEVAR DE LÁ PRA CÁ",
+   "VEM NESSA PRA SER FELIZ (PRA SER FELIZ)",
+   "EU SOU TETRA E TENHO ORGULHO DE SER CAMPEÃO (CAMPEÃO)."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Armando Barbosa e Rodrigo Siqueira",
+   "Nº de Componentes: 4000",
+   "Presidente: Magali dos Santos",
+   "Mestre de Bateria: Mestre Neno",
+   "Intérprete: Carlão",
+   "Rainha de Bateria: Regina",
+   "Mestre-Sala: Marcelo",
+   "Porta-bandeira: Rosângela (Nenê)",
    "Resultado: 2ª colocada no Grupo Especial com 199,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/16/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1635",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1635"
  },
  "noite": "2002-02-09",
  "noiteNome": "Sábado, 09/02/2002",

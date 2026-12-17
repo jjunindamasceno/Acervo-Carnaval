@@ -2,13 +2,13 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulo Serdan de Aquino",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Pai! Perdoai, eles não sabem o que fazem!",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Freitas",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,43 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcelo Casa Nossa / Guilherme Cruz / Rodrigo Minuetto / Rodolfo Minuetto / Darlan Alves",
+   "Intérprete: Fredy Vianna"
+  ],
+  "autores": "Marcelo Casa Nossa / Guilherme Cruz / Rodrigo Minuetto / Rodolfo Minuetto / Darlan Alves",
+  "interprete": "Fredy Vianna",
+  "letra": [
+   "SÓ O AMOR PODE CURAR O MUNDONO ALTAR DO CARNAVAL, CANTO EM ORAÇÃOA MANCHA É A VOZ DOS FILHOS TEUSOLHAI POR NÓS, MEU DEUS OH, SENHORBENDITOS OS QUE ROGAM O PERDÃODERRAME SOBRE NÓS A TUA GLÓRIAVERÁS QUE A DOR, NÃO FOI EM VÃONO CÉU UMA LINDA ESTRELA BRILHOU, RELUZ O SALVADOREU CHORO AO VER QUE O PECADO ME CONSOMESOU AS DUAS FACES DESSE HOMEMQUE HÁ DE VENCER O MALÉ PRECISO LUTAR, EXALTANDO PENHAS E MARIASQUE CLAMAM POR DIREITOS, IGUALDADEESSA É A TUA VONTADE EM NOME DO PAI, AMÉMJUSTIÇA E PAZ, AOS HOMENS DE BEMDEUS NÃO CRIOU RAÇA, E NOS ENSINOUAOS OLHOS NÃO EXISTE COR QUERO ME DEITAR EM VERDES CAMPOSVER A NATUREZA FLORESCERNÃO TER A MALDADE COMO HERANÇAFAZER VALER, CADA AMANHECERÉ HORA DE DARMOS AS MÃOSCUMPRIR A NOSSA MISSÃOPERDOE SE ALGO TE FIZME ABRACE, VEM SER FELIZNUNCA PERCA A ESPERANÇASEMPRE É TEMPO DE SONHARPOIS VIDA É UM SOPRO DIVINO A SE REVELAR"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Freitas",
+   "Presidente: Paulo Serdan de Aquino",
+   "Mestre de Bateria: Mestre Guma Sena",
+   "Intérprete: Fredy Vianna",
+   "Mestre-Sala: Marcelo Silva",
+   "Porta-bandeira: Adriana Gomes",
    "Resultado: 2ª colocada no Grupo Especial com 269,8 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/21/samba/2020/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2020",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2020\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2020)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24005",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24005"
  },
  "noite": "2020-02-21",
  "noiteNome": "Sexta-feira, 21/02/2020",

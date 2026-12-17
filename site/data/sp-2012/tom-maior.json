@@ -2,7 +2,7 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "Luciana Silva",
  "cores": [
   "#d6a419",
   "#c8102e"
@@ -24,29 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Darlan Alves/ Carlos Dorea/ Vinicius Faria/ Pedro Barnabé/ André Nascimento/ Bruno Tomageski/ Tonn Queiroz/ Marquinhos Godin/ Emerson Bernardes",
+   "Intérprete: Renê Sobral"
+  ],
+  "autores": "Darlan Alves/ Carlos Dorea/ Vinicius Faria/ Pedro Barnabé/ André Nascimento/ Bruno Tomageski/ Tonn Queiroz/ Marquinhos Godin/ Emerson Bernardes",
+  "interprete": "Renê Sobral",
+  "letra": [
+   "VEM NESSA AMOR... VERMELHO E AMARELO",
+   "SUMARÉ CHEGOU !",
+   "A NOSSA BATERIA HOJE VAI DAR UM SHOW",
+   "É SENSAÇÃO, VAI TE LEVAR",
+   "NA PROTEÇÃO DE UM EXÉRCITO CELESTIAL",
+   "ARCANJOS DA CORTE DIVINA",
+   "TOCANDO O SEU CORAÇÃO, MAIS AMOR VIOLÊNCIA NÃO",
+   "A LUTA DA NATUREZA PRA NÃO SUCUMBIR",
+   "CHEGA DE AMBIÇÃO DE POLUIR, ISSO NÃO PODE SE PROFETIZAR",
+   "E A PAZ QUE EU SEMPRE SONHEI NÃO PODE ACABAR",
+   "É TEMPO DE MUDAR, SOMOS TODOS IRMÃOS",
+   "E DE MÃOS DADAS VAMOS JUNTOS NESSA UNIÃO",
+   "FAZER O BEM, SEM DISTINÇÃO, POR ONDE FOR...",
+   "PAZ E AMOR",
+   "A ESPERANÇA DE UM NOVO AMANHECER",
+   "É A CRIANÇA, ABENÇOADO SER",
+   "SE CUIDARMOS BEM DARÁ BOM FRUTO",
+   "CIDADÃO DE FÉ, FRATERNO E JUSTO",
+   "DE BOA VONTADE, FEITO POUCOS",
+   "QUE SEMPRE LUTARAM PELOS OUTROS",
+   "ESTRELA, NO CÉU A BRILHAR",
+   "O SAMBA NÃO TE ESQUECERÁ",
+   "LINDA TRAJETÓRIA, DE SONHOS E GLÓRIAS",
+   "UM “MARKO” EM NOSSA HISTÓRIA",
+   "VAI CLAREAR CHEGOU A EMOÇÃO",
+   "VAI LEVANTAR POEIRA DO CHÃO",
+   "EM TOM MAIOR VOU CONQUISTAR SEU CORAÇÃO"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Marco Aurélio Ruffinn",
+   "Presidente: Luciana Silva",
+   "Mestre de Bateria: Mestre Carlão",
+   "Intérprete: Renê Sobral",
+   "Rainha de Bateria: Andréia Gomes",
+   "Mestre-Sala: Jairo",
+   "Porta-bandeira: Simone",
    "Resultado: 7ª colocada no Grupo Especial com 159,3 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/19/samba/2012/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2012",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2012\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2012)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23271",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23271"
  },
  "noite": "2012-02-18",
  "noiteNome": "Sábado, 18/02/2012",

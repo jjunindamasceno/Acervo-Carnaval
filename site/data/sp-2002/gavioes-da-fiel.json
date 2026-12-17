@@ -2,13 +2,13 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Marcelo Caetano Carreiro - \"Pantcho\"",
  "cores": [
   "#111111",
   "#ffffff"
  ],
  "enredo": "Xeque-Mate",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Freitas",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: José Rifai/ Alemão do Cavaco",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "José Rifai/ Alemão do Cavaco",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "SOU GAVIÃO, SOU REI",
+   "NO TABULEIRO DA VIDA",
+   "SOU FIEL A UM IDEAL",
+   "É XEQUE-MATE, TÔ NA ÁREA, É CARNAVAL",
+   "TALVEZ",
+   "PRECISE MIL E UMA NOITES PRA CONTAR",
+   "DO ORIENTE O VENTO LEVA O MEU CANTAR",
+   "TRAZENDO POESIA",
+   "PAIXÕES, ROMANCES DE AMOR SEM FIM",
+   "UM JOGO ENVOLVENTE ENFIM",
+   "QUE ENCANTOU O VELHO MUNDO",
+   "TEM MUAMBA",
+   "O MERCADOR TEM MUAMBA",
+   "TEM NOVIDADE",
+   "VEM JOGAR O CHATURANGA",
+   "NA DANÇA DAS PEDRAS",
+   "TEM PEÃO LUTANDO PRA SOBREVIVER",
+   "CONTRA O FMI",
+   "QUE EM SEU CAVALO ALADO",
+   "SEMPRE MAL-INTENCIONADO",
+   "É A RAINHA DO PODER",
+   "QUERO MEU BRASIL",
+   "JOGANDO LIMPO",
+   "O POVO DANDO UM XEQUE NA CORRUPÇÃO",
+   "UM XEQUE NA IMPUNIDADE",
+   "E A BATERIA SACUDINDO A MULTIDÃO",
+   "É HORA DA VIRADA (VEM AMOR)",
+   "TENHO FÉ E ESPERANÇA (NO CORAÇÃO)",
+   "O MEU PAÍS MENINO VAI MUDAR",
+   "E A FELICIDADE HÁ DE BRILHAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Freitas",
+   "Presidente: Marcelo Caetano Carreiro - \"Pantcho\"",
+   "Mestre de Bateria: Mestre Pantchinho",
+   "Intérprete: Ernesto Teixeira",
+   "Coreógrafo da Comissão de Frente: Oyama Queiroz",
+   "Rainha de Bateria: Juliana Oliveira",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 1ª colocada no Grupo Especial com 200,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=527",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=527"
  },
  "noite": "2002-02-08",
  "noiteNome": "Sexta-feira, 08/02/2002",

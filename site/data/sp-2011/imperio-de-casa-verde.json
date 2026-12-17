@@ -2,7 +2,7 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre da Costa Plumari - \"Alexandre Ronda\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,77 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Carlos Alberto/ Fininho/ Marcelinho/ Nocera Romagnoli/ Sylas/ Tadeu Sá/ Tião/ Walter Jr/ Vagner dos Santos",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Carlos Alberto/ Fininho/ Marcelinho/ Nocera Romagnoli/ Sylas/ Tadeu Sá/ Tião/ Walter Jr/ Vagner dos Santos",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "DÁDIVA DOS DEUSES",
+   "EMBRIAGADO DE ALEGRIA VOU CONTAR",
+   "UMA LENDA DIZ QUE PRA SER FELIZ",
+   "NO EGITO FOI PRECISO CULTIVAR",
+   "GRANDE PAIXÃO, PERPETUANDO AS CELEBRAÇÕES",
+   "ESPALHOU-SE PELO MUNDO",
+   "GANHANDO FORMA E TEOR",
+   "NA MITOLOGIA SAGRADA SE TORNOU",
+   "É RIPA NA TULIPA MEU AMOR",
+   "DE GOLE EM GOLE UMA ALUCINAÇÃO",
+   "SABOR DE MAGIA NA IMAGINAÇÃO",
+   "NA CAÇA ÀS BRUXAS, BALANÇOU MAS NÃO CAIU",
+   "SE MODERNIZOU, EVOLUIU",
+   "ATRAVESSOU O IMENSO MAR",
+   "FOI CAUIM LOUVOU JACI",
+   "O \"SEU\" NASSAU AQUI CHEGOU",
+   "ATÉ O DOM JOÃO BEBERICOU",
+   "PROPAGOU, O DELIRANTE OURO LIQUIDO",
+   "COM O ALEMÃO A BEBEDEIRA FOI GERAL",
+   "PRO POVÃO SEJA LOIRA OU MORENA",
+   "PREFERÊNCIA NACIONAL",
+   "NO MEU BRASIL FEZ HISTORIA",
+   "É QUEM FAZ A FESTA ROLAR",
+   "NA MESA DE BAR, EM QUALQUER LUGAR",
+   "GARÇOM DESCE A CERVA EU QUERO BRINDAR",
+   "A TI MADRINHA QUERIDA TREVO DA INSPIRAÇÃO",
+   "EM CADA \"NOVA ESQUINA\" UM CERVEJÃO",
+   "VAI CLAREAR! VEM MEU IMPÉRIO",
+   "A CAÇULA DO SAMBA PEDE A SAIDEIRA",
+   "\"A MAIS NOVA SENSAÇÃO\"",
+   "FAZ DO MEU TIGRE CAMPEÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Marco Aurélio Ruffinn",
+   "Nº de Componentes: 3500",
+   "Nº de Alegorias: 5,",
+   "Nº de Alas: 23",
+   "Presidente: Alexandre da Costa Plumari - \"Alexandre Ronda\"",
+   "Mestre de Bateria: Mestre Zoinho",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Rainha de Bateria: Gracyanne Barbosa",
+   "Mestre-Sala: Robson",
+   "Porta-bandeira: Jaqueline",
    "Resultado: 12ª colocada no Grupo Especial com 265,75 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2011/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2011",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2011\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2011)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23183",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23183"
  },
  "noite": "2011-03-05",
  "noiteNome": "Sábado, 05/03/2011",

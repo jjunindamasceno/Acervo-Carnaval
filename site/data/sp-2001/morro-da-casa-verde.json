@@ -2,13 +2,13 @@
  "nome": "Morro da Casa Verde",
  "slug": "morro-da-casa-verde",
  "nomeLivro": "Morro da Casa Verde",
- "presidente": "",
+ "presidente": "Laurinete Nazaré da Silva Campos - \"Dona Guga\"",
  "cores": [
   "#0b7a3b",
   "#d6a419"
  ],
  "enredo": "O Maior Sonho do Universo. Extraterrestre no Carnaval de São Paulo",
- "carnavalesco": "",
+ "carnavalesco": "Orlando Midaglia",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Da Silva/ Garrafa",
+   "Intérprete: Cláudia França, Edua Alves e Carlinhos Marques"
+  ],
+  "autores": "Da Silva/ Garrafa",
+  "interprete": "Cláudia França, Edua Alves e Carlinhos Marques",
+  "letra": [
+   "ATENÇÃO JÁ VAI PARTIR",
+   "VEM COMIGO AMOR VAI SACUDIR",
+   "EIS A NAVE ESPACIAL, AO ESPAÇO SIDERAL",
+   "REALIZAR UM SONHO UNIVERSAL",
+   "ALÔ CHEGOU A HORA",
+   "A CONTAGEM REGRESSIVA ACONTECEU",
+   "VAMOS PELO INFINITO RUMO AO DESCONHECIDO, DELIREI",
+   "NOVA GALÁXIA ENCONTREI",
+   "EM MINHA MISSÃO A IMAGINAÇÃO",
+   "DE VER REAL O QUE JAMAIS SE VIU",
+   "COM A TRIPULAÇÃO NÓS FOMOS ENTÃO",
+   "MIL MARAVILHAS NOS ENCHERAM DE EMOÇÃO",
+   "TERRA LINDA, LUA BELA",
+   "SUA MAJESTADE O SOL",
+   "ESTRELAS CINTILANDO EM AQUARELA",
+   "MUNDOS DE FORMA SEM IGUAL",
+   "NOMES ESTRANHOS E POVOS GENTIL",
+   "EU VI \"MARCRYS\" PURO CRISTAL",
+   "\"DRAKOM\" PLANETA DE FOGO",
+   "\"TRAKAM\" ALEGRE TODO DE METAL",
+   "BELEZA VIRTUAL",
+   "DOS TECNOS EU PUDE VER",
+   "GLINT MULTICOLORIDO",
+   "APAIXONADO ENTÃO FIQUEI",
+   "COMO BOM EMBAIXADOR",
+   "FIZ ENTÃO REALIZAR",
+   "NO MEU CARNAVAL O SONHO DE VER",
+   "TODO UNIVERSO DESFILAR",
+   "E O MORRO VEM EM ALTO ASTRAL",
+   "O ESPAÇO PEDE ESPAÇO NESSE CARNAVAL",
+   "É A CASA VERDE NA AVENIDA",
+   "FUTURISTA E DE BEM COM A VIDA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Orlando Midaglia",
+   "Presidente: Laurinete Nazaré da Silva Campos - \"Dona Guga\"",
+   "Mestre de Bateria: Mestre Chola",
+   "Intérprete: Cláudia França, Edua Alves e Carlinhos Marques",
+   "Mestre-Sala: Carlinhos",
+   "Porta-bandeira: Silvéria",
    "Resultado: 11ª colocada no Grupo Especial com 191,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/23/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2334",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2334"
  },
  "noite": "2001-02-24",
  "noiteNome": "Sábado, 24/02/2001",

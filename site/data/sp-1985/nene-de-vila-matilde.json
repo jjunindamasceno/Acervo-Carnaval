@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,75 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Ala Jovem/ Paulinho da Matilde"
+  ],
+  "autores": "Ala Jovem/ Paulinho da Matilde",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VAI, NENÊ",
+   "EMBALANDO A ALEGRIA",
+   "E NO CANTO",
+   "DA ÁGUIA GUERREIRA",
+   "TODA ALTANEIRA",
+   "CAI NA FOLIA",
+   "QUANDO O CACIQUE RODOU A BAIANA",
+   "O TURUNA VESTIU A CAMISA, GRAVATA E PALETÓ",
+   "MAS O BRANCO SOBERANO",
+   "SÓ EXPLORANDO",
+   "ATÉ QUE O ÍNDIO DISSE Ó",
+   "Ó Ó Ó",
+   "ATÉ QUE O ÍNDIO DISSE Ó",
+   "MACOBETA",
+   "NO RÁDIO E TELEVISÃO",
+   "DESTRÓI A ARTE",
+   "E A IMAGINAÇÃO",
+   "NEGRO TAMBÉM QUER",
+   "PODER FALAR ALTO",
+   "RODAR A BAIANA",
+   "CHEGAR NO PLANALTO",
+   "HOJE",
+   "PARA ORGULHO DE NOSSA NAÇÃO",
+   "NEGROS E BRANCOS",
+   "E ÍNDIOS SÃO IRMÃOS",
+   "REIVINDICANDO SEUS DIREITOS",
+   "SE UNINDO EM MUTIRÃO!",
+   "OH! MEU SENHOR...",
+   "DEVOLVA MINHAS TERRAS",
+   "POR FAVOR",
+   "NOSSO CANTO E DANÇA",
+   "DESPONTA NOSSA ALEGRIA",
+   "DRIBLANDO A INFLAÇÃO",
+   "É O NOSSO DIA-A-DIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre de Bateria: Mestre Claudemir Romano",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 1ª colocada no Grupo Especial (à época, Grupo 1) com 97,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1985/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1985",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1985\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1985)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1537",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1537"
  },
- "noite": "1985",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1985-02-17",
+ "noiteNome": "Domingo, 17/02/1985",
+ "ordem": 9
 }

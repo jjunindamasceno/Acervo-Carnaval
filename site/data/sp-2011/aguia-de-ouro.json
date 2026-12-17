@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,29 +24,75 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcio Pessi/ Marco Antonio Pessi/ Serginho do Porto/ Serginho Castro/ André Fulggaz/ Sergio Alan/ Didi Pinheiro/ Anisio/ Wal/ Íris",
+   "Intérprete: Serginho do Porto"
+  ],
+  "autores": "Marcio Pessi/ Marco Antonio Pessi/ Serginho do Porto/ Serginho Castro/ André Fulggaz/ Sergio Alan/ Didi Pinheiro/ Anisio/ Wal/ Íris",
+  "interprete": "Serginho do Porto",
+  "letra": [
+   "ÁFRICA TEMPLO DO FOGO SAGRADO",
+   "BRILHA O ASTRO REI, PRESENTE DIVINO",
+   "O HOMEM PRIMITIVO DESCOBRIU",
+   "O FOGO A SUA PROTEÇÃO",
+   "ILUMINOU A VIDA, RUMO À EVOLUÇÃO",
+   "CHAMAS DA HISTORIA, CIVILIZAÇÕES",
+   "O TEMPO MARCOU",
+   "DAS CINZAS RENASCEU, FÊNIX ENTÃO BRILHOU",
+   "NA GRÉCIA PROMETEU ROUBOU O FOGO DE ZEUS",
+   "NO OLIMPO A PIRA ACENDEU, ENTREGANDO À HUMANIDADE",
+   "NERO UM LOUCO IMPERADOR, SEM ALMA E SEM AMOR",
+   "ROMA QUEIMOU",
+   "NA FÉ EM RITUAIS",
+   "DIVINO NA RELIGIÃO",
+   "PURIFICAÇÃO...",
+   "NA FOGUEIRA DA INQUISIÇÃO",
+   "NO BRASIL A NOVA ERA, ILUMINADA POR LAMPIÕES",
+   "SURGIU ENTÃO O GÁS NATURAL",
+   "QUE ALIMENTA O CORPO NO BANHO DA PRAZER",
+   "SURGEM NO VENTRE DAS MATAS, SERES SOBRENATURAIS",
+   "LENDAS DO NOSSO FOLCLORE",
+   "GUARDIÕES DO FOGO E MUITO MAIS",
+   "PONTEIA A VIOLA CAIPIRA",
+   "COM ENERGIA E CALOR",
+   "PULA FOGUEIRA, QUE A CHAMA DO SAMBA CHEGOU!",
+   "ÁGUIA DE OURO É PAIXÃO!",
+   "AMOR DE ENLOUQUECER",
+   "COM TODO O GÁS A POMPÉIA É FOGO!",
+   "E AQUECE O MEU VIVER."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
-   "Carnavalesco: Comissão de Carnaval ( Cebola , Sérgio Caputo e Bety Trindade)",
+   "Carnavalesco: Comissão de Carnaval",
+   "Nº de Componentes: 3000",
+   "Nº de Alegorias: 5,",
+   "Nº de Alas: 23",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Serginho do Porto",
+   "Rainha de Bateria: Valeska Popozuda",
+   "Mestre-Sala: João Carlos Camargo",
+   "Porta-bandeira: Laís Moreira",
    "Resultado: 6ª colocada no Grupo Especial com 268,25 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2011/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2011",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2011\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2011)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23187",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23187"
  },
  "noite": "2011-03-05",
  "noiteNome": "Sábado, 05/03/2011",

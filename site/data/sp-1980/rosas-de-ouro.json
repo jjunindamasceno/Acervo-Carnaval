@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,56 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Oswaldo Arouche/ Walter Pinho/ Tonicão"
+  ],
+  "autores": "Oswaldo Arouche/ Walter Pinho/ Tonicão",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "SORRIA",
+   "O SABER É A MAGIA",
+   "ABRACE A POESIA",
+   "CONSERVE A TRADIÇÃO",
+   "DO MUNDO ENCANTADO",
+   "DO FOLCLORE DO NOSSO RINCÃO",
+   "SEJA UM MENSAGEIRO DESSA ARTE",
+   "COMO UM LIVRO ABERTO A ENSINAR",
+   "TODA A RIQUEZA",
+   "QUE RESPLANDECE DA CULTURA POPULAR",
+   "NO BAILADO DO MEU POVO",
+   "CADA CANTO É UMA RAIZ",
+   "CADA PÁGINA VIRADA É SEMENTE GERMINADA",
+   "QUE ENGRANDECE O MEU PAÍS",
+   "É O MEU BRASIL DANÇANDO",
+   "A GRANDEZA DO MAIS PURO RITUAL",
+   "DAS FESTAS QUE TRADUZEM",
+   "A EUFORIA DO NOSSO CARNAVAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 81,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1980/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1980",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1980\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1980)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=410",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=410"
  },
- "noite": "1980",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1980-02-17",
+ "noiteNome": "Domingo, 17/02/1980",
+ "ordem": 4
 }

@@ -2,13 +2,13 @@
  "nome": "Dragões da Real",
  "slug": "dragoes-da-real",
  "nomeLivro": "Dragões da Real",
- "presidente": "",
+ "presidente": "Renato Remondini Rodrigues - \"Tomate\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "A invenção do Tempo - Uma Odisseia em 65 minutos",
- "carnavalesco": "",
+ "carnavalesco": "Mauro Quintaes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Armenio Poesia/Xandinho Nocera/Léo do Cavaco/Galo/Ronaldo Maransaldi/Renne Campos/Paulo Senna/Alemão do Pandeiro/Fábio Brazza/Cg e Wagner Rodrigues",
+   "Intérprete: Renê Sobral"
+  ],
+  "autores": "Armenio Poesia/Xandinho Nocera/Léo do Cavaco/Galo/Ronaldo Maransaldi/Renne Campos/Paulo Senna/Alemão do Pandeiro/Fábio Brazza/Cg e Wagner Rodrigues",
+  "interprete": "Renê Sobral",
+  "letra": [
+   "AMOR…",
+   "NADA SERÁ COMO ANTES",
+   "TUDO VAI SE TRANSFORMAR",
+   "O GUARDIÃO DO DESTINO",
+   "NUM SOPRO DIVINO, VAI NOS REVELAR",
+   "O HOMEM BUSCOU DOMINAR",
+   "SEGUNDOS CONTADOS NA AREIA",
+   "A CADA INVENÇÃO",
+   "NOS PONTEIROS DA ILUSÃO",
+   "DESVENDAR O FUTURO QUE VIRÁ",
+   "VIAJAR NO PASSADO E APRENDER",
+   "O PRESENTE MUDAR",
+   "TUDO PODE ACONTECER",
+   "SOMOS ESCRAVOS DA HORA",
+   "SENHORES DO AGORA",
+   "NUM MUNDO VELOZ",
+   "SERÁ QUE É O TEMPO QUE PASSA",
+   "OU QUEM PASSA SOMOS NÓS?",
+   "QUANDO A SIRENE TOCAR",
+   "VAI ETERNIZAR TAMANHA EMOÇÃO",
+   "SERÁ A HISTÓRIA MAIS LINDA",
+   "“MARCADA” PELO CORAÇÃO",
+   "QUEM SONHAR VAI VIVER ESSA VITÓRIA",
+   "LUTAR E VENCER, É NOSSA RAIZ",
+   "AVANTE DRAGÕES, CHEGOU SUA HORA",
+   "É TEMPO DE SER FELIZ!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Mauro Quintaes",
+   "Presidente: Renato Remondini Rodrigues - \"Tomate\"",
+   "Diretoria de Harmonia: Rogério Félix",
+   "Mestre de Bateria: Mestre Tornado",
+   "Intérprete: Renê Sobral",
+   "Coreógrafo da Comissão de Frente: Anderson Rodrigues",
+   "Mestre-Sala: Rubens de Castro",
+   "Porta-bandeira: Evelyn Silva",
    "Resultado: 2ª colocada no Grupo Especial com 269,9 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/40/samba/2019/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2019",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2019\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2019)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23889",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23889"
  },
  "noite": "2019-03-02",
  "noiteNome": "Sábado, 02/03/2019",

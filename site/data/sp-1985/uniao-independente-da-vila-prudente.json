@@ -24,10 +24,40 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Grupo Família/ Daniel/ João Amorim/ Biguinho"
+  ],
+  "autores": "Grupo Família/ Daniel/ João Amorim/ Biguinho",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VIAGEM NUM NAVIO NEGREIRO",
+   "PARA O SOLO BRASILEIRO",
+   "NEGRO CHORAVA, NEGRO SOFRIA",
+   "SEM SE PREOCUPAR COM A MORTE",
+   "SÓ EM BUSCA DA SORTE",
+   "ERA A LUTA DO SEU DIA-A-DIA",
+   "REZAVA FORTE O NEGRO",
+   "LÁ NO QUILOMBO EU VI",
+   "BRAVOS GUERREIROS",
+   "COMANDADOS POR ZUMBI",
+   "ODERO MOTIDI YIO, MOTIBA EBABA MOKULÊ",
+   "BABA EWA BATIGERO, MOTIBA EBABA MOKULÊ",
+   "NA BAHIA, NASCEU O CANDOMBLÉ, CANDOMBLÉ",
+   "SEU AXÉ CAPOEIRA, BAIANAS FACEIRAS",
+   "BENZEM COM ARRUDA E GUINÉ (E GUINÉ)",
+   "E NO RIO DE JANEIRO VIOLA E PANDEIRO",
+   "ESCOLA DE SAMBA",
+   "EM SÃO PAULO FAZIA MUITA BOEMIA",
+   "ORGIA, PAGODE E RODA DE SAMBA",
+   "CANTA, CANTA, QUERO OUVIR SEU CANTAR",
+   "ESQUECE O SEU PRANTO NO SEU PATUÁ",
+   "É A UNIÃO NA AVENIDA QUE PASSA",
+   "EXALTANDO A MAGIA DE UMA RAÇA",
+   "HERANÇA AFRICANA QUE FAZ BRILHAR",
+   "UM SORRISO NEGRO QUE O SAMBA TEM",
+   "UM NOVO DIA VIRÁ E UM GRITO DE LIBERDADE",
+   "VIRÁ TAMBÉM."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,18 +66,21 @@
    "Resultado: 9ª colocada no Grupo Especial (à época, Grupo 1) com 76,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/61/samba/1985/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1985",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1985\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1985)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=6103"
  },
- "noite": "1985",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1985-02-17",
+ "noiteNome": "Domingo, 17/02/1985",
+ "ordem": 7
 }

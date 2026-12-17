@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,29 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marcio Pessi/ Rubinho/ Ivanzinho/ Dadô",
+   "Intérprete: Serginho do Porto"
+  ],
+  "autores": "Marcio Pessi/ Rubinho/ Ivanzinho/ Dadô",
+  "interprete": "Serginho do Porto",
+  "letra": [
+   "Hoje a Pompéia vai te enlouquecer",
+   "A Águia de Ouro é fogo !",
+   "Cai no meu samba, vamos festejar",
+   "Alertar",
+   "Vi num rosto de criança",
+   "A esperança ,a inocência no olhar",
+   "Entre Magias e contos de Fadas",
+   "Sonhos a realizar",
+   "Mais todo encanto se perdeu",
+   "Quando se viu no mundo de horror",
+   "Sofrendo exploração",
+   "Abusos no seu lar",
+   "E obrigada a oferecer prazer carnal",
+   "Até o Lobo Mau",
+   "“ Comeu” a Vovozinha",
+   "De olho na menininha",
+   "O pirata então chegou",
+   "Com riquezas enfeitiçou, encantou",
+   "Levando assim em suas mãos",
+   "Nossas crianças com destino a perdição",
+   "Pedofilia é Covardia e eu digo não",
+   "Na Internet quero amor, educação",
+   "Não tem desculpa não",
+   "Denuncia é a solução",
+   "Pra quem tem culpa",
+   "Sofrer a punição",
+   "Felicidade enfim, criança é ser feliz",
+   "E nessa festa vem brincar, cantar, sorrir"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Victor Santos",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Serginho do Porto",
+   "Porta-bandeira: Laís Moreira",
    "Resultado: 8ª colocada no Grupo Especial com 294,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2006/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2006\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2006)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21911",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21911"
  },
  "noite": "2006-02-25",
  "noiteNome": "Sábado, 25/02/2006",

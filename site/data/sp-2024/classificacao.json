@@ -3,12 +3,12 @@
  "mocidade-alegre": {
   "pos": 1,
   "pontos": "270,0",
-  "obs": "Harmonia"
+  "desempate": "Harmonia, pelas notas descartadas"
  },
  "dragoes-da-real": {
   "pos": 2,
   "pontos": "270,0",
-  "obs": "Harmonia"
+  "desempate": "Harmonia, pelas notas descartadas"
  },
  "academicos-do-tatuape": {
   "pos": 3,
@@ -17,27 +17,27 @@
  "gavioes-da-fiel": {
   "pos": 4,
   "pontos": "269,6",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "mancha-verde": {
   "pos": 5,
   "pontos": "269,6",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "imperio-de-casa-verde": {
   "pos": 6,
   "pontos": "269,6",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "academicos-do-tucuruvi": {
   "pos": 7,
   "pontos": "269,4",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "vai-vai": {
   "pos": 8,
   "pontos": "269,4",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "barroca-zona-sul": {
   "pos": 9,
@@ -46,12 +46,12 @@
  "aguia-de-ouro": {
   "pos": 10,
   "pontos": "269,1",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "rosas-de-ouro": {
   "pos": 11,
   "pontos": "269,1",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "camisa-verde-e-branco": {
   "pos": 12,
@@ -60,11 +60,11 @@
  "tom-maior": {
   "pos": 13,
   "pontos": "268,7",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  },
  "independente-tricolor": {
   "pos": 14,
   "pontos": "268,7",
-  "obs": "Harmonia"
+  "desempate": "Harmonia"
  }
 }

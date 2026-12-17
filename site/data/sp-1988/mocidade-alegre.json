@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "O Cientista Poeta - Paulo Vanzolini",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Roberto da Tijuca/ Nenê Capitão/ Wagner do Cavaco",
+   "Intérprete: Juscelino"
+  ],
+  "autores": "Roberto da Tijuca/ Nenê Capitão/ Wagner do Cavaco",
+  "interprete": "Juscelino",
+  "letra": [
+   "QUE MARAVILHA O CIENTISTA E POETA",
+   "PAULO VANZOLINI NUM BERÇO DA POESIA",
+   "A MOCIDADE HOJE TRAZ",
+   "DERRAMANDO A SUA ARTE",
+   "DEUS LHE PAGUE AS SUAS OBRAS",
+   "NÃO ESQUECEREI JAMAIS",
+   "FOI ASSIM QUE COMEÇOU",
+   "NO BUTANTÃ O MENINO SE ENCANTOU",
+   "E SEGUINDO SEU CAMINHO",
+   "SEMPRE SOZINHO",
+   "EM VERDES MATAS",
+   "VEJA O QUE ELE ENCONTROU",
+   "Ê CADÊ VOCÊ",
+   "FUI PROCURAR O JACARÉ",
+   "O LAGARTO E A COBRA VENENOSA",
+   "ELA ARMA O BOTE E PICA E FAZ DOER",
+   "DE NOITE EU RONDO A CIDADE",
+   "EM BUSCA DE PAZ E DE AMOR",
+   "UMA TRISTE CENA ACONTECEU",
+   "QUE ABALOU MEU CORAÇÃO",
+   "NA AVENIDA SÃO JOÃO",
+   "ÔÔ, ÔÔÔÔ, AI QUE SAUDADE QUE ME DÁ",
+   "OI DEIXA A LIRA ME LEVAR",
+   "LEVANTA SACODE A POEIRA DÁ VOLTA POR CIMA",
+   "ENTRA NA RODA QUERO VER VOCÊ SAMBAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Tito Arantes Filho",
+   "Presidente: Juarez da Cruz",
+   "Intérprete: Juscelino",
+   "Mestre-Sala: Murillo",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 2ª colocada no Grupo Especial com 193,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1988/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1988",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1988\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1988)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=321",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=321"
  },
- "noite": "1988",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1988-02-13",
+ "noiteNome": "Sábado, 13/02/1988",
+ "ordem": 11
 }

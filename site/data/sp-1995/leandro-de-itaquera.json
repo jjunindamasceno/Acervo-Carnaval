@@ -2,13 +2,13 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Felicidade",
- "carnavalesco": "",
+ "carnavalesco": "Marco Aurélio Ruffinn",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Xixa/ Kabelo/ Turko/ Di Lorena/ Wilson Cavalo/ Nezão/ Zé Carlos",
+   "Intérprete: Eliana de Lima e Xixa"
+  ],
+  "autores": "Xixa/ Kabelo/ Turko/ Di Lorena/ Wilson Cavalo/ Nezão/ Zé Carlos",
+  "interprete": "Eliana de Lima e Xixa",
+  "letra": [
+   "CHEGOU A FELICIDADE",
+   "SEMPRE A EMOÇÃO... PRA VALER",
+   "VERMELHO E BRANCO, INVADINDO A CIDADE",
+   "VEM COMIGO QUE EU VOU COM VOCÊ",
+   "SOMOS MENSAGEIROS DA ALEGRIA",
+   "DE CARONA NA FOLIA",
+   "VIAJANDO NA ILUSÃO",
+   "ESQUECENDO O NOSSO DIA A DIA",
+   "VEM COMIGO AMOR, SORRIA",
+   "HOJE TEM QUE DAR LEÃO",
+   "DESPERTE... AGORA",
+   "DE MENTE ABERTA",
+   "AO ENCONTRO DA VITÓRIA",
+   "POIS A MAGIA DA SORTE",
+   "PROSPERA E IRRADIA",
+   "PRENÚNCIO DE UM FUTURO... MAIS FELIZ",
+   "AMOR...",
+   "ÉS A RAZÃO DA MINHA VIDA, AMOR...",
+   "É A LEANDRO NA AVENIDA",
+   "VEM, PARA OS NOSSOS CORAÇÕES",
+   "EMBALANDO A POESIA",
+   "ARRASTANDO MULTIDÕES",
+   "VAMOS BRINDAR A SAÚDE",
+   "QUERO FESTEJAR",
+   "EU SOU FELIZ E NÃO VOU MAIS SONHAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Marco Aurélio Ruffinn",
+   "Nº de Componentes: 3000",
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
+   "Mestre de Bateria: Mestre Diney",
+   "Intérprete: Eliana de Lima e Xixa",
+   "Mestre-Sala: Luis Carlos",
+   "Porta-bandeira: Karin",
    "Resultado: 9ª colocada no Grupo Especial com 274,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/1995/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1995",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1995\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1995)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1413",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1413"
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",

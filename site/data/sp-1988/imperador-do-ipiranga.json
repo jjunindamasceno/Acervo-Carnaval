@@ -24,10 +24,44 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Tião Oliveira/ Léo/ Hugo Bispo/ Mano Barbosa/ Amaro Nunes"
+  ],
+  "autores": "Tião Oliveira/ Léo/ Hugo Bispo/ Mano Barbosa/ Amaro Nunes",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "EU QUERO A PAZ, EU QUERO AMOR",
+   "QUE TODOS TENHAM O MESMO VALOR",
+   "EU QUERO A PAZ, EU QUERO AMOR",
+   "TÔ NO EMBALO DA IMPERADOR",
+   "AÍ EU QUERO",
+   "NÃO ESPERO PORQUE QUERO",
+   "TER O DIREITO DE SONHAR",
+   "COM BOA ALIMENTAÇÃO",
+   "SEM PENSAR NA MALDITA INFLAÇÃO",
+   "MERGULHAR EM ÁGUAS CLARAS",
+   "SEM CONTAMINAÇÃO",
+   "TER O VERDE EM NOSSAS MATAS",
+   "CHEGA DE DEVASTAÇÃO",
+   "VER O POVO RESPIRANDO",
+   "UM AR SEM POLUIÇÃO",
+   "(EU QUERO...)",
+   "TER A MINHA CASA PRÁ MORAR",
+   "DAR AOS MEUS FILHOS",
+   "O DIREITO DE ESTUDAR",
+   "NESTE SONHO",
+   "VER O POVO TRABALHANDO",
+   "E MEU PAÍS PROSPERANDO",
+   "(PORQUE...)",
+   "PORQUE SÓ VOCÊ TEM MORDOMIA",
+   "GASTA GRANA DE MONTÃO",
+   "ENQUANTO OUTROS VIVEM",
+   "SEM TOSTÃO",
+   "AH! SEU DOUTOR, SEU DOUTOR",
+   "EU QUERO TUDO QUE VOCÊ ME PROMETEU",
+   "VOCÊ FALOU ACREDITEI",
+   "ATÉ AGORA NADA ACONTECEU."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,18 +70,21 @@
    "Resultado: 11ª colocada no Grupo Especial com 165,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/1988/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1988",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1988\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1988)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1220"
  },
- "noite": "1988",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1988-02-13",
+ "noiteNome": "Sábado, 13/02/1988",
+ "ordem": 7
 }

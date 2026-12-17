@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Zeca da Casa Verde"
+  ],
+  "autores": "Zeca da Casa Verde",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "É LINDO CONTEMPLAR A NATUREZA",
+   "QUE BELEZA É O CLARÃO DA LUA",
+   "REPAREM AS ESTRELAS COMO BRILHAM LÁ NO CÉU",
+   "POR ISSO NOSSO TEMA É RUA",
+   "LEMBRAMOS A MEMÓRIA DE UM POETA",
+   "O PRÍNCIPE DA POESIA",
+   "POEMA DE GUILHERME DE ALMEIDA",
+   "EM VERDADEIRA TEMPESTADE DE ALEGRIA",
+   "DÁ LICENÇA",
+   "ABRE ALA",
+   "É ROSAS DE OURO",
+   "N'UMA NOITE DE GALA",
+   "A PRAÇA DE MANHÃ ENSOLARADA",
+   "OLHA A BABÁ, O MENINO E O PIRULITO",
+   "O VELHO NUM BANCO LÊ O JORNAL",
+   "A SORTE UM REALEJO E O PERIQUITO",
+   "TEM ÁRABE, TEM RUSSO E JAPONÊS",
+   "O ITALIANO E ONDE ESTÁ O PORTUGUÊS?",
+   "A MOCINHA QUE NAMORA A VITRINA",
+   "MAS LIGADA NO AUTOMÓVEL QUE BUZINA",
+   "DÁ LICENÇA",
+   "ABRE ALA",
+   "É ROSAS DE OURO",
+   "N'UMA NOITE DE GALA",
+   "CORRE CORRE MOTONETA NA AUGUSTA",
+   "SAMBA MULATA, ÓI NEGO BEBO AÍ",
+   "OLHA O RUSH, LUMINOSOS QUE ACENDEM",
+   "ANUNCIANDO A NOITE VAI CAIR",
+   "O HOMEM DA NOITE NA RUA",
+   "CONVERSANDO COM A MARIPOSA LÔ",
+   "LEVOU A LÔ PRA DANÇAR NUMA BOATE",
+   "NO PASSO DO TANGO, ELE NA TANGA A LÔ DEIXOU",
+   "LAIÁ.. LAIÁ... LAIÁ..."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 2ª colocada no Grupo Especial (à época, Grupo 1) com 78,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1975/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1975",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1975\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1975)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=405",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=405"
  },
- "noite": "1975",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1975-02-09",
+ "noiteNome": "Domingo, 09/02/1975",
+ "ordem": 3
 }

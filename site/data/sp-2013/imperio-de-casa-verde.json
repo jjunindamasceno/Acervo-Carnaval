@@ -2,7 +2,7 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre Furtado",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Aldair, de Paula, Dney Cheto, Rodolfo Minuetto, Vitor Romão e Bruno Ribeiro.",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Aldair, de Paula, Dney Cheto, Rodolfo Minuetto, Vitor Romão e Bruno Ribeiro.",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "BRILHOU O SOL, ILUMINANDO UM NOVO DIA",
+   "A CASA VERDE ESTÁ EM FESTA",
+   "NUM RITUAL DE MAGIA",
+   "OH! MÃE NATUREZA",
+   "COM SUAS RIQUEZAS",
+   "EMOLDURADA PELO CRIADOR",
+   "UM LINDO JARDIM SE ERGUEU",
+   "A SABEDORIA ENFIM FLORESCEU",
+   "DO EGITO VEIO A MEDICINA",
+   "A CURA DIVINA, VONTADE DOS DEUSES",
+   "DOS ELEMENTOS, ENERGIA MILENAR",
+   "NO ORIENTE O EQUILIBRIO ALCANÇAR",
+   "ATOTÔ OBALUAIÊ... OBALUAIÊ!",
+   "PEÇO A SUA PROTEÇÃO, EU PEÇO AXÉ",
+   "CURANDEIRO, SOU A CURA E A SALVAÇÃO",
+   "CANTO MEU DESTINO EM ORAÇÃO(AGÔ... AGÔ!)",
+   "QUERO FALAR DE AMOR",
+   "A SAUDADE SE FOI",
+   "NÃO VAMOS CHORAR",
+   "UMA TERAPIA PRA CURAR A DOR",
+   "O NOSSO REMÉDIO É SAMBAR",
+   "APLAUSOS A QUEM PELA VIDA SEMPRE LUTOU",
+   "E ASSIM MOSTROU, QUE A CIÊNCIA É O CAMINHO A SEGUIR",
+   "QUEM CANTA SEUS MALES ESPANTA",
+   "A MINHA VOZ NINGUÉM VAI CALAR",
+   "IMPERIANO EU SOU",
+   "NÃO DESISTO DE LUTAR!",
+   "IMPÉRIO É AMOR, PAIXÃO",
+   "A CURA DO CORPO E DO CORAÇÃO",
+   "MEU TIGRE GUERREIRO, É RAÇA E EMOÇÃO",
+   "A FORÇA DE UMA NAÇÃO!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Alexandre Louzada",
+   "Presidente: Alexandre Furtado",
+   "Mestre de Bateria: Mestre Zoinho",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Rainha de Bateria: Valeska Reis",
+   "Mestre-Sala: Marquinhos Costa",
+   "Porta-bandeira: Jennifer Lima",
    "Resultado: 5ª colocada no Grupo Especial com 268,5 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2013/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2013",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2013\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2013)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23350",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23350"
  },
  "noite": "2013-02-09",
  "noiteNome": "Sábado, 09/02/2013",

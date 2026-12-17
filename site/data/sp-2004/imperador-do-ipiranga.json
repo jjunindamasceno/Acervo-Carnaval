@@ -2,7 +2,7 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Darlan de Lima",
  "cores": [
   "#d6a419",
   "#111111"
@@ -24,29 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Batuta/ Dall'Acqua Neto",
+   "Intérprete: Moisés Santiago"
+  ],
+  "autores": "Batuta/ Dall'Acqua Neto",
+  "interprete": "Moisés Santiago",
+  "letra": [
+   "O DESPERTAR DE UM SONHO LIVRE",
+   "NO IPIRANGA SE FEZ BRILHAR (FEZ BRILHAR)",
+   "QUANDO ECOOU O BRADO HERÓICO DE D.PEDRO, O IMPERADOR",
+   "FOI DO ALTO DA COLINA QUE A LUZ",
+   "DO SOL DA LIBERDADE DESPONTOU",
+   "E ESSA NAÇÃO MENINA ESCUTOU PULSAR",
+   "UM CORAÇÃO NO PEITO DE SÃO PAULO",
+   "IPIRANGA, BERÇO CULTURAL",
+   "MEUS OLHOS SE PERDERAM NO HORIZONTE",
+   "ESTE QUADRO É O CENÁRIO QUE PINTEI NO CARNAVAL",
+   "VENHAM VER, TODA CIDADE ESTÁ EM FESTA",
+   "E A MINHA ESCOLA MANIFESTA",
+   "O ORGULHO DO IPIRANGA SER",
+   "PALCO DE ESTRELAS E ASTROS GENIAIS",
+   "CARTÃO POSTAL CANTAROLADO EM VERSO E PROSA",
+   "ARQUITETURAS TÃO MONUMENTAIS",
+   "PATRIMÔNIO SECULAR É TUA HISTÓRIA",
+   "PORTAS ABERTAS A IMIGRAÇÃO, ABRIGO AOS FILHOS DO SERTÃO",
+   "FASCINANTE É FAZER DESTAS TUAS GLÓRIAS",
+   "TODA MINHA INSPIRAÇÃO",
+   "E NO PLANALTO, UM ORGULHO TEU BRILHA TAMBÉM",
+   "ABENÇOADO É O TEU CHÃO, MEUS PARABÉNS!",
+   "O MEU CANTO LEVANTA POEIRA",
+   "O SAMBA É A MINHA BANDEIRA",
+   "ESSA ARTE DE BAMBA ME COROOU",
+   "CABEÇA FEITA, SOU IMPERADOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: André Machado",
+   "Presidente: Darlan de Lima",
+   "Mestre de Bateria: Mestre Dentinho",
+   "Intérprete: Moisés Santiago",
+   "Rainha de Bateria: Patrícia",
+   "Mestre-Sala: Jocimar",
+   "Porta-bandeira: Talita",
    "Resultado: 13ª colocada no Grupo Especial com 191,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/2004/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2004",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2004\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2004)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1236",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1236"
  },
  "noite": "2004-02-21",
  "noiteNome": "Sábado, 21/02/2004",

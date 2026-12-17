@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Em nome do Pai, dos Filhos, dos Espíritos e dos Santos… Amém!",
- "carnavalesco": "",
+ "carnavalesco": "André Marins e Júlio Poloni",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Araken/ Fabinho de Cavaco/ Armênio Poesia/ Nando do Cavaco/ Bruno Jaú/ Maestro Jota Ilhabela/ Sebastian/ A. Filosofia",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Araken/ Fabinho de Cavaco/ Armênio Poesia/ Nando do Cavaco/ Bruno Jaú/ Maestro Jota Ilhabela/ Sebastian/ A. Filosofia",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "OBATALÁ MANDOU AVISAR",
+   "QUANDO TUDO PASSAR VAI TER PROCISSÃO",
+   "UM OLHAR ALTANEIRO NO CÉU",
+   "ABENÇOA A FIEL, A SEGUIR A MISSÃO",
+   "DO PAI MAIOR APRENDER A LIÇÃO",
+   "TIRAR AS ANGÚSTIAS DO NOSSO CAMINHO",
+   "PRA AJUDAR SEU IRMÃO A CARREGAR SUA CRUZ",
+   "NA FORÇA DA FÉ, NUNCA ESTOU SOZINHO",
+   "ARUANDA Ê, KIZOMBA",
+   "NOSSA BANDEIRA É RELIGIÃO",
+   "NESSA CORRENTE EU SOU MAIS UM",
+   "GUERREIRO DE SÃO JORGE MENSAGEIRO DE OGUM",
+   "ENFIM A NOSSA TERRA PROMETIDA",
+   "NA PAZ EU VI O POVO SE AMAR",
+   "NESSA TERRA QUE É DE AMÉM E DE AXÉ",
+   "NA VERDADE DE IRMÃ DULCE E CHICO XAVIER",
+   "O MAR SE ABRIU, TESTEMUNHOU",
+   "UM NOVO DIA ENFIM CLAREOU",
+   "E LÁ NO CÉU ESSA LUZ QUE ILUMINA",
+   "UMA LÁGRIMA DIVINA",
+   "POR SEU FILHO DERRAMAR",
+   "NOS BRAÇOS DO CRIADOR ERA CRISTO OU OXALÁ?",
+   "NOS BRAÇOS DO CRIADOR ERA CRISTO OU OXALÁ?",
+   "SOU MAIS UM FIEL ABENÇOADO",
+   "É ALVINEGRO MEU MANTO SAGRADO",
+   "EM NOME DO PAI, EU CANTO",
+   "AMÉM MEU CORAÇÃO CORINTIANO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: André Marins e Júlio Poloni",
+   "Mestre de Bateria: Mestre Ciro Castilho",
+   "Intérprete: Ernesto Teixeira",
+   "Mestre-Sala: Wagner Araujo",
+   "Porta-bandeira: Gabi Mondjian",
    "Resultado: 9ª colocada no Grupo Especial com 269,6 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/2023/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2023",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2023\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2023)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24362",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24362"
  },
  "noite": "2023-02-17",
  "noiteNome": "Sexta-feira, 17/02/2023",

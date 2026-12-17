@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Sebastião Eduardo Amaral Jr. - \"Pé Rachado\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Silvio Modesto"
+  ],
+  "autores": "Silvio Modesto",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "AO DESPONTAR NA PASSARELA",
+   "BARROCA TRAZ PRA ESSE CARNAVAL",
+   "FOLCLORE EM FORMA DE AQUARELA",
+   "SIMBOLIZANDO",
+   "UM BRASIL ORIGINAL",
+   "É MARAVILHOSO RELEMBRAR",
+   "OS BONS TEMPOS DE MENINO",
+   "A BANDEIRA A TREMULAR Ô Ô",
+   "PARA A GLÓRIA DO DIVINO",
+   "E A LAVAGEM DO BONFIM",
+   "NA GLORIOSA BAHIA",
+   "QUE DEVOÇÃO DOCE MAGIA",
+   "É OXALÁ COM SUA PRIMAZIA",
+   "DIN DIN DIN IÔIÔ",
+   "DIN DIN DIN IAIA",
+   "CANTA BARROCA NESSA FESTA POPULAR",
+   "CHICO REI",
+   "DONO DO TESOURO",
+   "AFOGOU MINAS EM OURO",
+   "PARA O POVO LIBERTAR",
+   "FOI NO RIO DE JANEIRO",
+   "QUE O NEGRO BRASILEIRO",
+   "PEDIA A BENÇÃO A OBÁ",
+   "E RECORDANDO A ABOLIÇÃO",
+   "SUBLIME FATO TÃO MARCANTE",
+   "CANTANDO EM TODA NAÇÃO",
+   "LEÃO COROADO E ELEFANTE",
+   "DIN DIN DIN IÔIÔ",
+   "DIN DIN DIN IAIA",
+   "CANTA BARROCA NESSA FESTA POPULAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Sebastião Eduardo Amaral Jr. - \"Pé Rachado\"",
+   "Mestre de Bateria: Mestre Binha",
    "Resultado: 7ª colocada no Grupo Especial (à época, Grupo 1) com 76,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1977/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1977",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1977\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1977)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=603",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=603"
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",

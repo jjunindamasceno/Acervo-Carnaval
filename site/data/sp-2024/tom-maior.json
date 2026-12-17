@@ -2,13 +2,13 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "Carlos Alves - \"Carlão\"",
  "cores": [
   "#d6a419",
   "#c8102e"
  ],
  "enredo": "Aysú – Uma História de Amor",
- "carnavalesco": "",
+ "carnavalesco": "Flávio Campello",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Anderson/ Fábio Souza/ Gui Cruz/ Imperial/ Portuga/ Rafa do Cavaco/ Turko/ Vitor Gabriel/ Willian Tadeu",
+   "Intérprete: Gilsinho"
+  ],
+  "autores": "Anderson/ Fábio Souza/ Gui Cruz/ Imperial/ Portuga/ Rafa do Cavaco/ Turko/ Vitor Gabriel/ Willian Tadeu",
+  "interprete": "Gilsinho",
+  "letra": [
+   "LÁ PELAS MATAS JUREMÁ",
+   "SÃO CAMINHOS DE RUDÁ, DIVINO SENHOR",
+   "É FLECHA CERTEIRA NO PEITO",
+   "ANAHY, UM SENTIMENTO QUE MONÃ ME ENTREGOU",
+   "RESSOA EM MIM SUPREMO DOM EM CADA ALVORECER",
+   "O SOM DA PAZ COMPÕE O MEU VIVER",
+   "NO CORAÇÃO DA ALDEIA SONHA UM CURUMIM",
+   "GUARACY ILUMINOU LENDAS QUE O TEMPO ENSINOU",
+   "O ERRO E A DOR SÃO O DESTINO",
+   "DE QUEM FOGE DO AMOR",
+   "NUMIÁ… ARAPIÁ…",
+   "A SEDE DO PODER QUE CEGA O OLHAR",
+   "OH DEUS TUPÃ, EM SEU AFÃ",
+   "VÊ NA SETE DEUSAS TODA FORMA DE AMAR",
+   "QUANDO A LUZ DO DIA NO YBY SE APAGOU",
+   "A NOITE, UM MISTÉRIO DE GUARANDIRÔ",
+   "BOIUNA LANÇA A JOVEM PRO ABISMO DA SAUDADE",
+   "ABAETÉ… MEU NOME É CORAGEM!",
+   "LEVADO EM UM SOPRO DE ESPERANÇA",
+   "DESAFIO A SOLIDÃO DA ETERNIDADE",
+   "NO MEU SILÊNCIO VEJO O CAOS, DESTRUIÇÃO",
+   "OS KARAÍBAS SANGRANDO ESSE CHÃO",
+   "MAS DO MEU PRANTO RENASCE O AMANHÃ",
+   "DESPERTANDO NOS BRAÇOS DE CUNHÃ",
+   "DESPERTANDO NOS BRAÇOS DE CUNHÃ",
+   "ECOA NA ALDEIA UM CANTO PARAJÁ",
+   "EM TOM MAIOR BATE O MEU MANGARÁ",
+   "É AYSÚ QUANDO VEJO O SEU SORRISO",
+   "YBYMARÃ: MEU SONHADO PARAÍSO!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Flávio Campello",
+   "Presidente: Carlos Alves - \"Carlão\"",
+   "Diretoria de Harmonia: Bruno Freitas e Gerson Silvestrone",
+   "Mestre de Bateria: Mestre Carlão",
+   "Intérprete: Gilsinho",
+   "Coreógrafo da Comissão de Frente: André Almeida",
+   "Rainha de Bateria: Pamella Gomes",
+   "Mestre-Sala: Ruhanan Pontes",
+   "Porta-bandeira: Ana Paula Sgarbi",
    "Resultado: 13ª colocada no Grupo Especial com 268,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/19/samba/2024/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2024",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2024\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2024)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14804",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14804"
  },
  "noite": "2024-02-10",
  "noiteNome": "Sábado, 10/02/2024",

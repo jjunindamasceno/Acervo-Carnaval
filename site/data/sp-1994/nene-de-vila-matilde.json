@@ -2,13 +2,13 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Pira-ique, Mistério e Magia",
- "carnavalesco": "",
+ "carnavalesco": "Pedro Luis Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Panda/ Moskitinho/ J. Reis/ Juarez",
+   "Intérprete: Dom Marcos"
+  ],
+  "autores": "Panda/ Moskitinho/ J. Reis/ Juarez",
+  "interprete": "Dom Marcos",
+  "letra": [
+   "DEIXA CLAREAR, DEIXA AMANHECER",
+   "EMBARQUE NESSA EMOÇÃO",
+   "LÁ VEM NENÊ, VEM BALANÇANDO",
+   "ARRASTANDO A MULTIDÃO",
+   "PERFUME QUE EXALA DESSA ILHA",
+   "ILHA BELA DA PRINCESA",
+   "BERÇO DOS TUPINAMBÁS, GRANDES SENHORES DO MAR",
+   "JUNTARAM O MAR AO CÉU",
+   "PRA MONA ADORAR",
+   "E A NATUREZA RESPEITAR",
+   "TERRA ONDE FAUNA E FLORA",
+   "ESPALHAM POESIAS PELO AR",
+   "SE COMER DESSA FRUTA, VAI GOSTAR",
+   "CARAPOCA É PEQUENO, MAS VAI MATAR",
+   "CUIDADO COM O ENCANTO, DO GRAVATÁ",
+   "VAI, MEU MESTRE SALA",
+   "FAZ A NEGRA ORQUÍDEA SAMBAR",
+   "DESFILAM NESSE PALCO TRIUNFAL",
+   "PIRATAS, CORSÁRIOS, MIL TESOUROS",
+   "EM BUSCA DE ALEGRIA, MISTÉRIOS E MAGIA",
+   "HISTÓRIA DESSE POVO ENCANTADO",
+   "QUANTO FEITIÇO NESSE CANTO",
+   "MÃE DÁGUA, SENSUAL SEMPRE A CANTAR",
+   "TEU NOME JÁ DIZ TUDO ÉS TÃO BELA",
+   "QUE ATÉ SERES DE OUTRO MUNDO, VEM TE VISITAR",
+   "É NO BAILADO QUE EU VOU, É NO BATER DO TAMBOR",
+   "OU AO SOM DAS ESTRELAS",
+   "EMBALA O CORPO PRA CÁ, EMBALA O CORPO PRA LÁ",
+   "VEM NO EMBALO DA ÁGUIA GUERREIRA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Pedro Luis Pinotti",
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre de Bateria: Mestre Claudemir Romano",
+   "Intérprete: Dom Marcos",
+   "Rainha de Bateria: Cleide",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 6ª colocada no Grupo Especial com 278,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1994/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1994",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1994\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1994)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1546",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1546"
  },
  "noite": "1994-02-12",
  "noiteNome": "Sábado, 12/02/1994",

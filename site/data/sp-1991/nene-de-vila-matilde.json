@@ -2,13 +2,13 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Tudo Mentira... Será que é",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Wagner Santos",
+   "Intérprete: Armando da Mangueira"
+  ],
+  "autores": "Wagner Santos",
+  "interprete": "Armando da Mangueira",
+  "letra": [
+   "EU QUERO É MAIS GIRAR NA GIRA DA PORTA BANDEIRA",
+   "A CEGONHA QUE MENTIRA MAIS A ÁGUIA É VERDADEIRA",
+   "FALANDO DOS ENGANOS DA HISTÓRIA",
+   "A VILA ESTÁ AQUI PRA PERGUNTAR",
+   "SE O MUNDO FOI CRIADO EM SETE DIAS",
+   "DE ONDE O HOMEM MACACO EVOLUIU?",
+   "O DINOSSAURO VITIMADO PELO TEMPO",
+   "E A ESTÓRIA DA MAÇA QUE NINGUÉM VIU",
+   "NO PARAÍSO ESTÁ CRIADA A CONFUSÃO",
+   "MULHER SERPENTE TRAI A EVA COM ADÃO",
+   "SERÁ!... Ô SERÁ!...",
+   "ESPAÇONAVE OU ESTRELA DE BELÉM",
+   "O ÍNDIO QUE PRIMEIRO RESIDIU",
+   "O NAVEGANTE INVADE E DIZ QUE DESCOBRIU",
+   "PRA QUE KIZOMBA SE NÃO HÁ IDENTIDADE?",
+   "O DUQUE HERÓI NÃO FOI À LUTA DE VERDADE",
+   "NOSSA CULTURA SEMPRE FOI MUITO IMPORTADA",
+   "COM TANTO OURO, ONDE ESTÁ SERRA DOURADA?",
+   "CARMEM MIRANDA A BAIANA TROPICAL",
+   "SERÁ QUE ERA UM PRODUTO NACIONAL",
+   "VAMOS VIRAR, DE LÁ PRA CÁ",
+   "NO TEMPO MUITA COISA FOI MUDADA",
+   "E A MAGIA DA VASSOURA DEU EM NADA",
+   "NOSSA FAMÍLIA ILUDIDA AINDA MARCHOU",
+   "COM DEUS EM BUSCA DE UMA FALSA LIBERDADE",
+   "A SOCIEDADE CIVIL SEM PARADEIRO",
+   "DERAM SUMIÇO NO MILAGRE BRASILEIRO",
+   "NÃO FOI ENGANO TUDO É BOA INTENÇÃO",
+   "O PRO-ALCOÓL É QUEM GARANTE A PROPINA DA NAÇÃO",
+   "O SAMBA É LENDA, É MANDINGA, É FUZUÊ",
+   "NESTE MOMENTO A VERDADE É A NENÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Tito Arantes Filho",
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre de Bateria: Mestre Claudemir Romano",
+   "Intérprete: Armando da Mangueira",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 8ª colocada no Grupo Especial com 248,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1991/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1991",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1991\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1991)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1543",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1543"
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",

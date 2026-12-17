@@ -8,7 +8,7 @@
   "#1f4fa8"
  ],
  "enredo": "Água Cristalina",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Ideval/ Mestre Lagrila"
+  ],
+  "autores": "Ideval/ Mestre Lagrila",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "QUEM QUISER COMPRAR",
+   "EU VENDO",
+   "OBI OROBO, QUEM VAI COMPRAR",
+   "É PREGÃO QUE VEM DO PEITO",
+   "SAUDADE DA VOVÓ",
+   "QUE FAZ CHORAR",
+   "É QUERER",
+   "CORRE TERRA SOBRE MONTES",
+   "NAS CAATINGAS DO HORIZONTE",
+   "EM BUSCA DO DIREITO DE VIVER",
+   "DE VIVER",
+   "É CIRANDA, CIRANDINHA NADA DEU",
+   "SONHO DOCE, BOI LAMBEU",
+   "MULHER ASSUME",
+   "O DIREITO QUE É SEU",
+   "OH! MARIANA, OH! MARIANA",
+   "PRA FAZER DA TERRA LAMA",
+   "A ÁGUA QUE BANHA, A ÁGUA QUE BANHA",
+   "A CACIMBA FOI FURAR",
+   "ÁGUA CRISTALINA ENCONTRAR",
+   "LINDO PALÁCIO, VIDA EM REGAÇO",
+   "UM AMOR DE FATO",
+   "QUE UM DIA FEZ CHORAR",
+   "Ô Ô, A MENINA BONITA",
+   "NO CHÃO DA BAHIA DANÇOU MARIANA",
+   "Ô Ô Ô Ô, TEM O NOME GRAVADO",
+   "NO CAJÁ DOURADO",
+   "ESTA SUA FAMA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
    "Resultado: 5ª colocada no Grupo Especial (à época, Grupo 1) com 91,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/11/samba/1985/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1985",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1985\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1985)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1130",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1130"
  },
- "noite": "1985",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1985-02-17",
+ "noiteNome": "Domingo, 17/02/1985",
+ "ordem": 8
 }

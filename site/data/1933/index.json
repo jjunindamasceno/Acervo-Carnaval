@@ -1,0 +1,402 @@
+{
+ "ano": 1933,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Organizado Pelo \"O Globo\"",
+ "nota": "O desfile, ou \"campeonato de samba\", foi organizado pelo jornal \"O Globo\". O campeonato das escolas teve início às 20:40, terminando às 00:30 do dia seguinte. Desfilaram vinte e cinco escolas previamente inscritas, e outra dez que, embora não tenham participado oficialmente, fizeram evoluções em frente ao coreto onde se encontrava a comissão julgadora. O desfile foi aberto pela escola de samba Fiquei Firme e encerrado pela Paz e Amor. Cada escola teve que cantar três sambas inéditos. O uso de instrumentos de sopro era proibido. O julgamento premiou apenas as cinco primeiras escolas, e avaliou os seguintes quesitos: harmonia, poesia do samba, enredo, originalidade e conjunto. Segundo relato do jornal no dia 01 de março de 1933, cerca de 40.000 pessoas estiveram na Praça XI.",
+ "noites": [
+  {
+   "id": "1933-02-26",
+   "nome": "Domingo, 26/02/1933",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1933/resultado/",
+   "escolas": [
+    {
+     "slug": "fiquei-firme",
+     "nome": "Fiquei Firme",
+     "enredo": "A corte do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "sport-clube-guarany",
+     "nome": "Sport Clube Guarany",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-do-amor",
+     "nome": "União do Amor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aventureiros-da-matriz",
+     "nome": "Aventureiros da Matriz",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "embaixada-escola-amizade-do-realengo",
+     "nome": "Embaixada Escola Amizade do Realengo",
+     "enredo": "A terra e a América",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "podia-ser-pior",
+     "nome": "Podia ser pior",
+     "enredo": "Adão e Eva e a tentação da carne",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "uniao-barao-da-gamboa",
+     "nome": "União Barão da Gamboa",
+     "enredo": "Homenagem às escolas de samba e seus compositores",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "capricho-do-engenho-novo",
+     "nome": "Capricho do Engenho Novo",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "inimigos-da-tristeza",
+     "nome": "Inimigos da Tristeza",
+     "enredo": "Escolas de samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "Uma Noite na Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "na-hora-e-que-se-ve",
+     "nome": "Na hora é que se vê",
+     "enredo": "O sabiá da minha terra",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "recreio-de-ramos",
+     "nome": "Recreio de Ramos",
+     "enredo": "Jardim da primavera",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "vai-como-pode",
+     "nome": "Vai como pode",
+     "enredo": "Voando para a glória ou O carnaval",
+     "carnavalesco": "Antônio Caetano",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "ultima-hora",
+     "nome": "Última Hora",
+     "enredo": "A favela",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "nos-nao-somos-la-essas-coisas",
+     "nome": "Nós não somos lá essas coisas",
+     "enredo": "Loteria (sobre o jogo do bicho)",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Uma segunda-feira do Bonfim, na Ribeira",
+     "carnavalesco": "Pedro Palheta e Maçu",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "estrela-da-tijuca",
+     "nome": "Estrela da Tijuca",
+     "enredo": "Sistema solar",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "e-assim-que-nos-queremos",
+     "nome": "É assim que nós queremos",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "filhos-de-ninguem",
+     "nome": "Filhos de ninguém",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "O mundo do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "em-cima-da-hora-do-catumbi",
+     "nome": "Em Cima da Hora do Catumbi",
+     "enredo": "Jardim do Catumbi",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "e-o-que-se-ve",
+     "nome": "É o que se vê",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "tuiuti",
+     "nome": "Tuiuti",
+     "enredo": "Uma excursão a Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "principes-da-floresta",
+     "nome": "Príncipes da Floresta",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "unidos-do-salgueiro",
+     "nome": "Unidos do Salgueiro",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "uniao-do-uruguai",
+     "nome": "União do Uruguai",
+     "enredo": "Na Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 26
+    },
+    {
+     "slug": "mocidade-louca-de-sao-cristovao",
+     "nome": "Mocidade Louca de São Cristóvão",
+     "enredo": "Antiga Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 27
+    },
+    {
+     "slug": "lira-do-amor",
+     "nome": "Lira do Amor",
+     "enredo": "Orgia",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 28
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Os garimpeiros",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 29
+    },
+    {
+     "slug": "de-mim-ninguem-se-lembra",
+     "nome": "De mim ninguém se lembra",
+     "enredo": "Convidados pela fama",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 30
+    },
+    {
+     "slug": "prazer-da-serrinha",
+     "nome": "Prazer da Serrinha",
+     "enredo": "Uma noite serrana",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 31
+    },
+    {
+     "slug": "paz-e-amor",
+     "nome": "Paz e Amor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 32
+    }
+   ]
+  }
+ ]
+}

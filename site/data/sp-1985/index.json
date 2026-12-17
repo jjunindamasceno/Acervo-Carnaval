@@ -6,94 +6,22 @@
  "nota": "",
  "noites": [
   {
-   "id": "1985",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1985-02-17",
+   "nome": "Domingo, 17/02/1985",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1985",
    "escolas": [
     {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "O Dia em que o Cacique Rodou a Baiana, Aí ó!",
+     "slug": "renascenca-da-lapa",
+     "nome": "Renascença da Lapa",
+     "enredo": "Show Fantástico",
      "carnavalesco": "",
      "cores": [
-      "#1f4fa8",
+      "#3a3a3a",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Água de Cheiro",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "Uma Boa Ideia",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#e85d9e"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Ginga Brasil Moreno ou Menino Cor de Canela",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "Água Cristalina",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "barroca-zona-sul",
-     "nome": "Barroca Zona Sul",
-     "enredo": "Chico Rei, \"o Esplendor de Uma Raça",
-     "carnavalesco": "",
-     "cores": [
-      "#c8102e",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "Brasil, Menino Gigante",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "imperador-do-ipiranga",
@@ -105,7 +33,55 @@
       "#111111"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Ginga Brasil Moreno ou Menino Cor de Canela",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Água de Cheiro",
+     "carnavalesco": "Caio, Tina e Minoru",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Brasil, Menino Gigante",
+     "carnavalesco": "José Thomaz da Costa",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Chico Rei, \"o Esplendor de Uma Raça",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
     },
     {
      "slug": "uniao-independente-da-vila-prudente",
@@ -117,19 +93,43 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 7
     },
     {
-     "slug": "renascenca-da-lapa",
-     "nome": "Renascença da Lapa",
-     "enredo": "Show Fantástico",
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Água Cristalina",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "O Dia em que o Cacique Rodou a Baiana, Aí ó!",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#1f4fa8",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 9
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Uma Boa Ideia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tucuruvi",
  "slug": "academicos-do-tucuruvi",
  "nomeLivro": "Acadêmicos do Tucuruvi",
- "presidente": "",
+ "presidente": "Hussein Abdo ElSelam - \"Seu Jamil\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "Celebrando a religiosidade , Tucuruvi canta as festas de fé",
- "carnavalesco": "",
+ "carnavalesco": "Wagner Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Arlindo Neto/Bruno Govetri/Carlos Jr/Igor Soró/João Batucada/Leandro Augusto/Marcelo 77/Tim Peixoto",
+   "Intérprete: Alex Soares"
+  ],
+  "autores": "Arlindo Neto/Bruno Govetri/Carlos Jr/Igor Soró/João Batucada/Leandro Augusto/Marcelo 77/Tim Peixoto",
+  "interprete": "Alex Soares",
+  "letra": [
+   "EU VOU COMEMORAR",
+   "NA FESTA DA SANTA CRUZ",
+   "UM DOM DIVINO RELUZ",
+   "O ÍNDIO DONO DESSA TERRA",
+   "SE ENCANTOU",
+   "NO SEIO DA MÃE NATUREZA",
+   "CELEBRAVA EM COMUNHÃO",
+   "MISCIGENOU COM GENTE VINDA DE ALÉM-MAR",
+   "ODOIÁ... E TEM XIRÊ",
+   "SALVE A RAINHA DO MAR",
+   "NO CAMINHO “PADIN CIÇO”",
+   "O CÍRIO DE NAZARÉ",
+   "ÓH SENHORA APARECIDA",
+   "ABENÇOA QUEM TEM FÉ",
+   "LEVANTA A POEIRA DO CHÃO... SINHÔ",
+   "AJEITA O LAÇO DE FITA... SINHÁ",
+   "ENTRA NA RODA, PULA FOGUEIRA",
+   "ARRASTAPÉ NO BALANCÊ A NOITE INTEIRA",
+   "LÁ NO CÉU UMA ESTRELA ANUNCIA",
+   "VAMOS PLANTAR FRATERNIDADE",
+   "UM BRINDE A FELICIDADE",
+   "UNINDO A FAMÍLIA, É TEMPO DE AMOR",
+   "VIVER A PAZ DO REDENTOR",
+   "VAI MEU SAMBA E ME LEVA A VIAJAR",
+   "NA LUZ DESSE POVO FESTEIRO",
+   "ACREDITAR PRA SER FELIZ",
+   "A HORA É ESSA, SOU TUCURUVI"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Wagner Santos",
+   "Presidente: Hussein Abdo ElSelam - \"Seu Jamil\"",
+   "Diretor de Carnaval: Marcelo Japonês",
+   "Diretoria de Harmonia: Serginho e Ricardinho",
+   "Mestre de Bateria: Mestre Guma Sena",
+   "Intérprete: Alex Soares",
+   "Coreógrafo da Comissão de Frente: Cheila Fusco",
+   "Rainha de Bateria: Aline Riscado",
+   "Mestre-Sala: Renatinho",
+   "Porta-bandeira: Fabíola",
    "Resultado: 10ª colocada no Grupo Especial com 267.6 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/9/samba/2016/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2016",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2016\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2016)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23595",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23595"
  },
  "noite": "2016-02-06",
  "noiteNome": "Sábado, 06/02/2016",

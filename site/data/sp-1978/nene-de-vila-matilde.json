@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,63 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: João Dionísio/ Bom Cabelo"
+  ],
+  "autores": "João Dionísio/ Bom Cabelo",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "O REI NEGRO DORMIU",
+   "O REI NEGRO SONHOU",
+   "E O SONHO DO REI",
+   "SE REALIZOU",
+   "NENÊ",
+   "VEM EMPOLGAR O CARNAVAL",
+   "COM ESSE ENREDO FASCINANTE",
+   "DO FOLCLORE NACIONAL",
+   "LÁ VEM O REI",
+   "E A RAINHA",
+   "É FESTA NA PRAÇA",
+   "BATE PALMA SINHAZINHA",
+   "SONHANDO O REI NEGRO VIU",
+   "A MISCIGENAÇÃO",
+   "BRANCO, NEGRO, TODAS AS RAÇAS",
+   "SE ABRAÇANDO COMO IRMÃO",
+   "BATENDO TAMBOR VAI",
+   "VAI A NOITE A FORA",
+   "CANTANDO DANÇANDO",
+   "TOCANDO VIOLA",
+   "OH! SONHO DIVINAL",
+   "CHEIO DE FELICIDADE",
+   "E O PROGRESSO DE UMA RAÇA",
+   "HOJE É REALIDADE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 5ª colocada no Grupo Especial (à época, Grupo 1) com 70,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1978/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1978",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1978\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1978)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1530",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1530"
  },
- "noite": "1978",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1978-02-05",
+ "noiteNome": "Domingo, 05/02/1978",
+ "ordem": 4
 }

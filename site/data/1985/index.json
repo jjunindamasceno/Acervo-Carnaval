@@ -1,0 +1,218 @@
+{
+ "ano": 1985,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1A",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1985-02-17",
+   "nome": "Domingo, 17/02/1985",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1985/resultado/",
+   "escolas": [
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Me acostumo mas não me amanso",
+     "carnavalesco": "Sid Camilo e Edson Mendes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "A festa é nossa, ninguém tasca ou Quem ri por último, ri melhor",
+     "carnavalesco": "Stoelsson",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Se a lua contasse - Homenagem a Custódio Mesquita",
+     "carnavalesco": "Ney Ayan",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Anos trinta, vento sul - Vargas",
+     "carnavalesco": "Edmundo Braga e Paulino Espírito Santo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/1985/salgueiro/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Um herói, uma canção, um enredo",
+     "carnavalesco": "Luís Orlando",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Parece até que foi ontem",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Abram alas que eu quero passar - Chiquinha Gonzaga",
+     "carnavalesco": "Elói Machado",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/1985/mangueira/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Ziriguidum 2001, carnaval nas estrelas",
+     "carnavalesco": "Fernando Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1985-02-18",
+   "nome": "Segunda-feira, 18/02/1985",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1985/resultado/",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Quem casa, quer casa",
+     "carnavalesco": "Carlinhos Andrade e Roberto Costa",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Ibrahim, de leve eu chego lá",
+     "carnavalesco": "José Lima Galvão e Viriato Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Chora chorões",
+     "carnavalesco": "Fernando Alvarez e Oswaldo Jardim",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Samba, suor e cerveja, o combustível da ilusão",
+     "carnavalesco": "Renato Lage e Lílian Rabelo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/1985/imperio-serrano/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Adolã, a cidade mistério",
+     "carnavalesco": "José Félix e Arlindo Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1985/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "A Lapa de Adão e Eva",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/1985/beija-flor/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "E por falar em saudade",
+     "carnavalesco": "Luiz Fernando Reis e Flávio Tavares",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Recordar é viver",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

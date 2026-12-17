@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Zeca da Casa Verde"
+  ],
+  "autores": "Zeca da Casa Verde",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "OLHA AI MINHA GENTE, ÔÔÔ",
+   "QUEM FALTAVA CHEGOU",
+   "QUE DELÍRIO FASCINANTE",
+   "QUE BELEZA QUE FICOU",
+   "QUE MARAVILHA",
+   "É ROSAS DE OURO QUERIDA",
+   "NO REINO DAS SETE CIDADES",
+   "ENCANTANDO A AVENIDA",
+   "EM PIRACURUCA",
+   "LÁ NO PIAUÍ",
+   "NUMA ERA BEM DISTANTE, ALI VIVEU",
+   "O GRANDE POVO TUPI",
+   "VEM AÍ O CURANDEIRO",
+   "É O VELHO CATIRINA",
+   "TIRA DOR DE SUA GENTE",
+   "E NÃO ENTENDE MEDICINA",
+   "VAMOS SIMBORA Ê...Ê...Ê...",
+   "VAMOS SIMBORA",
+   "VAMOS SIMBORA Ê...Ê...Ê...",
+   "CHEGOU A HORA",
+   "E TEM SUMÉ",
+   "EM NOITE DE LUA CHEIA",
+   "QUE ENSINA O PLANTIO",
+   "PARA O POVO DA ALDEIA",
+   "E O REI SÓ BEBE ÁGUA",
+   "DA BICA SAGRADA",
+   "ÁGUA, LÁGRIMAS DA VIRGEM",
+   "QUE ALI FOI SACRIFICADA",
+   "LAIÁ, LAIÁ, LAIÁ, LAIÁ, LAIÁ, LAIÁ",
+   "LAIÁ, LAIÁ, LAIÁ, LAIÁ, LAIÁ, LAIÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 3ª colocada no Grupo Especial (à época, Grupo 1) com 85 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1976/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1976",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1976\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1976)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=406",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=406"
  },
- "noite": "1976",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1976-02-29",
+ "noiteNome": "Domingo, 29/02/1976",
+ "ordem": 9
 }

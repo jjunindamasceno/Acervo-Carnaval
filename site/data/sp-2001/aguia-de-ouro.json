@@ -2,13 +2,13 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
  ],
  "enredo": "De Salém à Brasília o Que Vale é a Bruxaria",
- "carnavalesco": "",
+ "carnavalesco": "Paulo Fuhro e Victor Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Luizinho SP/ Borracha/ Bite/ Sidão",
+   "Intérprete: Douglinhas Aguiar"
+  ],
+  "autores": "Luizinho SP/ Borracha/ Bite/ Sidão",
+  "interprete": "Douglinhas Aguiar",
+  "letra": [
+   "A ÁGUIA DE OURO CHEGOU",
+   "TEM GENTE DIZENDO NO PÉ",
+   "TEM FEITICEIRO, TEM FEITICEIRA",
+   "JUNTANDO TUDO É UM SABAT À BRASILEIRA",
+   "EM TEMPOS PASSADOS JÁ ROLOU TAMBÉM",
+   "A BRUXARIA TOMOU CONTA DE SALÉM",
+   "E A CAPITAL, QUE É FEDERAL, MAS QUE CINISMO",
+   "O CENTRO MUNDIAL DO MISTICISMO",
+   "CHEGA! MAS QUE MALDIÇÃO, \"TÔ\" COM A CALÇA NA MÃO",
+   "E O GRANDE BRUXO SORRINDO",
+   "FALSAS EMOÇÕES, OS MANDARINS, OS MARAJÁS E OS BUFÕES",
+   "NADANDO EM DINHEIRO, FESTA A TODA HORA",
+   "E A GENTE OLHANDO TUDO DO LADO DE FORA",
+   "FIZERAM UM GRANDE LIVRO DE MAGIA",
+   "E A VERDADE QUEM DIRIA, ESCRITA ALI",
+   "DEVENDO PRA LEI NÃO PODE FUGIR",
+   "MAS SÓ BRASÍLIA TEM POÇÃO QUE FAZ SUMIR",
+   "VIROU PIADA, MAS O POVO NÃO VAI RIR",
+   "FOGE DO DRAGÃO LADRÃO, COSPE FOGO E METE A MÃO",
+   "AQUI SEM TERRA FICA BEM FORA DE CENA",
+   "E TRAFICANTE VIRA ASTRO DE CINEMA",
+   "MOSTRA A CARA, MEU BRASIL, É O NOSSO DESAFIO",
+   "QUEIMA BRUXARIA PARA VER O QUE VAI DAR",
+   "MAGIA PARA O POVO RENOVAR",
+   "MAS ESTA SALÉM, VAI TER QUE ACABAR",
+   "É NOVA ERA, A ESPERANÇA ESTÁ NO AR",
+   "SE O VOTO DA GENTE",
+   "FOR BEM CONSCIENTE",
+   "MELHOR REMÉDIO PRA ESTE MEU BRASIL DOENTE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Paulo Fuhro e Victor Santos",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca e Mestre Lolo",
+   "Intérprete: Douglinhas Aguiar",
+   "Mestre-Sala: Robson",
+   "Porta-bandeira: Solange",
    "Resultado: 7ª colocada no Grupo Especial com 196,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1026",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1026"
  },
  "noite": "2001-02-23",
  "noiteNome": "Sexta-feira, 23/02/2001",

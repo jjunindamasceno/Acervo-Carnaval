@@ -2,7 +2,7 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
@@ -24,15 +24,40 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Odair Fala Macio/João Dionísio"
+  ],
+  "autores": "Odair Fala Macio/João Dionísio",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "ESTA É A APOTEOSE TRIUNFAL",
+   "EM HOMENAGEM A ESSA FESTA",
+   "ORGULHO DO FOLCLORE NACIONAL",
+   "REI MOMO COMANDANDO A FOLIA",
+   "COM UM SORRISO ENORME, SEM IGUAL",
+   "CONFETE, LANÇA-PERFUME E SERPENTINA",
+   "TRADIÇÃO E ORGULHO DO NOSSO CARNAVAL",
+   "PIERRÔ, ARLEQUIM E COLOMBINA",
+   "FAZENDO CENAS DE AMOR",
+   "SEM SE INCOMODAR COM A FOLIA",
+   "E A ALEGRIA DA MULTIDÃO",
+   "MÚSICA, ALEGRIA E FANTASIA,",
+   "TUDO ISSO É HARMONIA",
+   "TUDO ISSO É CARNAVAL",
+   "CARNAVAL DE HOJE,",
+   "CARNAVAL DE OUTRORA,",
+   "CARNAVAL É A FESTA QUE O POVO ADORA",
+   "CARNAVAL ANTIGO",
+   "CARNAVAL DE AGORA",
+   "SÓ PIERRÔ ATÉ HOJE CHORA,",
+   "CHORA PIERRÔ.."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Juarez da Cruz",
    "Resultado: 1ª colocada no Grupo Especial (à época, Grupo 1) com 105,0 pontos"
   ]
  },
@@ -43,11 +68,13 @@
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1971",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1971\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1971)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=304",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=304"
  },
- "noite": "1971",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1971-02-21",
+ "noiteNome": "Domingo, 21/02/1971",
+ "ordem": 6
 }

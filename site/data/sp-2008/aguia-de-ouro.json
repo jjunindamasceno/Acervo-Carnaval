@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,29 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores: MARCIO PESSI/ DADÔ/ SERGINHO DO PORTO/ RONALDINHO",
+   "Intérprete: Serginho do Porto"
+  ],
+  "autores": "Compositores: MARCIO PESSI/ DADÔ/ SERGINHO DO PORTO/ RONALDINHO",
+  "interprete": "Serginho do Porto",
+  "letra": [
+   "VEM CANTAR",
+   "A POMPÉIA VAI TE CONQUISTAR",
+   "VAMOS NESSA, O SHOW VAI COMEÇAR",
+   "HOJE É DIA DE ALEGRIA",
+   "VEM SENTIR UM FRESCOR",
+   "QUE É DE ARREPIAR",
+   "SIMPLES TOQUE DE MAGIA",
+   "QUE VAI TE REFRESCAR",
+   "QUE MARAVILHA!",
+   "TEM VÁRIAS CORES QUE ENFEITIÇAM SEU OLHAR",
+   "OBRAS DE ARTE QUE FASCINAM O CORAÇÃO",
+   "SEDUÇÃO",
+   "SINTA O AROMA NO AR, É FESTA",
+   "DEIXE O MEU SAMBA TE LEVAR",
+   "NO CARNAVAL, ENTRE ESSÊNCIAS BRINCAR",
+   "SE ENTREGAR",
+   "UM MUNDO DE SABORES DESFRUTAR",
+   "SE DELICIAR AO BEL PRAZER",
+   "SEJA FELIZ TAMBÉM, VENHA SE DIVERTIR",
+   "VOLTAR A SER CRIANÇA E TER A EMOÇÃO",
+   "DE UM BEIJO DOCE, UMA PAIXÃO",
+   "QUE ALIMENTA O CORPO E A ALMA",
+   "VAMOS BRINDAR",
+   "E OUVIR OS SINOS DA FELICIDADE",
+   "O ANO INTEIRO APRECIAR",
+   "UM BOM SORVETE E SE LAMBUZAR",
+   "EMBALA MEU AMOR, QUE O TEU CALOR ME LEVA",
+   "EMBALA MINHA ÁGUIA, MEU AMOR SEM FIM",
+   "FONTE CRISTALINA, DOCE ILUSÃO",
+   "A BATERIA VAI TOCAR SEU CORAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Victor Santos",
+   "Nº de Alas: 23",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Serginho do Porto",
+   "Rainha de Bateria: Thaís Palmares e Taíse Pinheiros",
+   "Mestre-Sala: David Nascimento",
+   "Porta-bandeira: Laís Moreira",
    "Resultado: 13ª colocada no Grupo Especial com 87,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2008/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2008",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2008\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2008)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22161",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22161"
  },
  "noite": "2008-02-01",
  "noiteNome": "Sexta-feira, 01/02/2008",

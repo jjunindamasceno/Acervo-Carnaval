@@ -2,7 +2,7 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre Furtado",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Iamós Tk/ Bruninho/ Jorginho Soares/ P.H./ Sérgio/ Luis/ Henrique/ V. Tomagescki",
+   "Intérprete: Carlos Junior - \"Carlão\""
+  ],
+  "autores": "Iamós Tk/ Bruninho/ Jorginho Soares/ P.H./ Sérgio/ Luis/ Henrique/ V. Tomagescki",
+  "interprete": "Carlos Junior - \"Carlão\"",
+  "letra": [
+   "VEM MEU AMOR",
+   "OLHA PRÁ MIM, SOU CASA VERDE NA AVENIDA",
+   "VEM PRA VER, ESSA VIAGEM QUE FASCINA",
+   "BRILHOU O SOL DO EGITO",
+   "NO VIDRO A TRANSFORMAÇÃO",
+   "SURGIRAM CRIAÇÕES",
+   "MOLDARAM A HISTÓRIA, DAS CIVILIZAÇÕES",
+   "DA LITERATURA A PROTEÇÃO SOLAR",
+   "CLARA E CRISTALINA PARA ENXERGAR",
+   "PODER DE AUMENTAR",
+   "VISUALIZAR, FOTOGRAFAR",
+   "TO NESSA ONDA DE ESQUIMÓ E VOU ZUAR",
+   "PRA EMBALAR, TEM ROCK PRA GENTE DANÇAR",
+   "VOU MERGULHAR NA MODA DE UM PROFISSIONAL",
+   "ENTRA EM CENA NOSSA TRIBO É CARNAVAL",
+   "TÃO PEQUENINO PRÁ VER",
+   "MAS NAS LENTES VOU TER A PRECISÃO",
+   "TANTA BELEZA NESSA NOTURNA VISÃO",
+   "EU VI DO CÉU A TERRA É AZUL",
+   "NO RAIO DE LUZ, TECNOLOGIA",
+   "POSSO OBSERVAR TODA MAGIA",
+   "QUE TEM O UNIVERSO",
+   "SE DEUS É POR NÓS",
+   "MINHA CAÇULA CANTA EM UMA SÓ VOZ",
+   "ÉS A RAZÃO DO MEU VIVER, MEU BEM QUERER",
+   "O FOCO É VOCÊ",
+   "REFLETINDO NO ESPELHO... EU VI",
+   "NA IMAGEM MEU IMPÉRIO... FELIZ",
+   "E NA LENTE UMA VISÃO QUE FAZ SONHAR",
+   "LÁ VEM O TIGRE SEDUZINDO O SEU OLHAR"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Roberto Szaniecki",
+   "Presidente: Alexandre Furtado",
+   "Mestre de Bateria: Mestre Zoinho",
+   "Intérprete: Carlos Junior - \"Carlão\"",
+   "Rainha de Bateria: Valeska Reis",
+   "Mestre-Sala: João Carlos Camargo",
+   "Porta-bandeira: Laís Moreira",
    "Resultado: 11ª colocada no Grupo Especial com 159,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2012/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2012",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2012\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2012)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23266",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23266"
  },
  "noite": "2012-02-17",
  "noiteNome": "Sexta-feira, 17/02/2012",

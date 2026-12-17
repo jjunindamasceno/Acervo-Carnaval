@@ -6,58 +6,22 @@
  "nota": "",
  "noites": [
   {
-   "id": "1976",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1976-02-29",
+   "nome": "Domingo, 29/02/1976",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1976",
    "escolas": [
     {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Atlântida e Suas Chanchadas",
+     "slug": "principe-negro",
+     "nome": "Príncipe Negro",
+     "enredo": "Tributo a Gonçalves Dias",
      "carnavalesco": "",
      "cores": [
-      "#0b7a3b",
+      "#3a3a3a",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Solano Trindade - O Menino do Recife",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "Sete Cidades Encantadas",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#e85d9e"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "Tributo de uma Época",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "perola-negra",
@@ -69,7 +33,7 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
     },
     {
      "slug": "nene-de-vila-matilde",
@@ -81,31 +45,7 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "morro-da-casa-verde",
-     "nome": "Morro da Casa Verde",
-     "enredo": "A Feira de Santana",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#d6a419"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "Afoxé da Bahia",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 3
     },
     {
      "slug": "imperio-do-cambuci",
@@ -117,19 +57,79 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 4
     },
     {
-     "slug": "principe-negro",
-     "nome": "Príncipe Negro",
-     "enredo": "Tributo a Gonçalves Dias",
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Afoxé da Bahia",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Solano Trindade - O Menino do Recife",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Tributo de uma Época",
+     "carnavalesco": "Edson Machado",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "A Feira de Santana",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Sete Cidades Encantadas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Atlântida e Suas Chanchadas",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

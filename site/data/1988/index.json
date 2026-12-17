@@ -1,0 +1,220 @@
+{
+ "ano": 1988,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1988-02-14",
+   "nome": "Domingo, 14/02/1988",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1988/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Templo do absurdo - Bar Brasil",
+     "carnavalesco": "Sílvio Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Beijim, beijim, bye bye Brasil",
+     "carnavalesco": "Fernando Pinto e Cláudio Amaral Peixoto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Aquarilha do Brasil",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Conta outra que essa foi boa",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/1988/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Quem avisa amigo é",
+     "carnavalesco": "Carlinhos Andrade e Roberto Costa",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "O boi dá bode",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/1988/estacio-de-sa/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Em busca do ouro",
+     "carnavalesco": "Mário Monteiro e Chico Espinosa",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Na lenda carioca, os sonhos do vice-rei",
+     "carnavalesco": "Geraldo Cavalcante",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1988-02-15",
+   "nome": "Segunda-feira, 15/02/1988",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1988/resultado/",
+   "escolas": [
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "O melhor da raça, o melhor do carnaval",
+     "carnavalesco": "João Rosendo e Vilela",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Luz, câmera e ação",
+     "carnavalesco": "Renato Lage e Lílian Rabelo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Sou negro, do Egito à liberdade",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "O mundo mágico dos Trapalhões",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "O bem amado Paulo Gracindo",
+     "carnavalesco": "Orlando Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Kizomba, festa da raça",
+     "carnavalesco": "Milton Siqueira, Paulo César Cardoso e Ilvamar Magalhães",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Pára com isto, dá cá o meu",
+     "carnavalesco": "Ney Ayan",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "100 anos de liberdade, realidade ou ilusão?",
+     "carnavalesco": "Júlio Matos",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "Sólon Tadeu Pereira",
  "cores": [
   "#111111",
   "#ffffff"
@@ -15,7 +15,22 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O Grêmio Recreativo",
+  "Autor: Raul Diniz",
+  "O grande mistério da humanidade é e sempre será: \"de onde viemos e para onde vamos\".",
+  "Inicialmente era o caos e a mistura das energias existentes provocou a explosão que originou o universo. E nesse universo, envolto em energia, surge a vida constituída de micro e macro organismos de cores, formas e dimensões infinitas, que ninguém sabe de onde vem e para onde vai.",
+  "Esta incógnita povoa a imaginação do homem, desde a mais remota antiguidade e, produz mitos e lendas repletos de seres e locais fantásticos.",
+  "Cada cultura tem suas crenças. Os egípcios, por exemplo, acreditavam que depois da morte, embarcava-se rumo à outra vida. Por isso construíram as grandes pirâmides, para abrigar os faraós mumificados junto aos seus tesouros, que seriam aproveitados na nova vida.",
+  "Diferentes religiões e culturas têm um ponto em comum: a certeza da morte. Sabemos que a matéria acaba, mas e o espírito?",
+  "Segundo Gênesis, o homem havia sido agraciado por Deus com a vida eterna, mas acabou perdendo-a devido ao pecado original.",
+  "Os povos orientais até hoje cultuam seus ancestrais, acreditando que a vida faz parte de um ciclo e a passagem pela Terra é parte dele. É o chamado TAO, que significa \"caminho\". O Cristianismo também traz promessas de vida eterna. Cristo ressuscitou Lázaro e Ele próprio subiu aos céus ao ressuscitar, transcendendo a morte.",
+  "Os alquimistas da idade média, cientistas chamados de \"bruxos\", viviam à procura da eterna juventude e da pedra \"filosofal\", considerada o motivo da existência do homem.",
+  "Assim, todos buscam a imortalidade do corpo e da alma, seja por meio de obras legadas à humanidade (artes, culturas, realizações e histórias de vidas), ou por meio das crenças e religiões.",
+  "O homem marca sua passagem pelo mundo com seus atos, tornando-se imortal. Assim como o carnaval, que imortalizou-se através dos tempos. Já foi festa de deuses pagãos, festa para a Corte, baile de máscaras em Veneza, guerra da farinha em Portugal, entrudo, corso, cordão, escola de samba e por aí vai. VAI-VAI homenageia a vida e torna a alegria imortal.",
+  "Tal qual a Fênix, que ressurge sempre,",
+  "\"EU TAMBÉM SOU IMORTAL!\""
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +39,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores: Danilo Alves/ Estevam/ Marquito/ Wagner Almeida/ Mineiro/ Régis/ Frá/ Japolé",
+   "Intérprete: Agnaldo Amaral"
+  ],
+  "autores": "Compositores: Danilo Alves/ Estevam/ Marquito/ Wagner Almeida/ Mineiro/ Régis/ Frá/ Japolé",
+  "interprete": "Agnaldo Amaral",
+  "letra": [
+   "UM CLARÃO NA IMENSIDÃO",
+   "NASCE ASSIM O UNIVERSO",
+   "PRA SE ETERNIZAR, SE TRANSFORMAR",
+   "NUM INFINITO DE MISTÉRIOS ADVERSOS",
+   "BELEZAS, RIQUEZAS",
+   "PERDEU-SE O PARAÍSO SEM IGUAL",
+   "A VIDA ENTRE AS TREVAS",
+   "E O AZUL CELESTIAL",
+   "NO IMPÉRIO RELUZENTE A BELDADE NATURAL",
+   "VEM, VEM FESTEJAR",
+   "AMOR UM NOVO DIA",
+   "EQUILIBRAR O BEM E O MAL",
+   "É A FONTE DA VIDA",
+   "A FÉ É O ESPELHO DA ALMA",
+   "ENERGIA QUE ESPALHA, A ESSÊNCIA DA PAZ",
+   "TÁ NOS CORAÇÕES, NAS RELIGIÕES",
+   "CONTOS, MIL MAGIAS PELO AR (A SONHAR)",
+   "O HOMEM DESAFIA O CRIADOR",
+   "EM CADA SAMBA UM NOVO AMANHECER",
+   "DA POESIA A OBRA DIVINAL",
+   "TORNOU-SE VIVA PRA SER IMORTAL",
+   "AO RENASCER",
+   "A NOSSA ESCOLA LINDA DE VIVER",
+   "MAIS UMA VEZ",
+   "VAI CONQUISTAR VOCÊ",
+   "A BELA VISTA CHEGOU",
+   "É CARNAVAL",
+   "O POVO TODO APLAUDIU, ESTREMECEU, SACUDIU",
+   "SOU VAI VAI, SOU IMORTAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Raul Diniz",
+   "Presidente: Sólon Tadeu Pereira",
+   "Mestre de Bateria: Mestre Tadeu",
+   "Intérprete: Agnaldo Amaral",
+   "Mestre-Sala: Renato Trindade",
+   "Porta-bandeira: Fabiola Trindade",
    "Resultado: 5ª colocada no Grupo Especial"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/2005/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2005",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2005\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2005)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=238",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=238",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=238"
  },
  "noite": "2005-02-04",
  "noiteNome": "Sexta-feira, 04/02/2005",

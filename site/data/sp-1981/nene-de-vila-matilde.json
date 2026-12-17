@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Armando da Mangueira"
+  ],
+  "autores": "Armando da Mangueira",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "A NENÊ",
+   "QUANDO O SAMBA INCENDEIA",
+   "EXALTA VOCÊ",
+   "VOCÊ CANDEIA",
+   "GENIAL COMPOSITOR",
+   "DIRETOR DE HARMONIA",
+   "GLORIOSO BALUARTE",
+   "A NEGRA ARTE",
+   "DEFENDEU COM GALHARDIA",
+   "ILUMINOU",
+   "COM EMOÇÃO PRIMAVERIL",
+   "NAS CIRANDAS QUE CANTOU",
+   "AS RAÍZES DO BRASIL",
+   "Ô, Ô, Ô",
+   "O SEU AXÉ",
+   "TINHA A FORÇA DE XANGÔ",
+   "FEZ DA QUILOMBO",
+   "FORÇA E TRADIÇÃO",
+   "ERGUEU BEM ALTO A VOZ, COM EMOÇÃO",
+   "ENSINANDO A TODOS NÓS",
+   "CONSCIÊNCIA E CORAÇÃO",
+   "O SEU FILHO",
+   "SERÁ REI",
+   "ORGULHO CORRE NA VEIA",
+   "ISTO É AXÉ",
+   "SONHO DE CANDEIA",
+   "Ô RAIOU A AURORA",
+   "DINDI LÁ VAI VIOLA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 95,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1981/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1981",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1981\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1981)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1533",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1533"
  },
- "noite": "1981",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1981-03-01",
+ "noiteNome": "Domingo, 01/03/1981",
+ "ordem": 9
 }

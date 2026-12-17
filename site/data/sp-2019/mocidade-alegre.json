@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Solange Cruz Bichara Rezende",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Ayakamaé - As Águas Sagradas do Sol e da Lua",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Biro Biro/Gui Cruz/Imperial/Maradona/Portuga/Rafael Falanga/Rodrigo Minuetto/Turko e Vitor Gabriel",
+   "Intérprete: Igor Sorriso"
+  ],
+  "autores": "Biro Biro/Gui Cruz/Imperial/Maradona/Portuga/Rafael Falanga/Rodrigo Minuetto/Turko e Vitor Gabriel",
+  "interprete": "Igor Sorriso",
+  "letra": [
+   "MEU CANTO É GUERREIRO, SOU MOCIDADE",
+   "VERMELHO NO SANGUE E NA COR",
+   "VOU PELAS ÁGUAS QUE TUPÃ ABENÇOOU",
+   "AMAZONAS, MEU AMOR! (AMAZONAS... AMAZONAS, MEU AMOR!)",
+   "EU SOU... O VERDADEIRO DONO DESSA TERRA",
+   "MAREJA EM MEU OLHAR, TODO O ENCANTO DESSAS ÁGUAS",
+   "AYAKAMAÉ... UM RIO DE AMOR",
+   "DESÁGUA EM TI, DAS LÁGRIMAS DE PRATA DO LUAR",
+   "EM NOITE PROIBIDA DE AMAR",
+   "O BRILHO QUE AQUECE A MANHÃ",
+   "UM SANTUÁRIO DE VIDA FLORESCEU",
+   "NA PROTEÇÃO DE BRAVOS MANAÓS",
+   "YARA SEDUZ AO CANTAR",
+   "NA CORRENTEZA A CAMINHO DO MAR",
+   "ARIÊ AUÊ... NA MATA ECOOU",
+   "O TOQUE DO TAMBOR",
+   "NA REZA DO PAJÉ UM RITUAL",
+   "DO RIO SAGRADO A CURA PRA VENCER O MAL",
+   "Ê... CABOCLO DA PELE MORENA,",
+   "QUE FAZ DA PALHA TRANÇADA UM POEMA",
+   "PRÁ DESCREVER... TODO O SUOR DA SUA LIDA",
+   "A FÉ CONDUZ... NESSE BANZEIRO A SUA VIDA",
+   "O SOL... BEIJANDO AS ÁGUAS AO ENTARDECER",
+   "ENCONTRA A LUA PRÁ FAZER VALER",
+   "A JURA ETERNA DE UMA PAIXÃO",
+   "TRANSBORDAM DENTRO DO MEU PEITO,",
+   "AS ÁGUAS DA INSPIRAÇÃO,",
+   "QUE FAZ “MORADA” EM CADA CORAÇÃO"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Comissão de Carnaval",
+   "Presidente: Solange Cruz Bichara Rezende",
+   "Mestre de Bateria: Mestre Sombra",
+   "Intérprete: Igor Sorriso",
+   "Rainha de Bateria: Aline Oliveira",
+   "Mestre-Sala: Emerson Ramires",
+   "Porta-bandeira: Karina Zamparolli",
    "Resultado: 8ª colocada no Grupo Especial com 269,5 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/2019/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2019",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2019\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2019)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23878",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23878"
  },
  "noite": "2019-03-02",
  "noiteNome": "Sábado, 02/03/2019",

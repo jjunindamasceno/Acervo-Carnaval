@@ -2,13 +2,13 @@
  "nome": "Unidos de São Lucas",
  "slug": "unidos-de-sao-lucas",
  "nomeLivro": "Unidos de São Lucas",
- "presidente": "",
+ "presidente": "Marcos César Politi",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Pernambuco , a Garra do Leão do Norte",
- "carnavalesco": "",
+ "carnavalesco": "Hernani Siqueira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Nilton/ Zé Português/ Nino Miau",
+   "Intérprete: Vânia Cordeiro"
+  ],
+  "autores": "Nilton/ Zé Português/ Nino Miau",
+  "interprete": "Vânia Cordeiro",
+  "letra": [
+   "APORTARAM EM ÁGUAS CRISTALINAS",
+   "PRA COLONIZAR ESTE LUGAR, NESTA TERRA JÁ ESTAVAM",
+   "OS CAETÉS E OS TUPINAMBÁS",
+   "DA MÃE ÁFRICA CHEGARAM OS BANTOS",
+   "MAURÍCIO DE NASAU, NOS CAMINHOS DA INDEPENDÊNCIA",
+   "GOVERNOU COM INTELIGÊNCIA, TROUXE ATÉ CERVEJA PRO LUGAR",
+   "PRA FESTEJAR, FREVOS, MARACATUS, BLOCOS, CORDÕES, ANARRIÊ",
+   "BERÇO DE RIQUEZAS CULTURAIS, TEM NO CORDEL NOSSO TESOURO",
+   "VITALINO TEU SANTO ERA DE BARRO, SUAS MÃOS ERAM DE OURO",
+   "OH! SANFONEIRO ME MANDE A TAÇA",
+   "QUERO BEBER NÃO ESTOU SOZINHO",
+   "MANDE UM BARRIL, MADE IN BRASIL",
+   "OH! PETROLINA EU QUERO DESSE VINHO",
+   "QUE CHEIRO GOSTOSO VEM IOIO PARA PROVAR",
+   "TEM FESTA DE SÃO JOÃO, É LUIZ REI DO BAIÃO",
+   "TEM FEIRA PRA MINHA SINHÁ",
+   "RECIFE ALINHAVADA PELO MAR, TEM UMA JÓIA COMO PAR",
+   "OLINDA TÃO LINDA, LADEIRAS MOLDAM A CIDADE",
+   "ÉS PATRIMÔNIO UNIVERSAL, NOS BRAÇOS DA HUMANIDADE",
+   "EM BOA VIAGEM MIL AMORES",
+   "A NOITE NO PINA TEM TAMBORES",
+   "VAMOS UNIDOS CORAÇÃO PULSANDO FORTE",
+   "SOU PERNAMBUCO A GARRA DO LEÃO DO NORTE",
+   "SÃO LUCAS É... AMOR",
+   "O GALO DA MADRUGADA CHEGOU E EU VOU",
+   "NESTE MAR DE ALEGRIA, ME BANHAR NAS ONDAS DA FOLIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Hernani Siqueira",
+   "Presidente: Marcos César Politi",
+   "Mestre de Bateria: Mestre Pelé",
+   "Intérprete: Vânia Cordeiro",
+   "Mestre-Sala: Marquinhos",
+   "Porta-bandeira: Suzana",
    "Resultado: 12ª colocada no Grupo Especial com 188,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/20/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2021",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2021"
  },
  "noite": "2001-02-24",
  "noiteNome": "Sábado, 24/02/2001",

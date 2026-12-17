@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "José Jambo Filho - \"Chiclé\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,30 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Geraldo Filme",
+   "Intérprete: Oswaldinho da Cuíca"
+  ],
+  "autores": "Geraldo Filme",
+  "interprete": "Oswaldinho da Cuíca",
+  "letra": [
+   "SOLANO VENTO FORTE AFRICANO",
+   "NOME QUE O MENINO RECEBEU",
+   "LÁ NO RECIFE PERNAMBUCO",
+   "CIDADE QUE O MENINO NASCEU",
+   "MOLEQUE DE RUA",
+   "VIU CARNAVAL",
+   "O PREGÃO DA QUITUTEIRA",
+   "E LAPINHAS NO NATAL",
+   "LITERATURA DE CORDEL",
+   "E FIRMOU UM IDEAL",
+   "LEVANTAR UMA BANDEIRA",
+   "PELA ARTE POPULAR",
+   "CANTA MEU POVO VAMOS CANTAR",
+   "EM HOMENAGEM AO POETA POPULAR",
+   "VAI-VAI É POVO ESTÁ NA RUA",
+   "SAUDOSO POETA A NOITE É SUA",
+   "DESPERTANDO SUA ALMA DE POETA",
+   "VENTO FORTE FOI A OUTRO LUGAR",
+   "RIO, MINAS DA INCONFIDÊNCIA",
+   "PAMPAS, PARANÁ",
+   "FOI AO ESTRANGEIRO",
+   "DEFENDER SEU IDEAL",
+   "E NO EMBU COLONIAL",
+   "ARTE, DANÇA E POESIA",
+   "E OS VERSOS DO POETA",
+   "ESQUENTANDO A NOITE FRIA",
+   "CANTA MEU POVO VAMOS CANTAR",
+   "EM HOMENAGEM AO POETA POPULAR",
+   "VAI-VAI É POVO ESTÁ NA RUA",
+   "SAUDOSO POETA A NOITE É SUA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: José Jambo Filho - \"Chiclé\"",
+   "Intérprete: Oswaldinho da Cuíca",
    "Resultado: 2ª colocada no Grupo Especial (à época, Grupo 1) com 85 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1976/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1976",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1976\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1976)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=209",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=209"
  },
- "noite": "1976",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1976-02-29",
+ "noiteNome": "Domingo, 29/02/1976",
+ "ordem": 6
 }

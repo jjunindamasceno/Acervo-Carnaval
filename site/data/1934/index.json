@@ -1,0 +1,216 @@
+{
+ "ano": 1934,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Organizado Por \"O País\"",
+ "nota": "O desfile do dia 20 de janeiro foi promovido pelo jornal \"O País\", e fazia parte de uma programação maior que previa desfiles de \"clubs\", ranchos, blocos e escolas de samba. A renda da festa, obtida com a venda de ingressos, foi destinada às \"sociedades que fazem carnaval externo\". Cerca de trinta escolas participaram do desfile do dia 04 de fevereiro, no Estádio Brasil, promovido pelo jornal \"A Hora\". Os vencedores foram escolhidos através do voto popular. Foram distribuídos prêmios para as três melhores colocadas. Segundo a imprensa da época, a Mangueira recusou-se a participar do concurso porque os campeões seriam escolhidos através de votação popular.",
+ "noites": [
+  {
+   "id": "1934-01-20",
+   "nome": "Sábado, 20/01/1934",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1934/resultado/",
+   "escolas": [
+    {
+     "slug": "vai-como-pode",
+     "nome": "Vai como pode",
+     "enredo": "Academia do Samba",
+     "carnavalesco": "Antônio Caetano",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "depois-te-explico",
+     "nome": "Depois te explico",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "deixa-malhar",
+     "nome": "Deixa malhar",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "ultima-hora",
+     "nome": "Última Hora",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-do-sape",
+     "nome": "União do Sapê",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "República da orgia",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "fale-quem-quizer",
+     "nome": "Fale quem quizer",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "1934-02-04",
+   "nome": "Domingo, 04/02/1934",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1934/resultado/",
+   "escolas": [
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "Triunfo do Samba",
+     "carnavalesco": "Dídimo Neri da Cruz e João Guesinho",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "cada-ano-sai-melhor",
+     "nome": "Cada Ano Sai Melhor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "de-mim-ninguem-se-lembra",
+     "nome": "De mim ninguém se lembra",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "lira-do-amor",
+     "nome": "Lira do Amor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "para-o-ano-sai-melhor",
+     "nome": "Para o ano sai melhor",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "paraiso-da-floresta",
+     "nome": "Paraíso da Floresta",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "paraiso-do-grotao",
+     "nome": "Paraíso do Grotão",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "prazer-da-serrinha",
+     "nome": "Prazer da Serrinha",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-da-saude",
+     "nome": "Unidos da Saúde",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    }
+   ]
+  }
+ ]
+}

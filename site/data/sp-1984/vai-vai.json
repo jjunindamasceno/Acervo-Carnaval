@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "José Jambo Filho - \"Chiclé\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,30 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Tadeu da Mazzei/ Jacó/ Mario Sérgio/ Penteado/ Elisbão do Cavaco"
+  ],
+  "autores": "Tadeu da Mazzei/ Jacó/ Mario Sérgio/ Penteado/ Elisbão do Cavaco",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "IRRADIANTE DE ALEGRIA",
+   "VAI VAI CHEGOU",
+   "TRAZ O NORDESTE COMO TEMA",
+   "EXALTANDO EM POEMA",
+   "MIRAGENS DO SERTÃO",
+   "CENÁRIO MARCADO PELA TRISTEZA",
+   "MAS É SUBLIME A NOBREZA",
+   "DO POVO DO LUGAR",
+   "DESAFIANDO O SOFRIMENTO",
+   "O SEU CANTO É LAMENTO",
+   "É SORRIR PRA NÃO CHORAR",
+   "REINA A ONÇA CAETANA",
+   "REINA ASSOMBRAÇÃO",
+   "SURGE O CARCARÁ MALVADO",
+   "ACAUÁ CANTA É VERÃO",
+   "A ESPERANÇA É DOM SEBASTIÃO",
+   "É DIVINDADE, É FÉ, É PROCISSÃO",
+   "QUE A CHUVA CAIA",
+   "PARA VERDEJAR OS CAMPOS",
+   "NO ESPLENDOR DO MEU SERTÃO",
+   "NESSE DIA O ARAUTO VAI TOCAR",
+   "ANUNCIANDO QUE ESTE",
+   "CHÃO VAI VIRAR MAR",
+   "É A CONSAGRAÇÃO",
+   "GLÓRIA DO POVO SERTANEJO",
+   "VOA CONTENTE ARRIBAÇÃ, Ô, Ô",
+   "FLORECEU O MEU SERTÃO",
+   "PUXA O FOLE SANFONEIRO",
+   "FIRMA O VERSO CANTADOR",
+   "OLÊ OLÊ, ELÊ OLÁ",
+   "É TEMPO BOM",
+   "VAMOS SORRIR",
+   "VAMOS CANTAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: José Jambo Filho - \"Chiclé\"",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 192,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1984/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1984",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1984\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1984)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=217",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=217"
  },
- "noite": "1984",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1984-03-04",
+ "noiteNome": "Domingo, 04/03/1984",
+ "ordem": 3
 }

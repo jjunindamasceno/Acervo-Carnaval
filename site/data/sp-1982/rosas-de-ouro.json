@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Royce do Cavaco/ Serginho/ Enio Sérgio"
+  ],
+  "autores": "Royce do Cavaco/ Serginho/ Enio Sérgio",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "NESTA AQUARELA DE LUZES E CORES",
+   "ROSAS DE OURO VEM APRESENTAR",
+   "UMA HISTÓRIA FASCINANTE",
+   "AINÁ NO REINO DE BAOBÁ",
+   "ÉS ENCANTO, LINDA IMAGINAÇÃO",
+   "AOS PÉS DA GRANDE ÁRVORE SONHOU",
+   "QUE FOI LEVADA A UM REINO ENCANTADO",
+   "QUE O REI DA CHUVA ABANDONOU (E SEGUIU)",
+   "COM UM PESCADOR DOURADO",
+   "FOI EM BUSCA DE XANGÔ (DE XANGÔ)",
+   "PROTEGIDA POR ESTRELAS",
+   "QUE BRILHAVAM COM ESPLENDOR",
+   "XANGÔ, OXUM, YEMANJÁ",
+   "VEM ME AJUDAR",
+   "VOU SUBIR NO ARCO-ÍRIS",
+   "PRA QUE CHOVA EM BAOBÁ",
+   "LÁ VEM OXUMARÊ",
+   "CORES VIVAS E BELEZA SEM IGUAL",
+   "SENHOR DO ARCO-ÍRIS",
+   "QUANTA MAGIA E NOBREZA TRIUNFAL",
+   "E NO CASTELO DA CHUVA",
+   "GRANDES NUVENS, PINGOS PRATEADOS",
+   "E A MENINA FOI FELIZ",
+   "POIS DESPERTANDO",
+   "VIU O SEU SONHO REALIZADO",
+   "OLÊ, OLÊ",
+   "OLÊ, OLÁ",
+   "NO BAILADO ALUCINANTE",
+   "TUDO É FESTA EM BAOBÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 89,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1982/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1982",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1982\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1982)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=412",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=412"
  },
- "noite": "1982",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1982-02-21",
+ "noiteNome": "Domingo, 21/02/1982",
+ "ordem": 4
 }

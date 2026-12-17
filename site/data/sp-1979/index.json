@@ -6,119 +6,11 @@
  "nota": "",
  "noites": [
   {
-   "id": "1979",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1979-02-25",
+   "nome": "Domingo, 25/02/1979",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1979",
    "escolas": [
-    {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Almôndegas de Ouro",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "A Revolta dos Malês",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Treze, Rei, Patuá",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Festa de um Povo em Sonho e Fantasia",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "perola-negra",
-     "nome": "Pérola Negra",
-     "enredo": "Carnaval, Intrigas e Opiniões",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "Conversando Com as Flores",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#e85d9e"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "barroca-zona-sul",
-     "nome": "Barroca Zona Sul",
-     "enredo": "Do jeito que o Rei mandou",
-     "carnavalesco": "",
-     "cores": [
-      "#c8102e",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "paulistano-da-gloria",
-     "nome": "Paulistano da Glória",
-     "enredo": "Destino Marcado",
-     "carnavalesco": "",
-     "cores": [
-      "#3a3a3a",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "Abertura dos Portos",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
     {
      "slug": "imperador-do-ipiranga",
      "nome": "Imperador do Ipiranga",
@@ -129,19 +21,7 @@
       "#111111"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "imperio-do-cambuci",
-     "nome": "Império do Cambuci",
-     "enredo": "Lagoa Santa, uma Visão do Paraíso",
-     "carnavalesco": "",
-     "cores": [
-      "#3a3a3a",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "cabecoes-de-vila-prudente",
@@ -153,7 +33,127 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
+    },
+    {
+     "slug": "paulistano-da-gloria",
+     "nome": "Paulistano da Glória",
+     "enredo": "Destino Marcado",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Conversando Com as Flores",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Abertura dos Portos",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Carnaval, Intrigas e Opiniões",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "A Revolta dos Malês",
+     "carnavalesco": "Edson Machado",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Almôndegas de Ouro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Lagoa Santa, uma Visão do Paraíso",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Treze, Rei, Patuá",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Do jeito que o Rei mandou",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Festa de um Povo em Sonho e Fantasia",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
     }
    ]
   }

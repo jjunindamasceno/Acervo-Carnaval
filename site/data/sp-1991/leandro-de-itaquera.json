@@ -2,7 +2,7 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -24,28 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Luizinho Itaquera/ Café da Leandro/ Kabelo/ Tiago Lee/ Mestre Lagrilla"
+  ],
+  "autores": "Luizinho Itaquera/ Café da Leandro/ Kabelo/ Tiago Lee/ Mestre Lagrilla",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "Ô, Ô, O CRIADOR",
+   "DEU LUZ ÀS TREVAS",
+   "CLAREOU OH! QUE BELEZA",
+   "O AR, A TERRA E O MAR",
+   "AS GRANDES MATAS",
+   "GANHOU VIDA A NATUREZA",
+   "AO ROMPER AURORA",
+   "NO MEU PAÍS, A CARAVELA ANCOROU",
+   "O PAU-BRASIL SUMIU",
+   "O ÍNDIO VIU POR ONDE FOI",
+   "ALGUÉM LEVOU",
+   "ONDAS VISITANDO À AREIA",
+   "CAMPOS FLORESCEM AO SOM DOS COLIBRIS",
+   "BORBOLETAS DANÇAM NUM BALÉ",
+   "REVELANDO AS RIQUEZAS",
+   "DA TERRA DO JACARÉ",
+   "VEM QUE TEM MARACUJÁ",
+   "TEM CAJÚ E ABACAXI",
+   "LIVRES SOLTOS A VOAR",
+   "ARAPONGA E O BEM-TE-VI",
+   "E A TRANQUILIDADE NUNCA MAIS",
+   "QUANDO NO HOMEM DESPERTOU A AMBIÇÃO",
+   "ACABANDO COM FLORESTAS E ANIMAIS",
+   "VEM BOITATÁ, VENHA NOS DÁ A PROTEÇÃO",
+   "NO AMAZONAS A DEVASSA É GERAL",
+   "S.O.S AO NOSSO PANTANAL",
+   "DEFENDENDO A ECOLOGIA",
+   "CONTRA A DEVASTAÇÃO",
+   "A LEANDRO DE ITAQUERA",
+   "VEM LUTAR COMO LEÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
    "Resultado: 4ª colocada no Grupo Especial com 261,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/1991/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1991",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1991\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1991)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1409",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1409"
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",

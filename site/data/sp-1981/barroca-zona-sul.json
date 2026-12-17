@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Osmar Cezar de Carvalho",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,30 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Biguinho",
+   "Intérprete: Dedé Badaró"
+  ],
+  "autores": "Biguinho",
+  "interprete": "Dedé Badaró",
+  "letra": [
+   "LINDA",
+   "MARAVILHOSAMENTE BELA OH, OH, OH",
+   "DESPONTA NA PASSARELA",
+   "BARROCA NESTE CARNAVAL",
+   "E COM MUITO ORGULHO TRAZ O TEMA",
+   "AMAZÔNIA EM POEMA",
+   "A MAIOR FLORESTA TROPICAL",
+   "QUE TESOURO TERRA DE MINAS E OURO",
+   "CENÁRIO DA NATUREZA",
+   "A SUA FAUNA PREDOMINA O LUGAR",
+   "DIVERSOS TIPOS RAROS DE SE ENCONTRAR",
+   "RIOS, CACHOEIRAS E CASCATAS",
+   "ENFEITANDO NOSSAS MATAS",
+   "ONDE O UIRAPURU VIVE A CANTAR",
+   "E A VITÓRIA RÉGIA A BOIAR",
+   "QUEM QUER CAÇAR QUE CACE",
+   "QUEM QUER PESCAR QUE PESQUE",
+   "MAS TOME CUIDADO",
+   "COM OS PERIGOS DA FLORESTA",
+   "DAS CORES DO TUCANO O ÍNDIO SE PINTOU",
+   "A FLORA É TÃO LINDA E TEM MAIS VALOR",
+   "BELEZA IGUAL SÓ INDO MESMO PRA VER",
+   "O QUE A NATUREZA VEM OFERECER",
+   "TEM PAU-BRASIL, TEM PETRÓLEO E SERINGUEIRA",
+   "TUDO FAZ PARTE DA FLORESTA BRASILEIRA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Osmar Cezar de Carvalho",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Dedé Badaró",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 93,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1981/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1981",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1981\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1981)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=607",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=607"
  },
- "noite": "1981",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1981-03-01",
+ "noiteNome": "Domingo, 01/03/1981",
+ "ordem": 5
 }

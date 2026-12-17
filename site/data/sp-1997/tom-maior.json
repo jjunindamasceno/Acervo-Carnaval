@@ -2,13 +2,13 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "Marko Antonio da Silva",
  "cores": [
   "#d6a419",
   "#c8102e"
  ],
  "enredo": "O Céu é o Limite no Caminho das Estrelas",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolezi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Ideval Anselmo/ Carlinhos/ Gafanhoto",
+   "Intérprete: Jadir e Maradona"
+  ],
+  "autores": "Ideval Anselmo/ Carlinhos/ Gafanhoto",
+  "interprete": "Jadir e Maradona",
+  "letra": [
+   "A TOM MAIOR VEM MOSTRAR (VEM, VEM, VEM)",
+   "ONDE MORA A MAGIA",
+   "NO CAMINHO DAS ESTRELAS",
+   "TAMBÉM MORA A BELEZA",
+   "CONSULTEI A ASTROLOGIA",
+   "NA EXPLOSÃO DO BIG BANG",
+   "O MEU SAMBA TAMBÉM VEM",
+   "RAIANDO UM NOVO DIA",
+   "LÁ NO CÉU, NO LIMITE A IMENSIDÃO...",
+   "ESTRELA CADENTE, QUE VEM DO ORIENTE",
+   "SALPICANDO ESTE CHÃO",
+   "DALVA (Ô Ô Ô)",
+   "MUSA DA MINHA CANÇÃO (Ô Ô Ô)",
+   "DE DAVID JÁ FOI A GUIA",
+   "EU QUERO TE VER UM DIA",
+   "ESTRELA NA TELEVISÃO",
+   "VALSA ALEGRE AO VENTO",
+   "MOVIMENTO FOI BUSCAR",
+   "NO CLARÃO DA LUA CHEIA",
+   "LÁ NO COLO DA SEREIA",
+   "ESTRELA DO MAR",
+   "DIN DIN Ó LUA, VENHA PRA RUA",
+   "O COMETA VAI PASSAR",
+   "CHUVA DE PRATA É SERENATA",
+   "MINHA ESTRELA VAI BRILHAR..."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: José Maria Zolezi",
+   "Presidente: Marko Antonio da Silva",
+   "Mestre de Bateria: Mestre Paraná",
+   "Intérprete: Jadir e Maradona",
+   "Mestre-Sala: Jairo",
+   "Porta-bandeira: Simone",
    "Resultado: 9ª colocada no Grupo Especial com 287,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/19/samba/1997/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1997",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1997\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1997)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1924",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1924"
  },
  "noite": "1997-02-08",
  "noiteNome": "Sábado, 08/02/1997",

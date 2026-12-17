@@ -2,13 +2,13 @@
  "nome": "Dragões da Real",
  "slug": "dragoes-da-real",
  "nomeLivro": "Dragões da Real",
- "presidente": "",
+ "presidente": "Renato Remondini Rodrigues - \"Tomate\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Adoniran",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Silveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Thiago SP/ Léo do Cavaco/ Renne Campos/ Marcelo Adnet/ Darlan Alves/ Rodrigo Atração/ Alemão do Pandeiro/ Alfredo Rubinato/ Paulo Senna/ André Carvalho/ Tigrão",
+   "Intérprete: Renê Sobral"
+  ],
+  "autores": "Thiago SP/ Léo do Cavaco/ Renne Campos/ Marcelo Adnet/ Darlan Alves/ Rodrigo Atração/ Alemão do Pandeiro/ Alfredo Rubinato/ Paulo Senna/ André Carvalho/ Tigrão",
+  "interprete": "Renê Sobral",
+  "letra": [
+   "“ACORDE”, FOI DIZENDO O CAVAQUINHO",
+   "UMA “PROVA DE CARINHO”",
+   "“TÁ” GRAVADA NESSE CHÃO...",
+   "DESPERTO NO ROMPER DA MADRUGADA",
+   "ABRAÇANDO A BATUCADA, SAUDADE VOU CANTAR",
+   "BOTEI TORRESMO NO VERSO, NA CONTRAMÃO O AMOR",
+   "FIZ DA MISÉRIA POEMA, “SE ALEMBRA” DISSO DOUTOR?",
+   "“AS AMIZADE” DEU SAMBA E NUMA CENA CRUEL...",
+   "SAUDOSA MALOCA VIROU ARRANHA-CÉU",
+   "LEVEI “FRECHADA” DO OLHAR, CHOREI NO PÉ DO FOGÃO",
+   "VI O PROGRESSO CHEGAR, SEM DÓ NEM EDUCAÇÃO",
+   "A VIDA É DURA, MAS A RIMA É SEMPRE BOA",
+   "EM CADA “CANTO” DESSA TERRA DA GAROA",
+   "E ALÉM DISSO, TEM OUTRA COISA, MEU BEM",
+   "ÀS 11 PARTE MEU TREM NOS TRILHOS DA INSPIRAÇÃO",
+   "RUMO À “ESPERANÇA” ONDE NASCE O CARNAVAL",
+   "BERÇO DE NOSSAS TRADIÇÕES",
+   "DRAGÕES, AMANHEÇO EM TEUS BRAÇOS",
+   "ETERNIZANDO OS NOSSOS LAÇOS",
+   "ADEUS ESCOLA! EU VOU ME EMBORA",
+   "MAS MEU NOME VAI FICAR",
+   "“FEITO UMA BRASA QUE JAMAIS SE APAGARÁ”",
+   "“DÁ LICENÇA DE CONTAR”",
+   "NO RAIAR DESSA MANHÃ",
+   "QUE ESSA GENTE FELIZ: É ADONIRAN!",
+   "NA PASSARELA, O POVO DIZ NO PÉ!",
+   "“NÓIS” VAI SAMBANDO ATÉ QUANDO DEUS QUISER."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Silveira",
+   "Presidente: Renato Remondini Rodrigues - \"Tomate\"",
+   "Mestre de Bateria: Mestre Tornado",
+   "Intérprete: Renê Sobral",
+   "Mestre-Sala: Rubens de Castro",
+   "Porta-bandeira: Evelyn Silva",
    "Resultado: 7ª colocada no Grupo Especial com 269,6 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/40/samba/2022/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2022",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2022\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2022)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24248",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24248"
  },
  "noite": "2022-04-22",
  "noiteNome": "Sexta-feira, 22/04/2022",

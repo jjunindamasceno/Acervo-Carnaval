@@ -2,20 +2,31 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Samba da Garoa",
- "carnavalesco": "",
+ "carnavalesco": "Neto e Mona",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O Grêmio Recreativo",
+  "Autores: Neto e Mona",
+  "INTRODUÇÃO",
+  "O enredo Samba da Garoa, vem nos apresentar o Samba Paulista, a partir da trajetória do Grupo Vocal mais autêntico e respeitado do país, os Demônios da Garoa.",
+  "Com muito humor e originalidade, com sua ginga e seu estilo gaiato, eles desenvolveram uma maneira de interpretar, que lhes deu popularidade, glória e longevidade.",
+  "Cantando São Paulo, as músicas que interpretaram, fazem parte da identidade de cada um de nós, das crianças aos mais velhos, tornaram-se sucesso inesquecíveis e é a esta história que a Rosas de Ouro vem prestar reconhecimento e fazer a sua homenagem.",
+  "ENREDO",
+  "Quando São Paulo, era chamada de Terra da Garoa e Túmulo do Samba, nós tínhamos nossos \"Sambistas da Garoa\", entre eles, os endiabrados garotos que na passagem das décadas de 40/50, como os Demônios da Garoa, lançavam o seu 1º disco, viviam a Era do Rádio, e faziam o primeiro de uma série de sucessos, com a interpretação da música \"Mulher Rendeira\".",
+  "Em 1951 conheceram Adoniram Barbosa, o poeta dos pobres. Um jeito de compor se somou a uma maneira de cantar e deu-se início a uma grandiosa parceria que impulsionou canções inesquecíveis. Foram campeões com as músicas do Carnaval de 51 e 52 e em 54 os sambas \"Saudosa Maloca\" e \"Samba do Arnesto\", do mesmo disco, ocuparam durante um ano e meio os primeiros lugares do sucesso. Em seguida vieram os memoráveis samba \"Iracema\" e \"As Mariposas\", trazendo atrás, junto do imortal \"O Trem das Onze\" (1965) uma legião de sucessos, caracterizados por sua linguagem coloquial, seus \"erros\" de português, jogos de palavras e sempre as suas famosas introduções.",
+  "Durante a sua carreira, o Grupo viajou o mundo, foi congratulado diversas vezes, marcando as suas glórias com inúmeros prêmios, medalhas e placas. Enfim de garotos endiabrados ao Demônios da Garoa, o conjunto vocal e instrumental mais antigo da América Latina, irá no Carnaval de 1998, comemorar conosco, com gala, requinte, juventude e energia, 55 anos de um sonho de felicidade, que durou e nos ensina a viver e cantar... A nossa música."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,28 +35,65 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Nei Melodia/ Ademir/ Ney do Cavaco/ Xavier/ Carlão Maneiro",
+   "Intérprete: Carlão Maneiro, Dom Marcos e Polenghe"
+  ],
+  "autores": "Nei Melodia/ Ademir/ Ney do Cavaco/ Xavier/ Carlão Maneiro",
+  "interprete": "Carlão Maneiro, Dom Marcos e Polenghe",
+  "letra": [
+   "CHORAM CAVAQUINHO E VIOLÃO",
+   "UM CANTO POPULAR",
+   "DEMÔNIOS DA GAROA CONQUISTANDO GERAÇÕES",
+   "NÓIS VAI, NÓIS VEM, NÓIS FICA",
+   "O MESTRE DEU A DICA",
+   "DÁ LICENÇA DE CONTAR",
+   "DIN DIN DONDE NÓIS PASSEMOS",
+   "SÓ LEVAMOS ALEGRIA",
+   "O PROGRESSIO NÃO RASGOU",
+   "A NOSSA FANTASIA",
+   "CASCUNDUNS, CANS, CANS, CANS, LAIULÁS, Ô Ô Ô",
+   "O TREM DAS ONZE AINDA APITA NA ESTAÇÃO",
+   "SAUDADE DA MALOCA, MALOCA DO MEU CORAÇÃO",
+   "SONHOS ETERNAS MELODIAS",
+   "EMBALAM A FREGUESIA",
+   "NESTA HOMENAGEM A VOCÊS",
+   "ROSAS DE OURO DÁ O TOM À POESIA",
+   "NAS ONDAS DO SUCESSO... OLHA AÍ!",
+   "ÓI NÓIS AQUI TRAVEIS",
+   "ME LEVA, ROSEIRA ME LEVA",
+   "O SAMBA DA GAROA É MAIS QUE SEDUÇÃO",
+   "LÁ NO CÉU ADONIRAN",
+   "ILUMINA MINHA INSPIRAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Neto e Mona",
+   "Nº de Alas: 20",
+   "Presidente: Eduardo Basílio",
+   "Intérprete: Carlão Maneiro, Dom Marcos e Polenghe",
+   "Porta-bandeira: Maria Gilsa",
    "Resultado: 6ª colocada no Grupo Especial com 288,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1998/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1998",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1998\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1998)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=428",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=428",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=428"
  },
  "noite": "1998-02-21",
  "noiteNome": "Sábado, 21/02/1998",

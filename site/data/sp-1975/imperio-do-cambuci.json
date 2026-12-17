@@ -24,10 +24,44 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Astrogildo Silva/ Marques Filho (Noite Ilustrada)"
+  ],
+  "autores": "Astrogildo Silva/ Marques Filho (Noite Ilustrada)",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "BATE NO SURDO",
+   "PUXA NA CUÍCA QUE ELA CHORA",
+   "BOM BATUQUEIRO VAI ATÉ O ROMPER DA AURORA",
+   "EU NÃO SOU PITIGUARI",
+   "BEM-TE-VI, NEM SABIÁ",
+   "MAS MINHA VIDA VIVO SEMPRE A CANTAR",
+   "VEM, VEM AMOR",
+   "VEM, VEM CANTAR",
+   "QUE A NOITE ESTÁ PARECENDO DIA",
+   "VAMOS FALAR DE SÃO PAULO E DOS POETAS",
+   "E DE SUAS POESIAS",
+   "SE A FACULDADE DE SÃO FRANCISCO FALASSE",
+   "QUANTOS POETAS FAMOSOS QUE ALI CURSARAM",
+   "PAULO BONFIM E A LIRA DOS VINTE ANOS",
+   "CADÊ O POETA DE JUCA MULATO E DENTE DE OURO",
+   "NESTA PAULICÉIA DESVAIRADA",
+   "TEM POESIA NA GAROA E NO TCHAU DA MADRUGADA",
+   "CASSIANO RICARDO, MONTEIRO LOBATO E GUILHERME DE ALMEIDA",
+   "SÃO NOMES PAULISTAS NA LITERATURA BRASILEIRA ÔÔÔ",
+   "Ô-Ô-Ô Ô-Ô-Ô",
+   "SÃO PAULO TU ÉS O MEU AMOR",
+   "ONTEM TINHA BONDE",
+   "HOJE TENS METRÔ",
+   "QUANTA POESIA PELO AR, LAIÁ LAIÁ...",
+   "PARECEM PASSARINHOS A CANTAR",
+   "A POESIA QUE A NATUREZA INSPIROU",
+   "EU SOU O POETA E O MEU POVO É O CANTOR",
+   "OLHA O MEU POVO CANTANDO",
+   "DEIXA O MEU POVO SAMBAR",
+   "TÔ VENDO A CORES",
+   "O MEU POVO DELIRAR."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,18 +70,21 @@
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 66,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/43/samba/1975/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1975",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1975\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1975)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=4312"
  },
- "noite": "1975",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1975-02-09",
+ "noiteNome": "Domingo, 09/02/1975",
+ "ordem": 9
 }

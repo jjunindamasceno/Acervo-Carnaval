@@ -6,59 +6,11 @@
  "nota": "",
  "noites": [
   {
-   "id": "1973",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1973-03-04",
+   "nome": "Domingo, 04/03/1973",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1973",
    "escolas": [
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "Ode de um Povo - Odisséia de um Povo",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "As quatro Estações do Ano",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Lamartine Babo - Hino ao Carnaval Brasileiro",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "imperio-do-cambuci",
-     "nome": "Império do Cambuci",
-     "enredo": "Epopéia Gloriosa do Café - \"Ouro Verde\"",
-     "carnavalesco": "",
-     "cores": [
-      "#3a3a3a",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
     {
      "slug": "imperador-do-ipiranga",
      "nome": "Imperador do Ipiranga",
@@ -69,43 +21,7 @@
       "#111111"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "Brasilidade",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "São Paulo na Academia Brasileira de Letras",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "academicos-do-tatuape",
-     "nome": "Acadêmicos do Tatuapé",
-     "enredo": "O Brasil Recebe a África",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "fio-de-ouro",
@@ -117,7 +33,7 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
     },
     {
      "slug": "unidos-de-vila-maria",
@@ -129,7 +45,91 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Brasilidade",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Epopéia Gloriosa do Café - \"Ouro Verde\"",
+     "carnavalesco": "",
+     "cores": [
+      "#3a3a3a",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Lamartine Babo - Hino ao Carnaval Brasileiro",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "O Brasil Recebe a África",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Ode de um Povo - Odisséia de um Povo",
+     "carnavalesco": "Edson Machado",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "São Paulo na Academia Brasileira de Letras",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "As quatro Estações do Ano",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,30 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Royce do Cavaco"
+  ],
+  "autores": "Royce do Cavaco",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "TRAGO A LUZ DA RIQUEZA",
+   "QUE A HISTÓRIA ESCREVEU",
+   "EMOLDURANDO OS VALORES",
+   "ME BANHO NAS CORES",
+   "QUE O TEATRO TECEU",
+   "E A CORTINA SE ABRIU",
+   "SOU O ARTISTA",
+   "E REPRESENTO VIDAS MIL",
+   "MOSTRO A CULTURA E A ARTE",
+   "QUE O MUNDO ABRAÇA",
+   "DE FORMA GENTIL",
+   "Ô Ô Ô Ô Ô",
+   "NA VELHA GRÉCIA BRILHOU A RAIZ",
+   "Ô Ô Ô Ô Ô",
+   "EM ROMA ANTIGA EU FUI FELIZ",
+   "NAVEGANDO ATRAVÉS",
+   "DO TEMPO ENCONTREI",
+   "AS MARAVILHAS",
+   "DO TEATRO EUROPEU",
+   "COM A NOVA ERA ME ENCANTEI",
+   "QUANDO AQUI",
+   "CHEGUEI VI A SEMENTE",
+   "DO TEATRO GERMINAR",
+   "ABRAÇANDO",
+   "A MAGIA E A POESIA",
+   "QUE A ARTE ACALENTOU",
+   "DESENVOLVENDO",
+   "A CULTURA POPULAR",
+   "E A LONA AZUL E BRANCO",
+   "FAZ A NOITE COLORIDA",
+   "EU SOU PALHAÇO",
+   "SOU FANTOCHE, SOU A VIDA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Sidnei Carrioulo Antonio",
    "Resultado: 10ª colocada no Grupo Especial (à época, Grupo 1) com 162,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/1984/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1984",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1984\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1984)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1009",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1009"
  },
- "noite": "1984",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1984-03-04",
+ "noiteNome": "Domingo, 04/03/1984",
+ "ordem": 1
 }

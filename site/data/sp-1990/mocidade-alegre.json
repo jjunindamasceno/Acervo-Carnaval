@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "A Nossa Pré-História . Quem Sou Eu?",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Silvinho/ Douglinhas",
+   "Intérprete: Carlão Maneiro"
+  ],
+  "autores": "Silvinho/ Douglinhas",
+  "interprete": "Carlão Maneiro",
+  "letra": [
+   "TALVEZ EU SEJA DA MONGÓLIA DO ORIENTE",
+   "VOU REVIVENDO UM PASSADO MILENAR",
+   "POVOS MIGRANTES VINDOS DE VÁRIAS CORRENTES",
+   "PROVAVELMENTE REMANDO AO ALÉM MAR",
+   "EM SUA FAUNA EXISTEM BELOS ANIMAIS",
+   "TEM A DANÇA DOS LEQUES E OS SÁBIOS SAMURAIS",
+   "É A REGIÃO MAIS RICA FOLCLORICAMENTE",
+   "MAIS QUEM GARANTE QUE SOU",
+   "DO MELHOR DOS CONTINENTES",
+   "IERERÊ MAIS QUE AUÊ",
+   "ANDEI TODOS HEMISFÉRIOS PARA SABER DE VOCÊ",
+   "IERERÊ MAIS QUE AUÁ",
+   "SABE DE ONDE EU VENHO? SÓ DEUS SABERÁ",
+   "QUANTA MAGIA",
+   "TEM MISTICISMO VINDO DA OCEANIA",
+   "ORIENTADOS PELA SUA FÉ",
+   "PARTIRAM DA PAPUA E NOVA GUINÉ",
+   "REMANESCENTES DE UMA ERA GLACIAL",
+   "UM HORIZONTE NOVO SE FORMOU",
+   "AFÃ GUIADOS PELA ESTRELA MATINAL",
+   "ANUNCIANDO QUE O DIA CLAREOU",
+   "CLAREOU, RAIOU O SOL O DIA AMANHECEU",
+   "E A MOCIDADE MERGULHANDO NO PASSADO",
+   "PERGUNTOU À PRÉ-HISTÓRIA QUEM SOU EU?"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Tito Arantes Filho",
+   "Presidente: Juarez da Cruz",
+   "Mestre de Bateria: Mestre Donela",
+   "Intérprete: Carlão Maneiro",
+   "Mestre-Sala: Murillo",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 7ª colocada no Grupo Especial com 277,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=323",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=323"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

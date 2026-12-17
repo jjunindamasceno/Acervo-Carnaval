@@ -2,13 +2,13 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "Sólon Tadeu Pereira",
  "cores": [
   "#111111",
   "#ffffff"
  ],
  "enredo": "Guardado à Sete Chaves",
- "carnavalesco": "",
+ "carnavalesco": "Ilvamar Magalhães",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Zeca/ Zé Carlinhos/ Naio Denay/ Ronaldinho Fdq",
+   "Intérprete: Gilsinho, Benson e Thobias da Vai-Vai"
+  ],
+  "autores": "Zeca/ Zé Carlinhos/ Naio Denay/ Ronaldinho Fdq",
+  "interprete": "Gilsinho, Benson e Thobias da Vai-Vai",
+  "letra": [
+   "É NESSE EMBALO QUE EU VOU",
+   "EU TÔ QUE TÔ",
+   "SOU VAI-VAI, SOU BIXIGA!",
+   "MEU MANTO PRETO E BRANCO",
+   "É ARTE, É ENCANTO",
+   "PINTANDO O SETE NA AVENIDA",
+   "HOJE QUEM ME DERA TEUS MISTÉRIOS DESVENDAR",
+   "TE VEJO PRESENTE NA VIDA DA GENTE A BRILHAR",
+   "LUZ DE ENCANTO E MAGIA SE FEZ POESIA",
+   "DIVINA OBRA EM TI DESCANSA O CRIADOR",
+   "CORES NO CÉU QUE ALEGRIA NUM ARCO DE AMOR E PAZ",
+   "BAILA FELIZ MELODIA NO AR NOTAS MUSICAIS!",
+   "COMO DIZ O DITADO POPULAR",
+   "TEM QUE TER VIDAS DE GATO",
+   "PRO BICHO NÃO TE PEGAR",
+   "COMO DIZ O DITADO POPULAR",
+   "SE O ESPELHO QUEBRA",
+   "TEREI ANOS DE AZAR",
+   "ÔÔÔ VELAS ACESAS ALUMIAM OS RITUAIS",
+   "ÔÔÔ MEU SANTO É FORTE TENHO AXÉ DOS ORIXÁS",
+   "FANTASIAS",
+   "MOSTRAM A INOCÊNCIA DO TEU LADO INFANTIL",
+   "ENTRE TANTAS MARAVILHAS",
+   "AS TUAS SÃO BELEZAS MIL",
+   "SAGRADO OU PROFANO, SOBERANO, DIVINAL!",
+   "O TEU SEGREDO",
+   "NINGUÉM VAI CONSEGUIR REVELAR",
+   "GUARDADO A SETE CHAVES ESTÁ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Ilvamar Magalhães",
+   "Nº de Componentes: 4000",
+   "Presidente: Sólon Tadeu Pereira",
+   "Mestre de Bateria: Mestre Tadeu",
+   "Intérprete: Gilsinho, Benson e Thobias da Vai-Vai",
+   "Rainha de Bateria: Valquíria e Beth",
+   "Mestre-Sala: Renato Trindade",
+   "Porta-bandeira: Fabiola Trindade",
    "Resultado: 5ª colocada no Grupo Especial com 198,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=235",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=235"
  },
  "noite": "2002-02-09",
  "noiteNome": "Sábado, 09/02/2002",

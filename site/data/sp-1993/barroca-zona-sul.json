@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Geraldo Sampaio Neto - \"Borjão\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Ivan/ Baianinho",
+   "Intérprete: Grupo Arte Final"
+  ],
+  "autores": "Ivan/ Baianinho",
+  "interprete": "Grupo Arte Final",
+  "letra": [
+   "VEM, É NESTE EMBALO QUE EU VOU",
+   "PRO REINO DOS ELEMENTAIS",
+   "ESTA NO FOGO NA TERRA",
+   "NA ÁGUA, NO AR",
+   "MÃE NATUREZA VENHO TE BRINDAR",
+   "SÃO SERES BONDOSOS",
+   "CUJA MISSÃO É ENCHER DE VIDA O UNIVERSO",
+   "GRUPOS QUE A ENERGIA AO MUNDO TRAZ",
+   "CLASSIFICADOS PELO MAGO PARACELSO",
+   "NA TERRA, COM DUENDES ME ENCANTEI, Ô,Ô,Ô",
+   "MINHA FÉ DEPOSITEI",
+   "COM AS FADAS SOU A CRIANÇA FELIZ",
+   "NA ÁGUA, SONHEI COM MULHER SEREIA",
+   "COM GRINALDAS LUMINOSAS",
+   "CASANDO COM O BRILHO DA LUA CHEIA",
+   "CUSPINDO BOLA DE FOGO EU VI",
+   "OLHA O RABO DO DRAGÃO",
+   "QUE MEDO EU SENTI",
+   "NO AR, TRAZ O SILFO A BELEZA",
+   "A BONDADE A NATUREZA, VELOZ AO SE DESLOCAR (NO AR)",
+   "SE TRANSMITE A ENERGIA",
+   "PELOS VENTOS, E NAS NUVENS",
+   "É O ENCANTO A PAIRAR",
+   "É LINDO EU SEI",
+   "JÁ CONSTATOU",
+   "A VERDE E ROSA É ENERGIA",
+   "ACADEMIA DE ENCANTO E AMOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Nº de Componentes: 1750",
+   "Nº de Alegorias: 7",
+   "Nº de Alas: 11",
+   "Presidente: Geraldo Sampaio Neto - \"Borjão\"",
+   "Mestre de Bateria: Mestre Dilley",
+   "Intérprete: Grupo Arte Final",
+   "Rainha de Bateria: Não Tem",
+   "Mestre-Sala: Chiquinho",
+   "Porta-bandeira: Maria Helena",
    "Resultado: 10ª colocada no Grupo Especial com 84,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=619",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=619"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

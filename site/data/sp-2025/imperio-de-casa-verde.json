@@ -2,13 +2,13 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Alexandre",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Cantando Contos: Reinos da Literatura",
- "carnavalesco": "",
+ "carnavalesco": "Leandro Barboza",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Andre Diniz/ Gustavo Clarão/ Darlan Alves/ Fabiano Sorriso/ Evandro Bocão/ Marcelo Casa Nossa",
+   "Intérprete: Tinga"
+  ],
+  "autores": "Andre Diniz/ Gustavo Clarão/ Darlan Alves/ Fabiano Sorriso/ Evandro Bocão/ Marcelo Casa Nossa",
+  "interprete": "Tinga",
+  "letra": [
+   "NÃO ME VENHA COM ESSA HISTÓRIA DA CAROCHINHA",
+   "O REI DESSA AVENIDA TODOS SABEM QUE SOU EU",
+   "NÓS VAMOS VER NAS ENTRELINHAS",
+   "O INVERSO MAL CONTADO QUE VOCE NEM PERCEBEU",
+   "QUAL É A GRAÇA DA CRIANÇA QUE NÃO CRESCE?",
+   "E O SENTIDO DE ZOMBAR DOS SETE ANÕES?",
+   "POR QUE O PRÍNCIPE SÓ BEIJA CINDERELA?",
+   "E AS BORRALHEIRAS NÃO DESPERTAM PAIXÕES?",
+   "O SUPER HOMEM É DE OUTRO PLANETA",
+   "O MASCARADO MARCA O VILÃO",
+   "UM BILIONÁRIO PENSA QUE É MORCEGO",
+   "E FAZ JUSTIÇA COM AS PRÓPRIAS MÃOS",
+   "NA GOTHAN CITY DAS DESIGUALDADES",
+   "CORINGAS SE ESPALHAM POR AÍ",
+   "NÃO É MARAVILHA A REALIDADE",
+   "O QUE FOMOS ENGANADOS, NÃO TÁ NO GIBI",
+   "NO SÍTIO EM QUE A PRETA ANASTACIA ESTÁ NA COZINHA",
+   "PERTENCE AO VISCONDE A SABEDORIA",
+   "VISÃO DISTORCIDA DA ARTE IMITANDO A VIDA",
+   "HARRY, A DOCE HERMIONE, A PEDRA FILOSOFAL",
+   "ELE É PROTAGONISTA SIM, ELA É MAIS GENIAL...",
+   "QUE AS FÁBULAS ENSINEM AO MUNDO",
+   "O AMOR DERRUBANDO BARREIRAS",
+   "FEITO JULIETA E ROMEU, VOCE E EU",
+   "QUIXOTE E A MAIS INFINDA PAIXÃO",
+   "O BRANCO, O AZUL E A COROA DO MEU PAVILHÃO",
+   "ABRAM ALAS PARA O TIGRE SOBERANO",
+   "AQUI É CASA VERDE, O QUILOMBO IMPERIANO",
+   "MEU CONTO DE FADAS TE ENGANOU",
+   "PRA VENCER PRECONCEITOS",
+   "NA FORÇA DO MEU TAMBOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Leandro Barboza",
+   "Presidente: Alexandre",
+   "Intérprete: Tinga",
+   "Mestre-Sala: Rodrigo Antonio",
+   "Porta-bandeira: Jessica Gioz",
    "Resultado: 11ª colocada no Grupo Especial com 269,2 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/13/samba/2025/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2025",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2025\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2025)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24480",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24480"
  },
  "noite": "2025-03-01",
  "noiteNome": "Sábado, 01/03/2025",

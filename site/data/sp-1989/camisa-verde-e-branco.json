@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Quem Gasta Tudo Num Dia, No Outro Assovia",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Adalberto Braga/ Marco Albuquerque \"Alemão\""
+  ],
+  "autores": "Adalberto Braga/ Marco Albuquerque \"Alemão\"",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "ESTOU EM FESTA, (Ô, Ô, Ô), EMOÇÃO",
+   "O POVO ME ESPERA ESTOU CHEGANDO (SAMBANDO)",
+   "PODE COÇAR A MÃO",
+   "SOU EU QUEM TE FAZ SORRIR",
+   "SOU EU QUEM TE FAZ SONHAR (VAMOS LÁ)",
+   "TENTE ME GANHAR NO JOGO (TENHA SORTE)",
+   "POIS TRABALHANDO NÃO DÁ",
+   "MINHA HISTÓRIA VOU CONTAR",
+   "VOCÊ VAI RIR, GARGALHAR (QUÁ, QUÁ, QUÁ)",
+   "NO INÍCIO FUI BARGANHA, VIREI GRANA",
+   "O ÍNDIO O PRIMEIRO A DANÇAR",
+   "VIERAM AS TRANSFORMAÇÕES",
+   "PATACÕES, RÉIS E TOSTÕES",
+   "AI TODO MUNDO GASTOU",
+   "SEM LASTRO, SEM RESERVA",
+   "A BANCA ESTOUROU",
+   "D. JOÃO METEU A MÃO",
+   "SOBROU PARA D. PEDRO A PRIMEIRA INFLAÇÃO (DA NAÇÃO)",
+   "DE LÁ PRA CÁ, FUI CHAMADO",
+   "DE CRUZEIRO E CRUZADO",
+   "QUERO UMA SOLUÇÃO, ESTOU FRACO, DESACREDITADO",
+   "EIS QUE DESPONTA NA AVENIDA",
+   "UM TREVO QUE IRRADIA ONDAS VERDES PELO AR",
+   "VEM JUNTAR SAMBA COM DOLAR",
+   "EM \"SAMDOLAR\" ME TRANSFORMAR",
+   "MARAVILHA A VELHA GUARDA COMANDANDO A NAÇÃO",
+   "BAIANAS PRIMEIRAS DAMAS, MULATAS EXPORTAÇÃO",
+   "QUANDO O GRINGO AQUI CHEGAR EM \"SANDOLAR\" VAI GASTAR",
+   "EXTASIADO COM A RIQUEZA DESTA TERRA, AQUI VAI QUERER FICAR",
+   "CAMISA VERDE ENCANTA, E TRAZ FILOSOFIA",
+   "QUEM GASTA TUDO HOJE",
+   "NOUTRO DIA ASSOVIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
    "Resultado: 1ª colocada no Grupo Especial com 292,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/16/samba/1989/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1989",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1989\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1989)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1622",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1622"
  },
- "noite": "1989",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1989-02-04",
+ "noiteNome": "Sábado, 04/02/1989",
+ "ordem": 10
 }

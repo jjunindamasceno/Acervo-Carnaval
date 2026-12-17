@@ -1,0 +1,196 @@
+{
+ "ano": 2006,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2006-02-26",
+   "nome": "Domingo, 26/02/2006",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2006/resultado/",
+   "escolas": [
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Microcosmos: o que os olhos não vêem, o coração sente",
+     "carnavalesco": "Renato Lage e Márcia Lávia",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2006/salgueiro/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Felicidade não tem preço",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2006/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Um por todos e todos por um",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/2006/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Na folia com o Espírito Santo, o Espírito Santo caprichou!",
+     "carnavalesco": "Chico Spinosa",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2006/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Soy loco por ti América: a Vila canta a latinidade",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Amazonas, o eldorado é aqui",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2006/grande-rio/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Poços de Caldas: Derrama sobre a terra suas águas milagrosas - Do caos inicial à explosão da vida",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2006/beija-flor/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2006-02-27",
+   "nome": "Segunda-feira, 27/02/2006",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2006/resultado/",
+   "escolas": [
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Bendita és tu entre as mulheres do Brasil",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Das águas do São Francisco, nasce um rio de esperança",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Arquitetando folias",
+     "carnavalesco": "Milton Cunha, Mário Monteiro e Cacá Monteiro",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2006/viradouro/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "A vida que pedi a Deus",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2006/mocidade/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Ouvindo tudo que vejo, vou vendo tudo que ouço",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": "img/2006/unidos-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "O Império do Divino",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2006/imperio-serrano/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Brasil marca a tua cara e mostra para o mundo",
+     "carnavalesco": "Amarildo de Melo e Ilvamar Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

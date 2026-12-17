@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "A Espada Dia Liberdade - \"Jornal O Estado de São Paulo\"",
- "carnavalesco": "",
+ "carnavalesco": "Mauricio Bichara",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Xavier/ Roberto da Tijuca/ Wagner do Cavaco/ Deolindo",
+   "Intérprete: Carlão Maneiro"
+  ],
+  "autores": "Xavier/ Roberto da Tijuca/ Wagner do Cavaco/ Deolindo",
+  "interprete": "Carlão Maneiro",
+  "letra": [
+   "VOA, VOA LIBERDADE",
+   "VAI COM O VENTO",
+   "NÃO SE PODE BLOQUEAR",
+   "O PENSAMENTO",
+   "UM DIA, O ARAUTO ANUNCIAVA",
+   "FATOS DA VIDA DE UM POVO",
+   "OH! DE MÃO EM MÃO",
+   "PARA O JUÍZO DA NAÇÃO",
+   "AH! OS IDEAIS, A COROA NÃO RESISTIU",
+   "EM SEGUIDA À LEI ÁUREA, ASSIM SURGIU",
+   "REPÚBLICA DO BRASIL",
+   "VALEU! COMO VALEU!",
+   "E OS IDEAIS REPUBLICANOS",
+   "FIZERAM DA IMPRENSA O 4º PODER",
+   "DE REPENTE UMA VOZ SE CALA",
+   "MAS HAVIA UM \"ESTADO\" DE ALERTA",
+   "PAIRAVA A POESIA SOLTA PELO AR",
+   "ERA A VOZ DO POVO, PRA NÃO MAIS CALAR",
+   "JUSTIÇA E LIBERDADE",
+   "COM DIREITO DE EXPRESSÃO",
+   "CANETA E PAPEL",
+   "A ARMA CONTRA O CANHÃO",
+   "A PENA DE OURO (ÔÔ ÔÔ)",
+   "AO JORNALISTA EM BUSCA DA VERDADE",
+   "ENTRE TANTOS QUE EMPUNHAM",
+   "A ESPADA DA LIBERDADE",
+   "ESTA É A HOMENAGEM",
+   "DA MINHA, DA SUA MOCIDADE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Mauricio Bichara",
+   "Presidente: Juarez da Cruz",
+   "Mestre de Bateria: Mestre Donela",
+   "Intérprete: Carlão Maneiro",
+   "Mestre-Sala: Murillo",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 4ª colocada no Grupo Especial com 289,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1992/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1992",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1992\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1992)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=325",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=325"
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",

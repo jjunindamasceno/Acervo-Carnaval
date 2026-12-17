@@ -2,13 +2,13 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "Laurentino Borges Marques - \"Lauro\"",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Arco-íris da Ilusão",
- "carnavalesco": "",
+ "carnavalesco": "Augusto de Oliveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Watherly/ Alexandre Figueiredo/ Marcelo SantAnna/ Marcelo E.T.",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Watherly/ Alexandre Figueiredo/ Marcelo SantAnna/ Marcelo E.T.",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "OI LÁ NO CÉU, OI LÁ NO CÉU",
+   "APARECEU O ARCO-ÍRIS DA ILUSÃO",
+   "VOU LÁ BUSCAR, POTE DE OURO, MIL TESOUROS",
+   "E A MENSAGEM DE ZEUS O GRANDE DEUS, A NOS GUIAR",
+   "SONHEI... QUE EU ERA UM DUENDE DE CONTOS DE FADAS",
+   "QUE DESVAIRADAS SALTITAVAM PELO AR",
+   "SONHEI... QUE ESTAVA EM UMA NUVEM COLORIDA",
+   "ENCHENDO DE CORES A VIDA",
+   "MARCANDO COM O MEU CANTAR",
+   "MAS EU SONHEI, SONHEI",
+   "E TAMBÉM ACORDEI PARA O MOTIVO QUE NOS APAVORA",
+   "O QUE SERÁ? NÃO SEI",
+   "OH LUZ DO ASTRO REI",
+   "ILUMINA NOSSA FAUNA E FLORA",
+   "A VIDA DO PLANETA SE REFLETE LÁ NO CÉU",
+   "É ALIANÇA ENTRE O HOMEM E O DIVINO",
+   "SE A GENTE NÃO TIVER TINO",
+   "DE CUIDAR DA NATUREZA",
+   "COM TODA A CERTEZA SOFREREMOS NO DESTINO",
+   "MAS A X-9 PÕE O PÉ NO CHÃO",
+   "E COM RAZÃO VEM NOS MOSTRAR",
+   "TODA A BELEZA DE UM MUNDO COLORIDO",
+   "QUE A CRIANÇA BUSCA NO SEU CAMINHAR",
+   "VAMOS CANTAR PRA SUBIR",
+   "VAMOS CANTAR PRA SAMBAR",
+   "NA EMOÇÃO DE UM CORAÇÃO VERDE E AMARELO",
+   "SÃO SETE CORES, SETE VIDAS PELO AR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Augusto de Oliveira",
+   "Nº de Componentes: 2200",
+   "Presidente: Laurentino Borges Marques - \"Lauro\"",
+   "Mestre de Bateria: Mestre Adamastor",
+   "Intérprete: Royce do Cavaco",
+   "Mestre-Sala: Paulo Roberto",
+   "Porta-bandeira: Rosângela",
    "Resultado: 5ª colocada no Grupo Especial com 287,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/1995/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1995",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1995\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1995)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=120",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=120"
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",

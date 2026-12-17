@@ -2,7 +2,7 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "Paulo Sérgio Ferreira - \"Serginho\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: COMPOSITORES: Dão/ Veia/ Martins/ Nando/ Moleque Pára",
+   "Intérprete: Fernandinho SP, Baby, Andre Pantera e Quinho"
+  ],
+  "autores": "COMPOSITORES: Dão/ Veia/ Martins/ Nando/ Moleque Pára",
+  "interprete": "Fernandinho SP, Baby, Andre Pantera e Quinho",
+  "letra": [
+   "ABREM-SE OS PORTAIS",
+   "DAS TRADIÇÕES, DE UMA CULTURA MILENAR...",
+   "PRESERVAM SEU JARDIM ORIENTAL E A ARTE DE CULTIVAR",
+   "NA RELIGIÃO, CELEBRAÇÃO, A CERIMÔNIA DO CHÁ",
+   "NO OCIDENTE SE TORNOU REALIDADE",
+   "A CONQUISTA DO TRATADO DA AMIZADE",
+   "E COM A HONRA DE UM SAMURAI GUERREIRO",
+   "CRUZOU OS MARES RUMO AO SOLO BRASILEIRO",
+   "PRA MASSA TODA APLAUDIR",
+   "A BATERIA TA AÍ... VEM VER",
+   "E VAMOS COMEMORAR",
+   "O CENTENÁRIO BRINDAR... SAQUÊ",
+   "EM SUA CRIAÇÃO, A GENTILEZA TEM ROSTO DE MULHER",
+   "SÍMBOLOS DA SORTE QUE ANUNCIAM DEVOÇÃO E MUITA FÉ",
+   "O SHODÔ NÃO SE APAGOU!",
+   "A ARTE DEU MOVIMENTO À VIDA!",
+   "NO PLANTIO DO ALGODÃO, Ô TERRA BOA QUE SE PLANTA DÁ",
+   "NA CULINÁRIA, REQUINTE EM NOSSA MESA",
+   "PRATOS COM TOQUE DE BELEZA",
+   "A EVOLUÇÃO DA TECNOLOGIA",
+   "DÁ ASAS A IMAGINAÇÃO, PRESENTE EM NOSSO DIA-A-DIA",
+   "COM A IMIGRAÇÃO, SOMOS FILHOS DE UMA SÓ NAÇÃO",
+   "ARIGATÔ A ESSA PARCERIA",
+   "BRASIL, JAPÃO QUE ALEGRIA...",
+   "ESTRELAS VÃO BRILHAR",
+   "VILA MARIA VAI PASSAR",
+   "IRASHAI-MASE A ESTE POVO DO ORIENTE",
+   "DA TERRA DO SOL NASCENTE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Wagner Santos",
+   "Nº de Alas: 26",
+   "Presidente: Paulo Sérgio Ferreira - \"Serginho\"",
+   "Mestre de Bateria: Mestre Mi",
+   "Intérprete: Fernandinho SP, Baby, Andre Pantera e Quinho",
+   "Rainha de Bateria: Valesca Reis",
+   "Mestre-Sala: Everson",
+   "Porta-bandeira: Cíntia",
    "Resultado: 3ª colocada no Grupo Especial com 89,75 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/2008/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2008",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2008\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2008)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22159",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22159"
  },
  "noite": "2008-02-01",
  "noiteNome": "Sexta-feira, 01/02/2008",

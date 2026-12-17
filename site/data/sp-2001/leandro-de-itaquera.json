@@ -2,13 +2,13 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Os Seis Segredos do Ariau",
- "carnavalesco": "",
+ "carnavalesco": "Jeronimo Guimarães, Milton Cunha e Werner Botelho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Xixa/ Jailson/ Júnior de Guararema",
+   "Intérprete: Rixxa"
+  ],
+  "autores": "Xixa/ Jailson/ Júnior de Guararema",
+  "interprete": "Rixxa",
+  "letra": [
+   "OS TAMBORES DA LEANDRO ECOARAM",
+   "A PASSARELA VAI SE TRANSFORMAR",
+   "DANÇAM GUERREIROS, CARAPANÃS, CURUPIRAS",
+   "ESSA É MINHA TRIBO NINGUÉM VAI ME SEGURAR",
+   "ALÔ VOCÊ QUE ESTÁ DE BEM COM A VIDA",
+   "VEM PARA A AVENIDA DESVENDAR",
+   "OS SEIS SEGREDOS DO ARIAÚ",
+   "ESSE RIO É MINHA RUA, VAMOS JUNTOS NAVEGAR",
+   "ARQUIVO DA MÃE NATUREZA",
+   "A FAUNA, A FLORA, O AR, OS MINERAIS",
+   "OS IGARAPÉS COMANDAM A VIDA",
+   "EM BIODIVERSIDADE",
+   "LENDAS, MISTÉRIOS E MUITO MAIS",
+   "O BOTO COR DE ROSA Ô Ô Ô",
+   "OS HOMENS E OS DEUSES A BAILAR",
+   "LINDA A VITÓRIA RÉGIA",
+   "NO ENCONTRO DAS ÁGUAS TEM IARA",
+   "O PAJÉ RITTA BERNADINO, DIVINO E MARAVILHOSO",
+   "COM SABEDORIA RIBEIRINHA",
+   "SÓ QUER VER EM HARMONIA, A NATUREZA E O POVO",
+   "E NO CANTAR DO UIRAPURU, O ECOTURISMO É A SOLUÇÃO",
+   "PAREM AS QUEIMADAS PODEM PARAR",
+   "DE VERMELHO E BRANCO VAMOS PRESERVAR (OBÁ)",
+   "CIENTE DO TESOURO QUE TEM NAS MÃOS",
+   "NASCE UMA CIVILIZAÇÃO",
+   "EU AMO ESSE LUGAR, AGUENTA CORAÇÃO",
+   "VEM DA ZONA LESTE A SIMPATIA DO LEÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jeronimo Guimarães, Milton Cunha e Werner Botelho",
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
+   "Mestre de Bateria: Mestre Adamastor",
+   "Intérprete: Rixxa",
+   "Mestre-Sala: Luis Fernando",
+   "Porta-bandeira: Karin",
    "Resultado: 9ª colocada no Grupo Especial com 193,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1419",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1419"
  },
  "noite": "2001-02-23",
  "noiteNome": "Sexta-feira, 23/02/2001",

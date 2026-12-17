@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Antonio Canallonga",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,28 +24,62 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Velho Gabi",
+   "Intérprete: Orlando da Barroca"
+  ],
+  "autores": "Velho Gabi",
+  "interprete": "Orlando da Barroca",
+  "letra": [
+   "BRILHA (BRILHA)",
+   "BRILHA O SOL, BRILHA A LUA",
+   "A BARROCA ESTÁ NA RUA",
+   "HOJE É FESTA, É CARNAVAL, CARNAVAL",
+   "EXALTA, COM SEU SAMBA ALTANEIRO",
+   "UM POVO TÃO PIONEIRO E ORIENTAL",
+   "O JAPONÊS QUEM LHE TROUXE",
+   "O MAR, O MAR IMENSIDÃO DE GRANDES ÁGUAS",
+   "FOI CAMINHO, FOI JORNADA",
+   "DE SUA IMIGRAÇÃO",
+   "TROUXE NO SEU BOJO O SEU CANTO",
+   "SUAS LENDAS, SEUS ENCANTOS",
+   "CRENÇAS E ADORAÇÕES",
+   "NA AGRICULTURA É FORTE",
+   "O SEU BUDISMO DÁ SORTE",
+   "PRA VIVER",
+   "TOME UMA XÍCARA DE CHÁ",
+   "QUE EU PRA LHE ACOMPANHAR",
+   "VOU DE SAQUÊ",
+   "ARIGATÔ",
+   "ORA NÃO TEM DE QUE",
+   "ESTE ENREDO A BARROCA",
+   "OFERECE A VOCÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Antonio Canallonga",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Orlando da Barroca",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 272,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1983/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1983",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1983\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1983)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=609",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=609"
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",

@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,28 +24,65 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Armando da Mangueira/ Oswaldo Arouche/ Biguinho"
+  ],
+  "autores": "Armando da Mangueira/ Oswaldo Arouche/ Biguinho",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VAI BRILHAR",
+   "A ESTRELA GUIA DO MEU POVO VAI BRILHAR",
+   "É CARNAVAL",
+   "O SAMBA MOSTRA PARA O MUNDO SEU ENCANTO",
+   "EU SOU NENÊ",
+   "E ME DISFARÇO NESTE MANTO AZUL E BRANCO",
+   "SOU A FÉ, A ESPERANÇA (EU SOU)",
+   "UM SORRISO DE CRIANÇA",
+   "DA CACHAÇA O SABOR",
+   "SOU UM PLEBEU TODO ENFEITADO",
+   "SOU UM PRÍNCIPE ENCANTADO",
+   "SOU UM POBRE SONHADOR",
+   "SOU A VIOLA",
+   "SOU A LUA QUE CLAREIA",
+   "REALIDADE DE UM SONHO QUE VAGUEIA",
+   "SOU ILUSÃO",
+   "SOU O SAMBA PÉ NO CHÃO",
+   "SOU FEITO O CIRCO QUE ABRIGA A ALEGRIA",
+   "NO PICADEIRO SOU PALHAÇO PRA VOCÊ",
+   "SOU A CRIANÇA",
+   "A RAZÃO DO BEM VIVER",
+   "VOU SONHAR BEM ALTO",
+   "ESQUECENDO A MADAME INFLAÇÃO",
+   "O JOGO ESTÁ NO ASFALTO",
+   "ABRAÇANDO A SENHORA ILUSÃO",
+   "LÁ-LÁ-LAIÁ-LÁ-LÁ-LÁ",
+   "LÁ-LÁ-LAIÁ-LÁ-LÁ ILUSÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Mestre-Sala: Euclides",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 3ª colocada no Grupo Especial (à época, Grupo 1) com 284,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1983/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1983",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1983\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1983)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1535",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1535"
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",

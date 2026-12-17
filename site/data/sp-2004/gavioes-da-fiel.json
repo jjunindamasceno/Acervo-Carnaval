@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Ronaldo Pinto",
  "cores": [
   "#111111",
   "#ffffff"
@@ -15,7 +15,16 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Carnavalesco",
+  "Carnavalesco: Roberto Zanieschi",
+  "Nós, da Gaviões da Fiel, escolhemos para homenagear São Paulo, não um personagem, mas uma atitude que parece estar na raiz do povo paulistano: a Revolução, no sentido mais amplo de seu significado, o de mudar, transformar, alterar profundamente as condições vigentes, sejam as econômicas, os costumes, as idéias, as opiniões de um povo. Veremos os atos revolucionários como uma alavanca, uma força motriz que fez com que São Paulo se tornasse um país dentro do nosso Brasil, este gigante de proporções continentais.",
+  "A Revolução Agrícola com o Ciclo do Café, que deslocou para São Paulo o centro econômico do país, antes situado nas Minas Gerais, e alavancou o crescimento do Estado e a abertura do país para grandes levas de emigrantes; a Revolução Industrial, que desde o fim da primeira Guerra Mundial tomou impulso e, com a formação do Parque Industrial de São Paulo, a produção industrial passou a ser maior que a agrícola; a Revolução Política, agitada pelas precárias condições de vida dos explorados operários, em sua maioria estrangeiros, que deflagrou o movimento anarquista, a greve geral que paralisou São Paulo, a fundação do Partido Comunista de São Paulo, e a fundação do Partido Democrático que, amplamente ligado aos ideais do tenentismo, passa a ser um foco revolucionário e aglutina ao seu redor as oposições dos outros estados, passando a unificar as oposições diversas no Partido Democrático Nacional, culminando na criação da Aliança Liberal; a Revolução Constitucionalista é deflagrada e a união dos paulistanos assombra o país com a campanha do Ouro para o bem de São Paulo, ouro utilizado para financiar a guerra de libertação do Estado, que termina a 2 de outubro com a derrota paulista.",
+  "Mas, a derrota na guerra não arrefeceu o ânimo do povo paulistano que desenvolveu uma consciência política que se propagou além das fronteiras do Estado e alcançou todo o território nacional, estabelecendo uma política mais democrática e solidária; a Revolução Artística não será esquecida, sendo mostrada principalmente, através dos manifestos artísticos da Semana de Arte Moderna de 22, que fez ruir as velhas formas acadêmicas depois de beber a cultura européia em controvérsia a outro movimento artístico de muita força: o chamado Verdamarelismo que ataca o movimento antropofágico, acusando-o de ver a nossa terra e por conseqüência interpreta-la com olhos de turista.",
+  "Essa disputa divide São Paulo em antropófagos e nacionalistas e, mais uma vez, essa celeuma vai se espalhar pelo Brasil revolucionando a Arte; a Revolução Operária será mostrada através das forças sindicais dos metalúrgicos do ABC cujas decisões alcançaram âmbito nacional nas mais diversas áreas como a econômica e principalmente mudando a história política do país, produzindo em sua efervescência o primeiro presidente operário do Brasil; a Revolução Científica que levou o país a ser o único a mapear o Genoma causador do câncer, cuja pesquisa se dá na USP e, sem dúvida, aliada a todas as outras pesquisas realizadas para o mapeamento total do genoma humano, será a grande revolução nos tratamentos médicos por vir; e, dentre tantas outras revoluções que serão mostradas, a nossa Revolução Corinthiana, a que toca o coração Corinthiano: a revolução que fez com que um pequeno grupo de torcedores descontente se unisse em prol de um único ideal, ver seu time recolocado em seu honroso lugar de time batalhador e Campeão, depois de anos de derrotas e administrações equivocadas.",
+  "Este pequeno grupo resolveu dar um basta e criou a que hoje é a maior torcida organizada do mundo: a Gaviões da Fiel Torcida, que em 3 décadas de história tem como lema Lealdade, Humildade e Procedimento e em seu critério maior, luta sempre em prol do Glorioso Corinthians. Somos revolucionários sim, e movidos por ideais e paixões, fundamos o Grêmio Gaviões da Fiel Torcida.",
+  "`Hoje Revolucionar, eu vou...`"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +33,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Binho/ Claudinho",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Binho/ Claudinho",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "VIAJEI E VOEI",
+   "E ENCONTREI NESSA CIDADE",
+   "IDÉIAS E PAIXÕES, REVOLUÇÕES POR LIBERDADE",
+   "O ELDORADO SONHADO DESPERTA A COBIÇA... POR NOSSO TESOURO",
+   "A PROTEÇÃO VEM DA FÉ",
+   "E O ÍNDIO AGRADECE, OBRIGADO JOSÉ",
+   "O BANDEIRANTE EXPLOROU E O BARÃO PLANTOU... O OURO NEGRO",
+   "E O ESTADO CRESCEU, O MUNDO ENTÃO CONHECEU",
+   "O GRANDE CENTRO DE UM PAÍS EM MOVIMENTO",
+   "E NO DECORRER DESSA VIAGEM",
+   "O PENSAMENTO SEGUE EM OUTRAS DIREÇÕES",
+   "GREVE, DEMOCRACIA",
+   "QUEM SABE UM DIA COMANDAR ESSA NAÇÃO",
+   "EU QUERO É COMER... DA ARTE NACIONAL",
+   "DESFRUTAR DESSA CULTURA",
+   "E ESQUECER A INFLUÊNCIA INTERNACIONAL",
+   "SURGIU O FUTEBOL, NASCERAM AS PAIXÕES",
+   "SOU GAVIÕES, EU SOU CORINTHIANS",
+   "O VERDADEIRO CAMPEÃO DOS CAMPEÕES",
+   "NINGUÉM VAI ME CALAR",
+   "NEM CONSEGUIR MUDAR",
+   "ESSE ORGULHO DE SER GAVIÃO",
+   "NESSE CARNAVAL MINHA EMOÇÃO",
+   "É SER FIEL DE CORAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Roberto Szaniecki",
+   "Nº de Alas: 29",
+   "Presidente: Ronaldo Pinto",
+   "Mestre de Bateria: Mestre Chulé e Mestre Zoinho",
+   "Intérprete: Ernesto Teixeira",
+   "Rainha de Bateria: Juliana Oliveira Lima",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 16ª colocada no Grupo Especial com 185,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/2004/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2004",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2004\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2004)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=529",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=529",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=529"
  },
  "noite": "2004-02-20",
  "noiteNome": "Sexta-feira, 20/02/2004",

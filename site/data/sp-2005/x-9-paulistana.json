@@ -2,7 +2,7 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "José Manoel Gaspar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: COMPOSITORES: Armenio Poesia/ Diego Poesia/ Chocolate/ Eric Lisboa/ Marcio André",
+   "Intérprete: Royce do Cavaco e Edson Dino"
+  ],
+  "autores": "COMPOSITORES: Armenio Poesia/ Diego Poesia/ Chocolate/ Eric Lisboa/ Marcio André",
+  "interprete": "Royce do Cavaco e Edson Dino",
+  "letra": [
+   "A POESIA VEM NO VENTO",
+   "SOPRANDO AMORES LÁ DO SUL",
+   "VEM COM DOIS MENINOS PASSARINHOS",
+   "VOZES DE UM CANTO EM COMUM",
+   "PAI, SUAS CANÇÕES E LIÇÕES EU DECOREI",
+   "NAS SUAS LUTAS E SONHOS EU ME ESPELHEI",
+   "POEIRAS DE UM CAMINHÃO, VIOLAS E VIOLÕES",
+   "FOGUEIRAS E RECORDAÇÕES...",
+   "VOEI, CANTEI, PELOS PALCOS, PELO CHÃO DO MEU PAÍS",
+   "E NAS LONAS DA ILUSÃO, FUI CALOURO E APRENDIZ",
+   "CANTEI, VOEI, DE TANTO AMOR A FÉ NÃO SE DESFEZ",
+   "TOCOU NO RÁDIO E NO MEU CORAÇÃO: \"TENTE OUTRA VEZ\"",
+   "É BAILÃO, É RODEIO",
+   "UM FIO DE CABELO NO MEU PALETÓ",
+   "NA PALMA DA MÃO EU TAMBÉM TÔ NO MEIO",
+   "COM CHITÃOZINHO E XORORÓ",
+   "ALÔ, COWBOY DO ASFALTO É PURA EMOÇÃO",
+   "CHEIA DE CHARME, EU QUERO BIS",
+   "BRINCAR DE SER FELIZ!",
+   "CUIDAR DOS FILHOS DESSE MUNDO",
+   "RECOMEÇAR NO RANCHO FUNDO",
+   "ONDE CANTA A MAJESTADE, O SABIÁ",
+   "SÃO EVIDÊNCIAS, CORPO E ALMA",
+   "MEU IRMÃO, MEU PAR",
+   "PORQUE NASCEMOS PRA CANTAR!",
+   "MEU CORAÇÃO É SERTANEJO",
+   "ESSA DUPLA ME FASCINA",
+   "CANTA X-9, QUE A ZONA NORTE",
+   "É 100% ADRENALINA!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Lucas Pinto",
+   "Presidente: José Manoel Gaspar",
+   "Mestre de Bateria: Mestre Augusto e Mestre Tornado",
+   "Intérprete: Royce do Cavaco e Edson Dino",
+   "Mestre-Sala: Moreno Mathias",
+   "Porta-bandeira: Vivi",
    "Resultado: 2ª colocada no Grupo Especial"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/2005/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2005",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2005\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2005)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=130",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=130"
  },
  "noite": "2005-02-05",
  "noiteNome": "Sábado, 05/02/2005",

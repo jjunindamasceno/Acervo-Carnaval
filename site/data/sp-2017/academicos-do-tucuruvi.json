@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tucuruvi",
  "slug": "academicos-do-tucuruvi",
  "nomeLivro": "Acadêmicos do Tucuruvi",
- "presidente": "",
+ "presidente": "Hussein Abdo ElSelam - \"Seu Jamil\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "Eu sou a Arte: Meu palco é a rua",
- "carnavalesco": "",
+ "carnavalesco": "Wagner Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Carlos Junior/ Fabiano Sorriso/ Márcio André/ Marcos Vinicius/ Wellington da Padaria/ Beto Rocha/ Biel",
+   "Intérprete: Alex Soares"
+  ],
+  "autores": "Carlos Junior/ Fabiano Sorriso/ Márcio André/ Marcos Vinicius/ Wellington da Padaria/ Beto Rocha/ Biel",
+  "interprete": "Alex Soares",
+  "letra": [
+   "EU VOU REVELAR",
+   "A MINHA HISTÓRIA DE INSPIRAÇÃO",
+   "O HOMEM DESENHOU NA PEDRA",
+   "SUA FORMA DE EXPRESSÃO",
+   "O TEMPO TRAZ NO VENTO A POESIA",
+   "NO OLIMPO A CHAMA ACENDEU",
+   "PEÇAS TEATRAIS, CENAS VISUAIS",
+   "UMA SOCIEDADE ALTERNATIVA",
+   "DESABAFA EM CALÇADAS MARGINAIS",
+   "DESAFIEI REINOS E LEIS",
+   "PRO DESESPERO DO BURGUÊS",
+   "O SALTIMBANCO A DEBOCHAR",
+   "FEZ O NOBRE ENLOUQUECER!",
+   "TODO POVO GARGALHAR!",
+   "NAS ESQUINAS ME TRANSFORMEI",
+   "CANTEI E DANCEI PELO MUNDO",
+   "SOU UMA VOZ A GRITAR, HIP HOP NO AR",
+   "HERANÇA DOS GUETOS",
+   "AQUI EM SAMPA A \"CAMINHADA\" CONTINUA",
+   "NAS QUEBRADAS, PELAS RUAS",
+   "TRAÇOS COLORIDOS, MENTES GENIAIS",
+   "SOU LUZ QUE ILUMINA A CIDADE",
+   "ESTRELA DA COMUNIDADE",
+   "PRESENÇA IMORTAL, NO PALCO DO MEU CARNAVAL!",
+   "MODÉSTIA A PARTE SOU EXEMPLO DE UNIÃO",
+   "FAÇO DA ARTE MINHA PRÓPRIA TRADUÇÃO",
+   "EU VOU ME EMOCIONAR, AO VER VOCÊ APLAUDIR",
+   "\"É NÓIS\", TUCURUVI!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Wagner Santos",
+   "Presidente: Hussein Abdo ElSelam - \"Seu Jamil\"",
+   "Diretor de Carnaval: Comissão de Carnaval",
+   "Diretoria de Harmonia: Serginho Oliveira e Ricardinho",
+   "Mestre de Bateria: Mestre Guma Sena",
+   "Intérprete: Alex Soares",
+   "Coreógrafo da Comissão de Frente: Cheila Fusco",
+   "Mestre-Sala: Kawan Alcides",
+   "Porta-bandeira: Waleska Gomes",
    "Resultado: 8ª colocada no Grupo Especial com 268,8 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/9/samba/2017/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2017",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2017\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2017)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23686",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23686"
  },
  "noite": "2017-02-24",
  "noiteNome": "Sexta-feira, 24/02/2017",

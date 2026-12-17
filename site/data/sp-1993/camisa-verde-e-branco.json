@@ -2,13 +2,13 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Magali dos Santos",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Talismã",
- "carnavalesco": "",
+ "carnavalesco": "Augusto de Oliveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Carica/ Soró/ Luisinho Sp",
+   "Intérprete: Juscelino"
+  ],
+  "autores": "Carica/ Soró/ Luisinho Sp",
+  "interprete": "Juscelino",
+  "letra": [
+   "QUEM VAI QUERER COMPARTILHAR",
+   "DESSA FELICIDADE?",
+   "EU DEMOREI A ACREDITAR",
+   "MAS ELA EXISTE DE VERDADE",
+   "GUARDO EM MIM",
+   "E ENERGIA DA LUZ DO MEU TALISMÃ",
+   "COM ESSE MEU TREVO",
+   "ESPALHO ALEGRIA",
+   "E SOLTO POESIA DE MANHÃ",
+   "EU JAMAIS PODIA IMAGINAR",
+   "QUE A FERRADURA ATRÁS DA PORTA",
+   "QUE VOVÓ DEIXOU ERA PRA SORTE ENTRAR",
+   "EU NUNCA LARGUEI DA MEDALHINHA",
+   "TENHO DESDE CRIANCINHA",
+   "MINHA FÉ PRA ME AJUDAR",
+   "MAS OLHO GRANDE NAS COISAS DA GENTE",
+   "NOS IMPEDE DE IR EM FRENTE",
+   "DEBANDA PRA LÁ",
+   "O O O O BAIANA",
+   "CONTRA O MAL OLHADO TEM SEU PATUÁ",
+   "O MUNDO DE HOJE PRECISA",
+   "VESTIR A CAMISA DA VERDE ESPERANÇA",
+   "A NOSSA ALIANÇA COM A LIBERDADE",
+   "VEM DA AMAZÔNIA, O NOSSO PULMÃO",
+   "O AMULETO VERDE DA RESPIRAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Augusto de Oliveira",
+   "Nº de Componentes: 3500",
+   "Nº de Alas: 17",
+   "Presidente: Magali dos Santos",
+   "Mestre de Bateria: Mestre Neno",
+   "Intérprete: Juscelino",
+   "Coreógrafo da Comissão de Frente: Teresa Santos",
+   "Rainha de Bateria: Milene Macedo",
+   "Mestre-Sala: Gabi",
+   "Porta-bandeira: Vivi Martins",
    "Resultado: 1ª colocada no Grupo Especial com 100,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/16/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1626",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1626"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

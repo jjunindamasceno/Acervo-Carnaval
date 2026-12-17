@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Eduardo dos Santos",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Maranhão, os tambores vão ecoar na terra da encantaria",
- "carnavalesco": "",
+ "carnavalesco": "Wagner Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,75 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Fabiano Tennor, Mike e Luiz Ramos",
+   "Intérprete: Celson Mody - \"Celsinho\""
+  ],
+  "autores": "Fabiano Tennor, Mike e Luiz Ramos",
+  "interprete": "Celson Mody - \"Celsinho\"",
+  "letra": [
+   "NO MAR! FOI NO BALANÇO DO MAR",
+   "QUE O SONHO APORTOU NA ILHA DA MAGIA",
+   "LÁ TEM PALMEIRA ONDE CANTA O SABIÁ",
+   "O SOL NAMORA A BELEZA DO LUGAR",
+   "CENÁRIO DE POESIA",
+   "TANTAS BATALHAS NESSE TORRÃO",
+   "HERANÇA DE LUTA, CULTURA E AMOR",
+   "ÔÔÔÔ, O NEGRO TANTO CLAMOU",
+   "A LIBERDADE AOS PÉS DO SENHOR",
+   "Ô LUAR, Ô LUAR",
+   "DEIXA A GIRA GIRAR... CRIOULA",
+   "HOJE TEM CANJERÊ, FEITIÇARIA, Ô",
+   "JÊJE-NAGÔ, KAÔ MEU PAI XANGÔ",
+   "Ê, TEM CANTORIA! EITA POVO FESTEIRO!",
+   "TEU FOLCLORE É TRADIÇÃO",
+   "Ê, CHORA VIOLA",
+   "PRETA VELHA CONTA HISTÓRIA, LENDAS DESSE CHÃO",
+   "O QUEBRA COCO IÁ IÁ",
+   "MATRACAS VÃO EMBALAR",
+   "BUMBA-MEU-BOI, MEU CAZUMBÁ",
+   "OUVINDO REGGAE DO BOM",
+   "É CARNAVAL, VEM CURTIR ESSE SOM",
+   "É EMOÇÃO, O MEU PAVILHÃO VAI GIRAR",
+   "NA TERRA DA ENCANTARIA",
+   "OS TAMBORES VÃO ECOAR",
+   "VIVA SÃO JOSÉ, VENHA ME VALER",
+   "ILU AYÊ, Ô, ILU AYÊ",
+   "TATUAPÉ NUMA LINDA PROCISSÃO",
+   "CANTA SUA HISTÓRIA... OH! MARANHÃO"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Wagner Santos",
+   "Presidente: Eduardo dos Santos",
+   "Mestre de Bateria: Mestre Higor",
+   "Intérprete: Celson Mody - \"Celsinho\"",
+   "Coreógrafo da Comissão de Frente: Leonardo Helmer",
+   "Rainha de Bateria: Andrea Capitulino",
+   "Mestre-Sala: Diego Campos",
+   "Porta-bandeira: Jussara Souza",
    "Resultado: 1ª colocada no Grupo Especial com 270 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/7/samba/2018/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2018",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2018\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2018)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23788",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23788"
  },
- "noite": "2018",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "2018-02-09",
+ "noiteNome": "Sexta-feira, 09/02/2018",
+ "ordem": 5
 }

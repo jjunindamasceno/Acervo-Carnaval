@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tucuruvi",
  "slug": "academicos-do-tucuruvi",
  "nomeLivro": "Acadêmicos do Tucuruvi",
- "presidente": "",
+ "presidente": "Hussein Abdo ElSelam - \"Seu Jamil\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "São Paulo dá Samba, Olha aí o Nosso Carnaval!",
- "carnavalesco": "",
+ "carnavalesco": "Marco Aurélio Ruffinn",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Leandrinho/ Pagodinho/ Luiz/ Gustavo",
+   "Intérprete: Fredy Vianna"
+  ],
+  "autores": "Leandrinho/ Pagodinho/ Luiz/ Gustavo",
+  "interprete": "Fredy Vianna",
+  "letra": [
+   "MEU CARNAVAL",
+   "HOJE VOU FALAR SÓ DE VOCÊ",
+   "HERDADO DOS COLONIZADORES",
+   "TE CRIEI, TE FIZ CRESCER",
+   "RELEMBRO DAS PRIMEIRAS FANTASIAS",
+   "E AS BATALHAS DE CONFETE E SERPENTINA",
+   "O POVO TE AMOU E TE ELEGEU",
+   "TE FEZ CHEGAR AO APOGEU",
+   "OI JOGA ÁGUA DE CHEIRO, AMOR, AMOR",
+   "PRA RELEMBRAR DO SALÃO, EU TÔ QUE TÔ",
+   "POR MINHAS VEIAS CONQUISTOU SEU CORAÇÃO",
+   "VI CHEGAR UM BATUQUE... DA ÁFRICA",
+   "ENVOLVENTE ME FEZ ENLOUQUECER",
+   "UM CANTO DIFERENTE SE AGIGANTOU",
+   "E A ALEGRIA SE MULTIPLICOU",
+   "NEGRO MOSTRA COMO É QUE É",
+   "E AS MULATAS DIZENDO NO PÉ... TOCAM ZOEIRA",
+   "É A CIDADE CAINDO NO SAMBA",
+   "APRENDENDO EM ESCOLAS DE BAMBA",
+   "QUE O SONHO DEIXOU DE SER BRINCADEIRA",
+   "SE ENGANOU, OLHA AÍ,",
+   "NÃO SOU UM TÚMULO, EU SOU FELIZ",
+   "GANHEI UM PALCO PRA PROVAR MINHA RAIZ",
+   "DEIXEI DE SER MARGINAL",
+   "SEGUI OUTRA DIRETRIZ",
+   "MEU SAMBA HOJE É O ORGULHO DO PAÍS",
+   "VEM TUCURUVI",
+   "BRILHAR NO PÓLO CULTURAL",
+   "FAZ RESPLANDECER, ESTREMECER",
+   "A ESTRELA DO MEU CARNAVAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Marco Aurélio Ruffinn",
+   "Presidente: Hussein Abdo ElSelam - \"Seu Jamil\"",
+   "Mestre de Bateria: Mestre Jorjão",
+   "Intérprete: Fredy Vianna",
+   "Mestre-Sala: Daniel",
+   "Porta-bandeira: Zélia",
    "Resultado: 10ª colocada no Grupo Especial com 192,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/9/samba/2001/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2001",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2001\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2001)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=925",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=925"
  },
  "noite": "2001-02-24",
  "noiteNome": "Sábado, 24/02/2001",

@@ -2,13 +2,13 @@
  "nome": "Dragões da Real",
  "slug": "dragoes-da-real",
  "nomeLivro": "Dragões da Real",
- "presidente": "",
+ "presidente": "Renato Remondini Rodrigues - \"Tomate\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "África - Uma constelação de reis e rainhas",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Freitas",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Igor Federal/ Vaguinho/ Mike Cândido/ Afonsinho BV/ Luizinho Ramos/ Helber Medeiros/ Thiago SP/ Renne Campos/ Rodrigo Atração/ Darlan Alves/ Jairo Cruz/ Marcelo Adnet/ Tigrão",
+   "Intérprete: Renê Sobral"
+  ],
+  "autores": "Igor Federal/ Vaguinho/ Mike Cândido/ Afonsinho BV/ Luizinho Ramos/ Helber Medeiros/ Thiago SP/ Renne Campos/ Rodrigo Atração/ Darlan Alves/ Jairo Cruz/ Marcelo Adnet/ Tigrão",
+  "interprete": "Renê Sobral",
+  "letra": [
+   "Ê LAROYÊ MOJUBA",
+   "ABRA OS CAMINHOS PARA A NEGRA VOZ",
+   "COROADA EM CADA UM DE NÓS",
+   "SOBERANA ÁFRICA!",
+   "A PASSARELA É O TERREIRO",
+   "E MEU PAVILHÃO, O MANTO ANCESTRAL",
+   "RELUZ NO VENTRE DA VIDA",
+   "A PELE RETINTA EM RITUAL",
+   "NO CÉU DE ESTRELAS UM LEGADO",
+   "SAGRADO E DE FÉ",
+   "PRA EXALTAR O CONTINENTE: AXÉ!",
+   "ÁFRICA DE MAMA Ê Ê Ô",
+   "ILU AYÊ… Ô ÁFRICA!",
+   "DE REIS E RAINHAS E GRANDES REINADOS",
+   "QUE A HISTÓRIA NUNCA QUIS CONTAR",
+   "MOSTRARAM PARA O MUNDO VIRTUDES E NOBREZA",
+   "GENEROSIDADE, O CERNE DA RIQUEZA",
+   "FIZERAM JUSTIÇA... OUVIR É ACOLHER",
+   "A DIPLOMACIA É O SABER",
+   "FARAÓ MULHER!",
+   "PODER... ALÉM DA SEDUÇÃO",
+   "A PAZ... VEM DA REFLEXÃO",
+   "“TEMOS UM SÓ PAI, SOMOS IRMÃOS”",
+   "CONQUISTAS DE ESPÍRITOS GUERREIROS",
+   "GARRA, LUTA E VALENTIA",
+   "O LUXO VISITA A SABEDORIA",
+   "CORAGEM, RESISTÊNCIA, COMUNIDADE",
+   "AFRICANIDADE!",
+   "É O POVO, É O GUETO A FORÇA DO MEU CANTAR TAMBORES VÃO ECOAR: DRAGÕES VAI TER KIZOMBA, LUZ QUE EMANA CANTO GUERREIRO, ALMA AFRICANA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Freitas",
+   "Presidente: Renato Remondini Rodrigues - \"Tomate\"",
+   "Diretor de Carnaval: Márcio Santana",
+   "Diretoria de Harmonia: Rogério Félix",
+   "Mestre de Bateria: Mestre Klemen Gioz",
+   "Intérprete: Renê Sobral",
+   "Coreógrafo da Comissão de Frente: Ricardo Negreiros",
+   "Mestre-Sala: Rubens de Castro",
+   "Porta-bandeira: Janny Moreno",
    "Resultado: 2ª colocada no Grupo Especial com 270,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/40/samba/2024/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2024",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2024\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2024)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14803",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14803"
  },
  "noite": "2024-02-09",
  "noiteNome": "Sexta-feira, 09/02/2024",

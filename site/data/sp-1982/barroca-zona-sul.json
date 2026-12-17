@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Osmar Cezar de Carvalho",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,30 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Cid",
+   "Intérprete: Jeremias"
+  ],
+  "autores": "Cid",
+  "interprete": "Jeremias",
+  "letra": [
+   "MAS FALANDO EM FUTEBOL",
+   "HOJE NÓS TEMOS A BATALHA DOS HERÓIS",
+   "ATRAVÉS DOS TEMPOS",
+   "O MUNDO PAROU PARA VER A PERFEIÇÃO",
+   "DESTAQUE BRASIL FUTEBOL",
+   "A BARROCA APRESENTA NOSSA SELEÇÃO",
+   "DESDE OS TEMPOS DE REINADO",
+   "FUTEBOL JÁ ERA ANIMADO",
+   "POR UM TAL DE MISTER JOHN",
+   "NA INGLATERRA CHARLES MILLER EVOLUIU",
+   "IMPLANTANDO O FUTEBOL",
+   "NO NOSSO QUERIDO BRASIL",
+   "DAÍ PRÁ FRENTE VIERAM AS COMPETIÇÕES",
+   "QUE NO MUNDO AGORA É",
+   "ESPORTE DAS MULTIDÕES",
+   "ENTRE PLUMAS E FANTASIAS",
+   "MOSTRAREI",
+   "AS GLÓRIAS DO NOSSO FUTEBOL",
+   "E A COROA JUNTAMENTE COM O SEU REI",
+   "FUTEBOL GRANDE PAIXÃO",
+   "BRASIL DE CRAQUES DE EXPORTAÇÃO",
+   "AVANTE MEU BRASIL NESTE GRAMADO",
+   "QUE HOJE É O MAIS COTADO",
+   "EM SE TRATANDO DE SELEÇÃO",
+   "A META É O GOL PARA A CONQUISTA",
+   "E AS TORCIDAS PAULISTAS",
+   "ESPERAM PARA FESTEJAR",
+   "CARNAVAL... TRADIÇÃO",
+   "BRASIL! BRASIL! BRASIL!",
+   "EXALTAREMOS PELO TETRA CAMPEÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Osmar Cezar de Carvalho",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Jeremias",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 81,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1982/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1982",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1982\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1982)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=608",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=608"
  },
- "noite": "1982",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1982-02-21",
+ "noiteNome": "Domingo, 21/02/1982",
+ "ordem": 7
 }

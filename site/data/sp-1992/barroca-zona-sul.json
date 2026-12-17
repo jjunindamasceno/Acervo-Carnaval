@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Geraldo Sampaio Neto - \"Borjão\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,28 +24,64 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Silvio Modesto/ Maurão/ Pita/ Lorinho/ Marcinho Zona Sul/ Cajá",
+   "Intérprete: Trhu"
+  ],
+  "autores": "Silvio Modesto/ Maurão/ Pita/ Lorinho/ Marcinho Zona Sul/ Cajá",
+  "interprete": "Trhu",
+  "letra": [
+   "E NA GIRA DE EXÚ",
+   "NO REINADO DE OBÁ",
+   "DE ROMA NEGRA TENHO HISTÓRIA PRA CONTAR",
+   "ABRE ALAS SEU EXÚ",
+   "QUE AS BAIANAS VÃO RODAR",
+   "OI CORRE GIRA QUE A BARROCA VEM MOSTRAR",
+   "OH! QUANTA RIQUEZA, QUE ESPLENDOR",
+   "ESCULTURANDO Ó QUE BELEZA",
+   "A ARTE QUE O NEGRO CRIOU",
+   "COM TALENTO TRABALHAVA",
+   "GUARDAVA EM SEGREDO SEU VALOR",
+   "ESCULPIA EM MADEIRA E MARFIM",
+   "LINDAS MÁSCARAS NUM TOQUE BRONZEOU Ô Ô",
+   "BRASIL, BRASIL",
+   "NESTE SOLO ELE PISOU",
+   "TROUXE A CULTURA DE OYÓ PRA SALVADOR",
+   "E NA BAHIA",
+   "QUE MÃE ANINHA ROMA NEGRA BATIZOU, SALVADOR",
+   "DEU AXÉ MESTRE DIDI FILHO DE OXOSSI (E DE XANGÔ)",
+   "GRANDE ARTISTA CONSAGRADO",
+   "BELA ARTE DO PASSADO",
+   "MESTRE VALENTIM QUEM RENOVOU",
+   "E HOJE A ZONA SUL ESFUZIANTE",
+   "MODERNIZA A ELEGANTE",
+   "A ARTE QUE O NEGRO CRIOU Ô Ô."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Geraldo Sampaio Neto - \"Borjão\"",
+   "Mestre de Bateria: Mestre Bolão",
+   "Intérprete: Trhu",
    "Resultado: 9ª colocada no Grupo Especial com 264,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1992/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1992",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1992\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1992)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=618",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=618"
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",

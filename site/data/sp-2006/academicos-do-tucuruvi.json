@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Tucuruvi",
  "slug": "academicos-do-tucuruvi",
  "nomeLivro": "Acadêmicos do Tucuruvi",
- "presidente": "",
+ "presidente": "Hussein Abdo ElSelam - \"Seu Jamil\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -15,7 +15,13 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Carnavalesco",
+  "Carnavalesco: Eduardo Caetano",
+  "Esse enredo é uma homenagem ao AGRICULTOR e ao HOMEM DO CAMPO, pois enquantos dormimos, esses homens estão cuidando da nossa plantação com fé, carinho e amor. São também os responsáveis pelo crescimento econômico e pela exportação, abrindo fronteiras ao mundo inteiro, dos nossos mais selecionáveis produtos agrícolas.",
+  "Também a religiosidade e a forma criativa, que chamamos de artes, que o HOMEM DO CAMPO desenvolve, através dos cursos realizados pelo SENAR.",
+  "Também prestaremos uma homenagem ao mais importante HOMEM da agricultura de São Paulo, Dr. Fábio Meirelles, homem da mais pura fé e exemplo de brasilidade."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +30,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Luis ferracini/ Murillo TK/ Didi Pinheiro/ Luis Carlos",
+   "Intérprete: Fred Viana"
+  ],
+  "autores": "Luis ferracini/ Murillo TK/ Didi Pinheiro/ Luis Carlos",
+  "interprete": "Fred Viana",
+  "letra": [
+   "A paz e o amor, vamos plantar",
+   "Tucuruvi vem semear",
+   "De grão em grão, nessa colheita",
+   "É a fé do homem respeitando a natureza",
+   "Terra Mãe",
+   "Divina fonte de energia",
+   "Deusa Senhora dos grãos",
+   "Mistérios e Mitologia",
+   "Lua....que ilumina",
+   "Traga a magia de Deus Tupã....",
+   "O criador, nos deu a água, terra, fogo e o ar",
+   "Sabedoria para cultivar",
+   "O fruto de um novo amanhã",
+   "Parabéns à você",
+   "Que no Brasil fez nascer, um ideal",
+   "Homem da terra ensinou",
+   "De num sorriso brotou",
+   "O sonho virou Carnaval",
+   "Rompendo fronteiras",
+   "O agronegócio tem grande destaque",
+   "Levando ao mundo a nossa bandeira, com dignidade",
+   "Arando o campo do futuro",
+   "Ter mais vida e qualidade",
+   "Nossas raízes, \"brasilidade\"",
+   "Senhor, oh Senhor abençoado é o agricultor",
+   "Preservando essa riqueza",
+   "Tem no Biodíesel um Mundo mais feliz",
+   "Agricultura braço forte do País"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Eduardo Caetano",
+   "Presidente: Hussein Abdo ElSelam - \"Seu Jamil\"",
+   "Mestre de Bateria: Mestre Adamastor",
+   "Intérprete: Fred Viana",
+   "Mestre-Sala: Naldinho",
+   "Porta-bandeira: Thaís",
    "Resultado: 9ª colocada no Grupo Especial com 292,75 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/9/samba/2006/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2006\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2006)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21910",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21910",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21910"
  },
  "noite": "2006-02-25",
  "noiteNome": "Sábado, 25/02/2006",

@@ -1,0 +1,220 @@
+{
+ "ano": 1991,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1991-02-10",
+   "nome": "Domingo, 10/02/1991",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1991/resultado/",
+   "escolas": [
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Antes, durante e depois, o despertar do homem",
+     "carnavalesco": "Wani Araújo e Fernando Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Chico Mendes, o arauto da natureza",
+     "carnavalesco": "Ricardo Ferrador, Paulo Costa e Sônia Almeida",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "De bar em bar, Didi, um poeta",
+     "carnavalesco": "Ely Peron e Rogério Figueredo",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "O quê é que a banana tem?",
+     "carnavalesco": "Viriato Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Alice no Brasil das Maravilhas",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "As três rendeiras do universo",
+     "carnavalesco": "Ernesto Nascimento e Cláudia Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Brasil, brega e kitsch",
+     "carnavalesco": "Mário Monteiro",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Já vi este filme",
+     "carnavalesco": "Carlinhos Andrade, Roberto Costa e Cesar D’Azevedo",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "1991-02-11",
+   "nome": "Segunda-feira, 11/02/1991",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1991/resultado/",
+   "escolas": [
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Bravo, bravíssimo - Dercy, o retrato de um povo",
+     "carnavalesco": "Max Lopes e Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Terceiro milênio, em busca do juízo afinal",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Tá na mesa Brasil",
+     "carnavalesco": "Oswaldo Jardim",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Tributo à vaidade",
+     "carnavalesco": "Sílvio Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Chuê, chuá, as águas vão rolar",
+     "carnavalesco": "Renato Lage e Lílian Rabelo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Me masso se não passo pela Rua do Ouvidor",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Luiz Peixoto: e tome polca!",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "É por aí que eu vou",
+     "carnavalesco": "Ney Ayan",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

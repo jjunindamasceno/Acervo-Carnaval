@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,15 +24,45 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Edson Conceição"
+  ],
+  "autores": "Edson Conceição",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "VIVEU NOS TEMPOS BEM DISTANTES",
+   "QUANDO O CIRCO ERA ALEGRIA, SEM IDADE",
+   "ALADINO, QUE COM AS MÃOS E COM SEUS VERSOS",
+   "TRANSFORMAVA ILUSÃO EM REALIDADE",
+   "ELE ERA O REI DOS SALTIMBANCOS",
+   "QUE NAS \"SETE CARTAS LOUCAS\"",
+   "AFONSO SCHIMIDT IMORTALIZOU",
+   "UM DIA, DESCANSANDO SEU CANSAÇO",
+   "ENTRE A FERA E O PALHAÇO ELE DORMIU",
+   "NO MEU SONO, MIL DETALHES DE BELEZA",
+   "MILAGRE DA NATUREZA, VIU EM FESTA O BRASIL",
+   "PRAÇA ONZE, MIL PASTORAS DESFILAVAM EM RITUAL",
+   "GAUCHINHAS, MISTURAVAM \"MALAMBO\" COM PASSOS DE CARNAVAL",
+   "VITÓRIA-RÉGIA E FLORES DE QUATRO CANTOS",
+   "UIRAPURUS TÃO AFINADOS NOS SEUS CANTOS",
+   "BUMBA-MEU-BOI, MARCHA-RANCHO E LUNDU",
+   "CAPOEIRA, CANDOMBLÉ, MAXIXE, MARACATU",
+   "SOL A PINO, PELE SECA, PESCADOR DE MÃOS PRO CÉU",
+   "DÁ O PEIXE PRO MENINO, NA PUXADA DO XARÉU",
+   "SONHO É FESTA, SOBE O BALÃO",
+   "SONHO É NOITE, É SÃO JOÃO",
+   "HOJE SAUDAMOS ALADINO, QUE NO CIRCO TEVE UM SONHO GENIAL",
+   "RICO EM RIMA, RICO EM VERSOS, RICO EM MÃOS",
+   "VIU EM SONHO O BRASIL NO CARNAVAL",
+   "Ô RAIA O SOL, SUSPENDE A LUA",
+   "BOTA O PALHAÇO NO MEIO DA RUA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
    "Resultado: 3ª colocada no Grupo Especial (à época, Grupo 1) com 94,0 pontos"
   ]
  },
@@ -43,11 +73,13 @@
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1971",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1971\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1971)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1523",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1523"
  },
- "noite": "1971",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1971-02-21",
+ "noiteNome": "Domingo, 21/02/1971",
+ "ordem": 7
 }

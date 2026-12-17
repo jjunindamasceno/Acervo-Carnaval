@@ -2,7 +2,7 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulo Serdan de Aquino",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,76 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Thiago de Xangô/ Rafa do Cavaco/ Imperial/ Juninho Berin/ Chumbinho/ Sebastião",
+   "Intérprete: Vagner Mariano - \"Vaguinho\""
+  ],
+  "autores": "Thiago de Xangô/ Rafa do Cavaco/ Imperial/ Juninho Berin/ Chumbinho/ Sebastião",
+  "interprete": "Vagner Mariano - \"Vaguinho\"",
+  "letra": [
+   "VERDADEIRO ORGULHO DE UM POVO",
+   "DERRAMO SOBRE A NOITE A LUZ DO DIA",
+   "DESPERTO O UNIVERSO COM UM SOPRO DE AMOR",
+   "SOU EU O CRIADOR DE TODA A VIDA",
+   "O HOMEM FIZ SURGIR",
+   "EVOLUIR EM NOVIDADES GENIAIS",
+   "EUREKA!! ENCONTREI A EXPLICAÇÃO",
+   "COM O PODER DE MUDAR “IMPRIMI” MEU CAMINHAR",
+   "“ORIENTEI” CAMINHOS, “CONTEI CADA SEGUNDO”",
+   "O RENASCIMENTO FOI INSPIRAÇÃO",
+   "PARA O MAIOR GÊNIO DO MUNDO",
+   "VEM QUE EU FAÇO SE “MOVER”",
+   "E TRAGO O MUNDO ATÉ VOCÊ",
+   "VEM VOAR, SONHAR",
+   "“BRINCAR DE DEUS”, PODER CURAR",
+   "NA ENERGIA QUE FAZ CLAREAR!",
+   "“DESCREVI” UM GRANDE AMOR",
+   "“MODELEI”, FIZ ENCANTAR",
+   "SE PINTEI TAMBÉM A DOR",
+   "MIL NOTAS MUSICAIS EU “PROJETEI” NO AR",
+   "ARTE OU LOUCURA O QUE SERÁ?",
+   "SER SURREAL... PODER INVENTAR",
+   "UM MUNDO SEM ÓDIO E RANCOR",
+   "ONDE O MAIOR VALOR SEJA SE EXPRESSAR",
+   "“LARGUEM MINHA FANTASIA” EU QUERO SAMBAR",
+   "NA FELICIDADE DE UM NOVO AMANHÃ",
+   "UM GRITO ECOOU: É CAMPEÃ!!!",
+   "É VERDE O SANGUE QUE CORRE NA VEIA",
+   "MANCHA, ETERNA GUERREIRA",
+   "UMA IDÉIA GENIAL",
+   "BRILHANDO NESSE CARNAVAL!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Fernando Dias",
+   "Nº de Componentes: 3500",
+   "Nº de Alas: 25",
+   "Presidente: Paulo Serdan de Aquino",
+   "Mestre de Bateria: Mestres Caju e Mestre Moleza",
+   "Intérprete: Vagner Mariano - \"Vaguinho\"",
+   "Rainha de Bateria: Viviane Araújo",
+   "Mestre-Sala: Fabiano Dourado",
+   "Porta-bandeira: Jéssica Gioz",
    "Resultado: 4ª colocada no Grupo Especial com 268,75 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/21/samba/2011/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2011",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2011\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2011)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23180",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23180"
  },
  "noite": "2011-03-04",
  "noiteNome": "Sexta-feira, 04/03/2011",

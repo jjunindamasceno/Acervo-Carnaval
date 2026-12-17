@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Antônio Alan Souza Silva - \"Donizete\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,29 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Dentinho do Morro/ Batata/ Grandão/ Max/ Magrão R1/ Mariano Araújo/ Luciano Rosa/ Netinho",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Dentinho do Morro/ Batata/ Grandão/ Max/ Magrão R1/ Mariano Araújo/ Luciano Rosa/ Netinho",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "VAI MEU GAVIÃO...",
+   "CANTANDO A SAGA DO MENINO SONHADOR",
+   "UM FILHO DO SERTÃO, CABRA DA PESTE... IRMÃO",
+   "QUE DEUS PAI ILUMINOU!",
+   "TROUXE NO SANGUE A CORAGEM, A FÉ",
+   "O PODER REGENDO SEU DESTINO!",
+   "NA CIDADE GRANDE A ESPERANÇA... O FUTURO PROMISSOR!",
+   "TRAÇOU SEU CAMINHO",
+   "CRSCEU FOI À LUTA... PRA VENCER",
+   "E O SONHO SE TORNA REAL",
+   "LUIZ INÁCIO O OPERÁRIO NACIONAL!",
+   "COMPANHEIRO FIEL... POR LIBERDADE",
+   "NA CORRENTE DO BEM... CONTRA A MALDADE!",
+   "ELO FORTE DA DEMOCRACIA",
+   "A LUZ DA NOSSA ESTRELA GUIA!",
+   "VIU... NO CORAÇÃO DO BRASIL",
+   "TANTA DESIGUALDADE",
+   "O RETRATO DA REALIDADE",
+   "A UTOPIA BUSCANDO A DIGNIDADE!",
+   "SOLTA GRITO DA GARGANTA E VEM COMEMORAR",
+   "A SOBERANIA POPULAR",
+   "FELICIDADE...",
+   "O POVO UNIDO VENCEU",
+   "A CIDADANIA RESPLANDECEU",
+   "UMA NOVA ERA ACONTECEU!",
+   "EU SOU DA NAÇÃO... SOU VALENTE E FESTEIRO",
+   "CORINTHIANO LOUCAMENTE APAIXONADO!",
+   "EM ORAÇÃO A SÃO JORGE GUERREIRO",
+   "PEÇO QUE O BRASILEIRO SEJA SEMPRE ABENÇOADO"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
-   "Carnavalesco: Comissão de Carnaval (Delmo Moraes, Igor Carneiro e Fábio Lima)",
+   "Carnavalesco: Delmo Moraes, Igor Carneiro e Fábio Lima",
+   "Presidente: Antônio Alan Souza Silva - \"Donizete\"",
+   "Mestre de Bateria: Mestre Pantchinho",
+   "Intérprete: Ernesto Teixeira",
+   "Rainha de Bateria: Tati Minerato",
+   "Mestre-Sala: Bozó",
+   "Porta-bandeira: Gisleine",
    "Resultado: 9ª colocada no Grupo Especial com 159,3 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/2012/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2012",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2012\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2012)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23264",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23264"
  },
  "noite": "2012-02-18",
  "noiteNome": "Sábado, 18/02/2012",

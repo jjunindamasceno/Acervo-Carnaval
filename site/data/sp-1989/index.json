@@ -6,82 +6,22 @@
  "nota": "",
  "noites": [
   {
-   "id": "1989",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1989-02-04",
+   "nome": "Sábado, 04/02/1989",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1989",
    "escolas": [
     {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Quem Gasta Tudo Num Dia, No Outro Assovia",
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "Trêis Vêis Salve a Esperança",
      "carnavalesco": "",
      "cores": [
-      "#0b7a3b",
+      "#3a3a3a",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "Os Sete Tronos dos Divinos Orixás",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
-      "#1f4fa8"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "Vera Cruz, \"a Vedete dos Anos 50\"",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#e85d9e"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "Escreveu Não Leu o Palco é Meu",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Eu Tenho Origem",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "Seiva Dia Vida - Thermas",
-     "carnavalesco": "",
-     "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
      "slug": "leandro-de-itaquera",
@@ -93,7 +33,19 @@
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 2
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Vera Cruz, \"a Vedete dos Anos 50\"",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 3
     },
     {
      "slug": "barroca-zona-sul",
@@ -105,31 +57,79 @@
       "#1f4fa8"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Os Sete Tronos dos Divinos Orixás",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
     },
     {
      "slug": "academicos-do-tucuruvi",
      "nome": "Acadêmicos do Tucuruvi",
      "enredo": "Esperança de um Povo",
-     "carnavalesco": "",
+     "carnavalesco": "Mozar",
      "cores": [
       "#c8102e",
       "#1f4fa8"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 6
     },
     {
-     "slug": "passo-de-ouro",
-     "nome": "Passo de Ouro",
-     "enredo": "Trêis Vêis Salve a Esperança",
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Escreveu Não Leu o Palco é Meu",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#111111",
       "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 7
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Eu Tenho Origem",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Seiva Dia Vida - Thermas",
+     "carnavalesco": "Tito Arantes Filho",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Quem Gasta Tudo Num Dia, No Outro Assovia",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

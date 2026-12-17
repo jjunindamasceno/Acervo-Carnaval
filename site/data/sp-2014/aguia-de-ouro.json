@@ -2,13 +2,13 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
  ],
  "enredo": "A Velha Bahia apresenta o centenário do poeta cancioneiro Dorival Caymmi .",
- "carnavalesco": "",
+ "carnavalesco": "Cebola e Delmo Moraes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Vitor Gabriel/ Rodolfo Minuetto/ Rodrigo Minuetto/ Cruz/ Bruno Tomageski/ Pelezinho/ W. Correa/ Jr Silva",
+   "Intérprete: Serginho do Porto"
+  ],
+  "autores": "Vitor Gabriel/ Rodolfo Minuetto/ Rodrigo Minuetto/ Cruz/ Bruno Tomageski/ Pelezinho/ W. Correa/ Jr Silva",
+  "interprete": "Serginho do Porto",
+  "letra": [
+   "ODOYÁ, A BENÇÃO YEMANJÁ",
+   "A JANGADA VAI SAIR PRO MAR",
+   "E NAVEGAR NESSE OCEANO DE AMOR",
+   "LINDO PÔR DO SOL, CENÁRIO DE MAGIA",
+   "BRILHA O HORIZONTE NA VELHA BAHIA",
+   "TEM BATUCAJÉ, NO ABAETÉ, MISTÉRIOS NO AR",
+   "OH LUAR CLAREIA, É LUA CHEIA, DEIXA CLAREAR",
+   "DAS LÁGRIMAS DA ÍNDIA",
+   "UMA LAGOA SE FORMOU, NA PRAIA DE ITAPUÃ",
+   "NA LAVAGEM DO BOMFIM, BATE O TAMBOR",
+   "A SAIA DA BAIANA TEM AXÉ",
+   "TEM MIRONGA NO CONGÁ",
+   "ORA YEYEO, MÃE MENININHA DO GANTOIS",
+   "E SOBRE AS ONDAS DO MAR, UM VELHO ITA PARTIU",
+   "SUA VIOLA A TOCAR, A DOR QUE O NEGRO SENTIU",
+   "POETA, CANCIONEIRO, APAIXONADO PELO RIO DE JANEIRO",
+   "NOS SEUS BALANGANDÃS MOSTROU O QUE É QUE A BAIANA TEM",
+   "INSPIRAÇÃO, ESTRELA DO MAR",
+   "ETERNA PAIXÃO, GUARDOU SEU LUGAR",
+   "DESCEU O MORRO DA MANGUEIRA",
+   "DE VERDE E ROSA, SÓ NO SURDO DE PRIMEIRA",
+   "É PURA EMOÇÃO, CAYMMI NO MEU CORAÇÃO",
+   "LÁ VEM POMPEIA, É ÁGUIA DE OURO",
+   "SUPER CAMPEÃ DO POVO"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Cebola e Delmo Moraes",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Diretor de Carnaval: Comissão de Carnaval",
+   "Diretoria de Harmonia: Comissão de Harmonia",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Serginho do Porto",
+   "Coreógrafo da Comissão de Frente: Robson Bernardino",
+   "Rainha de Bateria: Milena Nogueira",
+   "Mestre-Sala: Kawan Alcides",
+   "Porta-bandeira: Ana Paula Reis",
    "Resultado: 3ª colocada no Grupo Especial com 269,3 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2014/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2014",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2014\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2014)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23432",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23432"
  },
  "noite": "2014-03-01",
  "noiteNome": "Sábado, 01/03/2014",

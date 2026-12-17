@@ -2,20 +2,23 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Solange Cruz Bichara Rezende",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Brasiléia Desvairada: a busca de Mário de Andrade por um país",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Silveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O Grêmio Recreativo",
+  "Autores:"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,28 +27,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Biro Biro/ Turko/ Gui Cruz/ Rafa Do Cavaco/ Minuetto/ João Osasco/ Imperial/ Maradona/ Portuga/ Fábio Souza/ Daniel Katar/ Vitor Gabriel",
+   "Intérprete: Igor Sorriso"
+  ],
+  "autores": "Biro Biro/ Turko/ Gui Cruz/ Rafa Do Cavaco/ Minuetto/ João Osasco/ Imperial/ Maradona/ Portuga/ Fábio Souza/ Daniel Katar/ Vitor Gabriel",
+  "interprete": "Igor Sorriso",
+  "letra": [
+   "SOU DESSA TERRA",
+   "FILHO DA GAROA FINA",
+   "ONDE A DURA POESIA, ME FEZ ARLEQUIM",
+   "RETALHO DE UM DELÍRIO INSANO",
+   "SAGRADO E PROFANO, POR TANTOS BRASIS",
+   "TRILHANDO CAMINHOS DE CRENÇA E PAZ",
+   "DOURADO É TEU CHÃO… OH MINAS GERAIS!",
+   "EU VI NO TRAÇO GENIAL",
+   "A ARTE BARROCA, UM DOM DIVINAL",
+   "JANGADEIRO Ê… NO BANZEIRO",
+   "NO BALANÇO NAVEGO TEU RIO-MAR",
+   "PRA CONHECER O TEU SABOR MARAJÓ",
+   "TEM BATUQUE NA GIRA DO CARIMBÓ",
+   "BAQUE VIRADO, MARIMBA NA CONGADA",
+   "NOITE ENLUARADA, NO MARACATU DA CASA REAL",
+   "FECHEI O CORPO NO CATIMBÓ",
+   "NO FREVO, SAUDADE SÓ",
+   "ME EMBRIAGUEI DE CARNAVAL",
+   "OH BRASILÉIA DESVAIRADA",
+   "ONDE A POESIA FEZ MORADA",
+   "DE CADA LEMBRANÇA, ESCREVO A HISTÓRIA",
+   "BATIZADA NO SAMBA DE PIRAPORA",
+   "O TAMBOR ME CHAMOU, PRA FIRMAR NO TERREIRO",
+   "EM CADA VERSO, SENTIMENTO VERDADEIRO",
+   "BORDEI UM PAÍS DE FELICIDADE",
+   "NA VOZ DA MINHA MOCIDADE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Jorge Silveira",
+   "Presidente: Solange Cruz Bichara Rezende",
+   "Diretor de Carnaval: Junior Dentista",
+   "Mestre de Bateria: Mestre Sombra",
+   "Intérprete: Igor Sorriso",
+   "Rainha de Bateria: Aline Oliveira",
+   "Mestre-Sala: Diego Motta",
+   "Porta-bandeira: Natalia Lago",
    "Resultado: 1ª colocada no Grupo Especial com 270,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/2024/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2024",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2024\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2024)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14726",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14726",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=14726"
  },
  "noite": "2024-02-10",
  "noiteNome": "Sábado, 10/02/2024",

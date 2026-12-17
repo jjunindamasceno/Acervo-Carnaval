@@ -2,7 +2,7 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -24,28 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Pezão/ Luizinho de Itaquera/ Marcio/ Mestre Lagrila/ Marquinho Jb/ Kabello/ Ronaldinho/ Betto Muniz/ Kafé de Leandro",
+   "Intérprete: Eliana de Lima"
+  ],
+  "autores": "Pezão/ Luizinho de Itaquera/ Marcio/ Mestre Lagrila/ Marquinho Jb/ Kabello/ Ronaldinho/ Betto Muniz/ Kafé de Leandro",
+  "interprete": "Eliana de Lima",
+  "letra": [
+   "CONTAGIANTE ASSIM COMO NINGUÉM",
+   "NESTE BALANÇO É QUE A LEANDRO VEM",
+   "ARLEQUIM E COLOMBINA VEM DANÇAR COM PIERROT",
+   "MOMO É REI, VEM PRA FOLIA, VEM BRINCAR COM SEU AMOR",
+   "OLHA AÍ... (QUEM VEM, QUEM VEM)",
+   "A NOSSA COMUNIDADE",
+   "QUE LUTA E TRABALHA O ANO INTEIRO",
+   "PRA GANHAR ALGUNS CRUZEIROS",
+   "SONHANDO DENTRO DA REALIDADE",
+   "SE NÃO TEM DIN DIN",
+   "PINTA O SETE SOLTA A IMAGINAÇÃO",
+   "RODA A BAIANA NA EXPLOSÃO DA BATERIA",
+   "E O MESTRE SALA RISCA O CHÃO DE POESIA",
+   "E NA TRAVESSIA DO PORTAL",
+   "ONDE UM VENDEDOR ME ILUDIA",
+   "GARI SE TRANSFORMAVA EM ARLEQUIM",
+   "CAMELÔ EM MARAJÁ",
+   "E A MERETRIZ EM COLOMBINA",
+   "E AO FINAL",
+   "NA PLENITUDE DA MINHA ALEGRIA",
+   "A FÊNIX TERÁ QUE ESPERAR MAIS UM ANO",
+   "E O POVO VOLTA AO DIA A DIA",
+   "JÁ VOU EMBORA TERMINOU MEU BEM",
+   "BATENDO ASAS VOU VOLTAR O ANO QUE VEM."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Nº de Componentes: 2700",
+   "Nº de Alegorias: 9",
+   "Nº de Alas: 22",
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
+   "Mestre de Bateria: Mestre Divino",
+   "Intérprete: Eliana de Lima",
+   "Rainha de Bateria: Valéria de Oliveira",
+   "Mestre-Sala: Lacraia",
+   "Porta-bandeira: Karin",
    "Resultado: 8ª colocada no Grupo Especial com 90,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1411",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1411"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

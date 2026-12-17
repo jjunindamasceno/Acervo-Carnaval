@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,62 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Clarim"
+  ],
+  "autores": "Clarim",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "NESTE DESLUMBRANTE CARNAVAL",
+   "NENÊ DA VILA MATILDE VEM APRESENTAR",
+   "AS CARRANCAS DO RIO SÃO FRANCISCO",
+   "OBRA PRIMA DE BELEZA SECULAR",
+   "AMULETO DE VALOR TRADICIONAL",
+   "ESCULPIDO NA BARCAÇA, PARA ESPANTAR O MAL",
+   "CRUZ CREDO",
+   "CRUZ CREDO! SALVE O SINO SALOMÃO",
+   "OLHA EU MAMÃE OXUM!",
+   "OLHA A MINHA EMBARCAÇÃO",
+   "DIZ A LENDA DO SERTÃO",
+   "QUE EM NOITE LINDA DE LUAR",
+   "EM LUZENTE PROCISSÃO",
+   "QUANDO O VELHO CHICO DORME",
+   "MÃE DÁGUA VAI PASSEAR",
+   "COM SUA CORTE ENCANTADA",
+   "LEVANDO O SINO SALOMÃO",
+   "QUE AFUGENTA O NEGO DÁGUA",
+   "O TERROR DO PESCADOR",
+   "VIRADOR DE EMBARCAÇÃO",
+   "CRUZ CREDO! SALVE O SINO SALOMÃO",
+   "OLHA EU MAMÃE OXUM!",
+   "OLHA A MINHA EMBARCAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 63 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1976/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1976",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1976\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1976)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1528",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1528"
  },
- "noite": "1976",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1976-02-29",
+ "noiteNome": "Domingo, 29/02/1976",
+ "ordem": 3
 }

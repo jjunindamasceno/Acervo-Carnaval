@@ -2,13 +2,13 @@
  "nome": "Leandro de Itaquera",
  "slug": "leandro-de-itaquera",
  "nomeLivro": "Leandro de Itaquera",
- "presidente": "",
+ "presidente": "Leandro Alves Martins - \"Seu Leandro\"",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Tietê - um Rio de Verdade",
- "carnavalesco": "",
+ "carnavalesco": "Marco Aurélio Ruffinn",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Café da Leandro/ Nezão/ Betto Muniz/ Kabello/ Luizinho de Itaquera/ Xixa/ Ferreira",
+   "Intérprete: Eliana de Lima"
+  ],
+  "autores": "Café da Leandro/ Nezão/ Betto Muniz/ Kabello/ Luizinho de Itaquera/ Xixa/ Ferreira",
+  "interprete": "Eliana de Lima",
+  "letra": [
+   "AGRADEÇO A DEUS POR VOCÊ",
+   "EU VOU NAVEGAR",
+   "A ESPERANÇA NÃO PODE MORRER",
+   "EM NOITE DE ESPLENDOR",
+   "O RIO SE FAZ PASSARELA (GRANDE TIETÊ)",
+   "NO CÉU ESTRELAS FAZEM FESTA",
+   "ILUMINANDO O CORTEJO DE ITAQUERA",
+   "VEM, VEM AMOR",
+   "BAILAR COMIGO NESTE TEMA SEM IGUAL",
+   "SOMOS AMANTES DA FOLIA",
+   "TRANSBORDANDO DE ALEGRIA",
+   "PORQUE HOJE É CARNAVAL",
+   "MERGULHEI NO ELDORADO PAULISTANO",
+   "ÍNDIOS, COLIBRIS COM SEU CANTAR",
+   "A FLORA DANDO UM TOQUE DE BELEZA",
+   "DO ANHEMBI AO TIETÊ VOU DECANTAR",
+   "RIO DE VERDADE VIU A CIDADE PRODUZIR, ENGRANDECER",
+   "NOS DEU RIQUEZAS E ALEGRIAS EM OUTRORA",
+   "MAS HOJE CHORA IMPLORANDO SEU VIVER",
+   "DE VERMELHO E BRANCO",
+   "DESPERTANDO A FELICIDADE",
+   "LEANDRO DE NOVO",
+   "ALEGRANDO A CIDADE."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Marco Aurélio Ruffinn",
+   "Nº de Componentes: 3500",
+   "Nº de Alegorias: 9",
+   "Nº de Alas: 18",
+   "Presidente: Leandro Alves Martins - \"Seu Leandro\"",
+   "Mestre de Bateria: Mestre Alexandre",
+   "Intérprete: Eliana de Lima",
+   "Rainha de Bateria: Valéria de Oliveira",
+   "Mestre-Sala: Lacraia",
+   "Porta-bandeira: Karin",
    "Resultado: 5ª colocada no Grupo Especial com 279,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/samba/1994/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1994",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1994\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1994)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1412",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1412"
  },
  "noite": "1994-02-12",
  "noiteNome": "Sábado, 12/02/1994",

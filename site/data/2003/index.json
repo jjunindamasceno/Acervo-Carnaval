@@ -1,0 +1,196 @@
+{
+ "ano": 2003,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2003-03-02",
+   "nome": "Domingo, 02/03/2003",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2003/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Do universo teatral à ribalta do carnaval",
+     "carnavalesco": "Cahê Rodrigues, Rosele Nicolau Coutinho e Munir Nicolau Jorge",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2003/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Salgueiro, minha paixão, minha raiz - 50 Anos de glória",
+     "carnavalesco": "Renato Lage e Márcia Lávia",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2003/salgueiro/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "O Brasil que vale...",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2003/grande-rio/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "A Viradouro canta e conta Bibi – Uma homenagem ao teatro brasileiro",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "E onde houver trevas que se faça a luz",
+     "carnavalesco": "Ernesto Nascimento",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Zumbi, rei de Palmares e herói do Brasil. A história que não foi contada",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Ontem, hoje e sempre Cinelândia - O samba entra em cena na Broadway Brasileira",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2003-03-03",
+   "nome": "Segunda-feira, 03/03/2003",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2003/resultado/",
+   "escolas": [
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "O Brasil é penta, R é 9 - O fenômeno iluminado",
+     "carnavalesco": "Orlando Jr.",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Os dez mandamentos! O samba da paz canta a saga da liberdade",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O Povo conta a sua história: saco vazio não para em pé, a mão que faz a guerra, faz a paz",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Agudás: os que levaram a África no coração e trouxeram para o coração da África, o Brasil!",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": "img/2003/unidos-da-tijuca/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Os donos da rua - um jeitinho brasileiro de ser",
+     "carnavalesco": "Mário Borriello",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Para sempre no seu coração, carnaval da doação",
+     "carnavalesco": "Chiquinho Spinoza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Nem todo pirata tem perna de pau, o olho de vidro e a cara de mau",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/2003/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

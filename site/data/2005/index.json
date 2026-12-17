@@ -1,0 +1,196 @@
+{
+ "ano": 2005,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2005-02-06",
+   "nome": "Domingo, 06/02/2005",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2005/resultado/",
+   "escolas": [
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Buon Mangiare, Mocidade! A arte está na mesa",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Um grito que ecoa no ar. Homem/Natureza - o perfeito equilíbrio",
+     "carnavalesco": "Ilvamar Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Do fogo que ilumina a vida, Salgueiro é chama que não se apaga",
+     "carnavalesco": "Renato Lage e Márcia Lávia",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2005/salgueiro/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Mangueira energiza a avenida. O carnaval é pura energia e a energia é o nosso desafio",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Entrou por um lado, saiu pelo outro... Quem quiser que invente outro!",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": "img/2005/unidos-da-tijuca/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "De sol a sol, de sol à soja. Um negócio da China!",
+     "carnavalesco": "Mario Borrielo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Singrando em mares bravios... E construindo o futuro",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2005-02-07",
+   "nome": "Segunda-feira, 07/02/2005",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2005/resultado/",
+   "escolas": [
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Carnaval - Festa Profana",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Carnaval, doce ilusão. A gente se vê aqui no meio da multidão:",
+     "carnavalesco": "Chico Spinoza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "A Viradouro é só sorriso!",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Nós podemos: oito idéias para mudar o mundo!",
+     "carnavalesco": "Amarildo de Melo e Nelson Ricardo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Uma delirante confusão fabulística",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": "img/2005/imperatriz-leopoldinense/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Alimentar o corpo e a alma faz bem!",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2005/grande-rio/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O vento corta as terras dos Pampas. Em nome do Pai, do Filho e do Espírito Guarani, sete povos na fé e na dor... Sete missões de amor",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

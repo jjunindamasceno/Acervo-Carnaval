@@ -24,10 +24,41 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Luis Carlos/ Grego"
+  ],
+  "autores": "Luis Carlos/ Grego",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "É PROIBIDO, PROIBIR",
+   "LAMENTO DIZER NÃO À MAOMÉ",
+   "É PROIBIDO, PROIBIR",
+   "QUEREMOS TOMAR CAFÉ",
+   "LÁ NA ÁFRICA",
+   "KHALDI FEZ A DESCOBERTA",
+   "QUE AO COMER UM CERTO FRUTO",
+   "OU BEBER O SEU PRODUTO",
+   "A PESSOA FICA MAIS ESPERTA",
+   "UM GRANDE AMOR SE FEZ PRESENTE",
+   "E ATRAVÉS DE UMA SEMENTE (PLANTOU)",
+   "MELO PALHETA, FOI SUTIL",
+   "ROMANCEANDO TROUXE O FRUTO PRO BRASIL",
+   "É TEATRO, É CASARÃO, LUXO E BELEZA",
+   "QUEM ESTUDAVA NA EUROPA ERA A \"NOBREZA\"",
+   "A IDÉIA NÃO VINGOU, VIROU A MESA",
+   "FUROU O BOLSO DO BARÃO, ADEUS RIQUEZA",
+   "HOJE O MÁRTIR DA ECOLOGIA (LÁ NO CÉU)",
+   "VÊ COM TRISTEZA E AGONIA",
+   "A NATUREZA SE ACABAR",
+   "QUERO, A SOJA, O OURO E O CANARINHO (A CANTAR)",
+   "TODOS DE VOLTA PRO SEU NINHO",
+   "EM VERDE E BRANCO A ESPERANÇA VAI VOLTAR",
+   "AQUI NÃO É TERRA DE CEGO PRA TER REI",
+   "EU NÃO ERREI, BYE, BYE, BYE, BYE, SARNEY",
+   "QUEM ACREDITA NESTE SOLO NÃO PARTIU",
+   "MOSTRA A SUA CARA MEU BRASIL",
+   "MOSTRA A SUA CARA MEU BRASIL."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,16 +67,19 @@
    "Resultado: 1ª colocada no Grupo Especial com 294,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/16/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1623"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

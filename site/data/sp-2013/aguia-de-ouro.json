@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,29 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Diogo Nogueira/ Rafinha/ Leandro/ Ciraninho/ Serginho Castro",
+   "Intérprete: Serginho do Porto"
+  ],
+  "autores": "Diogo Nogueira/ Rafinha/ Leandro/ Ciraninho/ Serginho Castro",
+  "interprete": "Serginho do Porto",
+  "letra": [
+   "DEIXA A LUZ DO AMANHECER ILUMINAR A AVENIDA",
+   "VEM RECORDAR A MISSÃO DE UM POETA",
+   "E EXALTAR AS BELEZAS DA VIDA",
+   "RENASCE JOÃO, SOBRE O PODER DA CRIAÇÃO",
+   "Ê VIDA BOA...NO MÉIER LABAREDA NO OLHAR",
+   "Ê VIDA À TOA...BOÊMIO A LUZ DO LUAR",
+   "Ê VIDA VÔA...O CLUBE DO SAMBA DESPERTA SAUDADE",
+   "VEM BRINDAR... FESTEJAR NO BOTECO DO ARLINDO",
+   "MAIS UM SHOW DO FLAMENGO, DOMINGO",
+   "UM RIO DE FELICIDADE",
+   "BOLE QUE BOLE AO SOM DOS TANTÃNS",
+   "ME LEVA NA FÉ, SÃO JORGE GUERREIRO",
+   "QUEBRA NO BALACOCHÊ DO CAVACO",
+   "CLAREIA MEUS PASSOS, SÃO SEBASTIÃO",
+   "APLAUSOS PARA UM GÊNIO BRASILEIRO",
+   "ÁGUIA DE OURO É SAMBA, AMOR E TRADIÇÃO",
+   "VEM POETA NOS BRAÇOS DA PAZ",
+   "VER A PORTELA DE TEMPOS ATRÁS",
+   "REALIZAR O SEU SONHO DE BAMBA",
+   "COMPOR MAIS UM LINDO SAMBA",
+   "CANTA SABIÁ, VAI RESPLANDECER",
+   "A NAÇÃO XINGU NÃO VAI SE RENDER",
+   "QUEM VIVEU DE AMOR NUNCA VAI MORRER",
+   "HOJE O ESPELHO É VOCÊ",
+   "E O MEU MEDO MAIOR É O ESPELHO SE QUEBRAR...",
+   "E O MEU MEDO MAIOR É O ESPELHO SE QUEBRAR...",
+   "E O MEU MEDO MAIOR...",
+   "JOÃO, TEU NOME É HISTÓRIA",
+   "O CANTO DO POVO TE FAZ IMORTAL",
+   "NINGUÉM FAZ SAMBA SÓ PORQUE PREFERE",
+   "É NÓ NA MADEIRA O MEU CARNAVAL"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
-   "Carnavalesco: Cebola",
+   "Carnavalesco: Cláudio Cavalcante - \"Cebola\"",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca",
+   "Intérprete: Serginho do Porto",
+   "Rainha de Bateria: Milena Nogueira",
+   "Mestre-Sala: David Sabiá",
+   "Porta-bandeira: Ana Paula Reis",
    "Resultado: 3ª colocada no Grupo Especial com 268,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2013/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2013",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2013\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2013)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23354",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23354"
  },
  "noite": "2013-02-08",
  "noiteNome": "Sexta-feira, 08/02/2013",

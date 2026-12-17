@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva - \"Seu Nenê\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,64 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Armando da Mangueira/ Jangada"
+  ],
+  "autores": "Armando da Mangueira/ Jangada",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "OIA PRINCESA",
+   "ZUMBI OIA",
+   "A NOBREZA DE PALMARES",
+   "VIEMOS RECORDAR",
+   "É CLARIDADE",
+   "BRILHA A RAIZ DA LIBERDADE",
+   "ZUMBI LUTOU",
+   "ATÉ QUE A MORTE O LIBERTOU",
+   "E UMA NOVA AURORA CONQUISTOU",
+   "ÔÔÔ ÔÔÔ",
+   "SE OUVIA UM FEROZ CLAMOR",
+   "ÔÔÔ ÔÔÔ",
+   "SE CUIDA BRANCO QUE O NEGRO NÃO TEM SENHOR",
+   "NO TERRÍVEL HORROR DO CATIVEIRO",
+   "AO ESPLENDOR",
+   "PALMARES O QUILOMBO PIONEIRO",
+   "SUPEROU A DOR",
+   "O NEGRO SOUBE SE UNIR AO ÍNDIO E AO BRANCO POBRE",
+   "ERAM TRÊS RAÇAS A SORRIR",
+   "ERA UM BRASIL MAIS NOBRE",
+   "OLHA O TOMBO",
+   "É SAMBA DE CONGA",
+   "E TEM DENDÊ",
+   "CHEGOU NOVO QUILOMBO",
+   "E SEU NOME É NENÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Alberto Alves da Silva - \"Seu Nenê\"",
+   "Porta-bandeira: Maria Inês",
    "Resultado: 2ª colocada no Grupo Especial (à época, Grupo 1) com 92,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/1982/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1982",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1982\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1982)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1534",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1534"
  },
- "noite": "1982",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1982-02-21",
+ "noiteNome": "Domingo, 21/02/1982",
+ "ordem": 5
 }

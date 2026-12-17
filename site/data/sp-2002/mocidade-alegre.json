@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Elaine Cristina Cruz Bichara",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Do Néctar dos Deuses ao Alimento de Homens e Feras, \"Deleite-se ao Sabor do Leite\"",
- "carnavalesco": "",
+ "carnavalesco": "Nelson Ferreira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Armenio Poesia/ Diego Poesia",
+   "Intérprete: Daniel Collête"
+  ],
+  "autores": "Armenio Poesia/ Diego Poesia",
+  "interprete": "Daniel Collête",
+  "letra": [
+   "AMOR, EU VIM DE LÁ",
+   "DO NÉCTAR DOS DEUSES PRA FOLIA",
+   "VEM QUE EU SOU IMORTAL",
+   "VOU CURAR TODO MAL",
+   "A MOCIDADE É SÓ ALEGRIA!",
+   "JORREI DE UM SEIO AO LÉU",
+   "E A VIA LÁCTEA SURGIU NO CÉU",
+   "NA LOBA MÃE A ESPERANÇA",
+   "DE DUAS CRIANÇAS ALIMENTEI",
+   "E NA MÃO DO PORTUGUÊS",
+   "PELA PRIMEIRA VEZ",
+   "NA INDÚSTRIA CAMINHEI",
+   "DÁ ÁGUA NA BOCA AMOR",
+   "NA RECEITA DE IAIÁ TEM MEU SABOR",
+   "QUEM VAI PROVAR? QUEM VAI QUERER?",
+   "EU SOU O LEITE, MEU BANQUETE É PRA VOCÊ!",
+   "BANHEI DE BELEZA A HUMANIDADE",
+   "SONHEI QUE A FELICIDADE",
+   "FEZ MORADA NO MEU SAMBA",
+   "SEI QUE NA OBRA DO CRIADOR",
+   "A PRIMEIRA VACINA EU SOU",
+   "A FONTE MAIS PURA DO AMOR",
+   "EMBALA MAMÃE EMBALA",
+   "A VIDA EM SEUS BRAÇOS, NUM GESTO DE AMAR",
+   "E NO TEU CALOR, A MOCIDADE CHEGOU!",
+   "E O ANHEMBI VAI BALANÇAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Nelson Ferreira",
+   "Nº de Componentes: 3500",
+   "Presidente: Elaine Cristina Cruz Bichara",
+   "Mestre de Bateria: Mestre Sombra",
+   "Intérprete: Daniel Collête",
+   "Rainha de Bateria: Nani Moreira",
+   "Mestre-Sala: Paulo Eduardo",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 8ª colocada no Grupo Especial com 197,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=335",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=335"
  },
  "noite": "2002-02-08",
  "noiteNome": "Sexta-feira, 08/02/2002",

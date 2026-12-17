@@ -1,0 +1,137 @@
+{
+ "ano": 1967,
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 1",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1967-02-05",
+   "nome": "Domingo, 05/02/1967",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1967/resultado/",
+   "escolas": [
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "A vida poética de Olavo Bilac",
+     "carnavalesco": "Júlio Matos e Ary Reis",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Festas e tradições populares do Brasil",
+     "carnavalesco": "Renato Miguez e Dedé",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O reino encantado de Vicente Guimarães",
+     "carnavalesco": "Nelson Fonseca",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "História da liberdade no Brasil",
+     "carnavalesco": "Fernando Pamplona e Arlindo Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Tal dia é o batizado",
+     "carnavalesco": "Nelson de Andrade, Juvenal Portela e Laurênio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Festas tradicionais do Rio de Janeiro",
+     "carnavalesco": "Clóvis Bornay",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Carnaval das ilusões",
+     "carnavalesco": "Gabriel do Nascimento e Dario de Castro",
+     "cores": [
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "São Paulo, chapadão de glórias",
+     "carnavalesco": "Armando Iglésias, Antônio Carbonelli e Paulo dos Santos Freitas",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "O mundo encantado de Monteiro Lobato",
+     "carnavalesco": "Julinho",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "O teatro brasileiro através dos tempos",
+     "carnavalesco": "Poty",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

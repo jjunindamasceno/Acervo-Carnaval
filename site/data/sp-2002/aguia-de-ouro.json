@@ -2,13 +2,13 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
  ],
  "enredo": "Vou à Luta Sem Pedir Licença... Tupy or Not Tupy? Samba é a Resposta!",
- "carnavalesco": "",
+ "carnavalesco": "Paulo Fuhro",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,45 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Pelezinho/ Quinzinho/ Willian",
+   "Intérprete: Douglinhas Aguiar"
+  ],
+  "autores": "Pelezinho/ Quinzinho/ Willian",
+  "interprete": "Douglinhas Aguiar",
+  "letra": [
+   "QUERO OUVIR TODA GALERA... CANTAR COM A NOSSA BATERIA... VIBRAR MINHA ÁGUIA DA POMPÉIA FESTEJA E LÁ NO CÉU UMA ESTRELA VAI BRILHAR SOB A LUZ DO CRIADOR VI UM FUTURO PROMISSOR PRA ESTA CIDADE, QUE EU MARIO DE ANDRADE, ME APAIXONEI CHEGARAM, BANDEIRANTES DE AÇO IMIGRANTES EM TEUS BRAÇOS ACELERANDO A INDUSTRIALIZAÇÃO \"LEMBRA DA REVOLUÇÃO?\" PELA CONSTITUIÇÃO, CALOU-SE UM DITADOR... ÔÔÔÔ A DEMOCRACIA É A NOSSA DIFERENÇA VAMOS A LUTA, VAMOS SEM PEDIR LICENÇA ÉS GRANDE PELA PRÓPRIA NATUREZA PÓLO CULTURAL DESTE PAÍS ÉS O ELDORADO BRASILEIRO TERRA DO TRABALHO E DO DINHEIRO A TUA MODA TRAZ FASCINAÇÕES EM DEVANEIOS E ILUSÕES FESTEIRA, TUA NOITE É PIONEIRA DA TROPICÁLIA A BOSSA NOVA E O ROCK NACIONAL TEM GENTE BOA, OLHA A CINDERELA NEGRA NA TERRA DA GAROA VEM ANHEMBI, BATE NA PALMA DA MÃO SOU SUBURBANO, PAULISTANO, SOU DA GEMA E NESTE SAMBA VOU MANDANDO O MEU POEMA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Paulo Fuhro",
+   "Nº de Componentes: 3500",
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Mestre de Bateria: Mestre Juca e Mestre Lolo",
+   "Intérprete: Douglinhas Aguiar",
+   "Rainha de Bateria: Keizi",
+   "Mestre-Sala: Vagner",
+   "Porta-bandeira: Luana",
    "Resultado: 7ª colocada no Grupo Especial com 198,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/2002/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2002\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2002)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1027",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1027"
  },
  "noite": "2002-02-09",
  "noiteNome": "Sábado, 09/02/2002",

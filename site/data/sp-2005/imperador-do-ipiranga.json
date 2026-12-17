@@ -2,7 +2,7 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Carlos Lima Porfiro",
  "cores": [
   "#d6a419",
   "#111111"
@@ -24,29 +24,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores: Dom Álvaro/ Edmilson Silva/ Rick Ramos/ Serginho Kt",
+   "Intérprete: Moisés Santiago"
+  ],
+  "autores": "Compositores: Dom Álvaro/ Edmilson Silva/ Rick Ramos/ Serginho Kt",
+  "interprete": "Moisés Santiago",
+  "letra": [
+   "VIAJEI E CONHECI UM PARAÍSO",
+   "ME ENCANTEI COM UMA CULTURA SEM IGUAL",
+   "INSPIRAÇÃO PARA O MEU CARNAVAL",
+   "VI NAS DIVINDADES O RESPEITO À DEVOÇÃO",
+   "A VIDA EM SACRIFÍCIO, GRANDE ADORAÇÃO",
+   "E POR ALI PASSARAM VÁRIAS CIVILIZAÇÕES",
+   "HISTÓRIAS DE UM PAÍS EM FORMAÇÃO",
+   "POR GANÂNCIA SE DESFEZ",
+   "A SAGA DE UM PODEROSO IMPÉRIO",
+   "MISTÉRIO, SUPERSTIÇÃO",
+   "O FIM DE UMA CIVILIZAÇÃO",
+   "PRA VIRGEM NEGRA REZEI",
+   "E PEDI EM ORAÇÃO, \"ABENÇOAI MEU PAVILHÃO\"",
+   "EU VI O ÍNDIO QUE UM DIA SOFREU A EXPLORAÇÃO",
+   "E FOI RAIZ DA MISCIGENAÇÃO",
+   "DA FÉ, A BUSCA PELA INDEPENDÊNCIA",
+   "O POVO TEVE CONSCIÊNCIA DO SEU REAL VALOR",
+   "A PAZ NO CORAÇÃO DE QUEM FICOU",
+   "A ALEGRIA SUPLANTANDO A DOR",
+   "REVOLUÇÃO NA ARTE, O FOLCLORE ME CONQUISTOU",
+   "CANTEI, DANCEI, PROVEI, GOSTEI DO BOM SABOR",
+   "BEBI TEQUILA, NUM BRINDE AO IMPERADOR",
+   "É FASCINANTE O BAILAR DAS BORBOLETAS",
+   "NO CENÁRIO DA MÃE NATUREZA",
+   "A BOLA NA REDE É GOL",
+   "NA GINGA DOS DEUSES O SHOW",
+   "DE EMOÇÃO",
+   "\"ARRIBA BRASIL\", UM GRITO EXPLODIU... TRICAMPEÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: André Machado",
+   "Presidente: Carlos Lima Porfiro",
+   "Mestre de Bateria: Mestre Dentinho",
+   "Intérprete: Moisés Santiago",
+   "Mestre-Sala: Jocimar Martins",
+   "Porta-bandeira: Daniela Motta",
    "Resultado: 15ª colocada no Grupo Especial"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/2005/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2005",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2005\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2005)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1237",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1237"
  },
  "noite": "2005-02-04",
  "noiteNome": "Sexta-feira, 04/02/2005",

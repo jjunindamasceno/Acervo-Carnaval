@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "José Jambo Filho - \"Chiclé\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -24,30 +24,68 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Osvaldinho da Cuíca/ Namur/ Macalé do Cavaco"
+  ],
+  "autores": "Osvaldinho da Cuíca/ Namur/ Macalé do Cavaco",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "BAHIA",
+   "O SEU NOME PRINCIPIA",
+   "COM O CANTO E A MAGIA",
+   "QUE O NEGRO SOPRA PELO AR",
+   "CANTANDO",
+   "SUA TERRA, SUA GENTE",
+   "SEU PASSADO, SEU PRESENTE",
+   "O FUTURO SÓ DEUS DIRÁ",
+   "JORGE AMADO",
+   "MESTRE NA LITERATURA",
+   "FEZ DA EPOPÉIA DE UM POVO",
+   "A SUA ARTE EM ROMANCE DE TERNURA",
+   "OLHA A FOLHA DA MANGUEIRA",
+   "AÊ BAHIA",
+   "QUANDO VENTA CAI NO CHÃO",
+   "AÊ BAHIA",
+   "E NA TENDA DOS MILAGRES",
+   "LINDOS SONHOS RESSURGIAM",
+   "RETRATANDO A ESPERANÇA",
+   "PARA O RENASCER DE UM NOVO DIA",
+   "NEGROS, ÍNDIOS E BRANCOS",
+   "OH! LINDA AQUARELA",
+   "DAÍ SURGIU A PELE DA MULATA",
+   "E A MORENA COR DE CANELA",
+   "A FORMOSA GABRIELA",
+   "TEM AFOXÉ, TEM CANDOMBLÉ, FEITIÇARIA",
+   "DEVOÇÃO NA ESCADARIA, VOU REZAR",
+   "E PÕE AS CARTAS, JOGA BÚZIOS, TIRA SORTE",
+   "SE O MILAGRE É MUITO FORTE",
+   "VOU MANDAR RISCAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: José Jambo Filho - \"Chiclé\"",
    "Resultado: 1ª colocada no Grupo Especial com 196,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1988/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1988",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1988\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1988)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=221",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=221"
  },
- "noite": "1988",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1988-02-13",
+ "noiteNome": "Sábado, 13/02/1988",
+ "ordem": 8
 }

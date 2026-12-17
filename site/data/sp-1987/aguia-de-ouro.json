@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,30 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Jangada/ Maneco"
+  ],
+  "autores": "Jangada/ Maneco",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "MAGISTRAL",
+   "FAZ DA NOITE A IRMÃ",
+   "ENGALANA A MANHÃ",
+   "COM A LUZ DO CARNAVAL",
+   "NA EMBRIAGUEZ DA MUSA",
+   "ESCRAVIZADO CRUZA",
+   "SONHO E VENDAVAL",
+   "POETA É SUA PRIMAZIA",
+   "AO REVELAR QUE A POESIA",
+   "É A FANTASIA IDEAL",
+   "PARA VIVER UM GRANDE AMOR",
+   "DO EXÍLIO, A LINDA FLOR",
+   "ÁGUIA DE OURO É REAL",
+   "MENESTREL",
+   "DE MIL CANÇÕES",
+   "SEU VERSO É MEL",
+   "EM NOSSOS CORAÇÕES",
+   "VIAJOU",
+   "SOBRE AS ASAS DA PAIXÃO",
+   "ENTREGOU O CORAÇÃO",
+   "DEU AO POVO ESPERANÇA",
+   "VERSOU",
+   "EM TODOS OS COMPASSOS",
+   "ACHOU-SE EM MIL ABRAÇOS",
+   "AMOU E FOI CRIANÇA",
+   "VEM CANTAR",
+   "O CANTO É PAZ",
+   "VOU ME ENCANTAR",
+   "COM VINÍCIUS DE MORAES."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Sidnei Carrioulo Antonio",
    "Resultado: 10ª colocada no Grupo Especial (à época, Grupo 1) com 216,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/1987/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1987",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1987\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1987)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1012",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1012"
  },
- "noite": "1987",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1987-02-28",
+ "noiteNome": "Sábado, 28/02/1987",
+ "ordem": 1
 }

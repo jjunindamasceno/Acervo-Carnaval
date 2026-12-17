@@ -2,7 +2,7 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "João Franco - \"Xangô\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -33,10 +33,13 @@
  },
  "ficha": {
   "profissionais": [
+   "Presidente: João Franco - \"Xangô\"",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 53,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/1969/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
@@ -44,10 +47,11 @@
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1969\"",
   "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=802"
  },
- "noite": "1969",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1969-02-16",
+ "noiteNome": "Domingo, 16/02/1969",
+ "ordem": 2
 }

@@ -8,7 +8,7 @@
   "#0b7a3b"
  ],
  "enredo": "Sonhando nos Braços de Morfeu",
- "carnavalesco": "",
+ "carnavalesco": "Edson Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Luiz Sucuri/ Marco Antonio",
+   "Intérprete: Jaburu"
+  ],
+  "autores": "Luiz Sucuri/ Marco Antonio",
+  "interprete": "Jaburu",
+  "letra": [
+   "EVOCO A LUA",
+   "PARA LEVAR-ME AOS BRAÇOS DE MORFEU",
+   "QUERO SONHAR E ME PERDER, NO MUNDO DA ILUSÃO",
+   "E NA ENTRADA DO REINO",
+   "QUERO EVOCAR PARA ME ACOMPANHAR",
+   "DOMINÓS, PIERRÔS, E COLOMBINAS",
+   "OH! QUE CENÁRIO TÃO BELO",
+   "COMO UM ENCANTO",
+   "ABRIU-SE A PORTA DO MISTÉRIO",
+   "NUM MANANCIAL DE CORES",
+   "O SONHADOR DAS ESMERALDAS",
+   "MOSTROU FASCÍNIOS E AMORES",
+   "SURGE A LENDÁRIA SERPENTE",
+   "DESPINDO-SE A BEIRA DE UM PARANÃ",
+   "E QUANDO A AURORA RAIAVA",
+   "HONORATO EM COBRA",
+   "SE TRANSFORMAVA",
+   "E NAS ASAS DO SONHO",
+   "TUDO SE TRANSFORMOU",
+   "LEQUES E BANDEIRAS FASCINAVAM MULTIDÕES",
+   "NUM INFINITO DE COMBINAÇÕES",
+   "OH! COMO TUDO É SUBLIME",
+   "NESTA APOTEOSE DE IMAGINAÇÃO",
+   "DESPERTO AO SOM DA BATERIA",
+   "E VEJO COM ALEGRIA",
+   "A MOCIDADE NO CARNAVAL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Edson Machado",
+   "Intérprete: Jaburu",
    "Resultado: 3ª colocada no Grupo Especial (à época, Grupo 1) com 81,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1978/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1978",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1978\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1978)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=311",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=311"
  },
- "noite": "1978",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1978-02-05",
+ "noiteNome": "Domingo, 05/02/1978",
+ "ordem": 6
 }

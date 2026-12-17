@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tucuruvi",
  "slug": "academicos-do-tucuruvi",
  "nomeLivro": "Acadêmicos do Tucuruvi",
- "presidente": "",
+ "presidente": "Hussein Abdo ElSelam - \"Seu Jamil\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "Da Fruta que Você Gosta",
- "carnavalesco": "",
+ "carnavalesco": "Fauze Abdo ElSelam",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Toninho de Carvalho/ Saravá/ Ló do Cavaco/ Grupo Doce Delírio",
+   "Intérprete: Djalma Pires e Marcelo Pereira"
+  ],
+  "autores": "Toninho de Carvalho/ Saravá/ Ló do Cavaco/ Grupo Doce Delírio",
+  "interprete": "Djalma Pires e Marcelo Pereira",
+  "letra": [
+   "VEM AMOR (AMOR)",
+   "VEM SONHAR... SONHAR",
+   "A FRUTA É BOA",
+   "QUEM QUISER PODE PROVAR",
+   "A MAÇA FOI TENTAÇÃO",
+   "E O PECADO",
+   "SEDUÇÃO DO BEM QUERER",
+   "QUE BELEZA MÃE NATUREZA",
+   "GERMINOU E FEZ CRESCER",
+   "TRAZ A FRUTA DA VIDEIRA",
+   "DIONÍSIO FEZ BRINDAR",
+   "ESTA FESTA DA ALEGRIA",
+   "FAZ MEU CORPO DELIRAR",
+   "NAVEGA E LEVA NAVEGA E TRAZ",
+   "NO VAI E VEM DAS FRUTAS TROPICAIS",
+   "BRASIL RIQUEZA SEM IGUAL",
+   "TERRA DA MISCIGENAÇÃO",
+   "ZÉ PEREIRA É CULTURA NACIONAL",
+   "MANGA ROSA PÉ NO CHÃO",
+   "DA BOCA LOKA JÁ SENTI",
+   "O DOCE FRUTO DO AMOR",
+   "DO BANQUETE DO PRAZER... PRAZER",
+   "TUCURUVI TRAZ ALEGRIA DE VIVER",
+   "RODA BAIANA",
+   "RODA QUE EU QUERO VER",
+   "VOU TOMAR ÁGUA DE CÔCO",
+   "ATÉ O DIA AMANHECER."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Fauze Abdo ElSelam",
+   "Nº de Componentes: 1800",
+   "Nº de Alas: 17",
+   "Presidente: Hussein Abdo ElSelam - \"Seu Jamil\"",
+   "Mestre de Bateria: Mestre Lagrila",
+   "Intérprete: Djalma Pires e Marcelo Pereira",
+   "Rainha de Bateria: Rosana",
+   "Mestre-Sala: Adailton",
+   "Porta-bandeira: Ana Amélia",
    "Resultado: 7ª colocada no Grupo Especial com 92,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/9/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=917",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=917"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

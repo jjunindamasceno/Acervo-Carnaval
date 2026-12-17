@@ -2,7 +2,7 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "José Manoel Gaspar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -24,29 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores:",
+   "Intérprete: Edson Dino e Douglinhas"
+  ],
+  "autores": "Compositores:",
+  "interprete": "Edson Dino e Douglinhas",
+  "letra": [
+   "Leonardo Rocha/ Renne Campos/ Tchello Lima/ Reinaldo Ferreira/ Anderson Salgadinho/ Accyoli Filho/ Robertinho Capitão Gancho",
+   "Eu sou X-9 eu sou...o show vai começar",
+   "Vem sambar",
+   "Nesse balanço hoje eu vou \"xisnovear\"",
+   "Pra te conquistar",
+   "Venha ser mais um",
+   "Que um mistério eu vou desvendar",
+   "No \"velho jogo\" eu fiz um \"X\"",
+   "Pra ser feliz e encantar",
+   "Vi a luta entre o bem e o mal",
+   "Nas \"mãos da história\" viajei",
+   "Sonhar sonhei....",
+   "E no meu sonho \"cruzei\" mares",
+   "Ser pirata....para um amor roubar",
+   "Encontrar, o grande tesouro e navegar",
+   "Pra onde o vento me guiar",
+   "Se tem magia no ar...eu vou",
+   "Na imaginação....voar",
+   "Será real ou ilusão ?",
+   "O mundo em minhas mãos....renascerá",
+   "Calcular é arte, uma forma de luz",
+   "\"Clarear\", a máquina que nos conduz",
+   "Simbologia da vida",
+   "E aos olhos se faz proibir",
+   "Através das cartas o futuro descobrir",
+   "\"X\" que se une ao nove",
+   "No peito bato forte, meu valor é dez",
+   "Valeu, aplausos para um louco imaginário",
+   "Se \"tudo é relativo\", meu carnaval",
+   "É o seu cenário"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Lucas Pinto",
+   "Nº de Alas: 25",
+   "Presidente: José Manoel Gaspar",
+   "Mestre de Bateria: Mestre Augusto e Mestre Tornado",
+   "Intérprete: Edson Dino e Douglinhas",
+   "Mestre-Sala: Moreno Mathias",
+   "Porta-bandeira: Ana Paula Reis",
    "Resultado: 6ª colocada no Grupo Especial com 296,75 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/1/samba/2006/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2006\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2006)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21902",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21902"
  },
  "noite": "2006-02-25",
  "noiteNome": "Sábado, 25/02/2006",

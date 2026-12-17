@@ -2,13 +2,13 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Ewerton Rodrigo Ramos Sampaio - \"Cebolinha\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "Guaicurus",
- "carnavalesco": "",
+ "carnavalesco": "Rodrigo Meiners",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,74 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Thiago Meiners/ Claudio Mattos/ Sukata/ Morganti/ Tubino/ André Mattos/ Thiago Savanna/ Wilson Mineiro/ Julio Alves/ Rodrigo Alves/ Mikaiá/ Fernando Negão/ Pixulé",
+   "Intérprete: Pixulé"
+  ],
+  "autores": "Thiago Meiners/ Claudio Mattos/ Sukata/ Morganti/ Tubino/ André Mattos/ Thiago Savanna/ Wilson Mineiro/ Julio Alves/ Rodrigo Alves/ Mikaiá/ Fernando Negão/ Pixulé",
+  "interprete": "Pixulé",
+  "letra": [
+   "ANOITECEU!",
+   "NO VERDE QUE ABRIGA MINHA ALDEIA",
+   "LAMENTO AO ESPLENDOR DA LUA CHEIA",
+   "RAIOU! A MALDADE DO CARCARÁ",
+   "DESPERTA A FÚRIA MBAYÁ",
+   "PAJÉ EVOCA MEUS ANCESTRAIS",
+   "QUEM OUSAVA DESTRUIR A PAZ",
+   "É VENTANIA VINDA DE ALÉM-MAR",
+   "OUÇA, A NATUREZA QUE SE MANIFESTA",
+   "O CORAÇÃO É ARCO, A MENTE É FLECHA",
+   "SER LIVRE É A LEI DO MEU LUGAR",
+   "AUÊ AUÊ... GUAICURU CHAMA PRA GUERRA",
+   "EU SOU O GRITO QUE AMEDRONTA A FLORESTA",
+   "AUÊ AUÊ... GUAICURU NÃO TEM SENHOR",
+   "CAVALGANDO MATA ADENTRO, ENFRENTANDO O INVASOR",
+   "LÁGRIMA ESCORRE DO MEU ROSTO",
+   "PINTADO DE DOR E DE TRAIÇÃO",
+   "PÁGINA DA HISTÓRIA ESQUECIDA",
+   "ESCONDIDA NO OLHAR DE CADA IRMÃO",
+   "BRASIL, MEU PAÍS MENINO",
+   "O PASSADO NÃO ME FEZ SERVIL",
+   "CLAMO AO CAVALEIRO DA FLORESTA",
+   "VERDADEIRO FILHO DESSA PÁTRIA MÃE GENTIL",
+   "HEI DE PRESERVAR MEU ARACÊ",
+   "MEU POVO É SENTINELA KADIWÉU",
+   "NO PANTANAL HÁ DE RESPLANDECER",
+   "O VERDE DAS MATAS, O AZUL DO CÉU",
+   "O PRANTO DA ALMA APAGA ESSA CHAMA",
+   "É LUZ DE IARA, TUPÃ E CAAPORÃ",
+   "DONO DA TERRA É FALANGE GUAICURU",
+   "BARROCA É RESISTÊNCIA POR UM NOVO AMANHÃ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Rodrigo Meiners",
+   "Presidente: Ewerton Rodrigo Ramos Sampaio - \"Cebolinha\"",
+   "Diretor de Carnaval: Marcus Tibechrani",
+   "Mestre de Bateria: Mestre Fernando Negão",
+   "Intérprete: Pixulé",
+   "Mestre-Sala: Marquinhos Costa",
+   "Porta-bandeira: Monalisa Bueno",
    "Resultado: 10ª colocada no Grupo Especial com 269,5 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/2023/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2023",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2023\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2023)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24364",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24364"
  },
  "noite": "2023-02-17",
  "noiteNome": "Sexta-feira, 17/02/2023",

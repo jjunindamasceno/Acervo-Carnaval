@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Juarez da Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Tributo de uma Época",
- "carnavalesco": "",
+ "carnavalesco": "Edson Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,30 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Marco Antonio",
+   "Intérprete: Jangada"
+  ],
+  "autores": "Marco Antonio",
+  "interprete": "Jangada",
+  "letra": [
+   "ABRIU-SE A CORTINA DA HISTÓRIA",
+   "NESTA PÁGINA DE GLÓRIA",
+   "MOCIDADE VEM APRESENTAR",
+   "COM GALHARDIA E ALEGRIA",
+   "ESTE BRAVO COLONIZADOR",
+   "QUE OS VICENTINOS ENALTECEM",
+   "E AGRADECEM",
+   "COM SEUS VOTOS DE LOUVOR",
+   "VIERAM NEGROS DA ÁFRICA",
+   "ERA O INÍCIO DA ESCRAVIDÃO",
+   "NAS NOITES DE FESTAS",
+   "EM RITUAIS DE MAGIA",
+   "CRENÇAS E DEVOÇÕES",
+   "ENTOAVAM SUAS CANÇÕES",
+   "AGÔ-IÊ, INAÊ, AGO-IÊ",
+   "AGÔ-IÊ, INAÊ, AGO-IÊ",
+   "MÃE DÁGUA A RAINHA DO MAR",
+   "ADORADA PELOS NEGROS DE MANEIRA SINGULAR",
+   "QUE NUM ATO DE ABNEGAÇÃO",
+   "LOUVAVAM OS ORIXÁS",
+   "COM AS SUAS TRADIÇÕES",
+   "IEMANJÁ",
+   "COMO ÉS LINDA, Ó FLOR",
+   "CELESTE HARMONIA",
+   "COMO É DOCE O AMOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Edson Machado",
+   "Presidente: Juarez da Cruz",
+   "Intérprete: Jangada",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 78 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1976/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1976",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1976\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1976)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=309",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=309"
  },
- "noite": "1976",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1976-02-29",
+ "noiteNome": "Domingo, 29/02/1976",
+ "ordem": 7
 }

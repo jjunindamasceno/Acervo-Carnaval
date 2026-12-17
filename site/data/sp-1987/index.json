@@ -6,94 +6,34 @@
  "nota": "",
  "noites": [
   {
-   "id": "1987",
-   "nome": "Escolas (em ordem de classificação)",
+   "id": "1987-02-28",
+   "nome": "Sábado, 28/02/1987",
    "pdf": null,
    "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1987",
    "escolas": [
     {
-     "slug": "vai-vai",
-     "nome": "Vai-Vai",
-     "enredo": "A Volta ao Mundo em 80 Minutos",
-     "carnavalesco": "",
-     "cores": [
-      "#111111",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "camisa-verde-e-branco",
-     "nome": "Camisa Verde e Branco",
-     "enredo": "Barra Funda Estação Primeira",
-     "carnavalesco": "",
-     "cores": [
-      "#0b7a3b",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "rosas-de-ouro",
-     "nome": "Rosas de Ouro",
-     "enredo": "São Paulo, Seu Povo Sua Gente",
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Para Viver um Grande Amor (Vinícius de Moraes)",
      "carnavalesco": "",
      "cores": [
       "#1f4fa8",
-      "#e85d9e"
+      "#d6a419"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 1
     },
     {
-     "slug": "mocidade-alegre",
-     "nome": "Mocidade Alegre",
-     "enredo": "50 Anos de Comunicação - Moraes Sarmento",
-     "carnavalesco": "",
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Brasil em Aquarela",
+     "carnavalesco": "Comissão de Carnaval",
      "cores": [
-      "#7a1f2b",
-      "#0b7a3b"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "unidos-do-peruche",
-     "nome": "Unidos do Peruche",
-     "enredo": "O Rei do Dia Numa Noite de Carnaval - o Sol, a Luz da Vida",
-     "carnavalesco": "",
-     "cores": [
-      "#d6a419",
+      "#c8102e",
       "#1f4fa8"
      ],
      "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "nene-de-vila-matilde",
-     "nome": "Nenê de Vila Matilde",
-     "enredo": "Pernambuco, Leão do Norte",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
-    },
-    {
-     "slug": "colorado-do-bras",
-     "nome": "Colorado do Brás",
-     "enredo": "Apocalipse Carnaval",
-     "carnavalesco": "",
-     "cores": [
-      "#c8102e",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": null
+     "ordem": 2
     },
     {
      "slug": "imperador-do-ipiranga",
@@ -105,31 +45,91 @@
       "#111111"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 3
     },
     {
-     "slug": "academicos-do-tucuruvi",
-     "nome": "Acadêmicos do Tucuruvi",
-     "enredo": "Brasil em Aquarela",
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Apocalipse Carnaval",
      "carnavalesco": "",
      "cores": [
       "#c8102e",
-      "#1f4fa8"
+      "#ffffff"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 4
     },
     {
-     "slug": "aguia-de-ouro",
-     "nome": "Águia de Ouro",
-     "enredo": "Para Viver um Grande Amor (Vinícius de Moraes)",
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "50 Anos de Comunicação - Moraes Sarmento",
+     "carnavalesco": "Tito Arantes Filho",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "São Paulo, Seu Povo Sua Gente",
      "carnavalesco": "",
      "cores": [
       "#1f4fa8",
-      "#d6a419"
+      "#e85d9e"
      ],
      "capa": null,
-     "ordem": null
+     "ordem": 6
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "A Volta ao Mundo em 80 Minutos",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "O Rei do Dia Numa Noite de Carnaval - o Sol, a Luz da Vida",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Barra Funda Estação Primeira",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Pernambuco, Leão do Norte",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
     }
    ]
   }

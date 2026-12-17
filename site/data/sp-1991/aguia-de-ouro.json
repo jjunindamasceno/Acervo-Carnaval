@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carrioulo Antonio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -24,28 +24,65 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Douglinhas/ Juquinha/ Cuca/ Quinzinho/ Carlinhos",
+   "Intérprete: Douglinhas Aguiar"
+  ],
+  "autores": "Douglinhas/ Juquinha/ Cuca/ Quinzinho/ Carlinhos",
+  "interprete": "Douglinhas Aguiar",
+  "letra": [
+   "SOU ÁGUIA DE OURO",
+   "TRAGO O PULSAR DOS CORAÇÕES LÁ DA POMPÉIA",
+   "EU TAMBÉM SOU BAMBA",
+   "TRAGO ALEGRIA E PRA PLATÉIA MUITO SAMBA",
+   "HOJE EU TE DEIXO ITÁLIA MIA",
+   "O PEITO SOFRE É HORA DE EMBARCAR",
+   "AO LONGE UM PAÍS ME ABRE OS BRAÇOS",
+   "TUA RAIZ AGORA PLANTO LÁ",
+   "SEMEAR VER BROTAR O TAL CAFÉ",
+   "EXPANDIR ACREDITAR NESTE TEU POVO QUE TEM FÉ",
+   "E LÁ VOU EU...",
+   "EMOLDURAR ESTA CIDADE",
+   "CRIANDO COMÉRCIO INDÚSTRIA E CAPITAL",
+   "E TAMBÉM UM MUNDO CULTURAL",
+   "ARQUITETURA VAI FICAR PRA ETERNIDADE",
+   "INFRA-ESTRUTURA PRA CIDADE VAMOS DAR",
+   "ESSA SÃO PAULO BOA TERRA DA GAROA",
+   "NOSSO FUTURO É QUEM DIRÁ",
+   "PASSEI LINDAS NOITES SERESTEIRAS",
+   "BELA VISTA TÃO FESTEIRA",
+   "NOSSO CORTIÇO A CANTAR",
+   "LOUVANDO SAN GENARO PODEROSO",
+   "MEU PALESTRA GLORIOSO",
+   "A TARANTELLA DANÇO ATÉ O SOL RAIAR",
+   "LAIA LAIA LAIA LAIA",
+   "LAIA LAIA LAIA LAIA",
+   "SÃO PAULO PARA SEMPRE VOU TE AMAR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Sidnei Carrioulo Antonio",
+   "Intérprete: Douglinhas Aguiar",
    "Resultado: 9ª colocada no Grupo Especial com 229,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/samba/1991/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1991",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1991\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1991)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1016",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1016"
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",

@@ -2,13 +2,13 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "José Cláudio de Almeida Moraes - \"Dentinho\"",
  "cores": [
   "#111111",
   "#ffffff"
  ],
  "enredo": "A Saliva do Santo e o Veneno da Serpente",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Grego/ Magali",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Grego/ Magali",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "É MEU SANTO É FORTE",
+   "NÃO ADIANTE ME PICAR",
+   "SOU GAVIÃO, E VOCÊ PODE ACREDITAR",
+   "QUE NÃO ACEITO TRAIÇÃO",
+   "E O VENENO DA SERPENTE",
+   "EU TRANSFORMO EM SEMENTE",
+   "E O TABACO EM PLANTAÇÃO",
+   "ERVA SANTA, CUROU DORES",
+   "SEDUZIU COM SEUS SABORES",
+   "CAFÉ E RAPÉ EM PARIS",
+   "A NOBREZA ASPIRAVA",
+   "E FICAVA MAIS FELIZ",
+   "VOU, VOU PRA BAHIA",
+   "ACENDE A CHAMA, NO TERREIRO DE IAIÁ",
+   "É A FORÇA DA MAGIA",
+   "QUE ME ARREPIA E SE ESPALHA PELO AR",
+   "SARAVÁ, SARAVÁ",
+   "SALVE O SANTO GUERREIRO",
+   "E UMA VELA PRA SAUDAR",
+   "MEU SÃO JORGE PADROEIRO",
+   "MULHER, MULHER, MULHER",
+   "QUEM TE VIU E QUEM TE VÊ",
+   "O QUE EMBAÇA SE PERDEU VIROU FUMAÇA",
+   "LIBERDADE PRA VOCÊ",
+   "É UM RARO PRAZER, SABOR DE EMOÇÃO",
+   "MAS NÃO ABUSE, QUE FAZ MAL PRO CORAÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
+   "Nº de Componentes: 3000",
+   "Nº de Alegorias: 8",
+   "Nº de Alas: 19",
+   "Presidente: José Cláudio de Almeida Moraes - \"Dentinho\"",
+   "Mestre de Bateria: Mestre Roberto Daga",
+   "Intérprete: Ernesto Teixeira",
+   "Rainha de Bateria: Doroty",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 2ª colocada no Grupo Especial com 285,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/1994/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1994",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1994\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1994)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=519",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=519"
  },
  "noite": "1994-02-12",
  "noiteNome": "Sábado, 12/02/1994",

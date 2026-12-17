@@ -2,13 +2,13 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Erica",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "O Tempo Não Para! Cazuza - O Poeta Vive!",
- "carnavalesco": "",
+ "carnavalesco": "Cahê Rodrigues",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Silas Augusto/ Claudio Russo/ Rafa do cavaco/ Turko/ Zé Paulo Sierra/ Fábio Souza/ Luis Jorge/ Dr. Élio/ Bruno Giannelli",
+   "Intérprete: Igor Viana"
+  ],
+  "autores": "Silas Augusto/ Claudio Russo/ Rafa do cavaco/ Turko/ Zé Paulo Sierra/ Fábio Souza/ Luis Jorge/ Dr. Élio/ Bruno Giannelli",
+  "interprete": "Igor Viana",
+  "letra": [
+   "FAZ PARTE DO MEU SHOW",
+   "PLANTAR A FLOR DA POESIA NOS QUINTAIS",
+   "ESTOU NA MÁQUINA DE ESCREVER O TEMPO",
+   "O VENTO SOPRA TANTAS LETRAS AUTORAIS",
+   "E PARTE DO MEU SHOW",
+   "É UM TEATRO DE OPERAÇÕES VITAIS",
+   "É UMA ENTRADA PARA O CIRCO VOADOR",
+   "GRITANDO CONTRA OS FUZIS E GENERAIS",
+   "POR TODO AMOR QUE HOUVER NESTA VIDA",
+   "SER AGENOR A FRENTE DO ESPELHO",
+   "SER MINHA DOR, PÃO E COMIDA",
+   "VOANDO NO BARÃO VERMELHO",
+   "VEM OUVIR O ROCK IN ROLL PELA LIBERTAÇÃO",
+   "DE UM BRASIL SEM SENHOR, UM BRASIL SEM PATRÃO",
+   "SEI QUE A BETE CHEGOU BALANÇANDO OS QUADRIS",
+   "PRO DIA NASCER FELIZ!",
+   "EXAGERADO EU SEMPRE FUI",
+   "APAIXONADO, CONTESTADOR",
+   "NÃO ME FURTEI EM SER DEBOCHADO",
+   "O AMOR INVENTADO, FEITO UM BEIJA FLOR…",
+   "EU SEI SÓ AS MÃES SÃO FELIZES",
+   "SÃO CICATRIZES E SOLIDÃO",
+   "OH MEU BRASIL O TEMPO NÃO PARA, NÃO PARA NÃO",
+   "A BARRA FUNDA MOSTRA SUA CARA",
+   "RELEMBRANDO O SEU APOGEU",
+   "DECLAMA EM LINDOS VERSOS",
+   "O POETA NÃO MORREU!",
+   "DIA SIM, DIA NÃO, VOU SOBREVIVENDO",
+   "VESTINDO A CAMISA, COMPONDO A MUSA",
+   "SE A SUA SAUDADE É MAIOR QUE A MINHA",
+   "TE AMO LUCINHA, ASSINA CAZUZA!"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Cahê Rodrigues",
+   "Presidente: Erica",
+   "Intérprete: Igor Viana",
+   "Mestre-Sala: Everson Sena",
+   "Porta-bandeira: Lyssandra Grooters",
    "Resultado: 5ª colocada no Grupo Especial com 269,7 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/16/samba/2025/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2025",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2025\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2025)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24481",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24481"
  },
  "noite": "2025-02-28",
  "noiteNome": "Sexta-feira, 28/02/2025",

@@ -2,13 +2,13 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Geraldo Sampaio Neto - \"Borjão\"",
  "cores": [
   "#c8102e",
   "#1f4fa8"
  ],
  "enredo": "Os Segredos do Amor",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolezi e Maria Aparecida Urbano",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,69 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Dorinho Marques/ Marcio Madrugada",
+   "Intérprete: Zé Maria"
+  ],
+  "autores": "Dorinho Marques/ Marcio Madrugada",
+  "interprete": "Zé Maria",
+  "letra": [
+   "AMOR VEM SONHAR",
+   "SE EMBALAR NOS BRAÇOS DA ILUSÃO",
+   "A LENDA ORIGINAL INDÍGENA",
+   "MANIFESTA O ENCANTO DA CRIAÇÃO",
+   "AO VER JACY TECER A NOITE",
+   "NA SELVA BRISA MURMUROU",
+   "E REVELOU TODA MAGIA",
+   "SEDUÇÃO E POESIA",
+   "O SEGREDO DO AMOR",
+   "É MANHÃ",
+   "EMBALA O SONHO",
+   "PASSAREDO VEM CANTAR",
+   "GUARACY ACALENTANDO",
+   "E OS SERES SE AMANDO",
+   "NO ETERNO RECRIAR",
+   "IARA MÃE DÁGUA",
+   "SOBRE RIOS DE BELEZA",
+   "O PODER DA NATUREZA",
+   "NO AFÃ DE LIBERTAR",
+   "O CORTEJO DA FOLIA",
+   "AO FIM DO DIA SERENOU",
+   "DEUSES ALADOS EM HARMONIA",
+   "NUM BAILADO MULTICOR",
+   "O REINADO DE RUDÁ",
+   "SURGIU EM RARO ESPLENDOR",
+   "SENTE...",
+   "A FORÇA DA VIDA",
+   "ZONA SUL NA AVENIDA",
+   "TRAZ A FONTE DO AMOR."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: José Maria Zolezi e Maria Aparecida Urbano",
+   "Presidente: Geraldo Sampaio Neto - \"Borjão\"",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Zé Maria",
    "Resultado: 6ª colocada no Grupo Especial com 278,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1990/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1990",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1990\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1990)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=616",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=616"
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",

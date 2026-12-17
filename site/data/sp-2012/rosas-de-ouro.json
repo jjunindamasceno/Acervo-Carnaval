@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Angelina Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -15,7 +15,16 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O Grêmio Recreativo",
+  "Autor: não disponível",
+  "A Sociedade Rosas de Ouro, no ano do seu aniversário de 40 anos, se inspira na história da Hungria, uma lendária terra de reis, guerreiros e justos para contar a saga de bravos homens que acreditaram em seus sonhos e que lutaram por justiça e liberdade.",
+  "Contaremos a saga de um fictício Rei húngaro ( Janos ) que viu seu reino ser invadido pelas forças do mal, obrigando-o a partir e a deixar para trás o solo que por justiça era seu, o solo sagrado de seus ancestrais.",
+  "Em busca de uma nova terra onde pudessem viver seu sonho de justiça e paz, chegam ao Brasil, esta pátria mãe gentil, que lhes acolhe e oferece um pedaço deste chão.",
+  "Nosso enredo é uma homenagem a este povo guerreiro e aos seus imigrantes que aqui fincaram suas raízes e nos mostraram toda a riqueza de sua cultura, de seus costumes e artes . É também uma homenagem aos seus descendestes na pessoa do seu mais ilustre filho o empresário, publicitário e apresentador Roberto Justos, um guerreiro que como seus ancestrais, travou muitas batalhas para conquistar seu lugar ao sol e erguer seu próprio reino. Nosso ilustre descendente presta também uma homenagem à linhagem dos grandes reis húngaros, ao participar deste desfile representando o mais amado deles: Rei Mattias Corvinus , “O Justo”.",
+  "O espírito batalhador deste povo e de seus descendentes nos emociona e ensina que: Quem acredita, realiza!Quem persevera, alcança! Quem vai à luta, conquista.",
+  "A Sociedade Rosas de Ouro, ergue a espada e conclama seus guerreiros para mais uma grandiosa batalha!"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +33,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Leó do Cavaco/ Rogerio Morgado/ Leonardo Lima/ Eric Lisboa/ Luciano Godói/ Cleverson Japa",
+   "Intérprete: Darlan Alves"
+  ],
+  "autores": "Leó do Cavaco/ Rogerio Morgado/ Leonardo Lima/ Eric Lisboa/ Luciano Godói/ Cleverson Japa",
+  "interprete": "Darlan Alves",
+  "letra": [
+   "O VENTO SOPRA MAGIA",
+   "VEM VIAJAR NA IMAGINAÇÃO",
+   "ERA UMA VEZ, UM REINO ABENÇOADO",
+   "ONDE IMPERAVA A IGUALDADE",
+   "JUSTIÇA E LIBERDADE",
+   "EM SEUS JARDINS, BROTAVA A MAIS BELA FLOR",
+   "E A ROSA ENCANTADA, O LINDO CENÁRIO ENFEITOU",
+   "ÀS MARGENS DE UM RIO, O ESPLENDOR DE UM BRASÃO",
+   "É MEU ORGULHO, MINHA TRADIÇÃO",
+   "SOU MAIS UM GUERREIRO NESSA MULTIDÃO",
+   "AS DAMAS DA CORTE NUM DOCE BAILAR",
+   "EXUBERÂNCIA SEM IGUAL",
+   "AO SOM DE VIOLINOS",
+   "UM GRANDE CORTEJO REAL",
+   "HEI DE LUTAR POR MINHA BANDEIRA",
+   "E DEFENDER MEU IDEAL",
+   "MAS A TIRANIA TROUXE A INVASÃO",
+   "NA LUTA DO BEM CONTRA O MAL",
+   "BUSCANDO A FELICIDADE",
+   "A ESPERANÇA CRUZOU O MAR",
+   "E NO BRASIL, UM SER DE LUZ NASCE PARA BRILHAR",
+   "UM LINDO CONTO ASSIM SE FEZ, “JUSTUS” O MENINO REI",
+   "HOJE... A SUA HISTÓRIA É INSPIRAÇÃO",
+   "VOU COROAR ESSA CONQUISTA",
+   "HONRANDO AS CORES DO MEU PAVILHÃO",
+   "É MAIS QUE UM CASO DE AMOR",
+   "ROSAS DE OURO, RAZÃO DO MEU VIVER",
+   "TRAZENDO A HUNGRIA NO CORAÇÃO",
+   "E O SONHO DE SER CAMPEÃO !"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Jorge Freitas",
+   "Presidente: Angelina Basílio",
+   "Mestre de Bateria: Mestre Tornado",
+   "Intérprete: Darlan Alves",
+   "Rainha de Bateria: Ellen Rocche",
+   "Mestre-Sala: Luizinho Butinhão",
+   "Porta-bandeira: Sueli Riça",
    "Resultado: 2ª colocada no Grupo Especial com 159,8 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/2012/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2012",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2012\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2012)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23260",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23260",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23260"
  },
  "noite": "2012-02-17",
  "noiteNome": "Sexta-feira, 17/02/2012",

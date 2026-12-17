@@ -1,0 +1,545 @@
+{
+ "ano": 1950,
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Oficial",
+ "nota": "O desfile oficial, sob o patrocínio da Federação Brasileiras das Escolas de Samba, aconteceu no dia 19/02, a partir das 20 horas, na Av. Presidente Vargas, em frente ao edifício do Montepio dos Empregados Municipais (na altura da Rua de Santana) A comissão julgadora, indicada pela prefeitura do DF, avaliou o seguintes quesitos: bateria, bandeira, cenografia (carros alegóricos), enredo, evolução (porta-bandeira e mestre-sala), fantasia, harmonia e samba (melodia e letra). Um segundo desfile, também com caráter oficial, foi organizado no mesmo dia pela União Cívica das Escolas de Samba, com concentração na Praça Mauá. Um terceiro desfile, não oficializado, organizado pela União Geral das Escolas de Samba, realizou-se na Praça XI.",
+ "noites": [
+  {
+   "id": "1950-02-19",
+   "nome": "Domingo, 19/02/1950",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1950/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-dos-telegrafos",
+     "nome": "Unidos dos Telégrafos",
+     "enredo": "Sonho na Guanabara",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-cosmos",
+     "nome": "Unidos de Cosmos",
+     "enredo": "Tardes de verão",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-barao-de-petropolis",
+     "nome": "Unidos da Barão de Petrópolis",
+     "enredo": "Batalha Naval do Riachuelo",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "de-nos-ninguem-esquece",
+     "nome": "De nós ninguém esquece",
+     "enredo": "Baía na história do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "coracoes-da-liberdade",
+     "nome": "Corações da Liberdade",
+     "enredo": "Centenário de Ruy Barbosa",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-pecado",
+     "nome": "Unidos do Pecado",
+     "enredo": "Culturas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "uniao-dos-topazios",
+     "nome": "União dos Topazios",
+     "enredo": "Ruy Barbosa",
+     "carnavalesco": "Candinho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "independentes-do-rio",
+     "nome": "Independentes do Rio",
+     "enredo": "Homenagem aos Embaixadores do Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "mocidade-de-um-paraiso",
+     "nome": "Mocidade de Um Paraíso",
+     "enredo": "Um domingo em festa na Feira de Santana",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Isto é Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "coracoes-unidos-da-favela",
+     "nome": "Corações Unidos da Favela",
+     "enredo": "Academia do Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-do-engenho-velho",
+     "nome": "Unidos do Engenho Velho",
+     "enredo": "Glórias do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "aprendizes-de-lucas",
+     "nome": "Aprendizes de Lucas",
+     "enredo": "Uma festa na Igreja do Bonfim (Exaltação à Bahia)",
+     "carnavalesco": "Otacílio Marques e Manoel Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "imperio-do-samba",
+     "nome": "Império do Samba",
+     "enredo": "Proclamação da República",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "sem-voce-vivo-bem",
+     "nome": "Sem Você Vivo Bem",
+     "enredo": "Epopéia da Democracia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "unidos-de-santo-amaro",
+     "nome": "Unidos de Santo Amaro",
+     "enredo": "Páginas da Glória",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "floresta-do-andarai",
+     "nome": "Floresta do Andaraí",
+     "enredo": "Homenagem a Oswaldo Cruz",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "unidos-do-outeiro",
+     "nome": "Unidos do Outeiro",
+     "enredo": "Rondon, o civilizador das selvas brasileiras",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Glória a Carlos Gomes",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "unidos-da-lagoa",
+     "nome": "Unidos da Lagoa",
+     "enredo": "Justa homenagem",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "unidos-do-salgueiro",
+     "nome": "Unidos do Salgueiro",
+     "enredo": "Maravilhas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "paraiso-da-mocidade",
+     "nome": "Paraíso da Mocidade",
+     "enredo": "Alegoria carioca",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "flor-do-lins",
+     "nome": "Flor do Lins",
+     "enredo": "Azas do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "unidos-do-grajau",
+     "nome": "Unidos do Grajaú",
+     "enredo": "O civilizador das selvas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Iracema",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "estrela-de-ouro",
+     "nome": "Estrela de Ouro",
+     "enredo": "Jardim em flores",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 26
+    },
+    {
+     "slug": "unidos-do-itambi",
+     "nome": "Unidos do Itambí",
+     "enredo": "Nossas homenagens",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 27
+    },
+    {
+     "slug": "irmaos-unidos-do-catete",
+     "nome": "Irmãos Unidos do Catete",
+     "enredo": "Glória do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 28
+    },
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Batalha Naval do Riachuelo",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 29
+    },
+    {
+     "slug": "indios-do-acau",
+     "nome": "Índios do Acaú",
+     "enredo": "Centenário de Rui Barbosa",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 30
+    },
+    {
+     "slug": "azul-e-branco-do-salgueiro",
+     "nome": "Azul e Branco do Salgueiro",
+     "enredo": "Sob o império da lei - Homenagem a Rui Barbosa",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 31
+    },
+    {
+     "slug": "imperio-da-colina",
+     "nome": "Império da Colina",
+     "enredo": "Santos Dumont",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 32
+    },
+    {
+     "slug": "orgulho-de-cordovil",
+     "nome": "Orgulho de Cordovil",
+     "enredo": "O Rio de hoje",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 33
+    },
+    {
+     "slug": "vitoria-de-bento-ribeiro",
+     "nome": "Vitória de Bento Ribeiro",
+     "enredo": "Fundação da cidade de São Salvador",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 34
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Primeiro governador do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 35
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "Concentração das borboletas no verão",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 36
+    },
+    {
+     "slug": "uniao-dos-casados",
+     "nome": "União dos Casados",
+     "enredo": "Brasil gigante",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 37
+    },
+    {
+     "slug": "boemios-do-andarai",
+     "nome": "Boêmios do Andaraí",
+     "enredo": "Agricultura brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 38
+    },
+    {
+     "slug": "capricho-da-praca-dois",
+     "nome": "Capricho da Praça Dois",
+     "enredo": "Um sambista trovador",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 39
+    },
+    {
+     "slug": "cartolinhas-de-caxias",
+     "nome": "Cartolinhas de Caxias",
+     "enredo": "Tudo é Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 40
+    },
+    {
+     "slug": "manda-quem-pode",
+     "nome": "Manda quem pode",
+     "enredo": "Os garimpeiros",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 41
+    },
+    {
+     "slug": "trovadores-do-maracana",
+     "nome": "Trovadores do Maracanã",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 42
+    },
+    {
+     "slug": "unidos-da-babilonia",
+     "nome": "Unidos da Babilônia",
+     "enredo": "Treze de maio",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 43
+    },
+    {
+     "slug": "unidos-de-campo-grande",
+     "nome": "Unidos de Campo Grande",
+     "enredo": "O trabalho vence",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 44
+    }
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,30 +24,66 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Royce do Cavaco/ Vino"
+  ],
+  "autores": "Royce do Cavaco/ Vino",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "OLHE NO MEU OLHAR PRA SENTIR",
+   "O CANTO QUE VEM DE DENTRO DE MIM",
+   "Ô, Ô, Ô, Ô, Ô, Ô",
+   "A ROSAS DE OURO CHEGOU",
+   "SE ESSA RUA FOSSE MINHA EU IMPLANTAVA",
+   "DENTRO DO MEU CORAÇÃO",
+   "AVENIDA SÃO JOÃO",
+   "OH! MEU AMOR, QUERO LHE OFERECER",
+   "UMA ESTRELA E UMA FLOR",
+   "UMA BOA IDÉIA, MEU SENHOR",
+   "AQUELE TEMPO... Ô,Ô,Ô",
+   "PRIMEIRO BONDE A CAVALO A CONDUZIR",
+   "OS NAMORADOS EM NOITE QUENTE DE AMOR",
+   "OLÊ, OLÊ, OLE OLA",
+   "NA LADEIRA DO JOÃO",
+   "O CORREIO FOI MORAR",
+   "NO CAIPIRA O ENCONTRO DO CIRCO É PONTUAL",
+   "CONSERVATÓRIO DRAMÁTICO MUSICAL",
+   "EMBALA MÃE PRETA EM SEU ALTAR",
+   "O PONTO CHIC, AMERICANOS E BLACKS",
+   "A NOITE VAI BRILHAR",
+   "COM DAMAS E VALETES AO LUAR",
+   "RANCHOS ESCOLAS DE SAMBA E CORDÕES",
+   "UM ABRAÇO AOS ANTIGOS FOLIÕES",
+   "PERFUME O AR",
+   "DOIRANDO O CHÃO",
+   "SE FAZ GAROA",
+   "CHOVE ROSAS DE ILUSÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 2ª colocada no Grupo Especial (à época, Grupo 1) com 96,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1985/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1985",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1985\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1985)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=415",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=415"
  },
- "noite": "1985",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1985-02-17",
+ "noiteNome": "Domingo, 17/02/1985",
+ "ordem": 10
 }

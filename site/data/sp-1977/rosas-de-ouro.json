@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,28 +24,63 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Zeca da Casa Verde"
+  ],
+  "autores": "Zeca da Casa Verde",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "NADA DE UM MINUTO DE SILÊNCIO",
+   "VAMOS CANTAR POR AÍ",
+   "ROSAS DE OURO COM SAUDADE APRESENTA",
+   "O POETA DE MIRAÍ",
+   "É ATAULFO ALVES",
+   "SAUDOSO COMPOSITOR",
+   "SUA VOZ EMUDECEU",
+   "NÓS CANTAREMOS EM SEU LOUVOR",
+   "LEVA MEU SAMBA",
+   "NESTE COLORIDO SEM IGUAL",
+   "NUMA CADÊNCIA DE BAMBA",
+   "RECORDANDO O POETA IMORTAL",
+   "O COMPOSITOR APAIXONADO",
+   "FALOU DO SEU TEMPO DE CRIANÇA",
+   "CONTOU PRA GENTE COM SAUDADE",
+   "O QUE TRAZIA NA LEMBRANÇA",
+   "AGORA DESCANSA EM PAZ",
+   "AMÉLIA DIZ AINDA QUE TE AMA",
+   "SÓ ASSIM COMPREENDEMOS",
+   "QUE MORRE O HOMEM, FICA A FAMA",
+   "QUE SENSAÇÃO MARAVILHOSA",
+   "QUE LINDA RECORDAÇÃO",
+   "É UMA SINGELA HOMENAGEM CARINHOSA",
+   "É NOSSA GRATIDÃO",
+   "VOCÊ VAI VER... TÁ TUDO AÍ",
+   "SÓ FALTA ELE",
+   "O POETA DE MIRAÍ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eduardo Basílio",
    "Resultado: 4ª colocada no Grupo Especial (à época, Grupo 1) com 87,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1977/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1977",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1977\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1977)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=407",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=407"
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",

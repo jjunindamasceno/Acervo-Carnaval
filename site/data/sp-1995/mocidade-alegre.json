@@ -2,13 +2,13 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Carlos Augusto Cruz Bichara",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
  ],
  "enredo": "Do Rock ao Samba - Todo Mundo Maluco Beleza",
- "carnavalesco": "",
+ "carnavalesco": "Guilherme Resende",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,67 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Xavier/ Canhão/ Rifai/ João Lupi/ Juliana",
+   "Intérprete: Carlão Maneiro e Robertinho da Tijuca"
+  ],
+  "autores": "Xavier/ Canhão/ Rifai/ João Lupi/ Juliana",
+  "interprete": "Carlão Maneiro e Robertinho da Tijuca",
+  "letra": [
+   "CANTOU, SEM SER O DONO DA VERDADE",
+   "MISTICISMO E REALIDADE",
+   "EM SEU UNIVERSO DE CANÇÕES",
+   "SONHOU, GARIMPOU EM IPANEMA",
+   "OURO DE TOLO E SEM PROBLEMAS",
+   "VIAJOU NAS EMOÇÕES",
+   "FOI, NA SOCIEDADE ALTERNATIVA",
+   "METAMORFOSE, LENDA VIVA",
+   "UM TALENTO GENIAL",
+   "LUZ DAS ESTRELAS DO INFINITO",
+   "É RAUL, É RAULZITO",
+   "PAI DO ROCK NACIONAL",
+   "VOVÓ JÁ DIZIA, A TERRA PAROU",
+   "NEM O TREM DAS SETE NESSE DIA APITOU",
+   "FICOU, COM CERTEZA, MALUCO BELEZA",
+   "POIS COBRA COM ARANHA É QUE DÁ PÉ",
+   "COWBOY FORA DA LEI, POETA SONHADOR",
+   "PINTOU PELA MENSAGEM DE CORAGEM E AMOR",
+   "E HOJE, NA MOCIDADE A POESIA",
+   "BOA VIAGEM! NO SEU DISCO VOADOR",
+   "OI, GIRA O CORPO, EMBALA O CORPO BAIANA",
+   "DEIXA A MÚSICA ZUMBIZAR, PRÁ LÁ E PRÁ CÁ",
+   "COM VOCÊ EU TAMBÉM VOU (EU VOU)",
+   "TIRANDO ONDA NESTE SAMBA E ROCK AND ROLL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Guilherme Resende",
+   "Nº de Componentes: 2200",
+   "Presidente: Carlos Augusto Cruz Bichara",
+   "Mestre de Bateria: Mestre Sombra",
+   "Intérprete: Carlão Maneiro e Robertinho da Tijuca",
+   "Mestre-Sala: Murillo",
+   "Porta-bandeira: Sonia Maria",
    "Resultado: 7ª colocada no Grupo Especial com 284,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/3/samba/1995/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1995",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1995\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1995)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=328",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=328"
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",

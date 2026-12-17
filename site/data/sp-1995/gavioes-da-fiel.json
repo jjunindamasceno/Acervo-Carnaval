@@ -2,13 +2,13 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "José Cláudio de Almeida Moraes - \"Dentinho\"",
  "cores": [
   "#111111",
   "#ffffff"
  ],
  "enredo": "Coisa Boa é Pra Sempre",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,72 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Grego",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Grego",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "ME DÊ A MÃO, ME ABRAÇA",
+   "VIAJA COMIGO PRO CÉU",
+   "SOU GAVIÃO, LEVANTO A TAÇA",
+   "COM MUITO ORGULHO PRA DELÍRIO DA FIEL",
+   "UM BRINDE AO JUBILEU DE PRATA",
+   "CONVIDO A MASSA PRA COMEMORAR",
+   "EXPLODE UM GRITO NA GALERA",
+   "TEM GOL DE FERA PARA DELIRAR",
+   "HOJE SOU CRIANÇA...",
+   "REINO ENCANTADO DE BRINQUEDO E FANTASIA",
+   "NA MINHA LEMBRANÇA...",
+   "SONHEI DOURADO E BRINQUEI DE POESIA",
+   "VOU TE LEVAR PRO INFINITO",
+   "VOU TE BEIJAR DO JEITO MAIS BONITO",
+   "AI QUE GOSTOSO AMOR, AI QUE SAUDADE",
+   "TE AMO, TE AMO DE VERDADE",
+   "FADAS E RAINHAS... MIL HERÓIS",
+   "DA MINHA HISTÓRIA",
+   "O QUE É BOM PRA SEMPRE",
+   "FICA GRAVADO NA MEMÓRIA",
+   "PIERRÔ, ARLEQUIM, COLOMBINA",
+   "TODO MUNDO QUER SAMBAR",
+   "SE ENROSCAR NA SERPENTINA",
+   "OLHA PRA MIM... ABRE O TEU SORRISO",
+   "É CARNAVAL... SOU O REI DO RISO",
+   "VOU GARGALHAR... QUERO ALEGRIA",
+   "LAVAR A ALMA COM O SOM DA BATERIA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
+   "Nº de Componentes: 3800",
+   "Presidente: José Cláudio de Almeida Moraes - \"Dentinho\"",
+   "Mestre de Bateria: Mestre Roberto Daga",
+   "Intérprete: Ernesto Teixeira",
+   "Coreógrafo da Comissão de Frente: Oyama Queiroz",
+   "Rainha de Bateria: Kátia Alves",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 1ª colocada no Grupo Especial com 293,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/1995/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1995",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1995\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1995)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=520",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=520"
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",

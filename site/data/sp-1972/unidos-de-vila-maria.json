@@ -2,7 +2,7 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "João Franco - \"Xangô\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,30 +24,50 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Toniquinho/ Evaristo"
+  ],
+  "autores": "Toniquinho/ Evaristo",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "SÃO PAULO, CINQÜENTA ANOS ATRÁS",
+   "O BONDE, ERA PUXADO POR ANIMAIS",
+   "HOMENS COM VAREJÕES PARA ACENDER O LAMPIÃO DE GÁS",
+   "LAMPIÃO DE GÁS",
+   "LAMPIÃO DE GÁS",
+   "QUANTAS SAUDADES VOCÊ ME TRAZ",
+   "SÃO PAULO CRESCEU",
+   "CRESCENDO MUDOU",
+   "HOJE, O SEU PROGRESSO É DE MURMÚRIO",
+   "TROCOU, O LAMPIÃO DE GÁS",
+   "PELA LUZ DE MERCÚRIO",
+   "E O VELHO BONDE FOI TROCADO POR METRÔ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: João Franco - \"Xangô\"",
    "Resultado: 5ª colocada no Grupo Especial (à época, Grupo 1) com 79,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/1972/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1972",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1972\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1972)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=805",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=805"
  },
- "noite": "1972",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1972-02-13",
+ "noiteNome": "Domingo, 13/02/1972",
+ "ordem": 6
 }

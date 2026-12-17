@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Roberto Munhoz",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: COMPOSITORES: TIGANÁ/ IVAN/ Dadõ/ André Ricardo/ edu Massambani/ RICARDO Massambani/ Vladimir /Robson/ Valdemar/ LUCIANO/ LÉO",
+   "Intérprete: Nilson Valentin e Luizinho"
+  ],
+  "autores": "COMPOSITORES: TIGANÁ/ IVAN/ Dadõ/ André Ricardo/ edu Massambani/ RICARDO Massambani/ Vladimir /Robson/ Valdemar/ LUCIANO/ LÉO",
+  "interprete": "Nilson Valentin e Luizinho",
+  "letra": [
+   "TERRA ENCANTADA",
+   "ILUMINADA AO SOL DO EQUADOR",
+   "RICA FLORESTA, A FAUNA E A FLORA",
+   "SEU GRANDE VALOR",
+   "CHEGOU... O VIAJANTE ENTÃO SE ENCANTOU",
+   "COM O NATIVO O POVO SE FORMOU",
+   "SE FEZ A MISCIGENAÇÃO",
+   "GRÃO-PARÁ... DE GENTE HERÓICA SIM SENHOR",
+   "EM BUSCA DA LIBERDADE",
+   "A CABANAGEM ENTÃO LUTOU",
+   "EM MARAJÓ, ARTE CABOCLA",
+   "É BERÇO CULTURAL",
+   "MÃE TERRA MÃE, É O MEU PARÁ",
+   "LUGAR MELHOR NÃO HÁ",
+   "HERANÇA... É CABOCLA A PAJELANÇA",
+   "É MAGIA QUE ENCANTA",
+   "FAZ A ILHA DELIRAR",
+   "AS ÁGUAS DANÇAM NO RIO MAR",
+   "A POROROCA É BELEZA DO LUGAR",
+   "CORDÃO DE BICHOS, ÇAIRÉ...",
+   "ALEGRIA NO AR, VEM FESTEJAR",
+   "É CARIMBÓ, LUNDÚ E SIRIÁ",
+   "NO VER-O-PESO, AÇAÍ E TACACÁ",
+   "OH! VIRGEM SANTA DE NAZARÉ",
+   "ILUMINAI ESTA AVENIDA",
+   "O CÍRIO É FESTA DE AMOR E FÉ",
+   "QUEM É TATUAPÉ... VEM SAMBAR",
+   "EU SOU A ARTE, SOU CULTURA",
+   "A PURA EMOÇÃO...",
+   "TATUAPÉ É TRADIÇÃO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Hernani Siqueira",
+   "Presidente: Roberto Munhoz",
+   "Mestre de Bateria: Mestre Alani",
+   "Intérprete: Nilson Valentin e Luizinho",
+   "Rainha de Bateria: Valeska Reis",
+   "Mestre-Sala: Daniel Vitro",
+   "Porta-bandeira: Talitha Viola",
    "Resultado: 13ª colocada no Grupo Especial"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/7/samba/2005/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2005",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2005\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2005)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=738",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=738"
  },
  "noite": "2005-02-04",
  "noiteNome": "Sexta-feira, 04/02/2005",

@@ -24,10 +24,38 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Borba/ Murilão/ Pasquale/ Chicão da Edna"
+  ],
+  "autores": "Borba/ Murilão/ Pasquale/ Chicão da Edna",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "RIR PARA NÃO CHORAR",
+   "QUANTA IRONIA",
+   "A PÉROLA REVIVE COM VOCÊS",
+   "PORTUGUÊS, PAPAGAIO E COMPANHIA",
+   "QUE MOTIVARAM NOSSO RISO",
+   "EM FORMA DE PIADA E SATIRIZAÇÃO",
+   "AGORA É ARTE EM ALEGRIA",
+   "COM OS ASTROS DA COMUNICAÇÃO",
+   "O BOM BRASILEIRO",
+   "QUANDO A BARRA ESTÁ PESANDO",
+   "DÁ UM JEITO NA JOGADA",
+   "TIRA UMA E VAI LEVANDO",
+   "QUANDO CHEGOU CABRAL",
+   "NAQUELE MÊS DE ABRIL",
+   "NUM CLIMA TROPICAL",
+   "COMEÇARAM AS PIADAS NO BRASIL",
+   "E FOI COM PEDRO MALAZARTES",
+   "QUE O POVO APRENDEU A GOZAÇÃO",
+   "HOJE USA DE SAGACIDADE",
+   "CRITICANDO À SOCIEDADE",
+   "E A SUA SITUAÇÃO",
+   "NO REINO TINHA UM BOBO",
+   "QUE DE BOBO NADA TINHA",
+   "E FAZIA O REI DE BOBO",
+   "NA PAQUERA DA RAINHA."
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -36,16 +64,19 @@
    "Resultado: 10ª colocada no Grupo Especial (à época, Grupo 1) com 233,0 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/22/samba/1983/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1983",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1983\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1983)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=2210"
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",

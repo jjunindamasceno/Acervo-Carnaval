@@ -8,7 +8,7 @@
   "#1f4fa8"
  ],
  "enredo": "O Brasil Mostra Suas Cores",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,59 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Compositores: Vânia Zito/ Tatuzinho/ Ligeirinho"
+  ],
+  "autores": "Vânia Zito/ Tatuzinho/ Ligeirinho",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "MEU CORAÇÃO QUER TE CONTAR",
+   "A HORA É ESSA E EU NÃO VOU DESPERDIÇAR",
+   "É A PERUCHE A MIL",
+   "REDESCOBRINDO O BRASIL",
+   "SUA ALEGRIA E SUAS CORES VEM MOSTRAR",
+   "A NATUREZA, AS AVES, AS FLORES, O OURO",
+   "LUZ QUE IRRADIA",
+   "ESTA MISTURA DE CORES",
+   "É BRANCO, É ÍNDIO, É NEGRO E MAGIA",
+   "AMOR EU VOU PRA LÁ",
+   "VOU CONSTRUIR E VOU PINTAR NO ALÉM MAR",
+   "UM DIA EU VOLTO A TE BUSCAR",
+   "E COM RIQUEZA A MINHA ARTE ENSINAR",
+   "FOI TANTO BRILHO IMPORTADO",
+   "QUE APAGOU NOSSA LEMBRANÇA",
+   "UM ARCO-ÍRIS DE CULTURA",
+   "DESCOLORIU A NOSSA HERANÇA",
+   "EU QUERO VER ESSE PAÍS NO QUE É QUE DÁ",
+   "MACUNAÍMA, PAU-BRASIL E GUARANÁ",
+   "SÃO AS CRIANÇAS, A ESPERANÇA DE BUSCAR",
+   "NOSSAS RAÍZES: ALQUIMIA POPULAR (E O CANTAR)",
+   "Ô Ô Ô Ô; OH MÃE GENTIL",
+   "Ô Ô Ô Ô; MOSTRA A SUAS CORES MEU BRASIL."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Raul Diniz",
    "Resultado: 5ª colocada no Grupo Especial com 287,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/11/samba/1992/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1992",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1992\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1992)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1137",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=1137"
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",

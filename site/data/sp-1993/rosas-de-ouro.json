@@ -2,7 +2,7 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Eduardo Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
@@ -24,28 +24,73 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Valdê Cambalhota/ Lira Brasa/ Bezerra Caxambú/ Nestor",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Valdê Cambalhota/ Lira Brasa/ Bezerra Caxambú/ Nestor",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "NO ALVORECER DA NOVA ERA",
+   "VEM NO GIRO DO MUNDO A EMOÇÃO",
+   "HERDEI DE UM ROMANO LEGENDÁRIO",
+   "BUSQUEI NO CALENDÁRIO, A INSPIRAÇÃO",
+   "É HOJE, UM DIA DE FESTA",
+   "A ESTRELA GUIA NO CÉU BRILHOU",
+   "ILUMINANDO A PAULICÉIA",
+   "É SORRISO É CARNAVAL",
+   "DE AZUL E ROSA A AURORA SE FORMOU",
+   "É MANHÃ, OLHA O CIRCO VEM AÍ",
+   "SOU PARTE DA NATUREZA, NOS PROTEJA GUARACY",
+   "NO VÉU DE FELICIDADE",
+   "HÁ UM ENLACE DE HARMONIA",
+   "NOSSA ALMA NÃO TEM COR QUER IGUALDADE",
+   "QUERO FOGOS E VIVAS DE ALEGRIA",
+   "CORRER, BRINCAR NOS CAMPOS",
+   "AMAR ESSE FOLCLORE SEM IGUAL",
+   "SALVE OS ERÊS, VIVA COSME DAMIÃO, DOUM",
+   "E A PADROEIRA COM SEU MANTO DIVINAL",
+   "AGRADEÇO AOS PARABÉNS, JÁ SOU DE MAIOR",
+   "PELA CONSCIÊNCIA NEGRA FAÇO UM CANTO SÓ",
+   "MINHAS OFERENDAS SÃO PRA IEMANJÁ",
+   "DIREITOS SÃO DIREITOS QUERO É MAIS CANTAR",
+   "LAIA LA LAIA (EÔ EÔ)",
+   "LÁ LÁ LÁ LÁ LÁ LAUÊ",
+   "TIM, TIM, TIM",
+   "VAMOS BRINDAR",
+   "FELICIDADES PRA VOCÊ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Nº de Componentes: 3500",
+   "Nº de Alegorias: 9",
+   "Nº de Alas: 20",
+   "Presidente: Eduardo Basílio",
+   "Mestre de Bateria: Mestre Romildo Lacerda",
+   "Intérprete: Royce do Cavaco",
+   "Rainha de Bateria: Não Tem",
+   "Mestre-Sala: Jorge Luiz",
+   "Porta-bandeira: Rosângela",
    "Resultado: 3ª colocada no Grupo Especial com 99,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/4/samba/1993/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1993\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1993)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=423",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=423"
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",

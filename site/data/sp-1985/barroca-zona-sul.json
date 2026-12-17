@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Eumar Meirelles",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -24,30 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Toninho de Carvalho/ Sidney da Conceição/ W. Medeiros",
+   "Intérprete: Joel de Castro"
+  ],
+  "autores": "Toninho de Carvalho/ Sidney da Conceição/ W. Medeiros",
+  "interprete": "Joel de Castro",
+  "letra": [
+   "EU VOU CONTAR",
+   "A HISTÓRIA DO BOM CHICO REI",
+   "QUE FOI CAPTURADO",
+   "COM SEU POVO ESCRAVIZADO",
+   "SEM PUDOR E SEM TER LEI",
+   "NO PORÃO DE UM TUMBEIRO",
+   "NUM MALDITO CATIVEIRO",
+   "O CHICOTE DO FEITOR",
+   "E NAQUELE SOFRIMENTO",
+   "SE OUVIA UM LAMENTO",
+   "DE TRISTEZA E DE DOR",
+   "Ô Ô ZAMBI, DEUS DO AMOR E DA PAZ",
+   "TENHA PENA DESTA GENTE",
+   "QUE PENSA NA CORRENTE, SOFRE E PADECE DEMAIS",
+   "E NO RIO DE JANEIRO",
+   "NO VALONGO LEILOEIRO A APREGOAR",
+   "E UM FIDALGO MINEIRO, MOÇO CHEIO DE DINHEIRO",
+   "FOI LHE COMPRAR",
+   "E FOI LEVADO A VILA RICA",
+   "AO TRABALHAR NAS MINAS DO SENHOR",
+   "E TODO DIA LEVAVA OURO NOS CABELOS",
+   "ATÉ QUE UM DIA A ALFORRIA ELE COMPROU",
+   "MANDOU LIBERTAR SEU POVO",
+   "E VOLTOU A SER REI DE NOVO",
+   "VAMOS NOS DEZ ANOS DE BARROCA",
+   "QUANDO O SAMBA TE EVOCA E VEM PARA TE COROAR",
+   "MANDOU CONSTRUIR UMA IGREJA",
+   "LÁ NO ALTO DA CRUZ",
+   "PRA SANTA EFIGÊNIA",
+   "SUA DEVOÇÃO, SUA LUZ."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Presidente: Eumar Meirelles",
+   "Mestre de Bateria: Mestre Fubá",
+   "Intérprete: Joel de Castro",
    "Resultado: 6ª colocada no Grupo Especial (à época, Grupo 1) com 90,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/6/samba/1985/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1985",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1985\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1985)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=611",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=611"
  },
- "noite": "1985",
- "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "noite": "1985-02-17",
+ "noiteNome": "Domingo, 17/02/1985",
+ "ordem": 6
 }

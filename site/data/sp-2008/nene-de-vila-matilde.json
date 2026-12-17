@@ -2,7 +2,7 @@
  "nome": "Nenê de Vila Matilde",
  "slug": "nene-de-vila-matilde",
  "nomeLivro": "Nenê de Vila Matilde",
- "presidente": "",
+ "presidente": "Alberto Alves da Silva Filho - \"Betinho\"",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -24,29 +24,78 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores: Nenê/ Adriano Bejar/ Sulu",
+   "Intérprete: Royce do Cavaco"
+  ],
+  "autores": "Compositores: Nenê/ Adriano Bejar/ Sulu",
+  "interprete": "Royce do Cavaco",
+  "letra": [
+   "PRA ENCANTAR A AVENIDA",
+   "A ÁGUIA VEM MISTIFICAR",
+   "DE BOCA EM BOCA, PAI PRA FILHO",
+   "O MODO DE AGIR, SENTIR E PENSAR (Ô POTIGUAR)",
+   "CÂMARA CASCUDO MOSTROU PARA O MUNDO",
+   "O FOLCLORE POPULAR",
+   "BRASIL DA MISCIGENAÇÃO, NOSSO POVO ESTENDE AS MÃOS",
+   "VAMOS MESTIÇAR",
+   "COSTUMES DO NORDESTE... ÓXENTE, CABRA DA PESTE",
+   "VEM PRO FORRÓ DANÇAR, POEIRA LEVANTAR",
+   "MARACATU, FESTA JUNINA",
+   "BOI-BUMBÁ NO NORTE, PARINTINS, O PONTO NOBRE",
+   "PRO MAL OLHADO TEM REZA FORTE",
+   "O PAJÉ PODE SALVAR",
+   "FERRADURAS E CARRANCAS... PATUÁS",
+   "QUEM FOI QUE DEIXOU O ESPELHO SE QUEBRAR?",
+   "NO CENTRO-OESTE NÃO PESQUE SEM ORAÇÃO (PORQUE)",
+   "ASSOMBRAÇÃO VAI TE PEGAR",
+   "NO SUL BRINQUEI",
+   "DE CABRA CEGA E AMARELINHA",
+   "E REPAREI NUM LINDO CANTO QUE OUVIA",
+   "ATÉ O SACI SE ENCANTOU",
+   "NÃO É CHULA, NEM FANDANGO",
+   "E PERGUNTOU: QUE SOM É ESSE?",
+   "QUE CADÊNCIA DIFERENTE",
+   "PROTEGIDA PELOS DEUSES",
+   "ME RESPONDA QUEM VEM LÁ",
+   "EU SOU NENÊ!",
+   "DA CULINÁRIA, BATUCADA E CARNAVAL",
+   "NO SUDESTE A FESTA É PRA VALER",
+   "FOLCLORE VIVO NESSE AMANHECER",
+   "MINHA ESCOLA DE SAMBA É EVOLUÇÃO",
+   "BATERIA DE BAMBA, TOCA ATÉ JONGO E BAIÃO",
+   "A NOSSA BANDEIRA, MANTO SAGRADO",
+   "GUETO AZUL E BRANCO, MITO RESPEITADO."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Augusto de Oliveira",
+   "Nº de Alegorias: 4",
+   "Presidente: Alberto Alves da Silva Filho - \"Betinho\"",
+   "Mestre de Bateria: Mestre Pelegrino",
+   "Intérprete: Royce do Cavaco",
+   "Mestre-Sala: Moreno",
+   "Porta-bandeira: Rubia Angélica",
    "Resultado: 8ª colocada no Grupo Especial com 88,50 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/15/samba/2008/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2008",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2008\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2008)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22166",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22166"
  },
  "noite": "2008-02-01",
  "noiteNome": "Sexta-feira, 01/02/2008",

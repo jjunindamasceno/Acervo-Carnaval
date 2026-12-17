@@ -2,13 +2,13 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "Sólon Tadeu Pereira",
  "cores": [
   "#111111",
   "#ffffff"
  ],
  "enredo": "Deu Poesia na Terra da Garoa",
- "carnavalesco": "",
+ "carnavalesco": "Rossi, Fábio e Léo",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,28 +24,71 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Wagner Santos/ Edson Silva/ Amauri",
+   "Intérprete: Thobias da Vai-Vai"
+  ],
+  "autores": "Wagner Santos/ Edson Silva/ Amauri",
+  "interprete": "Thobias da Vai-Vai",
+  "letra": [
+   "VEM, OH PAULICÉIA!",
+   "SUBLIME AFÃ DA PRIMAZIA",
+   "DA PLENITUDE VOCÊ É A SEDUÇÃO",
+   "BOEMIA DESVAIRADA",
+   "VOCÊ É ASAS PARA A IMAGINAÇÃO",
+   "MUSA DE POETAS E ATORES, PINTORES, ESCULTORES",
+   "TÃO LINDA... TÃO BELA",
+   "VOU VIAJAR NA FANTASIA (E FAZER)",
+   "E FAZER DE VOCÊ MINHA AQUARELA",
+   "SÃO PAULO! MEU AMOR!",
+   "QUE SUTILEZA É TEU AMANHECER",
+   "DIVINO ESPLENDOR É TEU LUAR",
+   "O TEU MISTÉRIO TEM MAGIAS",
+   "QUE O CANCIONEIRO SE DEIXOU ENFEITIÇAR",
+   "AMOR, TE FAÇO UM CAFUNÉ",
+   "PRA VER COMO É QUE É",
+   "A TUA BELA VISTA",
+   "EM CORES, ALEGRIA, ENCANTO",
+   "TENS UM LINDO MANTO",
+   "ÉS O ORGULHO E TRADIÇÃO PAULISTA",
+   "E VEM TRAZENDO NA PUREZA EMOÇÃO",
+   "E SALPICANDO POESIAS PELO AR",
+   "EU QUERO VER... VOCÊ CHORAR (CHORAR)",
+   "DEPOIS QUE A PRETO E BRANCO DESFILAR",
+   "ALÔ! ALÔ! ARQUIBANCADA",
+   "CHEGOU A HORA E O BIXIGA VEM NA BOA",
+   "VAI-VAI TRAZENDO SIMPATIA",
+   "DEU POESIA AQUI NA TERRA DA GAROA."
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
+   "Carnavalesco: Rossi, Fábio e Léo",
+   "Nº de Componentes: 3800",
+   "Presidente: Sólon Tadeu Pereira",
+   "Mestre de Bateria: Mestre Tadeu",
+   "Intérprete: Thobias da Vai-Vai",
+   "Mestre-Sala: Paulinho",
+   "Porta-bandeira: Enedir",
    "Resultado: 4ª colocada no Grupo Especial com 288,00 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/2/samba/1995/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1995",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1995\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (1995)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=228",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=228"
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",

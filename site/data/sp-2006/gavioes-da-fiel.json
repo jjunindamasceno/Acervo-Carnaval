@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Wellington Rocha - \"Tonhão\"",
  "cores": [
   "#111111",
   "#ffffff"
@@ -15,7 +15,17 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Carnavalescos",
+  "Carnavalesco: Jorge Freitas",
+  "Desde o início o céu é uma das grandes cobiças do homem.",
+  "No princípio Deus criou os anjos para povoar o céu e para colorir de forma harmoniosa este imenso manto Deus criou os pássaros, seres que ganharam asas e o privilégio de voar, despertando nos homens o interesse de imitá-los, à ponto de alguns reinos da antiguidade terem os pássaros como verdadeiros deuses.",
+  "Projetos e inventos foram idealizados durante toda história da humanidade para que o homem conseguisse voar e no princípio do século XVIII, o mundo pôde assistir as primeiras tentativas de vôo, cabendo a Bartolomeu Gusmão, o “padre voador”, essa glória, com sua famosa passarola.",
+  "Nessa busca incessante de conseguir voar, surge em Minas Gerais um menino com pensamentos voltados para fantasias e aventuras, cismando que os homens poderiam imitar os pássaros. Alberto Santos Dumont, com a mente repleta de esperanças, ansiando por voar e cortar o céu azul, relembrando a lenda fascinante de Ícaro, realizando a “proeza do século” em seu famoso “14-bis”.",
+  "Depois dele surgiram vários pioneiros, mas o título de “Pai da Aviação” lhe foi outorgado e após tal feito a aeronáutica marchou passos gigantes rumo a meta do maravilhoso progresso atual.",
+  "Voar como um pássaro, capaz de revolutear pelo céu, como um gavião no topo, eis o momento das grandes travessias transatlânticas e cabe a mais um brasileiro tal proeza, João Ribeiro de Barros a glória de atravessar o Atlântico-sul, partindo de Gênova e chegando ao Rio de Janeiro em seu bimotor “Jaú”.",
+  "O homem conquista o espaço sideral, conquista a lua e aperfeiçoa seu invento voador.Porém, para que todos os aparelhos voadores sejam perfeitos em prol do progresso e da civilização, não esqueçamos jamais os sacrifícios de tantos heróis, que usemos essas máquinas somente para a PAZ e CONFORTO sobre a proteção de nosso padroeiro São Jorge."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -24,29 +34,70 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
-  "interprete": "",
-  "letra": [],
+  "ficha": [
+   "Compositores: Compositores:",
+   "Intérprete: Ernesto Teixeira"
+  ],
+  "autores": "Compositores:",
+  "interprete": "Ernesto Teixeira",
+  "letra": [
+   "Ernesto Teixeira/ Alemão do Cavaco/ José Rifai/ Grego",
+   "Sou Anjo... Gavião",
+   "Nas Asas da Imaginação",
+   "Eu Quero Paz... Olho pro céu",
+   "E Peço a benção de São Jorge pra Fiel",
+   "Vi Num Sonho de Criança",
+   "Meu Pensamento Flutuar",
+   "Abraçado às Estrelas",
+   "Eu Me Senti Mais Leve que o Ar",
+   "Vi Também A Passarola",
+   "Pego a Viola Sou Feliz e vou cantar",
+   "Lá Vem o Trem... Lá Vai Balão",
+   "Santos Dumont... 14 Bis",
+   "Glórias Para O Meu País",
+   "Bonjour... Mon Amour París",
+   "E Assim... Cruzando Mares",
+   "Navegando Pelos Ares... Conquistei",
+   "A Lua... O espaço Sideral",
+   "Volto A Realidade",
+   "Mas Que Saudade",
+   "De Ganhar o Carnaval",
+   "Tô dentro da Pista... Eu Quero Voar",
+   "Aperte o Cinto Vamos Decolar",
+   "Amor em teus Braços Vou Me Apaixonar",
+   "Eu fico louco só de Imagina"
+  ],
   "notas": [],
   "justificativa": []
  },
  "ficha": {
   "profissionais": [
    "Carnavalesco: Jorge Freitas",
+   "Nº de Alas: 23",
+   "Presidente: Wellington Rocha - \"Tonhão\"",
+   "Mestre de Bateria: Mestre Pantchinho",
+   "Intérprete: Ernesto Teixeira",
+   "Rainha de Bateria: Livia Andrade",
+   "Mestre-Sala: Michel",
+   "Porta-bandeira: Ildely",
    "Resultado: 16ª colocada no Grupo Especial com 283,25 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/5/samba/2006/samba.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2006\"",
-  "fonteLetra": "",
-  "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fonteLetra": "da página da escola no acervo da SASP (2006)",
+  "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21906",
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21906",
+  "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=21906"
  },
  "noite": "2006-02-24",
  "noiteNome": "Sexta-feira, 24/02/2006",
