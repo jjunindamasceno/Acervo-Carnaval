@@ -277,12 +277,12 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
   .search-results a:hover{background:var(--soft)}
   .year-row:hover{padding-left:8px}
   a:hover .arrow{transform:translateX(4px);color:var(--ink)}
-  .topic:hover{background:var(--sc1)}
-  .topic:hover .t-txt strong,.topic:hover .t-txt span,.topic:hover .t-ord,.topic:hover .arrow{color:var(--on-sc1)}
+  .topic:hover{background:var(--sh,var(--sc1))}
+  .topic:hover .t-txt strong,.topic:hover .t-txt span,.topic:hover .t-ord,.topic:hover .arrow{color:var(--on-sh,#fff)}
   .jurado:hover{border-color:var(--c1);transform:translateY(-1px)}
 }
 @media (hover:none){
-  .topic:active{background:color-mix(in srgb,var(--sc1) 14%,transparent)}
+  .topic:active{background:color-mix(in srgb,var(--sh,var(--sc1)) 14%,transparent)}
   .year-row:active,.search-results a:active{background:var(--soft)}
   .jurado:active,.pill:active,.icon-btn:active{border-color:var(--c1,var(--ink));opacity:.85}
   .tabs a:active{color:var(--ink)}

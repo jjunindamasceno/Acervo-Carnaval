@@ -30,6 +30,8 @@ const PAVILHAO = {
   "salgueiro": ["#c8102e", "#ffffff"],
 };
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
+/* cor de destaque ao passar o cursor/tocar: escolas com cor principal parecida com a vizinha usam a segunda cor */
+const DESTAQUE = { "mangueira": "#e4569b" };
 const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#16140f", "#ffffff"];
 const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
 
@@ -291,7 +293,7 @@ async function renderYear() {
         const c = coresDe(e.slug, e.cores);
         const esc1 = (fotos[e.slug] || {}).escudo;
         return `
-      <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--on-sc1:${lum(c[0]) > 0.3 ? "#111" : "#fff"}">
+      <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--sh:${DESTAQUE[e.slug] || c[0]};--on-sh:${lum(DESTAQUE[e.slug] || c[0]) > 0.3 ? "#111" : "#fff"}">
         <span class="t-ord">${e.ordem}ª</span>
         ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
         <span class="t-txt"><strong>${esc(e.nome)}</strong><span>${esc(e.enredo)}</span></span>
