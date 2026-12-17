@@ -31,7 +31,7 @@ const PAVILHAO = {
 };
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
 /* cor de destaque ao passar o cursor/tocar: escolas com cor principal parecida com a vizinha usam a segunda cor */
-const DESTAQUE = { "mangueira": "#e4569b" };
+const DESTAQUE = { "mangueira": "#e4569b", "unidos-da-tijuca": "#e9b10c" };
 const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#16140f", "#ffffff"];
 const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
 
