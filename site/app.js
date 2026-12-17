@@ -333,7 +333,7 @@ async function renderYear() {
   <section class="year-head">
     <div class="crumbs">${trilhaAno(year, false)}</div>
     <h1>Carnaval ${anoNum(year)}${compIdx(year) ? ` <span class="h1-comp">${esc(compDe(year).nome)}</span>` : ""}</h1>
-    ${compIdx(year) && !(idx.nota || "").includes("se chamava") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
+    ${compIdx(year) && !/^Segunda divisão/.test(idx.nota || "") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
     ${idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : ""}
   </section>
   ${year === "2027" || year === "sp-2027" ? `<a class="palp-cta" href="#/palpite/${year === "2027" ? "rj" : "sp"}"><span class="k">Bolão 2027</span><strong>Quem vai ser campeã?</strong><span>Monte o seu ${year === "2027" ? "G6" : "G5"}, aposte ${year === "2027" ? "na rebaixada" : "nas rebaixadas"} e compartilhe →</span></a>` : ""}
