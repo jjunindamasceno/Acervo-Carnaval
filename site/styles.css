@@ -395,6 +395,24 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .tit-sem{color:var(--muted);font-style:italic}
 .tit-nota{font-size:.8rem;color:var(--muted);line-height:1.4}
 .tit-links{margin-top:22px}
+.hc-tit{font-family:var(--serif);font-size:1.45rem;margin:40px 0 4px}
+.hc{border-top:1px solid var(--line);margin-top:14px}
+.hc-dec{border-bottom:1px solid var(--line)}
+.hc-dec>summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;padding:13px 4px;font-family:var(--serif);font-weight:700;font-size:1.08rem;list-style:none}
+.hc-dec>summary::-webkit-details-marker{display:none}
+.hc-n{font-family:inherit;font-weight:400;font-size:.85rem;color:var(--muted)}
+.hc-lista{list-style:none;margin:0 0 10px;padding:0}
+.hc-lista li{display:grid;grid-template-columns:3.2em 3.4em minmax(0,1fr);gap:10px;align-items:baseline;padding:9px 4px;border-top:1px dashed var(--line)}
+.hc-pos{font-weight:700;font-variant-numeric:tabular-nums;text-align:center;border-radius:999px;padding:1px 0;font-size:.9rem;color:var(--ink)}
+.hc-camp{background:#e9c75a;color:#2b2208}
+.hc-reb{color:#b3261e}
+.hc-sem,.hc-pv{color:var(--muted);font-weight:400;font-size:.8rem}
+.hc-ano a{font-family:var(--serif);font-weight:700;color:var(--ink);text-decoration:none;font-variant-numeric:tabular-nums}
+.hc-txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.hc-txt>a{color:var(--sc1);text-decoration-thickness:1px;text-underline-offset:3px;line-height:1.35}
+[data-tema=escuro] .hc-txt>a{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
+.hc-meta{font-size:.78rem;color:var(--muted)}
+.hc-ac .hc-ano a{opacity:.8}
 
 /* ---------- início: cidades, serpentinas e confetes em movimento ---------- */
 .welcome.inicio{padding:clamp(18px,5vw,48px) 0 clamp(18px,4vw,30px);max-width:none}

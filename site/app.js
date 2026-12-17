@@ -513,7 +513,7 @@ function resultadoHTML(ap, idx, fotos) {
 /* ---------- títulos de uma escola ---------- */
 async function renderTitulos(slug, anos) {
   const SP = cidadeDoAno().slug === "sp";
-  const [tit, imgs, idx] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`)]);
+  const [tit, imgs, idx, hist] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`), getJSON(`data/historico-${SP ? "sp" : "rj"}.json`).catch(() => ({}))]);
   let info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
   for (const a of anos.slice().reverse()) {
     if (info) break;
@@ -546,9 +546,38 @@ async function renderTitulos(slug, anos) {
       <span class="tit-ano">${t.ano}</span>
       <span class="tit-txt"><span class="tit-enredo">${enredo}</span>${t.nota ? `<span class="tit-nota">${esc(t.nota)}</span>` : ""}</span>
     </li>`; }).join("")}</ol>` : ""}
+  ${historicoHTML(slug, (hist[slug] || {}).l || [], cor, anos)}
   <p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${anoNum(year)}</a></p>
   <p class="fonte">${SP ? `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p>` : `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p>`}`;
   window.scrollTo(0, 0);
+}
+
+const SPde = a => String(a).startsWith("sp-");
+/* todos os carnavais da escola no acervo (data/historico-<cidade>.json, gerado por tools/historico.py) */
+function historicoHTML(slug, l, cor, anos) {
+  if (!l.length) return "";
+  const acesso = l.filter(r => r.c && compIdx(r.a) === 1 && !r.pv);
+  const ord = l.slice().sort((x, y) => anoNum(y.a) - anoNum(x.a) || compIdx(x.a) - compIdx(y.a));
+  const dec = {};
+  ord.forEach(r => (dec[Math.floor(anoNum(r.a) / 10) * 10] ||= []).push(r));
+  const nEsp = l.filter(r => compIdx(r.a) === 0 && !r.pv).length, nAc = l.filter(r => compIdx(r.a) === 1 && !r.pv).length;
+  const linha = r => {
+    const comp = compIdx(r.a) ? (r.g && !r.g.includes(compDe(r.a).nome) ? `${compDe(r.a).nome} (${r.g})` : r.g || compDe(r.a).nome) : (r.g && !/especial|desfile oficial|^$/i.test(r.g) ? `Grupo Especial (${r.g})` : "Grupo Especial");
+    const pos = r.pv ? `<span class="hc-pos hc-pv">em breve</span>` : r.p ? `<span class="hc-pos${r.c ? " hc-camp" : ""}${r.r ? " hc-reb" : ""}">${r.p}º</span>` : `<span class="hc-pos hc-sem">–</span>`;
+    return `<li class="${compIdx(r.a) ? "hc-ac" : ""}">
+      ${pos}
+      <span class="hc-ano"><a href="#/${r.a}">${anoNum(r.a)}</a></span>
+      <span class="hc-txt">${r.e ? `<a href="#/${r.a}/${slug}">${esc(r.e)}</a>` : `<a class="tit-sem" href="#/${r.a}/${slug}">Enredo não registrado</a>`}
+        <span class="hc-meta">${esc(comp)}${r.pt ? ` · ${esc(r.pt)} pontos` : ""}${r.c ? ` · <strong>campeã</strong>` : ""}${r.r ? " · rebaixada" : ""}</span></span>
+    </li>`;
+  };
+  return `${acesso.length ? `<h2 class="hc-tit">Títulos no acesso</h2>
+  <p class="small-lead">Campeonatos ${SPde(acesso[0].a) ? "do" : "da"} ${esc(compDe(acesso[0].a).nome)} e das divisões equivalentes de cada época, que valem a subida ao Grupo Especial.</p>
+  <ol class="titulos">${acesso.sort((x, y) => anoNum(y.a) - anoNum(x.a)).map(r => `<li style="--sc1:${cor}"><span class="tit-trofeu">${ICO_TROFEU}</span><span class="tit-ano">${anoNum(r.a)}</span>
+    <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(r.g || compDe(r.a).nome)}${r.pt ? ` · ${esc(r.pt)} pontos` : ""}</span></span></li>`).join("")}</ol>` : ""}
+  <h2 class="hc-tit">Todos os carnavais no acervo</h2>
+  <p class="small-lead">${nEsp} ${nEsp === 1 ? "desfile" : "desfiles"} no Grupo Especial${nAc ? ` e ${nAc} na divisão de acesso` : ""}, com colocação e pontos quando a apuração está no acervo.</p>
+  <div class="hc" style="--sc1:${cor}">${Object.keys(dec).sort((a, b) => b - a).map((d, i) => `<details class="hc-dec"${i === 0 ? " open" : ""}><summary><span>Anos ${d}</span><span class="hc-n">${dec[d].length}</span></summary><ol class="hc-lista">${dec[d].map(linha).join("")}</ol></details>`).join("")}</div>`;
 }
 
 /* animação: as linhas são desenhadas quesito a quesito, com o escudo de cada escola andando na ponta */
