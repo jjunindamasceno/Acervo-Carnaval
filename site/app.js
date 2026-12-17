@@ -312,9 +312,9 @@ async function renderCidade(cid, anos) {
       const todos = idxs.filter(([a]) => compIdx(a) === ki).reverse(), recentes = [], antigos = todos;
       const dec = a => Math.floor(+anoNum(a) / 10) * 10, decadas = [...new Set(antigos.map(([a]) => dec(a)))];
       const corpo = recentes.map(row).join("") + decadas.map((d, n) => { const l = antigos.filter(([a]) => dec(a) === d);
-        return `<details class="sub decada"${n === 0 ? " open" : ""}><summary><span class="sub-tit"><strong>Anos ${d}</strong><span>${l.length} ${l.length > 1 ? "carnavais" : "carnaval"} · ${anoNum(l[l.length - 1][0])}–${anoNum(l[0][0])}</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo">${l.map(row).join("")}</div></details>`; }).join("");
+        return `<details class="sub decada"><summary><span class="sub-tit"><strong>Anos ${d}</strong><span>${l.length} ${l.length > 1 ? "carnavais" : "carnaval"} · ${anoNum(l[l.length - 1][0])}–${anoNum(l[0][0])}</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo">${l.map(row).join("")}</div></details>`; }).join("");
       return `
-    <details class="sub comp" open><summary><span class="sub-tit"><strong>${esc(k.nome)}</strong><span>${todos.length} ${todos.length > 1 ? "carnavais" : "carnaval"}${todos.length ? ` · ${anoNum(todos[todos.length - 1][0])}–${anoNum(todos[0][0])}` : ""}</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
+    <details class="sub comp"><summary><span class="sub-tit"><strong>${esc(k.nome)}</strong><span>${todos.length} ${todos.length > 1 ? "carnavais" : "carnaval"}${todos.length ? ` · ${anoNum(todos[todos.length - 1][0])}–${anoNum(todos[0][0])}` : ""}</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
       <div class="sub-corpo">${corpo}</div></details>`; }).join("")}
   </section>`;
   window.scrollTo(0, 0);
@@ -641,7 +641,7 @@ async function renderSchool(slug, tab, item) {
         <div>
           <div class="crumbs">${trilhaAno(year)} › ${esc(e.noiteNome)}${e.ordem ? ` · ${e.ordem}ª escola` : ""}</div>
           <h1>${esc(e.nome)}</h1>
-          <p class="enredo">“${esc(e.enredo)}”</p>
+          ${e.enredo ? `<p class="enredo">“${esc(e.enredo)}”</p>` : e.web && e.web.previa ? `<p class="enredo enredo-breve">Enredo ainda não reunido no acervo</p>` : ""}
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
             <span class="pos">${e.classif.pos === 1 || e.classif.campea ? "Campeã" : `${e.classif.pos}º lugar`}</span>
             <span class="pts">${e.classif.pontos ? `${esc(e.classif.pontos)} pontos` : ""}${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 && !compIdx(year) && +anoNum(year) >= 1984 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
@@ -1034,7 +1034,7 @@ async function buildIndex() {
   const all = [];
   for (const n of idx.noites) for (const s of n.escolas) {
     const e = await getJSON(`data/${year}/${s.slug}.json`);
-    all.push({ t: `${e.nome} — ${e.enredo}`, sub: "Escola", href: `#/${year}/${e.slug}`, x: `${e.nome} ${e.enredo} ${e.carnavalesco}` });
+    all.push({ t: `${e.nome}${e.enredo ? ` — ${e.enredo}` : ""}`, sub: "Escola", href: `#/${year}/${e.slug}`, x: `${e.nome} ${e.enredo} ${e.carnavalesco}` });
     e.fantasias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alas/alas-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));
     e.alegorias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alegorias/alegorias-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));
     e.casais.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/casais/casais-${i}`, x: `${c.titulo} ${c.texto.join(" ")}` }));
