@@ -212,7 +212,7 @@ REBAIXADAS = {"2007": ["estacio-de-sa"], "2008": ["sao-clemente"], "2009": ["imp
 NOTAS_ANO = {"2017": "Não houve rebaixamento em 2017: a LIESA cancelou a descida após os acidentes nos desfiles da Paraíso do Tuiuti e da Unidos da Tijuca.",
              "2018": "Grande Rio e Império Serrano seriam rebaixadas, mas a plenária da LIESA de 28 de fevereiro de 2018 cancelou o rebaixamento.",
              "2011": "Grande Rio, Portela e União da Ilha desfilaram sem concorrer ao título, por causa do incêndio na Cidade do Samba.",
-             "2020": "O livro Abre-Alas de segunda-feira não está disponível no acervo da LIESA; as escolas dessa noite aparecem só na apuração."}
+             "2020": "O Livro Abre-Alas de segunda-feira está corrompido no site da LIESA (arquivo vazio); para as escolas dessa noite, sinopses, sambas e fichas vêm das páginas de cada escola na memória da LIESA."}
 def jurados_de(ano):
     p = os.path.join(LIESA, f"j{ano}.html")
     if not os.path.exists(p): return None

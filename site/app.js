@@ -38,9 +38,10 @@ const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c 
 const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
 const toPara = (arr, cls = "") => arr.map((p, i) =>
   `<p data-i="${i}" class="${isSub(p) ? "sub " : ""}${cls}">${esc(p)}</p>`).join("");
-const pdfLink = (esc_, page, label = "PDF original") =>
+const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} Página na LIESA</a>` :
   `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
-const source = (e, page) =>
+const source = (e, page) => e.web ?
+  `<p class="source">Fonte: LIESA, <em>Memória – Outros Carnavais ${year}</em>, página da ${esc(e.nomeLivro)}. ${esc(e.web.nota)} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
   `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${year}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a>.</p>`;
 
 /* ---------- roteador ---------- */
@@ -322,7 +323,7 @@ async function renderYear() {
         <span class="arrow" aria-hidden="true">→</span>
       </a></li>`; }).join("")}
       </ol>
-      <a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>
+      ${n.pdf ? `<a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>` : `${n.aviso ? `<p class="source">${esc(n.aviso)}</p>` : ""}${n.pagina ? `<a class="pill sub-pdf" href="${n.pagina}" target="_blank" rel="noopener">${ICON.doc} Escolas ${year} na LIESA</a>` : ""}`}
       </div>
     </details>`).join("")}
   </section>
@@ -599,7 +600,8 @@ async function renderSchool(slug, tab, item) {
     </div>`;
     window.scrollTo(0, 0);
   }
-  $("#tabs").innerHTML = TABS.map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
+  if (e.web) e.web.atual = e.web[tab] || e.web.escola;
+  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha", "jurados"].includes(k)).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
   const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
   const panel = $("#panel");
   const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
@@ -685,7 +687,7 @@ function pSamba(e) {
   <div class="samba-wrap">
     <div>
       <div class="lyrics">${s.letra.length ? s.letra.map(esc).join("\n") : `<span class="empty">Letra não identificada. Consulte o PDF.</span>`}</div>
-      <p class="source">Letra transcrita do Livro Abre-Alas ${year} (LIESA). Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>
+      <p class="source">Letra transcrita ${e.web ? `da página da escola na memória da LIESA (${year})` : `do Livro Abre-Alas ${year} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>
     </div>
     <div>
       <div class="listen-box">

@@ -106,6 +106,87 @@
      "nAlegorias": 5
     }
    ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": null,
+   "pagina": "https://liesa.org.br/memoria/outros-carnavais/2020/escolas.html",
+   "aviso": "O Livro Abre-Alas desta noite está corrompido no site da LIESA (arquivo vazio). Sinopses, sambas e fichas vêm das páginas de cada escola na memória da LIESA.",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "O Conto do Vigário",
+     "carnavalesco": "Jorge Silveira",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Gigante pela própria natureza: Jaçanã e um índio chamado Brasil",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "O Rei Negro no Picadeiro",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Onde moram os sonhos",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Elza Deusa Soares",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Se essa rua fosse minha",
+     "carnavalesco": "Victor Santos, Bianca Behrends, Rodrigo Pacheco, Léo Mídia, Cid Carvalho, Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    }
+   ]
   }
  ]
 }
