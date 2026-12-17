@@ -1215,52 +1215,130 @@
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp"
   },
   "portela": {
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "desfile": {
+    "src": "img/1995/portela/desfile.webp",
+    "autor": "Cezar Loureiro",
+    "licenca": "CC BY 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_1995.jpg"
+   }
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp"
   },
   "mocidade": {
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "desfile": {
+    "src": "img/1995/mocidade/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Mocidade_Independente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995_%283%29.jpg"
+   }
   },
   "salgueiro": {
-   "escudo": "fotos/2026/salgueiro/escudo.webp"
+   "escudo": "fotos/2026/salgueiro/escudo.webp",
+   "desfile": {
+    "src": "img/1995/salgueiro/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Salgueiro_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995_%282%29.jpg"
+   }
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "desfile": {
+    "src": "img/1995/mangueira/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Esta%C3%A7%C3%A3o_Primeira_de_Mangueira_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995_%282%29.jpg"
+   }
   },
   "estacio-de-sa": {
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "desfile": {
+    "src": "img/1995/estacio-de-sa/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Est%C3%A1cio_de_S%C3%A1_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995_%282%29.jpg"
+   }
   },
   "viradouro": {
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "desfile": {
+    "src": "img/1995/viradouro/desfile.webp",
+    "autor": "Jorge William",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AViradouro_no_Sambodromo_1995.jpg"
+   }
   },
   "vila-isabel": {
-   "escudo": "fotos/2026/vila-isabel/escudo.webp"
+   "escudo": "fotos/2026/vila-isabel/escudo.webp",
+   "desfile": {
+    "src": "img/1995/vila-isabel/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Vila_Isabel_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995.jpg"
+   }
   },
   "caprichosos-de-pilares": {
    "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "desfile": {
+    "src": "img/1995/uniao-da-ilha/desfile.webp",
+    "autor": "Wigder Frota",
+    "licenca": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3AUni%C3%A3o_da_Ilha_do_Governador_1995_-_Wigder_Frota.jpg"
+   }
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
+   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
+   "desfile": {
+    "src": "img/1995/unidos-da-tijuca/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_da_Tijuca_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995_%282%29.jpg"
+   }
   },
   "tradicao": {
-   "escudo": "fotos/acervo/tradicao/escudo.webp"
+   "escudo": "fotos/acervo/tradicao/escudo.webp",
+   "desfile": {
+    "src": "img/1995/tradicao/desfile.webp",
+    "autor": "Sandra de Souza from Salvador, Brasil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ACarnaval_Tradi%C3%A7%C3%A3o_Rio_de_Janeiro.jpg"
+   }
   },
   "unidos-da-ponte": {
-   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp"
+   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp",
+   "desfile": {
+    "src": "img/1995/unidos-da-ponte/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_da_Ponte_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995.jpg"
+   }
   },
   "imperio-serrano": {
    "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
   },
   "grande-rio": {
-   "escudo": "fotos/2026/grande-rio/escudo.webp"
+   "escudo": "fotos/2026/grande-rio/escudo.webp",
+   "desfile": {
+    "src": "img/1995/grande-rio/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Grande_Rio_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995.jpg"
+   }
   },
   "sao-clemente": {
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "desfile": {
+    "src": "img/1995/sao-clemente/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_S%C3%A3o_Clemente_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1995_%282%29.jpg"
+   }
   },
   "unidos-da-villa-rica": {
    "escudo": "fotos/acervo/unidos-da-villa-rica/escudo.webp"
@@ -9949,7 +10027,9 @@
  },
  "sp-a1-2026": {
   "camisa-12": {
-   "escudo": "fotos/acervo/camisa-12/escudo.webp"
+   "escudo": "fotos/acervo/camisa-12/escudo.webp",
+   "capa": "img/sp-a1-2026/camisa-12/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
@@ -10010,8 +10090,7 @@
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
    "capa": "img/sp-a1-2027/aguia-de-ouro/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/aguia-de-ouro-apresenta-enredo-e-equipe-para-o-carnaval-2027/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
@@ -13390,8 +13469,7 @@
   "uniao-da-ilha": {
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
    "capa": "img/ouro-2025/uniao-da-ilha/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/confira-a-sinopse-do-enredo-da-uniao-da-ilha-para-o-carnaval-2025/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "uniao-de-marica": {
    "capa": "img/ouro-2025/uniao-de-marica/capa-enredo.webp",
@@ -13401,8 +13479,7 @@
   "academicos-de-vigario-geral": {
    "escudo": "fotos/acervo/academicos-de-vigario-geral/escudo.webp",
    "capa": "img/ouro-2025/academicos-de-vigario-geral/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/conheca-o-enredo-da-academicos-de-vigario-geral-para-o-carnaval-2025/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "arranco": {
    "capa": "img/ouro-2025/arranco/capa-enredo.webp",
@@ -13458,11 +13535,12 @@
   "uniao-de-marica": {
    "escudo": "fotos/acervo/uniao-de-marica/escudo.webp",
    "capa": "img/ouro-2026/uniao-de-marica/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/sinopse-do-enredo-da-uniao-de-marica-para-o-carnaval-2026/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "imperio-serrano": {
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capa": "img/ouro-2026/imperio-serrano/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "unidos-de-padre-miguel": {
    "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp",
@@ -13473,8 +13551,7 @@
   "uniao-da-ilha": {
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
    "capa": "img/ouro-2026/uniao-da-ilha/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/sinopse-do-enredo-da-uniao-da-ilha-para-o-carnaval-2026/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "em-cima-da-hora": {
    "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp"
@@ -13482,8 +13559,7 @@
   "estacio-de-sa": {
    "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
    "capa": "img/ouro-2026/estacio-de-sa/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/conheca-o-enredo-da-estacio-para-o-carnaval-2026/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "porto-da-pedra": {
    "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
@@ -13492,7 +13568,9 @@
    "escudo": "fotos/acervo/uniao-do-parque-acari/escudo.webp"
   },
   "botafogo-samba-clube": {
-   "escudo": "fotos/acervo/botafogo-samba-clube/escudo.webp"
+   "escudo": "fotos/acervo/botafogo-samba-clube/escudo.webp",
+   "capa": "img/ouro-2026/botafogo-samba-clube/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "academicos-de-vigario-geral": {
    "escudo": "fotos/acervo/academicos-de-vigario-geral/escudo.webp"
@@ -13506,8 +13584,7 @@
   "arranco": {
    "escudo": "fotos/acervo/arranco/escudo.webp",
    "capa": "img/ouro-2026/arranco/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/sinopse-do-enredo-do-arranco-para-o-carnaval-2026/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "inocentes-de-belford-roxo": {
    "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp"
@@ -13536,7 +13613,9 @@
    "capaLink": "https://carnavalesco.com.br/leia-a-sinopse-do-enredo-da-vigario-geral-para-o-carnaval-2027/"
   },
   "academicos-de-niteroi": {
-   "escudo": "fotos/2026/academicos-de-niteroi/escudo.webp"
+   "escudo": "fotos/2026/academicos-de-niteroi/escudo.webp",
+   "capa": "img/ouro-2027/academicos-de-niteroi/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "uniao-da-ilha": {
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
@@ -13578,7 +13657,9 @@
    "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
   },
   "em-cima-da-hora": {
-   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp"
+   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp",
+   "capa": "img/ouro-2027/em-cima-da-hora/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "botafogo-samba-clube": {
    "escudo": "fotos/acervo/botafogo-samba-clube/escudo.webp",
