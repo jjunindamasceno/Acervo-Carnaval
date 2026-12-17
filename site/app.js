@@ -788,7 +788,7 @@ function pSamba(e) {
   <div class="sec-head"><h2>Samba-enredo</h2>${pdfLink(e, e.paginas.samba)}</div>
   <div class="samba-wrap">
     <div>
-      <div class="lyrics">${s.letra.length ? s.letra.map(esc).join("\n") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>
+      <div class="lyrics">${s.letra.length ? s.letra.map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>
       ${!s.letra.length ? "" : s.fonteLetra ? `<p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>` : `<p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>`}
     </div>
     <div>

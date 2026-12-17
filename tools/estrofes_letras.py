@@ -1,0 +1,301 @@
+"""Reconstrói a divisão em estrofes das letras (linha "" entre estrofes) a partir de marcas que existem nas fontes.
+
+Nada é inventado: só se quebra onde a fonte indica.
+  1. PDF do Abre-Alas (RJ 2007+): `pdftotext -layout` preserva as linhas em branco entre estrofes e a
+     palavra BIS ao lado do trecho repetido.
+  2. Acervo da SASP (SP): parágrafos vazios (&nbsp;) entre estrofes no HTML da página do carnaval.
+  3. Sambario Carnaval: a página da letra tem as estrofes separadas por linhas em branco.
+  4. Galeria do Samba (sem linhas em branco): o trecho repetido vem marcado com ")" no fim dos versos
+     e "BIS" no meio; cada grupo de versos marcados vira uma estrofe própria.
+  5. "BIS" sozinho numa linha (texto extraído sem layout): fecha a estrofe anterior.
+
+Em todos os casos "BIS"/")" soltos saem da letra e o trecho repetido ganha " (bis)" no último verso.
+
+Uso: python3 tools/estrofes_letras.py site [--grava]
+Caches (variáveis de ambiente): PDFS (pastas com os PDFs, separadas por ':'), SASP (cache/esc da SASP),
+SAMBARIO (pasta com letras_*.json).
+"""
+import json, os, re, sys, glob, html, difflib, subprocess, unicodedata, collections
+
+S = "/tmp/claude-0/s/434453404736/scratchpad"
+PDFS = os.environ.get("PDFS", f"{S}/liesa/pdf:{S}/dl").split(":")
+SASP = os.environ.get("SASP", f"{S}/sasp/cache/esc")
+SAMBARIO = os.environ.get("SAMBARIO", f"{S}/sambario")
+LAY = os.environ.get("LAY", f"{S}/lay")
+
+def norm(s):
+    s = unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+BIS = re.compile(r"^\(?\s*bis\s*\)?$", re.I)
+BISFIM = re.compile(r"\s{2,}\(?bis\)?\s*$", re.I)
+
+def tok_fonte(linhas):
+    """lista de ('t', texto) | ('b',) brancos | ('B',) BIS"""
+    out = []
+    for l in linhas:
+        l = l.replace("\xa0", " ").rstrip()
+        s = l.strip()
+        if not s: out.append(("b",)); continue
+        if BIS.match(s): out.append(("B",)); continue
+        if re.search(r"(?i)\(\s*bis\s*\)\s*$", s):
+            out.append(("t", re.sub(r"(?i)\s*\(\s*bis\s*\)\s*$", "", s))); out.append(("B",)); continue
+        if BISFIM.search(l):
+            out.append(("t", BISFIM.sub("", l).strip())); out.append(("B",)); continue
+        out.append(("t", re.sub(r"\s{3,}", " ", s)))
+    return out
+
+_n = {}
+def igual(a, b):
+    a = _n.get(a) or _n.setdefault(a, norm(a)); b = _n.get(b) or _n.setdefault(b, norm(b))
+    if abs(len(a) - len(b)) > max(len(a), len(b)) * 0.3: return False
+    return a == b or (len(a) > 8 and difflib.SequenceMatcher(None, a, b).ratio() > 0.86)
+
+def alinha(letra, fonte):
+    """letra sem marcas; fonte tokenizada. Devolve letra com '' e (bis) ou None se não casar."""
+    if len(letra) < 4: return None
+    T = [i for i, t in enumerate(fonte) if t[0] == "t"]
+    melhor = None
+    for pos, i in enumerate(T):
+        if not igual(fonte[i][1], letra[0]): continue
+        # casa sequencialmente permitindo pular linhas estranhas da fonte (rodapé, cabeçalho)
+        m, p, k = {}, pos, 0
+        while k < len(letra) and p < len(T):
+            if igual(fonte[T[p]][1], letra[k]): m[k] = T[p]; k += 1; p += 1
+            elif p + 1 < len(T) and igual(fonte[T[p + 1]][1], letra[k]) and p + 1 - pos < len(letra) + 12: p += 1
+            elif k + 1 < len(letra) and igual(fonte[T[p]][1], letra[k + 1]): k += 1
+            else: break
+        if melhor is None or len(m) > len(melhor): melhor = m
+    if os.environ.get('DBG'): print('cob', len(melhor or {}), len(letra), sorted(melhor or {})[-1:] )
+    if not melhor or len(melhor) < max(4, 0.9 * len(letra)) or 0 not in melhor or len(letra) - 1 not in melhor: return None
+    out = []
+    # estrofes da fonte: índice de estrofe por posição; BIS marca a estrofe
+    est, e = {}, 0
+    ini, fim = melhor[0], melhor[len(letra) - 1]
+    bis_est = set()
+    for j in range(ini, fim + 1):
+        t = fonte[j]
+        if t[0] == "b":
+            e += 1 if j > ini and fonte[j - 1][0] != "b" else 0
+        elif t[0] == "B": bis_est.add(e)
+        else: est[j] = e
+    # BIS logo depois do último verso da estrofe (antes da linha em branco)
+    j = fim + 1
+    while j < len(fonte) and fonte[j][0] == "B": bis_est.add(e); j += 1
+    prev_e = None
+    ult = {}
+    for k in range(len(letra)):
+        if k in melhor: ult[est.get(melhor[k])] = k
+    for k, l in enumerate(letra):
+        ek = est.get(melhor[k]) if k in melhor else prev_e
+        if prev_e is not None and ek != prev_e:
+            # só quebra se entre os dois versos a fonte tem branco e nenhum texto estranho
+            a, b = melhor.get(k - 1), melhor.get(k)
+            if a is not None and b is not None and not any(fonte[x][0] == "t" for x in range(a + 1, b)):
+                out.append("")
+        if ek in bis_est and ult.get(ek) == k and not re.search(r"(?i)\bbis\b", l): l = l + " (bis)"
+        out.append(l); prev_e = ek
+    return out
+
+# ---------- limpeza das marcas antigas ----------
+def limpa(letra):
+    """tira linhas BIS, ')' de agrupamento e 'BIS' solto; devolve versos e grupos marcados"""
+    versos, marc = [], []
+    for l in letra:
+        if not l.strip(): continue
+        s = l.strip()
+        if BIS.match(s):
+            versos.append(None); marc.append("BIS"); continue
+        m = False
+        if re.search(r"\)\s*(\(?bis\)?)?\s*\.?$", s, re.I) and s.count(")") > s.count("("):
+            m = True
+        b = bool(re.search(r"(?i)(\)\s*|\s)bis\s*$", s)) and not re.search(r"(?i)\(bis\)\s*$", s)
+        if b or m:
+            s = re.sub(r"(?i)\s*\bbis\s*$", "", s)
+            if s.count(")") > s.count("("): s = re.sub(r"\)\s*\.?\s*$", "", s).rstrip()
+            s = re.sub(r"\)\s*\)$", ")", s)
+        versos.append(s); marc.append(("M" if m else "") + ("B" if b else ""))
+    return versos, marc
+
+def so_versos(letra):
+    v, _ = limpa(letra)
+    return [x for x in v if x is not None]
+
+def regra_marcas(letra):
+    """fallback sem fonte externa: grupos ')' e linhas BIS"""
+    versos, marc = limpa(letra)
+    if not any(marc): return None
+    out, i, n = [], 0, len(versos)
+    while i < n:
+        if versos[i] is None:  # BIS sozinho fecha a estrofe anterior
+            if out and out[-1] and not re.search(r"(?i)\bbis\b", out[-1]): out[-1] += " (bis)"
+            if out and out[-1] != "": out.append("")
+            i += 1; continue
+        if "M" in marc[i]:
+            j = i
+            while j < n and versos[j] is not None and "M" in marc[j]: j += 1
+            grupo = versos[i:j]; tem_bis = any("B" in marc[x] for x in range(i, j)) or (j < n and versos[j] is None)
+            if out and out[-1] != "": out.append("")
+            out += grupo
+            if tem_bis and not re.search(r"(?i)\bbis\b", out[-1]): out[-1] += " (bis)"
+            out.append("")
+            if j < n and versos[j] is None: j += 1
+            i = j; continue
+        l = versos[i]
+        if "B" in marc[i]:  # BIS no fim de verso sem ')' : fecha estrofe
+            out.append(l + ("" if re.search(r"(?i)\bbis\b", l) else " (bis)")); out.append(""); i += 1; continue
+        out.append(l)
+        if re.search(r"(?i)\(bis\)\s*$", l): out.append("")
+        i += 1
+    while out and out[-1] == "": out.pop()
+    while out and out[0] == "": out.pop(0)
+    r = []
+    for l in out:
+        if l == "" and r and r[-1] == "": continue
+        r.append(l)
+    return r
+
+# ---------- fontes ----------
+_lay = {}
+def fonte_pdf(key):
+    if not re.fullmatch(r"\d{4}", key): return None
+    if key in _lay: return _lay[key]
+    os.makedirs(LAY, exist_ok=True)
+    pdfs = sorted(p for d in PDFS for p in glob.glob(f"{d}/*.pdf")
+                  if re.search(rf"(^|[^0-9]){key}([^0-9]|$)", os.path.basename(p)))
+    linhas = []
+    for p in pdfs:
+        t = os.path.join(LAY, os.path.basename(p) + ".txt")
+        if not os.path.exists(t): subprocess.run(["pdftotext", "-layout", p, t])
+        if not os.path.exists(t): continue
+        linhas += open(t, errors="replace").read().replace("\f", "\n").split("\n")
+    _lay[key] = tok_fonte(linhas) if linhas else None
+    return _lay[key]
+
+def fonte_sasp(url):
+    m = re.search(r"rg_carnaval=(\d+)", url or "")
+    if not m: return None
+    p = os.path.join(SASP, m.group(1) + ".html")
+    if not os.path.exists(p): return None
+    t = open(p, encoding="latin-1").read()
+    a = t.find("SAMBA-DE-ENREDO"); b = t.find("SINOPSE DO ENREDO", a)
+    if a < 0: return None
+    t = t[a:b if b > 0 else len(t)]
+    t = re.sub(r"<(script|style).*?</\1>|<!--.*?-->|<xml>.*?</xml>", "", t, flags=re.S | re.I)
+    t = re.sub(r"&nbsp;|\xa0", " ", t); t = re.sub(r"\s+", " ", t)
+    t = re.sub(r"<p\b[^>]*>(\s|<[^>]+>)*</p>", "\n\n", t, flags=re.I)           # parágrafo vazio
+    t = re.sub(r"<br\s*/?>((\s|<(?!br)[^>]+>)*<br\s*/?>)+", "\n\n", t, flags=re.I)  # <br><br>
+    t = re.sub(r"<br\s*/?>|</?(p|div|tr|td|th|li|table|h\d|center|blockquote)\b[^>]*>", "\n", t, flags=re.I)
+    t = html.unescape(re.sub(r"<[^>]+>", "", t))
+    L = [re.sub(r"\s+", " ", l).strip() for l in t.split("\n")]
+    # a quebra é um '\n\n' explícito; '\n' de fechamento de tag não conta
+    # páginas com parágrafo vazio entre todos os versos: é espaçamento; aí só conta a sequência maior de vazios
+    runs, k, n = [], 0, 0
+    for l in L + ["x"]:
+        if not l: k += 1
+        else:
+            if k and n: runs.append(k)
+            k = 0; n += 1
+    corte = 1
+    if runs and len(runs) > 0.45 * n:
+        corte = min(runs) + 1
+    out, k = [], 0
+    for l in L:
+        if not l: k += 1; continue
+        if k >= corte and out: out.append("")
+        k = 0; out.append(l)
+    return tok_fonte(out)
+
+_sb = None
+def sambario():
+    global _sb
+    if _sb is not None: return _sb
+    _sb = []
+    sys.path.insert(0, SAMBARIO)
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("sbap", os.path.join(SAMBARIO, "aplica_lib.py"))
+    except Exception: spec = None
+    for f in glob.glob(os.path.join(SAMBARIO, "letras_*.json")):
+        for pag, lst in json.load(open(f)).items():
+            for x in lst:
+                ex = extrai_sambario(x["texto"])
+                if ex and len([l for l in ex if l]) >= 8: _sb.append((pag, x["id"], ex))
+    return _sb
+
+def extrai_sambario(t):
+    t = re.sub(r"[ \t]+", " ", t); L = [l.strip() for l in t.split("\n")]
+    i = next((k for k, l in enumerate(L) if re.match(r"(?i)compositor", l)), None)
+    if i is None: i = next((k for k, l in enumerate(L) if re.match(r"(?i)enredo\s*:", l)), None)
+    if i is None: return None
+    j = i + 1
+    while j < len(L) and L[j] and not L[j].isupper(): j += 1
+    out = []
+    for l in L[j:]:
+        if re.search(r"(?i)sambario|copyright|todos os direitos|voltar|www\.", l): break
+        out.append(l)
+    while out and not out[-1]: out.pop()
+    runs, k = [], 0
+    for l in out + ["x"]:
+        if not l: k += 1
+        else:
+            if k: runs.append(k)
+            k = 0
+    mc = collections.Counter(runs).most_common(1)
+    corte = 1 if not mc else (mc[0][0] + 1 if mc[0][1] > len([l for l in out if l]) * 0.4 else 1)
+    o2, k = [], 0
+    for l in out:
+        if not l: k += 1; continue
+        if k >= corte and o2: o2.append("")
+        k = 0; o2.append(l)
+    return o2
+
+def fonte_sambario(versos):
+    """devolve a letra já alinhada (ou None) e o id da página do Sambario"""
+    for pag, sid, ex in sambario():
+        if not any(igual(l, versos[0]) for l in ex[:12] if l): continue
+        r = alinha(versos, tok_fonte(ex))
+        if r: return r, sid
+    return None, None
+
+# ---------- principal ----------
+def main(site, grava):
+    D = os.path.join(site, "data")
+    cont = collections.Counter(); amostra = collections.defaultdict(list)
+    for f in sorted(glob.glob(f"{D}/*/*.json")):
+        if os.path.basename(f) in ("index.json", "classificacao.json", "apuracao.json"): continue
+        key = os.path.basename(os.path.dirname(f))
+        j = json.load(open(f)); sb = j.get("samba") or {}
+        L = sb.get("letra") or []
+        if len(L) < 4: continue
+        versos = so_versos(L)
+        nova, via = None, None
+        if re.fullmatch(r"\d{4}", key) and int(key) >= 2007:
+            fp = fonte_pdf(key)
+            if fp: nova = alinha(versos, fp); via = "pdf" if nova else None
+        if not nova and "SASP" in ((j.get("web") or {}).get("fonteLetra") or ""):
+            fs = fonte_sasp((j.get("web") or {}).get("samba"))
+            if fs: nova = alinha(versos, fs); via = "sasp" if nova else None
+        if not nova and int(re.sub(r"\D", "", key)[-4:]) >= 2019:
+            nova, sid = fonte_sambario(versos); via = "sambario" if nova else None
+        if nova and "" not in nova and "(bis)" not in " ".join(nova): nova, via = None, None
+        if not nova and "" in L and not any(re.search(r"\)\s*(bis)?\s*$", l, re.I) and l.count(")") > l.count("(") or BIS.match(l.strip()) for l in L):
+            cont["já tinha estrofes"] += 1; continue
+        if not nova:
+            nova = regra_marcas(L); via = "marcas" if nova else None
+        if not nova:
+            cont["sem marca na fonte"] += 1; continue
+        if nova == L: cont["igual"] += 1; continue
+        # salvaguarda: só muda a forma, nunca o texto
+        if norm(" ".join(x for x in nova)).replace("bis", "") != norm(" ".join(versos)).replace("bis", ""):
+            cont["divergiu(texto)"] += 1; amostra["div"].append(f); continue
+        cont[via] += 1
+        if len(amostra[via]) < 4: amostra[via].append(f)
+        if grava:
+            sb["letra"] = nova
+            open(f, "w").write(json.dumps(j, ensure_ascii=False, indent=1) + "\n")
+    print(dict(cont))
+    for k, v in amostra.items(): print(k, v[:6])
+
+if __name__ == "__main__":
+    main(sys.argv[1], "--grava" in sys.argv)
