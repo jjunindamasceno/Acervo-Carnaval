@@ -1,0 +1,202 @@
+{
+ "ano": 2018,
+ "fonte": "LIESA – Livro Abre-Alas 2018",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "O Império do Samba na Rota da China",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2018/imperio-serrano/capa.webp",
+     "ordem": 1,
+     "nAlas": 29,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Academicamente Popular",
+     "carnavalesco": "Jorge Luiz Silveira",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": "img/2018/sao-clemente/capa.webp",
+     "ordem": 2,
+     "nAlas": 38,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Corra que o futuro vem aí!",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2018/vila-isabel/capa.webp",
+     "ordem": 3,
+     "nAlas": 29,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Meu Deus, meu Deus, está extinta a escravidão?",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2018/paraiso-do-tuiuti/capa.webp",
+     "ordem": 4,
+     "nAlas": 36,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Vai para o trono ou não vai?",
+     "carnavalesco": "Renato Lage e Marcia Lage",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2018/grande-rio/capa.webp",
+     "ordem": 5,
+     "nAlas": 31,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Com dinheiro ou sem dinheiro, eu brinco!",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2018/mangueira/capa.webp",
+     "ordem": 6,
+     "nAlas": 27,
+     "nAlegorias": 13
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Namastê... A estrela que habita em mim saúda a que existe em você",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2018/mocidade/capa.webp",
+     "ordem": 7,
+     "nAlas": 29,
+     "nAlegorias": 6
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Um Coração Urbano: Miguel, o Arcanjo das Artes, saúda o povo e pede passagem",
+     "carnavalesco": "Annik Salmon, Hélcio Paim e Marcus Paulo",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2018/unidos-da-tijuca/capa.webp",
+     "ordem": 1,
+     "nAlas": 38,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "De repente de lá pra cá e dirrepente de cá pra lá...",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2018/portela/capa.webp",
+     "ordem": 2,
+     "nAlas": 31,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Brasil bom de boca",
+     "carnavalesco": "Severo Luzardo Filho",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2018/uniao-da-ilha/capa.webp",
+     "ordem": 3,
+     "nAlas": 29,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Senhoras do Ventre do Mundo",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2018/salgueiro/capa.webp",
+     "ordem": 4,
+     "nAlas": 34,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Uma Noite Real no Museu Nacional",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2018/imperatriz-leopoldinense/capa.webp",
+     "ordem": 5,
+     "nAlas": 31,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Monstro é Aquele que Não Sabe Amar! Os Filhos Abandonados da Pátria que os Pariu",
+     "carnavalesco": "Laíla, Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2018/beija-flor/capa.webp",
+     "ordem": 6,
+     "nAlas": 49,
+     "nAlegorias": 7
+    }
+   ]
+  }
+ ]
+}

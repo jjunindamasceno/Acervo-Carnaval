@@ -1,0 +1,1231 @@
+{
+ "nome": "Paraíso do Tuiuti",
+ "slug": "paraiso-do-tuiuti",
+ "nomeLivro": "Paraíso do Tuiuti",
+ "presidente": "Renato Thor",
+ "cores": [
+  "#1f4fa8",
+  "#f2c200"
+ ],
+ "enredo": "Quem tem Medo de Xica Manigongo?",
+ "carnavalesco": "Jack Vasconcelos",
+ "capa": "img/2025/paraiso-do-tuiuti/p092-59.webp",
+ "logo": "img/2025/paraiso-do-tuiuti/p094-61.webp",
+ "paginaInicial": 92,
+ "paginaFinal": 155,
+ "paginas": {
+  "sinopse": 96,
+  "justificativa": 99,
+  "roteiro": 104,
+  "alegorias": 110,
+  "fantasias": 121,
+  "samba": 140,
+  "justSamba": 142,
+  "bateria": 147,
+  "harmonia": 148,
+  "evolucao": 149,
+  "comissao": 150,
+  "casais": 153
+ },
+ "historico": [],
+ "sinopse": [
+  "QUEM TEM MEDO DE XICA MANIGONGO?",
+  "Trago verdades. Não, necessariamente, as suas.",
+  "Pisei na terra dos antigos, bebi na fonte dos eternos, respirei a fumaça do encantamento e agora vou contar para vocês o que meus olhos leram nos escritos desse mundo, minhas orelhas ouviram diretamente da boca do lado de lá e minha alma sentiu quando a ancestralidade se materializou. A poeira assentada no passado se levantou do chão e me falou do tempo primordial bantu, de quando as energias masculina e feminina emanavam nos exus sem distinção de sexo. Exu de duas cabeças vibra na encruzilhada dessas duas polaridades ordenando o caos criacional, mesmo após Exu Maioral ter dividido as energias em dois corpos distintos. São faces de uma mesma moeda. Coexistem e se complementam na veia que corre entre o mundano e o astral. Muito antes da cruz do homem branco rasgar o ar das terras africanas, sacerdotes já cultuavam os antepassados no Reino do Congo, onde ela nasceu varão. Predestinada.",
+  "Acreditavam serem sagrados os que recebiam a dádiva de conter almas identificadas com o gênero diferente ao do seu corpo nascido, como se um único ser corporificasse os espíritos masculino e o feminino. Uma existência completa, plena, capaz de ser transição entre dois mundos, detentores da sabedoria, comunicadores da ancestralidade.",
+  "Tais caminhos que se entrecruzam em um só, faziam a mulher transbordar naquele corpo de homem. Sim, o varão era uma cudina congolesa. Uma bela Jimbanda, uma poderosa kimbandeira. Uma sacerdotisa Manicongo, senhora do Congo e da magia.",
+  "Mas a religião do colonizador europeu demonizou sua existência e crença.",
+  "Ela disse: \"NÃO\". Se recusou a renunciar sua natureza, sua identidade.",
+  "Pagou alto pelo atrevimento.",
+  "Escravizada, a fizeram de mercadoria do Reino de Portugal. Seu nome africano se perdeu, ignorado nos cadernos de anotações que escrituravam o roubo da liberdade. Sob as bênçãos de nosso Senhor foi batizada Francisco e transportada para São Salvador da Bahia de Todos os Santos, a capital da colônia do Brasil.",
+  "Francisco Manicongo, registrada, assim, impuseram-na obediência a um deus, um rei e um dono. Foi vendida a um sapateiro que muito insistia em mantê-la sob as rédeas do \"cistema\". Porém, aquelas vestes, aquelas calças, aquele nome, aquela fé, não a pertenciam. Eles não eram dela. Ela não era deles.",
+  "Então, ela disse: \"NÃO\". Se recusou a renunciar sua natureza, sua identidade. Ela não era Francisco, ela era Francisca, era Xica.",
+  "Xica Manicongo.",
+  "E lá se foi Xica: sobranceira, batendo os tamancos, subindo e descendo as ladeiras à serviço ou passeando, envolta no tecido preso à cintura com o nó para frente, como se fazia na sua terra, ao modo Jimbanda.",
+  "E lá se ia Xica: faceira, no ganho ou na saliência pelos because e cantos, envolta por braços másculos e línguas alcoviteiras, dissimulando o amor que não ousa se dizer o nome, como feito na sua nova terra ao modo dos hipócritas.",
+  "E lá se via Xica: afrontosa, na companhia dos \"invertidos\", de originários tibiras e çacoaimbeguiras pelos logradouros e matas, envolta na dor e delícia de ser o que se é, como já se fazia nessa terra, ao modo Pindorama.",
+  "E lá estava Xica: embrenhada na floresta tropical, fazendo calundu, desbatizada indígena, abraçada pela Jurema, deu boa noite às raízes, fogo no mato, subindo fumaça, aprendendo com o catimbó a adaptar o culto aos seus antepassados, que sem folha não tem nada, como se fazia nessa terra antes da invasão, ao modo tupinambá",
+  "E lá seguia Xica: temida, da cidade alta à cidade baixa com fama de bruxa, feiticeira, sacerdotisa dos desencarnados e das práticas \"não cristãs\", envolta pela espiritualidade dos seus ancestrais, como se fazia na sua terra, ao modo quimbanda.",
+  "Quando a intolerância bradou contra ela em praça pública a ordenou renegar sua religiosidade, abandonar sua fé para oprimir sua existência, Xica disse: \"NÃO\". Se recusou a renunciar sua ancestralidade, sua identidade.",
+  "Quando o ódio vociferou contra ela em praça pública a ordenou se vestir, andar e falar \"como se deve\", a atender pelo nome de Francisco, para oprimir sua existência, Xica disse: \"NÃO\". Se recusou a renunciar sua natureza, sua identidade.",
+  "Mais uma vez, pagaria alto pela transgressão. Corpo desobediente.",
+  "O ultraje foi revidado com uma denúncia à Santa Inquisição em Salvador, pois, pelo comportamento considerado indecente e figura dissidente, Xica Manicongo seria uma criminosa de lesa-majestade aos olhos das Ordenações Manuelinas.",
+  "Assim, Francisco Manicongo foi fichado pelo Santo Ofício como membro de quadrilha de feiticeiros quimbandas sodomitas. Nas leis dos cidadãos de bem, um pecador a ser martirizado num auto de fé, sacrificável à fogueira publicamente. Destino dos não recomendados à sociedade. Diante de tal encruza, finalmente, Xica disse sim. Se viu obrigada a aceitar a crueldade da prisão interior oferecida como acordo. Contudo, eles NÃO iriam vencer.",
+  "Então, na luz do dia, lá se via Xica travestida daquilo que não era; enrustida no armário de Francisco. E quando o véu da noite cobria a cidade, lá se ia Xica rodando sua saia pelas brechas das ruas, esquinas, estradas e matos, encantada e zombando.",
+  "Até que Xica Manicongo pombogirou.",
+  "E lá se foi Xica: girando com outras entidades andrógenas, mulher de quebrar quebranto, correndo gira livremente pelas pistas e encruzilhadas. A herança do seu afrontamento rompe o ar, ecoando nas gargalhadas de Mavambos, Navalhas, Cabarés, Padilhas, Farrapos, Mulambos...",
+  "E lá se ouve Xica: reexistindo na oralidade do Pajubá que serpenteia nas línguas de suas sereias, na guerra pela sobrevivência contra as sistemáticas inquisições, como se faz nessa terra campeã de transfeminicídio no mundo.",
+  "E lá se vê Xica: combativa, subindo e descendo as ladeiras do Tuiuti, pajubando pelas comunidades, favelas, quebradas, universidades, palcos e palanques, em cada uma que se levanta contra a marginalização social e cultural forçada e reconhece a potência revolucionária de sua existência. Inspirada, reverenciando sua transcestralidade e zelando pela história das que pavimentaram esse caminho com suas dores e glórias na luta por visibilidade, respeito e direitos. E aqui está Xica: Manicongo, senhora do Congo, rainha da nossa congada. Coroada e consagrada rainha do Traviarcado. Ela quer as ruas, as casas, as telas, os livros, as salas de aula, os diplomas, os consultórios, as forças armadas, os altares, os parlamentos, as políticas, as presidências... A vida, o amor. Ela NÃO vai recuar. Eles NÃO vão vencer. Nada há de ter sido em vão.",
+  "O futuro é travesti.",
+  "Que assim seja!",
+  "Que assim se faça!",
+  "Jack Vasconcelos",
+  "Carnavalesco"
+ ],
+ "justificativa": [
+  "Segundo o mais recente dossiê de assassinatos e violências contra travestis e transexuais brasileiras realizado pela ANTRA (Associação Nacional de Travestis e Transexuais), o Brasil continua sendo o país que mais mata pessoas trans no mundo pelo décimo sexto ano consecutivo. O perfil das vítimas é majoritariamente de \"jovens trans negras, empobrecidas, nordestinas e assassinadas em espaços públicos, com requintes de crueldade\". O atual crescimento de ações antitrans é uma realidade não só no Brasil, mas também no mundo. Resgatar Xica Manicongo dos escombros do apagamento sistemático da memória negra e LGBTQI+ na história brasileira se faz urgente e vital. O primeiro caso registrado de transfobia no Brasil foi descoberto pelo antropólogo e pesquisador Luiz Mott, onde um escravizado nomeado Francisco Manicongo, que insistia em usar \"vestes femininas\" e \"fazer papel de mulher\", foi acusado de e feitiçaria à santa inquisição na Bahia no século dezesseis. Xica Manicongo era uma mulher trans que vivia sua identidade plenamente inserida e respeitada em sua terra natal, o Reino do Congo. Era uma sacerdotisa quimbanda, antes de ser sequestrada e trazida escravizada para o Brasil. No início dos anos dois mil a transativista negra e então presidente da ASTRA, Marjorie Marchi, rebatizou a personagem como Xica Manicongo.",
+  "Durante a pesquisa para o enredo, procurei saber mais sobre a quimbanda e fui fazer um laboratório com o mestre de quimbanda e juremeiro Fábio D'cigano. Nesse processo espiritual, pelo intermédio de entidades como dona Maria da Praia e o cigano Pierre Santiago, Xica Manicongo se comunicou. Contou passagens que não estão escritas, e nem teriam como estarem, em nenhum lugar ou objeto físico. Falou de sua experiência com os indígenas brasileiros, do aprendizado com o catimbó e seu caminho espiritual.",
+  "Com o desenvolvimento do enredo guiado pela espiritualidade da própria Xica Manicongo, ele transcendeu a pesquisa histórica e se transformou em um relato sobre a transcestralidade de Xica. Um manifesto político- espiritual da ancestralidade travesti, sua importância para a consciência de pertencimento e construção de memória para a comunidade trans.",
+  "Xica está viva em cada uma que ousa existir, lutar, amar... ser cidadã. Ela está nas encruzas, nas esquinas, na gargalhada afrontosa, nos abraços amorosos, nos gritos por socorro. Mas também queremos ver Xica viva e feliz em nossas rodas de amizade, nas escolas, universidades, no mercado de trabalho, nos palcos, nos esportes, nas chefias, nos púlpitos, nos parlamentos, na presidência. Para que as existências plurais sejam respeitadas.",
+  "Para que coexistamos em harmonia.",
+  "Para que mais ninguém tenha medo.",
+  "Jack Vasconcelos",
+  "carnavalesco",
+  "SETORIZAÇÃO",
+  "Abertura",
+  "\"PRÓLOGO\"",
+  "A abertura é composta pela comissão de frente e tem como objetivo dramático introduzir o tema e contextualizar o recorte narrativo do enredo",
+  "1° SETOR",
+  "\"TRANSCESTRAL\"",
+  "Iniciamos a busca pela transcestralidade de Xica Manicongo. Em terras Bantu, terras de Xica, já existia o culto aos ancestrais há imemoriáveis gerações. Assim, a ancestralidade é pilar fundamental na chamada kimbanda, palavra vinda do idioma Kimbundu que serve de referência tanto para as práticas quanto para os praticantes dos ritos que reforçam essa conexão espiritual. Através de cultos, oferendas e tradições orais, mantêm viva a memória e a influência dos que vieram antes de nós. Como, por exemplo, em uma antiga história na tradição quimbanda que conta que no caos criacional Exu Maioral separou as duas energias equilibradas nos Exus Primordiais e criou exus de energia masculina e de energia feminina. Mas o Maioral deixaria um exu sem dividir as energias primordiais: o Exu de duas cabeças, que veremos no próximo setor.",
+  "2° SETOR",
+  "\"TRANSPASSADO\"",
+  "Elementos da espiritualidade Bantu e da cultura do Reino do Congo, que foi um dos impérios negros pré-coloniais mais poderosos da África durante os séculos quinze e dezesseis, se reúnem em um recorte do cenário no qual Xica seria inserida em sua terra natal antes da escravização e anulação de sua identidade imposta pelos portugueses. Os termos de língua Kimbundu utilizados nos títulos de fantasias e em algumas citações desse setor foram extraídos do Dicionário Kimbundu/Português/Kimbundu, de Agostinho da Silva Milagres.",
+  "3° SETOR",
+  "\"TRANSIÇÃO\"",
+  "Da escravização pelo homem branco até a chegada ao Brasil, na capital da colônia portuguesa, Salvador, onde Xica foi vendida como Francisco Manicongo a um sapateiro. A mudança de ambiente e o contato com um novo mundo. Os termos de língua Kimbundu utilizados nos títulos de fantasias e em algumas citações desse setor foram extraídos do Dicionário Kimbundu/Português/Kimbundu, de Agostinho da Silva Milagres.",
+  "4° SETOR",
+  "\"TRANSFORMAÇÃO\"",
+  "O contato com a mata brasileira e com os tupinambás, que não apenas mostraram a Xica Manicongo, o acolhimento como também dividiram com ela os segredos do catimbó indígena, transformou sua vivência nas terras brasileiras. A ancestralidade africana adentra pindorama e encontra a ancestralidade indígena.",
+  "5° SETOR",
+  "\"TRANSCENDÊNCIA\"",
+  "Da bruxa do conservador ao empombagiramento. A demonização da cultura africana, e dos povos submetidos, no geral, é um reflexo do regime escravocrata e da catequização cristã colonial que abarca heranças de moralidades e temores europeus criados desde a Idade Média. Uma ferramenta cruel de dominação que atravessou tempos. Xica Manicongo foi perseguida por esse juízo preconceituoso. Transcendeu e foi acolhida pelas pombas-giras. Trabalhou espiritualmente com elas pelas ruas das cidades protegendo suas filhas, perseguidas e marginalizadas como ela própria foi. 6° SETOR",
+  "\"TRANSISTIR\"",
+  "Da opressão à resistência. O cenário de intolerância, preconceito e perseguição prossegue, mas a luta continua. Xica Manicongo é a grande traviarca trancestral da comunidade trans e travesti e segue protegendo suas filhas. Ela vive na fumaça do espírito, na vida, na luta, no afronte. Neste setor lembramos das perseguições do mundo moderno à comunidade trans, mas também lembramos e enaltecemos as que lutaram, e lutam, por dignidade e justiça. Memória e reconhecimento. PESQUISA",
+  "Referências Bibliográficas:",
+  "ALMEIDA, Sílvio Luiz de. O que é racismo estrutural. São Paulo: Editora Jandaíra, 2020. Pág. 256. ARAÚJO, Gabriela Costa. Bajubá: Memórias e Diálogos das Travestis. São Paulo: Paco Editorial, 2019. Pág. 188. julho",
+  "ARAUJO, Gabriela Costa. (Re)encontrando o Diálogo de Bonecas: o bajubá em uma perspectiva antropológica - Uberlândia. 2018. 180f. Dissertação (Mestrado em Ciências Sociais) - Universidade Federal de Uberlândia, Uberlândia, 2018. DOI http://dx.doi.org/10.14393/ufu.di.2018.1312. BENTO, Berenice. A reinvenção do corpo – sexualidade e gênero na experiência transexual. São Paulo: Editora Devires, 2017. Pág. 254.",
+  "BENTO, Berenice. O que é Transexualidade. São Paulo, Brasiliense, 2012. Pág. 222. BENTO, Berenice. Transviad@s: gênero, sexualidade e direitos humanos. Salvador, Edufba, 2017. Pág. 329.",
+  "Borges, L. A. de O. (2022). NASCIMENTO, Letícia Carolina Pereira do. Transfeminismo. São Paulo: Jandaíra, 2021. 192 pág. ISBN 978-65-87113-36-4. Cadernos de Linguagem e Sociedade, 23(1), 169–173. https://doi.org/10.26512/les.v23i1.41825 CAVALCANTE, Antonio Simão; SOUSA, Noélia Alves de. A construção histórico-social do sujeito travesti. Revista Em Perspectiva, Fortaleza, v. 6, n. 1, p. 292-321, 2020. DOMINGUES, Jonathan Machado. XICA MANICONGO: A VOZ SILENCIADA QUE ECOA NOS DIREITOS HUMANOS BRASILEIRO.. In: Anais da I Jornada dos Direitos Humanos. Anais... São Gonçalo(RJ) Remoto, 2023. Disponível em: https//www.even3.com.br/anais/i-jornadados-direitos-humanos-389096/766222-XICA-MANICONGO--A-VOZ-SILENCIADA-QUEECOA-NOS-DIREITOS-HUMANOS-BRASILEIRO. Acesso em: 01/04/2025. FILHO, Mário. Chega de Estultice – estudo etimológico das palavras Umbanda e Kimbanda - Parte 1. Revista Senso, 2017.",
+  "FOUCAULT, Michel. História da Sexualidade: A Vontade de Saber. São Paulo, Editora Paz eterra, 2014. Pág.176.",
+  "JESUS, Jaqueline Gomes de. XICA MANICONGO: A TRANSGENERIDADE TOMA A PALAVRA. Revista Docência e Cibercultura, [S. l.], v. 3, n. 1, p. 250–260, 2019. DOI: 10.12957/redoc.2019.41817. Disponível em: https://www.e-publicacoes.uerj.br/redoc/article/view/41817. Acesso em: 1 abril 2025. DE JESUS, J. G.; ALVES, H. Feminismo transgênero e movimentos de mulheres transexuais. Revista Cronos, [S. l.], v. 11, n. 2, 2012. Disponível em:",
+  "https://periodicos.ufrn.br/cronos/article/view/2150. Acesso em: 1 abril 2024. Junior, M. T. de S. (2019). Do Kimbanda à Quimbanda: encontros e desencontros. Revista Cantareira, (9). Recuperado de https://periodicos.uff.br/cantareira/article/view/27840 Lopes, J., & Oliveira, N. . (2022). Epígrafe para o não esquecimento: memórias LGBTs negras. Museologia & Interdisciplinaridade, 11(21), 165–181.",
+  "https://doi.org/10.26512/museologia.v11i21.41268.",
+  "LOURO, Guacira Lopes. O corpo educado - pedagogias da sexualidade. Belo Horizonte, Editora Autêntica, 2018. Pág. 224.",
+  "LUSTOSA, Tertuliana. Xica Manicongo foi Rainha. Em: Coletivo Xica Manicongo, artigo, 2017. MOTT, L. Feiticeiros de Angola na inquisição portuguesa. Mneme - Revista de Humanidades, [S. l.], v. 12, n. 29, 2011. Disponível em: https://periodicos.ufrn.br/mneme/article/view/1080. Acesso em: 1 abril 2025.",
+  "MOTT, Luiz. Homossexuais da Bahia: Dicionário Biográfico (Séculos XVI-XIX). Salvador, editora: Grupo gay da Bahia, 1999. pág. 149.",
+  "Mott, L. (1992). Relações raciais entre homossexuais no Brasil colonial. Revista de Antropologia, 35, 169-189. https://doi.org/10.11606/2179-0892.ra.1992.111359 Santos, V. F. dos. (2023). Os \"Jimbandas\" em um Defeito de Cor sob a Perspectiva da Analítica Quare e da Decolonialidade. Revista Criação & Crítica, 36, 116132. https://doi.org/10.11606/issn.1984-1124.i36p116-132 TREVISAN, João Silvério. Devassos no Paraíso: a Homossexualidade no Brasil, da Colônia à Atualidade. Rio de Janeiro, editora Record. 2007. pág. 588."
+ ],
+ "pesquisa": [],
+ "roteiro": [
+  {
+   "src": "img/2025/paraiso-do-tuiuti/p104-62.webp",
+   "w": 954,
+   "h": 1025
+  },
+  {
+   "src": "img/2025/paraiso-do-tuiuti/p105-63.webp",
+   "w": 1008,
+   "h": 966
+  },
+  {
+   "src": "img/2025/paraiso-do-tuiuti/p106-64.webp",
+   "w": 1010,
+   "h": 1159
+  },
+  {
+   "src": "img/2025/paraiso-do-tuiuti/p107-65.webp",
+   "w": 883,
+   "h": 1414
+  },
+  {
+   "src": "img/2025/paraiso-do-tuiuti/p108-66.webp",
+   "w": 898,
+   "h": 1332
+  },
+  {
+   "src": "img/2025/paraiso-do-tuiuti/p109-67.webp",
+   "w": 893,
+   "h": 1414
+  }
+ ],
+ "alegorias": [
+  {
+   "titulo": "Tripe I - O MAIORAL",
+   "tipo": "Tripé",
+   "meta": [
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p110-68.webp",
+     "w": 652,
+     "h": 465
+    }
+   ],
+   "pagina": 110,
+   "texto": [
+    "Sob a doutrina da Quimbanda, da união das forças opostas que se complementam (luz e sombra, dia e noite, vida e morte...) ergue-se o Exu Maioral: um ser andrógino com cabeça de bode, seios femininos e pés de boi que sintetiza na sua figura o equilíbrio do universo, energético e espiritual. Aponta tanto para baixo quanto para cima para dizer que \"tudo que está acima, também está embaixo\", também conhecido como \"assim na terra como no céu\". Ostenta seu tridente que traduz a energia tripolar (negativa, positiva e neutra) e o domínio dos quatro elementos da natureza, sendo as três pontas para cima sendo a água, fogo e ar, e o cabo para baixo que aponta para a terra. Além de unir os polos feminino (representado pelo lado arredondado) e o masculino (representado pelo lado quadrado), o tridente simboliza a capacidade de estar em todos os lugares, o domino do espaço e do tempo. A estrela de sete pontas agrupa a espiritualidade dos sete reinos da Quimbanda: das encruzilhadas, dos cruzeiros, das matas, da kalunga, das almas, da lira e da praia Destaque: Carla Close.",
+    "Fantasia: TRANSCESTRALIDADE",
+    "."
+   ]
+  },
+  {
+   "titulo": "Carro 01 - MBANDA MWENE KONGO",
+   "tipo": "Abre-alas",
+   "meta": [
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p111-69.webp",
+     "w": 640,
+     "h": 457
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p111-70.webp",
+     "w": 639,
+     "h": 465
+    }
+   ],
+   "pagina": 111,
+   "texto": [
+    "Mbanda significa \"curandeiro(a)\" e a expressão Mwene Kongo, senhor(a) do Congo. As duas, respectivamente, originaram os termos Quimbanda e Manicongo. Xica Manicongo era filha do exu de duas cabeças, o que une as energias feminina e masculina como eram os exus primordiais antes da divisão feita pelo exu Maioral, e vivia sua mulheridade plenamente, como uma respeitada Cudina Jimbanda. Senhora do reino e das magias diurnas e noturnas. A alegoria traz à sua frente uma escultura do exu de duas cabeças com Xica Manicongo em seu ventre. Crânios e ossos representam o culto aos antepassados, aos desencarnados, unidos à vitalidade oferecida dos animais divinizados. A segunda parte do abre-alas ilustra poeticamente Xica como uma sacerdotisa kimbanda invocando Nkisi Ngo, a força e o poder do leopardo do Reino do Kongo.",
+    "Composições com fantasias de predominância vermelha fazem alusão ao Ejé (sangue), a energia vital, usado nos ritos. Outras, com máscaras, representam os espíritos dos Ngangas cultuados por Xica. Nas bases da alegoria, outras composições homenageiam as Cudinas (hoje as consideraríamos como mulheres trans).",
+    "Destaques:",
+    "No ventre da escultura Exu de Duas Cabeças: Hud Burk Fantasia: XICA KIMBANDA",
+    "Central alto: Paulo Cesar",
+    "Fantasia: MANICONGO"
+   ]
+  },
+  {
+   "titulo": "Carro 02 – SALVADOR",
+   "tipo": "2º Carro",
+   "meta": [
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p112-71.webp",
+     "w": 638,
+     "h": 465
+    }
+   ],
+   "pagina": 112,
+   "texto": [
+    "Xica Manicongo na Bahia. São Salvador era a capital na colônia portuguesa na América, o Brasil, e a principal cidade portuária naquele momento. De um tudo chegava do mundo ali. Até gente. A alegoria traz uma visão lúdica de como seria essa mistura cultural que moldou o caráter social da cidade, porém, dominada e influenciada pela Igreja Católica que, aliás, comandava até a Coroa portuguesa. Na frente do marco de fundação da cidade erguido por Tomé de Sousa, o primeiro governador-geral do Brasil, Xica Manicongo (vendida a um sapateiro cristão com o nome de Francisco Manicongo) afrontava a cidade vestindo sua feminilidade na rua para entregar os sapatos. O ar de tropicalidade, devido à proximidade com a floresta nativa, dialoga com elementos étnicos e religiosos, e alimenta a construção do olhar exótico do novo mundo. Duas grandes esculturas representando Exu, protetor dos mercados, finalizam a alegoria. O papagaio pousado na escultura de Exu simboliza o encontro da natureza brasileira com a cultura africana. O destaque central do alto da alegoria representa a pomba branca, símbolo da presença do divino para os cristãos, e que está presente desde a primeira bandeira da cidade de São Salvador da Bahia de todos os santos.",
+    "Composições nos oratórios representam indígenas e africanos catequizados.",
+    "Na base da alegoria, composições representam os colonos. Composições das laterais, na saia da alegoria, representam a cultura da cana-de-açúcar que começava a crescer na região baiana. Destaques:",
+    "Central baixo: Pepita",
+    "Fantasia: XICA EM SALVADOR",
+    "Central médio: Marcelo de Almeida Fantasia: NOSSA SENHORA DOS TRÓPICOS Central alto: Luiz Vigneron",
+    "Fantasia: O DIVINO"
+   ]
+  },
+  {
+   "titulo": "Carro 03 - FLORESTA MÍSTICA",
+   "tipo": "3º Carro",
+   "meta": [
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p113-72.webp",
+     "w": 657,
+     "h": 465
+    }
+   ],
+   "pagina": 113,
+   "texto": [
+    "Levada para a mata pelos Tibiras e pelas Çacoaimbeguiras, a \"rainha do Congo\" (Manicongo) conheceu o culto à natureza e a ancestralidade indígena. A alegoria representa o transcendência da alma feminina de Xica Manicongo proporcionada pelo encontro das suas raízes africanas com a espiritualidade indígena tupinambá através do catimbó. A escultura do rosto de Xica Manicongo com pintura facial afro-indígena e ostentando um cocar de folhas representa a absorção da espiritualidade indígena brasileira pela ancestralidade africana de Xica. Seus cabelos são raízes que conectam seu orí (cabeça) à magia da terra de Pindorama. As representações de crânios com cocares e pinturas faciais representam os antepassados, os que viveram em tempos anteriores, da cultura espiritual de Xica se unindo aos antepassados indígenas. As cerâmicas ritualísticas reproduzem corujas simbolizando sabedoria e o vaso redondo, a mãe terra. Na tradição catimbozeira, a fumaça produzida pela queima das folhas sagradas da floresta faz a ligação entre o plano terreno e o espiritual. A velha-guarda da agremiação vem representando os mestres caboclos da Jurema. As composições no entorno da alegoria representam os espíritos indígenas encantados.",
+    "Destaques:",
+    "Central baixo: Elaine Babo Fantasia: MAGIA DA JUREMA Central baixo: Wesley Lobo Fantasia: XAMÃ AFRO-INDÍGENA Central médio: Anderson Souza Fantasia: FOGO DAS FOLHAS Alto Central: Felippe Firmino Fantasia: CABOCLO",
+    "Semi-destaques:",
+    "Lateral direita: Tatiana Brescia Fantasia: MAGIA DAS PENAS Lateral esquerda: Ronnie Estrela Fantasia: MAGIA DAS PENAS"
+   ]
+  },
+  {
+   "titulo": "Tripe II - AUTO DA FÉ",
+   "tipo": "Tripé",
+   "meta": [
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p115-74.webp",
+     "w": 649,
+     "h": 465
+    }
+   ],
+   "pagina": 115,
+   "texto": [
+    "A penalidade para os crimes de lesa-majestade nas Ordenações Manuelinas era a morte na fogueira nos denominados Autos de Fé. Então, para não ser queimada viva, Xica aceita um acordo de uma outra forma de pena de morte: usar vestes masculinas e atender pelo nome de Francisco. Então, para conseguir sobreviver naquele mundo, durante o dia, ela era Francisco Manicongo para a sociedade e, à noite, Xica Manicongo saía escondida pela escuridão noturna para ser ela mesma. O tripé traz na frente uma coroa em estilo manuelino e uma escultura representando esses dois lados da mesma (re)existência de Xica. De um lado da escultura a representação masculina triste e vencida, e do outro lado a representação feminina altiva, afrontosa. A fogueira representa, simbolicamente, a morte em vida quando sua expressão de identidade foi assassinada pela Inquisição. Xica Manicongo foi, desta forma, queimada na fogueira cristã. O primeiro caso documentado de transfobia da história do Brasil. O tripé complementa o cortejo da ala 20, Inquisição.",
+    "Destaque: Bruna Maia",
+    "Fantasia: A bruxa do conservador"
+   ]
+  },
+  {
+   "titulo": "Carro 04 - POMBAGIRISMO PAJUBÁ",
+   "tipo": "4º Carro",
+   "meta": [
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p116-75.webp",
+     "w": 654,
+     "h": 465
+    }
+   ],
+   "pagina": 116,
+   "texto": [
+    "Quando Xica Manicongo desencarnou, foi acolhida pela egrégora das pombas-giras. Foi com elas para as ruas trabalhar espiritualmente na defesa das marginalizadas pela sociedade e que ganhavam seu sustento na noite. Dentre várias pombas-giras homenageadas nesse quadro destacamos Dona Maria Mavambo, que foi uma travesti \"da vida\" quando era encarnada. As entidades falaram o Pajubá pelas bocas das travestis nas encruzas das esquinas. Uma espécie de dialeto secreto, inspirado nas palavras em iorubá usadas nos terreiros religiosos de matriz africana, usado pela população travesti para se comunicar e se proteger da violência nas ruas. Na alegoria fazemos uma ilustração lúdica com exemplos do uso do pajubá no cotidiano e em objetos. Como as garrafas de \"Marafo\" (aguardente) e os maços de \"Xanã\" (cigarro). Nos letreiros da rua alegórica: D.P dos \"Alibãs\" (policiais), Salão \"picumã\" (cabelo) da \"amapoa\" (mulher), Bar \"otim\" (bebida), \"Aqué (dinheiro) bank, Motel \"zambelezan\" (ato sexual), \"Ajeum\" (comida) restaurante, \"Felebé\" (dinheiro) consignado, \"Oxó\" (camisinha) \"neca\" (pênis) \"odara\" (grande/bonita), Meu \"edí\" (ânus), \"mona de ekê\" (lésbica). Nas notas de arô (dinheiro), No Zepelim se lê a expressão \"maldita, Gení\" extraída da música \"Gení e o Zepelim\", de Chico Buarque. Na canção, composta para a peça teatral \"Ópera do Malandro\", a travesti Geni é alvo de constante violência, como exemplificada nos versos \"Joga pedra na Gení! Joga na Gení!. Ela é feita para apanhar. Ela é boa de cuspir. Ela dá para qualquer um. Maldita, Gení!\". Uma alegoria à crueldade desumana e hipócrita que a sociedade, historicamente, dedica às pessoas trans e travestis. Destaques:",
+    "Central baixo: Mestre Juremeiro Fabio D'Cigano Fantasia: DONA MARIA DA PRAIA E CATIRINA Central meio (língua): Bianca Manicongo Fantasia: POMBA-GIRA PAJUBÁ Contralto central: Claudio Hilary Fantasia: MARIA MAVAMBO",
+    "Central alto Zepelim: Yara Canta Fantasia: GENÍ",
+    "Semi-destaques:",
+    "Lateral direito: Aryadna Andrade Fantasia: MARIA NAVALHA",
+    "Lateral esquerdo: Bruno Rocha Fantasia: MARIA MULAMBO"
+   ]
+  },
+  {
+   "titulo": "Carro 05 – TRAVIARCADO",
+   "tipo": "5º Carro",
+   "meta": [
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p118-77.webp",
+     "w": 642,
+     "h": 465
+    }
+   ],
+   "pagina": 118,
+   "texto": [
+    "Chegou a era do Traviarcado a nos guiar para um futuro mais inclusivo e acolhedor com todas as existências, corpos e vivências. Traviarcado é um termo criado pela transpóloga, dramaturga e atriz Renata Carvalho.",
+    "Na frente da alegoria a representação escultórica de Xica como uma NGanga de estética \"queer\", \"assentada\" na frente do movimento traviarcal.",
+    "Distribuídas pelo centro da alegoria, vinte e nove personalidades trans e travestis de diversas áreas da sociedade brasileira, e de gerações variadas, representam o empoderamento do Traviarcado.",
+    "Nas varandas laterais, composições representam o aquilombamento travesti de Xica Manicongo.",
+    "No alto, uma escultura envolta de luzes e fumaça representa a coroação do espírito de Xica Manicongo como a grande traviarca trancestral da comunidade trans e travesti. Na parte de trás da alegoria um estandarte com as cores da bandeira do Orgulho das Pessoas Trans na parte da frente. Na parte traseira dele, uma pintura da artista plástica Tadáskía, intitulada \"A escuridão e a iluminação de Xica Manicongo\", criada especialmente para compor a alegoria.",
+    "Xica Manicongo, senhora do Congo, hoje, senhora da congada do futuro! Porque o futuro é travesti!",
+    "Destaques:",
+    "Eloína dos Leopardos – Atriz e apresentadora, Fundou o posto de Rainha de Bateria e fez parte das Divinas Divas Dani Balbi – Deputada Estadual RJ; Duda Salabert – Deputada Federal/MG; Linn da Quebrada – 34 anos - Atriz, cantora e pensadora trans;",
+    "Angela Leclery – Atriz e cantora; Divina Aloma – Atriz transformista; Keila Simpson – 1ª travesti doutora honoris causa do país pela UERJ;",
+    "Jovanna Baby – Fundadora do Movimento trans nacional; Valéria Barcelos – Cantora e Atriz; Bruna Benevides – Sargenta da Marinha do Brasil, Presidenta da Associação Nacional de Travestis e Transexuais (ANTRA);",
+    "Gilmara Cunha – Ativista LGBTQIA+ em território de favelas;",
+    "Indianarae Siqueira – Ativista LGBTQIA+, fundadora da CasaNem, atua na Rede Brasileira de Casas de Acolhimento LGBTQIA+ ;",
+    "Renata Carvalho – Atriz, dramaturga e transpóloga, ficou conhecida pela luta contra o TransFake, fundou o Movimento de Artistas trans (MONART); Megg Rayara – 1ª travesti negra a alcançar o título de Doutorado no País, professora e pró-reitora na UFPR; Symmy Larrat – 1ª Travesti Secretaria Nacional LGBTQIA+ do Ministério de Direitos Humanos e cidadania; Denise Taynah – Atua no programa Rio sem LGBTIfobia; Andrea Brazil – Ex-Diretora da ASTRAL (1ª ONG trans do Brasil e da América Latina) e atual Coordenadora do Capacitrans;",
+    "Jacqueline de Jesus – Doutora, pesquisadora, psicóloga; Deborah Sabará – Primeira Travesti a ocupar o cargo de porta bandeira no Brasil pelo Carnaval Capixaba, Ativista; Luana Rayala – Bibliotecária e ativista pelos direitos das pessoas com Deficiências;",
+    "Linda Brasil – Deputada Estadual em Sergipe; Isa Silva – Estilista trans Baiana, que fez uma coleção inteira inspirada em Xica Manicongo. A obra artística de Isaac é permeada por referências à cultura afro-brasileira e indígena; Amanda Paschoal - Vereadora mais votada de SP; Juhlia Santos – 1ª Vereadora quilombola do País, em BH; Joyce Alves – Primeira travesti a ocupar um cargo de proreitora no país na UFRRJ; Neon Cunha – Travesti que sobreviveu as operações policiais rondão e tarântula, e que pediu morte assistida ao estado a fim de garantir a mudança de nome para pessoa trans no país;",
+    "Monique Reis - mulher trans, presidente e fundadora da escola Imperatriz do Morro, do carnaval de Guaratinguetá; Marcia Daylin – Primeira bailarina trans do teatro municipal de SP."
+   ]
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "EXU MAIORAL",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Nome do destaque: Jorge Amarelloh",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p121-80.webp",
+     "w": 350,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p121-81.webp",
+     "w": 358,
+     "h": 509
+    }
+   ],
+   "pagina": 121,
+   "texto": [
+    "O exu rei, ou maioral, que divide as energias dos exus primordiais em duas polaridades energéticas (masculina e feminina), segunda a lenda quimbanda. O destaque de chão tem interação com a ala 01, Exus Primordiais.",
+    "EXUS PRIMORDIAIS",
+    "Ala 01- Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos",
+    "No início, os Exus Primordiais equilibravam em si as duas energias opostas e complementares, a masculina e a feminina. A fantasia traz os dois tipos de tridentes que representam essas polaridades. O tridente quadrado traz a energia masculina e é tido como temporal: age no presente para que possamos caminhar de forma evolutiva e pelos processos necessários. O tridente arredondado traz a energia do feminino e é tido como atemporal: acessa energias do passado, age para o equilíbrio e desmanche de pendências nocivas. A ala tem uma interação com o destaque de chão para representar a lenda de que Exu Maioral dividiu os Exus Primordiais."
+   ]
+  },
+  {
+   "titulo": "NGANGA",
+   "tipo": "Ala 02- Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p122-82.webp",
+     "w": 350,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p122-83.webp",
+     "w": 359,
+     "h": 509
+    }
+   ],
+   "pagina": 122,
+   "texto": [
+    "Bantus tinham como tradição cultuar os espíritos dos ancestrais chamados de Ngangas: antepassados que foram feiticeiros e curandeiros em vida e que passaram para uma existência espiritual após a morte carnal. Na Kimbanda eles são assentados, cultuados e memoriados. O uso da máscara nos assentamentos, como símbolo da espiritualidade cultuada, é uma característica marcante. INGO",
+    "Ala 03- Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "\"Ingo\" ou \"Ngo\" significa leopardo na língua kikongo e que deu origem ao nome do reino Kongo (reino do Leopardo). O mito do chefe leopardo, detentor de grande magia, como um protetor do reino fez dele um animal sagrado na cosmologia dos BantuKongo. A pele do leopardo é um dos símbolos materiais de poder mais importantes legados pelos antepassados."
+   ]
+  },
+  {
+   "titulo": "JIMBANDAS COM NZIMBU",
+   "tipo": "Ala 04 – Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p123-84.webp",
+     "w": 360,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p123-85.webp",
+     "w": 357,
+     "h": 509
+    }
+   ],
+   "pagina": 123,
+   "texto": [
+    "Jimbanda era um povo que, atualmente, compreenderíamos ser formado por travestis e mulheres trans. Atribuídas como \"grandes mães\", por serem consideradas mais próximas do divino por serem \"completas\", as chamadas \"cudinas\" eram respeitadas na sociedade. Na mão elas trazem um Nzimbu, uma concha, ou búzio, colhida nas praias geralmente por mulheres. Símbolo de fertilidade, riqueza e boa sorte, usados como moeda do reino do Kongo e também instrumento nos oráculos de comunicação com o espiritual.",
+    "KIHOMDO",
+    "Ala 05- Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Kihombo é um bode grande na língua kimbundu. Um animal de poder que simboliza força, vitalidade, energia. Segundo um itã antigo, sua sacralização à Exu se deve a uma dívida que ele contraiu com o Rei da Morte, servindo de ferramenta de comunicação entre o plano terreno e o espiritual."
+   ]
+  },
+  {
+   "titulo": "FEITIÇO KIMBANDA",
+   "tipo": "Musa 01",
+   "meta": [
+    "Nome da musa: Fernanda Florentino",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p124-86.webp",
+     "w": 345,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p124-87.webp",
+     "w": 350,
+     "h": 509
+    }
+   ],
+   "pagina": 124,
+   "texto": [
+    "A magia da kimbanda da sacerdotisa feiticeira Xica Manicongo. MÚNDELE",
+    "Ala 06 - Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Múndele significa homem branco, civilizado. A fantasia representa a chegada dos portugueses no Reino do Congo para o abastecimento do comércio escravista transatlântico, uma das atividades econômicas mais lucrativas do império ultramarino português no período colonial."
+   ]
+  },
+  {
+   "titulo": "MULÔMBE",
+   "tipo": "Ala 07- Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p125-88.webp",
+     "w": 355,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p125-89.webp",
+     "w": 359,
+     "h": 509
+    }
+   ],
+   "pagina": 125,
+   "texto": [
+    "Mulômbe significa maldição. Após seu sequestro pelos portugueses, Xica teve sua identidade aprisionada em um nome masculino na hora de seu compulsório batismo cristão. A fantasia traz um capuz, que lembra uma gaiola, acimada pela representação do divino espírito santo. O manto cristão a cobriu dolorosamente de Francisco.",
+    "KALUNGA",
+    "Ala 08 - Comunidae",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Kalunga é onde se enterra os mortos, mas também ficou correlacionada ao mar. Como a travessia transatlântica nos navios negreiros eram repletas de vidas perdidas pelo caminho e esses corpos eram jogados no mar, as águas do oceano também eram chamadas de Kalunga grande. Na fantasia da ala, os tons aquáticos e frios do mar contrasta com a representação em vermelho de um navio negreiro no adereço de mão. Simbolizando o sangue africano embarcado à força nos tumbeiros atravessando o atlântico. O vermelho da dor de Xica aprisionada em Francisco na direção de um mundo desconhecido."
+   ]
+  },
+  {
+   "titulo": "KIKOTO",
+   "tipo": "Ala 09 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p126-90.webp",
+     "w": 353,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p126-91.webp",
+     "w": 349,
+     "h": 509
+    }
+   ],
+   "pagina": 126,
+   "texto": [
+    "Kikoto, em kimbundu, significa calçado/sapato. Ao ser desembarcada em Salvador, Xica foi vendida como Francisco Manicongo a um sapateiro cristão. Mesmo tratada como um escravizado na colônia, sempre que conseguia, usava elementos de vestuário considerados femininos. Uma presença andrógena que desfilava pela ladeira misericórdia e causava estranhamento na população da cidade.",
+    "SAGRADO E PROFANO",
+    "Musa 02",
+    "Nome da muda: Thaís Luiza",
+    "Criação: Jack Vasconcelos",
+    "O conflito entre os desejos e as imposições religiosas e sociais."
+   ]
+  },
+  {
+   "titulo": "TIBIRAS E ÇACOAIMBEGUIRAS",
+   "tipo": "Ala 10 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p127-92.webp",
+     "w": 310,
+     "h": 442
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p127-93.webp",
+     "w": 301,
+     "h": 427
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p127-94.webp",
+     "w": 360,
+     "h": 509
+    }
+   ],
+   "pagina": 127,
+   "texto": [
+    "Xica Manicongo conheceu Tibiras e Çacoaimbeguiras tupinambás no Brasil. Sexualidades dissidentes não eram tabu entre os indígenas brasileiros até os primeiros anos de colonização. Homens indígenas que se entregavam sexualmente a outros homens, e também os que não se enquadravam no padrão cisgênero, eram chamados na língua tupinambá de Tibiras. O equivalente para mulheres indígenas nesse mesmo quadro chamavam de Çacoaimbeguiras.",
+    "PINDORAMA",
+    "Ala 11 - Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Tibiras e Çacoaimbeguiras levaram Xica Manicongo Pindorama adentro. Ela se encantou com as cores e as folhas da natureza brasileira e aprendeu que, assim como em sua cultura espiritual bantu, em Pindorama, o Brasil dos tupinambás, os elementos da natureza têm espíritos. A floresta é sagrada, viva, tem poderes mágicos."
+   ]
+  },
+  {
+   "titulo": "LUZ DA LUA",
+   "tipo": "Rainha de Bateria",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p128-95.webp",
+     "w": 356,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p128-96.webp",
+     "w": 345,
+     "h": 509
+    }
+   ],
+   "pagina": 128,
+   "texto": [
+    "Xica conheceu a importância da lua na cultura tupinambá e nos catimbós. Suas fases influenciam a natureza, o comportamento dos animais, indicam o melhor momento para feitiços, rituais, colheitas, caças... Sua energia potencializa a espiritualidade e a conexão com os antepassados.",
+    "CURUPIRA",
+    "Ala 12 - Bateria",
+    "Responsavel pela ala: Mestre Marcão Criação: Jack Vasconcelos",
+    "No transe alucinógeno da “fumaça de erva” (catimbó), Xica Manicongo conheceu o curupira: um ser elemental protetor das matas e dos animais, considerado guardião dos saberes da floresta sagrada na cultura tupinambá."
+   ]
+  },
+  {
+   "titulo": "ESPÍRITO CABOCLO",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Nome do destaque: Alex Coutinho",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p129-97.webp",
+     "w": 347,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p129-98.webp",
+     "w": 350,
+     "h": 509
+    }
+   ],
+   "pagina": 129,
+   "texto": [
+    "A energia dos antepassados indígenas que habitam o misticismo tupinambá. CABOCLADA",
+    "Ala 13 - Passistas",
+    "Responsavel pela ala: Alex Coutinho Criação: Jack Vasconcelos",
+    "Enjuremada, Xica Manicongo conheceu a ancestralidade indígena e aprendeu com os caboclos e caboclas (espíritos ancestrais de guerreiros, caciques, caçadores, pajés e sábios indígenas desencarnados cultuados pelos tupinambás no catimbó) a ciência das folhas sagradas. O figurino foi idealizado para ser agênero."
+   ]
+  },
+  {
+   "titulo": "PAJÉ-AÇÚ",
+   "tipo": "Ala 14 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p130-99.webp",
+     "w": 356,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p130-100.webp",
+     "w": 346,
+     "h": 509
+    }
+   ],
+   "pagina": 130,
+   "texto": [
+    "O grande pajé \"desbatizou\" o escravizado Francisco Manicongo na tradição do catimbó indígena e libertou a alma feminina de Xica nas terras brasileiras. O manto de penas vermelhas e o maracá são instrumentos mágicos de força espiritual usados pelos mestres indígenas nos rituais sagrados.",
+    "NGANGAS NAS ÁRVORES",
+    "Ala 15 - Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Xica Manicongo aprendeu com os indígenas brasileiros a cultuar seus Ngangas africanos nos troncos das árvores, da mesma forma que os tupinambás cultuavam seus antepassados. A fantasia faz alusão às árvores da natureza brasileira com uma máscara africana, representação dos Ngangas nos assentamentos, no meio da folhagem. Como se o espírito do antepassado africano de Xica estivesse \"vivendo\" numa árvore brasileira."
+   ]
+  },
+  {
+   "titulo": "COBRAL CORAL ENCANTADA",
+   "tipo": "Musa 03",
+   "meta": [
+    "Nome da musa: Madu Vieira",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p131-101.webp",
+     "w": 350,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p131-102.webp",
+     "w": 350,
+     "h": 506
+    }
+   ],
+   "pagina": 131,
+   "texto": [
+    "Xica Manicongo aprendeu que o poder dos animais da natureza brasileira também podem ser invocados nos rituais indígenas, como o cobra coral.",
+    "ONÇA PINTADA ENCANTADA",
+    "Musa 04",
+    "Nome da musa: Ana Clara Barcelos Criação: Jack Vasconcelos",
+    "Xica Manicongo aprendeu que a força dos animais da natureza brasileira também podem ser invocados nos rituais indígenas, como o da onça pintada."
+   ]
+  },
+  {
+   "titulo": "QUIMBANDEIRA CATIMBOZEIRA",
+   "tipo": "Ala 16 – Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p132-103.webp",
+     "w": 348,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p132-104.webp",
+     "w": 352,
+     "h": 509
+    }
+   ],
+   "pagina": 132,
+   "texto": [
+    "Xica Manicongo uniu o aprendizado dos ensinamentos indígenas que recebeu na floresta com os conhecimentos que trouxe de sua cultura natal. Se tornou uma grande curandeira, feiticeira das práticas da quimbanda e mestra do catimbó. A fantasia faz uma junção de elementos e vestes ritualísticas indígenas e africanas.",
+    "MENSAGEIRO DO OUTRO LADO",
+    "Ala 17 - Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Como suas práticas espirituais eram baseadas no culto aos antepassados, Xica Manicongo ficou conhecida pela sua habilidade na comunicação com os desencarnados. O colar de ossos na fantasia reproduz o que, na quimbanda, se chama de \"escada dos mortos\" ou \"escada de bruxa\". Ela é usada quando se precisa \"levantar\" algum espírito desencarnado do pó do chão para a superfície."
+   ]
+  },
+  {
+   "titulo": "BRUXEDOS",
+   "tipo": "Ala 18 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p133-105.webp",
+     "w": 353,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p133-106.webp",
+     "w": 354,
+     "h": 509
+    }
+   ],
+   "pagina": 133,
+   "texto": [
+    "Com os indígenas brasileiros, Xica Manicongo aprendeu a fazer bonecos de fibras naturais para representar os antepassados em algumas práticas de invocação e em feitiços para proteção, orientação, prosperidade e saúde.",
+    "DEMONIZADA",
+    "Ala 19 - Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Suas vestes e atitudes femininas eram consideradas ofensivas pelos olhos conservadores, já que a enxergavam como Francisco. Seu amor era considerado pecaminoso e suas práticas religiosas e espirituais eram vistas como heréticas pelos cristãos. Ao mesmo tempo em que procuravam seus \"serviços\" no sigilo, Xica Manicongo era vista como uma ameaça pelos \"cidadãos de bem\"."
+   ]
+  },
+  {
+   "titulo": "INQUISIÇÃO",
+   "tipo": "Ala 20 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p134-107.webp",
+     "w": 348,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p134-108.webp",
+     "w": 348,
+     "h": 500
+    }
+   ],
+   "pagina": 134,
+   "texto": [
+    "A Santa Inquisição chegou em terras brasileiras e o estandarte da fantasia traz escrita a frase em latim \"Deus super omnia\", que se traduz em português como \"Deus acima de tudo\". Denunciada pelo cristão-velho Matias Moreira por \"servir de mulher no pecado nefando\" e de se recusar a usar roupas masculinas, Xica, então chamada por eles de Francisco Manicongo, foi processada pelo Tribunal do Santo Ofício e acusada de e de participar de uma \"quadrilha de feiticeiros sodomitas\". O tripé \"Auto de Fé\" complementa o cortejo da ala. POMBAGIRADA",
+    "Ala 21 - Baianas",
+    "Responsavel pela ala: Alexandre Federici e Tia Ana Criação: Jack Vasconcelos",
+    "Quando Xica Manicongo desencarnou foi acolhida espiritualmente pela egrégora das pombagiras. Xica pombagirou. Foi ser livre, finalmente, para rodar sua saia, gargalhar altivamente, dançar e gozar a plenitude de sua feminilidade sem os grilhões da Igreja Católica e da moral cristã. O chapéu da fantasia traz uma representação da ferramenta de ferro que é usada no assentamento de Xica Manicongo. Desenho este feito sob orientação da própria em um templo de Quimbanda."
+   ]
+  },
+  {
+   "titulo": "MARIA PADILHA",
+   "tipo": "Musa 05",
+   "meta": [
+    "Nome da musa: Myla Ribeiro",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p135-109.webp",
+     "w": 354,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p135-110.webp",
+     "w": 355,
+     "h": 509
+    }
+   ],
+   "pagina": 135,
+   "texto": [
+    "O poder do feminino na espiritualidade representada nos exus mulheres, as pombas-giras.",
+    "OPERAÇÃO TARÂNTULA",
+    "Ala 22 - Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "\"Polícia já tem plano conjunto contra travestis\", estampou uma folha de um grande jornal paulista no início dos anos 1980. A Operação Tarântula caçava travestis e transexuais que se prostituíam nas ruas de São Paulo. Vistas como ameaça às famílias, à saúde e segurança pública por grande parte da sociedade e das autoridades, o uso da tortura, do espancamento e da extorsão como ferramentas de \"limpeza\" das ruas da cidade era (e talvez ainda seja) sistêmico e serviu de \"inspiração\" para organização de muitas outras operações semelhantes pelo país."
+   ]
+  },
+  {
+   "titulo": "CAMPEÃO DO HORROR",
+   "tipo": "Ala 23 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p136-111.webp",
+     "w": 352,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p136-112.webp",
+     "w": 349,
+     "h": 509
+    }
+   ],
+   "pagina": 136,
+   "texto": [
+    "Segundo o Dossiê Assassinatos e Violências contra Travestis e Transexuais Brasileiras da Associação Nacional de Travestis e Transexuais (ANTRA) de 2025, pelo décimo sexto ano consecutivo, o Brasil é o país com mais mortes de pessoas trans e travestis no mundo. Entre assassinatos e investidas contra a própria vida, o sangue trans e travesti escorre entre práticas policiais e judiciais sem muito rigor nas investigações e identificações de suspeitos, o que nos dá a ideia que os números de casos sejam ainda maiores, escondidos nas subnotificações causadas pela falta de políticas de ações contra a violência antitrans.",
+    "NOVA INQUISIÇÃO",
+    "Ala 24 - Comunidade",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Assim como se fazia na época da Santa Inquisição, ainda hoje, há uma agenda política-religiosa antitrans sendo praticada contra o avanço dos direitos trans principalmente baseada na união da extrema direita com o chamado nacionalismo cristão. O figurino traz no peitoral o símbolo da Organização Mundial da Saúde, que retirou a transexualidade da lista de doenças mentais e distúrbios apenas em 2019, dado este que era (e ainda é) usado para embasar ações de grupos e organizações que promovem as chamadas “terapias de conversão sexual”."
+   ]
+  },
+  {
+   "titulo": "MONSTRO DA IDEOLOGIA DE GÊNERO",
+   "tipo": "Ala 25 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p137-113.webp",
+     "w": 349,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p137-114.webp",
+     "w": 355,
+     "h": 509
+    }
+   ],
+   "pagina": 137,
+   "texto": [
+    "Ideologia de gênero é um conceito criado por religiosos para perseguir, basicamente, pessoas trans e combater estudos de gênero para a manutenção da ideia de uma “natureza” mistificada. Um “monstro” absurdo usado como agenda política, “alimentado” por grupos ultraconservadores e fundamentalistas religiosos para acossar identidades dissidentes.",
+    "HEROÍNAS DA RESISTÊNCIA",
+    "Ala 26 – Ala da Crianças",
+    "Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "A luta pela justiça e representação de direitos tem suas guerreiras atuantes na sociedade brasileira. A fantasia ainda faz referência à borboleta, uma das metáforas mais usadas pelo movimento trans, e traz em seus escudos imagens estampadas de 28 guerreiras contemporâneas que estão na linha de frente no enfrentamento da agenda antitrans e na luta pela representação democrática. São elas: Alexya Salvador, Indianarae Siqueira, Jovanna Baby, Bruna Benevides, Katia Tapety, Dani Balbi, Duda Salabert, Erika Hilton, Keila Simpson, Marcelly Malta, Maria Clara de Sena, Megg Rayara, Neon Cunha, Roberta Close, Symmy Larrat, Thiffany Odara e Valéria Barcellos."
+   ]
+  },
+  {
+   "titulo": "NGANGAS ANCESTRAVAS",
+   "tipo": "Ala 27 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p138-115.webp",
+     "w": 359,
+     "h": 509
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p138-116.webp",
+     "w": 349,
+     "h": 509
+    }
+   ],
+   "pagina": 138,
+   "texto": [
+    "Assim como Xica Manicongo cultuava seus antepassados (Ngangas) africanos, hoje reverenciamos a memória das expoentes travestis que, no passado, lutaram e, em muitos casos, pagaram com a própria vida para construir um caminho de conquistas de direitos e fortalecer o movimento trans. A fantasia faz alusão à fantasia da ala 02 onde representamos os Ngangas africanos de Xica Manicongo, contextualizando com as cores da bandeira do movimento trans para honrar o legado das ancestravas. Foram escolhidas 28 mulheres trans e travestis importantes historicamente nesse âmbito para estamparem o figurino. São elas: Brenda Lee, Chiara Duarte, Dandara Ketley, Gisberta Salce,Keron Ravach, Quelly da Silva, Roberta da Silva, Taílla Ariany Santos, Victória Jugnet, Laíla Ketellen, Laura Vermont, Lorena Muniz, Madalena Leite, Manuella Otto, Paloma Amaral, Pimentel.",
+    "RAINHA DAS RAINHAS",
+    "Ala 28 – Grupo Projeto Antra Responsavel pela ala: Harmonia Criação: Jack Vasconcelos",
+    "Mulheres trans e travestis sempre fizeram (e fazem) parte da construção e evolução das escolas de samba. Neste grupo homenageamos a primeira rainha de bateria da história das escolas de samba, a atriz, coreógrafa e produtora artística Eloína de Souza. Mais conhecida como Eloína dos Leopardos, devido à sua peça “Show dos Leopardos” nas décadas de 1980 e 1990. Ela foi a primeira mulher a desfilar à frente dos ritmistas de uma escola de samba, em 1976, na escola de samba Beijaflor de Nilópolis. O “posto” de Rainha de Bateria, um dos mais cobiçados e célebres de uma escola de samba, foi iniciado por uma travesti. O grupo de passistas que compõe essa ala é composto pelas alunas trans e travestis da Oficina de Samba no Pé do projeto Transcidadania no Samba criado pela Associação Nacional de Travestis e Transexuais (ANTRA) em parceria com o G.R.E.S. Paraíso do Tuiuti, ministrado na quadra da agremiação.Adupé!"
+   ]
+  },
+  {
+   "titulo": "TRANSCORES",
+   "tipo": "Musa 06",
+   "meta": [
+    "Nome da Musa: Thay Oliveira",
+    "Criação: Jack Vasconcelos"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p139-117.webp",
+     "w": 350,
+     "h": 509
+    }
+   ],
+   "pagina": 139,
+   "texto": [
+    "A bandeira do Orgulho das Pessoas Trans foi criada em 1999 pela transativista Monica Helms. O azul e o rosa representam os gêneros tradicionalmente associados ao masculino e feminino, enquanto o branco no meio simboliza identidades não-binárias."
+   ]
+  }
+ ],
+ "casais": [
+  {
+   "titulo": "KIMBANDAS",
+   "tipo": "1º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Dandara Ventapane",
+    "Nome do Mestre-sala: Raphael Rodrigues"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p153-119.webp",
+     "w": 353,
+     "h": 475
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p153-120.webp",
+     "w": 338,
+     "h": 475
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p153-121.webp",
+     "w": 327,
+     "h": 475
+    }
+   ],
+   "pagina": 153,
+   "texto": [
+    "O que representa:",
+    "Os ki-mbandas eram curandeiros, sacerdotes feiticeiros que se comunicavam com o além, detentores de poderes xamânicos com os quais curavam. Cultuavam a conexão espiritual com os antepassados e honravam a memória dos que viveram na terra em gerações anteriores.",
+    "Outras informações julgadas necessárias:",
+    "Nome da Fantasia: : KIMBANDAS",
+    "Criação do Figurino: Jack Vasconcelos",
+    "Confecção: Ateliê Aquarela Carioca",
+    "Coreógrafa: Cátia Cabral",
+    "Apresentadora do casal: Aline Santos",
+    "Guardiões do 1º Casal de Mestre-Sala e Porta-Bandeira O que representa: O cortejo das energias espirituais dos antepassados, cultuadas pelos quimbandas, acompanha o primeiro casal de mestre-sala e porta-bandeira e proteger sua dança feiticeira. Nome da Fantasia: ESPÍRITOS ANCESTRAIS",
+    "Criação do Figurino: Jack Vasconcelos",
+    "Confecção: Lucianno Costa"
+   ]
+  },
+  {
+   "titulo": "BAÍA DE TODOS OS SANTOS",
+   "tipo": "2º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Rebeca Tito",
+    "Nome do Mestre-sala: Léo Thomé"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p154-122.webp",
+     "w": 255,
+     "h": 422
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p154-123.webp",
+     "w": 287,
+     "h": 416
+    },
+    {
+     "src": "img/2025/paraiso-do-tuiuti/p154-124.webp",
+     "w": 287,
+     "h": 417
+    }
+   ],
+   "pagina": 154,
+   "texto": [
+    "O que representa:",
+    "A fantasia do segundo casal de mestre-sala e porta-bandeira representa as águas da baía de todos os santos. Por elas entravam os navios que traziam escravizados para desembarcar no porto da barra, o principal porto das colônias na época.",
+    "Outras informações julgadas necessárias:",
+    "Nome da Fantasia: BAÍA DE TODOS OS SANTOS",
+    "Criação do Figurino: Jack Vasconcelos",
+    "Confecção: Ateliê Aquarela Carioca",
+    "Apresentador do casal: Victor Cavalcante",
+    "Guardiões do 2º Casal de Mestre-Sala e Porta-Bandeira O que representa:",
+    "O cortejo de guardiões que acompanha o segundo casal de mestre-sala e porta-bandeira trazem o brilho das águas da baía de todos os santos, onde os espelhos refletem (simbolicamente) a luminosidade do novo mundo.",
+    "Nome da Fantasia: ESPELHO D'ÁGUA",
+    "Criação do Figurino: Jack Vasconcelos",
+    "Confecção: Robson Vieira"
+   ]
+  }
+ ],
+ "samba": {
+  "ficha": [
+   "Ficha Técnica Samba-enredo",
+   "Presidente da ala dos compositores: Aníbal Marenga",
+   "Total de Componentes da ala dos compositores: 80",
+   "Autores do samba: Cláudio Russo e Gustavo Clarão"
+  ],
+  "autores": "Cláudio Russo e Gustavo Clarão",
+  "interprete": "",
+  "letra": [
+   "Só não venha me julgar Ô Ô",
+   "Pela boca que eu beijo",
+   "Pela cor da minha blusa",
+   "É a fé que eu professar",
+   "Não venha me julgar",
+   "Eu conheço o meu desejo",
+   "Este dedo que acusa",
+   "Não vai me fazer parar",
+   "Faz tempo que eu digo não",
+   "Ao velho discurso cristão",
+   "Sou Manicongo",
+   "Há duas cabeças em um coração",
+   "São tantas e uma só",
+   "Eu sou a transição",
+   "Carrego dois mundos no ombro",
+   "Vim Da África Mãe Eh Oh",
+   "Mas se a vida é vã Eh Oh",
+   "Mumunha",
+   "Jimbanda me fiz",
+   "NGanga é raiz",
+   "Eu pego o touro na unha",
+   "A bicha, invertida e vulgar",
+   "A voz que calou o \"Cis tema\"",
+   "A bruxa do conservador",
+   "O prazer e a dor",
+   "Fui pombogirar na Jurema",
+   "Chama a Navalha, a da Praia e a Padilha",
+   "As perseguidas na parada popular",
+   "E a Mavambo reza na mesma cartilha",
+   "Pra quem tem medo o meu povo vai gritar",
+   "Eu travesti",
+   "Estou no cruzo da esquina",
+   "Pra enfrentar a chacina",
+   "Que assim se faça",
+   "Meu Tuiuti",
+   "Que o Brasil da terra plana,",
+   "Tenha consciência humana",
+   "Xica vive na fumaça",
+   "Eh! Pajubá!",
+   "Acuendá sem xoxá pra fazer fuzuê",
+   "É Mojubá",
+   "Põe marafo, fubá e dendê (Pra Exu)"
+  ],
+  "notas": [],
+  "justificativa": [
+   "Defesa do Samba Enredo de 2025",
+   "fazer",
+   "GRES Paraíso do Tuiuti",
+   "Trago verdades!",
+   "Eu sou uma ideia viva, provocativa, combativa mulher trans...",
+   "Preta escravizada sofro e sofri os horrores do preconceito generalizado, entre a afronta e o enfrentamento, jamais me calei e o Paraíso do Tuiuti, no alto de sua história de luta e resistência, me faz mais forte ao me chamar para contar em primeira pessoa o meu testemunho, depoimento individual e coletivo, a batalha diária de tantas em uma só...",
+   "É tempo de reparação, afinal:",
+   "QUEM TEM MEDO DE XICA MANICONGO?",
+   "Eu, como mulher trans, julgada que sou rotineiramente, digo não a toda e qualquer forma de preconceito, pré-julgamento e intolerância, por isso vejo como fundamental iniciar minhas palavras desta forma clara, transparente e certeira.",
+   "Só não venha me julgar, ô ô",
+   "Pela boca que eu beijo",
+   "Pela cor da minha blusa",
+   "É a fé que eu professar",
+   "E reafirmo: Não venha me julgar!",
+   "Na minha luta cotidiana, o meu amor é minha forma de me relacionar com o mundo que vivo, minhas vestes são ora aquarelas para ornar, ora escudos para defender e a minha fé inabalável está em mim desde antes do meu nascimento e da chegada da cruz do cristão, Eu vivo a força dos ancestrais. Amor, roupas e religião são geralmente utilizados para estigmatizar quem não reza a cartilha do entediante e preguiçoso senso comum. Meu desejo eu conheço e não será um olhar inquisitório ou um dedo em riste que vai me fazer parar.",
+   "Não venha me julgar",
+   "Eu conheço o meu desejo",
+   "Este dedo que acusa",
+   "Não vai me fazer parar",
+   "Os primeiros relatos, que chegam à sociedade contemporânea, a meu respeito, estão documentados na obra: “Feiticeiros de Angola na inquisição portuguesa” do antropólogo, historiador e pesquisador Luiz Mott, através de denúncia fui covardemente fichada pelo Santo Ofício como membro de quadrilha de feiticeiros quimbandas sodomitas, mas não esqueci minha raiz e disse, mais uma vez, não a uma fé que não era a minha e me condenava diuturnamente.",
+   "Faz tempo que eu digo não",
+   "Ao velho discurso cristão",
+   "Sou Manicongo",
+   "Poderosa kimbandeira, mulher preta de origem Bantu, não movo uma palha sem que Exu de duas cabeças e Exu Maioral me mostrem o caminho deste coração, posto que minha luta se entrelaça e ganha força na luta de tantas Xicas. Trânsito nas polaridades, existo na transição e carrego o astral e o mundano nos ombros.",
+   "Há duas cabeças em um coração",
+   "São tantas e uma só",
+   "Eu sou a transição",
+   "Carrego dois mundos no ombro",
+   "Sequestrada da África mãe, berço da humanidade, aprendi desde cedo que não posso e não vou renunciar a minha natureza e se o cruel colonizador pensa em me impor uma vida vã, Eh! Ah! nada disso... Eh! Ah! Não recuo por nada! Eu sou Jimbanda e conheço a remandiola da vida, os Ngangas de cada encruzilhada, os babados e a mumunha de ser \"braba\" a ponto de pegar o touro na unha. Vim Da África Mãe, Eh! Ah!",
+   "Mas se a vida é vã, Eh! Ah!",
+   "Mumunha...",
+   "Jimbanda me fiz",
+   "Nganga é raiz",
+   "Eu pego o touro na unha",
+   "Já me chamaram de invertido, ou invertida, bicha, bichinha, veado e a cada desqualificação maldosa, a cada nova alcunha para aviltar, eu cresço em resistência e ressignificação! Enquanto o \"Cistema\" vocifera, eu grito mais alto, sou a voz do embate, sou a delícia e a dor ao lado de originários tibiras por logradouros e matas neste imenso Catimbó Pindorama. Enquanto o conservador crê que sou uma bruxa, eu, filha da quimbanda, pombogiro na Jurema.",
+   "Eu sou",
+   "A bicha, invertida e vulgar",
+   "A voz que calou o \"Cis tema\"",
+   "A bruxa do conservador",
+   "O prazer e a dor",
+   "Fui pombogirar na Jurema",
+   "Pombagiramos! A falange está formada contra o senso mesquinho de acreditar que só existe um caminho, Exu pombogira é o caminho... e elas, mulheres, andróginas, senhoras das encruzas e paradas atendem ao chamado, porque nossos corpos falam e nosso povo grita.",
+   "Chama a Navalha, a da Praia e a Padilha",
+   "As perseguidas na parada popular",
+   "E a Mavambo reza na mesma cartilha",
+   "Pra quem tem medo o meu povo vai gritar",
+   "EU TRAVESTI, Xica Manicongo das terras africanas e das guerras brasileiras, reafirmo o tempo de reparação na maior esquina do planeta, entre a Presidente Vargas e a Marquês de Sapucaí. Não queremos mais as brechas, as frestas e os armários... nós queremos o fim da perseguição como sina, o final da chacina e que assim seja! Que assim se faça!",
+   "Eu travesti",
+   "Estou no cruzo da esquina",
+   "Pra enfrentar a chacina",
+   "Que assim se faça",
+   "Ah! Meu Paraíso do Tuiuti que honra a luta ao seu lado, que de uma vez por todas tenhamos espaço e lugar contra as teorias de teóricos que abominam a ciência e que propalam discurso de ódio e intolerância no país que mais mata mulheres trans. Sejam mais humanos! Sejamos humanos! XICA VIVE NA FUMAÇA!",
+   "Meu Tuiuti",
+   "Que o Brasil da terra plana",
+   "Tenha consciência humana",
+   "Xica vive na fumaça",
+   "Eh Pajubá:",
+   "Eu sou uma ideia, uma força da natureza, uma língua própria, tão minha e tão particular que me tornei de todas, todos e todes. E esta avenida gigantesca vai ficar pequena pra tamanho fuzuê. Vai ser um babado mona, tá na hora de acuendá, mostrar e esconder o truque sem xoxar e aproveitar que é dia de cara preta (carnaval) traz a cachaça, a vela, o fubá e o dendê pra arriar um padê daqueles... pra EXU!",
+   "Ê! Pajubá!",
+   "Acuendá sem xoxar pra fazer fuzuê",
+   "É Mojubá",
+   "Põe marafo, fubá e dendê (pra Exu)",
+   "Trago verdades!",
+   "JUSTIFICATIVA DA MELODIA",
+   "Defesa Harmonia/ Melodia Paraíso do Tuiuti 2025 O samba Enredo do Paraíso do Tuiuti, ao mesmo tempo que se torna valente em seu apelo principal, consegue passear por nuances melódicas com suavidade que dão leveza para enfatizar a beleza desta obra.",
+   "O samba começa em um apelo contra julgamentos, e para que isso tenha bastante evidência, mantemos uma harmonia bem limpa e quase que estacionada na tonalidade para que fique claro entendimento esse começo tão marcante. Apelos como \"só não venha me julgar\", \"pela cor da minha blusa\", \"e a fé que eu professar\".",
+   "E assim o samba continua reforçando a autonomia ao desejo pessoal em \"Não venha me julgar, eu conheço o meu desejo\", junto a bateria, a harmonia toma um papel mais imponente reforçando essa ideia com ataques em colcheias pontuadas e com tensões que acompanham a melodia. Chegando ao refrão do meio vemos em letra, melodia e harmonia a ancestralidade africana e contrapontos do 7 cordas acompanhando melodias bem características desta ancestralidade. Na segunda parte do samba, nossa harmonia em tom menor, porém não menos valente, vem entregando e preparando uma grandiosa parte desse samba onde a plenos pulmões e gritos o samba explode em tonalidade maior para se colocar no \"eu lírico\" contra a violência. E então chegamos ao refrão final combinando harmonia e melodia em uma união da linguagem musical e o Pajubá entregando a sintonia de toda essa obra."
+  ]
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Mestre Marcão",
+   "Outros Diretores de Bateria",
+   "Marco Júnior (Markinhos), Yan Santos, Jota da Cuica, Yan Machado, George, Leiz, Claudinho",
+   "Tuiuti, Celso Frazão, Marfim, Washington Paz, Felipe D’Lelis, Laion e Jeferson.",
+   "Total de Componentes da Bateria",
+   "250 (duzentos e cinquenta ritmistas)",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Reco-Reco",
+   "Ganzá",
+   "12",
+   "12",
+   "14",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "104",
+   "36",
+   "28",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Chocalho",
+   "Atabaque",
+   "24",
+   "20",
+   "ESCLARECIMENTO MUSICAL",
+   "Para o Carnaval 2025, o Mestre Marcão e a “SuperSom” é conhecida a bateria da azul e amarelo",
+   "de São Cristóvão. Temos bossas acopladas, passando pela ancestralidade com batuques que",
+   "correspondem ao que é cultuado pela nossa raça e dança em festa, destacando o reggae que fazemos",
+   "no meio do refrão. Temos uma outra paradinha após o “não venha me julgar” onde fazemos alusão",
+   "ao bater de leques usando caixas, entre outras conversões com os instrumentos leves na parte frontal",
+   "da bateria.",
+   "O morro desce em festa com o super ritmo da Super Som para lutar pelo título do Carnaval 2025."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "André Gonçalves, Rodrigo Soares, Thiago Dias (Alemão) e Ronnan Marins",
+   "Outros Diretores de Harmonia",
+   "Total de Componentes da Direção de Harmonia",
+   "4 (quatro)",
+   "Puxador(es) do Samba-Enredo",
+   "Pixuléh (intérprete oficial)",
+   "Auxiliares: Hudson Luiz, Bell, Júlia Allan, Gabriel Sales, Jaderson Martins e Leonardo Bessa",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Diretor Musical: André Felix",
+   "Cavaco: Tico do Cavaco e Chocolate",
+   "Violão: Kayo Calado"
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "André Gonçalves, Rodrigo Soares, Thiago Dias (Alemão) e Ronnan Marins",
+   "Outros Diretores de Evolução",
+   "Todos os diretores de Harmonia + coreógrafos das alas",
+   "Total de Componentes da Direção de Evolução",
+   "60 (sessenta)"
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Claudia Mota e Edifranc Alves",
+   "Coreógrafo(a) e Diretor(a)",
+   "Claudia Mota e Edifranc Alves",
+   "Total de Componentes da",
+   "Minimo de Componentes",
+   "Comissão de Frente",
+   "35",
+   "10",
+   "(trinta e cinco)",
+   "(dez)",
+   "Mazimo de Componentes",
+   "15",
+   "(quinze)",
+   "Nome da Comissão de Frente: Transpassado e Transfuturo",
+   "A comissão de frente traz uma mensagem de otimismo, frente à realidade histórica de",
+   "perseguição. Xica Manicongo e seus Ngangas (antepassados cultuados na quimbanda)",
+   "acompanham a evolução de um grupo de travestis que, marginalizadas pela sociedade, trabalham",
+   "nas ruas para sobreviver e são alvos dos \"perseguidores\" que desejam suprimir suas existências.",
+   "Eles representam a intolerância, o preconceito e a violência que a comunidade trans e travesti",
+   "sofre há gerações. Haverá uma investida desses personagens contra Xica Manicongo para anular",
+   "sua feminilidade, controlar seu corpo. Durante o desenvolvimento da narrativa da comissão de",
+   "frente, as travestis vencerão os transfóbicos, invertendo os papéis seculares de vítimas e algozes,",
+   "para que, enfim, elas se empoderem de seus corpos e vidas. De onde irá desaparecer o passado de",
+   "violência contra a comunidade trans e travesti, representado pela passagem de Xica, emergirá o",
+   "futuro de vitória que desejamos. Elas dançarão vogue (ou voguing), como na cultura ballroom,",
+   "simbolizando a autoafirmação pautada na resistência e no protagonismo transexual e negro.",
+   "A vitória travesti está calçada num futuro aberto de possiblidades variadas de escolhas,",
+   "profissionais e pessoais. De múltiplas áreas de atuação, inseridas na sociedade como cidadãs",
+   "brasileiras, até à presidência da república. Por que não?",
+   "Outras informações julgadas necessárias",
+   "Ficha Técnica:",
+   "Assistentes Coreográficos da Comissão de Frente: Bruna Faccini",
+   "Produção da Comissão de Frente: Rodolfo Saraiva e Gabriela Cidade",
+   "Assistente de produção: Hugo Lopes",
+   "Concepção dos figurinos: Jack Vasconcelos",
+   "Figurinista e execução dos Figurinos: Bruna Bee - Colmeia figurinos",
+   "Maquiagem: Jéssica Brasil Maquiagem",
+   "Iluminação: Paulinho da Luz",
+   "Estrutura, ferragem e movimento: Nildo Paris",
+   "Escultura: Miguel Barbosa",
+   "Projetista: Christopher Munford",
+   "Aderecista:",
+   "Participação especial: Erika Hilton",
+   "Xica Manicongo: Daniela Raio",
+   "Elenco:",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "Alynah Vênus",
+   "Ana Clara Aguiar",
+   "Aurora Enibê",
+   "Azueello",
+   "Bellas da Silveira",
+   "Bruna Chebile",
+   "Candela Larenas",
+   "Clara Alves",
+   "Daniele Macedo",
+   "Eloá Rodrigues",
+   "Fernanda Lima",
+   "Joanne Vênus",
+   "Gabriela Branco",
+   "Katarina Santos",
+   "Kley Hudson",
+   "Loren Miranda",
+   "Lua Maria",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "•",
+   "Luiza Carpinteiro",
+   "Nathalia Miriam",
+   "Pietra Souza",
+   "Roberto Mauro",
+   "Sophia Palma Ávila",
+   "Yuka Gonçalves",
+   "Douglas Emanuel",
+   "Felipe Damazio",
+   "Fernando Martins",
+   "Luigi Gabriel",
+   "Marcos Vinícius de Oliveira",
+   "Salasar Jr.",
+   "Taiwô Vieira",
+   "Vitor Valdisser",
+   "Victor Ribeiro",
+   "Guilherme Romec"
+  ],
+  "profissionais": []
+ },
+ "links": {},
+ "noite": "terca",
+ "noiteNome": "Terça-feira",
+ "ordem": 2,
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+}

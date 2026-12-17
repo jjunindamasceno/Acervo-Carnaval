@@ -1,0 +1,111 @@
+{
+ "ano": 2020,
+ "fonte": "LIESA – Livro Abre-Alas 2020",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2020/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Pedra",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2020/estacio-de-sa/capa.webp",
+     "ordem": 1,
+     "nAlas": 31,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Viradouro de alma lavada",
+     "carnavalesco": "Marcus Ferreira e Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2020/viradouro/capa.webp",
+     "ordem": 2,
+     "nAlas": 38,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "A verdade vos fará livre",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2020/mangueira/capa.webp",
+     "ordem": 3,
+     "nAlas": 24,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "O Santo e o Rei: Encantarias de Sebastião",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2020/paraiso-do-tuiuti/capa.webp",
+     "ordem": 4,
+     "nAlas": 42,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Tata Londirá – O Canto do Caboclo no Quilombo de Caxias",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2020/grande-rio/capa.webp",
+     "ordem": 5,
+     "nAlas": 47,
+     "nAlegorias": 27
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Nas encruzilhadas da Vida, entre becos, ruas e vielas; A sorte está lançada: Salve-se quem puder!",
+     "carnavalesco": "Laíla, Fran Sérgio e Cahê Rodrigues",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2020/uniao-da-ilha/capa.webp",
+     "ordem": 6,
+     "nAlas": 39,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Guajupiá, Terra sem males",
+     "carnavalesco": "Renato Lage e Márcia Lage",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2020/portela/capa.webp",
+     "ordem": 7,
+     "nAlas": 32,
+     "nAlegorias": 5
+    }
+   ]
+  }
+ ]
+}

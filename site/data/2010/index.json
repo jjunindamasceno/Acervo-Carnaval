@@ -1,0 +1,188 @@
+{
+ "ano": 2010,
+ "fonte": "LIESA – Livro Abre-Alas 2010",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "D. Quixote de La Mancha... O cavaleiro dos sonhos impossíveis",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2010/uniao-da-ilha/capa.webp",
+     "ordem": 1,
+     "nAlas": 36,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Brasil de todos os Deuses",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2010/imperatriz-leopoldinense/capa.webp",
+     "ordem": 2,
+     "nAlas": 48,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "É Segredo!",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2010/unidos-da-tijuca/capa.webp",
+     "ordem": 3,
+     "nAlas": 32,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "México, o Paraíso das Cores, sob o Signo do Sol",
+     "carnavalesco": "Edson Pereira e Junior Schall",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2010/viradouro/capa.webp",
+     "ordem": 4,
+     "nAlas": 34,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Histórias Sem Fim",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2010/salgueiro/capa.webp",
+     "ordem": 5,
+     "nAlas": 42,
+     "nAlegorias": 13
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Brilhante ao Sol do Novo Mundo – Brasília, do Sonho à Realidade – A Capital da Esperança",
+     "carnavalesco": "Alexandre Louzada, Fran Sérgio, Laíla e Ubiratan Silva",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2010/beija-flor/capa.webp",
+     "ordem": 6,
+     "nAlas": 44,
+     "nAlegorias": 8
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Do Paraíso de Deus ao Paraíso da Loucura, cada um sabe o que procura",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2010/mocidade/capa.webp",
+     "ordem": 1,
+     "nAlas": 39,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Com que roupa... eu vou? Pro samba que você me convidou.",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2010/porto-da-pedra/capa.webp",
+     "ordem": 2,
+     "nAlas": 41,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Derrubando fronteiras, conquistando liberdade... Rio de paz em estado de graça!",
+     "carnavalesco": "Alex de Oliveira e Amauri Santos",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2010/portela/capa.webp",
+     "ordem": 3,
+     "nAlas": 50,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Das Arquibancadas ao Camarote Nº. 1. Um “Grande Rio” de Emoção na Apoteose do seu Coração",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2010/grande-rio/capa.webp",
+     "ordem": 4,
+     "nAlas": 41,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Noël: A Presença do Poeta da Vila",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2010/vila-isabel/capa.webp",
+     "ordem": 5,
+     "nAlas": 32,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Mangueira é música do Brasil",
+     "carnavalesco": "COMISSÃO DE CARNAVAL Presidente da Comissão NILCEMAR NOGUEIRA",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2010/mangueira/capa.webp",
+     "ordem": 6,
+     "nAlas": 37,
+     "nAlegorias": 10
+    }
+   ]
+  }
+ ]
+}

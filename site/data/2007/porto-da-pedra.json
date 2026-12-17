@@ -1,0 +1,1232 @@
+{
+ "nome": "Unidos do Porto da Pedra",
+ "slug": "porto-da-pedra",
+ "nomeLivro": "UNIDOS DO PORTO DA PEDRA",
+ "presidente": "Uberlan Jorge de Oliveira",
+ "cores": [
+  "#c8102e",
+  "#ffffff"
+ ],
+ "enredo": "Preto e Branco a Cores",
+ "carnavalesco": "Milton Cunha",
+ "capa": "img/2007/porto-da-pedra/capa.webp",
+ "logo": null,
+ "paginaInicial": 3,
+ "paginaFinal": 68,
+ "paginas": {
+  "pesquisa": 7,
+  "historico": 8,
+  "justificativa": 11,
+  "roteiro": 12,
+  "alegorias": 18,
+  "fantasias": 27,
+  "samba": 61,
+  "bateria": 62,
+  "harmonia": 63,
+  "evolucao": 64,
+  "conjunto": 65,
+  "comissao": 66,
+  "casais": 67,
+  "sinopse": 8
+ },
+ "historico": [
+  "I – O Canto Colorido: O Nascimento da Nação do Arco-Íris.",
+  "A África do Sul permeia o imaginário de muitos viajantes pelo utópico encontro dos dois oceanos, onde está o Cabo da Boa Esperança, ponto estratégico das rotas comerciais européias para o oriente, que foi descoberto no século XV pelo navegador português Bartolomeu Dias (apesar do simbolismo, o ponto que oficialmente divide os dois oceanos é o Cabo Agulhas, ponto extremo sul do continente africano). Seduz também pelas savanas, pela diversidade de línguas e de tribos, pela multiculturalidade e pela história intrincada. O gonçalense tigre preto e branco passeia neste universo multiétnico das nove ―filhas de um só coração, ao sul do berço da humanidade‖, que são as nove províncias negras que formam a África do Sul, com as etnias xhosa, zulu, ndebele, tsonga, venda, swazi, shangana, basotho e tswana vivendo em harmonia. Elas cantam e dizem a uma só voz: ―liberdade‖. A blindada pele mágica de ébano, em onze línguas oficiais na constituição (africâner, inglês, isindebele, sesotho sa leboa (sotho do norte), sesotho (sotho do sul), siswati, xitsonga, setswana, tshivenda, isxhosa e isizulu), não se cansa de lembrar ao mundo: gente não tem cor, gente tem caráter. Após anos de opressão e dor, foi criada a nação do arco-íris, onde as individualidades culturais devem ser respeitadas e todos os cidadãos devem ser considerados da mesma forma, representando todas as cores de sua bandeira. II – Canto Preto e Branco Sanguinário.",
+  "Mas nem sempre foi assim: houve um tempo em que o mundo sombrio e preto e branco do Apartheid acabou com esta diversidade, e envergonhou o mundo. O execrável regime determinava a segregação de brancos e não-brancos, aqui incluídos indianos, malaios, mestiços, árabes e, especialmente, negros, e perdurou por décadas. O anjo colonizador branco foi intolerante, opressor, amoral, imoral. A partir de 1902, começou a lenta trajetória da segregação racial, que culminaria com a ausência de direitos civis da população negra. Foi-se a paz, instalou-se a insegurança e abateu-se o luto ao sul do berço da humanidade.",
+  "Heróica África do Sul, ao perderes a pluralidade, a esperança, a justiça, e a fé, para cada ato horroroso do racismo, tiveste um esforçado canto de superação. III – Canto de Levante.",
+  "Hoje, sou sul africano nas passeatas de luta contra a opressão, injustiça, prisão, pois não há defesa para o indefensável.",
+  "O caveirão elitista da maldade abria fogo contra o povo, intolerante tanque do preconceito, egoísmo, cinismo.",
+  "Tombavam corpos de meninos mortos, outrora felizes, pelos campos de concentração, guetos, favelas, onde os negros foram confinados.",
+  "Quem é humano? Quem é sub-humano? Quem enriquece? Quem empobrece?",
+  "IV – Canto de Esperançosa Ressurreição.",
+  "O tigre gonçalense encontra o ―leão‖ enjaulado africano, Nelson Mandela, e o liberta, após vinte e sete anos de prisão. Nossa maior inspiração para a distopia se transformar em alegre realidade.",
+  "O primeiro Presidente democraticamente eleito da nova e renascida África do Sul, nos faz festejar a democracia e a liberdade, e celebrar nosso colorido Carnaval. V – Canto do Mundo Novo.",
+  "Te ofereço um palco, África do Sul, para exibires tua orgulhosa eleição como sede do campeonato mundial de futebol de 2010. Beleza de genuína fraternidade universal, jóia mais valiosa que todo o ouro e o diamante do mundo: universo democrático, respeitador dos direitos humanos, onde a sombra do racismo já se dissipou. Que o Afro Reggae, de Vigário Geral, rufe suas latas e tambores, para anunciar a boa nova: esta é a melhor oportunidade para que tua negritude, repleta de cores e matizada pelo preto e branco, mostre para o resto do planeta, tua sintonia com antigas tradições lançadas para o futuro de avanços tecnológicos, que propiciem o bem estar de tua população.",
+  "VI – Canto das Ações Positivas e Inclusivas O Museu da Favela Vermelha (The Red Location Museum), no coração da favela de New Brigton, Port Elizabeth, África do Sul: arte, cultura e educação para resgatar a cidadania e a auto-estima da população favelizada, outrora oprimida. No Brasil, este trabalho para sensibilizar corações encontra eco nas realizações do Grupo ―Favela a quatro‖: Cufa (Central Única das Favelas), Nós do Morro, Observatório de Favelas e Afro Reggae.",
+  "VII – Canto de “Umoja”, a Reconciliação.",
+  "Pretos, brancos, índios, amarelos, todos de mãos dadas, construindo um futuro melhor para a humanidade. Enfim a liberdade racial, enfim o preto e branco a cores. Ouçam as vozes dos mártires de umoja, que celebram a união de todos os povos do planeta Terra: Mahatma Ghandi, Rosa Parks, Martin Luther King. Suas reinvindicações ressoam no pensamento de todos os homens de bem e boa vontade. No Brasil, nosso tributo aos incansáveis 93 anos de idade do Senador negro Abdias Nascimento, a grande voz verde-amarela do século XX, contra a discriminação racial. VIII – Canto de Liberdade a Este Céu Azul.",
+  "Sob o céu que nos protege, o Senhor da Criação escolheu a África do Sul como a terra dos grandes animais. Há uma enorme variedade na fauna, com a presença daqueles personagens que, desde pequenos, relacionamos ao reino animal e que só podemos ver enjaulados em zoológicos.",
+  "Ao lado deles, quis o destino que o grande pássaro, símbolo da esperança na humanidade, também fizesse ali sua morada.",
+  "A fênix sul-africana abre suas majestosas asas, e alça seu glorioso vôo sobre a Marquês de Sapucaí. Das cinzas e da dor de um passado recente, à reconstrução de uma nação.",
+  "Que este canto de vitória ecoe para sempre nos ouvidos e nos corações dos sambistas brasileiros.",
+  "Para não esquecer jamais, relembra o Porto da Pedra o ensinamento de Nelson Mandella: ―Quero nascer num lugar onde eu possa ser, o que eu quero ser‖!"
+ ],
+ "sinopse": [],
+ "justificativa": [
+  "Talvez, o melhor jeito de celebrar as conquistas do homem contra o preconceito, seja perguntar para você mesmo como podemos fazer a diferença hoje. Que risco você pode correr com isso? O que está esperando para dizer aos seus companheiros de trabalho ou colegas de classe o que tinha medo de dizer, mas que no fundo do seu coração você sabe que precisa ser dito? Por que esperar outro dia para dizer? Dê um basta à injustiça que você vê, não permitindo que ela continue nem por um segundo mais. Faça algo! Mesmo com proximidade temporal do Apartheid, há um grande esquecimento sobre as políticas de segregação anteriormente vigentes na África do Sul.",
+  "Cabe ao Carnaval retomar temas ―esquecidos‖ como este, pois a desmemória é um modo de implementar novas políticas prejudiciais aos povos do mundo, como foi esta desumana construção. Com a nova ascensão da África do Sul na geopolítica mundial, eis que surgem possibilidades de superar este passado amargo, mas nunca, nunca esquecêlo. Os países considerados subdesenvolvidos, ou classificados pelo discurso da modernidade contemporânea como ―em vias de desenvolvimento‖, devem lutar pelo multilateralismo, ajudando-se mutuamente a combater os problemas típicos do capitalismo periférico. Neste mundo da revolução científico-tecnológica, de conflitos e terrorismo (tanto ocidental como muçulmano), de ascensão de novas potências (China) e da transnacionalização do capital, é necessário que países como África do Sul e Brasil firmem pactos que visem a ajuda mútua, o desenvolvimento e a redistribuição da riqueza no mundo, fomentando sempre a paz e a autodeterminação dos povos.",
+  "Pelo respeito e dignidade a todos os seres humanos na face do planeta Terra, desfila o Porto da Pedra, este conceito de liberdade: sul americano coração, hoje sul africano, que a praga do racismo não se abata sobre o meu Brasil!",
+  "“DEDIQUEI MINHA VIDA A LUTAR PELO POVO DE ÁFRICA”.",
+  "LUTEI CONTRA A DOMINAÇÃO BRANCA E LUTEI CONTRA A DOMINAÇÃO NEGRA.",
+  "ALMEJEI O IDEAL DE UMA SOCIEDADE DEMOCRÁTICA E LIVRE, ONDE TODOS PUDÉSSEMOS, GIGANTES OU MIÚDOS, VIVER COM OPORTUNIDADES IGUAIS.",
+  "UM IDEAL PELO QUAL VIVO, MAS SE PRECISO FOR, ESTOU PRONTO PARA MORRER POR ELE.”",
+  "Sábias, belas e inspiradoras palavras do líder Nelson Mandela, que norteiam o tigre rumo à Marquês de Sapucaí no Carnaval de 2007."
+ ],
+ "pesquisa": [
+  "Enredo",
+  "―Preto e Branco a Cores‖",
+  "Carnavalesco",
+  "Milton Cunha",
+  "Autor(es) do Enredo",
+  "Milton Cunha",
+  "Autor(es) da Sinopse do Enredo",
+  "Milton Cunha",
+  "Elaborador(es) do Roteiro do Desfile",
+  "Milton Cunha e Amauri Oliveira",
+  "Livro",
+  "Autor",
+  "Editora",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "01",
+  "Long Walk to",
+  "Freedom",
+  "Nelson Mandela",
+  "(autobiografia)",
+  "Abacus",
+  "1995",
+  "Todas",
+  "02",
+  "People of Southern",
+  "Africa",
+  "-",
+  "Art Publishers",
+  "1995",
+  "Todas",
+  "03",
+  "South Africa",
+  "Alberto Salza",
+  "Anna Galliani",
+  "Anthony Shugaar",
+  "Tiger",
+  "1995",
+  "78-127",
+  "04",
+  "Ndebele. A people &",
+  "their art",
+  "Ivor Powell",
+  "Struik Publishers",
+  "Ltd.",
+  "1995",
+  "Todas",
+  "05",
+  "Art and Craft in",
+  "Africa",
+  "Laure Meyer",
+  "Terrail",
+  "1994",
+  "60, 113 e 166",
+  "Outras informações julgadas necessárias",
+  "Internet:",
+  "- www.gov.za (South African Government Portal);",
+  "- www.southafrica.net;",
+  "- www.mimersbrunn.se/arbeten/1518.asp;",
+  "- http://en.wikipedia.org/wiki/South_Africa;",
+  "- www.krugerpark.co.z8/africa.",
+  "Milton Cunha fez 02 viagens à África do Sul para vivenciar e pesquisar a realidade sul-africana.",
+  "Ficou impressionado com o Museu da Favela Vermelha e a preocupação com os direitos humanos,",
+  "no país. Além disso, reuniu-se com o grupo Favela a 04 para saber das ações positivas desenvolvidas",
+  "no Brasil e inspiradas no exemplo sul-africano, e para pedir que eles elegessem a grande voz",
+  "brasileira do século XX, pergunta a qual eles responderam com o nome do grande Abdias",
+  "Nascimento."
+ ],
+ "roteiro": [],
+ "roteiroTexto": [
+  "1º Setor: Nação Arco-Íris",
+  "Comissão de Frente",
+  "O NOSSO HERÓI MANDELA É, SENHOR",
+  "DA FÉ, CLAMOU O TIGRE!",
+  "Ala 01 A – Porto da Pedra - Comunidade I",
+  "TIGRE PRETO E BRANCO COM",
+  "BANDEIRA DA DEMOCRACIA",
+  "1º Casal de Mestre-Sala e Porta-Bandeira",
+  "Tuninho e Patrícia",
+  "NOVA BANDEIRA DA ÁFRICA DO SUL",
+  "Mestre de Cerimônias: Bonifácio Júnior",
+  "Ala 01 B – Porto da Pedra - Comunidade I",
+  "TIGRE PRETO E BRANCO COM",
+  "BANDEIRA DA DEMOCRACIA",
+  "Alegoria 01",
+  "O TIGRE E AS NOVE FILHAS DE UM SÓ",
+  "CORAÇÃO, AO SUL DO BERÇO DA",
+  "HUMANIDADE",
+  "2º Setor: O “Monstro da Cobiça” e seu Mundo em Preto e Branco",
+  "Ala 02 – Baianas",
+  "BAIANAS DE BRANCO DOS TEMPOS",
+  "DA BOA ESPERANÇA",
+  "Ala 03 – Baianas",
+  "BAIANAS DE CINZA DOS TEMPOS DA",
+  "TRANSIÇÃO E DA INSEGURANÇA",
+  "Ala 04 – Baianas",
+  "BAIANAS DE PRETO DOS TEMPOS DE",
+  "LUTO CONTRA O RACISMO",
+  "Alegoria 02",
+  "O ANJO INVASOR ME DEU A COR, MAS COR",
+  "NÃO TENHO, EU TENHO RAÇA",
+  "3º Setor: “Caveirão da Injustiça”, Filho da Segregação",
+  "Ala 05 – Amigos do Tigre - Comunidade II",
+  "PASSEATA UMOJA",
+  "Obs.: Esta Ala será ladeada por 02 prisões, cada uma com 04 negros",
+  "aprisionados e 04 policiais que as carregam.",
+  "Ala 06 – Dos Amigos - Comunidade III",
+  "A VERTIGEM DA MORTE",
+  "Ala 07 – Dos Amigos – Comunidade IV",
+  "PASSEATA AMANDLA NGAWETHU",
+  "Obs.: Esta Ala será ladeada por 02 prisões, cada uma com 04 negros",
+  "aprisionados e 04 policiais que as carregam.",
+  "Destaque de Chão",
+  "Renata Santos",
+  "FORÇA DA OPRESSÃO",
+  "Alegoria 03",
+  "CAVEIRÃO DA INJUSTIÇA, FILHO DA",
+  "SEGREGAÇÃO",
+  "4º Setor: O Tigre, o Leão e a Democracia",
+  "Ala 08 – Do Porto",
+  "PÁSSARO DA BOA ESPERANÇA",
+  "Carro de Som",
+  "Intérpretes",
+  "Músicos e Ritmistas",
+  "Luizinho Andanças",
+  "Cavaco – Bené, Vitor e",
+  "Henrique Guerra",
+  "Léo",
+  "Cici Maravilha",
+  "Violão - Bichinho",
+  "Marcelinho",
+  "Hugo Jr.",
+  "Pedal - Feijão",
+  "Inácio Rios",
+  "Ala 09 – Bateria",
+  "MÚSICOS SUL-AFRICANOS",
+  "Ala 10 – Passistas",
+  "DANÇARINOS DE UMOJA",
+  "Ala 11 – Guerreiros - Comunidade V",
+  "MEDALHÃO COMEMORATIVO DA",
+  "LIBERTAÇÃO DE MANDELA",
+  "Ala 12 – Tigres e Tigresas - Comunidade VI",
+  "NELSON MANDELA BAY",
+  "Alegoria 04",
+  "O TIGRE ENCONTRA NO LEÃO",
+  "A MAIOR INSPIRAÇÃO",
+  "5º Setor: No Gueto, um Palco de Glórias",
+  "Ala 13 – Alegria - Comunidade VII",
+  "ETNIA TSONGA",
+  "(GAZANKULU TSONGA)",
+  "Ala 14 – Vai Passar",
+  "ETNIA NDEBELE",
+  "(KWANDEBELE NDEBELE)",
+  "Ala 15 – Família do Tigre - Comunidade VIII",
+  "ETNIA XHOSA",
+  "(TRANSKEI XHOSA / CISKEI XHOSA)",
+  "Ala 16 – Da Pedra - Comunidade IX",
+  "ETNIA BASOTHO",
+  "(QWAQWA SOTHO SUL / LEBOWA",
+  "SOTHO NORTE)",
+  "Ala 17 – P.P. - Comunidade X",
+  "ETNIA VENDA (VENDA VENDA)",
+  "Ala 18 – Explosão",
+  "ETNIA ZULU (KWAZULU ZULU)",
+  "ALA 19 – Liberdade",
+  "ETNIA TSWANA",
+  "(BOPHUTATSWANA TSWANA)",
+  "Ala 20 – Adolescentes",
+  "ETNIA SHANGANA",
+  "Ala 21 – Gonçalense - Comunidade XI",
+  "ETNIA SWAZI",
+  "(KANGWANE SWAZI)",
+  "Alegoria 05",
+  "O MUNDO NOVO",
+  "6º Setor: Ações Positivas e Inclusivas: Aprendendo com o Exemplo Sul Africano",
+  "Ala 22 – Do Fervo",
+  "PRETO E BRANCO A CORES",
+  "Ala 23 – Boêmios do Tigre - Comunidade XII",
+  "CUFA",
+  "2º Casal de Mestre-Sala e Porta-Bandeira",
+  "Vinícius e Priscila",
+  "AÇÕES INCLUSIVAS",
+  "Mestre de Cerimônias: Luiz Marcelino (Gaguinho)",
+  "Ala 24 – Do Samba",
+  "NÓS DO MORRO",
+  "Ala 25 – Só Tem Alegria",
+  "OBSERVATÓRIO DE FAVELAS",
+  "Alegoria 06",
+  "MUSEU DA FAVELA VERMELHA, MINHA",
+  "ALMA SE ESPELHA NA FACE DO IRMÃO",
+  "7º Setor: Vozes de Umoja: Vozes da Reconciliação Mundial",
+  "Ala 26 – Providência - Comunidade XIII",
+  "GHANDI",
+  "Ala 27 – Só Para Mulheres",
+  "ROSA PARKS",
+  "3º Casal de Mestre-Sala e Porta-Bandeira",
+  "Rodrigo e Vanessa",
+  "BLACK IS BEAUTIFUL NO BRASIL",
+  "Mestre de Cerimônias: Marcinho",
+  "Ala 28 – Voltei Pra Ficar",
+  "MARTIN LUTHER KING",
+  "Ala 29 – Tigrão - Comunidade XIV",
+  "ABDIAS NASCIMENTO",
+  "Alegoria 07",
+  "NO DIA DA RECONCILIAÇÃO,",
+  "VIVER A IGUALDADE E SER FELIZ",
+  "8º Setor: África do Sul, Terra de Grandes",
+  "Ala 30 – Só Grandes - Comunidade XV",
+  "GIRAFAS",
+  "Ala 31 – Ver Pra Crer - Comunidade XVI",
+  "ELEFANTES",
+  "Ala 32 – Ferozes - Comunidade XVII",
+  "LEÕES",
+  "Ala 33 – Crianças",
+  "AVESTRUZES",
+  "Ala 34 – Fortes",
+  "RINOCERONTES",
+  "Ala 35 – Avante",
+  "LEOPARDOS",
+  "Alegoria 08",
+  "LIBERDADE A ESTE CÉU AZUL:",
+  "A FÊNIX SUL-AFRICANA",
+  "Ala 36",
+  "COMPOSITORES"
+ ],
+ "alegorias": [
+  {
+   "titulo": "O TIGRE E AS NOVE FILHAS DE UM SÓ CORAÇÃO, AO SUL DO BERÇO DA HUMANIDADE",
+   "tipo": "Alegoria 01",
+   "meta": [],
+   "texto": [
+    "A alegoria promove o encontro entre o siberiano tigre e a África, berço da humanidade, que tanto pode estar em seu lugar geográfico correto, como ―de cabeça para baixo‖, clara alusão a como ela foi colocada nos tempos terríveis do appartheid. Na posição ―de ponta-cabeça‖, a África do Sul está sendo apunhalada e sangrando para relembrar a dor dos tempos difícieis. De frente, na posição correta, alegre, há a simbiose entre o continente africano e o símbolo do Porto da Pedra. É que nós, hoje, somos a África e a Africa hoje, desembarca no Rio de Janeiro para participar de nosso desfile de carnaval. Ladeando toda esta simbologia, apresentamos as nove filhas de um só coração, as nove etnias orgulhosas de sua negritude que formavam e formam a África do Sul. um país extenso, com grande diversidade de habitats e povos que, ao longo dos séculos, foram deixando as suas marcas.",
+    "A África do Sul está dividida em 9 províncias: Cabo Ocidental, Cabo Oriental, Cabo Setentrional, Estado Livre, Gauteng, KwaZulu-Natal, Limpopo, Mpumalanga e Noroeste. A África do Sul é o país mais meridional da África, limitado ao norte pela Namíbia, pelo Botswana e pelo Zimbabwe; a leste por Moçambique e pela Suazilândia; a leste e ao sul pelo Oceano Índico e a oeste pelo Oceano Atlântico, e rodeando por completo o Lesoto. A capital é Pretória. 18"
+   ],
+   "imagens": [],
+   "pagina": 18
+  },
+  {
+   "titulo": "O ANJO INVASOR ME DEU A COR, MAS COR NÃO TENHO, EU TENHO RAÇA",
+   "tipo": "Alegoria 02",
+   "meta": [],
+   "texto": [
+    "A figura aterrorizante do anjo colonizador racista domina a alegoria em seu desumano vôo, que simboliza as políticas segregacionistas criadas na África do Sul, e que são um exemplo claro da intervenção do branco na realidade negra. O “Levante de Soweto”, acontecido em 30 de Abril de 1976, começou quando crianças da escola primária Orlando West entraram em greve, recusando-se a ir às aulas. Isto espalhou-se por outras escolas, fazendo com que os estudantes organizassem um protesto pacífico em massa para 16 de Junho de 1976, que acabou com violência e num ―rio de sangue‖ - a polícia respondeu com balas às pedras jogadas pelas crianças. Tropas de segurança reprimiram os protestos, investindo violentamente contra os manifestantes, na sua maioria adolescentes e, até mesmo, crianças. Um estudante de 13 anos, Hector Petersen, foi a primeira vítima mortal do protesto de Soweto, ao ser atingido por um tiro da polícia, tornando-se no maior símbolo do movimento contra a segregação racial na África do Sul. É ele quem jaz deitado na frente da alegoria."
+   ],
+   "imagens": [],
+   "pagina": 19
+  },
+  {
+   "titulo": "CAVEIRÃO DA INJUSTIÇÃO, FILHO DA SEGREGAÇÃO",
+   "tipo": "Alegoria 03",
+   "meta": [],
+   "texto": [
+    "A política do appartheid foi profundamente impopular e provocou milhares de mortes, simbolizadas na alegoria pelos crânios de caveiras e pela foice, e a resistência contra ele culminou nos anos 70, quando Steve Biko, um líder do Movimento da Consciência Negra, fez um discurso para estudantes negros e brancos, com a intenção de aumentar o orgulho negro e divulgar o movimento. Biko foi espancado até a morte em uma cela de prisão, mas deixou um legado muito maior do que esperava: suas palavras serviram de inspiração para a África do Sul. Quatro reproduções do rosto de Biko, sofrendo muito, amordaçado por um arame farpado formado pelos dedos da repressão branca, cujas unhas são pintadas com a bandeira dos tempos do apartheid, são as margens laterais esquerda e direita, frontal e traseira da alegoria. Os anos mais violentos foram os de 1985 a 1988, quando o governo P. W. Botha começou uma campanha para eliminar os opositores. Por três anos a polícia e os soldados patrulharam as cidades sul-africanas em veículos armados, cuja reprodução carnavalizada apresentamos no topo da alegoria (é incrível a semelhança com o ―nosso‖ caveirão‖ carioca), destruindo campos pertencentes a negros e detendo, abusando e matando centenas de negros. Rígidas leis de censura tentaram esconder os eventos, banindo a mídia e os jornais. Foi uma onda de violência generalizada por toda a África do Sul, custando centenas de vidas.",
+    "Durante anos, milhares de pessoas foram perseguidas, torturadas e mortas por se manifestarem contra o regime do «apartheid», tempos de terror, na alegoria sinonimizados pelo espiral da vertigem e da morte que não para de rodar e provocar confusão e náusea como em Siggibo Mpendulo, cujos dois filhos gêmeos de 12 anos foram massacrados por um esquadrão da morte branco, e Lungisile Ntsebeza, que foi torturado, espancado e banido do país."
+   ],
+   "imagens": [],
+   "pagina": 20
+  },
+  {
+   "titulo": "O TIGRE ENCONTRA NO LEÃO A MAIOR INSPIRAÇÃO",
+   "tipo": "Alegoria 04",
+   "meta": [],
+   "texto": [
+    "A estrada para a liberdade foi uma longa e penosa escalada, finalmente conquistada em 1990, quando o presidente F.W. de Klerk fez um discurso significativo diante do parlamento, onde repudiou o apartheid e revogou leis que protegiam a discriminação racial, declarando que o apartheid havia fracassado. Por isso escolhemos a parede, escalada por bailarinos, para significar o esforço da África do Sul para concretizar seus ideais de democracia multirracial. É a moderna ultrapassagem e travessia, do Cabo da Boa Esperança, na alegoria simbolizado pelos cinco ―arcos do sol‖ que encimam a escultura do majestoso tigre do Porto da Pedra, centro da alegoria, que observa o desfecho triunfal de tão triste história. Um triunfo que se repete e que é festejado, novamente, quinhentos anos depois O mais simbólico da mudança permanente, veio com a libertação de Nelson Mandela, em 1990, após 27 anos de prisão. Ele é o centro dos painéis que revestem as três paredes, ladeado pelo tigre e o leão, selvagens e libertos. Mandela trabalhou com o presidente para mudar a cara do governo sul-africano. Ainda neste mesmo ano, foram realizadas as eleições diretas, um movimento emocionante que gerou quilômetros de filas de pessoas que queriam fazer a diferença. Nelson Mandela foi eleito presidente nas primeiras eleições presidenciais livres em muitos anos, o que para nós significa que ele é o Rei da Reconstrução de toda a África, daí sua escultura de cinco metros estar sentada em um trono, acenando para o povo da Marquês de Sapucaí, ao fundo da alegoria. Nos quatro cantos da alegoria, símbolos da área metropolitana de Nelson Mandela Bay, região onde nosso herói passou sua juventude e que é parceira do Porto da Pedra neste desfile de carnaval."
+   ],
+   "imagens": [],
+   "pagina": 21
+  },
+  {
+   "titulo": "O MUNDO NOVO",
+   "tipo": "Alegoria 05",
+   "meta": [],
+   "texto": [
+    "Após os anos Mandela, seu vice-presidente, Thabo Mbeki, foi eleito presidente para seguir os seus passos, cargo que ocupa até hoje. Conquistada a democracia multirracial, a África do Sul, que é um país de grande importância estratégica para o mundo ocidental, se lança à modernidade, Graças aos elevados investimentos estrangeiros, à abundância de mão-de-obra barata e à grande presença de riquezas minerais, a África do Sul transformou-se numa potência econômica regional. Outro setor econômico em desenvolvimento é o turismo. Palco do Campeonato Mundial de Futebol de 2010, esta será sua grande oportunidade mundial de mostrar seus valores étnico-culturais e sua capacidade de aliar tecnologia ao bem estar de sua população, de aproximadamente 44 milhões de habitantes, e de seus visitantes. Para os sul-africanos, a desinformação mundial em relação ao país poderá ser superada com a realização desta Copa, na qual depositam a expectativa de que, além de conquistar o título, conseguirão aquecer a economia e colocar o país como um dos principais destinos turísticos do mundo. Por isso optamos por um design modernoso, e a bola é representada por sua metade, futurística, que se abre e fecha, exibindo artistas do Grupo Afro Reggae e a Taça da Fifa, erguida pelas mãos de Mandela, na cerimônia de escolha do país como sede do campeonato. O símbolo da competição, com uma figura negra estilizada, como se fosse um jogador tentando dar uma bicicleta, traz ao fundo as cinco cores da bandeira da África do Sul – além do preto, branco, vermelho, azul, amarelo e verde está presente na alegoria de forma estilizada e carnavalizada, também aparece nas estruturas da alegoria e nas fantasias que a complementam. É uma geografia rica em diamantes, daí a decoração em prismas transparentes."
+   ],
+   "imagens": [],
+   "pagina": 22
+  },
+  {
+   "titulo": "O MUSEU DA FAVELA VERMELHA, MINHA ALMA SE ESPELHA NA FACE DO IRMÃO",
+   "tipo": "Alegoria 06",
+   "meta": [],
+   "texto": [
+    "Cientes de que não há inclusão sem cultura, e porque não há cultura, nem progresso sem vontade e utopia, o objetivo do Museu da Favela Vermelha, estrutura metálica e de acrílico no centro da alegoria, é incentivar e promover a possibilidade de se caminhar para um mundo, onde a igualdade de oportunidades à informação e à cultura, por parte das pessoas carenciadas culturalmente, seja uma conseqüência natural de políticas esclarecidas e de legislação que apóiem tanto o acesso como a total inclusão em todos os aspectos da vida em sociedade, conferindo aos equipamentos culturais públicos as funções de informar, educar, formar, fomentar, desenvolver e sedimentar a inclusão cultural. Daí a transparência das paredes do museu, representando o total acesso da população à suas instalações. O homem é disciplinado pela cultura e pelos saberes sedimentados, como por exemplo quando, em 1967, na Cidade do Cabo, Christian Barnard transplantou um coração pela primeira vez na história. Dentro do Museu pulsa um coração: o de todas as pessoas interessadas em sua história e seu passado, pois é com inteligência e emoção, tolerância e solidariedade, vontade e comprometimento, que seremos capazes de transformar mentalidades e o mundo de todos nós. A inteligência não pode prescindir da emoção, da tolerância nem da solidariedade, porque, sem elas, ficaria mutilada, como quando algumas das barbáries mais intoleráveis do século XX, andaram de mãos dadas com uma arrogante ciência e uma demoníaca crença numa determinada supremacia civilizacional. Simultaneamente, a inteligência requer vontade e comprometimento. O homem é um ser eminentemente cultural e aberto ao mundo, por isso quatro velhos barracos da favela de New Brighton giram em torno do Museu Central, impulsionados pelos anseios, sonhos, e utopias de toda a humanidade."
+   ],
+   "imagens": [],
+   "pagina": 23
+  },
+  {
+   "titulo": "NO DIA DA RECONCILIAÇÃO, VIVER A IGUALDADE E SER FELIZ",
+   "tipo": "Alegoria 07",
+   "meta": [],
+   "texto": [
+    "A África do Sul está comprometida em trabalhar pela paz e a reconciliação das raças, e em promover a tolerância e o respeito aos direitos humanos fundamentais. É este seu exemplo ao mundo, e ao Brasil, em particular. Esta alegoria homenageia uma de suas datas nacionais, a do Dia da Reconciliação, 16 de Dezembro, ideal este que está escrito no seu arco mais alto, e simbolizada pelo arco mais baixo, em movimento, cujas duas metades são longos pescoços encimados por um rosto negro e um rosto branco que se beijam ao se cruzarem no passeio. Uma nação do bem, contemplada com 5 Prémios Nobel, na alegoria representados pelas pombas (pintadas com inspiração em René Magritte), cujas asas sustentam a rampa onde dançam nossa Velha-Guarda, alguns artistas brasileiros e personalidades da política e da cultura, tanto da África do Sul como do Brasil. Destes premios, 3 foram Nobel da Paz: o bispo anglicano Desmond Tutu, em 1984, pelos seus esforços pacíficos contra o regime do apartheid; o último presidente do apartheid, Frederik de Klerk, em 1993, que o recebeu em conjunto com Nelson Mandela, que foi o primeiro presidente do pósapartheid. Todos ganhos nos anos que antecederam ou vieram imediatamente a seguir à queda do apartheid. Reconciliação pacífica é uma noção muito importante para a moderna África do Sul e para o mundo: em 1994, o Congresso Nacional Africano (CNA) de Nelson Mandela ganhou as eleições prometendo a reconciliação; três anos depois foi criada a Comissão de Reconciliação e da Verdade para apurar as violações contra os direitos humanos durante o apartheid. Em 1994, o Arcebispo Desmond Tutu liderou o processo de ―Verdade e Reconciliação‖, ajudando a fechar antigas feridas."
+   ],
+   "imagens": [],
+   "pagina": 24
+  },
+  {
+   "titulo": "LIBERADE A ESTE CÉU AZUL: A FÊNIX SUL-AFRICANA",
+   "tipo": "Alegoria 08",
+   "meta": [],
+   "texto": [
+    "Com o otimismo pós-apartheid que tomou conta do país nos últimos anos, o país iniciou uma nova fase, revelando uma sociedade de grande energia e coragem, o que também colaborou para que os viajantes estrangeiros voltassem a se animar com as oportunidades turísticas de um país que, durante a maior parte do século passado, foi visto como \"proibido\". A violência política e o racismo institucionalizado são coisas do passado, e há um desejo compartilhado pela maioria das pessoas de reconstruir e preservar esta grande nação. Portanto esta é a Fênix de nossa última alegoria: o renascimento de uma África do Sul, democrática, o que foi um dos pontos altos do encerrar do século XX. A Nação Arco-Íris começou o século XXI como um dos países africanos mais avançados, desejosa de desempenhar um papel primordial na região da África austral e no continente. Em seu discurso, o Presidente Mbeki prometeu solenemente lutar contra a miséria, como a parte central do esforço nacional para construir uma nova África do Sul. Nestes dez anos, muitos progressos já foram feitos para melhorar as condições de vida de muita gente e este compromisso ainda continua, representado, sobretudo, pela construção do Monumento à Liberdade, reproduzido na parte traseira da alegoria, que está se erguendo na área do antigo porto de Port Elizabeth, Nelson Mandela Bay. Apesar das cicatrizes do passado e dos desafios do futuro, a África do Sul é a mais esperançosa e guerreira das Nações."
+   ],
+   "imagens": [],
+   "pagina": 25
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "TIGRE PRETO E BRANCO COM BANDEIRA DA DEMOCRACIA",
+   "tipo": "Ala 01 – Porto da Pedra Comunidade I",
+   "meta": [
+    "Responsável: Tereza Petsold",
+    "Criada em 1989"
+   ],
+   "texto": [
+    "O tigre-branco, considerado durante muito tempo um \"tigre fantasma\", personagem de lenda, é uma variedade rara e bela. Ele dança com a bandeira nacional da"
+   ],
+   "imagens": [],
+   "pagina": 27
+  },
+  {
+   "titulo": "",
+   "tipo": "Ala 01",
+   "meta": [],
+   "texto": [
+    "República da África do Sul, que foi utilizada pela primeira vez no dia 27 de Abril de 1994."
+   ],
+   "imagens": [],
+   "pagina": 27
+  },
+  {
+   "titulo": "BAIANA DE BRANCO DOS TEMPOS DA BOA ESPERANÇA",
+   "tipo": "Ala 02 – Baianas",
+   "meta": [
+    "Responsável: Sandra Trindade",
+    "Criada em 1978"
+   ],
+   "texto": [
+    "Os europeus chegaram na Região que atualmente é a África do Sul em 1487, quando o navegador português Bartolomeu Dias contorna o Cabo da Boa Esperança. Baianas vestidas de branco simbolizando um mundo tranqüilo ainda sem a intervenção racista do colonizador europeu. Mas o brasão bordado na saia já prenuncia sua política de dominação. Este brasão é a cota de armas do antigo estado sul-africano."
+   ],
+   "imagens": [],
+   "pagina": 27
+  },
+  {
+   "titulo": "BAIANAS DE CINZA DOS TEMPOS DA TRANSIÇÃO E DA INSEGURANÇA",
+   "tipo": "Ala 03 – Baianas",
+   "meta": [
+    "Responsável: Sandra Trindade",
+    "Criada em 1978"
+   ],
+   "texto": [
+    "A partir de 1911, a minoria branca, composta de africânderes e descendentes de britânicos, promulga uma série de leis que consolidam seu poder sobre a população majoritariamente negra. Embora o sistema colonial fosse essencialmente um regime racista, foi nesta fase que começaram as forjar as bases legais para o regime do apartheid. Baianas vestidas de cinza simbolizando o começo de tempos terríveis para a população negra. Se havia alguma dúvida quanto às intenções do colonizador branco, esta se dissipa ao percebermos o mesmo brasão, como símbolo de uma força que se impõe e que procura manter sua continuidade e a de seus ideais e objetivos."
+   ],
+   "imagens": [],
+   "pagina": 28
+  },
+  {
+   "titulo": "BAIANAS DE PRETO DOS TEMPOS DE LUTA CONTRA O RACISMO",
+   "tipo": "Ala 04 – Baianas",
+   "meta": [
+    "Responsável: Sandra Trindade",
+    "Criada em 1978"
+   ],
+   "texto": [
+    "A primeira vez em que se encontra registrada a palavra \"apartheid\" foi em 1917, num discurso de Jan Smuts. Apartheid (\"vida separada\") é uma palavra africânder adotada legalmente em 1948 na África do Sul para designar um regime segundo o qual os brancos detinham o poder e os povos restantes eram obrigados a viver separadamente, de acordo com regras que os impediam de ser verdadeiros cidadãos. Por baixo do véu ideológico do apartheid, escondia-se a grande função desta geopolítica: os bantustões eram grandes reservas de mão-de-obra barata que não dispunha de direitos que entravassem a exploração da mais-valia absoluta desta força de trabalho, já que o trabalhador branco era sindicalizado e combativo. 29",
+    "Foi no período de 1948 a 1994 que o apartheid se desenvolveu mais, com novas leis, como a \"Lei da Proibição dos Casamentos Mistos\", de 1949. Pouco tempo depois, os negros, que só podiam viver nas cidades como empregados, tinham de mostrar um \"passe\" sob risco de serem presos, só podiam entrar em determinadas lojas e as próprias casas-de-banho público eram para raças separadas.",
+    "Baianas de preto, demonstrando o luto, a dor, a morte. Um dos mais cruéis regimes segregacionistas se impõe através da estrutura estatal e de modo jurídico. O mesmo brasão se faz presente novamente. Agora como brasão do estado racista, ele se destaca sobre o fundo preto, numa alusão a imagem de superioridade e onipresença que o estado racista do apharteid construiu para si mesmo. 30"
+   ],
+   "imagens": [],
+   "pagina": 29
+  },
+  {
+   "titulo": "PASSEATA UMOJA",
+   "tipo": "Ala 05 – Amigos do Tigre Comunidade II",
+   "meta": [
+    "Responsável: Tito",
+    "Criada em 2003"
+   ],
+   "texto": [
+    "Umoja é uma das palavras de ordem para a negritude africana. Segundo remotas tradições, alguns valores são cultivados desde tempos antigos, tudo iniciado nas primeiras colheitas pré-históricas. umoja é a união, o conceito que salienta a importância da vida em comunidade. os figurinos apresentados são versões carnavalizadas das vestimentas da comunidade negra urbana da África do Sul e de um tipo de uniforme usado pelos agentes das forças estatais da época do apharteid."
+   ],
+   "imagens": [],
+   "pagina": 31
+  },
+  {
+   "titulo": "A VERTIGEM DA MORTE",
+   "tipo": "Ala 06 – Dos Amigos Comunidade III",
+   "meta": [
+    "Responsável: Tito",
+    "Criada em 1999"
+   ],
+   "texto": [
+    "O apartheid foi um dos regimes de discriminação mais cruéis de que se tem notícia no mundo. Ele vigorou na África do Sul de 1948 até 1990 e durante todo esse tempo esteve ligado à política do país. A antiga Constituição sul-africana incluía artigos onde era clara a discriminação racial entre os cidadãos, mesmo os negros sendo maioria na população. A fantasia dividida, claramente, em preto e branco, tem recortes vermelhos que parecem escorrer sobre o lado negro. É a representação da violência praticada sobre a população negra, que experimentou a dor e a morte. A espiral representa a vertigem e a náusea ante a presença da violência e do fim da existência."
+   ],
+   "imagens": [],
+   "pagina": 32
+  },
+  {
+   "titulo": "PASSEATA AMANDLA NGAWETHU",
+   "tipo": "Ala 07 – Dos Amigos Comunidade IV",
+   "meta": [
+    "Responsável: Tito",
+    "Criada em 2001"
+   ],
+   "texto": [
+    "Poder para o povo. É isso o que quer dizer a expressão acima, escrita em zulu, o mais falado dos onze idiomas oficiais da África do Sul. É a primeira coisa que muitos pais ensinam seus bebês a pronunciar - para eles, muito mais importante do que dizer mamãe. Praticada no dia-adia, essa consciência derrubou o governo racista e transformou a nação. Partimos da convicção de que a igualdade só é completa quando se dá em todos os aspectos do cotidiano - o que, segundo a experiência dos sulafricanos, passa obrigatoriamente pela participação efetiva nos processos de decisão da sociedade. Aqui, mais uma vez, é apresentado um figurino que reproduz, de modo estilizado e carnavalizado, o vestuário da comunidade negra urbana e outro uniforme dos membros das forças estatais dos tempos do Apharteid."
+   ],
+   "imagens": [],
+   "pagina": 33
+  },
+  {
+   "titulo": "PÁSSARO DA BOA ESPERANÇA",
+   "tipo": "Ala 08 – Do Porto",
+   "meta": [
+    "Responsável: Silvia",
+    "Criada em 1995"
+   ],
+   "texto": [
+    "Cortada pelo Trópico de Capricórnio e banhada por dois oceanos (Atlântico e Índico), a África do Sul está localizada no extremo sul do continente africano. No utópico encontro dos dois oceanos está o Cabo da Boa Esperança, ponto estratégico das rotas comerciais européias para o Oriente, que foi descoberto no século XV pelo navegador português Bartolomeu Dias. Uma nova Constituição nãoracial passou a vigorar, os negros adquiriram direito ao voto e em 1994 foram realizadas as primeiras eleições multirraciais na África do Sul e Nelson Mandela se tornou presidente da África do Sul, com o desafio de transformar o país numa nação mais humana e com melhores condições de vida para a maioria da população. A fantasia, O Pássaro da Boa Esperança, traz as cores solares, pois o raiar do sol, o nascer de um novo dia, é uma das mais significativ"
+   ],
+   "imagens": [],
+   "pagina": 34
+  },
+  {
+   "titulo": "MÚSICOS SUL AFRICANOS",
+   "tipo": "Ala 09 – Bateria",
+   "meta": [
+    "Responsável: Mestre Louro",
+    "Criada em 1978"
+   ],
+   "texto": [
+    "Existe uma grande diversidade na música da África do Sul. Muitos músicos negros que cantavam em afrikaans ou inglês durante o apartheid passaram a cantar em línguas africanas tradicionais, e desenvolveram um estilo único chamado kwaito. Um vermelho mapa da África se destaca na cabeça dos componentes da bateria, simbolizando vida, vitalidade e energia renovadas no encontro com a tradição.O tigre , o vermelho e o branco, símbolo e cores do Porto da Pedra, também se fazem presentes, completando a aura de força e energia rítmicas. 35"
+   ],
+   "imagens": [],
+   "pagina": 35
+  },
+  {
+   "titulo": "DANÇARINOS DE UMOJA",
+   "tipo": "Ala 10 – Passistas",
+   "meta": [
+    "Responsável: Mary e Laíza",
+    "Criada em 1978"
+   ],
+   "texto": [
+    "A maioria negra do país ainda tem um número substancial de habitantes rurais que levam vidas bastante pobres. É, no entanto, entre estas pessoas que a música e danças tradicionais sobrevivem. À medida que os negros foram tornando-se cada vez mais urbanizados e ocidentalizados, aspectos da cultura tradicional começaram a cair no esquecimento. A tríade música, dança e tradição é a guia na criação das fantasias dos passistas. O traje das moças passistas reflete a tradição swazi. As jovens swazi participam de danças cerimoniais (ritos de passagem para a vida adulta, homenagem à familía real e outros) em coloridas saias e adereços, ambos de miçangas. Os rapazes passistas evocam, em seus trajes, as tradições das danças guerreiras zulus."
+   ],
+   "imagens": [],
+   "pagina": 36
+  },
+  {
+   "titulo": "MEDALHÃO COMEMORATIVO DA LIBERDADE DE MANDELA",
+   "tipo": "Ala 11 – Guerreiros Comunidade V",
+   "meta": [
+    "Responsável: Ednelson",
+    "Criada em 2003"
+   ],
+   "texto": [
+    "Ativista e político sulafricano, nome de maior projeção da luta contra o apartheid. É um dos líderes do processo de negociação que conduz a maioria negra ao poder e se torna o primeiro presidente negro eleito no país, em 1994. Hoje, ele é tido como um dos mais famosos personagens do século XX. Autorizada pelo Congresso Norte Americano e lançada pelo Ministério, a Medalha Comemorativa em Honra a Mandela, tem significando histórico para a Nação. É uma homenagem as pessoas cujo desempenho e exemplo enriqueceram o gênero humano, mundialmente. O medalhão comemorativo está representado no esplendor, trazendo a efígie de Nelson Mandela. A fantasia representa um nobre guerreiro, imagem perfeitamente associável a este grande líder sulafricano."
+   ],
+   "imagens": [],
+   "pagina": 37
+  },
+  {
+   "titulo": "NELSON MANDELA BAY",
+   "tipo": "Ala 12 – Tigres e Tigresas Comunidade VI",
+   "meta": [
+    "Responsável: Cíntia",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Nelson Mandela Bay é uma área metropolitana formada pelas cidades de Port Elizabeth, Despatch e Uitenhage, e foi autorizada pelo próprio Nelson Mandela a se utilizar de seu Nome como denominação. Com isto esta região se alinha ao líder no espírito de liberdade. O humanista e lutador pela liberdade, ícone da paz mundial, acabou cedendo seu nome para a região ensolarada e destino turístico de ferias Nelson Mandela Bay, localizada a 763 km da Cidade do Cabo, e é considerada a porta de entrada da Província Eastern Cape. Possui a bela Estrada dos Jardins e é conhecida como a Cidade Fraterna e a Capital Africana dos Esportes Aquáticos. Este aspecto náutico está representado na fantasia por elementos marinhos como o peixe - picasso, no peitoral, conchas e estrelas-do-mar. A logomarca estilizada de Mandela Bay é retratada na cabeça da fantasia."
+   ],
+   "imagens": [],
+   "pagina": 38
+  },
+  {
+   "titulo": "ETNIA TSONGA Gazankulu Tsonga",
+   "tipo": "Ala 13 – Alegria Comunidade VII",
+   "meta": [
+    "Responsável: Luizinho",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Os Tsongas são um povo africano que habita as áreas bantas ocidentais da República da África do Sul e imediações. São subordinados a etnia zulu. Destaca-se na fantasia os panejamentos, em tons de azul, cruzados sobre o corpo. O tom azul é para eles símbolo de fertilidade e usado com orgulho pelas mães como símbolo de status."
+   ],
+   "imagens": [],
+   "pagina": 39
+  },
+  {
+   "titulo": "ETNIA NDEBELE Kwandebele Ndebele",
+   "tipo": "Ala 14 – Vai Passar",
+   "meta": [
+    "Responsável: Bruno",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "O ndebele ou isiNdebele é uma língua bantu falada em três países do sul da África pelo povo ndebele. Há dois dialetos desta língua na África do Sul: o do norte do Transvaal e o do sul do Transvaal.Quando vigorava o regime do apartheid sulafricano, foi criado um bantustão chamado KwaNdebele e, neste, foi instalada uma emissora de rádio que transmitia nesta língua. A Bíblia foi inteiramente traduzida ao ndebele em 1978. As pinturas geométricas e gráficas de suas roupas e casas e o colorido de cores fortes de seus trajes são uma marca desta etnia, que se encontram retratados na fantasia."
+   ],
+   "imagens": [],
+   "pagina": 39
+  },
+  {
+   "titulo": "ETNIA XHOSA Transkei Xhosa / Ciskei Xhosa",
+   "tipo": "Ala 15 – Família do Tigre Comunidade VIII",
+   "meta": [
+    "Responsável: Jorge Gonçalves",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Os Xhosa são um grupo étnico sul-africano que falam a língua xhosa (ou IsiXhosa), que é uma das 11 línguas oficiais da África do Sul.",
+    "Aproximadamente 7,9 milhões de pessoas falam aquela língua (cerca dos 18% de sul-africanos), principalmente nas províncias do Cabo e sul do KwaZulu-Natal, mas também nos países vizinhos, Botswana e Lesoto. Nelson Mandela pertence a esta etnia. A capacidade das mulheres xhosa de equilibrarem grandes volumes sobre suas cabeças, que lhes é notável e característico, assim como o gosto de sobrepor tecidos e estampas em suas vestes, norteou a confecção da fantasia, na representação destes aspectos."
+   ],
+   "imagens": [],
+   "pagina": 40
+  },
+  {
+   "titulo": "ETNIA BOSOTHO Qwaqwa Sotho Sul / Lebowa Sotho Norte",
+   "tipo": "Ala 16 – Da Pedra Comunidade IX",
+   "meta": [
+    "Responsável: Joaci",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Vivem nas regiões montanhosas da África do Sul, perfeitamente adaptados a estas condições climáticas e geográficas tão adversas. Seu reino, o Reino de Lesotho, é conhecido como o Reino no céu, localizado a mais de 1000 metros acima do nível do mar. Seu chapéu cônico, o Mokorotlo, e suas coloridas mantas de lã são muito características deste povo de agricultores e criadores de gado. O gado, em especial o caprino, é símbolo de status entre os basotho. Estes três dados culturais dos basotho, citados acima, podem ser percebidos na fantasia. O gado caprino tem sua representação no esplendor, cujas plumas brancas evocam a neve das grandes altitudes. Os animais são muito importantes para eles. São um povo para quem os mais velhos são muito respeitados e a família é a base da sociedade."
+   ],
+   "imagens": [],
+   "pagina": 41
+  },
+  {
+   "titulo": "ETNIA VENDA Venda Venda",
+   "tipo": "Ala 17 – P. P Comunidade X",
+   "meta": [
+    "Responsável: Fátima",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Os Venda são a última etnia sul-africana a ter escassos contatos com o homem branco. Seus rituais ainda são realizados secretamente. Eles tem uma relação muito grande com os elementos da natureza, fauna e flora. Um exemplo disto é o seu peculiar relacionamento com os crocodilos. Os Venda os temem muito, mas não os caçam, nem para comer sua carne. Eles o veneram e acreditam que o cérebro do crocodilo possui veneno. Eles se concentram na fronteira com o Zimbábue.",
+    "Atualmente, na África do Sul, cerca de 875.000 pessoas falam o tshivenda, dialeto desta etnia. Sua ligação estreita com o mundo natural é representada através da profusa utilização da palha e da ráfia, na construção estilizada e carnavalizada do figurino que os representa."
+   ],
+   "imagens": [],
+   "pagina": 42
+  },
+  {
+   "titulo": "ETNIA ZULU Kwazulu Zulu",
+   "tipo": "Ala 18 – Explosão",
+   "meta": [
+    "Responsável: Aluisio",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "A nação Zulu é a maior tribo da África do Sul e, para esse povo, os trabalhos feitos com miçanga \"falam\". Cada cor tem um significado especial. Na linguagem das miçangas, o branco representa amor, vermelho é inspiração e a cor amarela significa saudade. Além disso, os Zulus são mestres na arte de escrever pequenas mensagens com miçangas.",
+    "Os Zulus são povos do sul da África, vivendo em território atualmente correspondentes à África do Sul, Lesoto, Suazilândia, Zimbábue e Moçambique. Embora hoje tenham expansão e poder político restritos, os Zulus foram, no passado, uma nação guerreira que resistiu à invasão imperialista britânica e bôere no século XIX. A língua dos zulus é denominada isiZulu.A população de zulus na África do Sul foi estimada em 8.778.000 1995, correspondendo a 22.4% da população total do país (\"The Economist\"). Nos restantes países, o número de zulus é estimado em cerca de 400 mil. Sua tradição como nação guerreira é representado, na fantasia, pelos grandes escudos (de mão e como esplendor). 43"
+   ],
+   "imagens": [],
+   "pagina": 43
+  },
+  {
+   "titulo": "ETNIA TSWANA Bophutatswana Tswana",
+   "tipo": "Ala 19 – Liberdade",
+   "meta": [
+    "Responsável: Alex",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Atualmente são cerca de quatro milhões de pessoas, que vivem na África do Sul, Botswana e Namíbia. Esta etnia chegou à África do Sul por volta do século XIV de nossa era. Eles vivem em grandes vilas, as Kraals, em uma sociedade muito hierarquizada. É um povo pacífico. Tem uma relação mística com a chuva, que eles acreditam ser capaz de trazer vida e alegria. Suas vestimentas e toucados vão desde estruturas simples até as exuberantes formas de trajar que inspiraram a fantasia."
+   ],
+   "imagens": [],
+   "pagina": 44
+  },
+  {
+   "titulo": "ETNIA SHANGANA",
+   "tipo": "Ala 20 – Adolescentes",
+   "meta": [
+    "Responsável: Mônica",
+    "Criada em 2002"
+   ],
+   "texto": [
+    "Vivem na África do Sul, Moçambique e Congo. Sua cultura é um misto das culturas Zulu e Tsonga. Suas roupas coloridas, usadas por homens e mulheres, assim como seus (também)",
+    "coloridos escudos são marcantes neste povo.",
+    "Podem-se notar tais elementos retratados na fantasia. A liberdade artística transforma uma arma de guerra em adorno, ao se colocar um escudo na forma de um magnífico colarbandeja."
+   ],
+   "imagens": [],
+   "pagina": 44
+  },
+  {
+   "titulo": "ETNIA SWAZI KaNgwane Swazi",
+   "tipo": "Ala 21 – Gonçalense Comunidade XI",
+   "meta": [
+    "Responsável: Gelson",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Os Swazi, além de se estabelecerem na África do Sul e em Moçambique, tem seu próprio país, a Swazilândia. É um país governado por uma das mais antigas monarquias do continente africano e uma das poucas a sobreviverem ao imperialismo europeu e o processo de independência das antigas colônias européias na África. Sua tradição monárquica remonta ao século XV de nossa era. Mesmo vivendo em outros países os swazis de qualquer parte são súditos de sua majestade Rei Mswati III, nascido em 1968 e no poder desde 1986. A figura do monarca é homenageada em cerimônias tradicionais dos Swazi, como Umhlanga e Incwala, assim como nos ritos de passagem das jovens swazi, nos quais elas executam danças para homenagear o rei. As mulheres swazi são conhecidas pelo seu gosto por jóias vistosas e em quantidade. Lembrando a condição de súditos reais dos swazi, a fantasia traz o Sol, símbolo de realeza."
+   ],
+   "imagens": [],
+   "pagina": 45
+  },
+  {
+   "titulo": "PRETO E BRANCO A CORES",
+   "tipo": "Ala 22 – Do Fervo",
+   "meta": [
+    "Responsável: Maurício e Marcos Vinicius",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "As preferências sexuais são defendidas pela Constituição sul-africana, a única do mundo a transformar tolerância em aceitação: os homossexuais são respeitados e têm seus roteiros. Na criação do figurino a idéia de união foi representada pelo uso das cores. Quando a luz branca bate em um prisma ela se decompõe em uma miríade que conhecemos como arco-íris. O branco e o preto se inserem nas eternas dicotomias, como dia e noite, luz e trevas, aurora e ocaso, etc. No entendimento dessas dicotomias um não tem razão de existir, ou mesmo de ser nomeado, sem a existência do outro. Todos nós estamos interligados, todos nós somos necessários uns aos outros, todos nós somos, antes de tudo, seres humanos."
+   ],
+   "imagens": [],
+   "pagina": 46
+  },
+  {
+   "titulo": "CUFA",
+   "tipo": "Ala 23 – Boêmios do Tigre Comunidade XII",
+   "meta": [
+    "Responsável: Adália",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "A Central Única das Favelas é uma organização nacional que surgiu através de reuniões de jovens de várias favelas do Rio de Janeiro – geralmente negros – que buscavam espaço na cidade para expressar suas atitudes, questionamentos ou simplesmente sua vontade de viver. Estes jovens, em sua maioria, pertenciam ao movimento hip hop ou por ele eram orientados. A partir das reuniões, descobriram que juntos poderiam sonhar mais e se organizaram em torno de um ideal:",
+    "transformar as favelas, seus talentos e potenciais diante de uma sociedade onde os preconceitos de cor, de classe social e de origem ainda não foram superados. Assim, fundaram a CUFA, cuja manifestação cultural é o hip hop, mas que busca ampliar e atingir outras formas de expressões, conscientizando e elevando a auto-estima das camadas não privilegiadas, por meio de uma linguagem própria. Na fantasia a cultura em seu aspecto lúdico. Os lápis-decor, insinuando o ensino alegre, se destacam."
+   ],
+   "imagens": [],
+   "pagina": 47
+  },
+  {
+   "titulo": "NÓS DO MORRO",
+   "tipo": "Ala 24 – Do Samba",
+   "meta": [
+    "Responsável: Claudete",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "O grupo de teatro Nós do Morro surgiu em 1986, no Morro do Vidigal, comunidade de baixa renda da zona sul do Rio de Janeiro. Junto aos moradores foi desenvolvido um projeto de teatro que possibilitasse a valorização da autoestima da população e a melhoria de sua qualidade de vida através da arte, educação e cidadania.",
+    "Cerca de 300 alunos da comunidade participam das 20 oficinas oferecidas pelo grupo, entre elas a de interpretação, cenário, figurino, iluminação, história do teatro, literatura, dança e roteiro de cinema. A educação através da arte se reflete na fantasia que é inspirada na figura da Comédia Dell‘Arte, o Arlequim. 48"
+   ],
+   "imagens": [],
+   "pagina": 48
+  },
+  {
+   "titulo": "OBSERVATÓRIO DE FAVELAS",
+   "tipo": "Ala 25 – Só Tem Alegria",
+   "meta": [
+    "Responsável: Vera",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "O Observatório de Favelas do Rio de Janeiro (OF/RJ) é uma rede sócio-pedagógica, com uma perspectiva técnicapolítica, integrada por pesquisadores e estudantes vinculados a diferentes instituições acadêmicas e organizações comunitárias. Seus principais coordenadores são moradores ou exmoradores da periferia do Rio de Janeiro que atingiram uma formação universitária e conseguiram preservar seus vínculos e identidades com o território de origem. A instituição vem atuando como uma rede de formação de lideranças comunitárias, na produção de conhecimentos específicos sobre os espaços populares e na assessoria de ações inovadoras nas favelas cariocas, de forma prioritária. No figurino se destaca a reprodução de uma foto feita pelos fotógrafos do Observatório das Favelas registrando de modo poético o quotidiano nas favelas, e seu interesse pelas referencias que os construíram como pessoas e cidadãos. O uso da cor também faz referência ao colorido cultural que as comunidades carentes e da periferia apresentam."
+   ],
+   "imagens": [],
+   "pagina": 49
+  },
+  {
+   "titulo": "GANDHI",
+   "tipo": "Ala 26 – Providência Comunidade XIII",
+   "meta": [
+    "Responsável: Renata",
+    "Criada em 1999"
+   ],
+   "texto": [
+    "No final do século 19, Mahatma Gandhi advogou em Durban, África do Sul. Gandhi acabou permanecendo vinte anos na África do Sul defendendo a minoria hindu, liderando a luta de seu povo pelos seus direitos. Ele experimentou o celibato durante trinta anos de sua vida, e em 1906 levou o juramento de Brahmacharya para o resto da vida dele. Mohandas Ghandi, o ―Mahatma‖, é representado no esplendor da fantasia, e seu ideal, pelo branco e pelas pombas da paz."
+   ],
+   "imagens": [],
+   "pagina": 50
+  },
+  {
+   "titulo": "ROSA PARKS",
+   "tipo": "Ala 27 – Só Para Mulheres",
+   "meta": [
+    "Responsável: José Faria",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Nascida Rosa Louise McCauley em Tuskegee, estado do Alabama, nos Estados Unidos da América, Rosa era filha de James e Loeona McCauley e cresceu numa fazenda. Devido a problemas de saúde na família foi obrigada a interromper os seus estudos e começou a trabalhar como costureira. Há cinqüenta anos, Parks ficou famosa e ganhou o título de \"mãe do movimento pelos direitos civis\" ao se negar a ceder seu lugar para um passageiro branco em um ônibus em Montgomery, no Estado do Alabama, em 1955. Na época, leis de segregação racial eram permitidas nos Estados Unidos, sobretudo nos estados do sul. Em meios de transporte, acomodações públicas ou restaurantes, era comum a separação entre negros e brancos. 51",
+    "Ao recusar a ordem do passageiro branco, apesar das leis que a obrigavam a ceder sua vaga, Parks foi presa e multada, o que provocou a reação da comunidade negra. Foi organizado um boicote ao transporte público em Montgomery, por parte da comunidade negra. Na organização deste protesto pacífico se encontrava o pastor Martin Luther King. Este recorte temporal é representado na fantasia pelos ônibus, presentes na cabeça e ombreiras, e pela écharpe vermelha, que traz inscrito MONT. 55, citando a cidade e o ano do protesto. Além disso a fantasia evoca a moda dos anos 50. 52"
+   ],
+   "imagens": [],
+   "pagina": 51
+  },
+  {
+   "titulo": "MARTIN LUTHER KING",
+   "tipo": "Ala 28 – Voltei Pra Ficar",
+   "meta": [
+    "Responsável: Preto Velho",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "As palavras de Martin Luther King, Jr. (1929-1968) foram ouvidas pela América e pelo mundo. Seu famoso discurso, ―Eu Tenho um Sonho...‖ (―I Have a Dream‖) simboliza a visão de um mundo mais justo pelo qual King lutou de forma pacífica. Martin Luther King, Jr. é considerado o maior líder negro na história dos Estados Unidos. Ele foi um dos principais responsáveis pelo fim da segregação racial em seu país. Em 1964, recebe o prêmio Nobel da Paz. Foi detido várias vezes por intensa atividade em todos os movimentos relacionados com a segregação racial. Após dois atentados sem maiores conseqüências, é assassinado às vésperas de uma nova marcha a favor da integração social. Martin Luther King se encontra retratado no esplendor da fantasia. A época de sua atuação mais direta, os efervescentes anos 60, é evocada pelo figurino psicodélico, pelas calças boca-de-sino, pelo estilo hippie paz e amor com um toque de Jimmy Hendrix. 53"
+   ],
+   "imagens": [],
+   "pagina": 53
+  },
+  {
+   "titulo": "ABDIAS DO NASCIMENTO",
+   "tipo": "Ala 29 – Tigrão Comunidade XIV",
+   "meta": [
+    "Responsável: Nilo Ramos",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Abdias do Nascimento foi um dos fundadores da Frente Negra Brasileira (importante movimento iniciado em São Paulo) em 1931, criou o Teatro Experimental do Negro (TEN) em 1944, foi secretário de Defesa da Promoção das Populações Afro-Brasileiras do Rio de Janeiro, Deputado Federal pelo mesmo estado em 1983 e Senador da República em 1997. É autor de vários livros: \"Sortilégio\", \"Dramas Para Negros e Prólogo Para Brancos\", \"O Negro Revoltado\", entre outros. É Professor Benemérito da Universidade do Estado de Nova York e doutor \"Honoris Causa\" pelo Estado do Rio de Janeiro. Ao fundar o TEN – Teatro Experimental do Negro, em 1944, Abdias do Nascimento tinha por objetivo primordial inserir o negro no teatro brasileiro enquanto temática e, sobretudo, como criador cênico e intérprete dramático. O figurino é um híbrido juntando a representação do teatro grego clássico e o visual afro. As máscaras em estilo africano trazem a idéia de comédia e tragédia dos clássicos gregos. Destaca-se, também, a coroa de louros."
+   ],
+   "imagens": [],
+   "pagina": 54
+  },
+  {
+   "titulo": "GIRA FAS",
+   "tipo": "Ala 00 – Só Gr andes Comunidade XV",
+   "meta": [
+    "Responsável: Adi ara",
+    "Criada em 20 06"
+   ],
+   "texto": [
+    "É assim tão alta por causa do alongamento de cada um dos ossos do pescoço e das pernas. Essa grande altura permite-lhe alimentar-se das folhas mais altas e mais tenras das árvores, especialmente da acácia. O animal pode também vigiar com facilidade os arredores, o que é uma vantagem para prevenir-se contra os perigos. A morfologia deste animal se encontra do modo estilizado na fantasia."
+   ],
+   "imagens": [],
+   "pagina": 55
+  },
+  {
+   "titulo": "ELEFANTES",
+   "tipo": "Ala 31 – Ver Pra Crer Comunidade XVI",
+   "meta": [
+    "Responsável: Conrado",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Os elefantes são os maiores animais terrestres da actualidade pesando até 12 toneladas e medindo em média quatro metros de altura. As suas características mais distintivas são as presas de marfim. O elefante africano ainda se caracteriza por apresentar orelhas maiores que o elefante asiático. O modo como o elefante posiciona suas orelhas pode indicar seu ―estado de humor‖, além de anunciar seu ataque. Na confeccão da fantasia as presas de marfim e as orelhas, itens da morfologia do paquiderme africano, são o destaque. O elefante é apresentado de modo estilizado e divertido. 55"
+   ],
+   "imagens": [],
+   "pagina": 55
+  },
+  {
+   "titulo": "LEÕES",
+   "tipo": "Ala 32 – Ferozes Comunidade XVII",
+   "meta": [
+    "Responsável: Wagner",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Tais felinos possuem coloração variável, entre o amarelo-claro e o marromescuro, com as partes inferiores do corpo mais claras, ponta da cauda com um tufo de pêlos negros e machos com uma longa juba. Vivem especialmente nas savanas, onde caçam principalmente grandes mamíferos, como antílopes, zebras e javalis. A coloração de seu corpo e juba, no caso dos machos, é uma adaptação natural de modo a otimizar seu desempenho na caçada.",
+    "Através do mimetismo com as cores da vegetação, e posicionando-se contra o vento, de modo a não ter seu odor detectado pela presa, o leão é um dos mais notáveis e bem-sucedidos caçadores da natureza. Sua coloração, sua juba característica e a expressão misteriosa dos felinos são os itens destacados na fantasia estilizada daquele que é conhecido como o ―Rei dos animais‖."
+   ],
+   "imagens": [],
+   "pagina": 56
+  },
+  {
+   "titulo": "AVESTRUZES",
+   "tipo": "Ala 33 – Crianças",
+   "meta": [
+    "Responsável: Verônica",
+    "Criada em 1994"
+   ],
+   "texto": [
+    "O avestruz (em Portugal, a avestruz) é uma ave não voadora originária da África que leva o nome científico Struthio camelus. Eles se alimentam principalmente de sementes e outros produtos vegetais; ocasionalmente eles também comem animais como gafanhotos.",
+    "Sendo considerados a maior espécie viva das Aves, eles são representados no figurino de modo estilizado e humanizado, tal qual um personagem da produção visual e literária dedicada ao público infantil. O fato de ser esta a ala das crianças inspirou a liberdade criativa na representação desta ave. 57"
+   ],
+   "imagens": [],
+   "pagina": 57
+  },
+  {
+   "titulo": "RINOCERONTES",
+   "tipo": "Ala 34 – Fortes",
+   "meta": [
+    "Responsável: Inajara",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Vive geralmente isolado, em savanas ou florestas onde possam encontrar água diariamente. Em África, eles são cuidadosamente protegidos (apesar de continuar a haver caça furtiva) por fazerem parte do grupo dos ―Cinco Grandes‖ mamíferos que constituem uma das grandes atrações turísticas do continente. A cabeça do rinoceronte, com seus cornos característicos, e sua pele, enrugada em pregas, dando a aparência de placas, são os itens do corpo deste animal ressaltados no figurino, que o representa de modo estilizado."
+   ],
+   "imagens": [],
+   "pagina": 58
+  },
+  {
+   "titulo": "LEOPARDOS",
+   "tipo": "Ala 35 – Avante",
+   "meta": [
+    "Responsável: Alair",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "O Leopardo é um animal cruel, mas belo! O seu caminhar ondulante, os seus movimentos graciosos e um olhar estranho são fascinantes. Acreditava-se que o Leopardo africano, a Pantera asiática e a Pantera Negra de Java eram espécies animais diferentes. Hoje sabe-se que não é assim. O nome Leopardo é usado no continente africano, e Pantera é mais comum na Ásia. O Leopardo é representado na fantasia através das cores e do estampado que reproduz, de modo estilizado, a bela pelagem manchada, característica do animal. A cabeça da fantasia é também uma estilização da cabeça do leopardo, assim como as patas que saem das ombreiras do figurino."
+   ],
+   "imagens": [],
+   "pagina": 59
+  },
+  {
+   "titulo": "COMPOSITORES",
+   "tipo": "Ala 36 – Compositores",
+   "meta": [
+    "Responsável: Paulinho Freitas",
+    "Criada em 1978"
+   ],
+   "texto": [],
+   "imagens": [],
+   "pagina": 59
+  }
+ ],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: David de Souza, Fabio Costa, Francisco do Pagode, Vagner Fonseca, William dos Anjos.",
+   "Presidente da Ala dos Compositores: Paulinho Freitas – É compositor desde 1997, preside a ala desde 2004, ano que saiu vencedor da"
+  ],
+  "autores": "David de Souza, Fabio Costa, Francisco do Pagode, Vagner Fonseca, William dos Anjos.",
+  "interprete": "Gonçalo.",
+  "letra": [
+   "Destino a minha vida",
+   "Minha luta pela liberdade",
+   "A nove filhas de um só coração",
+   "Ao sul do berço da humanidade",
+   "O anjo invasor me deu a cor, mas cor não tenho",
+   "Eu tenho raça e a cada farsa, a cada horror,",
+   "O meu emprenho, meu braço, meu valor,",
+   "Se ergueu contra o monstro da cobiça",
+   "Caveirão da injustiça, filho da segregação,",
+   "Liberto permanece o pensamento",
+   "Ele foi o meu alento",
+   "Quando o corpo foi prisão",
+   "O nosso herói Mandela é",
+   "Senhor da fé, clamou o povo.",
+   "E o tigre encontra no leão",
+   "A maior inspiração de um mundo novo",
+   "BIS",
+   "Do gueto, um palco de glória,",
+   "Corre em meu sangue a história",
+   "Num mundo misturado",
+   "Matizado com as cores deste chão",
+   "Um canto a ser louvado, ser humano ante a fomes e a privação,",
+   "Museu da favela vermelha",
+   "Minha se espelha na face do irmão",
+   "É hoje vou cantar",
+   "Minha gente é o lugar que eu sempre quis",
+   "Na avenida, meu irmão vou abraçar,",
+   "Viver a igualdade e ser feliz",
+   "Liberdade pelo amor de Deus",
+   "Liberdade a este céu azul",
+   "É minha terra, orgulho meu.",
+   "Porto da Pedra canta África do Sul",
+   "BIS"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Lourival de Souza Serra (Mestre Louro)",
+   "Outros Diretores de Bateria",
+   "Thiago, Zé Papagaio, Silvio Serra, Saúva, Barrão, Norival, Dinho e Sapo",
+   "Total de Componentes da Bateria",
+   "250 (Duzentos e cinqüenta) ritmistas",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Rece-Reco",
+   "Ganzá",
+   "10",
+   "12",
+   "12",
+   "0",
+   "0",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "90",
+   "20",
+   "40",
+   "0",
+   "10",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Pandeiro",
+   "Chocalho",
+   "0",
+   "10",
+   "20",
+   "0",
+   "26",
+   "Outras informações julgadas necessárias",
+   "Considerada o coração da Unidos do Porto da Pedra, a bateria da Escola é formada por 250",
+   "ritmistas, e em 2007 desfilará sob a batuta de Mestre Louro.",
+   "Louro foi Mestre da Bateria do Salgueiro por 31 anos (1972 a 2003), da Caprichosos de Pilares",
+   "por 02 anos (2005 e 2006), tendo sido agraciado por seu trabalho com 07 Estandarte de Ouro como",
+   "Melhor Bateria, 02 Estandarte de Ouro individual como Personalidade Masculina, Troféu Manchete,",
+   "Troféu Tamborim de Ouro, dentre outros.",
+   "ALA 09 – BATERIA – FANTASIADOS DE MÚSICOS SUL AFRICANOS",
+   "Existe uma grande diversidade na música da África do Sul. Muitos músicos negros que cantavam",
+   "em afrikaans ou inglês durante o apartheid passaram a cantar em línguas africanas tradicionais, e",
+   "desenvolveram um estilo único chamado kwaito.",
+   "Rainha da Bateria – Elaine Ribeiro. A bela mulata de São Gonçalo está fantasiada de Anjo do",
+   "Bem, protetor dos oprimidos, principais vítimas da insensibilidade humana durante todos os tempos.",
+   "Madrinha da Bateria – intencionalmente branca e loura, para contrastar com Elaine, Angela",
+   "Bismarque representa o ―Novo Homem Branco da África do Sul‖, totalmente inserido no contexto",
+   "da nova democracia racial. Por isso ela está fantasiada e pintada como a nação arco-íris."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Amauri Oliveira",
+   "Outros Diretores de Harmonia",
+   "Adiara, Aluisio, Antonio, Bola, Bruno, Carolina, Carolina Daumas, Cláudio, Diego, Ednelson,",
+   "Edson, Flávio, Gaguinho, Gelson, Índio, J. Carlos, Joel, Laiza, Luizinho, Marcos Paulo, Maria",
+   "Adália, Mary, Mônica, Preto Velho, Renata, Robson, Sandra, Stefeson, Tostão, Valquíria, Verônica,",
+   "Vlamir e Zé Luiz.",
+   "Total de Componentes da Direção de Harmonia",
+   "33 (Trinta e três) componentes",
+   "Puxador(es) do Samba-Enredo",
+   "Luizinho Andanças acompanhado por: Marcelinho, Henrique Guerra, Cici Maravilha, Hugo Jr. e",
+   "Inácio Rios",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Cavacos – Bené, Victor e Léo",
+   "Violão – Bichinho",
+   "Pedal – Feijão",
+   "Outras informações julgadas necessárias",
+   "Este ano caberá a Amauri Oliveira a responsabilidade de conduzir o Departamento de Harmonia",
+   "e Evolução do Porto da Pedra.",
+   "Desde junho tem realizado reuniões semanais com a comunidade (aproximadamente 2800",
+   "fantasias doadas a comunidade), onde tem enfocado a necessidade do componente desfilar solto,",
+   "com alegria, mas com a responsabilidade com o canto e evolução.",
+   "Após a escolha do samba em meados de outubro passou a realizar 04 ensaios técnicos por semana",
+   "(sendo 03 na quadra e 01 na rua).",
+   "Com 34 anos, considera-se um veterano, este ano completa 15 anos de avenida.",
+   "Dono de uma das mais belas vozes do Grupo Especial, o interprete Luizinho Andanças é a voz",
+   "oficial do Porto da Pedra.",
+   "O cantor ficou conhecido no Carnaval do Rio de Janeiro ao defender um samba-enredo nas",
+   "eliminatórias de sambas no Paraíso do Tuiuti, na qual permaneceu por dois carnavais, integrando a",
+   "equipe de base desde 1999. Em 2001, também participando de uma disputa de sambas na",
+   "Acadêmicos de Santa Cruz, foi convidado a integrar o carro de som e no ano seguinte, tornou-se",
+   "intérprete oficial da escola da Zona Oeste, onde permaneceu até se transferir para a escola de São",
+   "Gonçalo.",
+   "Em 2005, o cantor estreou na Porto da Pedra e mostrou porque é digno de pertencer ao grupo de",
+   "elite do carnaval carioca, cantando com brilhantismo o samba-enredo ―Carnaval, Festa Profana‖.",
+   "Em 2006, em seu 2º ano com ―Bendita és tu entre as mulheres do Brasil‖,",
+   "Em 2007, provou mais uma vez sua competência ao ser escolhido pela crítica como uma das",
+   "melhores interpretações do CD, com ―Preto e Branco a Cores‖."
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Amauri Oliveira",
+   "Outros Diretores de Evolução",
+   "Adriana, Bianco, Ana Lucia, Paulo, Carlos Marcon, Cesário, Claudete, Conrado, Denide, Fátima,",
+   "Joaci, Jorge, José Faria, Luiz, Márcia, Márcia Maria, Dora, Marilene, Nelice, Nelzair, Mazinha,",
+   "Nilo, Rita, Ritinha, Roberto, Silvia, Suely, Vera, Heloísa, Luiz Cláudio, Maurício, Fan, Augusto,",
+   "Tito, Carlos, Marcos Lanza, Miriam, Cláudio, Cleber, Felix, Wagner, Silvia Regina, Inajara,",
+   "Cinthia, Cadu, Alex, Vanessa, Wellington, Franciane, Carlinhos, Solange e Ricardo",
+   "Total de Componentes da Direção de Evolução",
+   "61 (Sessenta e um) componentes",
+   "Principais Passistas Femininos",
+   "Aline, Aparecida, Cristiane, Daniele, Danúbia, Dejeane, Elisângela, Elisabeth, Flávia, Gabriele,",
+   "Jéssica, Johiane, Julia, Kelli, Kises, Lenne, Luciene, Michele, Monique, Monique Rangel, Pâmela,",
+   "Patrícia, Renata, Solange e Vanessa",
+   "Principais Passistas Masculinos",
+   "Alex, Alexandre, César, Edson, Gilliard, Hugo, Jéferson, Jorge Eduardo, Marcelo Abreu, Marcelo",
+   "Eduardo, Marcio, Marcos, Mauro, Pablo, Roberto, Tiago Nunes e Tiago Silva",
+   "Outras informações julgadas necessárias",
+   "A ala de passistas do Porto da Pedra é coordenada por Mary e Laiza, tendo sido contemplada com",
+   "o prêmio Samba Net em 2004.",
+   "Prêmios individuais:",
+   "Marcelo Abreu: Estandarte de Ouro em 2003",
+   "Elisangela: Estandarte de Ouro em 2006"
+  ],
+  "conjunto": [
+   "Vice-Presidente de Carnaval",
+   "Comissão de Carnaval",
+   "Diretor Geral de Carnaval",
+   "Comissão de Carnaval",
+   "Outros Diretores de Carnaval",
+   "Amauri Oliveira, Paulo Chaffim, Moisés Carvalho, Alan Carvalho, Carlos Castro e Ronaldo Ribeiro",
+   "Responsável pela Ala das Crianças",
+   "Verônica Rodrigues da Silva",
+   "Total de Componentes da",
+   "Quantidade de Meninas",
+   "Quantidade de Meninos",
+   "Ala das Crianças",
+   "90",
+   "50",
+   "40",
+   "(Noventa)",
+   "(Cinqüenta)",
+   "(Quarenta)",
+   "Responsável pela Ala das Baianas",
+   "Sandra Maria de Faria Trindade",
+   "Total de Componentes da",
+   "Baiana mais Idosa",
+   "Baiana mais Jovem",
+   "Ala das Baianas",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "250",
+   "Ilidia dos Santos Costa",
+   "Rafaela da Fonseca Figueiredo",
+   "(Duzentos e cinqüenta)",
+   "82 anos",
+   "14 anos",
+   "Responsável pela Velha-Guarda",
+   "Olinda Gama de Carvalho",
+   "Total de Componentes da",
+   "Componente mais Idoso",
+   "Componente mais Jovem",
+   "Velha-Guarda",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "18",
+   "Olinda Gama de Carvalho",
+   "Edna Rezende",
+   "(Dezoito)",
+   "80 anos",
+   "51 anos",
+   "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)",
+   "Milton Gonçalves, Rute de Souza, Antônio Pitanga e Zezé Mota",
+   "Outras informações julgadas necessárias",
+   "Este ano a Porto da Pedra encara mais um desafio, levará para o desfile 250 baianas, tomando",
+   "todo 2º setor do desfile, a expectativa é muito grande que seja um dos vários momentos de muita",
+   "emoção no desfile, pois ensaios não faltam, são realizados 3 vezes por semana, para que sejam",
+   "trabalhados principalmente o canto e a evolução."
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Comissão de Carnaval",
+   "Coreógrafo(a) e Diretor(a)",
+   "Roberto Lima",
+   "Total de Componentes da",
+   "Componentes Femininos",
+   "Comissão de Frente",
+   "15",
+   "0",
+   "(Quinze)",
+   "Outras informações julgadas necessárias",
+   "Componentes Masculinos",
+   "15",
+   "(Quinze)",
+   "Roberto Lima - Bailarino solista do Teatro Municipal do Rio de Janeiro; Diretor artístico da",
+   "Companhia de Balé da Cidade de Niterói; Professor de teatro da Escola de Teatro Martins Pena;",
+   "Diretor do espetáculo ―Choros - Um Tributo a Pixinguinha‖, eleito 2º melhor espetáculo de dança,",
+   "segundo equipe do Caderno B do Jornal do Brasil, em 2006.",
+   "Assistente do Coreógrafo – Rafael Gugliohi",
+   "Bailarinos que interpretam o personagem Nelson Mandela:",
+   "1. Marthur Morach",
+   "5. André Vagon",
+   "2. Wesley May",
+   "6. Vladimir Correa",
+   "3. Maciel Tavares",
+   "7. Isaías Miranda",
+   "4. Renato Valverde",
+   "8. Marcellus Ferreira",
+   "Bailarinos que interpretam os Tigres Siberianos:",
+   "1. Felipe Tocchi",
+   "3. Rubens Rocha",
+   "2. Marcelo Matos",
+   "4. Tony Couk",
+   "9. Kiko Reis",
+   "10. Irídio Mendes",
+   "11. Marcelo Malek (Stand By)",
+   "5. Alan Resende",
+   "6. Alex Neural (Stand By)",
+   "Título da Comissão de Frente: “O Nosso Herói, Mandela é, Senhor da Fé, clamou o Tigre!”",
+   "Que significa: \"A luta é minha vida\" - A frase de Nelson Mandela, nascido em 1918, na África do Sul,",
+   "resume sua existência, e sua escolha para figurar dez vezes em nossa comissão de frente: um homem nota",
+   "dez, uma vida nota máxima, uma existencial imortal. Desde jovem, influenciado pelos exemplos de seu pai e",
+   "outras pessoas marcantes na sua infância e juventude, Mandela dedicou sua vida à luta contra a discriminação",
+   "racial e as injustiças contra a população negra. Um herói africano, um ícone mundial que tão bem soube",
+   "representar a natureza selvagem e exuberante de seu continente (os escudos carregados pelos ―Mandelas‖).",
+   "Hoje, ele ainda é símbolo de resistência pelo vigor com que enfrentou os governos racistas em seu país e o",
+   "apartheid, sem perder a força e a crença nos seus ideais, inclusive nos 28 anos em que esteve preso (19621990), acusado de sabotagem e luta armada contra o governo. Nem mesmo as propostas de redução da pena e",
+   "de liberdade que recebeu de presidentes sul-africanos ele aceitou, pois o governo queria um acordo onde o",
+   "movimento negro teria que ceder. Ele preferiu resistir e em 1990 foi solto. É esta liberdade que cinco tigres",
+   "comemoram, trazendo a roda para a avenida: jaula, mundo, terra, resistência, superação e esforço. Sua",
+   "liberdade foi um dos primeiros passos para uma sociedade mais democrática na África do Sul, culminando",
+   "com a eleição de Nelson Mandela como presidente do país em 1994. Um fato histórico onde os negros",
+   "puderam votar pela primeira vez em seu país. Uma chama de democracia que a todos contagia e que vira luz",
+   "na mão dos tigres do Porto da Pedra."
+  ],
+  "casais": [
+   "1º Mestre-Sala",
+   "Antonio Luis Coelho Miranda (Toninho)",
+   "1ª Porta-Bandeira",
+   "Patrícia Gomes",
+   "2º Mestre-Sala",
+   "Vinícius Santana do Nascimento",
+   "2ª Porta-Bandeira",
+   "Priscila Domingues de Souza",
+   "3º Mestre-Sala",
+   "Rodrigo França Alves da Silva",
+   "3ª Porta-Bandeira",
+   "Vanessa Mota Pereira de Carvalho",
+   "Outras informações julgadas necessárias",
+   "Idade",
+   "31 anos",
+   "Idade",
+   "35 anos",
+   "Idade",
+   "28 anos",
+   "Idade",
+   "23 anos",
+   "Idade",
+   "19 anos",
+   "Idade",
+   "17 anos",
+   "Primeiro Casal de Mestre-Sala e Porta-Bandeira",
+   "O Porto da Pedra em 2007 terá seu Pavilhão defendido por um casal de muito talento e",
+   "experiência: Toninho e Patrícia.",
+   "Toninho aos 09 anos já era o 3º Mestre-Sala da Acadêmicos do Cubango. Em 1993, após",
+   "participar de um concurso na União da Ilha do Governador passou a 2º Mestre-Sala apoiado pelo",
+   "grande padrinho Jorginho do Império, responsável também, pela sua vinda para o Porto da Pedra em",
+   "1995, onde permaneceu defendendo o Pavilhão vermelho e branco por oito carnavais consecutivos.",
+   "Em 2003 e 2004, defendeu o Pavilhão da Mocidade Independente de Padre Miguel e em 2005, o da",
+   "União da Ilha do Governador.",
+   "Em 2006, de volta a vermelho e branco de São Gonçalo, Toninho agora divide a",
+   "responsabilidade de conquistar a nota máxima com Patrícia Gomes.",
+   "Patrícia Gomes faz parte da 3ª geração das consagradas porta-bandeiras Dª. Lina e Dª. Neide, já",
+   "falecidas. Iniciou sua trajetória aos 07 anos na Escola Mirim de Mestre-Sala e Porta-Bandeira da",
+   "Mangueira sob o comando de Mestre Dalmo, onde permaneceu até aos 12 anos. Sua estréia no",
+   "Grupo Especial foi pela Caprichosos de Pilares, em 1985, ano em que ganhou o Estandarte de Ouro",
+   "de Revelação. Em 1990, passou pela Mangueira. Em 1991, pela São Clemente. Em 1992, pela",
+   "Viradouro onde permaneceu até o carnaval de 2006. Após o carnaval deste ano se transferiu para a",
+   "Porto da Pedra com a responsabilidade de juntamente com seu Mestre-Sala Toninho conquistar a",
+   "nota máxima defendendo o 1º Pavilhão da vermelho e branco de São Gonçalo.",
+   "Bonifácio Júnior tem 28 anos, é professor de Etiqueta e Dança, este ano tem a missão de",
+   "apresentar o 1º casal, tem desenvolvido um excelente trabalho corrigindo a postura corporal e a",
+   "graciosidade unindo dança e elegância dentro de sentido rítmico, em exaustivos ensaios 07 dias da",
+   "semana dos quais 3 na Marquês de Sapucaí. Este ano levará para o desfile uma coreografia",
+   "inovadora, baseada em um pássaro raro da África do Sul.",
+   "Outras informações julgadas necessárias",
+   "Fantasiados de NOVA BANDEIRA DA ÁFRICA DO SUL",
+   "A bandeira nacional da República da África do Sul foi utilizada pela primeira vez no dia 27 de",
+   "Abril de 1994. O desenho e as cores constituem uma sinopse dos principais elementos da história da",
+   "bandeira do país. Como as cores, individualmente ou combinadas, possuem significados diferentes",
+   "conforme os diferentes povos, não existe qualquer simbolismo global ligado às cores.",
+   "O desenho central da bandeira em forma de V, começa na parte junto ao mastro e prolonga-se numa",
+   "faixa horizontal até à outra extremidade; pode ser interpretado como a convergência de diversos",
+   "elementos na sociedade sul-africana, no caminho para a unidade. O tema da convergência e unidade",
+   "mantém-se no lema do Brasão Sul-Africano, ―Unidade significa Força‖. A melhor forma de",
+   "descrever a bandeira é como duas bandas horizontais de vermelho (topo) e azul, separadas por uma",
+   "banda central [verde] que tem a forma de um Y horizontal, cujos braços terminam nos cantos do",
+   "lado da tralha. O Y delimita um triângulo isósceles preto, separado dele por listas amarelas estreitas.",
+   "As bandas vermelha e azul estão separadas da área verde por listas brancas estreitas.",
+   "Segundo Casal de Mestre-Sala e Porta-Bandeira",
+   "Fantasiados de AÇÕES INCLUSIVAS",
+   "A educação inclusiva é um processo em que se amplia a participação de todos os estudantes nos",
+   "estabelecimentos de ensino regular. Trata-se de uma reestruturação da cultura, da prática e das",
+   "políticas vivenciadas nas escolas de modo que estas respondam à diversidade de alunos. É uma",
+   "abordagem humanística, democrática, que percebe o sujeito e suas singularidades, tendo como",
+   "objetivos o crescimento, a satisfação pessoal e a inserção social de todos.",
+   "Terceiro Casal de Mestre-Sala e Porta-Bandeira",
+   "Fantasiados de “BLACK IS BEAUTIFUL NO BRASIL”",
+   "A partir dos anos setenta, o movimento social negro cresce no Brasil, embalado pela",
+   "independência de antigas colônias européias na África, pela luta por direitos humanos dos negros",
+   "nos Estados Unidos e na África do Sul, e pelo surgimento do movimento ―Black is Beautiful‖, entre",
+   "outros. No Brasil, surgem grupos formados por negras e negros, cujo objetivo maior é resgatar a",
+   "verdadeira história da população negra no país."
+  ],
+  "complementares": [],
+  "profissionais": []
+ },
+ "links": {},
+ "modelo": "ficha",
+ "noite": "segunda",
+ "noiteNome": "Segunda-feira",
+ "ordem": 1,
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf"
+}

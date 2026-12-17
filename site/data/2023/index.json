@@ -1,0 +1,188 @@
+{
+ "ano": 2023,
+ "fonte": "LIESA – Livro Abre-Alas 2023",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf",
+   "escolas": [
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "Lugares de Arlindo",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2023/imperio-serrano/capa.webp",
+     "ordem": 1,
+     "nAlas": 39,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Ô Zeca, o pagode onde é que é? Andei descalço, carroça e trem, procurando por Xerém, pra te ver, pra te abraçar, pra beber e batucar!",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2023/grande-rio/capa.webp",
+     "ordem": 2,
+     "nAlas": 65,
+     "nAlegorias": 23
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Terra de meu Céu. Estrelas de meu Chão.",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2023/mocidade/capa.webp",
+     "ordem": 3,
+     "nAlas": 28,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "É onda que vai, é onda que vem... Serei a Baía de Todos os Santos a se mirar no samba da minha terra.",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2023/unidos-da-tijuca/capa.webp",
+     "ordem": 4,
+     "nAlas": 35,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Delírios de um Paraíso Vermelho",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2023/salgueiro/capa.webp",
+     "ordem": 5,
+     "nAlas": 37,
+     "nAlegorias": 5
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "As Áfricas que a Bahia Canta",
+     "carnavalesco": "Guilherme Estevão e Annik Salmon",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2023/mangueira/capa.webp",
+     "ordem": 6,
+     "nAlas": 51,
+     "nAlegorias": 9
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-segunda-carnaval-2023.pdf",
+   "escolas": [
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Mogangueiro da Cara Preta",
+     "carnavalesco": "Rosa Magalhães e João Vitor Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2023/paraiso-do-tuiuti/capa.webp",
+     "ordem": 1,
+     "nAlas": 32,
+     "nAlegorias": 5
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "O azul que vem do infinito",
+     "carnavalesco": "Renato Lage e Márcia Lage",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2023/portela/capa.webp",
+     "ordem": 2,
+     "nAlas": 44,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Nessa Festa, Eu Levo Fé!",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2023/vila-isabel/capa.webp",
+     "ordem": 3,
+     "nAlas": 39,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "O aperreio do cabra que o excomungado tratou com má-querença e o santíssimo não deu guarida",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2023/imperatriz-leopoldinense/capa.webp",
+     "ordem": 4,
+     "nAlas": 30,
+     "nAlegorias": 15
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Brava Gente! O Grito dos Excluídos no Bicentenário da Independência",
+     "carnavalesco": "Alexandre Louzada e André Rodrigues",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2023/beija-flor/capa.webp",
+     "ordem": 5,
+     "nAlas": 41,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Rosa Maria Egipcíaca",
+     "carnavalesco": "Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2023/viradouro/capa.webp",
+     "ordem": 6,
+     "nAlas": 39,
+     "nAlegorias": 9
+    }
+   ]
+  }
+ ]
+}

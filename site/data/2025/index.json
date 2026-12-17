@@ -1,0 +1,195 @@
+{
+ "ano": 2025,
+ "fonte": "LIESA – Livro Abre-Alas 2025",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+   "escolas": [
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Egbé Iyá Nassô",
+     "carnavalesco": "Alexandre Louzada e Lucas Milato",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2025/unidos-de-padre-miguel/p002-0.webp",
+     "ordem": 1,
+     "nAlas": 21,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "ÓMI TÚTÚ AO OLÚFON – ÁGUA FRESCA PARA O SENHOR DE IFÓN",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2025/imperatriz-leopoldinense/p076-75.webp",
+     "ordem": 2,
+     "nAlas": 15,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Malunguinho: O Mensageiro de Três Mundos",
+     "carnavalesco": "Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2025/viradouro/p134-128.webp",
+     "ordem": 3,
+     "nAlas": 22,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "À Flor da Terra — No Rio da Negritude entre Dores e Paixões",
+     "carnavalesco": "Sidnei França",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2025/mangueira/p200-194.webp",
+     "ordem": 4,
+     "nAlas": 26,
+     "nAlegorias": 8
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+   "escolas": [
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Logun-Edé – Santo menino que velho respeita",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2025/unidos-da-tijuca/p002-0.webp",
+     "ordem": 1,
+     "nAlas": 22,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Laíla De Todos Os Santos, Laíla De Todos os Sambas",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2025/beija-flor/p116-102.webp",
+     "ordem": 2,
+     "nAlas": 18,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Salgueiro de Corpo Fechado",
+     "carnavalesco": "Jorge Silveira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2025/salgueiro/p180-162.webp",
+     "ordem": 3,
+     "nAlas": 25,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "QUANTO MAIS EU REZO, MAIS ASSOMBRAÇÃO APARECE!",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2025/vila-isabel/p261-242.webp",
+     "ordem": 4,
+     "nAlas": 21,
+     "nAlegorias": 7
+    }
+   ]
+  },
+  {
+   "id": "terca",
+   "nome": "Terça-feira",
+   "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+   "escolas": [
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Voltando para o futuro - Não há limites para sonhar",
+     "carnavalesco": "Renato Lage e Márcia Lage (in memorian)",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2025/mocidade/p002-0.webp",
+     "ordem": 1,
+     "nAlas": 26,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Quem tem Medo de Xica Manigongo?",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2025/paraiso-do-tuiuti/p092-59.webp",
+     "ordem": 2,
+     "nAlas": 19,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Pororocas Parawaras - As Águas dos meus Encantos nas Contas dos Curimbós",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2025/grande-rio/p156-125.webp",
+     "ordem": 3,
+     "nAlas": 26,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Cantar será buscar o caminho que vai dar no Sol - uma homenagem a Milton Nascimento",
+     "carnavalesco": "André Rodrigues e Antônio Gonzaga",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2025/portela/p242-197.webp",
+     "ordem": 4,
+     "nAlas": 29,
+     "nAlegorias": 7
+    }
+   ]
+  }
+ ]
+}

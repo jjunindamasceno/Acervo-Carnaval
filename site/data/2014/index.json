@@ -1,0 +1,188 @@
+{
+ "ano": 2014,
+ "fonte": "LIESA – Livro Abre-Alas 2014",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Batuk",
+     "carnavalesco": "Júnior Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2014/imperio-da-tijuca/capa.webp",
+     "ordem": 1,
+     "nAlas": 34,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Verdes olhos de Maysa sobre o mar, no caminho: Maricá”.",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2014/grande-rio/capa.webp",
+     "ordem": 2,
+     "nAlas": 33,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "FICHA TÉCNICA Enredo Enredo “Favela",
+     "carnavalesco": "Bruno Cesar, João Vitor, Max Lopes e Tiago Martins (Núcleo Criativo) Autor(es) do Enredo Bruno Cesar, João Vitor, Max Lopes e Tiago Martins (Núcleo Criativo) Autor(es) da Sinopse do Enredo André Diniz e Wladimir Corrêa Elaborador(es) do Roteiro do Desfile Bruno Cesar, João Vitor, Max Lopes e Tiago Martins (Núcleo Criativo) Livro Autor Editora Ano da Edição Páginas Consultadas Um Século de Favela Alba Zaluar e Marcos Alvito FGV 2006 Todas Morro da Providência: Memórias da Favela Sônia Zylberbeg Coleção Biblioteca Carioca 1992 Todas Tia Ciata e a Pequena África no Rio de Janeiro Roberto Moura Funarte 1983 Todas Fala Mangueira Marilia Barboza Silva José Olympio 1980 Todas O Funk no Brasil Luis FM Matta (DJ Malboro) Mauad 1996 Todas Outras informações julgadas necessárias O fio condutor para elaboração desse enredo foi um Clementiano chamado Alexandre morador na Austrália que perguntou em um e-mail se falar das “favelas” poderia se tornar enredo. Sites consultados: http://www.cufa.org.br http://www.vivafavela.com.br http://www.anf.org.br http://www.iets.org.br",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": null,
+     "ordem": 3,
+     "nAlas": 35,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "A festança brasileira cai no samba da Mangueira",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2014/mangueira/capa.webp",
+     "ordem": 4,
+     "nAlas": 42,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Gaia – A Vida em Nossas Mãos",
+     "carnavalesco": "Renato Lage e Márcia Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2014/salgueiro/capa.webp",
+     "ordem": 5,
+     "nAlas": 35,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "O Astro Iluminado da Comunicação Brasileira",
+     "carnavalesco": "LAÍLA, FRAN SÉRGIO, UBIRATAN SILVA, VICTOR SANTOS E ANDRÉ CEZARI Pesquisa e Documentação Artística BIANCA BEHRENDS",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2014/beija-flor/capa.webp",
+     "ordem": 6,
+     "nAlas": 42,
+     "nAlegorias": 8
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Pernambucópolis",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2014/mocidade/capa.webp",
+     "ordem": 1,
+     "nAlas": 39,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "É brinquedo, é brincadeira, a Ilha vai levantar poeira!",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2014/uniao-da-ilha/capa.webp",
+     "ordem": 2,
+     "nAlas": 37,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Retratos de um Brasil Plural",
+     "carnavalesco": "CID CARVALHO e Comissão de Carnaval ERLER SCHALL JUNIOR, ALEX VARELA, RITA DE CÁSSIA E JULIO CERQUEIRA",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2014/vila-isabel/capa.webp",
+     "ordem": 3,
+     "nAlas": 33,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Arthur X – O Reino do Galinho de Ouro na Corte da Imperatriz",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2014/imperatriz-leopoldinense/capa.webp",
+     "ordem": 4,
+     "nAlas": 33,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Um Rio de mar a mar: do Valongo à Glória de São Sebastião",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2014/portela/capa.webp",
+     "ordem": 5,
+     "nAlas": 50,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Acelera, Tijuca!",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2014/unidos-da-tijuca/capa.webp",
+     "ordem": 6,
+     "nAlas": 32,
+     "nAlegorias": 8
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1094 @@
+{
+ "nome": "São Clemente",
+ "slug": "sao-clemente",
+ "nomeLivro": "SÃO CLEMENTE",
+ "presidente": "Renato Almeida Gomes",
+ "cores": [
+  "#e8b60c",
+  "#000000"
+ ],
+ "enredo": "FICHA TÉCNICA Enredo Enredo “Favela",
+ "carnavalesco": "Bruno Cesar, João Vitor, Max Lopes e Tiago Martins (Núcleo Criativo) Autor(es) do Enredo Bruno Cesar, João Vitor, Max Lopes e Tiago Martins (Núcleo Criativo) Autor(es) da Sinopse do Enredo André Diniz e Wladimir Corrêa Elaborador(es) do Roteiro do Desfile Bruno Cesar, João Vitor, Max Lopes e Tiago Martins (Núcleo Criativo) Livro Autor Editora Ano da Edição Páginas Consultadas Um Século de Favela Alba Zaluar e Marcos Alvito FGV 2006 Todas Morro da Providência: Memórias da Favela Sônia Zylberbeg Coleção Biblioteca Carioca 1992 Todas Tia Ciata e a Pequena África no Rio de Janeiro Roberto Moura Funarte 1983 Todas Fala Mangueira Marilia Barboza Silva José Olympio 1980 Todas O Funk no Brasil Luis FM Matta (DJ Malboro) Mauad 1996 Todas Outras informações julgadas necessárias O fio condutor para elaboração desse enredo foi um Clementiano chamado Alexandre morador na Austrália que perguntou em um e-mail se falar das “favelas” poderia se tornar enredo. Sites consultados: http://www.cufa.org.br http://www.vivafavela.com.br http://www.anf.org.br http://www.iets.org.br",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": 103,
+ "paginaFinal": 138,
+ "paginas": {
+  "historico": 108,
+  "justificativa": 110,
+  "roteiro": 114,
+  "alegorias": 119,
+  "fantasias": 123,
+  "samba": 131,
+  "bateria": 132,
+  "harmonia": 133,
+  "evolucao": 134,
+  "conjunto": 135,
+  "comissao": 136,
+  "casais": 138,
+  "sinopse": 108
+ },
+ "historico": [
+  "Sou a São Clemente, a Escola da irreverência. Quando o couro estremece com a pancada da fiel bateria, o folião já sabe que é hora de brincar o carnaval na essência do que verdadeiramente é esta festa, a alegria. Mas não foi sempre assim, ou tão assim... No fim da década de 80, já era a Agremiação da espontaneidade, mas junto comigo, vinha o grito: “olha a crítica” !!!! E foi dessa forma que alertei o Brasil para o drama do menor abandonado, da violência e o perigo do samba sambar.",
+  "No Carnaval de 2014, rimar São Clemente com irreverente vai continuar fazendo sentido, mas vou subir a favela com a audácia de mostrar toda a dimensão de sua complexidade. Mostrarei tendinhas, vielas, barracos e becos para entender melhor a origem, os costumes, problemas, utopias e suas saídas para a convivência harmônica das tantas contradições da humanidade. Hoje, Clementianos, favelados ou não, se misturam a esse corpo tão único e ao mesmo tempo tão heterogêneo, tão real e abstrato, tão ingênuo e malicioso, tão fora da lei e ordeiro, tão sofrido e feliz... Portanto, seja bem-vindo à favela da São Clemente, e cada comunidade está convidada para mostrar ao mundo toda a dimensão da audácia humana. Quem sou eu?",
+  "Herança do olhar de esperança dos negros enfim livres A fé dos pobres soldados que foram a Canudos vencer o próprio espelho Dos sem cortiço, excluídos da cidade que “limpava-se” deles próprios... Quem sou eu?",
+  "Bisneto dos imigrantes que fugiram da guerra Neto da seca do sertão",
+  "Filho da miscigenação",
+  "A pluralidade na origem, a uniformidade da carência Sou a pobreza que apareceu em cada canto da cidade maravilhosa utopia, carente de verdade Como fiz?",
+  "Da necessidade!",
+  "Erguendo formas estranhas, audaciosas",
+  "Tão perigosas quanto geniais.",
+  "Como fiz?",
+  "Desafiando a lógica e a gravidade",
+  "Arquiteto e engenheiro",
+  "Sem régua, sem esquadro",
+  "Sem segurança, nem dinheiro",
+  "Como fiz?",
+  "Com desejo em forma tijolo !!!",
+  "Coragem em prego e concreto !!!",
+  "Como malabarista do dia a dia, equilibrado na necessidade Como fiz?",
+  "Caixote virando madeira, fazendo de esteira, colchão E vela sobre a prateleira, garantindo iluminação Sou sinistro !!!",
+  "Porque quebrei o muro invisível da cidade partida sob marteladas de ritmo... Criação desenfreada...",
+  "“Gente simples e tão pobre, que só tem o sol que a todos cobre”",
+  "Mas que faz arte como nenhum outro",
+  "“Som de preto, de favelado, mas quando toca ninguém fica parado”",
+  "Sou Sinistro !!!",
+  "Porque levei pra cidade minhas manias e trouxe de volta ainda mais ricas No improviso, na parceria, no sofrimento, na festa, na religiosidade Muito sinistro !!!",
+  "Porque vão falando como nós, dançando como nós, grafitando como nós Nem adianta",
+  "O povo pobre tem a força e a potência transformadora de um átomo E não é só aqui, é no mundo inteiro",
+  "A massa, independentemente da cor da pele, da língua que fala ou do continente que vive É cimento e sentimento",
+  "É concreto e abstrato",
+  "Nem adianta",
+  "Derrubam um barraco aqui, surgem cem ali Renasce favela!",
+  "Sai dos labirintos, dança um afroreggae",
+  "Pinta a arte de nossos poetas",
+  "Exige mudança, refaz a esperança",
+  "E protagoniza teu próprio destino",
+  "Renasce Favela!",
+  "Em uma central única, desata os nós",
+  "Se antena no mundo",
+  "Ergue nossa voz",
+  "Tudo misturado, junto, conectado",
+  "Pobres, gays, louco ou burguês",
+  "Sem cor, sem religião",
+  "Toda cor, toda religião",
+  "Quem diria? O futuro vindo da contramão",
+  "Tudo misturado",
+  "Quem um dia foi humilhado",
+  "Hoje é estrela que brilha pelo mundo mostrando O orgulho de ser daqui",
+  "Tudo misturado",
+  "Porque a cidade está em festa",
+  "A gelada está no bar e Dona Marta já fez o feijão São Clemente hoje é nossa família, nossa favela, nossa paixão"
+ ],
+ "sinopse": [],
+ "justificativa": [
+  "Meu nome é Favela...",
+  "O cheiro de pólvora estava no ar. Soldados de todo o país desbravavam o sertão para destruir Canudos, a terra de Antônio Conselheiro, uma espécie de fonte no Oásis dos excluídos, desbravado no deserto da exploração ao sertanejo. E lá se foram as tropas sob a promessa republicana de “terras no Rio de Janeiro”, uma gente tão necessitada quanto aqueles que iriam destruir.",
+  "Em meio às explosões na caatinga e às espadas manchadas de sangue, destacavam-se alguns cenários. O sol abrasador, o chão rachado, o mandacaru e a favela, uma leguminosa espinhenta e resistente como aquela gente do povoado.",
+  "E aquela gente vai estar na São Clemente !!!!",
+  "Cidade maravilha da beleza e do caos...",
+  "A “vitória” foi conquistada, um sonho destruído, e na busca pela “terra prometida” pelos governantes, os veteranos dos combates no Belo Monte desembarcaram aqui. Sem a promessa e o soldo, os ex-combatentes subiram o morro próximo ao centro, de onde a coincidência brotava na mesma planta encontrada na área dos tais combates. Era o morro da favela e o povo que por lá ia se arrumando em meio à tal vegetação foi sendo chamado de favelado!",
+  "Como o Rio daqueles tempos era a capital da república e das oportunidades, também chegaram por aqui no fim do século XIX e ao longo de todo o seguinte, o dinheiro, os artistas, os bancos e o luxo, mas também os negros libertos, imigrantes fugidos das guerras mundiais e mais retirantes sedentos com as secas nordestinas.",
+  "Se por um lado recebíamos todo tipo de gente, por outro, necessitava-se de uma imagem menos agressiva para os olhos dos investimentos e da soberba. Os pobres viram os cortiços caírem, e a solução encontrada pelos humildes foi tão horizontal (na direção dos subúrbios) quanto vertical, emoldurando nos morros com a dura realidade, a cidade da ilusão desejada pelos ricos. Seja no centro (Providencia, Santo Cristo), zona norte (Macacos, Salgueiro, Mangueira, Borel), na zona sul (Vidigal, Pavão, Pavãozinho, Dona Marta, Babilônia), Zona da Leopoldina (alemão, vila cruzeiro) e mais tarde a caminho da zona oeste (Rocinha, Cidade de Deus, Rio das Pedras), lá estavam elas, as favelas e eles, os favelados. E essa gente já sabe da homenagem e vai estar na São Clemente !!!!",
+  "Lata d’agua na cabeça, La vem Marias, Joãos, Lourdes, Zés...",
+  "Para a elite, estar próximo dos pobres é a própria contradição... Acusá-los das mazelas e desprezá-los como vizinhos, mas usá-los como serviçais. Sendo assim, pela cidade inteira, se misturaram os executivos e madames de salto alto, aos meninos de pés no chão, pedreiros, malandros, motoristas, domésticas mucamas-modernas, ou carreteiros da feira, sobre ferraris de tábuas e rodas de bilha, carregando bolsas recheadas do que não tinham. Aqueles que entravam nas casas dos patrões pela área de serviço, com a permissão de seguranças tão carentes quanto eles.",
+  "Pessoas que sobem e descem sem hora, sob a rotina de não ter rotina, porque pra este corpo chamado favela, estar perto dos ricos é a oportunidade do emprego e de usar o descarte dos abastados na construção de uma nova vida. Chance de vender o almoço pra jantar... Facilmente reconhecidos, lá vão eles, arquitetos sem régua, sem regra e sem dinheiro, que desafiam e nem sempre vencem a gravidade, vivendo a mercê das águas de março, nem sempre promessa de vida.",
+  "E não tenha dúvidas, que foi essa gente que costurou, limpou, colou, bordou, serrou, soldou... e vai sim, desfilar na São Clemente As vozes do morro...",
+  "A favela é babado, confusão, gritaria. Motos frenéticas aceleram em zig-zag pelas ladeiras e vielas, e kombis lotadas que sobem e descem vinte e quatro horas por dia. Pra espantar a dor, música e diversidade à todo vapor. Na palma da mão, a batucada é garantida com o melhor samba de roda, o jongo, pagode, rap, funk, soul...",
+  "A lei do silêncio e qualquer censura naturalmente flexibilizam-se com a explosão do baile, onde a diversão caminha lado a lado com a perdição. O pancadão invade a madruga e as minas pira de copo na mão, roupa colada, dançando até o chão. Tchutchucas, leks, nens e piriguetes, exibem as habilidades em sensuais batalhas de passinhos e quadrados de números variados, gaiolas enlouquecidas de tigrões e popozudas.",
+  "Esse indesejável vizinho é espaçoso. E só não vê quem não quer... Com o passar do tempo foi ficando maravilhosamente abusado, transformando o jeito da cidade se vestir, se expressar, cantar e dançar. Riqueza cultural que nasce da necessidade e da pluralidade, descendo o morro, ganhou as ruas.",
+  "E não tenha dúvida, o DJ já anuncia que a homenagem é pra geral, e geral vem dançar com a gente, e luzes brilham na São Clemente.",
+  "Eu só quero é ser feliz, o jeito favelado de viver...",
+  "Já ecoa na cidade que o bagulho vai ficar neurótico com a São Clemente. Na pelada, queimado, sinuca, totó e rodas de dominó, não se fala de outra coisa. Enquanto as crianças se divertem no pique, bola de gude, pipa, pião ou na lan-house, pulam valão, tomam banho de mangueira ou na piscina de plástico, achando graça de tudo; no boteco ou na lage, regado a cachaça e cervejinha, os mais velhos assam a carne na churrasqueira improvisada com tijolos e a grelha surrupiada da geladeira. Bem no jeito favelado de se divertir, comentam sobre a “festa da favela” na Sapucaí. O samba cantando seu habitat mais natural... As tias quituteiras e doceiras de mão cheia, arrasam na cozinha, nos bolinhos, na feijoada, na maionese e, no salpicão e na sopa de entulho, o jeito favelado de não perder sustento e ganhar mais sabor. Garantem que não vai faltar nada na festa. Os hinos de louvor se misturam aos tambores do candomblé, e os que disputam fiéis pelos becos, hoje entoam: “eu quero mais é ser feliz, a minha estrela vai brilhar”, pois a homenagem é como a favela, pra todos, sem distinção, na mais perfeita harmonia.",
+  "E a alegria dessa gente vai estar na São Clemente O sol da manhã vem e nos desafia e traz o sonho pro mundo...",
+  "E a notícia já corre o mundo inteiro e favelados de todas as partes começam a chegar. A homenagem também é pra eles! Cada um com sua música, cada um com seus trajes e peculiaridades, mas com as mesmas dificuldades. É gente que independente de que lado venha, dribla as gangorras da vida dia a dia. Favelados brancos, negros, pardos, amarelos, de olhos arregalados ou puxados, que sobrevivem sobre “palafitas, trapiches, barracos, filhos da mesma agonia”, rogando a Cristo, Buda, Alá, Zambi ou Oxalá, por dias melhores. E todo mundo, desse jeito sofrido e contente, vem sambar na São Clemente! Desatando nós...",
+  "Mas os tempos estão mudando. Atualmente, diversos projetos sociais focam na questão da integração, da socialização, da capacitação. Independente de ser uma atividade de entretenimento ou especialização, os cursos atuam em diversas áreas, tais como música, dança, esportes, artesanato, culinária e tecnologia. São movimentos socioculturais que corroboram com a ideia de que, apesar de todas as dificuldades, é fácil observar a questão da identidade, o orgulho de se pertencer a esse lugar; a garra, a raça, a capacidade de superação em meio à certeza de que, na dor, todos são iguais, e que a periferia te dá resistência. Moral da história...",
+  "Conhecer a favela e seus moradores, que vivem à margem da chamada sociedade, e sua realidade invisível, é um convite bacana a uma viagem imperdível, tá ligado? A real, é que a galera da favela é uma gente simples, solidária, de riso fácil; que transforma o amor em poesia e a tristeza em canção.",
+  "Quem sobe o morro fica mais perto do céu e mora mais perto de Deus.",
+  "E nós, Clementianos, vamos mostrar, na Marquês de Sapucaí, que o morro é bamba, que favela dá samba, e como é brava, guerreira e valente essa gente que compõe a Favela São Clemente!",
+  "Núcleo Criativo"
+ ],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [
+  "Comissão de Frente",
+  "TRANSFORMAÇÃO DAS FAVELAS E",
+  "SUAS PESSOAS INVISÍVEIS",
+  "SETOR 01: MEU NOME É FAVELA",
+  "Guardiões do",
+  "1º Casal de Mestre-Sala e Porta-Bandeira",
+  "OS JAGUNÇOS",
+  "1º Casal de Mestre-Sala e Porta-Bandeira",
+  "Fabrício e Denadir",
+  "OS SERTANEJOS",
+  "Ala 01",
+  "A BATALHA",
+  "CALANGO",
+  "CALANGO",
+  "Alegoria 01",
+  "FAVELA, ONDE TUDO COMEÇOU – GUERRA",
+  "DE CANUDOS",
+  "Ala 02 – Baianas",
+  "PLANTA FAVELA",
+  "SETOR 02: CIDADE MARAVILHA DA BELEZA E DO CAOS",
+  "Ala 03",
+  "BABILÔNIA",
+  "Ala 04",
+  "ROCINHA",
+  "Ala 05",
+  "COMPLEXO DO ALEMÃO",
+  "Ala 06",
+  "SANTA MARTA",
+  "Ala 07",
+  "MANGUEIRA",
+  "Ala 08",
+  "SALGUEIRO",
+  "GRUPO",
+  "OS FAVELADOS",
+  "Alegoria 02",
+  "DA EXCLUSÃO FEZ-SE A",
+  "PROVIDÊNCIA – A PRIMEIRA",
+  "FAVELA CARIOCA",
+  "GRUPO",
+  "OS FAVELADOS",
+  "SETOR 03 – LATA D’ÁGUA NA CABEÇA, LÁ VEM",
+  "MARIAS, JOÃOS, LOURDES, ZÉS",
+  "Ala 09",
+  "MALANDROS",
+  "Ala 10",
+  "CABROCHAS",
+  "Ala 11",
+  "LATA D’ÁGUA NA CABEÇA",
+  "Ala 12",
+  "TROUXAS DE ROUPAS",
+  "3º Casal de Mestre-Sala e Porta-Bandeira",
+  "Marcelo Tchetchelo e Erica",
+  "TRABALHADORES DA FAVELA",
+  "Ala 13",
+  "PEDREIROS CONSTRUTORES",
+  "Alegoria 03",
+  "A CRIATIVIDADE DESAFIANDO A",
+  "GRAVIDADE E A RAZÃO – A CONSTRUÇÃO",
+  "DA FAVELA",
+  "SETOR 04 – AS VOZES DO MORRO",
+  "Ala 14",
+  "SAMBA DE RODA",
+  "Ala 15",
+  "SAMBA",
+  "Rainha da Bateria",
+  "Raphaela Gomes",
+  "FUNKEIRA",
+  "Ala 16 – Bateria",
+  "FUNK",
+  "Ala 17 – Passistas",
+  "FUNKEIROS",
+  "Ala 18",
+  "JONGO",
+  "Ala 19",
+  "RAP",
+  "Alegoria 04",
+  "A MUSICALIDADE DA FAVELA",
+  "SETOR 05 – EU SÓ QUERO É SER FELIZ, O JEITO FAVELADO DE VIVER",
+  "Ala 20",
+  "ESPORTES",
+  "Ala 21",
+  "RELIGIÃO",
+  "Ala 22",
+  "TIAS QUITUTEIRAS",
+  "Ala 23",
+  "FEIJOADA",
+  "Ala 24",
+  "DIVERSÕES",
+  "Alegoria 05",
+  "CHURRASQUINHO NA LAGE – IDENTIDADE E",
+  "UNIÃO NA FAVELA",
+  "SETOR 06 – O SOL DA MANHÃ VEM E NOS DESAFIA",
+  "E TRAZ O SONHO PRO MUNDO",
+  "Ala 25",
+  "FAVELA DE SULUKULE",
+  "Ala 26",
+  "FAVELA DE JACARTA",
+  "Ala 27",
+  "FAVELA DE SOWETO",
+  "Ala 28",
+  "FAVELA DO CAIRO",
+  "Ala 29",
+  "FAVELA VILLA 31",
+  "2º Casal de Mestre-Sala e Porta-Bandeira",
+  "Anderson e Munike Namour",
+  "SHIVA O PODER TRANSFORMADOR",
+  "Ala 30",
+  "FAVELA DE DHARAVI",
+  "GRUPO",
+  "OS BARRACOS",
+  "Alegoria 06",
+  "O UNIVERSO DA MISÉRIA – AS",
+  "FAVELAS DO MUNDO",
+  "SETOR 07 – DESATANDO NÓS",
+  "Ala 31",
+  "PROJETO AFROREGGAE",
+  "117",
+  "GRUPO",
+  "OS BARRACOS",
+  "Ala 32",
+  "PROJETO NÓS NO MORRO",
+  "Ala 33",
+  "CUFA",
+  "Ala 34",
+  "PROJETO VOZES DAS COMUNIDADES",
+  "Ala 35",
+  "PROJETO FAVELA ATIVA",
+  "Alegoria 07",
+  "A VEZ DO MORRO – O PODER DA",
+  "TRANSFORMAÇÃO"
+ ],
+ "alegorias": [
+  {
+   "titulo": "COMEÇOU – GUERRA DE CANUDOS",
+   "tipo": "Alegoria 01",
+   "meta": [],
+   "texto": [
+    "dos milagres, para tantos, lugar redentor... Refúgio, berço da nova vida para o bom e o malfeitor... Antônio Conselheiro era chamado de louco, fanático e monarquista...",
+    "Um delirante perigo para o plano...",
+    "De ordem e progresso de um país republicano... Atacaram uma gente de paz, que lutava para só sobreviver...",
+    "Voltaram e trouxeram três vezes mais, canhões e soldados, para quê...",
+    "O fogo queimava a planta favela e mandacaru em flor... E a tal favela, veio parar no sudeste, alma do chão do nordeste, raiz que no Rio brotou...",
+    "É que o pobre soldado venceu o pobre coitado... Mas também abandonado por aqui se alojou..."
+   ],
+   "imagens": [],
+   "pagina": 119
+  },
+  {
+   "titulo": "DA EXCLUSÃO FEZ-SE A PROVIDÊNCIA – A PRIMEIRA FAVELA CARIOCA.",
+   "tipo": "Alegoria 02",
+   "meta": [],
+   "texto": [
+    "No fim do século XIX já faltava moradia no Rio de Janeiro. A capital da república e das oportunidades era o destino, chegava gente de todo lugar e em cada olhar havia uma chama. Aos negros libertados pela lei Áurea, o alto do morro era a aura e os ares dos quilombos, o olhar da esperença. Chegavam também os soldados da Guerra de Canudos, já que o governo brasileiro tinha prometido terras na capital aos que ajudassem a combater os \"fanáticos\" do Conselheiro. Eram os olhos da desconfiança. Quase a mesma época “subiram” os “semcortiços”, pois o estado urbanizava e higienizava a região central, afastando as doenças e os pobres. Ali havia o olhar de revolta. Tinha também estrangeiros fugindo da guerra e do desemprego, com os olhos que misturavam deslumbramento e decepção. Mais tarde os retirantes, pois a seca castiga o sertão e os olhares dos seus. E assim foi surgindo nosso amontoado, a miscigenação plural na origem, uniforme na carência. Com a sobra de materiais da cidade nasceu o Morro da Providência. Acompanha na pista ao lado do carro o grupo “Os Favelados”."
+   ],
+   "imagens": [],
+   "pagina": 119
+  },
+  {
+   "titulo": "A CRIATIVIDADE DESAFIANDO A GRAVIDADE E A RAZÃO – A CONSTRUÇÃO DA FAVELA",
+   "tipo": "Alegoria 03",
+   "meta": [],
+   "texto": [
+    "Subindo os morros, cada um que se juntava, ia reconstruindo sua vida, erguendo formas estranhas, audaciosas, inusitadas, quase sempre tão geniais quanto perigosas. Desafiando e nem sempre vencendo, a lógica e a gravidade. Construindo como se fossem engenheiros, mas sem régua, sem esquadro, usando a imaginação era desejo em forma de tijolo! Coragem em prego e concreto! Arquitetos da ilusão..."
+   ],
+   "imagens": [],
+   "pagina": 120
+  },
+  {
+   "titulo": "A MUSICALIDADE DA FAVELA",
+   "tipo": "Alegoria 04",
+   "meta": [],
+   "texto": [
+    "É hora de grande celebração, o som de preto, de favelado, mas quando toca ninguém fica parado. O DJ escolhe a música, estremece as caixas de som, em motos coloridas chega gente de todo lugar, dançando com gingado no ritmo do “pancadão”."
+   ],
+   "imagens": [],
+   "pagina": 120
+  },
+  {
+   "titulo": "CHURRASQUINHO NA LAGE – IDENTIDADE E UNIÃO NA FAVELA",
+   "tipo": "Alegoria 05",
+   "meta": [],
+   "texto": [
+    "Mistério para quem não conhece, orgulho para quem vive por lá...",
+    "Agora descobriram, e quem diria...",
+    "Hoje a favela ensina para o Mundo o que é saber conviver...",
+    "Enquanto lá fora, continuam brigando por cor, fé e dinheiro, na favela os moradores se misturam, se arrumam, reciclam, recriam, rezam junto, repartem o pão e abraçam o irmão."
+   ],
+   "imagens": [],
+   "pagina": 120
+  },
+  {
+   "titulo": "O UNIVERSO DA MISÉRIA – AS FAVELAS DO MUNDO",
+   "tipo": "Alegoria 06",
+   "meta": [],
+   "texto": [
+    "Dharavi maior favela da Ásia fica em Mumbai na Índia, as casas são espremidas, não tem prédios, não tem espaço. Famílias inteiras moram em um quarto único. Na estação do trem, que fica do lado da favela trafegam milhares de pessoas por dia que consideram os elefantes símbolo de boa sorte e grande sabedoria. A Madre Teresa, religiosa ganhadora do Prêmio Nobel, que trabalhava na Índia ajudando aos pobres dizia que “É nas favelas que devemos servir a Cristo”.",
+    "Ao lado do carro, o grupo “Os Barracos” integrando a alegoria."
+   ],
+   "imagens": [],
+   "pagina": 120
+  },
+  {
+   "titulo": "A VEZ DO MORRO – O PODER DA TRANSFORMAÇÃO",
+   "tipo": "Alegoria 07",
+   "meta": [],
+   "texto": [
+    "A esperança é a última que morre... E os anjos dizem amém...",
+    "Mais do que simplesmente exaltar devemos celebrar as transformações que ocorrem em nossas favelas. Os Projetos Sociais são fundamentais com suas atividades de luta pelo reconhecimento da favela como parte integrante da cidade, como um lugar onde moram cidadãos plenos de direitos, e que têm formas de sociabilidade que devem ser respeitadas."
+   ],
+   "imagens": [],
+   "pagina": 121
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "A Batalha",
+   "tipo": "Ala 01 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representação dos",
+    "combatentes da Guerra de",
+    "Canudos."
+   ],
+   "imagens": [],
+   "pagina": 123
+  },
+  {
+   "titulo": "Planta Favela",
+   "tipo": "Ala 02 – Baianas",
+   "meta": [
+    "Responsável: Raul",
+    "Criada em 1962"
+   ],
+   "texto": [
+    "Favela é uma planta espinhenta e extremamente resistente, característica da caatinga nordestina – especialmente na região de Canudos, a qual inspirou a denominação do conjunto de habitações populares construídas de forma improvisada e irregular, as chamadas favelas."
+   ],
+   "imagens": [],
+   "pagina": 123
+  },
+  {
+   "titulo": "Babilônia",
+   "tipo": "Ala 03 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Apresenta uma vista deslumbrante da Cidade Maravilhosa, além de exuberante vegetação, o que propiciou uma comparação do local com os “Jardins Suspensos da Babilônia”."
+   ],
+   "imagens": [],
+   "pagina": 123
+  },
+  {
+   "titulo": "Rocinha",
+   "tipo": "Ala 04 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representação da surpreendente Favela da Rocinha, a maior comunidade da América Latina, situada nas encostas de São Conrado, bairro nobre da Zona Sul do Rio de Janeiro."
+   ],
+   "imagens": [],
+   "pagina": 123
+  },
+  {
+   "titulo": "Complexo do Alemão",
+   "tipo": "Ala 05 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Referência ao Complexo do Alemão, que localizado na Zona Norte da cidade, abrange os bairros de Ramos, Higienópolis, Olaria, Inhaúma e Bonsucesso. Após a construção do bondinho, virou ponto turístico da cidade"
+   ],
+   "imagens": [],
+   "pagina": 124
+  },
+  {
+   "titulo": "Santa Marta",
+   "tipo": "Ala 06 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representação da Favela Santa Marta, localizado em Botafogo, bairro aprazível da Zona Sul do Rio de Janeiro e comunidade que conquistou até mesmo o ídolo Michael Jackson, que gravou um famoso clipe musical por lá."
+   ],
+   "imagens": [],
+   "pagina": 124
+  },
+  {
+   "titulo": "Mangueira",
+   "tipo": "Ala 07 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representação do Morro da Mangueira, assim batizado em homenagem às frondosas árvores frutíferas existentes na localidade."
+   ],
+   "imagens": [],
+   "pagina": 124
+  },
+  {
+   "titulo": "Salgueiro",
+   "tipo": "Ala 08 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Alusão ao tradicional Morro do Salgueiro, localizado no bairro da Tijuca, Zona Norte do Rio de Janeiro."
+   ],
+   "imagens": [],
+   "pagina": 124
+  },
+  {
+   "titulo": "Malandros",
+   "tipo": "Ala 09 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Espírito de malandragem,",
+    "esperteza típico dos",
+    "moradores das favelas."
+   ],
+   "imagens": [],
+   "pagina": 125
+  },
+  {
+   "titulo": "Cabrochas",
+   "tipo": "Ala 10 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Sensualidade, ginga e",
+    "malemolência das mulatas",
+    "da favela."
+   ],
+   "imagens": [],
+   "pagina": 125
+  },
+  {
+   "titulo": "Lata D’Água na Cabeça",
+   "tipo": "Ala 11 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Mulheres de fibra equilibrando pesadas latas d´água na cabeça pelas vielas da favela."
+   ],
+   "imagens": [],
+   "pagina": 125
+  },
+  {
+   "titulo": "Trouxas de Roupas",
+   "tipo": "Ala 12 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "As lavadeiras cabeças achatadas e pescoços equilibristas transportando imensas trouxas de roupas das madames do asfalto."
+   ],
+   "imagens": [],
+   "pagina": 125
+  },
+  {
+   "titulo": "Pedreiros Construtores",
+   "tipo": "Ala 13 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Construtores que por vezes batiam lages e erguiam as habitações e puxadinho tendo o mutirão como elemento essencial."
+   ],
+   "imagens": [],
+   "pagina": 125
+  },
+  {
+   "titulo": "Samba de Roda",
+   "tipo": "Ala 14 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Admirada vertente do samba onde o ritmo é marcado na palma da mão."
+   ],
+   "imagens": [],
+   "pagina": 125
+  },
+  {
+   "titulo": "Samba",
+   "tipo": "Ala 15 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Ritmo musical contagiante e predominante nos morros cariocas, a favela é considerada o berço do samba."
+   ],
+   "imagens": [],
+   "pagina": 125
+  },
+  {
+   "titulo": "Funk",
+   "tipo": "Ala 16 – Ala da Bateria",
+   "meta": [
+    "Responsável: Direção de Bateria",
+    "Criada em 1962"
+   ],
+   "texto": [
+    "Ritmo que tem como principal característica o “batidão”, faz a alegria da galera nos animados bailes nos morros do Rio nos finais de semana."
+   ],
+   "imagens": [],
+   "pagina": 126
+  },
+  {
+   "titulo": "Funkeiros",
+   "tipo": "Ala 17 – Ala de Passistas",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 1962"
+   ],
+   "texto": [
+    "Os moradores das comunidades e do asfalto se encontram nos bailes funk para dançar até o dia clarear, ao som do melhor do “batidão”."
+   ],
+   "imagens": [],
+   "pagina": 126
+  },
+  {
+   "titulo": "Jongo",
+   "tipo": "Ala 18 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "É o “avô do samba”, uma manifestação cultural africana que interferiu, na formação do samba carioca em especial, e na cultura popular brasileira como um todo."
+   ],
+   "imagens": [],
+   "pagina": 126
+  },
+  {
+   "titulo": "Rap",
+   "tipo": "Ala 19 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Discurso rítmico com",
+    "rimas e poesias cantado",
+    "nas favelas."
+   ],
+   "imagens": [],
+   "pagina": 126
+  },
+  {
+   "titulo": "Esportes",
+   "tipo": "Ala 20 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Além se ser uma forma de lazer e entretenimento gratuita, a prática desportiva ainda traz benefícios incalculáveis para a saúde, razões pelas quais as quadras comunitárias vivem sempre ocupadas."
+   ],
+   "imagens": [],
+   "pagina": 126
+  },
+  {
+   "titulo": "Religião",
+   "tipo": "Ala 21 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "No interior das favelas, padres, pastores, mães e pais-de-santo disputam a fé dos fiéis."
+   ],
+   "imagens": [],
+   "pagina": 127
+  },
+  {
+   "titulo": "Tia Quituteiras",
+   "tipo": "Ala 22 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "As “tias”, quituteiras e doceiras de mão cheia, arrasam na cozinha, e capricham nas diversas delícias que abrem o apetite e dão a sustância que o povo precisa, fazendo a alegria de adultos e crianças."
+   ],
+   "imagens": [],
+   "pagina": 127
+  },
+  {
+   "titulo": "Feijoada",
+   "tipo": "Ala 23 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Dentre os pratos típicos muito apreciados pelos moradores das comunidades, a feijoada, criada pelos negros escravos, é um prato cheio."
+   ],
+   "imagens": [],
+   "pagina": 127
+  },
+  {
+   "titulo": "Diversão",
+   "tipo": "Ala 24 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "No lazer da favela, a pipa é diversão favorita, mas tudo quanto é tipo de brincadeira distrai e anima a criançada; alegria é o que não pode faltar!"
+   ],
+   "imagens": [],
+   "pagina": 127
+  },
+  {
+   "titulo": "Favela de Sulukule",
+   "tipo": "Ala 25 – Comercial 01",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Localizada em Istambul, na Turquia.",
+    "Moradia de muitos ciganos."
+   ],
+   "imagens": [],
+   "pagina": 127
+  },
+  {
+   "titulo": "Favela de Jacarta",
+   "tipo": "Ala 26 – C o m e r c i a l 02",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Localizada em",
+    "Jacarta, na Indonésia."
+   ],
+   "imagens": [],
+   "pagina": 128
+  },
+  {
+   "titulo": "Favela de Soweto",
+   "tipo": "Ala 27 – Comercial 03",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Localizada em Joanesburgo, na África do Sul, conhecida na época do apartheid por ser foco de resistência anti-racista e de protestos dos negros contra a política oficial de discriminação racial."
+   ],
+   "imagens": [],
+   "pagina": 128
+  },
+  {
+   "titulo": "Favela do Cairo",
+   "tipo": "Ala 28 – Comercial 04",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Localizada na cidade do Cairo, capital do Egito, a sua população vive cercada pelo lixo."
+   ],
+   "imagens": [],
+   "pagina": 128
+  },
+  {
+   "titulo": "Favela Villa 31",
+   "tipo": "Ala 29 – Comercial 05",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representação dos assentamentos irregulares que compõem a favela Villa 31, situada em Buenos Aires, capital da Argentina."
+   ],
+   "imagens": [],
+   "pagina": 128
+  },
+  {
+   "titulo": "Favela de Dharavi",
+   "tipo": "Ala 30 – Comercial 06",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Localizada em Muambai,",
+    "na Índia é considerada a",
+    "maior favela da Ásia."
+   ],
+   "imagens": [],
+   "pagina": 128
+  },
+  {
+   "titulo": "Projeto Afroreggae",
+   "tipo": "Ala 31 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Criado em 1993, em Vigário Geral, o Grupo Cultural AfroReggae é uma organização que luta pela transformação social através da valorização da cultura negra. Atualmente, atua em seis comunidades. 128"
+   ],
+   "imagens": [],
+   "pagina": 128
+  },
+  {
+   "titulo": "Projeto Nós do Morro",
+   "tipo": "Ala 32 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Projeto fundado para oferecer formação técnica a jovens do Morro do Vidigal, o Nós do Morro ganhou destaque especial enquanto grupo de teatro."
+   ],
+   "imagens": [],
+   "pagina": 129
+  },
+  {
+   "titulo": "CUFA",
+   "tipo": "Ala 33 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Central Única das Favelas é uma organização sólida, reconhecida",
+    "nacionalmente pelas esferas políticas, sociais, esportivas e culturais, a qual ganhou notoriedade através das oficinas de capacitação, dos eventos esportivos e dos debates em prol dos direitos humanos."
+   ],
+   "imagens": [],
+   "pagina": 129
+  },
+  {
+   "titulo": "Projeto Vozes da Comunidade",
+   "tipo": "Ala 34 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Destaca a importância e o poder de transformação na vida de uma pessoa através da música."
+   ],
+   "imagens": [],
+   "pagina": 129
+  },
+  {
+   "titulo": "Projeto Favela Ativa",
+   "tipo": "Ala 35 – Ala da Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Ações informativas, palestras, eventos culturais e ações esportivas, promovendo a prevenção frente ao crack e outras drogas."
+   ],
+   "imagens": [],
+   "pagina": 129
+  }
+ ],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: Ricardo Góes, Serginho Machado, Grey, Anderson, FM e Flavinho Segal",
+   "Presidente da Ala dos Compositores: Ricardo Góes"
+  ],
+  "autores": "Ricardo Góes, Serginho Machado, Grey, Anderson, FM e Flavinho Segal",
+  "interprete": "",
+  "letra": [
+   "Em busca da felicidade",
+   "Trago a esperança no olhar",
+   "Sou bisneto de imigrantes",
+   "À miscigenação eu vou brindar",
+   "Sem régua, sem esquadro",
+   "Arquiteto da ilusão",
+   "Com muita luta construí o nosso chão...",
+   "Pobre...Mas rico de emoção",
+   "Livre...Mas preso na paixão",
+   "Favela...Te emoldurei em aquarela",
+   "Linda nesta passarela",
+   "A força da fé...Sou eu",
+   "Se o bem vence o mal... Valeu",
+   "O amanhã, vou conquistar",
+   "É preciso acreditar",
+   "BIS",
+   "Gangorra da vida",
+   "De que lado está?",
+   "A fome de amor faz meu sonho sonhar",
+   "Na minha lida desço o morro pra vencer",
+   "Quero justiça pra poder viver",
+   "Devemos dar as mãos e juntos caminhar",
+   "Minha favela coisa mais bela não há",
+   "É nas vielas que nasce o mais puro samba",
+   "Se tem batucada nos guetos tem bamba",
+   "É o coração quem manda...",
+   "BIS",
+   "Eu quero mais é ser feliz",
+   "A minha estrela vai brilhar",
+   "Oh! São Clemente, eternamente",
+   "Vou te amar...",
+   "BIS"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Gil e Caliquinho",
+   "Outros Diretores de Bateria",
+   "Tião Belo, Bruno, Estalone, Regina, Sidão e Kaka",
+   "Total de Componentes da Bateria",
+   "260 (duzentos e sessenta) componentes",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Rece-Reco",
+   "Ganzá",
+   "10",
+   "12",
+   "14",
+   "0",
+   "0",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "94",
+   "0",
+   "36",
+   "0",
+   "35",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Pandeiro",
+   "Chocalho",
+   "01",
+   "10",
+   "34",
+   "0",
+   "14",
+   "Outras informações julgadas necessárias",
+   "A Bateria da São Clemente se diferencia das demais por ser a única entre as Escolas de Samba do",
+   "Rio a não utilizar apito, somente conduzir a regência com gestos.",
+   "Rainha da Bateria: Raphaela Gomes",
+   "Fantasia: Funkeira"
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Marquinho Harmonia",
+   "Outros Diretores de Harmonia",
+   "Vários",
+   "Total de Componentes da Direção de Harmonia",
+   "70 (setenta) componentes",
+   "Puxador(es) do Samba-Enredo",
+   "Igor Sorriso, Maninho, Leozinho, Julia Lan, Cecília, Rosilene e Digão",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Vitor Alves, Douglas, Hugo Bruno e Rodrigo Moreno",
+   "Outras informações julgadas necessárias",
+   "A harmonia da São Clemente tem como objetivo levar a técnica e a alegria para todos os seus",
+   "componentes, fazendo com que a escola cante e encante a todos com amor, garra e muita vontade de",
+   "vencer."
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Roberto Gomes",
+   "Outros Diretores de Evolução",
+   "Vários",
+   "Total de Componentes da Direção de Evolução",
+   "20 (vinte) componentes",
+   "Principais Passistas Femininos",
+   "Diana",
+   "Principais Passistas Masculinos",
+   "Walace",
+   "Outras informações julgadas necessárias",
+   "A São Clemente trabalhou intensamente nos ensaios técnicos todas as terças e quintas-feiras,",
+   "buscando aperfeiçoar o samba no pé, a garra e vibração dos nossos componentes."
+  ],
+  "conjunto": [
+   "Vice-Presidente de Carnaval",
+   "Ricardo Gomes",
+   "Diretor Geral de Carnaval",
+   "Roberto Gomes",
+   "Outros Diretores de Carnaval",
+   "Thiago, Vicente, Adamastor, Alexandre Rangel e Marco Aurélio",
+   "Responsável pela Ala das Crianças",
+   "Total de Componentes da",
+   "Quantidade de Meninas",
+   "Quantidade de Meninos",
+   "Ala das Crianças",
+   "0",
+   "0",
+   "0",
+   "Responsável pela Ala das Baianas",
+   "Raul Fontes",
+   "Total de Componentes da",
+   "Baiana mais Idosa",
+   "Baiana mais Jovem",
+   "Ala das Baianas",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "90",
+   "Maria Ines",
+   "Bianca",
+   "(noventa)",
+   "85 anos",
+   "24 anos",
+   "Responsável pela Velha-Guarda",
+   "Luzia Carvalho",
+   "Total de Componentes da",
+   "Componente mais Idoso",
+   "Componente mais Jovem",
+   "Velha-Guarda",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "20",
+   "Dona Maria",
+   "Maurílio",
+   "(vinte)",
+   "80 anos",
+   "70 anos",
+   "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)",
+   "Outras informações julgadas necessárias"
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Max Lopes",
+   "Coreógrafo(a) e Diretor(a)",
+   "Regina Sauer e Carlos Bolacha",
+   "Total de Componentes da",
+   "Componentes Femininos",
+   "Comissão de Frente",
+   "29",
+   "15",
+   "(vinte e nove)",
+   "(quinze)",
+   "Outras informações julgadas necessárias",
+   "Componentes Masculinos",
+   "14",
+   "(catorze)",
+   "Vamos trabalhar com 02 grupos de dança que se revezam na apresentação usando o equipamento",
+   "alegórico como palco.",
+   "Significado da Comissão de Frente:",
+   "“A favela no seu surgimento foi habitada por povos de raças e crenças diferentes formando as",
+   "pilastras de sustentação de um povo guerreiro e trabalhador. Apesar das adversidades, esse povo",
+   "criativo vem nos ensinar como superar de uma forma alegre a viver um sonho que surge na",
+   "invisibilidade das pessoas, nos seus barracos e vielas, descendo o morro para virarem reis e rainhas",
+   "na Passarela do Samba.”",
+   "Coreógrafos:",
+   "Regina Sauer é bailarina, coreógrafa e professora de Dança Moderna e Jazz. Além de seus estudos",
+   "no Brasil, onde estudou e trabalhou com grandes nomes, viveu também nos Estados Unidos - NY,",
+   "onde se especializou em Dança Moderna e Jazz nas escolas: Alvin Ailey American Dance Theathe e",
+   "Martha Graham Dance School, grandes mestres da dança moderna mundial e ainda na Escola Steps",
+   "on Broadway, em Nova Iorque.",
+   "De volta ao Brasil funda a Cia. Nós da Dança em 1981, da qual criou 19 obras completas,",
+   "apresentadas pelo Brasil e no exterior e ao longo de sua carreira como bailarina e coreógrafa, Regina",
+   "foi também consolidando sua atuação na formação e profissionalização de bailarinos e funda, em",
+   "1989, o Centro de Artes Nós da Dança, sede da companhia.",
+   "É diretora e produtora do Congresso Brasileiro de Dança Moderna ao lado de Andrea Raw. O",
+   "congresso",
+   "teve",
+   "sua",
+   "primeira",
+   "edição",
+   "em",
+   "2011,",
+   "no",
+   "Rio",
+   "de",
+   "Janeiro.",
+   "Entre seus trabalhos na televisão, destacam-se a última abertura coreografada do Fantástico nos anos",
+   "90, Criança Esperança e a temporada de 2002 do programa Sandy e Júnior. Além disso, assina",
+   "diversas cenas coreografadas para novelas também da Rede Globo de Televisão.",
+   "Desde 1999, participa ativamente do carnaval carioca coreografando comissões de frente, entre elas",
+   "a do Salgueiro, Grande Rio, Porto da Pedra e Imperatriz Leopoldinense e alas da Mangueira.",
+   "Foi professora de Dança Moderna no curso de Bacharelado de Dança da Universidade Castelo",
+   "Branco, durante 3 anos, e dos cursos de pós-graduação em Dança da UEPA – Universidade Estadual",
+   "do Pará (2006) e da Universidade Castelo Branco, Rio de Janeiro (2005).",
+   "Outras informações julgadas necessárias",
+   "Participa de diversos Festivais de Dança pelo Brasil, sendo convidada como palestrante, professora e",
+   "jurada. Desde 2003 é produtora e curadora do Festival de Dança de Rio das Ostras, com grande",
+   "sucesso de público e crítica, tendo marcado posição entre os maiores do Brasil. Em 2011, foi",
+   "responsável pela curadoria do I Festival Nacional de Dança de Três Rios, também no estado do Rio",
+   "de Janeiro e pelas coreografias do lançamento da logomarca dos Jogos Paraolímpicos 2016.",
+   "Carlos Bolacha defensor do samba de gafieira tradicional, desenvolveu uma forma de dançar com",
+   "dinâmica e variações de figuras, em que resgata em sua casa a Cachanga do Malandro a essência do",
+   "samba, conquistando assim, muitos jovens dançarinos, frequentadores desta gafieira, que se",
+   "identificam com a modernidade associada ao tradicional; Sendo este o fator determinante que",
+   "encanta a todos que frequentam e que conhecem a casa pela primeira vez. Hoje desenvolve também",
+   "workshops, em que ensina seus passos de samba de gafieira, e aulas de samba show, mostrando",
+   "assim que a gafieira tradicional não faz parte apenas de uma realidade dos salões, mas também está",
+   "presente nos palcos."
+  ],
+  "casais": [
+   "1º Mestre-Sala",
+   "Fabrício Pires",
+   "1ª Porta-Bandeira",
+   "Denadir Garcia",
+   "2º Mestre-Sala",
+   "Anderson Lima",
+   "2ª Porta-Bandeira",
+   "Munike Namour",
+   "3º Mestre-Sala",
+   "Marcelo Tchetchelo",
+   "3ª Porta-Bandeira",
+   "Erica Duarte",
+   "Outras informações julgadas necessárias",
+   "Idade",
+   "29 anos",
+   "Idade",
+   "29 anos",
+   "Idade",
+   "27 anos",
+   "Idade",
+   "24 anos",
+   "Idade",
+   "40 anos",
+   "Idade",
+   "28 anos",
+   "1º CASAL DE MESTR- SALA E PORTA-BANDEIRA",
+   "Fantasia: “OS SERTANEJOS”",
+   "O que representa: A planta favela tão comum na caatinga nordestina, gentilmente empresta sua",
+   "característica de resistência ao povo sertanejo.",
+   "2º CASAL DE MESTRE-SALA E PORTA-BANDEIRA",
+   "Fantasia: “SHIVA O PODER TRANSFORMADOR”",
+   "O que representa: Shiva é o Deus Hindu chamado de “O Transformador”, e está associado ao fogo,",
+   "elemento que representa a transformação. Na favela de Mumbaí dizem que SHIVA protege a casa dos seus",
+   "seguidores de todos os tipos de males.",
+   "3º CASAL DE MESTRE-SALA E PORTA-BANDEIRA",
+   "Fantasia: “TRABALHADORES DA FAVELA”",
+   "O que representa: Os moradores da favela são gente simples que não fogem à luta, homenagem aos",
+   "construtores e lavadeiras que matam um leão para garantir o pão de cada dia.",
+   "Defesa Coreográfica do 1º Casal de Mestre-Sala e Porta-Bandeira:",
+   "A favela, vem com propriedade inspirar a apresentação do primeiro casal de mestre-sala e porta-bandeira do",
+   "G.R.E.S. SÃO CLEMENTE. Galhardia e força, garbo e elegância, faz deste nobre cortejador (o mestresala), se apaixonar pela força e nobreza daquela que será cortejada (a porta-bandeira), assim descem o morro",
+   "para iniciar o primeiro ato mostrando que na delicadeza das formas, como o \"voleio de beija-flor\", esses",
+   "personagens se entrelaçam para mostrar que nas vielas da vida e entre prosas e batucadas, o samba através de",
+   "seus mais nobres bailarinos, permanece e se perpetua a cada vez que este manto tremular.",
+   "Assim, iniciam o mais importante ato apresentado, emoldurando nosso pavilhão, que por muitas vezes fez",
+   "encher de cor e vida, vielas e corações.",
+   "Executam para reverência daquele que se torná parte integral desta apresentação, seu julgador, um bailado",
+   "clássico, com identidade própria, mostrando que a unidade através do toque das mãos, estabelece e arquiteta,",
+   "a construção de um Novo Mundo, não tão pobre, pois a emoção agora nos faz ricos e livres, para sabermos",
+   "que o mais puro samba nasce do amor real e único, da mistura e poesia de dois eternos apaixonados."
+  ],
+  "complementares": [],
+  "profissionais": []
+ },
+ "links": {},
+ "modelo": "ficha",
+ "noite": "domingo",
+ "noiteNome": "Domingo",
+ "ordem": 3,
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf"
+}

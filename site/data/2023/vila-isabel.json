@@ -1,0 +1,1488 @@
+{
+ "nome": "Unidos de Vila Isabel",
+ "slug": "vila-isabel",
+ "nomeLivro": "UNIDOS DE VILA ISABEL",
+ "presidente": "Luiz Guimarães",
+ "cores": [
+  "#1f4fa8",
+  "#ffffff"
+ ],
+ "enredo": "Nessa Festa, Eu Levo Fé!",
+ "carnavalesco": "Paulo Barros",
+ "capa": "img/2023/vila-isabel/capa.webp",
+ "logo": null,
+ "paginaInicial": 144,
+ "paginaFinal": 211,
+ "paginas": {
+  "pesquisa": 148,
+  "historico": 152,
+  "justificativa": 158,
+  "roteiro": 162,
+  "alegorias": 167,
+  "fantasias": 176,
+  "samba": 198,
+  "bateria": 201,
+  "harmonia": 203,
+  "evolucao": 204,
+  "complementares": 205,
+  "comissao": 206,
+  "casais": 208,
+  "sinopse": 152
+ },
+ "historico": [
+  "A Unidos de Vila Isabel pede passagem para apresentar o seu desfile “Nessa festa, eu levo fé!” O enredo conta uma história fantástica sobre como Baco, deus da alegria, realiza seu desejo de oferecer uma grande festa e comemorar a superação de um longo período de trevas que atingiu a humanidade, provocando tristezas e confinamento. Baco, acompanhado de sua corte, renasce no Carnaval para mostrar a diversidade da fé praticada por diferentes culturas onde todos os deuses fazem parte da história de uma só humanidade, que trilha caminhos distintos em busca da felicidade.",
+  "ABERTURA",
+  "A religiosidade que motiva grande parte das comemorações em todo o mundo tem sua origem em cultos a divindades consideradas profanas se colocadas em oposição à ideia monoteísta, de um único deus, propagada por algumas religiões.",
+  "A mitologia greco-romana nos revela que Baco, deus da uva, em Roma, também conhecido como Dionísio na Grécia, na época das colheitas, percorreu muitos lugares para semear essa devoção e a entrega absoluta ao mais irresistível desejo: o de celebrar! Ele ensinou os segredos do vinho que entorpecia os sentidos, encantava a alma, aproximava os corpos, libertando as mulheres, que dançavam em rodopios para homenageá-lo e se entregar ao êxtase místico. Seus ensinamentos frutificaram e atravessaram os séculos. O desfile começa com uma celebração a Baco, o deus do vinho. Sempre acompanhado do velho Sileno, seu preceptor, e de uma corte de sátiros e ninfas, Baco embriaga seus seguidores, provocando o êxtase e o desprendimento das coisas terrenas. No enredo da Vila Isabel, em meio ao transe de prazer e alegria, o deus do vinho e da transformação se torna Momo, figura mitológica que acompanhou Baco em suas viagens pelo mundo. É a ele que Baco confia a tarefa de organizar uma grande festa, um cortejo que aconteça na Avenida em que já foram contadas inesquecíveis histórias da humanidade. Momo já é o Rei do Carnaval e parte rumo ao Templo do Samba para convidar a Vila Isabel a divertir o público na grande festa de todos os povos. Um culto a Baco, de alegria e esperança, a quem pedimos a renovação e a colheita próspera da felicidade. Que comecem os festejos! A Vila Isabel entra na Sapucaí para iniciar seu desfile contando histórias de origens do Carnaval!",
+  "No período de festividades em homenagem a Saturno, deus da agricultura dos antigos romanos, as rígidas convenções da sociedade romana eram deixadas de lado e havia a troca de papéis entre a nobreza e os plebeus.",
+  "As festas ao deus Baco, na Roma Antiga, eram cultos místicos que levavam ao êxtase, à embriaguez sem limites de corpos e mentes, em devoção à divindade da fertilidade e da fartura. Bebam, comam e dancem no bacanal da folia, pedindo aos deuses por renovação e abundância! Espalhem pelo mundo a alegria!",
+  "O cortejo divino que invade a Avenida e contagia o público canta forte e canta alto, embalado pelo ritmo emocionante da bateria. Todos dançam para evocar a divindade que deu origem ao Carnaval! Evoé! Que soem os tambores! A festa de todas as festas vai começar!",
+  "QUEM NOS ENSINOU A FESTEJAR... FORAM DEUSES MILENARES!",
+  "Se os antigos gregos e romanos criaram o mais puro vinho e o êxtase da celebração, os egípcios nos ensinaram a comemorar o ano inteiro. Seus festivais eram uma espécie de libertação, de catarse coletiva dos problemas da vida dura e entediante, onde o que se queria era brincadeira e diversão para afastar as tensões das guerras, agradecer e pedir favores aos deuses.",
+  "De todas as festas, uma das mais populares era dedicada a Bastet, deusa da fertilidade, da reprodução, da embriaguez, da dança e do amor, que tinha o poder de fertilizar a terra e as pessoas, sendo celebrada na época da semeadura para invocar boas colheitas. Da Babilônia, vem o Akitu, uma espécie de pacto, onde o destino da humanidade era receber fartura se cultuasse os deuses. Marduk, uma divindade de vida, morte e renascimento, inaugurava um novo ciclo de estações para a agricultura, sempre que os humanos o cultuavam. As sociedades se transformaram, mudaram as religiões, as tradições e os calendários. Mas o Festival de Akitu, de tradição assíria, celebrado há milênios, de acordo com o calendário sírio, se assemelha às festividades do Ano Novo, que se tornaram uma prática em todo mundo, com o sentido de pedir por prosperidade e paz. Feliz Akitu! Uma explosão de cores encanta a Avenida com o Holi Festival, um dos mais antigos da Índia, que se espalhou por diversos lugares do mundo para comemorar a chegada da primavera e da renovação da esperança. As pessoas jogam pós coloridos umas nas outras, simbolizando as lendas das divindades hindus.",
+  "A Inti Raymi, Festa do Sol, é a mais importante festividade da cultura andina, que remonta aos tempos da chegada da ocupação Inca em território peruano. O festival teve origem em uma súplica para que o deus Sol iluminasse as montanhas geladas no topo das Cordilheiras dos Andes e garantisse bons períodos de plantios e colheitas. Mas, na verdade, esse culto foi inspirado pela antiquíssima civilização de Tiwanaco.",
+  "As tradições milenares representadas no Ano Novo Chinês, uma festa que dura 15 dias, ganham vida na Passarela! O Festival das Lanternas encerra as comemorações e é muito especial, pois é a primeira noite de lua cheia do calendário da China, marcado pelo retorno da primavera. Acredita-se que, nos tempos da dinastia Han, o imperador Han Ming, um defensor árduo do budismo, ao saber que os monges, em respeito ao Buda, iluminavam os templos com lanternas, no décimo quinto dia do primeiro mês lunar, ordenou que todos acendessem lanternas em suas casas nessa mesma data.",
+  "Iluminada a Avenida pelos cultos que pediam proteção e prosperidade aos antigos deuses mitológicos, o cortejo recebe diversas festas que direcionam a devoção de seus fiéis a divindades e santos protetores em diferentes lugares do mundo.",
+  "TEM PROTETOR E PADROEIRO NO MUNDO INTEIRO!",
+  "As ruas espalhadas por todo o planeta recebem devotos o ano inteiro, para louvar seus protetores e padroeiros. São milhões de pessoas que se dedicam a praticar a fé com a paixão de quem quer obter uma graça, agradecer ou, simplesmente, participar da festa! O sentimento coletivo de comunhão e alegria mantém vivas as tradições e manifestações populares mundo afora.",
+  "No Japão, são incontáveis as divindades e celebrações! De origem xintoísta, os festivais “matsuri” reverenciam guardiões de templos e cidades, por todo o país. O consagrado Santuário Okunitama celebra a divindade Okunitama-Okami, guardiã de sua antiga província, em dias e noites de festivais lotados, como o Kurayami. As procissões repletas de adereços coloridos, andores, ritos e trajes típicos simbolizam o encontro feliz do povo com o divino e perpetuam a cultura japonesa.",
+  "Pelas ilhas Filipinas, na Ásia, o Festival Sinulog recebe milhões de pessoas de diversos lugares, encantadas com as músicas e danças rituais em homenagem ao protetor Santo Niño. A devoção à imagem do Menino Jesus surgiu a partir da fusão do catolicismo com as crenças dos povos originários, que os colonizadores não conseguiram interditar totalmente. Em terras irlandesas, irreverentes e animados desfiles celebram o Dia de São Patrício, padroeiro nacional, refletindo o sincretismo da fé católica com as tradições pagãs dos antigos povos celtas e seus sacerdotes druidas. O verde das fantasias de duendes e do trevo, símbolo de sorte e do início da primavera desde os ancestrais, toma conta das ruas, com muita música, comida e bebida!",
+  "Já em Valência, na Espanha, a adorada santa protetora recebe uma bela e colorida homenagem que deslumbra a todos. No cortejo da Oferenda de Flores à Virgem dos Desamparados, milhares de pessoas, com seus trajes típicos e bandas animadas, caminham pelas ruas até a praça da Basílica da Virgem, para ornar a imagem da padroeira da cidade. É um espetáculo de alegria e devoção!",
+  "Quem protege a Vila Isabel e abre seus caminhos, é santo protetor em vários lugares do mundo e cultuado por diferentes crenças religiosas. Diante da imagem de São Jorge, vencendo o dragão e derrotando todo o mal, milhões de fiéis fazem suas súplicas ao combativo soldado romano, invencível na fé. Tanto as igrejas católica, anglicana e cristã ortodoxa, quanto o candomblé, a umbanda, entre outras religiões, respeitam e pedem a proteção do escudo e das armas do glorioso guerreiro, em busca de coragem e de esperança. A FESTA NOSSA DE CADA DIA",
+  "O desfile chega às terras brasileiras, onde os festejos também pertencem ao reino do sagrado e do profano. As festas nossas de cada dia têm o poder de espantar a dor e a miséria com a mais pura alegria! O Brasil possui inúmeros folguedos de fé que mostram a diversidade de tradições e o sincretismo de elementos cristãos, afro-brasileiros e indígenas. Em várias regiões do país, multidões se encontram nas areias das praias ou participam de procissões para homenagear a divindade afro-brasileira e Rainha do Mar. Na Festa de Iemanjá, a vaidosa orixá recebe espelhos, flores, perfumes, bijuterias e comidas, que são colocados em pequenos barcos e lançados nas águas por seus devotos e admiradores. Oferendas no mar para Iemanjá e água de cheiro para Oxalá! Uma das maiores manifestações religiosas populares da Bahia é a Lavagem das escadarias do Bonfim. O ritual que reúne milhares de pessoas no Largo do Bonfim, bem em frente à igreja, no alto da Colina Sagrada, se repete todos os anos, desde o final do século XVIII. Todos se vestem de branco, a cor de Oxalá, o deus iorubá sincretizado com Nosso Senhor Jesus Cristo. As baianas da Vila fazem a festa do Senhor do Bonfim.",
+  "Mas “num tem festa mió” que a junina! É Santo Antônio, São João e São Pedro, é pular fogueira, dançar quadrilha e comer de um tudo que é comida típica! Colocar a roupa caipira, brincar no ritmo contagiante do “arraiá” e cair na festança até o dia clarear! E não perder o casamento na roça, que, além de divertido, faz homenagem ao santo casamenteiro. Os festejos de fé se espalham pelos campos e cidades brasileiras. A Cavalhada, um folguedo que veio de Portugal, tem origem nos torneios de cavaleiros medievais. É a teatralização de uma batalha ao ar livre entre cavaleiros cristãos e mouros, belamente ornamentados, que acontece em diversas cidades do interior.",
+  "Em Belém do Pará, acontece o Círio de Nazaré, a maior manifestação católica do país e um dos maiores eventos sagrados do mundo! A cidade inteira é pura emoção e alegria! Milhares de pessoas querem participar da procissão e agarrar a corda utilizada para puxar a luxuosa berlinda que transporta a imagem da santa. Para os romeiros, a corda representa o elo com Nossa Senhora de Nazaré. Ao tocá-la, participam intensamente da fé do Círio. O Festival de Parintins arrebata multidões e brincantes, que, ao som das toadas, defendem as cores dos bois-bumbás e é uma das mais importantes manifestações culturais da região amazônica. A grande festa do folclore brasileiro envolve religiosidade e fantasia, para contar a história dos povos da floresta e as lendas do boi-bumbá. O apogeu do espetáculo é o auto da ressurreição do boi, com a intervenção do poderoso pajé. O público vibra! A MORTE É UMA FESTA!",
+  "Existem festejos e ritos que encaram a morte como uma grande celebração à vida e à memória dos que partiram. Essas homenagens festivas fazem parte do legado de culturas e tradições ancestrais em que a morte é entendida como uma forma de renascimento espiritual, um ciclo contínuo de vida, e não um fim! Também representam o momento de reencontro feliz e de reverência aos antepassados.",
+  "Galungan é uma das mais importantes cerimônias religiosas de Bali, na Indonésia. Os balineses acreditam que os deuses e os espíritos de seus parentes falecidos voltam à Terra para receber orações e oferendas e preparam uma festividade que dura 10 dias. Os habitantes vestem suas roupas tradicionais para rezar e a ilha é ornamentada com primorosos enfeites de flores e frutas e o cheiro de incenso se espalha no ar.",
+  "Já os povos africanos Dogon, da região de Mali, cultuam seus antepassados e realizam festivais e cerimônias, como a Dança das Máscaras, para que os falecidos descansem no mundo espiritual. Em solo sagrado, celebram com trajes e máscaras coloridas, que simbolizam a conexão entre o mundo do Sol e o da Terra, onde a vida e a morte se encontram.",
+  "O Festival do Fogo, que acontece nas Ilhas de Shetland, na Escócia, é celebrado por descendentes vikings, que, ao final do desfile, queimam uma embarcação lançada ao mar, ao som de cânticos, comidas e bebidas. A apoteótica cena que encerra o festival remonta às antigas celebrações funerárias dos guerreiros vikings, que acreditavam que a morte gloriosa em batalha os levaria a Valhala, o mítico Salão dos Mortos, onde viveriam e comemorariam com os deuses.",
+  "Em Nova Orleans, a música faz parte da vida e da morte! Os cortejos do Jazz Funeral são uma tradição religiosa importante da cultura afro-americana local. Nas marchas fúnebres, as bandas de metais começam tocando músicas solenes, mas, após o enterro, os ritmos se tornam comemorativos e catárticos. Todos cantam, dançam e agitam lenços, para festejar a vida e a história de quem partiu.",
+  "O Dia dos Mortos, no México, vem da cultura milenar asteca e celebra a vida e a memória dos antepassados. Acredita-se que somente nessa época as almas podem voltar para visitar seus entes queridos para saber se estão se divertindo. As pessoas se fantasiam, festejam e montam altares com comidas e bebidas, flores e velas, para guiar os espíritos em seu caminho. As caveiras, belamente pintadas, como “La Catrina”, são o símbolo mais popular da festa e da cultura mexicana!",
+  "CARNAVAL: NESSA FESTA, EU LEVO FÉ!",
+  "Todos os anos o mundo se prepara para comemorar uma das mais impressionantes festas do calendário religioso: o Carnaval! Inspirado nas celebrações pagãs da Antiguidade, ele foi incorporado pela Igreja Católica, como o tempo permitido aos fiéis para cometerem todos os pecados: embriagar-se, comer muito e se entregar aos prazeres da carne até a Quaresma. Alguns dos carnavais mais divertidos entram no cortejo da Vila, para revelar ao público formas diferentes de brincar nessa folia divina e profana que encanta multidões. O Rei Momo, acompanhado da trupe de conhecidos personagens da festa mais contagiante de todas, convida o povo da Avenida a brincar nas ruas e praças para conhecer os carnavais mais animados do mundo.",
+  "No ano da consagração da Basílica de São Marcos, um monarca medieval local decretou que, no Carnaval de Veneza, todos deveriam se divertir, sem se preocuparem com a posição social. Desde então, a cidade recebe animados foliões, que, escondidos atrás de lindas máscaras e vestimentas, só se reconhecem na euforia da deliciosa brincadeira dos carnavais de rua!",
+  "Se, no mês mais frio do ano, para se divertir em Veneza, é preciso apenas uma máscara, na cidade de Nice, o terceiro maior Carnaval do mundo esquenta o inverno francês com atrações incríveis que recebem milhares de pessoas. Na Praça Masséna, acontece uma grande parada carnavalesca, apresentando carros alegóricos coloridos em torno de um tema escolhido a cada ano, além de apresentações de músicos de diversos países e da tradicional Batalha de Flores.",
+  "Bailes e bandas animam o Mardi Gras, na região de Louisiana, nos Estados Unidos, onde se misturam tradições europeias, africanas e caribenhas. A distribuição de colares de miçangas e contas para os brincantes é típica dos desfiles populares, além das cores roxa, verde e dourada nos adereços, fantasias e alegorias.",
+  "A Escola de Noel realizou o seu desfile conduzido pelo Rei do Carnaval, mostrando a diversidade das festas religiosas e nos encantando com seu legado de alegria e diversão. A festa termina exaltando a folia mais animada de todas, o maior espetáculo a céu aberto da Terra: o Carnaval carioca! O cortejo toma conta da Avenida, reverencia o Rei Momo, personagem histórico, expressão maior do nosso sentimento divino de realeza e do triunfo do prazer! Na Apoteose, o Rei anuncia:",
+  "“Diga aos súditos da folia",
+  "que, no final dessa história,",
+  "vocês que semeiam alegria",
+  "merecem colher a vitória!",
+  "Nessa festa, eu levo fé! Evoé! Evoé!”"
+ ],
+ "sinopse": [],
+ "justificativa": [
+  "A Unidos de Vila Isabel faz a festa em 2023! O enredo propõe uma viagem pelas festividades populares religiosas de diversos países, desde as celebrações realizadas pelos povos antigos até as folias dos dias de hoje. A Marquês de Sapucaí, a Avenida do maior espetáculo a céu aberto da Terra, é o lugar ideal para contar a história de como a humanidade começou a cultuar seus deuses, em busca da felicidade, e esse costume se espalhou pelo planeta, em diferentes formas e manifestações culturais. Momo, a figura mitológica eleita como o Rei da Folia, atendendo ao chamado do Deus Baco, escolheu a Vila Isabel para alegrar o público e mostrar como o povo se diverte nas ruas e praças mundo afora nas festas religiosas!",
+  "Segundo Mikhail Bakhtin, em sua famosa obra A Cultura Popular na Idade Média e no Renascimento: o Contexto de François Rabelais, “as festividades (qualquer que seja o seu tipo) são uma forma primordial, marcante, da civilização humana”. O autor afirma: As festividades têm sempre uma relação marcada com o tempo. Na sua base, encontra-se constantemente uma concepção determinada e concreta do tempo natural (cósmico), biológico e histórico. Além disso, as festividades, em todas as suas fases históricas, ligaram-se a períodos de crise, de transtorno, na vida da natureza, da sociedade e do homem. A morte e a ressurreição, a alternância e a renovação constituíram sempre os aspectos marcantes da festa. E são precisamente esses momentos – nas formas concretas das diferentes festas – que criaram o clima típico da festa. (1987: 7/8)",
+  "A concepção de um enredo leve que contagiasse o público na Avenida, em uma verdadeira explosão de alegria, nasceu dias após o término do desfile de 2022. Vencer o desafio de realizar o Carnaval desse ano, ainda sob os efeitos da sombra que abateu o mundo nos primeiros meses de 2020, nos fez refletir sobre a imensa tristeza que deixou marcas profundas nos corações de milhões de pessoas.",
+  "Às vésperas de comemorar 90 anos de existência em 2021, o desfile das Escolas de Samba foi interrompido pela COVID-19, pandemia que, segundo estimativa da Organização Mundial de Saúde, até maio de 2021, já havia ceifado 15 milhões de vidas em todo o planeta. Morte, medo, sofrimento e incertezas marcaram profundamente nossas vidas. Os dois anos de isolamento para evitar a propagação do vírus colocaram o Desfile das Escolas de Samba do Grupo Especial do Rio de Janeiro sob suspensão até 2022, quando a festa, ainda sob ameaça, foi realizada fora de época, no período de 20 a 23 de abril, junto com os feriados do Dia de Tiradentes e do Descobrimento do Brasil.",
+  "O cancelamento por dois anos não afetou somente o Carnaval, mas todas as festas populares que deixaram de ocupar as ruas mundo afora. As orações, súplicas e pedidos a todos os santos e divindades cultuadas por diferentes nações, foram realizados no silêncio dos lares, na reclusão dos corpos, na solidão de almas apartadas do convívio. E pediram pelo fim do desespero e do desencontro. Permaneceu, no entanto, a insuportável certeza de que a convivência com alguns entes queridos simplesmente deixou de existir.",
+  "Marcada a data, finalmente, os barracões abriram, os profissionais retornaram e nos dedicamos a construir os desfiles que brilharam naqueles dias de abril. As festas populares também foram, pouco a pouco, sendo retomadas e as multidões voltaram a ocupar as ruas e as praças. Em cada rosto, a expressão de alívio e a esperança de superação da tristeza provocada por esses anos difíceis e uma vontade incontida de comemorar e agradecer. Ainda precisamos lutar para virar, definitivamente, como diz o poeta, essa “página infeliz da nossa história”.",
+  "Passado o auge da pandemia e vivenciando o desejo de voltar à normalidade, a ideia de criar um enredo leve, alegre e descontraído foi ganhando contornos: realizar uma grande festa, em pleno Carnaval, trazendo diferentes culturas que buscam a renovação e a esperança de retomada dos caminhos da felicidade. Evoé Baco, Evoé Momo, a Unidos de Vila Isabel pede passagem! O desfile é uma homenagem à memória dos que se foram, uma celebração à vida e à superação dos infortúnios.",
+  "O que revelam as festas da relação entre o indivíduo e sua comunidade e entre aqueles que se unem para prestar homenagens ao divino? Por que a festa é o momento da fartura, refeições e bebidas em excesso, das brincadeiras, da exaltação e da liberdade, tão diferente do cotidiano?",
+  "O tempo festivo das antigas civilizações estava relacionado à vida na natureza, aos ciclos do Sol e da Lua, da vegetação e do calendário agrícola e pastoril. Os povos pediam aos deuses que a terra fosse fértil, que o plantio florescesse e que a colheita alimentasse a todos e garantisse fartura. Muitos dos alimentos e bebidas consumidos nas festas de hoje têm origem em costumes herdados dos povos antigos.",
+  "O calendário era baseado na relação do homem com a natureza e o cosmos. Durante o ano, estruturado em função de equinócios e solstícios e pelos ciclos lunar e solar, existiam dois grandes períodos festivos: o ciclo da Primavera/Verão, marcado pela abundância alimentar, decorações florais evocando a renovação da natureza, e o ciclo de Outono/Inverno, caracterizado pela intensificação da relação entre o mundo dos vivos e o mundo dos mortos, manjares cerimoniais e culto aos antepassados. Os povos antigos precisavam observar a natureza e as estações do ano para descobrir o tempo certo de semear, proteger, cuidar e colher os frutos do plantio. E, a cada novo ciclo, faziam festas aos deuses, reunindo multidões com esse mesmo objetivo.",
+  "No livro As Formas Elementares da Vida Religiosa, Émile Durkheim apresenta vários comentários sobre a estreita relação entre o ritual e as festas e constata: Toda festa, mesmo quando puramente laica em suas origens, tem certas características de cerimônia religiosa, pois, em todos os casos, ela tem por efeito aproximar os indivíduos, colocar em movimento as massas e suscitar assim um estado de efervescência, às vezes mesmo de delírio, que não é desprovido de parentesco com o estado religioso. (1978: 547/8)",
+  "As religiões e as festas refazem e fortificam o “espírito fatigado por aquilo que há de muito constrangedor no trabalho cotidiano”. Nas festas, por alguns momentos, os indivíduos têm acesso a uma vida “menos tensa, mais livre”, a um mundo onde “sua imaginação está mais à vontade”. Além disso, o autor afirma que as festas têm o poder de superar as distâncias entre os indivíduos, produzir um estado de “efervescência coletiva” e transgredir as normas. O Carnaval é, sem dúvida, o melhor exemplo de combinação dessas características das festas. No enredo da Vila Isabel, a Avenida Marquês de Sapucaí representa os espaços públicos ocupados pelos folguedos religiosos de países diversos, o lugar da experiência de efervescência coletiva, que, para além da superação das distâncias entre indivíduos, propõe o respeito e a aproximação entre nações de culturas diversas. É o lugar possível para reunir todas as festas e toda a fé que nos anima a ter esperança no futuro, extravasar a alegria do reencontro que acontece nas ruas, no meio da multidão.",
+  "A Vila Isabel propõe ao público uma potente experiência cultural de efervescência coletiva. A Marquês de Sapucaí é a Avenida que representa todas as ruas por onde desfilam as manifestações culturais religiosas que reúnem multidões de povos diversos e de diferentes tempos.",
+  "A Abertura do desfile apresenta alguns dos mais significativos mitos de origem do Carnaval, a festa de todas as festas religiosas, lugar possível de construção dessa narrativa: Deus Baco e o êxtase do vinho, uma bebida que acreditavam dar inspiração aos homens para a poesia e a música e aliviar suas tensões cotidianas (BRANDÃO, Junito, 1987), a Saturnália, com a irreverente inversão de papéis, onde era permitido aos plebeus se transformarem em reis (ARAÚJO, Hiram, 2003) e o culto à alegria nas festas oferecidas às divindades: o sagrado e o profano na história constitutiva das religiões.",
+  "Os temas dos setores do desfile foram selecionados com o objetivo de proporcionar ao público a experiência de atravessar o mundo, conhecendo festividades religiosas de diversos países. O que o enredo se propõe a expor é a riqueza e a diversidade da experiência coletiva de comemoração e culto às divindades. Acima de tudo, a necessidade de festejar a vida, renovar a esperança e extravasar a alegria de ocupar as ruas, viver os encontros em busca da felicidade.",
+  "A festa proposta por Baco, Deus do Êxtase, e comandada por Momo, Rei da Folia, no Setor 1 – “Quem nos ensinou a festejar... Foram deuses milenares!”, apresenta os cultos aos deuses de diferentes civilizações que deixaram os ensinamentos da sua devoção, para garantir boas colheitas e prosperidade e para que cada novo ciclo que se inicia seja pleno e virtuoso. O Setor 2 – “Tem protetor e padroeiro no mundo inteiro!” é um convite para que o público faça parte dos cortejos e festas aos protetores e padroeiros de lugares, cidades e países, e que são referências culturais de reafirmação da ancestralidade religiosa. Essas festividades constituem importantes processos de transmissão de tradições que atravessam gerações e exaltam uma parte da vida do(a) homenageado(a), suas qualidades ou a relação que possa ter com o território onde acontecem. O Setor 3 – “A festa nossa de cada dia” mostra a riqueza e a diversidade das festas e folguedos brasileiros, que movimentam as ruas, avenidas, arenas e praças do país e onde o nosso povo vai construindo afetividades, sociabilidades, esperanças e futuros. O Setor 4 – “A morte é uma festa!” revela que muitos povos têm uma relação especialmente festiva com a morte: quando um parente ou membro da comunidade se vai, eles fazem uma festa! Dançam, bebem e cantam para alegrar o falecido ou um antepassado. E o Setor 5 – “Carnaval: nessa festa, eu levo fé!” termina o desfile da Vila Isabel, apresentando as festas de Carnaval mais conhecidas do mundo para o povo cair na folia! O Carnaval da Vila Isabel só quer felicidade!"
+ ],
+ "pesquisa": [
+  "Enredo",
+  "“Nessa Festa, Eu Levo Fé”",
+  "Carnavalesco",
+  "Paulo Barros",
+  "Autor(es) do Enredo",
+  "Paulo Barros",
+  "Autor(es) da Sinopse do Enredo",
+  "Paulo Barros, Isabel Azevedo e Simone Martins",
+  "Elaborador(es) do Roteiro do Desfile",
+  "Paulo Barros",
+  "Livro",
+  "Autor",
+  "Editora",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "01",
+  "Carnaval, Seis",
+  "Milênios de",
+  "História",
+  "Hiram Araújo",
+  "Gryphus Editora",
+  "2003",
+  "Todas",
+  "02",
+  "“Dioniso ou Baco:",
+  "o Deus do Êxtase e",
+  "do Entusiasmo”.",
+  "In: Mitologia",
+  "Grega (vol. II)",
+  "Junito de Souza",
+  "Brandão",
+  "Editora Vozes",
+  "1987",
+  "Todas",
+  "03",
+  "Dicionário MíticoEtimológico:",
+  "Mitologia e",
+  "Religião Romana",
+  "Junito de Souza",
+  "Brandão",
+  "Editora Vozes",
+  "1994",
+  "Todas",
+  "04",
+  "Dicionário da",
+  "Mitologia Grega e",
+  "Romana",
+  "Pierre Grimal",
+  "Bertrand Brasil",
+  "1993",
+  "Todas",
+  "05",
+  "As Formas",
+  "Elementares da",
+  "Vida Religiosa",
+  "Emile Durkheim",
+  "Martins Fontes",
+  "1978",
+  "Todas",
+  "06",
+  "História das",
+  "Crenças e Ideias",
+  "Religiosas",
+  "Mircea Eliade",
+  "Zahar Editores",
+  "1983",
+  "Todas",
+  "07",
+  "O Sagrado e o",
+  "Profano",
+  "Mircea Eliade",
+  "Martins Fontes",
+  "1992",
+  "Todas",
+  "Livro",
+  "Autor",
+  "Editora",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "08",
+  "A Cultura Popular",
+  "na Idade Média e",
+  "no Renascimento:",
+  "o Contexto de",
+  "François Rabelais",
+  "Mikhail Bakhtin",
+  "Hucitec",
+  "1987",
+  "Todas",
+  "09",
+  "História",
+  "Heródoto",
+  "Ed. eBooksBrasil",
+  "2006",
+  "Todas",
+  "10",
+  "Ano Novo, Vida",
+  "Nova: a",
+  "Renovação com o",
+  "Festival de Akitu",
+  "na Babilônia",
+  "Maura Regina",
+  "Petruski e",
+  "Simone Aparecida",
+  "Dupla",
+  "Revista",
+  "Phoînix/UFRJ",
+  "2017",
+  "Todas",
+  "11",
+  "Festa do Sol: o",
+  "Réveillon dos",
+  "Povos Andinos",
+  "Augusto Pessoa",
+  "Revista",
+  "Continente",
+  "2012",
+  "Todas",
+  "12",
+  "Religious",
+  "Celebrations: an",
+  "Encyclopedia of",
+  "Holidays,",
+  "Festivals, Solemn",
+  "Observances, and",
+  "Spiritual",
+  "Commemorations",
+  "John Gordon",
+  "Melton",
+  "ABC-CLIO",
+  "Bloomsbury",
+  "Publishing",
+  "2011",
+  "Todas",
+  "13",
+  "O Livro Ilustrado",
+  "das Religiões",
+  "Philip Wilkinson",
+  "Publifolha",
+  "2000",
+  "Todas",
+  "14",
+  "Um Santo para",
+  "Cada Dia",
+  "Mario Sgarbossa e",
+  "Luigi Giovannini",
+  "Paulus Editora",
+  "2018",
+  "Todas",
+  "15",
+  "La Religiosidad",
+  "Popular",
+  "Carlos Álvarez",
+  "Santaló (Coord.)",
+  "Anthropos",
+  "Editorial/Espanha",
+  "2003",
+  "Todas",
+  "16",
+  "Guerreiro",
+  "Cesar Fraga",
+  "Editora Clips",
+  "2018",
+  "Todas",
+  "Livro",
+  "Autor",
+  "Editora",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "17",
+  "Santos de Casa:",
+  "Fé, Crenças e",
+  "Festas de Cada Dia",
+  "Luiz Antonio",
+  "Simas",
+  "Bazar do Tempo",
+  "2022",
+  "Todas",
+  "18",
+  "“Estudos sobre",
+  "Festas Religiosas",
+  "Populares”.",
+  "In: Estudos da",
+  "Festa",
+  "Sergio Figueiredo",
+  "Ferretti",
+  "(Linda Rubim e",
+  "Nadja Miranda,",
+  "Orgs.)",
+  "EDUFBA",
+  "2012",
+  "Todas",
+  "19",
+  "Festa à Brasileira:",
+  "Sentidos do",
+  "Festejar no País",
+  "que “Não é Sério”",
+  "Rita de Cássia",
+  "Amaral",
+  "Ed. eBooksBrasil",
+  "Os Urbanitas",
+  "2001",
+  "Todas",
+  "20",
+  "Dicionário do",
+  "Folclore Brasileiro",
+  "Luís da Câmara",
+  "Cascudo",
+  "Editora Global",
+  "2012",
+  "Todas",
+  "21",
+  "O Boi-Bumbá de",
+  "Parintins,",
+  "Amazonas: Breve",
+  "História e",
+  "Etnografia da",
+  "Festa",
+  "Maria Laura",
+  "Viveiros de Castro",
+  "Cavalcanti",
+  "História, Ciência",
+  "e Saúde Manguinhos,",
+  "Fiocruz",
+  "2000",
+  "Todas",
+  "22",
+  "A Arte de Festejar",
+  "e Ritualizar a",
+  "Morte",
+  "Ana Paula",
+  "Zaguetto e Janaína",
+  "Quitério",
+  "Revista",
+  "ComCiência,",
+  "Labjor/Unicamp",
+  "2014",
+  "Todas",
+  "23",
+  "Sobre os Dogon: a",
+  "Terra, o Povo, os",
+  "Cantos de YaSegei",
+  "Cláudia Neiva de",
+  "Matos",
+  "Revista Gragoatá,",
+  "UFF",
+  "2005",
+  "Todas",
+  "24",
+  "Viver é uma Festa,",
+  "e Morrer Também",
+  "Dennis Vianêz",
+  "Jazz Mansion",
+  "2020",
+  "Todas",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "Patrimonio",
+  "Cultural y",
+  "Turismo,",
+  "Cuaderno 16",
+  "(Conaculta),",
+  "México",
+  "2006",
+  "Todas",
+  "Paulo Miguez",
+  "(Ed.)",
+  "Revista",
+  "Observatório",
+  "Itaú Cultural",
+  "2013",
+  "2000",
+  "Todas",
+  "Luiz Antonio",
+  "Simas",
+  "Fábio Fabato",
+  "Mórula Editorial",
+  "2015",
+  "Todas",
+  "Livro",
+  "Autor",
+  "Editora",
+  "25",
+  "La Festividad",
+  "Indígena Dedicada",
+  "a Los Muertos en",
+  "México",
+  "Óscar Romero",
+  "Rojas",
+  "(Coord.)",
+  "26",
+  "“Muitos (Outros)",
+  "Carnavais”.",
+  "In: A Festa em",
+  "Múltiplas",
+  "Dimensões",
+  "27",
+  "Pra Tudo Começar",
+  "na Quinta-Feira: o",
+  "Enredo dos",
+  "Enredos",
+  "Outras informações julgadas necessárias",
+  "Também foram consultados sites oficiais das festas nacionais e internacionais, além de dossiês",
+  "dos festejos brasileiros divulgados pelo Instituto do Patrimônio Histórico e Artístico Nacional",
+  "(IPHAN)."
+ ],
+ "roteiro": [],
+ "roteiroTexto": [
+  "PEDE-PASSAGEM",
+  "Obs.: O Pede-Passagem, que resgata uma antiga tradição",
+  "dos desfiles das Escolas de Samba, vem antes do",
+  "PRIMEIRO CONTIGENTE do desfile, que é a Comissão",
+  "de Frente, e, por isso, não faz parte do enredo, de acordo",
+  "com o regulamento da LIESA.",
+  "ABERTURA",
+  "Comissão de Frente",
+  "ÊXTASE",
+  "1º Casal de Mestre-Sala e Porta-Bandeira",
+  "Marcinho Siqueira e Cristiane Caldas",
+  "REINADO DO DESGOVERNO",
+  "Guardiões do 1º Casal de Mestre-Sala e PortaBandeira",
+  "SACERDOTES DO TEMPLO DE SATURNO",
+  "(com Portal da Saturnália)",
+  "Alegoria 01 – Abre-Alas",
+  "CULTO A BACO NA ROMA ANTIGA",
+  "1º SETOR",
+  "QUEM NOS ENSINOU A FESTEJAR... FORAM DEUSES MILENARES!",
+  "Ala 01 – Comunidade",
+  "FESTIVAL DE BASTET",
+  "Destaque de Chão",
+  "Kauany Glória",
+  "FELIZ AKITU!",
+  "Ala 02 – Comunidade",
+  "FESTIVAL AKITU",
+  "Ala 03 – Comunidade",
+  "HOLI, O FESTIVAL DAS CORES E DA",
+  "PRIMAVERA",
+  "Ala 04 – Comunidade",
+  "INTI RAYMI, A FESTA DO SOL",
+  "Ala 05 – Comunidade",
+  "FESTIVAL DAS LANTERNAS",
+  "Alegoria 02",
+  "FESTIVAL DAS LANTERNAS",
+  "2º SETOR",
+  "TEM PROTETOR E PADROEIRO NO MUNDO INTEIRO!",
+  "Ala 06 – Comunidade",
+  "FESTIVAL KURAYAMI",
+  "Ala 07 – Comunidade",
+  "FESTIVAL SINULOG",
+  "Destaque de Chão",
+  "Paula Bergamin",
+  "O TREVO DA SORTE",
+  "Ala 08 – Comunidade",
+  "DIA DE SÃO PATRÍCIO",
+  "Ala 09 – Comunidade",
+  "OFERENDA DE FLORES À VIRGEM DOS",
+  "DESAMPARADOS",
+  "Ala 10 – Comunidade",
+  "FESTAS PARA SÃO JORGE",
+  "Destaque de Chão",
+  "Andrea Andrade",
+  "A FÉ INVENCÍVEL",
+  "Alegoria 03",
+  "FESTAS DE SÃO JORGE",
+  "3º SETOR",
+  "A FESTA NOSSA DE CADA DIA",
+  "Ala 11 – Comunidade",
+  "FESTAS DE IEMANJÁ, A RAINHA DO",
+  "MAR",
+  "Ala 12 – Baianas",
+  "LAVAGEM DO BONFIM",
+  "Rainha de Bateria",
+  "Sabrina Sato",
+  "A FLOR DA FESTA",
+  "Ala 13 – Bateria",
+  "FESTAS JUNINAS",
+  "Destaques de Chão",
+  "Dandara Barreto e Anna Karolina",
+  "NOIVAS EM FESTA",
+  "Ala 14 – Passistas",
+  "CASAMENTO NA ROÇA",
+  "Ala 15 – Comunidade",
+  "CAVALHADAS",
+  "Ala 16 – Comunidade",
+  "CÍRIO DE NAZARÉ",
+  "Ala 17 – Comunidade",
+  "FESTIVAL DE PARINTINS",
+  "Destaque de Chão",
+  "Dandara Oliveira",
+  "A MAGIA DE PARINTINS",
+  "Alegoria 04",
+  "FESTIVAL DE PARINTINS",
+  "4º SETOR",
+  "A MORTE É UMA FESTA!",
+  "Ala 18 – Comunidade",
+  "FESTIVAL GALUNGAN",
+  "2º Casal de Mestre-Sala e Porta-Bandeira",
+  "Jackson Senhorinho e Bárbara Dionísio",
+  "A DANÇA DOGON",
+  "Ala 19 – Comunidade",
+  "A DANÇA DAS MÁSCARAS",
+  "Ala 20 – Comunidade",
+  "FESTIVAL DO FOGO",
+  "Tripé",
+  "A CAMINHA DE VALHALA",
+  "Ala 21 – Comunidade",
+  "JAZZ FUNERAL",
+  "Ala 22 – Comunidade",
+  "DIA DOS MORTOS",
+  "Destaque de Chão",
+  "Gaby Martins",
+  "A BELEZA DAS FLORES",
+  "Alegoria 05",
+  "DIA DOS MORTOS",
+  "5º SETOR",
+  "CARNAVAL: NESSA FESTA, EU LEVO FÉ!",
+  "Ala 23 – Compositores",
+  "TRADICIONAL",
+  "Ala 24 – Velha-Guarda",
+  "TRADICIONAL",
+  "Ala 25 – Grupo Cênico",
+  "A CORTE DE MOMO",
+  "Ala 26 – Comunidade",
+  "CARNAVAL DE VENEZA",
+  "Ala 27 – Comunidade",
+  "CARNAVAL DE NICE",
+  "Ala 28 – Comunidade",
+  "MARDI GRAS",
+  "Ala 29 – Comunidade",
+  "ESCOLAS DE SAMBA DO RIO DE",
+  "JANEIRO",
+  "Ala 30 – Comunidade",
+  "BLOCOS DE RUA",
+  "Alegoria 06",
+  "CARNAVAL, A ALEGRIA DO POVO",
+  "(Obs.: com o veículo do Rei Momo)",
+  "Ala 31 – Amigos da Vila",
+  "A VILA FAZ A FESTA!"
+ ],
+ "alegorias": [
+  {
+   "titulo": "PEDE-PASSAGEM",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "À frente da Escola, o Presidente de Honra Martinho da Vila vem no tradicional Pede-Passagem, ornamentado por uma composição de coroas, símbolo da Unidos de Vila Isabel, com elementos de algumas das mais importantes festividades religiosas que vão animar a Sapucaí! A Azul e Branco entra na Avenida anunciando que o desfile vai começar!",
+    "Obs.: O Pede-Passagem, que resgata uma antiga tradição dos desfiles das Escolas de Samba, vem antes do PRIMEIRO CONTIGENTE do desfile, que é a Comissão de Frente, e, por isso, não faz parte do enredo, de acordo com o regulamento da LIESA."
+   ],
+   "imagens": [],
+   "pagina": 167
+  },
+  {
+   "titulo": "CULTO AO BACO NA ROMA ANTIGA * Ess",
+   "tipo": "Alegoria 01",
+   "meta": [],
+   "texto": [
+    "O deus Baco percorria o mundo com seu cortejo de sátiros e ninfas, oferecendo aos homens seu presente: os segredos da preparação do vinho e as delícias das festas, onde todos bebiam e comiam em demasia. As homenagens ao deus do vinho representavam uma transgressão às separações sociais, e as pessoas gozavam de maiores liberdades, unidas pelo êxtase e pelo entusiasmo de festejar para se sentirem mais próximas da divindade das comemorações. No culto a Baco, na Roma Antiga, embriagados pelo vinho, homens e mulheres se entregavam ao prazer, esquecendo a dor e os males que os afligiam e, ao som da música, mergulhavam no transe místico do ritual de alegria dos festejos."
+   ],
+   "imagens": [],
+   "pagina": 167
+  },
+  {
+   "titulo": "FESTIVAL DAS LANTERNAS",
+   "tipo": "Alegoria 02",
+   "meta": [],
+   "texto": [
+    "O Festival das Lanternas, criado no período da Dinastia Han, encerra as comemorações do Ano Novo Chinês, que duram 15 dias. O imperador Han Ming, que cultuava Buda, instituiu que todos sempre acendessem lanternas em suas casas, como faziam os monges nos templos budistas, no décimo quinto dia lunar. A festividade de origem milenar marcava o retorno da primavera, melhor época para plantio, cultivo e colheita. A cor vermelha sempre foi predominante, pois os antepassados acreditavam que ela espantava seres malignos que ameaçavam as vilas no primeiro dia do ano.",
+    "A Alegoria é uma representação do festival, que, além das ruas iluminadas e coloridas pelas lanternas, apresenta desfiles e exibições de figuras lendárias: o imponente dragão, que se tornou símbolo da sabedoria e do poder do império chinês, e o leão, que, com sua bravura e destemor, protegia as colheitas e os seres humanos dos espíritos do mal. Todos os anos, o leão e o dragão ressurgem para trazer energias de boa sorte, felicidade, paz e prosperidade para todos. O leão encanta a Passarela, com sua dança cheia de energia e vitalidade."
+   ],
+   "imagens": [],
+   "pagina": 168
+  },
+  {
+   "titulo": "FESTAS DE SÃO JORGE",
+   "tipo": "Alegoria 03",
+   "meta": [],
+   "texto": [
+    "“Ó São Jorge, meu Santo Guerreiro, invencível na fé em Deus, que trazeis em vosso rosto a esperança e confiança, abre meus caminhos...”. A Alegoria representa a imagem de São Jorge, celebrado em diversos países do mundo. O santo é o padroeiro de Portugal, da Inglaterra, da Etiópia, da Sérvia, da Geórgia, da Lituânia, de Moscou, da região da Catalunha e do estado do Rio de Janeiro, entre tantos outros lugares. É cultuado pelas igrejas católica, anglicana e cristã ortodoxa, por religiões de matriz africana, como o candomblé e a umbanda, além de ser honrado pelo islamismo.",
+    "Inúmeras narrativas surgiram em torno da lendária figura de São Jorge. Soldado cristão do exército romano, sofreu terríveis martírios e foi decapitado em 303 d.C., por não cumprir a ordem do imperador Diocleciano de perseguir e matar os cristãos. A devoção ao santo está associada à sua história de resistência e de fé inabalável. As Cruzadas contribuíram para a transformação do mártir em santo guerreiro, pois os cavaleiros acreditavam que ele os protegia em suas batalhas.",
+    "A imagem de São Jorge, difundida em todo o mundo, é inspirada na lenda em que o corajoso guerreiro vence um terrível dragão que destruía vilas e aldeias. Na Avenida, ela reluz em metal, opção estética para evidenciar a força e a proteção rogada em sua oração: “Armas de fogo o meu corpo não alcançarão, facas e lanças se quebrarão sem ao meu corpo chegar, cordas e correntes se arrebentarão sem o meu corpo amarrar...”. Os símbolos de São Jorge brilham na Passarela, em respeito à diversidade de todas as festas que rogam a ele que se abram os caminhos para a felicidade."
+   ],
+   "imagens": [],
+   "pagina": 169
+  },
+  {
+   "titulo": "FESTIVAL DE PARINTINS",
+   "tipo": "Alegoria 04",
+   "meta": [],
+   "texto": [
+    "O Festival Folclórico de Parintins é uma das grandes manifestações culturais da Região Norte do Brasil, realizado nas três últimas noites do mês de junho. Tudo gira em torno da competição entre dois grupos de bois: Boi Garantido, branco com o coração na testa, cujas cores são o vermelho e o branco; e Boi Caprichoso, preto com a estrela na testa, cujas cores são o preto e o azul.",
+    "O festival mantém as tradições dos bois-bumbás, que acontecem no Brasil, desde meados do século XIX, mas mistura a alegria da festa “à celebração emocionada da consciência da destruição de muitos povos indígenas amazônicos, afirmando, ao mesmo tempo, o valor positivo de uma identidade cabocla”, segundo a pesquisadora Maria Laura Cavalcanti. Na lenda, Pai Francisco mata o boi de um fazendeiro para satisfazer o desejo de sua esposa grávida, mas é descoberto. Para que ele não seja punido, o Pajé, líder espiritual indígena, ressuscita o boi, com seus rituais, representando o apogeu do espetáculo que envolve religiosidade, mitos populares e ritos sagrados dos povos da floresta.",
+    "Em Parintins, cada boi se apresenta, separadamente, para ser julgado em diversos quesitos, como alegoria, evolução, coreografia, figuras típicas regionais, originalidade, tribos indígenas masculinas e femininas, galera, animação, organização, entre outros. No Sambódromo, é possível juntar os dois bois em uma só Alegoria e evoluir na Avenida, em uma homenagem que traduz a alegria de “brincar o boibumbá” e se encantar com essa festividade que mobiliza milhares de pessoas!"
+   ],
+   "imagens": [],
+   "pagina": 170
+  },
+  {
+   "titulo": "Tripé Ala 20 - Festival do Fogo A CAMINHO DE VALHALA",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "A embarcação viking faz parte do Festival do Fogo, das ilhas de Shetland, na Escócia, remontando às celebrações funerárias festivas dos antigos povos guerreiros que habitaram a região. Na Avenida, ela compõe a cena mais importante que encerra essa festividade em homenagem aos ancestrais vikings, no ritual que os conduzia a Valhala, o Salão dos Mortos, onde viviam, por toda a eternidade, os deuses e os grandes guerreiros."
+   ],
+   "imagens": [],
+   "pagina": 171
+  },
+  {
+   "titulo": "DIA DOS MORTOS",
+   "tipo": "Alegoria 05",
+   "meta": [],
+   "texto": [
+    "O Dia dos Mortos, no México, é uma comemoração com características que remontam aos tempos antigos, aos cultos praticados pelos astecas, que, em homenagem aos mortos, conservavam seus crânios e os exibiam em rituais para celebrar o ciclo da vida, a morte e o renascimento.",
+    "Com a colonização espanhola, as tradições dos povos originários se misturaram ao catolicismo e passaram a acontecer nos períodos dos dias de finados e de todos os santos, mantendo sua herança indígena de honrar os antepassados.",
+    "Os mexicanos acreditam que os mortos visitam seus entes queridos, uma vez por ano, e comemoram seus ancestrais, com festividades. As ruas e as casas são enfeitadas e o povo canta e dança pelas ruas. As populares caveiras se tornaram um símbolo da cultura mexicana. “La Catrina”, a mais famosa, é a representação do esqueleto de uma dama da alta sociedade, com seu vestido e chapéu elegantes, para demonstrar que todos são iguais e as diferenças sociais não existem diante da morte.",
+    "Na festa que celebra a vida e a memória dos entes falecidos, todos se preparam com o mesmo objetivo. Afinal, quando os mortos voltarem para visitar seus parentes, precisam encontrá-los muito animados e prontos para recebê-los com alegria. Os esqueletos, de acordo com a tradição, são espalhados em diversos pontos das cidades. As flores também estão em toda parte, enfeitando os altares e as ruas, porque traduzem a beleza e a transitoriedade da vida. A Alegoria é uma representação dessa festividade que constitui parte significativa da identidade cultural do povo mexicano."
+   ],
+   "imagens": [],
+   "pagina": 171
+  },
+  {
+   "titulo": "CARNAVAL, A ALEGRIA DO POVO Veículo do Rei Momo * Ess",
+   "tipo": "Alegoria 06",
+   "meta": [],
+   "texto": [
+    "O Carnaval sempre foi uma das festas populares mais contagiantes em todos os tempos! Tem suas origens em diferentes cultos a deuses da mitologia grecoromana, como Baco e Saturno, entre tantos outros. As antigas celebrações pagãs foram adaptadas ao calendário religioso cristão, como um tempo de liberdade e prazeres, antes da Quaresma. A folia incorporou novos personagens e recebeu influências de diferentes religiões e costumes mundo afora. O Carnaval foi se transformando, através dos séculos, em uma festa cada vez mais democrática e diversa. Na Marquês de Sapucaí, a Alegoria “Carnaval, a alegria do povo”, da Unidos de Vila Isabel, encerra um desfile inebriante que inspira a comunhão em torno de sentimentos, como a celebração, a esperança e a afetividade, que sempre estiveram presentes em grande parte das festividades religiosas promovidas pela humanidade. A Alegoria representa o Carnaval, morada do Rei Momo, e traz elementos típicos da folia. De lá, Sua Majestade parte pelo mundo para mostrar ao público da Sapucaí carnavais incríveis que animam a multidão nas ruas."
+   ],
+   "imagens": [],
+   "pagina": 172
+  },
+  {
+   "titulo": "CARNAVAL, A ALEGRIA DO POVO (continuação) Veículo do Rei Momo * Ess",
+   "tipo": "Alegoria 06",
+   "meta": [],
+   "texto": [
+    "O Rei da Folia cumpre, assim, o desafio de afastar a tristeza que atingiu o coração de seu povo. Espalhando a alegria, Sua Realeza veste a coroa da Vila Isabel, para cumprir a missão que lhe foi dada pelo deus Baco: lembrar que a maior devoção é aquela que pede por união, amor e felicidade! Evoé, Vila Isabel! 172"
+   ],
+   "imagens": [],
+   "pagina": 173
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Sacerdotes do Templo de Saturno",
+   "tipo": "Guardiões do 1º Casal de Mestre-Sala e Porta-Bandeira (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Na Avenida, sacerdotes de Saturno, o deus da agricultura, festejado pelos antigos romanos nos dias da Saturnália, acompanham a transformação do casal plebeu que governará durante o Reinado do Desgoverno no Carnaval da Sapucaí."
+   ],
+   "imagens": [],
+   "pagina": 176
+  },
+  {
+   "titulo": "Festival de Bastet",
+   "tipo": "Ala 01 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "No Egito antigo, os deuses eram celebrados em grandes festejos que marcavam os ciclos das estações. Um dos festivais mais populares ocorria no período da semeadura, em homenagem a Bastet, a deusa da fertilidade e do amor, representada com uma cabeça de gata negra e seus símbolos sagrados. Segundo o historiador Heródoto, o Festival de Bastet atraía milhares de pessoas e os dias eram cheios de prazer, alegria, canto e dança, para louvar a divindade e invocar bons plantios e colheitas."
+   ],
+   "imagens": [],
+   "pagina": 176
+  },
+  {
+   "titulo": "Feliz Akitu!",
+   "tipo": "Destaque de Chão Kauany Glória (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "As celebrações do sagrado Festival Akitu inauguravam o tempo de renovação da vida e da natureza, garantindo ao império da Babilônia um novo ciclo de fartura, prosperidade e riqueza, desejos simbolizados pelo destaque."
+   ],
+   "imagens": [],
+   "pagina": 177
+  },
+  {
+   "titulo": "Festival Akitu",
+   "tipo": "Ala 02 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Da antiga Babilônia, vem o Festival Akitu, realizado no início da primavera, em honra ao deus supremo Marduk. Nos dias da passagem do ano babilônico, a população se reunia para celebrar um novo ciclo da agricultura, especialmente da cevada, cuja colheita deu origem ao nome do festival. Ao final das cerimônias, Marduk anunciava o tempo de renovação da natureza, garantindo fartura aos povos e ao império. A milenar tradição deixou seu legado nas comemorações de Ano Novo de países da região até os dias de hoje. Feliz Akitu!"
+   ],
+   "imagens": [],
+   "pagina": 177
+  },
+  {
+   "titulo": "Holi, o Festival das Cores e da Primavera",
+   "tipo": "Ala 03 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Um dos festejos religiosos mais antigos da Índia, o Holi comemora a chegada da primavera, época de renovação da esperança e da natureza. O belo Festival das Cores surgiu a partir das lendas e da devoção aos deuses hindus, como Vishnu e Krishna, simbolizando o triunfo do bem sobre o mal, o amor e a prosperidade. Pelas ruas e templos indianos, o evento continua a atrair multidões, que festejam a nova estação e brincam espalhando as cores e a alegria dos rituais ancestrais. É tempo de celebrar a vida e se colorir da cabeça aos pés. Esse é o espírito de Holi!"
+   ],
+   "imagens": [],
+   "pagina": 178
+  },
+  {
+   "titulo": "Inti Raymi, a Festa do Sol",
+   "tipo": "Ala 04 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "No início do inverno, os povos andinos ancestrais realizavam a Inti Raymi, a festa ao deus Sol, para louvar a poderosa divindade e clamar por bons períodos de plantios e colheitas. Considerada a mais importante celebração dos incas, a Festa do Sol tem origens nos cultos da milenar civilização de Tiwanaco, que foram incorporados pelo império inca. Com seu incrível legado de tradições, crenças, ritos e danças, a Inti Raymi atravessou os tempos e está presente, até hoje, na cultura peruana, sendo declarada Patrimônio Cultural da Nação. 177"
+   ],
+   "imagens": [],
+   "pagina": 178
+  },
+  {
+   "titulo": "Festival das Lanternas",
+   "tipo": "Ala 05 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "De origem budista, o Festival das Lanternas chinês mantém vivas as suas tradições. A celebração acontece sempre na data da primeira lua cheia do calendário da China, encerrando o período de comemorações do Ano Novo e da chegada da primavera. Sua história remonta aos tempos do imperador Han Ming, que, em devoção a Buda, estabeleceu a tradição de acender lanternas pelos templos, palácios e casas, na primeira noite de lua cheia do ano. O evento continua a surpreender a todos, com seus ritos milenares, que buscam afastar os males e atrair boas energias e prosperidade a cada ciclo que se inicia."
+   ],
+   "imagens": [],
+   "pagina": 179
+  },
+  {
+   "titulo": "Festival Kurayami",
+   "tipo": "Ala 06 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Símbolos culturais do Japão, os festivais xintoístas celebram divindades guardiãs de santuários e localidades, por todo o país. Um dos consagrados santuários de Tóquio homenageia OkunitamaOkami, o deus protetor de sua província, no espetacular Festival Kurayami. São dias e noites repletos de alegria, canto e dança. Com seus trajes tradicionais e coloridos adereços sagrados, as procissões noturnas, que deram origem ao nome do festival, se espalham pelas ruas, em reverência ao espírito guardião."
+   ],
+   "imagens": [],
+   "pagina": 179
+  },
+  {
+   "titulo": "Festival Sinulog",
+   "tipo": "Ala 07 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Nas Filipinas, o Festival Sinulog celebra o protetor Santo Niño, em um grandioso desfile de danças rituais (ou “sinulog”), coloridos trajes típicos e ritmos musicais nativos. A devoção à imagem do Menino Jesus surgiu a partir da mistura do catolicismo com as crenças dos povos originários. Diz a lenda que, durante a colonização espanhola, a pequena imagem de madeira foi encontrada intacta em um altar com ídolos nativos, após anos perdida. Desde então, o Santo Niño é considerado o milagroso protetor dos filipinos e o mais celebrado pela população."
+   ],
+   "imagens": [],
+   "pagina": 180
+  },
+  {
+   "titulo": "O Trevo da Sorte",
+   "tipo": "Destaque de Chão Paula Bergamin (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Símbolo de boa sorte, o trevo de quatro folhas enfeita as ruas, avenidas e fantasias no Dia de São Patrício. O destaque representa a graça obtida pela fé no santo padroeiro."
+   ],
+   "imagens": [],
+   "pagina": 180
+  },
+  {
+   "titulo": "Dia de São Patrício",
+   "tipo": "Ala 08 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "A maior e mais aguardada festa da Irlanda acontece no Dia de São Patrício, em homenagem ao padroeiro nacional. Multidões vestidas de verde participam dos animados desfiles, sempre regados a muita bebida e música irlandesa. Pelas ruas, os populares duendes e trevos da sorte nas fantasias remontam à história do santo padroeiro, que buscou reunir os símbolos pagãos dos povos celtas às crenças cristãs, para difundir a fé católica no país."
+   ],
+   "imagens": [],
+   "pagina": 181
+  },
+  {
+   "titulo": "Oferenda de Flores à Virgem dos Desamparados",
+   "tipo": "Ala 09 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "As ruas de Valência, na Espanha, se enchem de alegria e emoção na festa de Oferenda de Flores à Virgem dos Desamparados, padroeira da cidade. Milhares de pessoas, com trajes espanhóis tradicionais e estandartes da santa, participam do animado cortejo até a Basílica da Virgem, para ornar uma imagem da padroeira, instalada na praça, e agradecer a sua proteção. A devoção à santa se deve às curas milagrosas a ela atribuídas, ao longo dos séculos, pela população de Valência. 180"
+   ],
+   "imagens": [],
+   "pagina": 181
+  },
+  {
+   "titulo": "Festas para São Jorge",
+   "tipo": "Ala 10 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "São Jorge, o popular santo guerreiro, é considerado padroeiro de diversos países, estados e cidades, além de ser reverenciado por diferentes religiões. As celebrações em sua homenagem atraem multidões mundo afora, em procissões e desfiles, para festejar o seu dia e rogar por proteção. O lendário mártir e soldado romano, que lutou pela sua fé cristã e venceu o terrível dragão do mal, atravessa os tempos como um símbolo de coragem e resistência em todos os lugares. Salve Jorge!"
+   ],
+   "imagens": [],
+   "pagina": 182
+  },
+  {
+   "titulo": "A Fé Invencível",
+   "tipo": "Destaque de Chão Andrea Andrade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "O destaque representa a fé invencível inspirada pela coragem e a força do santo guerreiro."
+   ],
+   "imagens": [],
+   "pagina": 182
+  },
+  {
+   "titulo": "Festas de Iemanjá, a Rainha do Mar",
+   "tipo": "Ala 11 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Divindade afro-brasileira das mais populares e veneradas, Iemanjá, a Rainha do Mar, é festejada por multidões em cerimônias nas praias de diferentes estados, como Bahia, Rio de Janeiro e São Paulo. No movimento azul das águas, a amorosa e vaidosa orixá, com seu espelho prateado, recebe as oferendas lançadas ao mar. Mãe das águas e de todos os orixás, Iemanjá também é a mãe carinhosa de seus devotos e admiradores."
+   ],
+   "imagens": [],
+   "pagina": 183
+  },
+  {
+   "titulo": "Lavagem do Bonfim",
+   "tipo": "Ala 12 – Baianas (2019)",
+   "meta": [
+    "Responsável: Vera"
+   ],
+   "texto": [
+    "Uma das maiores manifestações religiosas populares da Bahia é a lavagem das escadarias da Igreja do Senhor do Bonfim. Todos os anos, a procissão festiva percorre as ruas de Salvador até a Colina Sagrada, com seus ritos católicos e de matriz africana. O cortejo é levado por tradicionais baianas, que carregam vasos de flores e água de cheiro para lavar os degraus e o átrio da igreja. O branco de suas vestes é a cor de Oxalá, o deus iorubá associado ao Nosso Senhor. Coloridas fitas do Bonfim também são um símbolo do grande festejo marcado pelo sincretismo religioso brasileiro."
+   ],
+   "imagens": [],
+   "pagina": 183
+  },
+  {
+   "titulo": "A Flor da Festa",
+   "tipo": "Rainha de Bateria Sabrina Sato (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "As festas juninas levantam a Sapucaí com a alegria contagiante da Rainha de Bateria! Ela traz a beleza das flores que enfeitam os arraiais do Brasil, dando aos festejos um colorido todo especial! Ô, balancê!"
+   ],
+   "imagens": [],
+   "pagina": 184
+  },
+  {
+   "titulo": "Festas Juninas",
+   "tipo": "Ala 13 – Bateria (2018)",
+   "meta": [
+    "Responsável: Mestre Macaco Branco"
+   ],
+   "texto": [
+    "As festas juninas, que celebram São João, São Pedro e Santo Antônio, transformam regiões do país em um grande arraial. Suas antigas tradições chegaram ao Brasil, no período da colonização portuguesa. Ao longo dos tempos, se misturaram aos costumes e crenças populares do interior e da vida nos campos e se espalharam pelas cidades, sempre com muita alegria, comidas e danças típicas. É só vestir a roupa caipira e brincar no ritmo contagiante do “arraiá”! 183"
+   ],
+   "imagens": [],
+   "pagina": 184
+  },
+  {
+   "titulo": "Noivas em Festa",
+   "tipo": "Destaques de Chão Dandara Barreto e Anna Karolina (2019)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Os destaques são noivas muito animadas que entram na Avenida para encantar o público e anunciar: a festa de um casamento pra lá de especial vai começar!"
+   ],
+   "imagens": [],
+   "pagina": 185
+  },
+  {
+   "titulo": "Casamento na Roça",
+   "tipo": "Ala 14 – Passistas (2019)",
+   "meta": [
+    "Responsável: Gabriel Castro"
+   ],
+   "texto": [
+    "Como manda o figurino, o casamento na roça acontece durante os festejos juninos. Esse momento tão aguardado em todos os arraiais é uma versão divertida das cerimônias matrimoniais e também celebra Santo Antônio, o “santo casamenteiro”. No ritmo da dança e das brincadeiras típicas, os noivos fazem a alegria da festa!"
+   ],
+   "imagens": [],
+   "pagina": 185
+  },
+  {
+   "titulo": "Cavalhadas",
+   "tipo": "Ala 15 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Os festejos de fé se espalham pelo interior do país, mantendo vivas as suas tradições. As cavalhadas são uma representação das batalhas medievais entre cristãos e mouros, na Península Ibérica. Trazidas pelos portugueses, para difundir a fé católica, as encenações se tornaram um grande folguedo popular. Com seus trajes coloridos e exuberantes, os cavaleiros se lançam nas cavalhadas e encantam a todos, ao som de músicas e danças típicas, principalmente nas cidades do Centro-Oeste, Sul e Sudeste."
+   ],
+   "imagens": [],
+   "pagina": 186
+  },
+  {
+   "titulo": "Círio de Nazaré",
+   "tipo": "Ala 16 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Em Belém do Pará, a devoção a Nossa Senhora de Nazaré toma conta das ruas, na maior manifestação católica do Brasil. O Círio de Nazaré reúne milhões de fiéis na procissão que transporta a imagem da santa até a sua Basílica. São dias festivos, cheios de alegria e emoção. Para os romeiros, a corda que leva a esplêndida berlinda simboliza o elo com a santa. Todos querem tocar ou “ir na corda”, como forma de demonstrar intensamente a sua fé. Os bispos das dioceses acompanham a festa e pedem bençãos a Nossa Senhora, para que seus filhos vivam em paz e harmonia."
+   ],
+   "imagens": [],
+   "pagina": 186
+  },
+  {
+   "titulo": "Festival de Parintins",
+   "tipo": "Ala 17 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Símbolo da magia amazônica, o Festival de Parintins encanta multidões no espetacular duelo de cores dos bois Garantido e Caprichoso. A grande manifestação folclórica brasileira, repleta de religiosidade e tradições dos povos indígenas, conta a lenda da morte e ressurreição do boi-bumbá, que renasce, todos os anos, a partir dos rituais espirituais do pajé. Ao som das toadas, os grupos cantam, dançam e celebram o mítico boi, com seus coloridos símbolos tradicionais."
+   ],
+   "imagens": [],
+   "pagina": 187
+  },
+  {
+   "titulo": "A Magia de Parintins",
+   "tipo": "Destaque de Chão Dandara Oliveira (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "A competição entre o Boi Garantido, cujas cores emblemáticas são o vermelho e o branco, e o Boi Caprichoso, de preto e azul, é vencida por aquele que desfilar com mais paixão e encantar o público. O destaque representa a magia do Festival de Parintins, que apaixona a todos que entram nessa disputa."
+   ],
+   "imagens": [],
+   "pagina": 187
+  },
+  {
+   "titulo": "Festival Galungan",
+   "tipo": "Ala 18 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Em Bali, na Indonésia, a população celebra seus mortos e ancestrais em espetaculares e animados festejos. Uma das mais importantes cerimônias hindus, o Festival Galungan (que significa “voltar”) saúda os espíritos dos antepassados em dias consagrados. Os balineses acreditam que os deuses e os espíritos de familiares retornam à Terra para participar de rituais e receber homenagens e orações. Repletas de danças, trajes tradicionais e cestos de oferendas, as festividades lotam as ruas e templos, em sinal de acolhimento, reverência e gratidão."
+   ],
+   "imagens": [],
+   "pagina": 188
+  },
+  {
+   "titulo": "A Dança das Máscaras",
+   "tipo": "Ala 19 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "O culto aos antepassados é essencial nas tradições dos povos africanos de Mali. Os Dogon mantêm uma relação festiva com a morte, como forma de ressurreição e fecundidade, dedicando cerimônias e festejos rituais aos seus ancestrais. Considerada patrimônio imaterial, a Dança das Máscaras é realizada para que os espíritos dos mortos façam uma boa jornada e transmitam a sua energia vital. Durante dias, celebram com vestes coloridas, decoradas com búzios, e suas máscaras sagradas, que simbolizam a conexão com o mundo espiritual."
+   ],
+   "imagens": [],
+   "pagina": 188
+  },
+  {
+   "titulo": "Festival do Fogo",
+   "tipo": "Ala 20 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Nas ilhas de Shetland, na Escócia, o espetacular Festival do Fogo é realizado por descendentes de vikings, em homenagem à memória e às tradições dos povos que habitaram a região. Todos os anos, milhares de pessoas desfilam com trajes vikings e tochas nas mãos, em meio a cânticos e muita bebida. O ponto alto é a queima de uma embarcação, remontando aos célebres funerais festivos dos antigos guerreiros, que acreditavam que a morte gloriosa os levaria a Valhala, o mítico Salão dos Mortos, onde viveriam e comemorariam com os deuses."
+   ],
+   "imagens": [],
+   "pagina": 189
+  },
+  {
+   "titulo": "Jazz Funeral",
+   "tipo": "Ala 21 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Em Nova Orleans, os cortejos funerais de jazz mantêm vivas as tradições religiosas afroamericanas e suas heranças culturais. Nos cortejos, a música e a dança garantem uma boa jornada aos mortos e transformam a despedida em uma alegre celebração à vida. As bandas começam com ritmos solenes, mas logo se tornam animados e comemorativos. Pelas ruas, todos dançam e agitam sombrinhas no ar, festejando a vida e a história de quem partiu. É impossível ficar parado! Como costumam dizer, foi assim que o jazz colocou “fun” (diversão)",
+    "em “funeral”!"
+   ],
+   "imagens": [],
+   "pagina": 189
+  },
+  {
+   "titulo": "Dia dos Mortos",
+   "tipo": "Ala 22 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "O Dia dos Mortos, no México, é uma celebração à vida e à memória dos entes queridos que faleceram, uma grande festa com muitas cores, enfeites, flores, música, dança e oferendas. Essa característica da cultura mexicana tem origem indígena e remonta aos tempos das civilizações précolombianas. A morte não é encarada como o fim, mas como a transformação ou o “rejuvenescimento da vida”. As caveiras pintadas e decoradas estão por toda parte, nas decorações e nas fantasias de milhares de pessoas que cantam e dançam durante as celebrações. O sentimento coletivo que se espalha pelas ruas é de felicidade!"
+   ],
+   "imagens": [],
+   "pagina": 190
+  },
+  {
+   "titulo": "A Beleza das Flores",
+   "tipo": "Destaque de Chão Gaby Martins (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "No Dia dos Mortos, as flores enfeitam altares, ruas e fantasias, simbolizando a beleza e a efemeridade da vida. O destaque representa o encanto das flores que ornam a festa em homenagem aos ancestrais e dão um colorido especial às ruas das cidades mexicanas."
+   ],
+   "imagens": [],
+   "pagina": 190
+  },
+  {
+   "titulo": "Compositores",
+   "tipo": "Ala 23 – Compositores (2019)",
+   "meta": [
+    "Responsável: Thalles Henrique"
+   ],
+   "texto": [
+    "Os compositores desfilam com",
+    "traje tradicional."
+   ],
+   "imagens": [],
+   "pagina": 191
+  },
+  {
+   "titulo": "Velha-Guarda",
+   "tipo": "Ala 24 – Velha-Guarda (2019)",
+   "meta": [
+    "Responsável: Cheila Rangel"
+   ],
+   "texto": [
+    "A Velha-Guarda desfila com seu",
+    "traje tradicional."
+   ],
+   "imagens": [],
+   "pagina": 191
+  },
+  {
+   "titulo": "A Corte de Momo",
+   "tipo": "Ala 25 – Grupo Cênico (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "O grupo cênico, composto por personagens do Carnaval, representa a Corte de Momo, que apoia Sua Majestade em suas viagens pelo mundo da folia. 190"
+   ],
+   "imagens": [],
+   "pagina": 191
+  },
+  {
+   "titulo": "Carnaval de Veneza",
+   "tipo": "Ala 26 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Inspirado nos costumes da Itália renascentista, o Carnaval de Veneza recebe animados foliões, que, escondidos atrás de lindas máscaras e vestimentas, só se reconhecem na euforia da deliciosa brincadeira da folia. Todos os anos, a cidade veneziana se transforma e seus moradores se fantasiam com máscaras e roupas típicas e luxuosas, no estilo dos nobres medievais ou do século XVII e de personagens da Commedia Dell’Arte, que permitem libertar a imaginação, voltar no tempo e celebrar. Os foliões se encontram na Praça de São Marcos para festejar e participar de concursos e desfiles pela cidade. Em 1296, a festa foi formalizada por meio de um decreto do Senado, que declarava que o último dia antes da Quaresma seria marcado pelo Carnaval. 191"
+   ],
+   "imagens": [],
+   "pagina": 192
+  },
+  {
+   "titulo": "Carnaval de Nice",
+   "tipo": "Ala 27 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "As origens do Carnaval de Nice, na França, remontam ao final do século XIII, quando o então Conde da Provença, Charles d’Anjou, viveu os “dias da alegria do Carnaval” na região. Mas somente a partir de 1873 a folia passou a acontecer como conhecemos hoje – com fantasias, bailes e desfiles de carros alegóricos. Até então, as celebrações carnavalescas na cidade eram, principalmente, um festejo popular. Hoje, é o maior Carnaval da França e o principal evento da Riviera durante o inverno. A Batalha de Flores, representada nas coloridas fantasias da ala, faz parte das suas tradições, quando milhares de flores produzidas na região são atiradas aos espectadores."
+   ],
+   "imagens": [],
+   "pagina": 193
+  },
+  {
+   "titulo": "Mardi Gras",
+   "tipo": "Ala 28 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Bailes e bandas animam o Mardi Gras (do francês, Terça-Feira Gorda), nas cidades da Louisiana, nos Estados Unidos, onde se misturam tradições europeias, africanas e caribenhas. As primeiras festas carnavalescas da região ocorreram no período da fundação da cidade de Nova Orleans, pelos franceses, no início do século XVIII. Ao longo dos tempos, os festejos do Mardi Gras se expandiram e se tornaram um dos grandes carnavais do mundo. A distribuição de colares de miçangas e contas para os brincantes é típica dos desfiles populares pelas ruas, além das cores roxa, verde e dourada nos adereços, alegorias e vestimentas."
+   ],
+   "imagens": [],
+   "pagina": 194
+  },
+  {
+   "titulo": "Escolas de Samba do Rio de Janeiro * Abaixo de cada imagem, há indicação da variação de cores das fantasias da ala.",
+   "tipo": "Ala 29 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "No Brasil, durante o período da folia, as escolas de samba tomam conta da Avenida, no maior espetáculo a céu aberto da Terra. Um dos símbolos sagrados de uma escola de samba é a sua bandeira. Com orgulho e reverência, casais de Mestre-Sala e Porta-Bandeira bailam sua arte, conduzindo seus divinos estandartes. Na Sapucaí, a Vila Isabel faz sua homenagem a algumas das mais importantes agremiações que fizeram história nos desfiles de Carnaval no Rio de Janeiro."
+   ],
+   "imagens": [],
+   "pagina": 195
+  },
+  {
+   "titulo": "Blocos de Rua",
+   "tipo": "Ala 30 – Comunidade (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Arlequins, colombinas, melindrosas, bate-bolas, baianinhas e índios são personagens tradicionais dos carnavais de rua. Os blocos carnavalescos, geralmente, são animados por bandas, carros de som ou trios elétricos. Na folia da Vila Isabel, os blocos trazem a nostalgia dos carnavais de antigamente, que inspiram os foliões até hoje na hora de escolher suas fantasias!"
+   ],
+   "imagens": [],
+   "pagina": 196
+  },
+  {
+   "titulo": "A Vila Faz a Festa!",
+   "tipo": "Ala 31 – Amigos da Vila (2022)",
+   "meta": [
+    "Responsável: Harmonia"
+   ],
+   "texto": [
+    "Amigos, convidados e colaboradores da Unidos de Vila Isabel fazem a festa na Passarela do Samba."
+   ],
+   "imagens": [],
+   "pagina": 196
+  }
+ ],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: Dinny da Vila, Kleber Cassino, Mano 10, Doc Santana e Marcos",
+   "Presidente da Ala dos Compositores: Thalles Henrique"
+  ],
+  "autores": "Dinny da Vila, Kleber Cassino, Mano 10, Doc Santana e Marcos",
+  "interprete": "Anderson dos Santos, o Tinga, é oriundo do G.R.C.E.S.M. Herdeiros",
+  "letra": [
+   "Viver, sentir prazer",
+   "Eu quero é mais me embriagar de tanto amor",
+   "Ver o sagrado e o profano em sintonia",
+   "Cair dentro da folia foi deus Baco que ensinou",
+   "O mundo canta forte, canta alto",
+   "Pelas ruas o cortejo",
+   "No batuque e na dança",
+   "Pedir, agradecer e celebrar é o dom de superar",
+   "Renovando a esperança",
+   "Eu sou da Vila batizado no terreiro",
+   "São Jorge protetor, Salve o padroeiro!",
+   "A voz do morro traz o samba na raiz",
+   "O ano inteiro sou festeiro e sou feliz",
+   "Seguindo em frente encarando o dia a dia",
+   "É garantido e caprichoso emocionar",
+   "Na explosão de cores, show de alegria",
+   "Água de cheiro oferendas ao mar",
+   "Pulei fogueira, anarriê no arraiá brinquei",
+   "Na despedida também festejei",
+   "Renasce na saudade a nossa devoção",
+   "Vou respeitando a diversidade",
+   "Seja qual for a religião",
+   "O Rei Momo convidou minha Vila Isabel",
+   "Nessa festa eu levo fé",
+   "Sou herdeiro de Noel",
+   "No tambor da Swingueira",
+   "Toda a luz do meu axé... Evoé... Evoé!",
+   "Outras informações julgadas necessárias",
+   "JUSTIFICATIVA DA LETRA DO SAMBA:"
+  ],
+  "notas": [
+   "Os compositores desta obra se uniram para compor um samba que representasse a comunidade do Morro dos Macacos, onde alguns nasceram, foram criados e moram até hoje. Decidiram, então, utilizar uma narrativa na primeira pessoa, para que cada componente pudesse abraçar o samba e sentir que a energia da mensagem contida na letra traduz a verdade e a vontade que vêm do próprio coração. O objetivo é que, a partir dessa composição, os componentes possam bater no peito e expressar o orgulho de fazer parte da história da família Unidos de Vila Isabel: uma escola de samba, uma escola de vida.",
+   "Com muita fé, muita festa e o total apoio da Comunidade, os compositores sagraram-se campeões da disputa, realizando um sonho coletivo e também individual.",
+   "Sou o Folião que, após passar por essa pandemia, “renasce das cinzas” e traz os festejos de fé no Brasil e no mundo. Chegou a hora de espantar a tristeza e voltar a sorrir. Sou da Vila e não tem jeito, comigo eu quero respeito, o meu negócio é sambar. VIVER, SENTIR PRAZER, EU QUERO É MAIS ME EMBRIAGAR DE TANTO AMOR, VER O SAGRADO E O PROFANO EM SINTONIA, CAIR DENTRO DA FOLIA FOI DEUS BACO QUE ENSINOU. Sou o povo que em diversas partes do MUNDO CANTA FORTE, CANTA ALTO, PELAS RUAS O CORTEJO NO BATUQUE E NA DANÇA. Trago a religiosidade na alma, aprendi com a vida a PEDIR, AGRADECER E CELEBRAR É O DOM DE SUPERAR, RENOVANDO A ESPERANÇA, abençoado por todos os deuses, EU SOU DA VILA BATIZADO NO TERREIRO, SÃO JORGE PROTETOR, SALVE O PADROEIRO, minha arte não se cala A VOZ DO MORRO TRAZ O SAMBA NA RAÍZ, O ANO INTEIRO SOU FESTEIRO E SOU FELIZ.",
+   "Guerreiro não foge da luta, apesar das adversidades, vou SEGUINDO EM FRENTE, ENCARANDO O DIA A DIA, É GARANTIDO E CAPRICHOSO EMOCIONAR, NA EXPLOSÃO DE CORES SHOW DE ALEGRIA, ÁGUA DE CHEIRO OFERENDAS AO MAR, PULEI FOGUEIRA, ANARRIÊ NO ARRAIÁ BRINQUEI, em memória dos que já se foram NA DESPEDIDA TAMBÉM FESTEJEI, RENASCE NA SAUDADE A NOSSA DEVOÇÃO. A Constituição dessa Pátria Amada já diz, “somos um país laico”, VOU RESPEITANDO A DIVERSIDADE, SEJA QUAL FOR A RELIGIÃO. Sou eu o verdadeiro dono da maior festa do planeta, o Carnaval, onde o Comandante da Folia foi criado, inspirado em Deus Baco. E, hoje, ele, O REI MOMO CONVIDOU, MINHA VILA ISABEL, NESSA FESTA EU LEVO FÉ, sou sambista do bairro mais boêmio do meu Rio de Janeiro, SOU HERDEIRO DE NOEL, NO TAMBOR DA SWINGUEIRA, TODA LUZ DO MEU AXÉ...",
+   "EVOÉ... EVOÉ!",
+   "Outras informações julgadas necessárias",
+   "JUSTIFICATIVA DA MELODIA DO SAMBA:",
+   "Propositalmente inspirados em grandes sambas que se tornaram antológicos, os autores optaram por uma melodia de estrutura autêntica, inédita, simples e de fácil memorização. Em tom maior e com variações em menor em algumas frases, onde a mensagem da letra sugere. Um samba sem quebras melódicas, com espaços para a respiração, sem palavras atropeladas, onde o ritmo e a duração das notas se destacam combinando versos e rimas. A finalidade foi criar uma melodia dinâmica para impulsionar e unificar o canto dos componentes da Escola, bem no estilo arrastapovo, e assim remeter à alegria, que é a essência do enredo. O samba alterna caminhos melódicos e harmônicos, com a intenção de expressar sentimentos de pureza, saudosismo e fé. Uma melodia que contagia quem ouve, e incentiva a cantar."
+  ],
+  "justificativa": []
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Mestre Macaco Branco",
+   "Outros Diretores de Bateria",
+   "Buda, Jean, Menguinho, Cleber, Pulguinha, Mariozinho, Cassiano, Jorge Pedro, Rafael, Malcon,",
+   "Mangueirinha, P.V, Wolverine, Pivete, Ivo Francis, Romulo, Cirilo, Thayane, Thalita e Geraldo",
+   "Total de Componentes da Bateria",
+   "276 (duzentos e setenta e seis) componentes",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Reco-Reco",
+   "Ganzá",
+   "13",
+   "13",
+   "16",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "50",
+   "50",
+   "36",
+   "01",
+   "40",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Pandeiro",
+   "Chocalho",
+   "24",
+   "04",
+   "24",
+   "Outras informações julgadas necessárias",
+   "Xequerês – 05 Componentes",
+   "Bateria",
+   "Nome da Fantasia: Festas Juninas",
+   "O que representa: As festas juninas, que celebram São João, São Pedro e Santo Antônio,",
+   "transformam regiões do país em um grande arraial. Suas antigas tradições chegaram ao Brasil, no",
+   "período da colonização portuguesa. Ao longo dos tempos, se misturaram aos costumes e crenças",
+   "populares do interior e da vida nos campos e se espalharam pelas cidades, sempre com muita",
+   "alegria, comidas e danças típicas. É só vestir a roupa caipira e brincar no ritmo contagiante do",
+   "“arraiá”!",
+   "Rainha de Bateria: Sabrina Sato",
+   "Nome da Fantasia: A Flor da Festa",
+   "O que representa: As festas juninas levantam a Sapucaí com a alegria contagiante da Rainha de",
+   "Bateria! Ela traz a beleza das flores que enfeitam os arraiais do Brasil, dando aos festejos um",
+   "colorido todo especial! Ô, balancê!",
+   "Diretor Geral de Bateria – Mestre Macaco Branco: O percussionista Anderson Andrade, mais",
+   "conhecido como “Macaco Branco”, nasceu em Vila Isabel e, como bom representante do bairro",
+   "de Noel, começou ainda criança a frequentar a escola de samba. O amor pela música vem desde",
+   "então, quando a latinha de refrigerante e o palito de churrasco formavam o tamborim",
+   "improvisado. Seu interesse e vocação eram notórios e, por isso, ganhou de presente um",
+   "instrumento de verdade. Logo começou a desfilar na bateria de escolas mirins, como Herdeiros da",
+   "Vila e Aprendizes do Salgueiro. Aos 14 anos, fez sua estreia na bateria da escola de samba G.R.E.S.",
+   "Unidos de Vila Isabel e, um ano mais tarde, já era o responsável pela ala de tamborins, além de",
+   "dar aulas de percussão no projeto desenvolvido pela agremiação.",
+   "Outras informações julgadas necessárias",
+   "Macaco Branco deu, aos 18 anos, um importante passo em sua carreira quando conheceu Márcia",
+   "Alvarez, empresária, que reconheceu seu talento e o convidou para fazer parte da nova banda da",
+   "cantora Mart’nália. Trabalhando ao lado da cantora, aprendeu a tocar outros instrumentos de",
+   "percussão que ampliaram seu horizonte para além do universo das escolas de samba. Tal vivência",
+   "foi fundamental para aprimoramento e lhe permitiu fazer shows ao lado de artistas como Alcione,",
+   "Celso Fonseca, Emílio Santiago, Luiz Melodia, Márcia Castro, Maria Rita, Paulinho Moska e Zélia",
+   "Duncan. Também participa de gravações de trilhas sonoras e do CD das Escolas de Samba do Rio",
+   "de Janeiro. Atualmente, o percussionista faz parte da banda do cantor Dudu Nobre, Pedro Luis,",
+   "Hamilton de Holanda e Mart’nália, além de tocar junto à equipe do Samba de Santa Clara. Na",
+   "carreira profissional, Macaco também atua dando aulas e workshops pelo Brasil afora. O músico já",
+   "ministrou cursos de percussão na Colômbia e ocupou o posto de diretor musical da Unidos de Vila",
+   "Isabel e da Acadêmicos do Sossego, onde também atuou como mestre de bateria. Atualmente,",
+   "Macaco ocupa o posto de mestre de bateria da Unidos de Vila Isabel. Sua estreia no cargo ocorreu",
+   "no Carnaval de 2019, tendo, antes disso, atuado em diversas funções dentro da bateria, como",
+   "ritmista, diretor de tamborim e diretor de marcação. Em seu quarto Carnaval à frente da Swingueira",
+   "de Noel, coordenará os 276 ritmistas da agremiação."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Marcelinho Emoção",
+   "Outros Diretores de Harmonia",
+   "Valter Ferreira (Valtinho), Fernando Veiga (Faqui), Júlio César (Tio Júlio), Edson Guilherme,",
+   "Expedito Azevedo, Sérgio Fernando (Preto Velho), Wanderson Sodré, Chico Branco, Marco",
+   "Antônio (Marcão), Ednelson dos Santos (Didi), Alair Farias, Gilberto da Silva (Cabeça Rica) e",
+   "Jorge Luiz Pitanga",
+   "Total de Componentes da Direção de Harmonia",
+   "70 (setenta) componentes",
+   "Puxador(es) do Samba-Enredo",
+   "Tinga",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Douglas (Cavaco), Léo Antunes (Cavaco), Kayo Calado (Violão) e Wandré (Violão)",
+   "Outras informações julgadas necessárias",
+   "Cantores de Apoio: Gera, Thiago Brito, Tuninho Jr, Rafael Tinguinha, Juan Briggs, Breno,",
+   "Henrique e Yanick Bomfim",
+   "Direção Musical: Raphael Prates",
+   "Diretor Geral de Harmonia – Marcelinho Emoção: Começou na Tupy de Brás de Pina. Passou",
+   "pela Harmonia do G.R.E.S. Imperatriz Leopoldinense, nos tempos áureos da escola. Foi para o",
+   "G.R.E.S. Beija-Flor, no ano em que a agremiação conquistou seu bicampeonato. A seguir, passou",
+   "pelo G.R.E.S. Unidos da Tijuca, onde vivenciou duas conquistas. No G.R.E.S. Estação Primeira de",
+   "Mangueira, no início da atual gestão, foi campeão. Em 2023, lidera pelo quinto Carnaval",
+   "consecutivo a Harmonia do G.R.E.S. Unidos de Vila Isabel.",
+   "Intérprete Oficial – Tinga: Anderson dos Santos, o Tinga, é oriundo do G.R.C.E.S.M. Herdeiros",
+   "da Vila. De 2002 a 2004, fez parte do carro de som do G.R.E.S. Unidos da Tijuca. Morador da",
+   "comunidade do Morro dos Macacos, atuou como primeiro intérprete do G.R.E.S. Unidos de Vila",
+   "Isabel, durante 10 anos, entre 2004 e 2013. Em 2014, Tinga tornou-se a voz oficial do G.R.E.S.",
+   "Unidos da Tijuca e, em 2019, retornou para defender com sua voz marcante sua escola de origem."
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Moisés Carvalho",
+   "Outros Diretores de Evolução",
+   "Valtinho, Faquir, Lucimar, Júlio, Toninho, Alexandre, Lúcia, Wânia, Edson, Marcelo, Expedito,",
+   "Sérgio e Wanderson",
+   "Total de Componentes da Direção de Evolução",
+   "50 (cinquenta) componentes",
+   "Principais Passistas Femininos",
+   "Anna Karolina Carvalho, Ênya Christine, Juliana Moraes, Elaine de Oliveira e Rafaela Xavier",
+   "Principais Passistas Masculinos",
+   "Hudson Gaspar (Estandarte de Ouro 2019), Edson Cunha, Pedro Gaspar, Baltazar Júnior e Jairo",
+   "Cruz",
+   "Outras informações julgadas necessárias",
+   "Diretor Geral de Evolução: Moisés Carvalho – Moisés traz em sua bagagem mais de 20 anos de",
+   "vivência na direção de Escolas de Samba. Após 15 anos dirigindo a Unidos do Porto da Pedra e",
+   "uma passagem pela Portela em 2017, chega em 2023 coordenando com maestria seu quinto projeto",
+   "na Vila Isabel.",
+   "Coordenador da Ala de Passistas: Gabriel Castro – Neto de Mestre Telinho da Mangueira e",
+   "afilhado de batismo de João Nogueira, foi o diretor de passistas mais novo da história da Sapucaí",
+   "aos 17 anos, em 2007. Recebeu do jornalista e colunista Hélio Ricardo Rainho o apelido de",
+   "\"Reizinho de Madureira\" e é, também, o 2° Diretor/Coordenador mais premiado do Carnaval,",
+   "destacando-se entre eles: 01 Estandarte de Ouro, 03 S@mbaNet, 02 Troféu SRZD, 02 Troféu Jorge",
+   "Lafond e 03 Troféu Jornal do Sambista. Em 2019, conquistou o Prêmio S@mbaNet de Melhor",
+   "Conjunto de Passistas.",
+   "Nome da Fantasia da Ala de Passistas: Casamento na Roça",
+   "O que representa: Como manda o figurino, o casamento na roça acontece durante os festejos",
+   "juninos. Esse momento tão aguardado em todos os arraiais é uma versão divertida das",
+   "cerimônias matrimoniais e também celebra Santo Antônio, o “santo casamenteiro”. No ritmo da",
+   "dança e das brincadeiras típicas, os noivos fazem a alegria da festa!"
+  ],
+  "conjunto": [],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Alex Neoral e Marcio Jahú",
+   "Coreógrafo(a) e Diretor(a)",
+   "Alex Neoral e Marcio Jahú",
+   "Total de Componentes da",
+   "Componentes Femininos",
+   "Comissão de Frente",
+   "15",
+   "04",
+   "(quinze)",
+   "(quatro)",
+   "Outras informações julgadas necessárias",
+   "Componentes Masculinos",
+   "11",
+   "(onze)",
+   "Comissão de Frente - Êxtase",
+   "A Comissão de Frente representa o êxtase provocado pelo vinho, um estado da alma em que os",
+   "sentidos se desprendem das coisas materiais, um prazer capaz de conduzir os seres à inspiração",
+   "absoluta, de tirá-los do chão e aproximá-los da divindade a quem cultuam. Conta a mitologia",
+   "greco-romana que, por onde o cortejo de Baco, o deus do vinho, caminha, brotam videiras",
+   "carregadas de cachos de uva. Observado por seu preceptor, Sileno, filho de um sátiro com uma",
+   "humana, Baco embriaga sua corte de sátiros (metade homem, metade bode) e ninfas, que dançam",
+   "em frenesi em homenagem à divindade. No enredo da Vila Isabel, Baco se transforma em Momo,",
+   "o Rei do Carnaval. O deus encarrega Momo de conceber uma grande festa, e Sua Majestade,",
+   "entusiasmada, comanda o espetáculo de fé e alegria!",
+   "Sobre os Coreógrafos:",
+   "Alex Neoral: Carioca, iniciou os estudos em dança em 1994. Como bailarino, fez parte de",
+   "importantes companhias, como: Cia de Dança Deborah Colker, Cia Nós da Dança, Grupo Tápias",
+   "e Cia Vacilou Dançou. Em 2000, fundou a Focus Cia de Dança, experimentando suas primeiras",
+   "criações, sendo atualmente uma das companhias mais atuantes do Brasil, já tendo se apresentado",
+   "em mais de 100 cidades brasileiras e países como Alemanha, Itália, Panamá, França, Portugal,",
+   "Estados Unidos, Canadá, México, Costa Rica, Bolívia e Colômbia. Como professor de dança",
+   "contemporânea, ministrou aulas em Washington DC, Canadá, México e na Itália, além de vários",
+   "workshops pelo Brasil. Como coreógrafo convidado, fez inúmeros trabalhos, destacando para o",
+   "City Dance Ensemble de Washington DC, Lamondance em Vancouver, peças inéditas para o",
+   "Teatro Bolshoi no Brasil, Cia Nós da Dança e São Paulo Cia de Dança, além de musicais e peças",
+   "teatrais. Em 2016, sua Cia foi agraciada com a Comenda Ordem do Mérito Cultural, o prêmio",
+   "mais importante do Ministério da Cultura. Em 2017, passou seis meses em Paris, residente na Cité",
+   "des Arts. No Carnaval, Alex atua como coreógrafo de comissões de frente há 13 anos, já tendo",
+   "passado pelas escolas de samba Imperatriz Leopoldinense, Unidos da Tijuca e Unidos do",
+   "Viradouro. Em 2020, fez história na agremiação de Niterói, com a aclamada comissão de frente",
+   "da “sereia”, conquistando diversos prêmios da categoria, como o Estandarte de Ouro. Atualmente,",
+   "Alex está de volta, pela terceira vez, na Unidos de Vila Isabel, comandando a Comissão de Frente",
+   "da terra de Noel, com Marcio Jahú.",
+   "Outras informações julgadas necessárias",
+   "Marcio Jahú: Bailarino carioca formado pelo Centro de Dança Rio e graduado em licenciatura",
+   "em dança pela UniverCidade, em 2004 e 2005, respectivamente. Ingressou na Focus Cia de",
+   "Dança, em 2006, onde atuou por 14 anos, participando de diversas criações de espetáculos e",
+   "turnês pelo Brasil e exterior, dançando em palcos da França, EUA, Alemanha, Panamá, Canadá e",
+   "outros, além de quase todas as capitais brasileiras. Foi indicado como melhor bailarino pelo",
+   "Primeiro Prêmio Cesgranrio de Dança, em 2019, além de indicações e prêmios pela Focus Cia de",
+   "Dança, como Melhor Elenco. Ao lado de Alex Neoral, desde 2009, assina coreografias em",
+   "comissões de frente do Carnaval carioca (atualmente, integram juntos a Unidos de Vila Isabel).",
+   "Marcio é hoje diretor artístico da Focus - Espaço de Criação."
+  ],
+  "casais": [
+   "1º Mestre-Sala",
+   "Marcinho Siqueira",
+   "1ª Porta-Bandeira",
+   "Cristiane Caldas",
+   "2º Mestre-Sala",
+   "Jackson Senhorinho",
+   "2ª Porta-Bandeira",
+   "Bárbara Dionísio",
+   "Outras informações julgadas necessárias",
+   "Idade",
+   "30 anos",
+   "Idade",
+   "38 anos",
+   "Idade",
+   "37 anos",
+   "Idade",
+   "23 anos",
+   "1º Casal de Mestre-Sala e Porta-Bandeira",
+   "Nome da fantasia: Reinado do Desgoverno",
+   "O que representa: O Casal de Mestre-Sala e Porta-Bandeira representam o Reinado do",
+   "Desgoverno, quando eram selecionados membros mais humildes de uma família para tomar o",
+   "lugar da realeza e governar durante o período da Saturnália, festa em homenagem a Saturno, deus",
+   "da agricultura, divindade que simbolizava a igualdade entre os homens. Essa transformação de",
+   "pessoas do povo na realeza, uma subversão da ordem social, é identificada por muitos estudiosos",
+   "como uma das origens do Carnaval. Nos dias de folia, o povo veste a fantasia e vive a magia de se",
+   "transformar no que quiser ser, uma inversão proposital da ordem estabelecida, onde todos podem",
+   "se libertar das restrições impostas pela vida cotidiana.",
+   "Portal da Saturnália",
+   "Outras informações julgadas necessárias",
+   "2º Casal de Mestre-Sala e Porta-Bandeira",
+   "Nome da Fantasia: A Dança Dogon",
+   "O que representa: Os povos africanos Dogon, da região de Mali, celebram seus ancestrais em",
+   "festejos rituais. O Casal da Vila Isabel representa a Dança das Máscaras, realizada para que os",
+   "espíritos dos mortos façam uma boa jornada. Em solo sagrado, dançam com vestes coloridas,",
+   "decoradas com búzios e palha. A Porta-Bandeira traz as máscaras sagradas, que simbolizam a",
+   "conexão entre o Céu e a Terra.",
+   "1º Casal de Mestre-Sala e Porta-Bandeira:",
+   "Marcinho Siqueira: Dando seus primeiros passos na arte do Mestre-Sala na Escola de Mestre",
+   "Manoel Dionísio em 2005, Marcinho estreou na função já em 2006, como segundo Mestre-Sala da",
+   "Unidos de Villa Rica. Em 2007, foi para a União da Ilha, como terceiro Mestre-Sala. De 2008 a 2011,",
+   "desfilou como Mestre-Sala na Tradição. Retornando à União da Ilha, em 2010, como terceiro MestreSala, passa para segundo no Carnaval de 2012, estreando, em 2014, como primeiro Mestre- Sala da",
+   "escola, ao lado de Cristiane Caldas, e ganhando o Estandarte de Ouro de Revelação. Saindo da escola,",
+   "em 2016, Marcinho defendeu a União do Parque Curicica, em 2017, e voltou a dançar com sua atual",
+   "Porta-Bandeira, em 2018 e 2019, na Mocidade Independente de Padre Miguel, ganhando o Prêmio",
+   "Sambanet de Melhor Casal já na estreia. Após um ano na Acadêmicos do Sossego, Marcinho defende o",
+   "pavilhão da Unidos de Vila Isabel, desde o Carnaval de 2022.",
+   "Cristiane Caldas: Iniciando sua trajetória como Porta-Bandeira na Acadêmicos da Abolição e",
+   "Vizinha Faladeira, na década de 1990, Cristiane sobe para o Grupo Especial com a Paraíso do Tuiuti,",
+   "em 2000, e, com apenas 17 anos, ganha o Estandarte de Ouro de Revelação pela escola em 2001.",
+   "Passando pela Portela, de 2002 a 2004, e Caprichosos de Pilares, em 2005, retorna a Paraíso do Tuiuti,",
+   "em 2008. Fez sua primeira passagem pela Mocidade Independente, em 2010, indo para a Porto da",
+   "Pedra, em 2012, e chegando à União da Ilha, em 2013. Na escola, dançou pela primeira vez com",
+   "Marcinho, em 2014, e retornou à Mocidade Independente, em 2016. Nela, reencontrou Marcinho, em",
+   "2018, seguindo junto a ele para a Acadêmicos do Sossego, em 2020. Desde 2022, Cristiane está na",
+   "Unidos de Vila Isabel, defendendo o pavilhão da branca e azul de Noel.",
+   "Outras informações julgadas necessárias",
+   "Coreógrafa do 1º Casal de Mestre-Sala e Porta-Bandeira: Ana Formighieri – Coreógrafa,",
+   "professora e bailarina, Ana é formada em dança pela UFRJ e pós-graduada em Conscientização do",
+   "Movimento pela Faculdade Angel Vianna, tendo formação técnica nas modalidades jazz, balé",
+   "clássico e dança contemporânea. Fez parte da Cia Nós da Dança, sob direção de Regina Sauer, por",
+   "10 anos, participando como bailarina de shows e programas de televisão. Foi também assistente de",
+   "ensaios na Focus Cia de Dança, de Alex Neoral, e, desde 2015, é integrante da comissão artística",
+   "do Sindicato dos Profissionais de Dança do Rio de Janeiro. No Carnaval, participou de comissões",
+   "de frente como intérprete e assistente de coreógrafos. Já coreografou carros e alas em diferentes",
+   "escolas do Grupo Especial e do Grupo de Acesso. Há 10 anos, desenvolve um reconhecido trabalho",
+   "de coreografia e preparação corporal/artística para casais de Mestre-Sala e Porta-Bandeira. Nesse",
+   "trajeto, conquistou importantes prêmios, notas máximas e reconhecimento junto aos casais com os",
+   "quais trabalhou. Desde 2017, prepara o primeiro casal da Unidos de Vila Isabel e, na jornada",
+   "intensa de cada Carnaval, acredita que, compartilhando sua experiência e unindo forças, se",
+   "alcança o melhor resultado. Para isso, em 2023, o trabalho de Ana Formighieri com Cristiane",
+   "Caldas e Marcinho Siqueira traz para a Avenida uma apresentação que se fundamenta em uma",
+   "dança que se preocupa em lapidar o talento do casal, buscando acabamento impecável e qualidade",
+   "técnica, sem deixar de se preocupar com a majestosa e tradicional forma de dançar o bailado do",
+   "Mestre-Sala e da Porta-Bandeira apresentando seu pavilhão!"
+  ],
+  "complementares": [
+   "Vice-Presidente de Carnaval",
+   "Diretor Geral de Carnaval",
+   "Moisés Carvalho",
+   "Outros Diretores de Carnaval",
+   "Responsável pela Ala das Crianças",
+   "Total de Componentes da",
+   "Quantidade de Meninas",
+   "Quantidade de Meninos",
+   "Ala das Crianças",
+   "Responsável pela Ala das Baianas",
+   "Vera",
+   "Total de Componentes da",
+   "Baiana mais Idosa",
+   "Baiana mais Jovem",
+   "Ala das Baianas",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "70",
+   "Clementina Ricardo Augusto",
+   "Geisa Anacleto",
+   "(setenta)",
+   "(87 anos)",
+   "(27 anos)",
+   "Responsável pela Velha-Guarda",
+   "Cheila Rangel",
+   "Total de Componentes da",
+   "Componente mais Idoso",
+   "Componente mais Jovem",
+   "Velha-Guarda",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "70",
+   "Terezinha de Jesus",
+   "Suely Fernandes da Silveira",
+   "(setenta)",
+   "Cardoso",
+   "(62 anos)",
+   "(91 anos)",
+   "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)",
+   "Martinho da Vila (Presidente de Honra) e Sabrina Sato",
+   "Outras informações julgadas necessárias"
+  ],
+  "profissionais": []
+ },
+ "links": {},
+ "modelo": "ficha",
+ "noite": "segunda",
+ "noiteNome": "Segunda-feira",
+ "ordem": 3,
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-segunda-carnaval-2023.pdf"
+}

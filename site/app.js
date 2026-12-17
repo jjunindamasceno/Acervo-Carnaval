@@ -254,12 +254,13 @@ async function renderCidade(cid, anos) {
     <h2 class="label">${esc(k.nome)}</h2>
     ${idxs.slice().reverse().map(([a, i]) => {
       const esc_ = i.noites.flatMap(n => n.escolas);
-      const camp = esc_.find(e => e.slug === campeas[a]);
+      const cs = [].concat(campeas[a] || []), camps = cs.map(sl => esc_.find(e => e.slug === sl)).filter(Boolean);
+      const camp = camps.length ? { ...camps[0], nome: camps.map(c => c.nome).join(" e ") } : null; /* 2017: título dividido */
       return `
       <a class="year-row so-campea" href="#/${a}">
         <span class="year-num">${a}</span>
         
-        ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>Campeã</small><strong>${esc(camp.nome)}</strong></span>` : `<span></span>`}
+        ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${esc(camp.nome)}</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; }).join("")}
   </section>`).join("") : `<p class="lead" style="margin-top:28px">Os carnavais de ${esc(cid.nome)} ainda não foram adicionados ao acervo.</p>`}`;
@@ -579,7 +580,7 @@ function pSinopse(e) {
   const sin = e.sinopse.length ? e.sinopse : e.historico;
   const hist = e.sinopse.length ? e.historico : [];
   return `
-  <div class="sec-head"><h2>Sinopse</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
+  <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : "Histórico do enredo"}</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`}</div>
   ${source(e, e.paginas.sinopse || e.paginas.historico)}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
@@ -622,7 +623,9 @@ function pCards(e, tab) {
 function pCasais(e) {
   return `
   <div class="sec-head"><h2>Mestre-sala e porta-bandeira</h2></div>
-  <div class="cards">${e.casais.map((c, i) => card(e, c, "casais", i)).join("") || `<p class="empty">Não identificado.</p>`}</div>
+  ${e.casais.length ? `<div class="cards">${e.casais.map((c, i) => card(e, c, "casais", i)).join("")}</div>`
+    : e.ficha.casais && e.ficha.casais.length ? `<div class="reading">${toPara(reflow(e.ficha.casais))}</div>${source(e, e.paginas.casais)}`
+    : `<p class="empty">Não identificado.</p>`}
   <div class="sec-head"><h2>Comissão de frente</h2></div>
   <div class="reading" data-read="comissao" data-title="Comissão de frente · ${esc(e.nome)}">${toPara(reflow(e.ficha.comissao))}</div>
   ${source(e, e.paginas.comissao)}`;
@@ -681,7 +684,7 @@ function pFicha(e) {
   const box = (t, lines) => lines && lines.length ? `<div class="ficha"><h3>${t}</h3><pre>${esc(lines.join("\n"))}</pre></div>` : "";
   return `
   <div class="sec-head"><h2>Ficha técnica</h2>${pdfLink(e, e.paginas.bateria)}</div>
-  <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Profissionais da escola", f.profissionais)}</div>
+  <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Conjunto", f.conjunto)}${box("Informações complementares", f.complementares)}${box("Profissionais da escola", f.profissionais)}</div>
   ${source(e, e.paginas.bateria)}`;
 }
 function pJurados(e) {

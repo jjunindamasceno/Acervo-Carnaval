@@ -1,0 +1,188 @@
+{
+ "ano": 2017,
+ "fonte": "LIESA – Livro Abre-Alas 2017",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Carnavaleidoscópio Tropifágico",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2017/paraiso-do-tuiuti/capa.webp",
+     "ordem": 1,
+     "nAlas": 45,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Ivete do rio ao Rio",
+     "carnavalesco": "Fabio Ricardo",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2017/grande-rio/capa.webp",
+     "ordem": 2,
+     "nAlas": 41,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Xingu, o clamor que vem da Floresta",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2017/imperatriz-leopoldinense/capa.webp",
+     "ordem": 3,
+     "nAlas": 30,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "O Som da Cor",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2017/vila-isabel/capa.webp",
+     "ordem": 4,
+     "nAlas": 34,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "A Divina Comédia do Carnaval",
+     "carnavalesco": "Renato Lage e Márcia Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2017/salgueiro/capa.webp",
+     "ordem": 5,
+     "nAlas": 34,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "A Virgem dos Lábios de Mel – Iracema",
+     "carnavalesco": "Laíla, Fran Sérgio, Bianca Behrends, Victor Santos, André Cezari, Cristiano Bara, Rodrigo Pacheco, Wladimir Morellembaum, Brendo Vieira, Gabriel Mello, Adriane Lins e Léo Mídia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2017/beija-flor/capa.webp",
+     "ordem": 6,
+     "nAlas": 33,
+     "nAlegorias": 7
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Nzara Ndembu – Glória ao Senhor Tempo",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2017/uniao-da-ilha/capa.webp",
+     "ordem": 1,
+     "nAlas": 31,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Onisuáquimalipanse",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": "img/2017/sao-clemente/capa.webp",
+     "ordem": 2,
+     "nAlas": 31,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "As mil e uma noites de uma ‘Mocidade’ prá lá de Marrakesh",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2017/mocidade/capa.webp",
+     "ordem": 3,
+     "nAlas": 27,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Música na Alma, Inspiração de uma Nação",
+     "carnavalesco": "Mauro Quintaes, Annik Salmon, Hélcio Paim e Marcus Paulo",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2017/unidos-da-tijuca/capa.webp",
+     "ordem": 4,
+     "nAlas": 35,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Quem nunca sentiu o corpo arrepiar ao ver esse rio passar...",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2017/portela/capa.webp",
+     "ordem": 5,
+     "nAlas": 36,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Só com a ajuda do Santo",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2017/mangueira/capa.webp",
+     "ordem": 6,
+     "nAlas": 32,
+     "nAlegorias": 11
+    }
+   ]
+  }
+ ]
+}

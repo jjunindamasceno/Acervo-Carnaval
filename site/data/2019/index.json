@@ -1,0 +1,216 @@
+{
+ "ano": 2019,
+ "fonte": "LIESA – Livro Abre-Alas 2019",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "O que é , o que é?",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2019/imperio-serrano/capa.webp",
+     "ordem": 1,
+     "nAlas": 31,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Viraviradouro!",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2019/viradouro/capa.webp",
+     "ordem": 2,
+     "nAlas": 32,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Quem nunca...? Que atire a primeira pedra",
+     "carnavalesco": "Renato Lage e Marcia Lage",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2019/grande-rio/capa.webp",
+     "ordem": 3,
+     "nAlas": 41,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Xangô",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2019/salgueiro/capa.webp",
+     "ordem": 4,
+     "nAlas": 30,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Quem Não Viu, Vai Ver – As Fábulas do Beija-Flor",
+     "carnavalesco": "Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2019/beija-flor/capa.webp",
+     "ordem": 5,
+     "nAlas": 42,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Me dá um dinheiro aí",
+     "carnavalesco": "Mário Monteiro e Kaká Monteiro",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2019/imperatriz-leopoldinense/capa.webp",
+     "ordem": 6,
+     "nAlas": 35,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Cada macaco no seu galho. Ó, meu Pai, me dê o pão que eu não morro de fome!",
+     "carnavalesco": "Annik Salmon, Fran Sérgio, Hélcio Paim e Marcus Paulo",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2019/unidos-da-tijuca/capa.webp",
+     "ordem": 7,
+     "nAlas": 40,
+     "nAlegorias": 5
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "E o samba sambou",
+     "carnavalesco": "Jorge Luiz Silveira",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": "img/2019/sao-clemente/capa.webp",
+     "ordem": 1,
+     "nAlas": 29,
+     "nAlegorias": 5
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Em nome do Pai, do Filho e dos Santos, a Vila canta a cidade de Pedro",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2019/vila-isabel/capa.webp",
+     "ordem": 2,
+     "nAlas": 37,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Na Madureira moderníssima, hei sempre de ouvir cantar uma Sabiá",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2019/portela/capa.webp",
+     "ordem": 3,
+     "nAlas": 31,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "A Peleja Poética entre Rachel e Alencar no Avarandado do Céu",
+     "carnavalesco": "Severo Luzardo Filho",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2019/uniao-da-ilha/capa.webp",
+     "ordem": 4,
+     "nAlas": 29,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "O Salvador da Pátria",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2019/paraiso-do-tuiuti/capa.webp",
+     "ordem": 5,
+     "nAlas": 40,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "História pra ninar gente grande",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2019/mangueira/capa.webp",
+     "ordem": 6,
+     "nAlas": 29,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Eu sou o Tempo. Tempo é Vida",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2019/mocidade/capa.webp",
+     "ordem": 7,
+     "nAlas": 29,
+     "nAlegorias": 6
+    }
+   ]
+  }
+ ]
+}

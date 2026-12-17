@@ -4,12 +4,14 @@
 Uso: python3 extract.py <dir_com_pdfs_txt_imgs> <dir_site> <ano>
 Espera em <dir>: {noite}.raw.txt (pdftotext sem -layout), imgs/{noite}/i-PPP-NNN.ext
 e imgs/{noite}.list (pdfimages -list).
+As noites e os endereços dos PDFs de cada ano estão em tools/livros.json.
 """
 import json, os, re, shutil, sys, unicodedata
 
 SRC, SITE, ANO = sys.argv[1], sys.argv[2], sys.argv[3]
-PDF_URL = "https://liesa.org.br/downloads/carnaval/{noite}{ano}.pdf"
-NOITES = [("domingo", "Domingo"), ("segunda", "Segunda-feira"), ("terca", "Terça-feira")]
+LIVROS = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "livros.json")))
+NOITES = [(n["id"], n["nome"]) for n in LIVROS[ANO]]
+PDFS = {n["id"]: n["pdf"] for n in LIVROS[ANO]}
 
 ESCOLAS = {  # chave: trecho do nome no livro -> (nome, slug, cores)
     "niter": ("Acadêmicos de Niterói", "academicos-de-niteroi", None),
@@ -24,7 +26,19 @@ ESCOLAS = {  # chave: trecho do nome no livro -> (nome, slug, cores)
     "vila isabel": ("Unidos de Vila Isabel", "vila-isabel", ["#1f4fa8", "#ffffff"]),
     "grande rio": ("Acadêmicos do Grande Rio", "grande-rio", ["#0b7a3b", "#c8102e"]),
     "salgueiro": ("Acadêmicos do Salgueiro", "salgueiro", ["#c8102e", "#ffffff"]),
+    "unidos de padre miguel": ("Unidos de Padre Miguel", "unidos-de-padre-miguel", ["#c8102e", "#ffffff"]),
+    "estacio": ("Estácio de Sá", "estacio-de-sa", ["#c8102e", "#ffffff"]),
+    "imperio serrano": ("Império Serrano", "imperio-serrano", ["#0b7a3b", "#ffffff"]),
+    "porto da pedra": ("Unidos do Porto da Pedra", "porto-da-pedra", ["#c8102e", "#ffffff"]),
+    "sao clemente": ("São Clemente", "sao-clemente", ["#e8b60c", "#000000"]),
+    "uniao da ilha": ("União da Ilha do Governador", "uniao-da-ilha", ["#1f4fa8", "#c8102e"]),
+    "renascer": ("Renascer de Jacarepaguá", "renascer-de-jacarepagua", ["#1f4fa8", "#ffffff"]),
+    "inocentes": ("Inocentes de Belford Roxo", "inocentes-de-belford-roxo", ["#1f4fa8", "#c8102e"]),
+    "imperio da tijuca": ("Império da Tijuca", "imperio-da-tijuca", ["#0b7a3b", "#ffffff"]),
+    "padre miguel": ("Mocidade Independente de Padre Miguel", "mocidade", ["#0b7a3b", "#ffffff"]),
 }
+# ordem importa: "imperio da tijuca" antes de "tijuca"; "padre miguel" cobre o nome partido em 2024
+ESCOLAS = dict(sorted(ESCOLAS.items(), key=lambda kv: -len(kv[0])))
 
 META = re.compile(r"^(respons(a|á)vel|responsavel|resposavel|mestre de bateria|cria(cao|ção)|confec|nome d(a|o)|carnavalesc|equipe de cria|aderecista|projetista|figurin|escultor)")
 
@@ -34,6 +48,9 @@ def norm(s):
 def clean_lines(page):
     ls = [l.strip() for l in page.split("\n")]
     ls = [l for l in ls if l]
+    # livros até 2024 repetem no topo "ABRE-ALAS  G.R.E.S. <ESCOLA>"
+    if ls and norm(ls[0]).startswith("abre-alas"):
+        ls.pop(0)
     while ls and re.fullmatch(r"\d{1,3}", ls[-1]):
         ls.pop()
     return ls
@@ -113,13 +130,13 @@ def main():
     for ordem_noite, (noite, nome_noite) in enumerate(NOITES):
         pages = open(os.path.join(SRC, noite + ".raw.txt")).read().split("\f")
         objs, files = load_images(noite)
-        starts = [i for i, p in enumerate(pages) if p.startswith("G.R.E.S.")]
+        starts = [i for i, p in enumerate(pages) if is_start(p)]
         bounds = list(zip(starts, starts[1:] + [len(pages)]))
-        noite_entry = {"id": noite, "nome": nome_noite, "pdf": PDF_URL.format(noite=noite, ano=ANO), "escolas": []}
+        noite_entry = {"id": noite, "nome": nome_noite, "pdf": PDFS[noite], "escolas": []}
         for pos, (s, e) in enumerate(bounds):
             esc = parse_school(pages, s, e, objs, files, noite, out_img)
             esc["noite"] = noite; esc["noiteNome"] = nome_noite; esc["ordem"] = pos + 1
-            esc["pdf"] = PDF_URL.format(noite=noite, ano=ANO)
+            esc["pdf"] = PDFS[noite]
             json.dump(esc, open(os.path.join(out_data, esc["slug"] + ".json"), "w"), ensure_ascii=False, indent=1)
             noite_entry["escolas"].append({k: esc[k] for k in ("slug", "nome", "enredo", "carnavalesco", "cores", "capa", "ordem")}
                                           | {"nAlas": len(esc["fantasias"]), "nAlegorias": len(esc["alegorias"])})
@@ -129,15 +146,26 @@ def main():
         index["noites"].append(noite_entry)
     json.dump(index, open(os.path.join(out_data, "index.json"), "w"), ensure_ascii=False, indent=1)
 
+def is_start(p):
+    ls = [l.strip() for l in p.split("\n") if l.strip()]
+    return bool(ls) and ls[0].startswith("G.R.E.S") and any(norm(l) == "presidente" for l in ls[1:10])
+
 def parse_school(pages, s, e, objs, files, noite, out_img):
     first = clean_lines(pages[s])
-    nome_livro = " ".join(first[1:first.index("PRESIDENTE")]) if "PRESIDENTE" in first else first[1]
-    presidente = first[first.index("PRESIDENTE") + 1] if "PRESIDENTE" in first else ""
-    key = next(k for k in ESCOLAS if k in norm(nome_livro))
-    nome, slug, cores = ESCOLAS[key]
-    enr = clean_lines(pages[s + 2])
+    pi_ = next((i for i, l in enumerate(first) if norm(l) == "presidente"), None)
+    nome_livro = " ".join(first[1:pi_]) if pi_ else first[1]
+    presidente = first[pi_ + 1] if pi_ and pi_ + 1 < len(first) and not first[pi_ + 1].isdigit() else ""
+    nl = re.sub(r"\s+", " ", norm(nome_livro)); nl_compacto = nl.replace(" ", "")
+    key = next((k for k in ESCOLAS if k in nl or k.replace(" ", "") in nl_compacto), None)
+    if key:
+        nome, slug, cores = ESCOLAS[key]
+    else:
+        nome = nome_livro.title(); slug = re.sub(r"[^a-z0-9]+", "-", nl).strip("-"); cores = None
+        print("  escola fora da lista:", nome_livro)
+    ep = next((p for p in range(s + 1, min(s + 5, e)) if any(norm(l).startswith("carnavalesc") for l in clean_lines(pages[p]))), s + 2)
+    enr = clean_lines(pages[ep])
     ci = next((i for i, l in enumerate(enr) if norm(l).startswith("carnavalesc")), len(enr))
-    enredo = " ".join(enr[:ci]).strip(' "“”')
+    enredo = re.sub(r"\s+", " ", " ".join(enr[:ci])).strip(' "“”')
     carnavalesco = " ".join(enr[ci + 1:])
     img_dir = os.path.join(out_img, slug); os.makedirs(img_dir, exist_ok=True)
     seen = set()
@@ -153,14 +181,14 @@ def parse_school(pages, s, e, objs, files, noite, out_img):
             res.append({"src": f"img/{ANO}/{slug}/{dst}", "w": w, "h": h})
         return res
 
-    capa = page_imgs(s); logo = page_imgs(s + 2)
+    capa = page_imgs(s); logo = page_imgs(ep)
     sec = {k: [] for k in ("historico", "sinopse", "justificativa", "pesquisa", "justSamba", "bateria",
                            "harmonia", "evolucao", "comissao", "profissionais")}
     sec_pages = {}
     alegorias, fantasias, casais, roteiro = [], [], [], []
     samba_lines = []
     cur = None; card = None
-    for pi in range(s + 3, e):
+    for pi in range(ep + 1, e):
         ls = clean_lines(pages[pi])
         c = classify(ls)
         if c: cur = c; card = None

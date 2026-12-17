@@ -1,0 +1,188 @@
+{
+ "ano": 2024,
+ "fonte": "LIESA – Livro Abre-Alas 2024",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-domingo-carnaval-2024.pdf",
+   "escolas": [
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Lunário Perpétuo: A Profética do Saber Popular",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2024/porto-da-pedra/capa.webp",
+     "ordem": 1,
+     "nAlas": 31,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Um delírio de Carnaval na Maceió de Rás Gonguila",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2024/beija-flor/capa.webp",
+     "ordem": 2,
+     "nAlas": 21,
+     "nAlegorias": 15
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Hutukara",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2024/salgueiro/capa.webp",
+     "ordem": 3,
+     "nAlas": 20,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Nosso destino é ser Onça",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2024/grande-rio/capa.webp",
+     "ordem": 4,
+     "nAlas": 56,
+     "nAlegorias": 20
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "O Conto de Fados",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2024/unidos-da-tijuca/capa.webp",
+     "ordem": 5,
+     "nAlas": 22,
+     "nAlegorias": 5
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "COM A SORTE VIRADA PARA A LUA SEGUNDO O TESTAMENTO DA CIGANA ESMERALDA",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2024/imperatriz-leopoldinense/capa.webp",
+     "ordem": 6,
+     "nAlas": 17,
+     "nAlegorias": 7
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-segunda-carnaval-2024.pdf",
+   "escolas": [
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Pede caju que dou... Pé de caju que dá!",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2024/mocidade/capa.webp",
+     "ordem": 1,
+     "nAlas": 11,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Um Defeito de Cor",
+     "carnavalesco": "André Rodrigues e Antônio Gonzaga",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2024/portela/capa.webp",
+     "ordem": 2,
+     "nAlas": 12,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Gbalá – Viagem ao Templo da Criação",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2024/vila-isabel/capa.webp",
+     "ordem": 3,
+     "nAlas": 33,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "A NEGRA VOZ DO AMANHÃ",
+     "carnavalesco": "Guilherme Estevão e Annik Salmon",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2024/mangueira/capa.webp",
+     "ordem": 4,
+     "nAlas": 29,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Glória ao Almirante Negro!",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2024/paraiso-do-tuiuti/capa.webp",
+     "ordem": 5,
+     "nAlas": 47,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Arroboboi Dangbé",
+     "carnavalesco": "Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2024/viradouro/capa.webp",
+     "ordem": 6,
+     "nAlas": 34,
+     "nAlegorias": 8
+    }
+   ]
+  }
+ ]
+}

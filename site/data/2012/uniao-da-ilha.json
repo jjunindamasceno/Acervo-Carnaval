@@ -1,0 +1,1254 @@
+{
+ "nome": "União da Ilha do Governador",
+ "slug": "uniao-da-ilha",
+ "nomeLivro": "UNIÃO DA ILHA DO GOVERNADOR",
+ "presidente": "Sidney Filardi",
+ "cores": [
+  "#1f4fa8",
+  "#c8102e"
+ ],
+ "enredo": "De Londres ao Rio: Era Uma Vez... Uma Ilha.",
+ "carnavalesco": "Alex de Souza",
+ "capa": "img/2012/uniao-da-ilha/capa.webp",
+ "logo": null,
+ "paginaInicial": 45,
+ "paginaFinal": 86,
+ "paginas": {
+  "pesquisa": 49,
+  "historico": 51,
+  "justificativa": 53,
+  "roteiro": 55,
+  "alegorias": 60,
+  "fantasias": 66,
+  "samba": 76,
+  "bateria": 79,
+  "harmonia": 80,
+  "evolucao": 81,
+  "conjunto": 82,
+  "comissao": 83,
+  "casais": 85,
+  "sinopse": 51
+ },
+ "historico": [
+  "Era uma vez, uma Ilha... Onde vivia um povo valente e guerreiro. Um dia, apesar de ser defendida com bravura, um grande império a conquistou. O imperador invasor fundou uma cidade que cresceria até se tornar uma das mais importantes do mundo.",
+  "Capital de um país e depois de um reino que se tornaria unido. Sua história é feita de reis e rainhas, príncipes e princesas, e de heróis errantes.",
+  "Nobres cavaleiros cruzaram terras para defender a sua fé. Vestidos e armados com as armas de um santo guerreiro e com sua cruz estampada na bandeira, seguiram em sua saga de bravos, pondo sob as patas de seus fiéis ginetes o mais temível dragão. (1) Nesta terra, a fantasia e a realidade se confundem. Em sua tradição, narram contos onde espadas são encantadas e cálices são sagrados. Histórias de távolas redondas, fiéis escudeiros e magos a serviço de um só Rei.",
+  "Nos palcos encenam histórias de amores impossíveis, comédias, dramas e tragédias. Onde nesta noite de verão, há somente uma questão: ser ou não ser? Nas ambições por um trono, até as “rosas” guerreiam. (2)",
+  "Em uma era dourada, conquistaram os mares e a Coroa aliou-se a corsários e piratas em busca de inesgotáveis tesouros. Dominaram por séculos boa parte do planeta. Lançaram, sob a ótica da ciência, um novo olhar sobre fatos naturais e a todo vapor se tornaram condutores revolucionários, pondo o progresso nos trilhos e no campo do pensamento. Publicaram temas que nos deram arrepios e nos levaram a um delirante país das Seus artistas brilharam nas telas e sob as luzes da ribalta. Com suingue (3) encurtaram medidas, mudaram comportamentos e deram uma chance à paz e ao amor.",
+  "Inventaram com a bola nos pés a nossa maior paixão.",
+  "Hoje convidam a todos para um encontro onde pessoas do mundo inteiro mostram o que é superação, exaltando a cultura de paz. Saudemos aqueles que ultrapassam seus limites e dentre esses os nossos patrícios que sempre nos enchem de orgulho.",
+  "Era uma vez... A nossa Ilha, onde também vive um povo valente e guerreiro, que defende com bravura sua bandeira. Que todo ano vem para conquistar o coração de um lugar que cresceu até se tornar um dos mais importantes da terra e que em breve será o próximo anfitrião. A Ilha é a pista para esse sonho aterrissar e a porta de entrada das nossas vitórias. Nessa grande paródia carnavalesca, vamos adiantar os ponteiros do relógio e imaginar que a festa é aqui e agora. Acender a chama da paixão, incendiar de alegria toda a cidade e renovar as esperanças.",
+  "Contos de fadas são como o carnaval, e sempre nos levam ao imaginário, sendo assim, esta história não poderia terminar diferente: “E viveremos felizes para sempre”. Alex de Souza",
+  "Carnavalesco",
+  "(1) Referência á oração de São Jorge, Padroeiro da Inglaterra.",
+  "(2) Citações ás peças de Willian Shakespeare. O maior dramaturgo de língua inglesa. (3) Swinging London foi uma expressão utilizada nos anos 60 para descrever a vanguarda londrina. Swinging representaria algo com arrojo, moderno, etc. Alex de Souza",
+  "Carnavalesco"
+ ],
+ "sinopse": [],
+ "justificativa": [
+  "“Once upon a time”, ou “ERA UMA VEZ”... É a forma mais popular, desde 1380, de iniciar histórias em língua inglesa. E se tornou convencional na abertura de narrativas a partir de 1600, da mesma forma que terminam com um: “E VIVERAM FELIZES PARA SEMPRE”. Prevalecem em contos de fadas para crianças e na tradição oral de recontar mitos, fábulas e folclore.",
+  "A cada quatro anos o mundo se une para o grande momento do esporte e para celebrar a paz. A cidade anfitriã faz em sua abertura uma representação artística de sua história e sua cultura. No ano de 2012, Londres será a sede desse evento.",
+  "A União da Ilha fará uma versão bem carioca e carnavalesca dessa festa. E também uma contagem regressiva para os jogos olímpicos do Rio de Janeiro.",
+  "Em vermelho, branco e azul, as mesmas cores do Reino Unido, a Ilha falará da Ilha que sambará ao batuque da Ilha. Saint George, padroeiro da Inglaterra, estará ao lado de São Sebastião do Rio de Janeiro, ambos padroeiros da nossa escola.",
+  "O fogo que atravessou nosso último carnaval nos uniu, assim como o fogo olímpico une as nações. Superamos as dificuldades, assim como cada atleta supera seus limites para atingir o pódio.",
+  "Era uma vez uma Ilha feita de alegria e muito samba que vai contar histórias de outra Ilha. Incendiando a avenida misturando irreverência e tradição, vamos acender a pira com o fogo da paixão e transformação. Foi dada a partida! A festa vai começar!!!",
+  "1º Setor: Grandes símbolos celtas e romanos marcarão o primeiro setor da escola cuja função é elucidar a formação étnica e cultural da Inglaterra que foi baseada na fusão da cultura “bárbara” e romana.",
+  "2º Setor: As histórias de cavalaria e aventura que sempre nortearam o imaginário medieval da Inglaterra serão explicitadas neste setor.",
+  "3º Setor: Neste setor será mostrada a ERA DE OURO ELIZABETANA, com o teatro de Shakespeare, a vitória sobre a até então “Invencível Armada” espanhola de Felipe II, o Corsário Francis Drake e o início das conquistas ultramarinas.",
+  "4º Setor: A conseqüência da Era de Ouro inglesa foi a supremacia da Inglaterra sobre o globo. Neste setor serão evidenciadas as colônias inglesas pelos cinco continentes. 5º Setor: A Revolução Industrial em sua segunda fase, durante o período vitoriano e as conseqüências deste fato histórico para o mundo estarão presentes neste setor através dos ícones das ciências e literatura.",
+  "6º Setor: A contemporaneidade inglesa a partir de finais do século XX será mostrada neste setor. Os emblemáticos símbolos dos Beatles e de toda a cultura pop inglesa serão aqui elucidados.",
+  "7º Setor: O link entre as olimpíadas de Londres de 2012 para as do Rio em 2016 serão exaltados nesse setor."
+ ],
+ "pesquisa": [
+  "Enredo",
+  "“De Londres ao Rio: Era Uma Vez... Uma Ilha.”",
+  "Carnavalesco",
+  "Alex de Souza",
+  "Autor(es) do Enredo",
+  "Alex de Souza",
+  "Autor(es) da Sinopse do Enredo",
+  "Alex de Souza",
+  "Elaborador(es) do Roteiro do Desfile",
+  "Alex de Souza",
+  "Livro",
+  "Autor",
+  "Editora",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "01",
+  "História de",
+  "Inglaterra",
+  "Maurois, Andre",
+  "Pongetti",
+  "1959",
+  "Todas",
+  "02",
+  "História dos Povos",
+  "de Língua Inglesa",
+  "Vol. 01",
+  "Churchill,",
+  "Winston S.",
+  "Ibrasa",
+  "2005",
+  "Todas",
+  "03",
+  "Elizabeth I",
+  "Marcus, Leah;",
+  "Muller, Janel M.",
+  "University of",
+  "Chicago Press",
+  "2000",
+  "Todas",
+  "04",
+  "O Teatro Inglês da",
+  "Idade Média até",
+  "Shakespeare",
+  "Stevens, Kera",
+  "Global",
+  "2008",
+  "Todas",
+  "05",
+  "Pensamento",
+  "Vitoriano: Uma",
+  "Antologia de",
+  "Textos",
+  "Furtado, Felipe;",
+  "Malafaia, Maria",
+  "Tereza",
+  "Edições 70-Brasil",
+  "2010",
+  "Todas",
+  "Outras informações julgadas necessárias",
+  "Pesquisa:",
+  "Alex de Souza (Carnavalesco) e Handerson Big (Historiador).",
+  "Assistentes de Carnavalesco:",
+  "Renato Silva (Graduando em Arquitetura UFRJ)",
+  "Fernando Genuma (Designer Gráfico)",
+  "Outras informações julgadas necessárias",
+  "Vídeos Consultados:",
+  " MONTY PYTHON, EM BUSCA DO CÁLICE SAGRADO – Dir. Terry Gilliam, ano 1974;",
+  " ORLANDO, “A Mulher Imortal” – Dir. Sally Potter, ano 1992;",
+  " ELIZABETH – Dir. Shekhar Kapur, ano 1998;",
+  " SONHO DE UMA NOITE DE VERÃO – Dir. Michael Hoffman, ano 1999;",
+  " A RAINHA – Dir. Stephen Frears, ano 2006;",
+  " ELIZABETH, THE GOLDEN AGE – Dir. Shekhar Kapur, ano 2007;",
+  " A JOVEM RAINHA VITÓRIA – Dir. Jean-Marc Vallée, ano 2009.",
+  "Sites Consultados:",
+  " http://en.wikipedia.org/wiki/Roman_London",
+  " http://en.wikipedia.org/wiki/History_of_London",
+  " http://pt.wikipedia.org/wiki/Hist%C3%B3ria_de_Londres",
+  " http://pt.wikipedia.org/wiki/Inglaterra",
+  " http://pt.wikipedia.org/wiki/Cultura_da_Inglaterra",
+  " http://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_Inglaterra",
+  " http://pt.wikipedia.org/wiki/Reino_Unido",
+  " http://www.anglobilia.com/legends.html",
+  " http://www.anglobilia.com/legends/arthur .html",
+  " http://www.anglobilia.com/legends/hood.html",
+  " http://www.anglobilia.com/legends/stgeorge.html",
+  " http://tsaraciganopablo.blogspot.com/2009/07/o-homem-verde-celta-um-espirito-das.html",
+  " http://pt.wikipedia.org/wiki/Andrew_Lloyd_Webber",
+  " http://www.misteriosantigos.com/avalon_glas.htm",
+  " http://www.culturainglesasp.com.br/wps/portal/festival/anteriores/detalhe?",
+  " WCM_GLOBAL_CONTEXT=/wps/wcm/connect/cultura_festival/festival/pr ogramacao/",
+  "3653908044c7f850966efffcf05cb349#",
+  " http://pt.wikipedia.org/wiki/Alice_no_Pa%C3%ADs_das_Maravilhas",
+  " http://pt.wikipedia.org/wiki/Isabel_I_de_Inglaterra",
+  " http://pt.wikipedia.org/wiki/William_Shakespeare",
+  " http://pt.wikipedia.org/wiki/Isaac_Newton",
+  " http://pt.wikipedia.org/wiki/Imp%C3%A9rio_Brit%C3%A2nico",
+  " http://pt.wikipedia.org/wiki/Swinging_London",
+  " http://pt.wikipedia.org/wiki/Union_Jack",
+  " http://www.tribal-celtic-tattoo.com/MYTHS2.htm",
+  " http://pt.shvoong.com/humanities/history/1688681-claudio-imperador/",
+  " http://pt.wikipedia.org/wiki/Grande_Exposi%C3%A7%C3%A3o",
+  " http://pt.wikipedia.org/wiki/S%C3%A3o_Jorge",
+  " http://pt.wikipedia.org/wiki/Guerra_das_Rosas",
+  " http://pt.wikipedia.org/wiki/Walter_Raleigh",
+  " http://pt.wikipedia.org/wiki/Santo_Graal",
+  " http://pt.wikipedia.org/wiki/Templ%C3%A1rios",
+  " http://pt.wikipedia.org/wiki/Jos%C3%A9_de_Arimateia",
+  " http://pt.wikipedia.org/wiki/100_Greatest_Britons"
+ ],
+ "roteiro": [],
+ "roteiroTexto": [
+  "Comissão de Frente",
+  "DEUS SALVE A ILHA",
+  "Ala 01 – Alegria Insulana (Coreografada)",
+  "“GUARDA MONTADA”",
+  "Tripé 01",
+  "PORTAL DO TEMPO",
+  "Ala 02 – Melodia (Comunidade)",
+  "GUERREIROS CELTAS – OS",
+  "HOOLIGANS DO PASSADO",
+  "Destaque de Chão",
+  "Mariana Souza",
+  "GUERREIRA CELTA",
+  "Abre Alas",
+  "LONDINIUM AUGUSTA – A",
+  "BRITÂNIA ROMANA",
+  "Ala 03 – Show da Ilha",
+  "CAVALEIROS CRUZADOS",
+  "Ala 04 – Alegrilha",
+  "SANTO GRAAL",
+  "Guardiões",
+  "CAVALEIROS",
+  "TEMPLÁRIOS",
+  "1º Casal de Mestre Sala e Porta Bandeira",
+  "Ronaldinho e Verônica",
+  "A PELEJA DO SANTO GUERREIRO",
+  "Ala 05 – Guerreiros da Ilha",
+  "MERLIN, O DRUÍDA",
+  "Ala 06 – Xodó da Ilha",
+  "ROBIN HOOD",
+  "55",
+  "Guardiões",
+  "CAVALEIROS",
+  "TEMPLÁRIOS",
+  "Destaques de Chão",
+  "Ingrid Correia e Kiko Alves",
+  "VIL ENCARNADO",
+  "Alegoria 02",
+  "SOB A PROTEÇÃO DO PADROEIRO",
+  "Grupo Coreografado (Big da Ilha)",
+  "ROMEU, JULIETA E A TRAGÉDIA",
+  "Ala 07 – Big da Ilha (Coreografada)",
+  "O BAILE DOS CAPULETOS",
+  "2º Casal de Mestre Sala e Porta Bandeira",
+  "Marcinho e Shaiene",
+  "A GUERRA DAS ROSAS",
+  "Ala 08 – Apaixonados pela Ilha",
+  "CORSÁRIOS – PIRATARIA",
+  "Destaque de Chão",
+  "Rose Barreto",
+  "RAINHA PIRATA",
+  "Ala 09 – Onda Insulana (Coreografada)",
+  "BATALHA NAVAL",
+  "Grupo",
+  "Coreografado",
+  "MAR",
+  "Alegoria 03",
+  "CONQUISTANDO OS MARES",
+  "Ala 10 – Feitiço da Ilha",
+  "OCEANIA",
+  "Ala 11 – Samba-Charme",
+  "ÁFRICA",
+  "56",
+  "Grupo",
+  "Coreografado",
+  "MAR",
+  "Rainha de Bateria",
+  "Bruna Bruno",
+  "POCAHONTAS",
+  "Ala 12 – Bateria",
+  "AMÉRICA – GUERREIROS SIOUX",
+  "Destaque das Passistas",
+  "Patrícia Pontes",
+  "NATIVA",
+  "Ala 13 – Passistas",
+  "NATIVOS AMERICANOS",
+  "Ala 14 – Raízes",
+  "MARAJÁS DAS ÍNDIAS",
+  "Grupo Performático",
+  "RAJÁS",
+  "Ala 15 – Baianas",
+  "EXTREMO ORIENTE",
+  "Destaque de Chão",
+  "Viviane Guapiassú",
+  "POPOULA",
+  "Alegoria 04",
+  "O GRANDE IMPÉRIO",
+  "Ala 16 – Falcão da Ilha",
+  "CIÊNCIAS",
+  "Tripé 02",
+  "LEI DA GRAVITAÇÃO UNIVERSAL",
+  "Ala 17 – Emergentes da Folia",
+  "SHERLOCK HOLMES",
+  "Ala 18 – Aquarilha",
+  "HISTÓRIAS DE ARREPIAR",
+  "Ala 19 – Folia Insulana (Coreografada)",
+  "CHÁ DAS CINCO",
+  "Destaques de Chão",
+  "Letícia Spiller e Eriberto Leão",
+  "ALICE E CHAPELEIRO LOUCO",
+  "Ala 20 – Crianças",
+  "O COELHO BRANCO DA ALICE",
+  "Ala 21 – Os Incas da Ilha",
+  "GUARDA DA RAINHA DE COPAS",
+  "Grupo Performático",
+  "O JARDIM DAS MARAVILHAS",
+  "Alegoria 05",
+  "O CHÁ DE ALICE",
+  "Ala 22 – Solidariedade",
+  "CHAPLIN",
+  "Ala 23 – Sou Mais Minha Ilha",
+  "PSICODÉLICO SUBMARINO",
+  "Ala 24 – Ala da Xuxu",
+  "LOVE",
+  "Ala 25 – Passo Marcado (Coreografada)",
+  "LONDON, LONDON",
+  "Ala 26 – Velha Guarda",
+  "A REALEZA DO SAMBA",
+  "Alegoria 06",
+  "O SUINGUE DE LONDRES",
+  "Ala 27 – Cores da Ilha (Performática)",
+  "FOOTBALL SPORT CLUB",
+  "É NO MARACA",
+  "Ala 28 – Compositores",
+  "OS ANFITRIÕES",
+  "Ala 29 – Sambatuque (Damas)",
+  "VIVA ESSA PAIXÃO",
+  "Ala 30 – Tropical",
+  "FOLIA ESPORTIVA",
+  "Destaque de Chão",
+  "Luciano Lúcio da Silva “Lacraia”",
+  "SAMBARIO",
+  "Ala 31 – Sorriso da Ilha (Coreografada)",
+  "NO RITMO E NO COMPASSO",
+  "Ala 32 – Loucos Pela Ilha",
+  "BANDEIRAS",
+  "Destaque de Chão",
+  "Regina Explosão",
+  "VITÓRIA",
+  "Tripé 03",
+  "BRASÃO DO RIO DE JANEIRO",
+  "Ala 33 – Os Insulanos",
+  "Delegação Insulana",
+  "Alegoria 07",
+  "UMA CIDADE AINDA MAIS MARAVILHOSA"
+ ],
+ "alegorias": [
+  {
+   "titulo": "Tripé 01 PORTAL DO TEMPO",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "Aos moldes dos antigos carnavais da União de Ilha nos anos 70, a escola abrirá seu desfile com um pede passagem em forma de portão que lembra os do palácio de Buckingham, onde se lê: ILHA, que tem duplo significado, uma vez que tanto representa a escola e o bairro como faz referência à ilha britânica, onde boa parte do desfile será mostrada. A partir deste portão viajaremos no tempo há cerca de quase dois mil anos onde a história começa.",
+    "Composições Femininas: Priscila e Graziele – Guarda"
+   ],
+   "imagens": [],
+   "pagina": 60
+  },
+  {
+   "titulo": "Abre Alas LONDINIUM AUGUSTA – A BRITÂNIA ROMANA",
+   "tipo": "Alegoria 01",
+   "meta": [],
+   "texto": [
+    "No início do século IV a.C., gregos e cartagineses trocavam estanho com os bretões, as ilhas eram conhecidas pelos gregos como as Cassiteritas (\"ilhas de estanho\"). A cor do estanho predomina no carro. A alegoria representa a fundação da cidade de Londres, a primeira parte trás a imagem de guerreiros celtas, um dos principais povos que habitavam as ilhas britânicas, a misteriosa Stonehenge, monumento rochoso cuja construção é um mistério para os arqueólogos e que era utilizado como local sagrado pelos Druídas, magos ou superiores de ordem espiritual da sociedade celta, onde faziam seus ritos. A segunda parte da alegoria representa elementos da cultura romana, os conquistadores. Fundada em 43 d.c pelo Imperador Tibérius Claudius Germanicus.",
+    "Destaque Central Frente: Leandro Fonseca – Celta Semi-Destaque Alto Posterior Masculino: Cristiano Morato – Druída",
+    "Composição Performática Feminina: Chama Sagrada Composição Performática Masculina – 1º Módulo – Piso Inferior: Magos Druídas",
+    "Composição Masculina – 1º Módulo – Piso Superior: Celtas Composição Masculina – 2º Módulo – Piso Superior: Soldados Romanos",
+    "Composições Femininas – 2º Módulo – Piso Inferior: Cortesãs Romanas",
+    "Semi-Destaque – 2º Módulo – Traseira: Renato Silva – Claudius, Imperador Romano"
+   ],
+   "imagens": [],
+   "pagina": 60
+  },
+  {
+   "titulo": "SOB A PROTEÇÃO DO PADROEIRO",
+   "tipo": "Alegoria 02",
+   "meta": [],
+   "texto": [
+    "O segundo carro trás como num jogo de xadrez, onde peças representadas por reis, peões (soldados); torres, cavalos, entre outras, simulam estratégias de guerra entre dois exércitos.",
+    "A terceira cruzada protagonizada pelo Rei Ricardo I, conhecido como Ricardo Coração de Leão, em sua incursão pela Terra Santa, inspirado pelo Santo Guerreiro, Saint George que está representado pela cruz vermelha em sua bandeira e nos trajes dos templários contra os muçulmanos liderados por Saladino, Sultão do Egito e Síria, senhor dos guerreiros do Islão. Entre tantas histórias de cavalaria que dominavam a idade média, na formação da Inglaterra, heróis, mitos e lendas como a do lendário Rei Arthur e os cavaleiros da távola redonda e personificações do Bem e do Mal, este representado por seres mitológicos como os dragões.",
+    "Destaque direita (vermelho): Augusto Melo – O Mouro Destaque esquerda (branco): Paulo Rodrigues – O Cruzado",
+    "Semi-Destaque Frente Baixo: Marcelo Gonçalves – Rei Arthur",
+    "Composição: Cavaleiros"
+   ],
+   "imagens": [],
+   "pagina": 61
+  },
+  {
+   "titulo": "CONQUISTANDO OS MARES",
+   "tipo": "Alegoria 03",
+   "meta": [],
+   "texto": [
+    "No reinado de Elizabeth I, a Inglaterra através do ViceAlmirante Sir Francis Drake, o primeiro a circum-navegar o mundo, conquistou suas primeiras colônias, dando início à formação do maior império que já existiu. Drake participou da derrota da até então Invencível Armada Espanhola de Felipe II. Como corsário pilhou navios espanhóis, levando ainda mais ouro e outras riquezas para a corte Elizabetana.",
+    "Destaque Central: Alexandre Gonçalves – O Corsário Semi-Destaque frente baixo feminino: Joyce – Jóias Semi-Destaque posterior alto: Leila Peixoto – Rainha Laterais baixo (direita e esquerda) masculinos: João Vitor e Alexandre – Os Corsos Reais Composição feminina: Alma Corsária Composição masculina: Corsários da Rainha 61"
+   ],
+   "imagens": [],
+   "pagina": 61
+  },
+  {
+   "titulo": "O GRANDE IMPÉRIO",
+   "tipo": "Alegoria 04",
+   "meta": [],
+   "texto": [
+    "A partir do período elisabetano e culminando no reinado da Rainha Vitória, a Inglaterra conquistou boa parte do mundo. Esse Império foi conhecido como: “aquele onde o sol nunca se põe”, pois em qualquer canto do planeta tremula uma bandeira do mesmo! Todo esse poderio foi se desintegrando através desde a independência das treze colônias na América do Norte até a devolução de Hong Kong á República Popular da China em 1997. Na alegoria o dragão, por acaso o signo chinês de 2012, representa a grande China que derrotada na chamada Guerra do Ópio, pelos ingleses teve que conceder Hong Kong e nas lanternas imperiais que o cerca ilustram a Rainha Vitória além de imagens de outros territórios britânicos pelo mundo; como a Índia, domínios norte-americanos; africanos, australianos e dos usuários de ópio na China. Destaque Central: Pinah – O Grande Dragão Composições Performáticas: Dança dos leques Composições Femininas: Opium"
+   ],
+   "imagens": [],
+   "pagina": 62
+  },
+  {
+   "titulo": "Tripé 02 LEI DA GRAVITAÇÃO UNIVERSAL",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "Como um instrumento conhecido pelo nome de ESFERA ARMILAR, criamos um pequeno universo a partir de uma das Leis de Newton e faremos orbitar nomes de grandes cientistas britânicos que muito contribuíram para a ciência. Dentre tantos citamos: Darwin; Thomson; Dalton; Galton; Mee (Margareth, botânica); Graham Bell; Fleming e o próprio Newton. Destaque: Ernani Peixoto – Isaac Newton 62"
+   ],
+   "imagens": [],
+   "pagina": 62
+  },
+  {
+   "titulo": "O CHÁ DE ALICE",
+   "tipo": "Alegoria 05",
+   "meta": [],
+   "texto": [
+    "O período Vitoriano foi um dos mais promissores da história britânica, época de muita prosperidade, da segunda revolução industrial, quando a Inglaterra se tornou a maior potência mundial, politicamente, economicamente e militarmente. Foi uma época de forte influência na literatura, quando foram lançados livros famosos em todo o mundo, que se tornaram grandes “best-sellers”. Na alegoria um resumo lúdico do período vitoriano com uma cena do famoso “A Mad Tea Party” ou “A Festa de Chá Louca”, de “Alice no País das Maravilhas”, de Charles Lutwidge Dodgson, cujo pseudônimo assinava como Lewis Carrol, que escreveu em seguida, “Alice no outro lado do espelho”. Uma história que surge de uma idéia em um passeio pelo rio Tâmisa, que corta Londres. Nessa representação veremos alguns personagens, entre eles a Rainha de Copas aqui representada como a própria Rainha Vitória, que alguns acreditam ter inspirado a temperamental rainha da história mas que na vida real foi uma das maiores admiradoras da obra de Dodgson. Composições:",
+    "André Poubel – Absolem, a Lagarta Alexandre Maguolo – Dormmouse, o Ratinho"
+   ],
+   "imagens": [],
+   "pagina": 63
+  },
+  {
+   "titulo": "O SUINGUE DE LONDRES",
+   "tipo": "Alegoria 06",
+   "meta": [],
+   "texto": [
+    "Pra encerrar a participação britânica no enredo, trazemos um resumo de sua história através de ícones urbanos; personalidades como: Churchil; Twiggy; Darwin; Beatles; Duquesa Kate Middleton; Lady Di; Henrique VIII; Lewis Hamilton; Elizabeth Taylor e o famoso personagem das telas, Harry Potter, imortalizados em cera assim como em seu famoso museu. Destaque ao clima da “Swinging London” época da vanguarda efervescente dos anos 60 do século XX, período que a cidade era referência à revolução nos costumes, no comportamento, moda e música no mundo. Destaque Central: Henrique D’Argilagos (Cubano) - Psicodélico",
+    "Semi-Destaques laterais baixo – Neandro Ferreira e Lizandra Alves – Guarda Real",
+    "Composições Femininas: Carnaby Street Composições Performáticas: Samuel Abrantes, Estevão de Oliveira e André Severiano- Cantores Pop-rock 63"
+   ],
+   "imagens": [],
+   "pagina": 63
+  },
+  {
+   "titulo": "Tripé 03 BRASÃO DO RIO DE JANEIRO",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "À frente de nossa “delegação” virá o símbolo da nossa cidade. Sede dos Jogos de 2016. O brasão da cidade maravilhosa culmina a parte carioca do enredo. Destaque Central: Flávio Rocha – A Chama da Paz"
+   ],
+   "imagens": [],
+   "pagina": 64
+  },
+  {
+   "titulo": "UMA CIDADE AINDA MAIS MARAVILHOSA",
+   "tipo": "Alegoria 07",
+   "meta": [],
+   "texto": [
+    "Nesse desfile que poderia ser uma resenha da história de um povo numa cerimônia de abertura dos jogos que se realizarão este ano, poderíamos no momento crucial passar a bandeira olímpica para a próxima cidade que irá sediar os jogos em 2016: RIO DE JANEIRO, que se prepara para poder contar toda a SUA história de modo ainda mais emocionante, para que o mundo o conheça melhor. Para isso ele se prepara desde já para fazer o melhor de todas as edições. Por isso a alegoria que trás na frente as cores olímpicas representada por maratonistas, uma vez que a própria Marquês de Sapucaí será o local da maratona, e possui linhas que indicam o futuro em formas arrojadas e com imagens que fazem a passagem do tempo mostrando a transformação que a cidade passará e seu legado, a alegria do seu povo e o orgulho de ser carioca e brasileiro.",
+    "Composições: Alegrilha",
+    "Composições Performáticas: Esportiva Cidade 64"
+   ],
+   "imagens": [],
+   "pagina": 64
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Guarda Montada",
+   "tipo": "Ala 01 – Alegria Insulana (Coreografada)",
+   "meta": [
+    "Responsável: Rita de Cássia",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A cavalaria de sua Majestade numa representação bem carnavalesca, como os antigos concursos de fantasia de originalidade, com a bandeira da ILHA abrindo o cortejo de 2012."
+   ],
+   "imagens": [],
+   "pagina": 66
+  },
+  {
+   "titulo": "Guerreiros Celtas – Os Hooligans do Passado",
+   "tipo": "Ala 02 – Melodia",
+   "meta": [
+    "Responsável: Eduardo e Ana Paula",
+    "Criada em 1998"
+   ],
+   "texto": [
+    "Representação de guerreiros que se pintavam de azul e tatuavam seus corpos para superar seus inimigos. Povos conhecidos pela sua beligerância cortavam a cabeça dos oponentes. Vestiam tecido xadrez como o tartan (xadrez em Celta) nas highlands, terras altas da Escócia, que atualmente tem os escoceses como parte da sua descendência."
+   ],
+   "imagens": [],
+   "pagina": 66
+  },
+  {
+   "titulo": "Cavaleiros Cruzados",
+   "tipo": "Ala 03 – Show da Ilha",
+   "meta": [
+    "Responsável: Fátima",
+    "Criada em 1998"
+   ],
+   "texto": [
+    "Cavaleiros representados como peões do jogo de xadrez, montados em cavalos como peças do mesmo. Carregam a cruz de São Jorge, da bandeira inglesa."
+   ],
+   "imagens": [],
+   "pagina": 66
+  },
+  {
+   "titulo": "Santo Graal",
+   "tipo": "Ala 04 – Alegrilha",
+   "meta": [
+    "Responsável: Eliane Porto",
+    "Criada em 1979"
+   ],
+   "texto": [
+    "O Rei Arthur, representado pelo rei do jogo de xadrez, em sua eterna busca pelo cálice sagrado, chamado também e SANTO GRAAL. Lenda que consta que José de Arimatéia teria levado o Cálice da última ceia para a Inglaterra após a crucificação de Jesus."
+   ],
+   "imagens": [],
+   "pagina": 67
+  },
+  {
+   "titulo": "Merlin, o Druida",
+   "tipo": "Ala 05 – Guerreiros da Ilha",
+   "meta": [
+    "Responsável: Dudu",
+    "Criada em 2004"
+   ],
+   "texto": [
+    "O Mago da história de Rei Arthur, o Bretão, representa os antigos ritos do Druídas entre os povos Celtas."
+   ],
+   "imagens": [],
+   "pagina": 67
+  },
+  {
+   "titulo": "Robin Hood",
+   "tipo": "Ala 06 – Xodó da Ilha",
+   "meta": [
+    "Responsável: Dinaléia",
+    "Criada em 1975"
+   ],
+   "texto": [
+    "O “Príncipe dos Ladrões” na verdade não se tem certeza se de fato existiu, mas foi imortalizado nos contos através dos tempos, em sua história conta o nome de Ricardo Coração de Leão, o Rei Cruzado."
+   ],
+   "imagens": [],
+   "pagina": 67
+  },
+  {
+   "titulo": "Romeu, Julieta e a Tragédia",
+   "tipo": "Grupo Coreografado (Big da Ilha)",
+   "meta": [
+    "Responsável: Handerson Big",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os principais personagens da mais famosa história de amor de todos os tempos estarão á frente da ala que representa o baile descrito no primeiro ato."
+   ],
+   "imagens": [],
+   "pagina": 67
+  },
+  {
+   "titulo": "O Baile dos Capuletos",
+   "tipo": "Ala 07 – Big da Ilha (Coreografada)",
+   "meta": [
+    "Responsável: Handerson Big",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "O baile de máscaras da família de Julieta Capuleto, onde Romeu Montecchio a conhece. Caracterização da obra do maior dramaturgo de todos os tempos William Shakespeare."
+   ],
+   "imagens": [],
+   "pagina": 68
+  },
+  {
+   "titulo": "Corsários – Pirataria",
+   "tipo": "Ala 08 – Apaixonados Pela Ilha",
+   "meta": [
+    "Responsável: Déa Lúcia",
+    "Criada em 1979"
+   ],
+   "texto": [
+    "Sir Francis Drake, o corsário de Elizabeth I, vice-almirante que foi o primeiro inglês a dar uma volta ao mundo, ajudou a derrotar a “Invencível” Armada espanhola e enriqueceu a coroa britânica."
+   ],
+   "imagens": [],
+   "pagina": 68
+  },
+  {
+   "titulo": "Batalha Naval",
+   "tipo": "Ala 09 – Onda Insulana (Coreografada)",
+   "meta": [
+    "Responsável: Andréia de Cássia",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "O triunfo de Elizabeth I sobre a “Invencível Armada” espanhola de Felipe II, que quis promover uma cruzada católica para retirar do trono a soberana da Igreja da Inglaterra."
+   ],
+   "imagens": [],
+   "pagina": 68
+  },
+  {
+   "titulo": "Mar",
+   "tipo": "Grupo Coreografado",
+   "meta": [
+    "Responsável: Carla",
+    "Criada em 2010"
+   ],
+   "texto": [
+    "Mares revoltos envolve a grande nau corsária de sua majestade."
+   ],
+   "imagens": [],
+   "pagina": 68
+  },
+  {
+   "titulo": "Oceania",
+   "tipo": "Ala 10 – Feitiço da Ilha",
+   "meta": [
+    "Responsável: Graça",
+    "Criada em 1994"
+   ],
+   "texto": [
+    "James Cook foi um dos primeiros exploradores ingleses a chegar á Oceania. O Império Britânico colonizou Austrália e Nova Zelândia entre outras ilhas da região. A fantasia trás referências aos aborígenes australianos e sua arte."
+   ],
+   "imagens": [],
+   "pagina": 69
+  },
+  {
+   "titulo": "África",
+   "tipo": "Ala 11 – Samba-Charme",
+   "meta": [
+    "Responsável: Robson",
+    "Criada em 2001"
+   ],
+   "texto": [
+    "Diversas regiões da África foram colonizadas pelos ingleses, tanto á parte árabe, setentrional como a África negra (centrooriental e meridional)."
+   ],
+   "imagens": [],
+   "pagina": 69
+  },
+  {
+   "titulo": "Pocahontas",
+   "tipo": "Rainha de Bateria",
+   "meta": [
+    "Responsável: Bruna Bruno",
+    "Criada em *"
+   ],
+   "texto": [
+    "Índia Powhatan, cujo nome verdadeiro era Matoaka, que virou mito no século XVII, por ter salvo colonos ingleses na Virgínia."
+   ],
+   "imagens": [],
+   "pagina": 69
+  },
+  {
+   "titulo": "América – Guerreiros Sioux",
+   "tipo": "Ala 12 – Bateria",
+   "meta": [
+    "Responsável: Mestre Riquinho",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "Nativos americanos, conhecidos pela sua bravura, eram um dos povos que habitavam a Virginia, primeira colônia norte-americana inglesa. 69"
+   ],
+   "imagens": [],
+   "pagina": 69
+  },
+  {
+   "titulo": "Nativos Americanos",
+   "tipo": "Ala 13 – Passistas",
+   "meta": [
+    "Responsável: Andréia Gomes",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "Representação de outras nações indígenas nas colônias inglesas na América do Norte, como Apaches; Moicanos; Comanches; Cheroqui entre outros."
+   ],
+   "imagens": [],
+   "pagina": 70
+  },
+  {
+   "titulo": "Marajás da Índia",
+   "tipo": "Ala 14 – Raízes",
+   "meta": [
+    "Responsável: Cidália",
+    "Criada em 1972"
+   ],
+   "texto": [
+    "Os “Grandes Reis” foram importantes para o domínio inglês na Índia, através de acordos comerciais"
+   ],
+   "imagens": [],
+   "pagina": 70
+  },
+  {
+   "titulo": "Rajás",
+   "tipo": "Grupo Performático",
+   "meta": [
+    "Responsável: Andréia de Cássia",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representação dos Reis",
+    "ou príncipes montados em",
+    "elefantes de marfim."
+   ],
+   "imagens": [],
+   "pagina": 70
+  },
+  {
+   "titulo": "Extremo Oriente",
+   "tipo": "Ala 15 – Baianas",
+   "meta": [
+    "Responsável: Tia Noêmia",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "Traje estilizado da Ópera de Pequim, no momento em que o enredo trata do conflito sino-inglês."
+   ],
+   "imagens": [],
+   "pagina": 70
+  },
+  {
+   "titulo": "Ciências",
+   "tipo": "Ala 16 – Falcão da Ilha",
+   "meta": [
+    "Responsável: Helen",
+    "Criada em 2001"
+   ],
+   "texto": [
+    "Reverência á Isaac Newton, Pai da Física Moderna, e a fantasia o coloca no centro gravitacional dos corpos celestes."
+   ],
+   "imagens": [],
+   "pagina": 70
+  },
+  {
+   "titulo": "Sherlock Holmes",
+   "tipo": "Ala 17 – Emergentes da Folia",
+   "meta": [
+    "Responsável: Paulo Monteiro",
+    "Criada em 1996"
+   ],
+   "texto": [
+    "Da obra de Sir Arthur Conan Doyle, se notabiliza no período Vitoriano, como célebre personagem da literatura de suspense. No Brasil inspira o escritor e humorista Jô Soares, a criar uma versão bem brasileira do investigador, com seu Xangô de Baker Street. Na fantasia está representada á espreita, o misterioso “serial killer” Jack, o estripador."
+   ],
+   "imagens": [],
+   "pagina": 71
+  },
+  {
+   "titulo": "Histórias de Arrepiar",
+   "tipo": "Ala 18 – Aquarilha",
+   "meta": [
+    "Responsável: Alexandre e Priscila",
+    "Criada em 2005"
+   ],
+   "texto": [
+    "Na categoria “terror”, também no período Vitoriano, temos uma mistura de referências de grandes clássicos, como: Drácula de Bram Stoker; Frankenstein de Mary Shelley e O Estranho Caso de Dr. Jekyll e Mr. Hyde, de Robert Louis Stevenson."
+   ],
+   "imagens": [],
+   "pagina": 71
+  },
+  {
+   "titulo": "Chá das Cinco",
+   "tipo": "Ala 19 – Folia Insulana (Coreografada)",
+   "meta": [
+    "Responsável: Handerson Big",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A Sociedade Industrial",
+    "inglesa mostrada de forma",
+    "jocosa e caricatural."
+   ],
+   "imagens": [],
+   "pagina": 71
+  },
+  {
+   "titulo": "O Coelho Branco da Alice",
+   "tipo": "Ala 20 – Crianças",
+   "meta": [
+    "Responsável: Tia Leiloca",
+    "Criada em 1984"
+   ],
+   "texto": [
+    "Um dos mais importantes personagens de Alice no País das Maravilhas, sempre apressado, é o mais carismático para representar as crianças da União da Ilha."
+   ],
+   "imagens": [],
+   "pagina": 71
+  },
+  {
+   "titulo": "Guarda da Rainha de Copas",
+   "tipo": "Ala 21 – Os Incas da Ilha",
+   "meta": [
+    "Responsável: Amanda",
+    "Criada em 2002"
+   ],
+   "texto": [
+    "Momento em que a Rainha de Copas ordena seus soldados a capturarem Alice."
+   ],
+   "imagens": [],
+   "pagina": 72
+  },
+  {
+   "titulo": "O Jardim das Maravilhas",
+   "tipo": "Grupo Performático",
+   "meta": [
+    "Responsável: Rita de Cássia",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "As flores que fazem fundo ao “País das Maravilhas” na trajetória de Alice em suas aventuras."
+   ],
+   "imagens": [],
+   "pagina": 72
+  },
+  {
+   "titulo": "Chaplin",
+   "tipo": "Ala 22 – Solidariedade",
+   "meta": [
+    "Responsável: Rose",
+    "Criada em 1974"
+   ],
+   "texto": [
+    "Sir Charles Spencer Chaplin, londrino que ficou imortalizado pelo seu personagem, Carlitos, representa de forma destacada, todos os grandes atores, diretores e personagens famosos do cinema de origem britânica."
+   ],
+   "imagens": [],
+   "pagina": 72
+  },
+  {
+   "titulo": "Psicodélico Submarino",
+   "tipo": "Ala 23 – Sou Mais Minhas Ilha",
+   "meta": [
+    "Responsável: Rosa",
+    "Criada em 2006"
+   ],
+   "texto": [
+    "Referência ao famos"
+   ],
+   "imagens": [],
+   "pagina": 72
+  },
+  {
+   "titulo": "Love",
+   "tipo": "Ala 24 – Ala da Xuxu",
+   "meta": [
+    "Responsável: Xuxu",
+    "Criada em 1982"
+   ],
+   "texto": [
+    "Mais uma referência aos rapazes de Liverpool, e o discurso de paz e amor que explodiu no final dos anos 60, decorrente dos conflitos no Vietnam. 72"
+   ],
+   "imagens": [],
+   "pagina": 72
+  },
+  {
+   "titulo": "London, London",
+   "tipo": "Ala 25 – Passo Marcado (Coreografada)",
+   "meta": [
+    "Responsável: Sandra",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "A transgressão, a contra cultura, o surgimento de tribos urbanas surgem nos anos 60 e 70, como os punks. Na fantasia eles pilotam um outro ícone das ruas que são os taxis londrinos. Dirigindo, evidentemente em “mão inglesa”."
+   ],
+   "imagens": [],
+   "pagina": 73
+  },
+  {
+   "titulo": "A Realeza do Samba",
+   "tipo": "Ala 26 – Velha Guarda",
+   "meta": [
+    "Responsável: Valter Cerqueira",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "Na mais alta comenda, nossos fundadores se travestem de rainha Elizabeth II e o Duque de Edimburgo, Príncipe Philip, como forma de dar á ala a nobreza que eles representam."
+   ],
+   "imagens": [],
+   "pagina": 73
+  },
+  {
+   "titulo": "Football Sport Club é no Maraca",
+   "tipo": "Ala 27 – Cores da Ilha (Performática)",
+   "meta": [
+    "Responsável: Rita de Cássia",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "Uma partida entre um seleção “dos sonhos” brasileira e dos ingleses que inventaram nossa maior paixão."
+   ],
+   "imagens": [],
+   "pagina": 73
+  },
+  {
+   "titulo": "Os Anfitriões",
+   "tipo": "Ala 28 – Compositores",
+   "meta": [
+    "Responsável: Joelson de Souza",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "Nossos compositores dão as boas vindas aos povos de todas as nações, desde o campo de pouso, nossa Ilha do Governador."
+   ],
+   "imagens": [],
+   "pagina": 73
+  },
+  {
+   "titulo": "Viva Essa Paixão",
+   "tipo": "Ala 29 – Sambatuque (Damas)",
+   "meta": [
+    "Responsável: Ruth",
+    "Criada em 2009"
+   ],
+   "texto": [
+    "O carnaval celebra os jogos no Rio, representando nossa maior festa aos visitantes."
+   ],
+   "imagens": [],
+   "pagina": 74
+  },
+  {
+   "titulo": "Folia Esportiva",
+   "tipo": "Ala 30 – Tropical",
+   "meta": [
+    "Responsável: Ricardo Ribeiro",
+    "Criada em 2003"
+   ],
+   "texto": [
+    "Arlequins também abraçam as delegações, com seu romantismo e tradição carnavalesca."
+   ],
+   "imagens": [],
+   "pagina": 74
+  },
+  {
+   "titulo": "No Ritmo e no Compasso",
+   "tipo": "Ala 31 – Sorriso da Ilha (Coreografada)",
+   "meta": [
+    "Responsável: Handerson Big",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "O samba representado por cabrochas e malandros nas cores olímpicas coreografarão momentos que alternam o espírito esportivo e nossa ginga carioca, reconhecida internacionalmente."
+   ],
+   "imagens": [],
+   "pagina": 74
+  },
+  {
+   "titulo": "Bandeiras",
+   "tipo": "Ala 32 – Loucos Pela Ilha",
+   "meta": [
+    "Responsável: Luis Carlos",
+    "Criada em 1996"
+   ],
+   "texto": [
+    "Pierrots são porta",
+    "bandeiras dos países",
+    "participantes."
+   ],
+   "imagens": [],
+   "pagina": 74
+  },
+  {
+   "titulo": "Delegação Insulana",
+   "tipo": "Ala 33 – Os Insulanos",
+   "meta": [
+    "Responsável: Lú",
+    "Criada em 1953"
+   ],
+   "texto": [
+    "Entre atletas olímpicos e para-olímpicos e operários do barracão, desfilaremos uma delegação da alegria, que é a própria UNIÃO DA ILHA DO",
+    "GOVERNADOR."
+   ],
+   "imagens": [],
+   "pagina": 74
+  }
+ ],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: Marquinhos do Banjo, Alberto Varjão, Eduardo, Alan das Candongas e Márcio André Filho, Carlinhos Fuzil, Fabiano Fernandes, Aloisio Villar, Cadinho e Roger Linhares",
+   "Presidente da Ala dos Compositores: Joelson de Souza"
+  ],
+  "autores": "Marquinhos do Banjo, Alberto Varjão, Eduardo, Alan das Candongas e Márcio André Filho, Carlinhos Fuzil, Fabiano Fernandes, Aloisio Villar, Cadinho e Roger Linhares",
+  "interprete": "",
+  "letra": [
+   "Uma história eu vou contar",
+   "Tem lendas, mitos e magias",
+   "Era uma Ilha... Onde um povo valente vivia",
+   "E um grande Império conquistou",
+   "Virou cidade das realezas",
+   "O Reino Unido e seus heróis",
+   "“Peguem as armas” diz a voz",
+   "De um Santo Guerreiro,",
+   "Os bravos vão lutar, cruzar fronteiras",
+   "Com sua fé estampada na bandeira",
+   "Vou botar molho inglês na feijoada",
+   "Misturar chá com cachaça",
+   "Ser ou não ser, eis a questão",
+   "Tem choro e riso nesse palco de ilusão",
+   "BIS",
+   "Vão dominar o mar e grandes tesouros",
+   "Guiados pelos olhos da Ciência",
+   "Lindos contos vão brotar...",
+   "A luz do cinema é a arte a brilhar",
+   "Olha, bicho, paz e amor suingou",
+   "Batuquei meu samba com rock’n roll",
+   "Na minha terra tem o Reino da Folia",
+   "Futebol que contagia... É gol!",
+   "É a vitória um momento divinal",
+   "Acendo a chama pela paz universal",
+   "A minha Ilha é ouro é prata",
+   "Tem o bronze da mulata",
+   "Canta, meu Rio, em verso e prosa",
+   "Com a Cidade ainda mais Maravilhosa",
+   "76",
+   "BIS",
+   "Outras informações julgadas necessárias",
+   "Uma história vou contar",
+   "Tem lendas, mitos e magias",
+   "Era uma Ilha... Onde um povo valente vivia",
+   "E um grande Império conquistou"
+  ],
+  "notas": [
+   "Tais versos se referem a uma antiga tradição inglesa de iniciar alguma narrativa real ou fictícia, neste caso o “povo valente” se refere ao povo celta e narra a história da fundação da cidade de Londres pelos romanos.",
+   "Virou cidade das realezas",
+   "O Reino Unido e seus heróis",
+   "“Peguem as armas” diz a voz",
+   "De um Santo Guerreiro",
+   "Os bravos vão lutar, cruzar fronteiras",
+   "Com sua fé estampada na bandeira",
+   "A mistura de povos, a formação da nação e dos reinos. O período das cruzadas; a adoção de São Jorge como seu padroeiro, representado na cruz vermelha e fundo branco em sua bandeira. Vou botar molho inglês na feijoada",
+   "Misturar chá com cachaça",
+   "Ser ou não ser, eis a questão",
+   "Tem choro e riso nesse palco de ilusão",
+   "Os dois primeiros versos fazem referência à forma alegre e simpática que a União da Ilha sempre se apresenta, costurando as duas culturas de forma irreverente. Misturando chá inglês com a cerveja e a cachaça da caipirinha, o “PUB” inglês e o “Botequim” carioca. Na sequência faz menção ao teatro elisabetano, mais especificamente á Shakespeare.",
+   "Vão dominar o mar e grandes tesouros",
+   "Guiados pelos olhos da Ciência",
+   "Lindos contos vão brotar...",
+   "A luz do cinema é a arte a brilhar",
+   "Olha, bicho, paz e amor suingou",
+   "Batuquei meu samba com rock’n roll",
+   "A estrofe sintetiza diversos momentos históricos e cita aspectos da cultura inglesa, como a expansão marítima e suas conquistas; os grandes cientistas; a literatura; teatro e cinema. A expressão lançada nos anos 60: SWINGING LONDON, para denominar o período de efervescência cultural, quando Londres se tornou a capital da vanguarda mundial, tanto na moda; no comportamento e na música jovem.",
+   "Outras informações julgadas necessárias",
+   "Na minha terra tem o reino da folia",
+   "Futebol que contagia... É gol!",
+   "É a vitória um momento divinal",
+   "Acendo a chama pela paz universal",
+   "Nesta fase o samba faz a transição para o momento carioca do enredo; faz uma analogia entre o reino inglês e o “reino de momo” que é o carnaval; fala do Futebol que é a grande paixão nacional e conhecido como “ESPORTE BRETÃO”. Por fim entra no clima olímpico de 2012, visando 2016. A minha Ilha é ouro é prata",
+   "Tem o bronze da mulata",
+   "Canta, meu Rio, em verso e prosa",
+   "Com a Cidade ainda mais Maravilhosa",
+   "Alusão ás medalhas olímpicas e os materiais metálicos usados no carnaval. Exaltação á Cidade do Rio de Janeiro, sede da Olimpíada de 2016 e o legado que a deixará ainda mais maravilhosa."
+  ],
+  "justificativa": []
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Júlio Ribeiro da Costa – Mestre Riquinho",
+   "Outros Diretores de Bateria",
+   "Bira, Esteves, Waldecir, Ban-Ban-Ban, Marco Russo, Marcelo Bolinha e Rabicó",
+   "Total de Componentes da Bateria",
+   "250 (duzentos e cinquenta) componentes",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Rece-Reco",
+   "Ganzá",
+   "16",
+   "16",
+   "13",
+   "04",
+   "0",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "100",
+   "01",
+   "42",
+   "0",
+   "20",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Pandeiro",
+   "Chocalho",
+   "02",
+   "0",
+   "10",
+   "02",
+   "24",
+   "Outras informações julgadas necessárias"
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Almir Luís Frutuoso da Silva",
+   "Outros Diretores de Harmonia",
+   "Tio Hélio e Naval",
+   "Total de Componentes da Direção de Harmonia",
+   "50 (cinquenta) componentes",
+   "Puxador(es) do Samba-Enredo",
+   "Ito Melodia (Cantor Principal)",
+   "Auxiliares: Alzair Jorge, Tropical, Nando, Roger e Marquinho do Banjo",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Ronaldo (Cavaco), Serjão (Cavaco), Vinícius (Cavaco) e Odilon (Violão)",
+   "Outras informações julgadas necessárias"
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Almir Luís Frutuoso",
+   "Outros Diretores de Evolução",
+   "Tio Hélio e Naval",
+   "Total de Componentes da Direção de Evolução",
+   "50 (cinquenta) componentes",
+   "Principais Passistas Femininos",
+   "Alessandra Andrade, Carien Bastos, Priscila Silva, Isis Cristine, Rosane e outros",
+   "Principais Passistas Masculinos",
+   "Wamberto, Alaor, Miltinho, Elton, Allan, e outros",
+   "Outras informações julgadas necessárias"
+  ],
+  "conjunto": [
+   "Vice-Presidente de Carnaval",
+   "Márcio André",
+   "Diretor Geral de Carnaval",
+   "Márcio André",
+   "Outros Diretores de Carnaval",
+   "--Responsável pela Ala das Crianças",
+   "Tia Leiloca",
+   "Total de Componentes da",
+   "Quantidade de Meninas",
+   "Quantidade de Meninos",
+   "Ala das Crianças",
+   "80",
+   "40",
+   "40",
+   "(oitenta)",
+   "(quarenta)",
+   "(quarenta)",
+   "Responsável pela Ala das Baianas",
+   "Tia Noêmia e Cema",
+   "Total de Componentes da",
+   "Baiana mais Idosa",
+   "Baiana mais Jovem",
+   "Ala das Baianas",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "80",
+   "Noêmia",
+   "Lúcia",
+   "(oitenta)",
+   "88 anos",
+   "44 anos",
+   "Responsável pela Velha-Guarda",
+   "Valter Cerqueira",
+   "Total de Componentes da",
+   "Componente mais Idoso",
+   "Componente mais Jovem",
+   "Velha-Guarda",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "45",
+   "Paulo Amargoso",
+   "Ana",
+   "(quarenta e cinco)",
+   "88 anos",
+   "44 anos",
+   "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)",
+   "Letícia Spiller e Eriberto Leão",
+   "Outras informações julgadas necessárias"
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Sérgio Lobato",
+   "Coreógrafo(a) e Diretor(a)",
+   "Sérgio Lobato",
+   "Total de Componentes da",
+   "Componentes Femininos",
+   "Comissão de Frente",
+   "15",
+   "01",
+   "(quinze)",
+   "(um)",
+   "Outras informações julgadas necessárias",
+   "Componentes Masculinos",
+   "14",
+   "(quatorze)",
+   "DEFESA DA COMISSÃO DE FRENTE:",
+   "Fantasia: A Comissão de Frente este ano da União da Ilha do Governador tem como título: “DEUS",
+   "SALVE A ILHA”, é uma paródia carnavalesca aos suntuosos cortejos reais ingleses.",
+   "Nossa Ilha se transformará num reino da folia e desfilará sua corte.",
+   "Nossa versão faz uma mistura entre o protocolo real britânico e a irreverência carioca, em momentos",
+   "inusitados e divertidos que tanto caracterizam nossa escola de samba.",
+   "A concepção coreográfica se baseia em estudos e pesquisas na formação militar britânica, bem como",
+   "outras. O cortejo será formado por diversos regimentos da guarda real, com elegantes movimentos",
+   "sincronizados, que irão a diversos momentos reverenciar o casal real do nosso reino imaginário.",
+   "ELEMENTO CENOGRÁFICO:",
+   "Como apoio cenográfico a comissão de frente contará com um quadripé que tem a função de",
+   "complementar o conceito coreográfico criado para tal.",
+   "HISTÓRICO DO COREÓGRAFO:",
+   "SÉRGIO LOBATO",
+   "Natural do Rio de Janeiro, Sérgio é coreógrafo, professor e ensaiador. Atualmente trabalha no",
+   "Theatro Municipal do Rio de Janeiro, onde foi Maitre há alguns anos, sendo convidado para retornar",
+   "no ano de 2011. Foi diretor artístico do Ballet Bolshoi no Brasil por 3 anos. Trabalhou com diversas",
+   "estrelas Russas da atualidade, assim como renomados coreógrafos. No Theatro Municipal, além de",
+   "aulas para a companhia, ensaia as grandes estrelas do corpo de baile.",
+   "Iniciou-se no carnaval no ano de 2005 na Escola de Samba Tradição, criando e desenvolvendo a",
+   "coreografia “China”. Em 2006 trabalhou na Unidos da Tijuca, criando a comissão “Mozarts”.",
+   "De 2007 á 2010 na Unidos do Viradouro, com os trabalhos: “Os Coringas”; “Homem de Gelo”; “A",
+   "luta do biodiesel contra o combustível fóssil” e “Frida Kahlo”. Em 2011 na Acadêmicos da Rocinha,",
+   "com a coreografia “Anjos”.",
+   "Prêmios no Carnaval: Show de Abertura (Jornal o Dia), Radio Tupi, Estrela do Carnaval, Sambanet.",
+   "Outras informações julgadas necessárias",
+   "COMPONENTES DA COMISSÃO DE FRENTE:",
+   "GUARDA:",
+   " André Lucio",
+   " André Valim",
+   " Edney D' Conti",
+   " Fernando Santos",
+   " Luiz Fernando Laurito",
+   " Leonardo Calvo",
+   " Rodrigo Avelar",
+   " Bruno Fernandes",
+   " João Paulo Machado",
+   " Luiz Antonio",
+   " Guilherme Gomes",
+   " Sandro Fernandes",
+   " Levy Leal",
+   "REI: Renato Luiz Feliciano Lourenço",
+   "RAINHA: Maria Rodrigues",
+   "SUPLENTE: Michel Leone",
+   "EQUIPE TÉCNICA (ASSISTENTES): Marcela Gil e Paula Mendes"
+  ],
+  "casais": [
+   "1º Mestre Sala",
+   "Reinaldo Alves Teixeira (Ronaldinho)",
+   "1ª Porta Bandeira",
+   "Verônica Barbosa Limeira",
+   "2º Mestre Sala",
+   "Marcinho",
+   "2ª Porta Bandeira",
+   "Shaiene",
+   "Outras informações julgadas necessárias",
+   "Idade",
+   "46 anos",
+   "Idade",
+   "31 anos",
+   "Idade",
+   "19 anos",
+   "Idade",
+   "22 anos",
+   "Dançando pelo 28º ano consecutivo como primeiro Mestre Sala, ganhador de cinco “Estandartes de",
+   "Ouro”, Ronaldinho, permaneceu dez anos no G.R.E.S. Acadêmicos do Salgueiro e, em 2011, estreia",
+   "no G.R.E.S. União da Ilha do Governador ao lado de Verônica que foi sua aluna e lançada por ele no",
+   "Carnaval de 1999. Verônica iniciou sua carreira de porta bandeira no G.R.E.S. Pimpolhos da Grande",
+   "Rio. Em 1999, estreou dançando como primeira porta bandeira da G.R.E.S. Acadêmicos do Grande",
+   "Rio, durante quatro anos (1999 a 2002).",
+   "Em 2005 assumiu o pavilhão da GRES Imperatriz Leopoldinense como primeira porta",
+   "bandeira até o ano de 2010. Em 2011 estréia no GRES União da Ilha do Governador como primeira",
+   "porta bandeira ao lado de Ronaldinho onde, após onze anos encontram-se novamente.",
+   " Celeste Lima, bailarina e ensaiadora do Theatro Municipal do Rio de Janeiro (Coreógrafa do 1º.",
+   "casal);",
+   " Margherita Ferraro (Coreógrafa do 2º. casal);",
+   "DEFESA DO 1º CASAL:",
+   "Fantasia: O primeiro casal representa “A PELEJA DO SANTO GUERREIRO”, faz alusão á lendas",
+   "britânicas envolvendo São Jorge, onde o heroísmo do santo se envolve em aventuras com princesas",
+   "e dragões.",
+   "Guardiões: “Cavaleiros Templários”. A Ordem dos Pobres Cavaleiros de Cristo e do Templo de",
+   "Salomão; Cavaleiros templários ou Ordem dos templários era uma ordem militar de cavalaria á",
+   "serviço das Cruzadas. Trajam mantos brancos com a cruz vermelha de São Jorge. E em nosso desfile",
+   "guardarão o 1º. Casal de Mestre Sala e Porta Bandeira de nossa agremiação.",
+   "DEFESA DO 2º CASAL:",
+   "Fantasia: O segundo casal vem representando “A GUERRA DAS ROSAS”, episódio da história",
+   "inglesa que retrata a guerra pelo trono disputado pela CASA DE YORK (porta bandeira) e pela",
+   "CASA DE LANCASTER (mestre sala), dessa disputa, que fora narrado em peças de William",
+   "Shakespeare, resulta na Dinastia Tudor, de Henrique VII; Henrique VIII e Elizabeth I."
+  ],
+  "complementares": [],
+  "profissionais": []
+ },
+ "links": {},
+ "modelo": "ficha",
+ "noite": "segunda",
+ "noiteNome": "Segunda-feira",
+ "ordem": 2,
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf"
+}

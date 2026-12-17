@@ -1,0 +1,1360 @@
+{
+ "nome": "Beija-Flor de Nilópolis",
+ "slug": "beija-flor",
+ "nomeLivro": "Beija-Flor de Nilópolis",
+ "presidente": "Ricardo Abrão David",
+ "cores": [
+  "#1f4fa8",
+  "#ffffff"
+ ],
+ "enredo": "Quem Não Viu, Vai Ver – As Fábulas do Beija-Flor",
+ "carnavalesco": "Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia",
+ "capa": "img/2019/beija-flor/capa.webp",
+ "logo": null,
+ "paginaInicial": 233,
+ "paginaFinal": 302,
+ "paginas": {
+  "pesquisa": 237,
+  "historico": 239,
+  "justificativa": 247,
+  "roteiro": 248,
+  "alegorias": 254,
+  "fantasias": 261,
+  "samba": 293,
+  "bateria": 294,
+  "harmonia": 295,
+  "evolucao": 296,
+  "complementares": 297,
+  "comissao": 298,
+  "casais": 299,
+  "sinopse": 239
+ },
+ "historico": [
+  "INTRODUÇÃO",
+  "No dia de Natal, à luz do Criador Deus Menino, sete décadas atrás, nasceu faceiro BeijaFlor, criado com muito amor; dádiva de quem já estreou abençoado na manjedoura nilopolitana, esmeralda reluzente riscando o céu no infinito.",
+  "Conduzindo essa viagem fascinante, voando de flor em flor nos Jardins da Folia, disseminou o pólen da informação e o grão do entretenimento, semeando Cultura Popular; bailando e rodopiando pelos ares, até na floração do Carnaval nova flor ver desabrochar. Fez da História milenar alimento, cruzou céus e mares, igarapés e mananciais. Promoveu o encontro entre tambores e tribos, lendas e mitos; e viu despontar costumes, peculiaridades e tradições. Escreveu páginas de ouro da poesia brasileira ao revisitar nossas raízes, e nos fez mais felizes ao cantar a exuberante beleza das riquezas áureas do Brasil de Norte à Sul, em tons de branco e azul.",
+  "Viajou pelo mundo místico dos Caruanas nas águas do Patu-Anu, pelo paraíso hospitaleiro de onde se avista o sol primeiro, da Terra Santa – verde paraíso do povo da floresta e seu canto de fé pela missão de preservar, embebido de força, mistério e magia – para as terras dos Pampas, onde sete povos, na fé e na dor, ergueram sete missões de amor, em meio à liberdade dos campos e aldeias.",
+  "Viu brilhar o seu valor ao iluminar o estado de amor de uma Comunidade que impõe respeito, e cheia de orgulho, bate no peito. Retirou o chapéu de bamba para anunciar Brasília, a capital da esperança, inspirada na arte e nos traços do mestre da arquitetura; e declamou ainda, o poema encantado da terra do bumba-meu-boi, da encantaria e das palmeiras onde canta o sabiá.",
+  "Resgatou as nossas origens e a nossa herança africana, legado dos nossos ancestrais. Testemunhou a criação do mundo na tradição Nagô e às Pretas-Velhas... quanto amor! Cantando em louvor à grande constelação das estrelas negras e todo o seu esplendor. Ao abordar a importância da negritude, rompeu fronteiras e conheceu o berço de diferentes civilizações. Do Egito à liberdade, esclareceu que negros escravos viveram em grande aflição, foram o braço forte da nação; saga de quem vai seguindo o seu destino... Enfim reencontrou as Áfricas de lutas e de glórias – do baobá da vida de Ilê Ifé à irmandade do conto do griô, negro na raça, no sangue e na cor.",
+  "Narrador-personagem a desvendar mistérios trajados de fantasias, consagrou-se ave Soberana, desfilando a exaltar a Corte de reis e rainhas no cortejo dos plebeus, composto por mestiços, índios, negros e europeus.",
+  "Homenagens que passeiam pela exaltação à José de Alencar, ao bom Natal – saudado pela Majestade, o Samba; pela coroação da Dama das Bromélias Margareth Mee, que fez a festa na Sapucaí, e pelo canto de cristal da diva internacional Bidu Sayão, que sacudiu a Passarela.",
+  "Comoveu ao botar pra fora a felicidade de reverenciar a simplicidade, momentos lindos que fizeram do Samba, oração. Sonhou o sonho do sonhador ao viajar nos feitos do astro iluminado da televisão, e na genialidade do Marquês que batizou a Avenida, palco das mais esplêndidas atrações.",
+  "Audacioso pássaro pequenino se fez gigante, ao propor reflexão social, ao soltar o grito de liberdade, o clamor por igualdade. A utopia de um Brasil livre da ganância nociva que há por baixo dos panos, ninho de famintas serpentes, onde ratos e urubus, trepados no cangote do povo, fingem não entender que todo mundo nasceu nu, e que saco vazio não pára em pé. Santuário de ambição que vitimiza brava gente sofrida, cansada de ganhar tão pouco, que vive no sufoco e precisa desabafar: seus filhos já não aguentam mais! Monstro, é aquele que não sabe amar!",
+  "Foi o nosso DNA precursor e revolucionário, de quem tem sede de vitória, que permitiu que chegássemos até aqui, conquistando 14 estrelas, revelando o sorriso alegre do sambista, e sendo aclamado o festival de prata em plena pista.",
+  "A oportunidade de rever minha trajetória e mais uma vez ser fonte de inspiração para reviver desfiles memoráveis, alguns considerados mesmo antológicos, é um afago para a nossa gente humilde, que defende o nosso manto sagrado na alegria ou na dor. Enamorada do nosso país, Nilópolis é nossa raiz!",
+  "Hoje, a nossa declaração de respeito, reverência e devoção ao Pavilhão virou fabuloso enredo sobre nossa septuagenária Agremiação; hino a ser defendido e entoado pelo canto inebriante de uma Comunidade fascinante. Quem Não Viu, Vai Ver, as Fábulas do BeijaFlor! Que o ímpeto de voar seja o nosso segredo para acreditar, que o palpite, é certo! SINOPSE",
+  "Uma lágrima sentida caiu dos olhos da Vovó, lembrando imagens de crianças e do velho tempo que passou. Olhem o céu que maravilha! Retalhos de nuvens, bordados de estrelas... Iluminada pelo sol da meia-noite, a natureza vem mostrar sua beleza.",
+  "Pela porta da imaginação, marchando em cavalos alados, chegamos ao País das Maravilhas. Recebidos por soldadinhos de chumbo, entramos na floresta onde os animais falam e as plantas cantam; tudo neste mundo é encantado!",
+  "Com o despontar da primavera, tirem do passado a nobreza, e do futuro, a magia da surpresa! Criem a mais linda fantasia, delirem no universo fantástico deste canto de emoção! Não chore não Vovó, não chore não! Veja quanta alegria dentro da recordação! Hoje, novamente sou livre, sou criança Beija-Flor; nessa bela fantasia, brindando à vitória do amor!",
+  "Pousarei nos luxuriantes Jardins das Delícias onde repousa o gigante em berço esplêndido. Celebrarei os donos da terra, sua cultura, suas lendas e seus rituais mágicos. Lavarei a alma e matarei a sede nas águas do rio mar, acompanhado de Caruanas e Amazonas à luz do luar. Ensinarei a dádiva da preservação das nossas riquezas, que estão abaixo e acima do solo, e revisitarei diversos cantos e recantos desse torrão miscigenado, renascendo nas águas de um paraíso hospitaleiro de onde se avista o sol primeiro. Me transfigurarei em brilho de fogo sob o sol do novo dia; me tornarei candango e calango na Capital da Esperança, traçando o destino ainda criança; e ouvirei ainda, poemas encantados de amor.",
+  "Iluminado feito um festival de prata, subirei ao Orum sagrado dos Nagôs, e descortinarei a reluzente constelação das estrelas negras para resgatar as nossas diversas Áfricas: a de lá e as de cá. Guiarei um cortejo de reis, rainhas e guerreiros negros, aqueles que romperam grilhões e carregaram nos ombros, marcados pelas chibatas, a opulência do nosso país, mas que sempre ficaram esquecidos nas savanas da memória oficial. Então, lembrarei que o mundo deve o perdão aos filhos de ébano, àqueles que, sangrando pela História, foram tratados como mercadoria pela cruel ganância da escravidão.",
+  "Recordarei a grandiosidade da nossa cultura, múltipla, diversificada. Sonharei com rei e acertarei no leão. Me emocionarei com a sensibilidade da Dama das Bromélias e ouvirei novamente aquela inesquecível voz de cristal encantando corações; reviverei um tempo que passou, uma lembrança que ficou, para encontrar, lá no Cachoeiro, o Rei ainda menino e, finalmente, quando o amor invadir as almas e a magia trouxer inspiração, triunfará uma canção para embalar os corações.",
+  "Porém, entristecido, constatarei que não somos o Brasil das maravilhas. Verei que os trabalhadores mais humildes continuam carregando o peso descomunal dos impostos, enquanto os “donos do poder” se esbaldam em farras bancadas com dinheiro público. Serei mais uma vez o porta-voz dos excluídos contra as mazelas que corroem as nossas riquezas, por que faz parte da minha missão.",
+  "Retirarei das imensas lixeiras desse país, restos de luxo, convocando o povo para um grande Bal Masqué. Fazendo, da própria angústia, um grito de desabafo: ratos e urubus, larguem nossas fantasias! Chega de ganhar tão pouco, chega de sufoco e de covardia! Parem com essa ganância, pois a tolerância pode se acabar um dia! Oh! Pátria amada, por onde andarás? Seus filhos já não aguentam mais!",
+  "É bem verdade, Vovó, que de lá pra cá, tudo se transformou. Mas a vitória da folia ficou no encanto do meu povo, que brinca sambando quando samba a Beija-Flor!",
+  "DESENVOLVIMENTO DO ENREDO",
+  "A narrativa, que agrega história e estórias, transcorre em primeira pessoa, assim como o samba-enredo, por que o Beija-Flor, narrador-personagem e ave-símbolo da Escola, é o condutor dessa viagem fascinante ao mundo encantado do Reino da Folia, onde fábulas bordam a fantasia.",
+  "É pertinente se ater a definição de fábula*, por que nessa festa de real valor, onde vou celebrar sete décadas de existência, meus amigos bichos, inclusive muitos dos quais já estiveram sob os holofotes da Passarela e que já vivenciaram tantas aventuras comigo, são meus convidados de honra, para passear no bosque e nos salões do Grande Baile de Carnaval na Avenida Marquês de Sapucaí; sendo o escravo grego contador de estórias Esopo, cujas fábulas nos proporcionam reflexão e a edificação de princípios e valores morais semelhantes àqueles os quais tantas vezes fui porta-voz, o mestre de cerimônias a abrilhantar as fábulas que Quem Não Viu, Vai Ver.",
+  "A Setorização agrega os enredos escolhidos enquanto os momentos mais marcantes da nossa trajetória por temas, a saber:",
+  "• Setor 01: enredos de temática lúdico-infantil. É o Beija-Flor ainda menino, faceiro, ingênuo, brincante, criança; Fábula de Esopo “O Vento Norte e o Sol”; • Setor 02: enredos cuja a temática é a brasilidade. Voando de flor em flor, os enredos regionais / nacionais visitados por mim (pelo Beija-Flor); Fábula de Esopo “A Raposa e as Uvas”;",
+  "• Setor 03: enredos de temática afro. A busca por conhecimento e retratação de nossas origens e raízes; a exaltação de nossas matizes africanas; Fábula de Esopo “A Galinha dos Ovos de Ouro”;",
+  "• Setor 04: enredos cuja a temática tem conotação de homenagens à personalidades ilustres, marcantes, que com representatividade e talento expoentes, tornaram-se referência em diferentes áreas; consagradas por possuírem algum dom diferenciado e singular, e por sua dedicação esmera ao trabalho; Fábula de Esopo “A Formiga e a Cigarra”; • Setor 05: enredos com temáticas críticas que abordam nossas múltiplas mazelas sociais; Fábula de Esopo “A Assembleia dos Ratos”.",
+  "Cabe salientar que a Cronologia apresentada ao longo do desfile restringe-se tão e somente à cada Setor, uma vez que os enredos selecionados foram reunidos por similitude temática, o que possibilita uma aglutinação histórico-cultural, plástica e estética mais harmoniosa e melhor disposta.",
+  "Além disso, para embasar e retratar o enredo “Quem Não Viu, Vai Ver – As Fábulas do BeijaFlor” com ainda mais propriedade, foi fundamental e imprescindível revisitar os arquivos do acervo particular da Agremiação; e considerar ainda, os depoimentos orais de membros antigos da Escola, inclusive familiares dos respectivos fundadores, os quais foram devidamente registrados.",
+  "Somadas a essas informações, trechos dos textos originais e versos dos sambas-enredo de cada Carnaval retratado de forma fabulosa foram resgatados e transcritos na defesa e descrições que integram a documentação artística deste projeto carnavalesco, de modo a estimular a memória afetiva de cada um que se permitir arriscar um voo nesse lindo azul do nosso Pavilhão.",
+  "Os enredos abordados nas fantasias de cada Setor encontram, nas estruturas narrativas das fábulas de Esopo retratadas nas alegorias, um ambiente acolhedor para reunir estes temas de modo direto ou simbólico, dando unidade estética e temática a cada Setor e, simultaneamente, revigoram o conteúdo principal dos enredos de forma atual. Este estilo de apresentação é chamado, na linguagem teatral, de “metalinguagem”, onde uma ação é representada dentro de uma mesma ação.",
+  "É uma alegria poder comemorar 70 anos cheio de vida! E essa data tão especial merecia mesmo uma comemoração fabulosa, e não somente uma releitura ou revisitação, por isso, “Quem Não Viu, Vai Ver – As Fábulas do Beija-Flor” é um enredo inédito, mas que obviamente ilustra as minhas melhores memórias e recordações, pois são elas que construíram a minha história e são constante fonte de inspiração.",
+  "E se a missão de uma Escola é dar ensinamento, fomentar educação, através da Escola de Samba é possível ir mais longe, voar mais alto, agregando informação, cultura e entretenimento através do desfile oficial, cortejo popular soberano no Reino da Folia de Momo.",
+  "O universo fabulístico de Esopo, bem como seu legado de boas referências, valores e princípios, lecionados através da moral de suas estórias milenares, propicia um cenário perfeito para a bicharada animada se apresentar. Suas narrativas lúdicas, acessíveis e compreensíveis para todas as idades – do mais pequenino aos mais experientes, dos mais jovens à vovôs e vovós – dão voz e vida aos temas abordados em cada Setor de forma leve, como uma festa das boas deve ser!",
+  "O enredo de 2019 é uma despretensiosa autobiografia, uma espécie de autorretrato que remete à identidade, pertencimento e memória. Uma exaltação ao canto identitário de amor à Nilópolis. É o orgulho despido de vaidade, mas com muita hombridade, que me leva a celebrar e, na Marquês de Sapucaí, mais uma vez voar nas asas da felicidade. Ao longo desses setenta anos de história, delícia é voltar a ser criança ao abrir o baú das minhas memórias. E ao sobrevoar novamente as estradas do meu caminho, vejo que essa inquietude infantil, esse espírito embebido de ousadia juvenil, a vontade latente de experimentar e apresentar o novo através da arte, romper barreiras, quebrar paradigmas, sempre se fez notar presente... Assim, ganhei fama de revolucionário, precursor, pioneiro, autêntico, original. Beijei flores, encarei espinhos...",
+  "E vi o ímpeto de voar mais alto se exacerbar nas viagens que fiz com o reconvexo Menino Joãosinho, o Guri Gari que incitou e externou meu lado moleque, festeiro, carregado de uma espontaneidade libertária e libertadora cravada nesse DNA mestiço... É bem verdade que de lá pra cá, tudo se transformou. Mas a vitória da folia ficou no encanto do meu povo, na grandeza da nossa gente, que esquece a dor e só quer sambar, que brinca sambando quando samba a Beija-Flor!",
+  "(*) Fábula: as fábulas são narrativas de fatos, imaginários ou não; fabulações cujas personagens são animais (e ainda plantas e seres inanimados) que agem como seres humanos, apresentam características humanas, tais como a fala e os costumes, e têm como objetivo promover reflexão e propiciar ensinamentos através da moral da estória. “QUEM NÃO VIU, VAI VER, AS FÁBULAS DO BEIJA-FLOR”",
+  "Era uma vez, um Beija-Flor nascido feito o Rei Menino, em ninho de amor e humildade. No baú das minhas memórias mais antigas, regresso às lembranças do que contam sobre meus longínquos tempos de criança; registros daquele 25 de dezembro de 1948, dia de Natal, quando a Diretoria do extinto bloco Irineu Perna de Pau se reuniu numa tarde de verão, o tempo nublado e abafado, com o sol quente aparecendo em meio às nuvens, na casa de Dona Eulália de Oliveira, localizada na principal esquina de Nilópolis, cruzamento das Avenidas Mirandela e Getúlio Vargas.",
+  "Diz-se que a cidade recém-emancipada de Nova Iguaçu precisava construir sua identidade, e que estava na hora de criar uma nova Agremiação. Um grupo de pessoas se reuniu e decidiu: estava criado o bloco, nas cores azul e branco, que desfilaria pela Mirandela, no sábado de Carnaval; e a Bateria ficaria sob a batuta de Milton Negão, que o talento reapelidou de Milton da Cuíca, filho de Dona Eulália. Faltava então, decidir qual seria o nome do bloco. Diversas sugestões foram apresentadas, até que Dona Eulália recordara dos tempos de mocinha, quando desfilava em um Rancho no Sul Fluminense, chamado Beija-Flor. Ela sequer havia terminado de contar a história quando um beija-flor cruzou o quintal, pairou no ar, numa árvore do terreno de Edinho e, conforme seu voo caraterístico, seguiu viagem. Foi determinante e definitivo: estava fundada enfim a Associação Carnavalesca Beija-Flor, presidida por Milton Negão e com Dona Eulália incluída entre os fundadores. À título de curiosidade e homenagem, cabe incluir nesta listagem os nomes do já citado Edinho do Ferro-Velho (Edson Vieira Rodrigues), Hellen Ferreira, os irmãos Mário e Walter Silva, João Pessoa, Yolanda Alvarenga, Hamilton Floriano e José Fernandes da Silva. Essa relação de amor foi crescendo, amadurecendo, e adquiriu status familiar, paternal, com a chegada da Família Abrão David; que implantou no município de Nilópolis, diversos projetos sociais – creche, educandário, esportes variados, oficinas de capacitação para ritmistas e casais de Mestre-Sala e Porta-Bandeira mirins etc. – todos focados em promover educação enquanto pilar fundamental para o desenvolvimento humano.",
+  "Pois essa é a própria essência da razão de existir de um Grêmio Recreativo ESCOLA de Samba: educar, dar ensinamento, orientação; uma base fabulosa essencial para se ter condições de encarar a vida de frente, com mais preparo e a cabeça erguida. E assim, meu Pai direcionou o meu destino: voar nas asas da felicidade!",
+  "Arrisquei um voo nesse lindo azul celestial. Bailando e rodopiando pelos ares de flor em flor no Jardim das Maravilhas, um mundo encantado pude recordar. Segui de enredo em enredo, de fábula em fábula, bordando a fantasia. Ê saudade que mareja o meu olhar... Herdeiro dessa terra me tornei, cantei nossos recantos, tradições. Fui chamado “aquele festival de prata que na pista arrebata tantos corações”!",
+  "No sangue herdei o axé e a bravura da negritude. Mostrei que no meu quilombo todo negro é rei quando abri a senzala para os negros africanos feitos escravos, seus descendentes e todos aqueles que se encontram em uma posição subjugada, inferiorizada, menosprezada; alvo de preconceitos (conceitos pré-estabelecidos) e injustiça, pudessem fazer da Passarela, o seu terreiro, e do Samba, a voz que não cala.",
+  "Cresci ouvindo acordes entre doces melodias, me alimentando do néctar da flor da arte – a bela dama – retratada em poesia, do canto de cristal, da simplicidade do amor; daquele beijo na flor que fez mais um sonho real.",
+  "Pátria amada da ganância, quantas vezes eu pedi socorro pelos filhos teus? Vítimas da algoz ambição e intolerância exacerbadas, da coletânea de mazelas sociais que assolam o país... Mesmo proibido, fui a voz de Deus, alertando que todo mundo nasceu nu, clamando para que ratos e urubus largassem minha fantasia, gritando que saco vazio não para em pé e que a mão que faz a guerra faz a paz, bradando que monstro, é aquele que não sabe amar... Por que toda essa grandeza vem da nossa gente, que esquece a dor e só quer sambar! É por esse amor que o meu valor me faz brilhar! A Comunidade me ensinou a ser apaixonado como eu sou, que eu deveria ter orgulho de mim e de tudo o que já conseguimos conquistar juntos, de asas dadas...",
+  "O povo de Nilópolis se envaidece pelo município ser o ninho do Beija-Flor; eu me orgulho de ser de Nilópolis, a própria euforia! E de ser a Comunidade a grande estrela que me guia, que me impulsiona a voar mais alto, mais ligeiro, cada vez que ouço “Ontem, hoje, sempre, Beija-Flor!”, na alegria ou na dor!",
+  "A importância da Comunidade se mantém constantemente em evidência por que a Comunidade é o Beija-Flor, eu sou a Comunidade! Somos uma coisa só, exemplo de perfeita simbiose...",
+  "E foi assim que eu, passarinho pequenino que o destino fez gigante, caí nas graças do povo e me transformei em ave consagrada Maravilhosa e Soberana, prestes a celebrar 70 anos de história na Avenida. “Quem Não Viu, Vai Ver – As Fábulas do Beija-Flor”."
+ ],
+ "sinopse": [],
+ "justificativa": [
+  "A proposta do Carnaval 2019 da Beija-Flor de Nilópolis é uma celebração aos seus 70 anos de história, resgatando a memória do Pavilhão através de uma perspectiva contemporânea e fabulosa dos enredos mais marcantes da Agremiação.",
+  "Quem Não Viu, Vai Ver, e quem viu, vai novamente poder se emocionar com As Fábulas do Beija-Flor, uma coletânea das aventuras conduzidas pelo voo do Beija-Flor, animal símbolo da Escola, e o narrador-personagem dos enredos.",
+  "O embasamento e a argumentação deste projeto carnavalesco perpassam pela definição do conceito de fábula, pela relevância histórica e pedagógica do escravo grego Esopo, e pela missão do Carnaval enquanto espetáculo e manifestação cultural.",
+  "As fábulas são narrativas de fatos, imaginários ou não; fabulações cujas personagens são animais (e ainda plantas e seres inanimados) que agem como seres humanos, apresentam características humanas, tais como a fala e os costumes, e têm como objetivo promover reflexão e propiciar ensinamentos através da moral da estória.",
+  "A inspiração na obra milenar de Esopo baseia-se em uma identificação imediata, pois do mesmo modo que os preceitos morais deixados como legado por este visionário permanecem atuais e atemporais, a Beija-Flor de Nilópolis sempre se revelou uma Escola pioneira, à frente de seu tempo.",
+  "Da mesma forma que as narrativas de Esopo se tornaram famosas ao longo da História da Humanidade, os carnavais da Beija-Flor inspiraram e incitaram importantes reflexões na nossa sociedade, ambos embebidos de arte em um universo de magia e fantasia; e tanto as fábulas quanto o Carnaval são elementos populares. Sendo que o Carnaval, enquanto a mais genuína expressão da nossa identidade, também apresenta, através dos desfiles das Escolas de Samba, temáticas fictícias que têm por finalidade disseminar informação, conhecimento, cultura e entretenimento, cantadas em verso e prosa – tal qual as fábulas – através do sambaenredo."
+ ],
+ "pesquisa": [
+  "Enredo",
+  "“Quem Não Viu, Vai Ver – As Fábulas do Beija-Flor”",
+  "Carnavalescos (Comissão de Carnaval)",
+  "Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia",
+  "Autor(es) do Enredo",
+  "Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia",
+  "Autor(es) da Sinopse do Enredo",
+  "Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia",
+  "Elaborador(es) do Roteiro do Desfile",
+  "Cid Carvalho, Bianca Behrends, Victor Santos, Rodrigo Pacheco e Léo Mídia",
+  "Ano da",
+  "Livro",
+  "Autor",
+  "Editora",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "01",
+  "Maravilhosa e",
+  "Soberana",
+  "Histórias da BeijaFlor",
+  "Cadernos de",
+  "Samba – Beija-Flor",
+  "MOTTA, Aydano",
+  "André.",
+  "Verso Brasil",
+  "Editora",
+  "2012",
+  "Todas",
+  "02",
+  "O Enredo do Meu",
+  "Samba – A",
+  "História de Quinze",
+  "Sambas-Enredo",
+  "Imortais",
+  "MELLO,",
+  "Marcelo de.",
+  "Editora Record",
+  "2015",
+  "Todas",
+  "03",
+  "Por que Perdeu?",
+  "Dez Desfiles",
+  "Derrotados que",
+  "Fizeram História",
+  "MELLO,",
+  "Marcelo de.",
+  "Editora Record",
+  "2018",
+  "Todas",
+  "04",
+  "O Brasil é um",
+  "Luxo – Trinta",
+  "Carnavais de",
+  "Joãozinho Trinta",
+  "GOMES, Fábio;",
+  "VILLARES, Stella.",
+  "CBPC",
+  "AXIS",
+  "Vários Editores",
+  "2008",
+  "Todas",
+  "05",
+  "World of Faerie",
+  "FROUD’S, Brian.",
+  "Insight Editions",
+  "2007",
+  "Todas",
+  "06",
+  "The Complete",
+  "Costume History",
+  "RACINET,",
+  "Auguste.",
+  "Taschen",
+  "2006",
+  "Todas",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "British Museum",
+  "Press",
+  "2000",
+  "Todas",
+  "JUNGE, Peter;",
+  "HUG, Alfons",
+  "Centro Cultural",
+  "do Banco do",
+  "Brasil",
+  "2003",
+  "Todas",
+  "Greetings From",
+  "Earth",
+  "EGGLETON, Bob",
+  "Paper Tiger",
+  "2000",
+  "Todas",
+  "10",
+  "Missões",
+  "Jesuítico-Guaranis",
+  "DALTO, Renato;",
+  "TAVARES,",
+  "Eduardo; FILHO,",
+  "Hélio Nardi",
+  "Unisinos",
+  "2002",
+  "Todas",
+  "11",
+  "As Três Irmãs –",
+  "Como um Trio de",
+  "Penetras",
+  "“Arrombou a",
+  "Festa”",
+  "DINIZ, Alan;",
+  "MEDEIROS,",
+  "Alexandre;",
+  "FABATO, Fábio",
+  "Novaterra",
+  "Editora e",
+  "Distribuidora",
+  "Ltda.",
+  "2012",
+  "Todas",
+  "12",
+  "O Brasil é um",
+  "Luxo – Trinta",
+  "Carnavais de",
+  "Joãozinho Trinta",
+  "GOMES, Fábio;",
+  "VILLARES,",
+  "Stella; CPBC –",
+  "Centro Brasileiro",
+  "de Produção",
+  "Cultural",
+  "Vários Editores",
+  "2008",
+  "Todas",
+  "Livro",
+  "Autor",
+  "Editora",
+  "07",
+  "Africa – Arts and",
+  "Cultures",
+  "MACK, John.",
+  "08",
+  "Arte da África",
+  "09",
+  "Outras informações julgadas necessárias",
+  "(*) Para que conseguíssemos resgatar informações que não encontraríamos em nenhuma fonte de",
+  "consulta convencional, com a finalidade de retratar e embasar com ainda mais propriedade o",
+  "enredo “Quem Não Viu, Vai Ver – As Fábulas do Beija-Flor”, foi imprescindível e de extrema",
+  "relevância revisitar os arquivos do acervo particular da Agremiação; e considerar ainda, os",
+  "depoimentos orais de membros antigos da Escola, os quais foram devidamente registrados, e estão",
+  "à inteira disposição da LIESA – Liga Independente das Escolas de Samba do Rio de Janeiro e de",
+  "toda a Comissão julgadora; bem como a Coletânea virtual intitulada “As Fábulas de Esopo",
+  "Ilustradas”, traduzidas e adaptadas por Carlos Pinheiro, além de referências virtuais de sites",
+  "oficiais."
+ ],
+ "roteiro": [],
+ "roteiroTexto": [
+  "SETOR 01",
+  "Comissão de Frente",
+  "O BLOCO DOS ANIMAIS",
+  "1º Casal de Mestre-Sala e Porta-Bandeira",
+  "Claudinho Souza e Selminha Sorriso",
+  "CASAL DE BEIJA-FLORES",
+  "ENCANTADOS BAILANDO E",
+  "RODOPIANDO PELOS ARES",
+  "Ala 01 – Ala das Crianças (Comunidade)",
+  "O JARDIM DAS MARAVILHAS",
+  "Carro Abre-Alas – Alegoria 01",
+  "“O VENTO NORTE E O SOL”",
+  "SETOR 02",
+  "Ala 02 – Comunidade",
+  "RIO QUATRO SÉCULOS DE GLÓRIAS",
+  "(1970)",
+  "Ala 03 – Comunidade",
+  "BAHIA DOS MEUS AMORES (1972)",
+  "Ala 04 – Comunidade",
+  "O GIGANTE EM BERÇO ESPLÊNDIDO",
+  "(1984)",
+  "Ala 05 – Ala das Baianas (Comunidade)",
+  "O MUNDO MÍSTICO DOS CARUANAS",
+  "NAS ÁGUAS DO PATU-ANU (1998)",
+  "Ala 06 – Comunidade",
+  "ARAXÁ, LUGAR ALTO ONDE",
+  "PRIMEIRO SE AVISTA O SOL (1999)",
+  "Ala 07 – Ala Jovem Flu & Ala Karisma",
+  "MANÔA, MANAUS, AMAZÔNIA,",
+  "TERRA SANTA: ALIMENTA O CORPO,",
+  "EQUILIBRA A ALMA E TRANSMITE A",
+  "PAZ (2004)",
+  "Ala 08 – Comunidade",
+  "O VENTO CORTA AS TERRAS DOS",
+  "PAMPAS – EM NOME DO PAI, DO",
+  "FILHO E DO ESPÍRITO GUARANI –",
+  "SETE POVOS NA FÉ E NA DOR... SETE",
+  "MISSÕES DE AMOR (2005)",
+  "Ala 09 – Ala Dos Cem & Ala Amar é Viver",
+  "MACAPABA – EQUINÓCIO SOLAR –",
+  "VIAGENS FANTÁSTICAS AO MEIO DO",
+  "MUNDO (2008)",
+  "Ala 10 – Comunidade",
+  "BRILHANTE AO SOL DO NOVO",
+  "MUNDO, BRASÍLIA: DO SONHO À",
+  "REALIDADE, A CAPITAL DA",
+  "ESPERANÇA (2010)",
+  "Ala 11 – Comunidade",
+  "SÃO LUÍS – O POEMA ENCANTADO",
+  "DO MARANHÃO (2012)",
+  "Alegoria 02",
+  "“A RAPOSA E AS UVAS”",
+  "SETOR 03",
+  "Ala 12 – Ala É Nessa Que Eu Vou &",
+  "Ala Cabulosos",
+  "A CRIAÇÃO DO MUNDO NA",
+  "TRADIÇÃO NAGÔ (1978)",
+  "Ala 13 – Ala Signus & Ala Vamos Nessa",
+  "A GRANDE CONSTELAÇÃO DAS",
+  "ESTRELAS NEGRAS (1983)",
+  "Destaque de Chão",
+  "Pinah Ayoub",
+  "PINAH, A CINDERELA NEGRA (1983)",
+  "Ala 14 – Comunidade",
+  "CORTEJO DA CINDERELA NEGRA – AS",
+  "MUSAS CARECAS DA BEIJA-FLOR",
+  "(1983)",
+  "Ala 15 – Comunidade",
+  "SOU NEGRO, DO EGITO À LIBERDADE",
+  "(1988)",
+  "Ala 16 – Ala das Passistas (Comunidade)",
+  "AXÉ QUE NO SANGUE HERDEI",
+  "Rainha de Bateria e Destaque de Chão",
+  "Raíssa Oliveira e Sônia Capeta",
+  "A RAINHA AGOTIME E A ETERNA",
+  "RAINHA SOBERANA DE DAOMÉ",
+  "Ala 17 – Bateria",
+  "A SAGA DE AGOTIME, MARIA",
+  "MINEIRA NAÊ (2001)",
+  "Intérprete Oficial: Neguinho da Beija-Flor",
+  "Cantores do Carro de Som: Bakaninha, Gilson",
+  "Bakana, Marcelo Guimarães e Nêgo Lindo",
+  "Apoio do Carro de Som: Lucas Richard, Igor",
+  "Pitta, William Santos, Thiago Acácio e Nurynho",
+  "O SAMBA É A VOZ QUE NÃO CALA",
+  "Ala 18 – Comunidade",
+  "ÁFRICAS – DO BERÇO REAL À CORTE",
+  "BRASILIANA (2007)",
+  "2º Casal de Mestre-Sala e Porta-Bandeira",
+  "David Sabiá e Fernanda Love",
+  "NA GINGA DO BALELÉ – CORES NO AR",
+  "Ala 19 – Comunidade",
+  "UM GRIÔ CONTA A HISTÓRIA: UM",
+  "OLHAR SOBRE A ÁFRICA E O",
+  "DESPONTAR DA GUINÉ EQUATORIAL",
+  "– CAMINHEMOS SOBRE A TRILHA DE",
+  "NOSSA FELICIDADE (2015)",
+  "Alegoria 03",
+  "“A GALINHA DOS OVOS DE OURO”",
+  "SETOR 04",
+  "Ala 20 – Ala Borboleta / Ala Tom & Jerry",
+  "& Ala Dá Mais Vida",
+  "EXALTAÇÃO À JOSÉ DE ALENCAR",
+  "(1968) / PERI E CECI (1963) / A VIRGEM",
+  "DOS LÁBIOS DE MEL – IRACEMA",
+  "(2017)",
+  "Ala 21 – Comunidade",
+  "SONHAR COM REI, DÁ LEÃO (1976)",
+  "Destaque de Chão",
+  "Sávia David",
+  "A BELA DAMA DAS BROMÉLIAS PINTOU",
+  "A FLOR MULHER COM SUTILEZA",
+  "Ala 22 – Comunidade",
+  "MARGARETH MEE, A DAMA DAS",
+  "BROMÉLIAS (1994)",
+  "Ala 23 – Baianinhas (Comunidade)",
+  "BIDU SAYÃO E O CANTO DE CRISTAL",
+  "(1995)",
+  "3º Casal de Mestre-Sala e Porta-Bandeira",
+  "Mosquito e Emanuelle Martins",
+  "A SIMPLICIDADE DO AMOR, AQUELE",
+  "BEIJO NA FLOR",
+  "Ala 24 – Ala Amigos do Rei",
+  "A SIMPLICIDADE DE UM REI (2011)",
+  "Ala 25 – Comunidade",
+  "O ASTRO ILUMINADO DA",
+  "COMUNICAÇÃO BRASILEIRA (2014)",
+  "Ala 26 – Ala 1001 Noites &",
+  "Ala Tudo Por Amor",
+  "MINEIRINHO GENIAL! NOVA LIMA,",
+  "CIDADE NATAL – MARQUÊS DE",
+  "SAPUCAÍ, O POETA IMORTAL! (2016)",
+  "Alegoria 04",
+  "“A CIGARRA E A FORMIGA”",
+  "SETOR 05",
+  "Ala 27 – Comunidade",
+  "A LAPA DE ADÃO E EVA (1985)",
+  "Destaque de Chão",
+  "Charlene",
+  "RAINHA MEDIEVAL NA IDADE DAS",
+  "TREVAS",
+  "Ala 28 – Comunidade",
+  "RATOS E URUBUS, LARGUEM MINHA",
+  "FANTASIA (1989)",
+  "4º Casal de Mestre-Sala e Porta-Bandeira",
+  "José Roberto e Eliana “Naninha” Fidellys",
+  "NOBRES SELVAGENS CRIARAM O SEU",
+  "APARATO",
+  "Ala 29 – Comunidade",
+  "TODO MUNDO NASCEU NU (1990)",
+  "Ala 30 – Comunidade",
+  "ALICE NO BRASIL DAS MARAVILHAS",
+  "(1991)",
+  "Ala 31 – Comunidade",
+  "BRASIL, UM CORAÇÃO QUE PULSA",
+  "FORTE, PÁTRIA DE TODOS OU TERRA",
+  "DE NINGUÉM? (2000)",
+  "Ala 32 – Comunidade",
+  "O POVO CONTA A SUA HISTÓRIA:",
+  "SACO VAZIO NÃO PÁRA EM PÉ. A",
+  "MÃO QUE FAZ A GUERRA FAZ A PAZ",
+  "(2003)",
+  "Ala 33 – Comunidade",
+  "MONSTRO É AQUELE QUE NÃO SABE",
+  "AMAR! OS FILHOS ABANDONADOS",
+  "DA PÁTRIA QUE OS PARIU (2018)",
+  "Ala 34 – Comunidade",
+  "BEIJA-FLOR, GUERREIRA DO POVO,",
+  "GUARDIÃ DA FOLIA",
+  "Ala 35 – Comunidade",
+  "BLOCO DOS SUJOS",
+  "Ala 36 – Comunidade",
+  "GRUPO DOS BONECÕES",
+  "Ala 37 – Velha Guarda",
+  "ONTEM, HOJE, SEMPRE BEIJA-FLOR!",
+  "Alegoria 05",
+  "“A ASSEMBLEIA DOS RATOS”",
+  "Destaque de Chão",
+  "Cássio Dias",
+  "DESFILO TODA GRATIDÃO"
+ ],
+ "alegorias": [
+  {
+   "titulo": "",
+   "tipo": "Alegoria 00",
+   "meta": [],
+   "texto": [
+    "INTRODUÇÃO",
+    "Há um pensamento que afirma que o maior legado que podemos deixar para os nossos filhos e para as futuras gerações é a educação, associada à informação, cultura e conhecimento.",
+    "Esse é um dos maiores lemas da história da Beija-Flor de Nilópolis, que completou 70 anos dedicados a compartilhar com a sua Comunidade, a importância de que o maior patrimônio a se investir é no ser humano. Para celebrar essa data emblemática, o enredo “Quem Não Viu Vai Ver – As Fábulas do Beija-Flor” busca reviver, para as novas gerações que não tiveram a oportunidade de ver os gloriosos desfiles da Beija-Flor, um resumo de sua história, com passagens por diversos enredos que narram temas infantis, as belezas brasileiras, a ancestralidade africana, ilustres personalidades, bem como importantes críticas sociais.",
+    "Tendo como símbolo que dá nome à Escola o pequeno pássaro Beija-Flor, nos deparamos assim, sempre diante de uma fábula, pois toda ação narrada por um animal ou elementos da natureza que incorporam posturas críticas e comportamentais tipicamente humanas, é definido como Fábula.",
+    "Sendo assim, “Quem Não Viu, Vai Ver – As Fábulas do Beija-Flor” é um enredo que revigora, sobre nova perspectiva, as histórias da Beija-Flor de Nilópolis, tendo por base e objetivo a educação através das famosas Fábulas de Esopo.",
+    "Aqui reviveremos em Esopo, alguns dos seus célebres contos como “Vento Norte e o Sol”, “A Raposa e as Uvas”, “A Galinha dos Ovos de Ouro”, “ A Cigarra e a Formiga” e “A Assembleia dos Ratos”, oferecendo cada uma embasamento estrutural para receber personagens dos enredos homenageados em nova dinâmica e releitura.",
+    "“Quem Não Viu Vai Ver – As Fábulas do Beija-Flor” é por sua vez, uma nova história e um novo enredo, olhando para o futuro, porém atentos e aprendendo com o passado."
+   ],
+   "imagens": [],
+   "pagina": 254
+  },
+  {
+   "titulo": "“O VENTO NORTE E O SOL”",
+   "tipo": "Alegoria 01",
+   "meta": [],
+   "texto": [
+    "“O Vento Norte e o Sol” é uma fábula que diz respeito à importância da educação, e que o melhor modo de se convencer alguém se dá pela persuasão e pela inteligência, e não pela força.",
+    "Esta fábula foi escolhida para ilustrar tematicamente o carro Abre-Alas e o Setor 01, que agrupa os enredos lúdicos e infantis desenvolvidos pela Beija-Flor de Nilópolis; entre eles, “O Sol da Meia Noite”, “Alice no País das Maravilhas”, entre outros, que estão igualmente associados nesta fábula, a transmitir uma mensagem que se relaciona com a principal característica do G.R.E.S. Beija-Flor de Nilópolis enquanto instituição, na questão da educação e do cuidado no dia-a-dia para com sua Comunidade. A alegoria propõe uma homenagem à cidade de Nilópolis, que é fundada um ano antes a criação do bloco Beija-Flor, ilustrando a cena em que Dona Eulália, mãe dos ritmistas, sugere o nome de “BeijaFlor” ao bloco. Crianças acompanhadas de livros reveem o passado atentas ao futuro; é a história rememorada numa ventania em que imagens correm na cena, surgindo entre elas, a flâmula da Beija-Flor. “Quem Não Viu Vai Ver – As Fábulas do Beija-Flor” é um enredo que trata da educação, é sobre trazer às novas gerações informações de como surgiu a Escola, e sobre relevantes personalidades que por aqui passaram, dando suporte e contribuição em sua formação; em meio à nuvens, a fábula oferece um cenário ideal para revisitarmos essa história, desde a sua fundação até os dias de hoje."
+   ],
+   "imagens": [],
+   "pagina": 255
+  },
+  {
+   "titulo": "“A RAPOSA E AS UVAS”",
+   "tipo": "Alegoria 02",
+   "meta": [],
+   "texto": [
+    "Esta fábula tem por objetivo dar releitura ao setor dos enredos com temáticas nacionais, com ênfase no enredo “O Vento Corta as Terras dos Pampas – Em Nome do Pai, do Filho e do Guarani – Sete Povos na Fé e na Dor, Sete Missões de Amor”, e “Brilhante ao Sol do Novo Mundo, Brasília: Do Sonho à Realidade, a Capital da Esperança”, com citações aos enredos de temática indígena através do grande herói indígena da luta nos Pampas Sepé Tiajurú.",
+    "A ambientação da fábula “A Raposa e as Uvas” encontra no enredo sobre as Sete Missões, um cenário peculiar para abrigar a segunda alegoria, em meio às grandes plantações de uvas típicas da região dos Pampas, com a raposa brasileira chamada Lobo Guará. Neste primeiro momento, encontramos a ação que remete à fábula, na qual a raposa que não alcança as uvas desdenha de tudo aquilo que não consegue alcançar, em referência análoga, surge na cena seguinte o Senado de Brasília, infestado igualmente de raposas sedentas pelo seu objeto de desejo, “o poder”. Estas compilações oferecem ao enredo “Quem Não Viu Vai Ver as Fábulas do Beija-Flor”, revisitar importantes passagens de enredos desenvolvidos pela Beija-Flor a uma releitura dinâmica através das Fábulas de Esopo."
+   ],
+   "imagens": [],
+   "pagina": 256
+  },
+  {
+   "titulo": "“A GALINHA DOS OVOS DE OURO”",
+   "tipo": "Alegoria 03",
+   "meta": [],
+   "texto": [
+    "Este quadro que ilustra os enredos africanos, busca a partir da essência desta fábula, descrever a riqueza desta cultura proveniente dos ancestrais do povo brasileiro. Assim como narra este conto, o fazendeiro ganancioso, não satisfeito com a sua galinha, que esporadicamente botava ovos de ouro, decide matá-la, na esperança de encontrar dentro dela, a riqueza imediata, perdendo assim, seu sustento em função de sua ambição. Neste mesmo paralelo, retratamos a riqueza da nossa herança africana no Brasil, cantada e retratada em inúmeros enredos africanos realizados pela Beija-Flor de Nilópolis, um povo de história e valor tantas vezes vilipendiada em nossa sociedade.",
+    "Ilustramos aqui essa ideia, como sendo eles, o povo africano que nasce dentro dos ovos, ao centro de uma enorme galinha metálica, inspirada metaforicamente na galinha que todos possuem em casa, no meio urbano, na qual cada um de nós, habitantes das grandes cidades, pode possuir em casa uma galinha, e igualmente ser o fazendeiro ganancioso da fábula dos ovos de ouro. Esta mesma cena perpassa a condição da grande senzala atual, em que boa parte da população negra é submetida quanto a condições e direitos.",
+    "O quadro oferece ainda cenas em paralelo, no qual galinhas d’Angola retratam de modo humorado, os diversos contextos em que o termo “galinha” ė utilizado como referência pejorativa ou jocosa, onde vemos um poleiro com características urbanas repleto de galinhas poedeiras e não poedeiras em disputa pelo galo, que pouco se interessa por elas.",
+    "A galinha é um forte símbolo em todo o mundo, e que tem especial identidade na cultura religiosa da África como um todo. Estas compilações oferecem ao enredo “Quem Não Viu Vai Ver – As Fábulas do Beija-Flor”, revisitar importantes passagens de enredos desenvolvidos pela Beija-Flor a uma releitura dinâmica através das Fábulas de Esopo."
+   ],
+   "imagens": [],
+   "pagina": 257
+  },
+  {
+   "titulo": "“A FORMIGA E A CIGARRA”",
+   "tipo": "Alegoria 04",
+   "meta": [],
+   "texto": [
+    "Esta fábula descreve a respeito da virtude da formiga, que trabalha arduamente no verão para poder prover alimento e prosperidade no período de estiagem no inverno; enquanto a cigarra, que passa a vida sem se preocupar com o trabalho, enfrenta dificuldades no futuro.",
+    "Aqui tratamos um paralelo com o setor que homenageia grandes personalidades que foram enredos da Beija-Flor de Nilópolis, dentre as quais muitas delas se destacaram na vida artística, como Margareth Mee, Bidu Sayão, Roberto Carlos, Boni, entre outros, que fizeram do ofício artístico, uma carreira construída com trabalho árduo.",
+    "O formigueiro, símbolo do trabalho, é representado aqui como um set de televisão, demonstrando o trabalho frenético de tudo aquilo que está envolvido com a arte. Nesta TV Beija-Flor, seus homenageados são lembrados nos monitores do estúdio, o qual fez parte da vida profissional de muitos deles, e ao mesmo tempo, do conteúdo narrativo e descritivo desta fábula. Estas compilações oferecem ao enredo “Quem Não Viu Vai Ver – As Fábulas do Beija-Flor”, revisitar importantes passagens de enredos desenvolvidos pela Beija-Flor a uma releitura dinâmica através das Fábulas de Esopo."
+   ],
+   "imagens": [],
+   "pagina": 258
+  },
+  {
+   "titulo": "“A ASSEMBLEIA DOS RATOS”",
+   "tipo": "Alegoria 05",
+   "meta": [],
+   "texto": [
+    "Esta fábula tem por objetivo aglutinar os enredos com ênfase em críticas sociais, como o antológico “Ratos e Urubus, Larguem Minha Fantasia”, que não chegou ao título, mas tornou-se um dos mais importantes enredos do Carnaval Carioca; “O Povo Conta a sua História: Saco Vazio Não Pára em Pé – A Mão que Faz a Guerra Faz a Paz”, e “Monstro é Aquele que Não Sabe Amar – Os Filhos Abandonados da Pátria que os Pariu”.",
+    "A história desta fábula descreve uma assembleia constituída por ratos que estavam desesperados com o gato, que estava dizimando todos os ratos. Eis que um rato surge trazendo a solução: colocar um sino no pescoço do gato, para todos estarem alertas quando de sua aproximação. Quando um rato mais velho questiona: “Então, quem irá pendurar o sino?” Esta fábula nos lembra que boas ideias sem aplicação não valem de nada, não têm serventia…",
+    "Neste ambiente, revisitamos os enredos citados acima, nos quais diversas vezes nos deparamos com ideias e contextos criados em nossa sociedade, onde invariavelmente governantes e líderes apresentam soluções ineficazes, deixando o povo em constante estado de desamparo.",
+    "Não sendo mera coincidência, esta fábula remete muito à “Ratos e Urubus”, na qual a icônica imagem do Cristo surge aqui em nova imagem redentora, uma ideia de esperança porta-voz do povo brasileiro. Estas compilações oferecem ao enredo “Quem Não Viu Vai Ver – As Fábulas do Beija-Flor”, revisitar importantes passagens de enredos desenvolvidos pela Beija-Flor a uma releitura dinâmica através das Fábulas de Esopo."
+   ],
+   "imagens": [],
+   "pagina": 259
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "O Jardim das Maravilhas",
+   "tipo": "Ala 01 – Ala das Crianças – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Um apanhado de enredos da BeijaFlor de Nilópolis que remetem às lembranças (“Vovó e o Rei da Saturnália na Corte Egipciana” - 1977) e também às temáticas lúdicas e infantis (“O Paraíso da Loucura” - 1979 e “O Sol da MeiaNoite, uma Viagem ao País das Maravilhas” - 1980). Um mergulho no universo encantado das fábulas no mundo mágico de um Beija-Flor nascido feito o Rei Menino. 261",
+    "Um apanhado de enredos da BeijaFlor de Nilópolis que remetem às lembranças (“Vovó e o Rei da Saturnália na Corte Egipciana” - 1977) e também às temáticas lúdicas e infantis (“O Paraíso da Loucura” - 1979 e “O Sol da MeiaNoite, uma Viagem ao País das Maravilhas” - 1980). Um mergulho no universo encantado das fábulas no mundo mágico de um Beija-Flor nascido feito o Rei Menino. 262"
+   ],
+   "imagens": [],
+   "pagina": 261
+  },
+  {
+   "titulo": "Rio Quatro Séculos de Glórias (1970)",
+   "tipo": "Ala 02 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Uma homenagem aos Quatro Séculos de Glórias do Rio de Janeiro, apresentando sua beleza natural exuberante, a qual é retratada também pelo olhar e pelas mãos singulares do pintor francês JeanBaptiste Debret; que através das suas magníficas obras de arte, registrou, de forma primorosa e preciosa, acontecimentos históricos e de conotação etnográfica do Rio colonial."
+   ],
+   "imagens": [],
+   "pagina": 263
+  },
+  {
+   "titulo": "Bahia dos Meus Amores (1972)",
+   "tipo": "Ala 03 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 1972, o Beija-Flor tornou-se trovador para reverenciar as tradições e os encantos da “Bahia dos Meus Amores”, terra de São Salvador. Bahia, bela e fascinante, das catedrais e romarias, da lavagem das escadarias, da fé, do axé, da mandinga e do patuá; das cores e sabores que vão do cacau à pimenta. Como é lindo ver as Baianas nas calçadas, bem arrumadas, equilibrando seus tabuleiros sobre as cabeças e cantando para vender: “Olha o mungunzá! Olha o doce ioiô, olha o doce iaiá!”"
+   ],
+   "imagens": [],
+   "pagina": 263
+  },
+  {
+   "titulo": "O Gigante em Berço Esplêndido (1984)",
+   "tipo": "Ala 04 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Um enredo de exaltação ao Brasil, desde quando os portugueses navegavam rumo as Índias e, sonhando com riquezas, tiveram uma surpresa do destino ao se deparar com terra a vista: era “O Gigante em Berço Esplêndido”",
+    "(1984), esbanjando beleza! Natureza exuberante, verde selva estonteante, cuja brasilidade presente em flores e bananas fizeram pulsar com alegria o coração."
+   ],
+   "imagens": [],
+   "pagina": 264
+  },
+  {
+   "titulo": "O Mundo Místico dos Caruanas nas Águas do Patu- Anu (1998)",
+   "tipo": "Ala 05 – Ala das Baianas (Comunidade) (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 1998, a Beija-Flor viajou pelo “Mundo Místico dos Caruanas nas Águas do Patu-Anu”, e mostrou a força do meu samba ao apresentar um enredo que exaltou a cultura dos encantados da Ilha de Marajó, retratando a pajelança cabocla e propagando as crenças e o folclore do Estado do Pará, ao difundir sua missão de curar o mundo evocando a energia do povo de Auí. Do Girador nasceu o “Patu-Anu”, o grande mistério do mundo das águas, o útero sagrado; sendo um dos principais Caruanas, o BeijaFlor."
+   ],
+   "imagens": [],
+   "pagina": 264
+  },
+  {
+   "titulo": "Araxá, Lugar Alto Onde Primeiro se Avista o Sol (1999)",
+   "tipo": "Ala 06 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 1999, a Beija-Flor cantou Araxá, belo recanto de Minas Gerais, paraíso hospitaleiro onde do alto se avista o sol primeiro. A chegada da Família Real e a descoberta das propriedades medicinais e curativas das águas da região, fonte de conhecimentos para a ciência, fomentaram o turismo na região, instituindo um novo ciclo econômico na cidade, o qual está intimamente ligado ao mito de Dona Beija, codinome de Ana Jacinta de São José."
+   ],
+   "imagens": [],
+   "pagina": 265
+  },
+  {
+   "titulo": "Manôa, Manaus, Amazônia, Terra Santa: Alimenta o Corpo, Equilibra a Alma e Transmite a Paz (2004)",
+   "tipo": "Ala 07 – Jovem Flu (1986) Karisma (1997)",
+   "meta": [
+    "Responsável: Sérgio Ayub Bruno Falcão e Thiago Teles"
+   ],
+   "texto": [
+    "O enredo consagrado bicampeão em 2004 abordava a Lenda do Eldorado – a suposta existência de uma cidade repleta de ouro perdida em meio à densa floresta – exaltando que a verdadeira riqueza desse paraíso amazônico são a nossa fauna, as nossas belezas naturais e as nossas riquezas minerais; um canto de fé em homenagem à nossa rica biodiversidade, que devemos preservar."
+   ],
+   "imagens": [],
+   "pagina": 266
+  },
+  {
+   "titulo": "O Vento Corta as Terras dos Pampas – Em Nome do Pai, do Filho e do Espírito Guarani – Sete Povos na Fé e na Dor... Sete Missões de Amor (2005)",
+   "tipo": "Ala 08 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "O enredo de 2005 consagrou o segundo tricampeonato da BeijaFlor, com uma exaltação às missões dos jesuítas que vieram de além-mar com a força da fé catequisar e civilizar os índios Guarani que habitavam as terras dos Pampas, a chamada Yvy Maraey – “terra sem males” – e eram hábeis artesãos de peças esculpidas em madeira, as quais geralmente retratavam os animais e a natureza da região missioneira."
+   ],
+   "imagens": [],
+   "pagina": 267
+  },
+  {
+   "titulo": "Macapaba – Equinócio Solar – Viagens Fantásticas ao Meio do Mundo (2008)",
+   "tipo": "Ala 09 – Dos Cem (1973) Amar é Viver (1973)",
+   "meta": [
+    "Responsável: Terezinha Simões Soares Terezinha Alves da Costa"
+   ],
+   "texto": [
+    "Em 2008 a Beija-Flor conquistou seu terceiro bicampeonato e viu brilhar o seu valor com o enredo “Macapaba – Equinócio Solar – Viagens Fantásticas ao Meio do Mundo”, onde o raro e belíssimo Beija-Flor Brilho de Fogo, sob o Sol do novo dia, foi talismã e fonte de energia ao representar a beleza abundante e a força da Mãe Natureza da região de Macapá."
+   ],
+   "imagens": [],
+   "pagina": 268
+  },
+  {
+   "titulo": "Brilhante ao Sol do Novo Mundo, Brasília: Do Sonho à Realidade, a Capital da Esperança (2010)",
+   "tipo": "Ala 10 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "O enredo de 2010, “Brilhante ao Sol do Novo Mundo, Brasília: Do Sonho à Realidade, a Capital da Esperança”, celebrou os cinquenta anos da construção de Brasília. No coração do Brasil, candangos vindos de todas as regiões do país realizaram o desejo de construir a nova capital, onde pode-se ver a arte do mestre (o consagrado arquiteto Oscar Niemeyer) que fez do traço, poema, como a bela Catedral de Brasília. No Cerrado brasileiro, a miscigenação se fez raiz, e hoje os brasilienses são carinhosamente chamados de “calangos”."
+   ],
+   "imagens": [],
+   "pagina": 268
+  },
+  {
+   "titulo": "São Luís – O Poema Encantado do Maranhão (2012)",
+   "tipo": "Ala 11 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 2012, o enredo “São Luís – O Poema Encantado do Maranhão”, foi uma celebração aos quatrocentos anos de fundação da capital do Estado do Maranhão. Terra da encantaria, onde o misticismo santo se revela através da magia das cores e da alegria das fitas que enfeitam as tradições. O BumbaMeu-Boi vem de lá, estrela do folclore cujo o brilho farto conduz à riqueza e ao encanto de suas festas; divinas celebrações onde impera a alegria e destacam-se símbolos expoentes, como a máscara da personagem Cazumbá."
+   ],
+   "imagens": [],
+   "pagina": 269
+  },
+  {
+   "titulo": "A Criação do Mundo na Tradição Nagô (1978)",
+   "tipo": "Ala 12 – É Nessa Que Eu Vou (2012) Cabulosos (1967)",
+   "meta": [
+    "Responsável: Hélio Malveira e Luiz Fernando da Silva Luizinho Cabuloso"
+   ],
+   "texto": [
+    "“A Criação do Mundo na Tradição Nagô” conta o mito da criação do mundo segundo a cultura yorubá, trazida para o Brasil por três princesas africanas capturadas como escravas – Iyá Kalá, Iyá Detá e Iyá Nassô. Bailou no ar o ecoar de um canto de alegria, onde a divina senhora Oduduá e o Deus Obatalá travaram um duelo de amor e surgiu a vida com seu esplendor. Oduduá de cinco galinhas d’Angola fez a terra, de pombos brancos criou o ar; um camaleão dourado transformou em fogo, e caracóis no mar. A fabulosa viagem iluminada de prata acerca da formação física da Terra perpassa por animais associados aos orixás, cada qual com sua simbologia."
+   ],
+   "imagens": [],
+   "pagina": 269
+  },
+  {
+   "titulo": "A Grande Constelação das Estrelas Negras (1983)",
+   "tipo": "Ala 13 – Signus (1972) Vamos Nessa (1969)",
+   "meta": [
+    "Responsável: Débora Rosa Santos Cruz Costa Antônio Rodrigues “Tuninho”"
+   ],
+   "texto": [
+    "“A Grande Constelação das Estrelas Negras” foi uma louvação à beleza, ao talento e à bravura das raízes negras; uma homenagem à raça negra feita através de reluzentes e carismáticas personalidades afrobrasileiras: Clementina de Jesus, Ganga-Zumba, Luana, Pinah, Grande Otelo e Pelé. Quanto amor pelo enredo que, em 1983, com todo o seu esplendor, conquistou mais um título no Carnaval para a Beija-Flor!"
+   ],
+   "imagens": [],
+   "pagina": 270
+  },
+  {
+   "titulo": "Pinah, a Cinderela Negra (1983)",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Pinah Ayoub"
+   ],
+   "texto": [
+    "Pinah Ayoub é uma destaque da Beija-Flor que, com mérito e carisma, alcançou o posto de musa e símbolo da Escola. A imagem marcante daquela mulher negra, linda, de sorriso expressivo e careca, que quebrou protocolos e ao Príncipe Charles (da Inglaterra) encantou, rodou o mundo, e fez com que Pinah ficasse internacionalmente conhecida como “A Cinderela Negra”."
+   ],
+   "imagens": [],
+   "pagina": 270
+  },
+  {
+   "titulo": "Cortejo da Cinderela Negra – As Musas Carecas da Beija-Flor (1983)",
+   "tipo": "Ala 14 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Pinah Ayoub ficou conhecida no Brasil e no mundo como “A Cinderela Negra”, e se tornou um ícone – “a Careca da Beija-Flor”, após o episódio inusitado onde dançou com o Príncipe Charles, ingenuamente, sem saber de fato que se tratava do herdeiro do trono britânico. Se tornou inspiração para uma legião de mulheres corajosas, decididas e de personalidade forte que, em sua homenagem, rasparam a cabeça para integrar o Cortejo da Cinderela Negra – As Musas Carecas da Beija-Flor."
+   ],
+   "imagens": [],
+   "pagina": 271
+  },
+  {
+   "titulo": "Sou Negro, do Egito à Liberdade (1988)",
+   "tipo": "Ala 15 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 1988, ano do centenário da abolição da escravatura, o enredo “Sou Negro do Egito à Liberdade” veio pra contar os cem anos da libertação dos negros feitos escravos, através de uma proposta que identifica paralelos e semelhanças entre as divindades do Egito antigo e os orixás africanos, representações de forças da natureza refletidas em biótipos humanos, animais e outros planos. Através de similitudes entre as culturas egípcia e nagô, é apresentado um sincretismo entre as divindades, tais como Hórus e Xangô, e Ísis e Iemanjá – as grandes mães."
+   ],
+   "imagens": [],
+   "pagina": 272
+  },
+  {
+   "titulo": "Axé que no Sangue Herdei",
+   "tipo": "Ala 16 – Ala das Passistas – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Passista é o termo designado àqueles que dançam bem o Samba, que fazem os passos característicos de maneira diferenciada, com maestria, em especial nos desfiles das Escolas de Samba. Carregam no sangue azul e branco o axé herdado das raízes e origens de matizes africanas. 273"
+   ],
+   "imagens": [],
+   "pagina": 273
+  },
+  {
+   "titulo": "A Rainha Agotime e A Eterna Rainha Soberana de Daomé",
+   "tipo": "Rainha de Bateria e Destaque de Chão",
+   "meta": [
+    "Responsável: Raíssa Oliveira e Sônia Capeta"
+   ],
+   "texto": [
+    "A Rainha Agotime do místico clã de Daomé, era a segunda esposa do Rei Agongolo. Ficou conhecida em seu reino pelas histórias que contava sobre seus ancestrais e o culto aos reis mortos. Guardiã de segredos mágicos, com a morte do rei e sob um novo governo tirânico e cruel por parte de seu enteado, Agotime é isolada e escravizada por feitiçaria. Mas seu espírito permanecera livre, seguindo o seu destino na busca por sua ancestralidade, e na luz de seus voduns, simbolizados pela pantera negra, fundou a Casa das Minas, sendo coroada a eterna Rainha Soberana de Daomé."
+   ],
+   "imagens": [],
+   "pagina": 274
+  },
+  {
+   "titulo": "A Saga de Agotime, Maria Mineira Naê (2001)",
+   "tipo": "Ala 17 – Bateria (Comunidade) (1948)",
+   "meta": [
+    "Responsável: Mestres Plínio de Moraes e Rodney Ferreira"
+   ],
+   "texto": [
+    "“A Saga de Agotime – Maria Mineira Naê” (2001) contou a história de uma rainha africana em Daomé, feiticeira e redentora dos cultos Mina-Jeje, que chegou ao novo continente escravizada mas com o espírito livre, pronto para cumprir a sua saga e fazer ouvir os tambores tocados com alma por ogãs inspirados por velhos espíritos africanos, que ecoavam por ocasião das festas e da religião. À luz de seus voduns guardiões panteras negras, viu seu tambor ecoar em São Luiz do Maranhão com energia e vibração."
+   ],
+   "imagens": [],
+   "pagina": 275
+  },
+  {
+   "titulo": "Áfricas – Do Berço Real à Corte Brasiliana (2007)",
+   "tipo": "Ala 18 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 2007 o enredo “Áfricas – Do Berço Real à Corte Brasiliana” foi consagrado campeão. Uma viagem à África – o berço real da humanidade, e como após a diáspora africana, os filhos e filhas da Majestade Negra, nobreza desembarcada, foram criando novas pequenas Áfricas de lutas e de glórias em terras brasileiras; espaços de resistência e preservação da cultura e identidade africanas – aqui representadas pelo leão nativo das savanas africanas e símbolo de Xangô, o orixá da justiça, representação máxima do poder de Olorum na Casa Nagô – de quem sangrou pela história e constituiu a Corte Brasiliana."
+   ],
+   "imagens": [],
+   "pagina": 275
+  },
+  {
+   "titulo": "Um Griô Conta a História: Um Olhar Sobre a África e o Despontar da Guiné Equatorial – Caminhemos Sobre a Trilha da Nossa Felicidade (2015)",
+   "tipo": "Ala 19 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "O enredo campeão narrado pelo Griô apresentou o olhar do sábio ancião sobre um pedaço da África recente localizado do outro lado do Oceano: a Guiné Equatorial; um país jovem, cujos nativos e guerreiros de tribos antigas são os guardiões dos costumes e dos ritos tradicionais, preservando a cultura e a memória ancestral através da oralidade. Na Trilha da Felicidade revela-se expoente o despertar da Guiné Equatorial, refletida nas cores e nas estampas dos tecidos, nas máscaras e esculturas que imprimem à essa gente uma negritude de traços tão marcantes."
+   ],
+   "imagens": [],
+   "pagina": 276
+  },
+  {
+   "titulo": "Exaltação à José de Alencar (1968) / Peri e Ceci (1963) / A Virgem dos Lábios de Mel – Iracema (2017)",
+   "tipo": "Ala 20 – Borboleta (1975) Tom e Jerry (1976) Dá Mais Vida (1978)",
+   "meta": [
+    "Responsável: “Néa” Waldinéa Nocciolli Rogério Coutinho Ana Maria Mascarenhas Rebouças"
+   ],
+   "texto": [
+    "Exaltação à José de Alencar (1968), foi a primeira homenagem ao admirável escritor cearense feita pela Beija-Flor. Posteriormente, o fundador do romance indianista de temática nacional teve outras duas de suas obras expoentes retratadas nos nossos festejos carnavalescos: as personagens Peri e Ceci (1963), de “O Guarani”, e A Virgem dos Lábios de Mel (2017), de “Iracema”."
+   ],
+   "imagens": [],
+   "pagina": 276
+  },
+  {
+   "titulo": "Sonhar com Rei, Dá Leão (1976)",
+   "tipo": "Ala 21 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 1976, a Beija-Flor ousou apresentar um enredo que tratava o jogo do bicho de forma lúdica, em uma homenagem subliminar ao eterno Natal (Natalino José do Nascimento) – patrono emérito da madrinha Portela. O samba antológico de Neguinho da Beija-Flor conta que, sem contemplação, o sorteio popular mexeu com o imaginário popular, e desta brincadeira, quem tomou conta em Madureira foi Natal, o bom Natal, que na tradição do Carnaval viu a sua alma de águia branca ser saudada pela majestade, o samba. “Sonhar com Rei dá Leão”, arrebatou a festa de real valor e mostrou que o palpite era certo, quebrando a hegemonia das “quatro grandes” (Portela, Mangueira, Império Serrano e Salgueiro) e consagrando a Beija-Flor de Nilópolis com seu primeiro campeonato no concurso de elite, hoje chamado Grupo Especial."
+   ],
+   "imagens": [],
+   "pagina": 277
+  },
+  {
+   "titulo": "A Bela Dama das Bromélias Pintou a Flor Mulher com Sutileza",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Sávia David"
+   ],
+   "texto": [
+    "A botânica Margareth Mee, a bela Dama das Bromélias, retratou as riquezas naturais brasileiras e bromélias de rara beleza em suas obras de arte, onde pintou a flor mulher com sutileza, sendo premiada no Brasil e Corte inglesa."
+   ],
+   "imagens": [],
+   "pagina": 277
+  },
+  {
+   "titulo": "Margareth Mee, a Dama das Bromélias (1994)",
+   "tipo": "Ala 22 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Margareth Mee foi uma diferenciada artista botânica inglesa exploradora da floresta tropical que se tornou especialista na exuberante Amazônia brasileira repleta de lindas borboletas. Lutando pela preservação da natureza e contra a extinção da flora, a “Lady” por bromélias foi saudada, e da primavera, com amor, foi rainha coroada pela Beija-Flor."
+   ],
+   "imagens": [],
+   "pagina": 278
+  },
+  {
+   "titulo": "Bidu Sayão e o Canto de Cristal (1995)",
+   "tipo": "Ala 23 – Baianinhas – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "A cantora lírica Bidu Sayão, bela menina com voz de cristal que se destacou brilhantemente na ópera Cisne Negro, foi homenageada em 1995. Deslumbrava multidões com seu canto divinal, encantando corações. Diva internacional, sacudiu a Passarela com seu canto lírico feliz, tornando-se musa na Sapucaí ao exaltar Bachianas e o Guarani."
+   ],
+   "imagens": [],
+   "pagina": 278
+  },
+  {
+   "titulo": "A Simplicidade de um Rei (2011)",
+   "tipo": "Ala 24 – Amigos do Rei",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Novamente a saudade vem pra reviver o tempo que passou, lembrança que ficou de momentos inesquecíveis do Carnaval 2011, quando o amor invadiu a alma e a Beija-Flor levou para a Avenida uma homenagem ao cantor Roberto Carlos, ídolo consagrado Rei devido ao seu expoente talento, carisma e humildade indiscutíveis.",
+    "Comandante dos nossos corações e de shows realizados em grandiosos navios, assumidamente apaixonado pelas cores azul e branco, mais uma vez vamos botar pra fora a felicidade de mostrar pro mundo como é grande o nosso amor por você!"
+   ],
+   "imagens": [],
+   "pagina": 279
+  },
+  {
+   "titulo": "O Astro Iluminado da Comunicação Brasileira (2014)",
+   "tipo": "Ala 25 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Em 2014 estava no ar a mensagem de um Beija-Flor: uma viagem no tempo para contar a história, a trajetória e a importância do sonhador José Bonifácio de Oliveira Sobrinho, o Boni, para a comunicação no Brasil. Visionário, determinado, predestinado ao sucesso, Boni trabalhou em diferentes mídias e foi mais além, alavancou especialmente a maneira de se fazer televisão no país, sendo considerado um mago, “O Astro Iluminado da Comunicação Brasileira”."
+   ],
+   "imagens": [],
+   "pagina": 279
+  },
+  {
+   "titulo": "Mineirinho Genial! Nova Lima, Cidade Natal – Marquês de Sapucaí, o Poeta Imortal! (2016)",
+   "tipo": "Ala 26 – 1001 Noites (1980) Tudo Por Amor (1993)",
+   "meta": [
+    "Responsável: Luiz Figueira Élcio Chaves de Almeida"
+   ],
+   "texto": [
+    "Em 2016 celebramos Cândido José de Araújo Viana – o Marquês de Sapucaí, nascido em Nova Lima, cidade natal (Minas Gerais).",
+    "Homem de real valor chamado Executivo do Império, foi responsável por grandes realizações em benefício público, deixando em seu legado a primazia pelo Brasil de Norte a Sul. Poeta, músico, escritor, um mineirinho genial que o Rio imortalizou ao nomear a Passarela do Samba – um templo sagrado à luz do luar – de Avenida Marquês de Sapucaí."
+   ],
+   "imagens": [],
+   "pagina": 280
+  },
+  {
+   "titulo": "A Lapa de Adão e Eva (1985)",
+   "tipo": "Ala 27 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "O enredo “A Lapa de Adão e Eva”, inspirado no livro “O Homem e a Guanabara”, apresenta o Rio de Janeiro enquanto a cidade Babel berço do planeta; uma espécie de “versão tropical da Bíblia”, onde o boêmio bairro da Lapa é o paraíso do prazer e do pecado, apresentado delirantemente colorido em meio ao caos e a luxúria da vida contemporânea. Coração de serpente – representada por Madame Satã, um malandro travesti visto como personagem emblemática da vida noturna e marginal carioca – não se engana, fez Adão provar a maçã e Eva comer a banana."
+   ],
+   "imagens": [],
+   "pagina": 280
+  },
+  {
+   "titulo": "Rainha Medieval na Idade das Trevas",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Charlene"
+   ],
+   "texto": [
+    "Em uma alusão ao paradoxal e expressionista desfile de “Ratos e Urubus, Larguem Minha Fantasia” (1989), o caos do Lixo das Trevas é representado por uma luxuosa Rainha da Corte Medieval."
+   ],
+   "imagens": [],
+   "pagina": 281
+  },
+  {
+   "titulo": "Ratos e Urubus, Larguem Minha Fantasia (1989)",
+   "tipo": "Ala 28 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "“Ratos e Urubus, Larguem Minha Fantasia”, enredo de 1989, foi um dos desfiles mais marcantes da história do Carnaval; antológico, por muitos considerado o desfile do século. A Beija-Flor derramou na Avenida frutos da imaginação revolucionária de Joãozinho Trinta, e fez uma crítica social com maestria, apresentando um imprevisível e desconcertante contraste complementar: o luxo e a pobreza num mundo de ilusão, onde o urubu que revira a xepa do lixo das trevas, na vida é mendigo, mas é o rei da folia. A loucura é geral, alegria e manifestação levam o público ao delírio, mas a Escola acaba conquistando, por critério de desempate, um polêmico vicecampeonato."
+   ],
+   "imagens": [],
+   "pagina": 281
+  },
+  {
+   "titulo": "Todo Mundo Nasceu Nu (1990)",
+   "tipo": "Ala 29 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "“Todo Mundo Nasceu Nu” (1990) foi um enredo delirante, subjetivo e polêmico; uma viagem que dissertava sobre a existência e a extinção dos dinossauros, cujas matérias orgânicas originaram o petróleo, motivo de ganância a ser solucionado pela esperança trazida nas lições deixadas pela natureza. Na ocasião, a marcante Comissão de Frente apresentou homens das cavernas vestidos com peles de animais e armados com lanças de pedra."
+   ],
+   "imagens": [],
+   "pagina": 282
+  },
+  {
+   "titulo": "Alice no Brasil das Maravilhas (1991)",
+   "tipo": "Ala 30 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Inspirado no universo prodigioso e mágico da obra-prima da literatura infantil de Lewis Caroll, o enredo “Alice no Brasil das Maravilhas” (1991) é uma analogia delirante que propôs crítica social. Brincando com a imaginação, a Rainha de Copas com seu Jaguadarte a tiracolo brada “Cortem-lhes a cabeça!” de todos aqueles que se dedicam a prejudicar o Brasil, enquanto a menina Alice entra na toca do coelho apressado, cai no abismo e se perde, descobrindo a árdua realidade das crianças de rua brasileiras e se pergunta: “O que será de mim?”. 283"
+   ],
+   "imagens": [],
+   "pagina": 283
+  },
+  {
+   "titulo": "Brasil, um Coração que Pulsa Forte, Pátria de Todos ou Terra de Ninguém (2000)",
+   "tipo": "Ala 31 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Com a miscigenação, o Brasil passou a ser considerado a pátria de todos os povos, uma nação onde imperava a ordem, o progresso, o perdão. Mas o Homem falhou novamente na missão de transformar o lugar escolhido para ser a terra prometida quando teve seus direitos arrancados pelas mãos dos governantes, e o Brasil virou uma terra sem dono, sem leis, um grande circo. Mesmo assim, o frágil, aflito e necessitado povo brasileiro, abandonado e feito de palhaço pelo Poder Público, acostumado a “pagar o pato”, busca encontrar forças para sorrir e fazer a festa ainda que com sua dignidade ferida."
+   ],
+   "imagens": [],
+   "pagina": 284
+  },
+  {
+   "titulo": "O Povo Conta a sua História: Saco Vazio Não Pára em Pé. A Mão que Faz a Guerra Faz a Paz (2003)",
+   "tipo": "Ala 32 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "No enredo campeão de 2003, o povo, sempre tratado como “palhaço”, no sentido pejorativo da palavra, contou a sua história e alertou: “Saco Vazio Não Pára em Pé!”. Um clamor à divina luz que nos conduz para clarear o nosso caminhar, trazendo uma overdose de amor e paz para combater as diversas mazelas sociais, e para que a cultura desse país não seja tratada como lixo, como algo que possa ser “descartável”."
+   ],
+   "imagens": [],
+   "pagina": 285
+  },
+  {
+   "titulo": "Monstro é Aquele que Não Sabe Amar! Os Filhos Abandonados da Pátria que os Pariu (2018)",
+   "tipo": "Ala 33 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "O enredo “Monstro é Aquele que Não Sabe Amar – Os Filhos Abandonados da Pátria que os Pariu” é uma analogia contemporânea suscitada através da perspectiva de espelhamento da obra “Frankenstein ou o Prometeu Moderno” (escrita pela jovem inglesa Mary Shelley); onde o monstro, carente de amor e de ternura, foi criado a partir de pedaços costurados que ganham vida através de descargas elétricas. Retalhos da ambição, da ganância, do abandono e da intolerância do próprio Criador, tal qual ocorre com os filhos abandonados da pátria que os pariu, alvos da mira do desprezo e da segregação, vítimas das mazelas sociais mais gritantes que assolam o Brasil."
+   ],
+   "imagens": [],
+   "pagina": 285
+  },
+  {
+   "titulo": "Beija-Flor, Guerreira do Povo, Guardiã da Folia",
+   "tipo": "Ala 34 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "A logomarca do G.R.E.S. Beija-Flor de Nilópolis apresenta uma flor multicolorida, composta por pétalas em formato de corações, onde pulsa o amor ao próximo, sendo que cada cor tem um significado específico: o verde representa a vida, a natureza, a nossa fauna e flora tão ricas, e a nossa preocupação com a questão da sustentabilidade e para com o meio ambiente; o vermelho representa a nossa garra, a nossa paixão, a nossa força; o laranja, a energia, o entusiasmo, a criatividade; o roxo simboliza transformação, sabedoria e educação; e o amarelo, a alegria, a animação e entretenimento. Por que a Beija-Flor é uma Escola que por essência, agrega as pessoas respeitando as suas individualidades, defendendo valores como a igualdade e a diversidade."
+   ],
+   "imagens": [],
+   "pagina": 286
+  },
+  {
+   "titulo": "Bloco dos Sujos",
+   "tipo": "Ala 35 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Os denominados Blocos dos Sujos são manifestações populares típicas do Carnaval de Rua no Brasil, onde um grupo de foliões, com fantasias diversas, esquece a dor e só quer sambar e se divertir pelas ruas da cidade, embalados por marchinhas carnavalescas e sambasenredo das Escolas de Samba. Apesar de todos os problemas e mazelas sociais, é no Carnaval que o povo esquece a dor e só quer sambar, extravasando de alegria. 287",
+    "Os denominados Blocos dos Sujos são manifestações populares típicas do Carnaval de Rua no Brasil, onde um grupo de foliões, com fantasias diversas, esquece a dor e só quer sambar e se divertir pelas ruas da cidade, embalados por marchinhas carnavalescas e sambasenredo das Escolas de Samba. Apesar de todos os problemas e mazelas sociais, é no Carnaval que o povo esquece a dor e só quer sambar, extravasando de alegria. 288"
+   ],
+   "imagens": [],
+   "pagina": 287
+  },
+  {
+   "titulo": "Grupo dos Bonecões",
+   "tipo": "Ala 36 – Comunidade (1948)",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "Personagens tradicionais dos antigos carnavais caracterizadas por um tamanho desproporcional fazem uma analogia à grandeza do Carnaval, que supera crises, preconceitos, menosprezo, e se mantém sólido enquanto a maior festa popular à céu aberto do Planeta, o maior espetáculo da Terra, a expressão da identidade cultural genuinamente brasileira.",
+    "Personagens tradicionais dos antigos carnavais caracterizadas por um tamanho desproporcional fazem uma analogia à grandeza do Carnaval, que supera crises, preconceitos, menosprezo, e se mantém sólido enquanto a maior festa popular à céu aberto do Planeta, o maior espetáculo da Terra, a expressão da identidade cultural genuinamente brasileira."
+   ],
+   "imagens": [],
+   "pagina": 289
+  },
+  {
+   "titulo": "Ontem, Hoje, Sempre Beija- Flor!",
+   "tipo": "Ala 37 – Velha Guarda",
+   "meta": [
+    "Responsável: Diretoria de Harmonia e Evolução"
+   ],
+   "texto": [
+    "A Velha Guarda, composta por um elegante grupo de sambistas mais experientes, é a guardiã da nossa história, da nossa memória, da nossa identidade cultural enquanto Escola de Samba, e das nossas mais caras tradições. É a ponte entre as nossas origens desde a nossa fundação até o legado que queremos deixar para as futuras gerações nilopolitanas. Desfilam toda a gratidão pelo nosso amado Pavilhão azul e branco também carinhosamente chamado de Festival de Prata."
+   ],
+   "imagens": [],
+   "pagina": 291
+  },
+  {
+   "titulo": "Desfilo Toda Gratidão",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Cássio Dias"
+   ],
+   "texto": [
+    "Hoje, eu, Beija-Flor, desfilo toda gratidão pelo Samba no pé cheio de galhardia, elegância e gingado da nação nilopolitana, bem como pelo sorriso alegre do sambista, que fez de mim, passarinho pequenino, lá das terras de Nilópolis, na Baixada Fluminense, ser consagrado ave Maravilhosa e Soberana, a Deusa da Passarela Marquês de Sapucaí. 291"
+   ],
+   "imagens": [],
+   "pagina": 291
+  }
+ ],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: Di Menor, Júlio Assis, Kirraizinho, Diego Oliveira, Fabinho Ferreira e Diogo Rosa, Dr. Rogério, Carlinhos Ousadia, Márcio França, Kaká Kalmão, Jorge Aila e Sérginho Aguiar.",
+   "Presidente da Ala dos Compositores: J. Velloso (Jorge Velloso)"
+  ],
+  "autores": "Di Menor, Júlio Assis, Kirraizinho, Diego Oliveira, Fabinho Ferreira e Diogo Rosa, Dr. Rogério, Carlinhos Ousadia, Márcio França, Kaká Kalmão, Jorge Aila e Sérginho Aguiar.",
+  "interprete": "Neguinho da Beija-Flor;",
+  "letra": [
+   "Nascido feito o Rei Menino",
+   "Em ninho de amor e humildade",
+   "Meu Pai direcionou o meu destino",
+   "Voar nas asas da felicidade",
+   "E arrisquei um voo nesse lindo azul",
+   "Um mundo encantado pude recordar",
+   "Em fábulas bordei a fantasia",
+   "Ê saudade que mareja o meu olhar",
+   "Herdeiro dessa terra me tornei",
+   "Cantei nossos recantos, tradições",
+   "Sou eu aquele festival de prata",
+   "Que na pista arrebata tantos corações",
+   "Ô ô ô ô axé que no sangue herdei",
+   "No meu Quilombo, todo negro é rei!",
+   "Abre a senzala! abre a senzala!",
+   "Nesse terreiro o samba é a voz que não cala",
+   "Cresci, ouvindo acordes entre doces melodias",
+   "A bela dama retratada em poesia e o canto de cristal",
+   "A simplicidade no amor, aquele beijo na flor",
+   "Fez mais um sonho real",
+   "Pátria amada da ganância",
+   "Eu pedi socorro pelos filhos teus",
+   "Algoz da intolerância",
+   "Mesmo proibido, fui a voz de Deus",
+   "Toda essa grandeza, vem da nossa gente",
+   "Que esquece a dor e só quer sambar",
+   "É... por esse amor",
+   "Que o meu valor me faz brilhar!",
+   "Comunidade me ensinou",
+   "A ser apaixonado como eu sou (eu sou!!!)",
+   "Ontem, hoje, sempre Beija-Flor!",
+   "Oh! Deusa!",
+   "Tem festa no meu coração",
+   "Desfilo toda gratidão",
+   "Razão do meu cantar",
+   "A luz do meu viver",
+   "O que seria de mim sem você?!"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Mestres Plínio de Morais e Rodney Ferreira",
+   "Outros Diretores de Bateria",
+   "Anderson Miranda “Kombi”, Adelino Vieira “Saú do Gaz”, Clóvis (Vivinho / “Pai-de-Santo”),",
+   "Thiago, Michel, Laísa Lima, Xunei, Marlon, Rogério Monteiro Félix “Pó de Mico”, Zé Carlos,",
+   "Carlos Alberto, Orelha e Jonny Alves",
+   "Total de Componentes da Bateria",
+   "280 (duzentos e oitenta) componentes",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Reco-Reco",
+   "Ganzá",
+   "10",
+   "10",
+   "16",
+   "0",
+   "01",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "113",
+   "0",
+   "36",
+   "0",
+   "40",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Pandeiro",
+   "Chocalho",
+   "0",
+   "0",
+   "12",
+   "0",
+   "36",
+   "Outras informações julgadas necessárias",
+   "(*) Componentes / ritmistas que tocam Frigideira: 06",
+   "A Saga de Agotime, Maria Mineira Naê (2001) – Bateria",
+   "“A Saga de Agotime – Maria Mineira Naê” (2001) contou a história de uma rainha africana em",
+   "Daomé, feiticeira e redentora dos cultos Mina-Jeje, que chegou ao novo continente escravizada",
+   "mas com um espírito livre, pronto para cumprir a sua saga e fazer ouvir os tambores tocados com",
+   "alma por ogãs inspirados por velhos espíritos africanos, que ecoavam por ocasião das festas e da",
+   "religião. À luz de seus voduns guardiões panteras negras, viu seu tambor ecoar em São Luiz do",
+   "Maranhão com energia e vibração.",
+   "(**) Observação: Neide Tamborim, ritmista premiada com o Troféu Estandarte de Ouro, por",
+   "também acumular o cargo de Musa da Escola, é a única componente da Bateria que há anos se",
+   "apresenta com uma fantasia diferenciada (respectivo figurino segue abaixo), mas obviamente,",
+   "embebida do mesmo significado e representatividade (consoante descrito acima)."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Valber Frutuoso",
+   "Outros Diretores de Harmonia",
+   "Simone Sant’ana, Edson dos Reis, Osvaldo Luiz Correia Geraldo e Inêz Sodré",
+   "Total de Componentes da Direção de Harmonia",
+   "80 (oitenta) componentes",
+   "Puxador(es) do Samba-Enredo",
+   "Intérprete Oficial: Neguinho da Beija-Flor;",
+   "Cantores do Carro de Som: Bakaninha, Gilson Bacana, Marcelo Guimarães e Nêgo Lindo",
+   "Apoio Carro de Som: Lucas Richard, Igor Pitta, William Santos, Thiago Acacio e Nurynho",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Betinho Santos – Diretor Musical – Primeiro Cavaco – Harmonia de Cordas;",
+   "Julio Cesar Assis – Segundo Cavaco– Harmonia de Cordas;",
+   "Alan Vinícius – Violão Sete Cordas – Harmonia de Cordas;",
+   "Jonathan Lima – Terceiro Cavaco – Harmonia de Cordas.",
+   "Outras informações julgadas necessárias",
+   "Demais Diretores de Harmonia e Evolução:",
+   "Airton Pinto Junior, Alessandra de Oliveira Santos Aragão, Alex Ramalho de Oliveira, Aline Souza",
+   "da Silva, Aroldo Carlos da Silva, Arthur Francisco Conceição, Bherna de Francy, Francisco de Assis",
+   "dos Santos, Carla Cachoeira Santana, Carlos Dantas, Cássio Dias, Cátia Cristina Sant’Ana, Celso,",
+   "Cláudia Lucia Vitor, Cláudio de São Justo (Magal), Eduardo Jorge Cardoso da Silva, Eduardo",
+   "Rodrigues Saadi, Emerson da Silva, Evandro da Silva, Fabio Francisco de Oliveira, Fernanda Souza",
+   "Mendes, Georgina Martins da Silva, Hélio Carlos Malveira, Igor de Almeida, Janete Ferreira da",
+   "Silva Santos, Jorge André de Moraes, Jorge Bonifácio (Cangica), Jorge Fernando, Jorge Pitanga,",
+   "Jucemar dos Santos Esteves, Leandro da Motta Figueiredo, Leonilda Márcia da Silva, Lúcia Alves",
+   "Boiça, Luciana Araújo Alves de Mendonça, Luciana Castro da Silva, Luis Claudio da Silva dos",
+   "Santos, Luiz Fernando da Silva “Luisinho”, Luiz Grand, Marcelo da Silva Oliveira, Marcelo",
+   "Martins, Marcelo Pierri, Márcio Luiz da Silva Antônio, Marcos Ferreira de Araújo, Marcos Jansen,",
+   "Maria Rita dos Santos, Mariza dos Santos, Mauricio Carim Silva, Patrícia Bento, Michel, Reginaldo",
+   "Souza Cruz (Tiquinho), Patrícia Lima Pinho, Roberta Pachá Bichara, Roberto de Barros Tostes,",
+   "Rodrigo, Rosana Cristina da Silva Flausino, Rosângela Simões de Oliveira Velloso, Rosilene Sodré",
+   "Moura, Ruggery Guto, Saulo Tinoco, Sérgio Maciel de Azevedo, Sérgio Roberto dos Santos, Sheyla",
+   "Regina Alves Boiça, Shirleise Valéria Costa dos Santos Collins, Valéria Brito, Valéria Maria Rosa,",
+   "Valtemir Valle Miranda da Silva, Vanda Mercedes Correia, Viviane Gomes Antunes, Wanderson",
+   "Bilchez Torres."
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Valber Frutuoso",
+   "Outros Diretores de Evolução",
+   "Simone Sant’ana, Edson Reis, Osvaldo Luiz Correia Geraldo e Inêz Sodré",
+   "Total de Componentes da Direção de Evolução",
+   "80 (oitenta) componentes",
+   "Principais Passistas Femininos",
+   "Raíssa Oliveira (Rainha de Bateria) e Charlene Costa",
+   "Principais Passistas Masculinos",
+   "Cássio Dias",
+   "Outras informações julgadas necessárias",
+   "Demais Diretores de Harmonia e Evolução:",
+   "Airton Pinto Junior, Alessandra de Oliveira Santos Aragão, Alex Ramalho de Oliveira, Aline Souza",
+   "da Silva, Aroldo Carlos da Silva, Arthur Francisco Conceição, Bherna de Francy, Francisco de Assis",
+   "dos Santos, Carla Cachoeira Santana, Carlos Dantas, Cássio Dias, Cátia Cristina Sant’Ana, Celso,",
+   "Cláudia Lucia Vitor, Cláudio de São Justo (Magal), Eduardo Jorge Cardoso da Silva, Eduardo",
+   "Rodrigues Saadi, Emerson da Silva, Evandro da Silva, Fabio Francisco de Oliveira, Fernanda Souza",
+   "Mendes, Georgina Martins da Silva, Hélio Carlos Malveira, Igor de Almeida, Janete Ferreira da",
+   "Silva Santos, Jorge André de Moraes, Jorge Bonifácio (Cangica), Jorge Fernando, Jorge Pitanga,",
+   "Jucemar dos Santos Esteves, Leandro da Motta Figueiredo, Leonilda Márcia da Silva, Lúcia Alves",
+   "Boiça, Luciana Araújo Alves de Mendonça, Luciana Castro da Silva, Luis Claudio da Silva dos",
+   "Santos, Luiz Fernando da Silva “Luisinho”, Luiz Grand, Marcelo da Silva Oliveira, Marcelo",
+   "Martins, Marcelo Pierri, Márcio Luiz da Silva Antônio, Marcos Ferreira de Araújo, Marcos Jansen,",
+   "Maria Rita dos Santos, Mariza dos Santos, Mauricio Carim Silva, Patrícia Bento, Michel, Reginaldo",
+   "Souza Cruz (Tiquinho), Patrícia Lima Pinho, Roberta Pachá Bichara, Roberto de Barros Tostes,",
+   "Rodrigo, Rosana Cristina da Silva Flausino, Rosângela Simões de Oliveira Velloso, Rosilene Sodré",
+   "Moura, Ruggery Guto, Saulo Tinoco, Sérgio Maciel de Azevedo, Sérgio Roberto dos Santos, Sheyla",
+   "Regina Alves Boiça, Shirleise Valéria Costa dos Santos Collins, Valéria Brito, Valéria Maria Rosa,",
+   "Valtemir Valle Miranda da Silva, Vanda Mercedes Correia, Viviane Gomes Antunes, Wanderson",
+   "Bilchez Torres."
+  ],
+  "conjunto": [],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Marcelo Misailidis",
+   "Coreógrafo(a) e Diretor(a)",
+   "Marcelo Misailidis",
+   "Total de Componentes da",
+   "Componentes Femininos",
+   "Comissão de Frente",
+   "15",
+   "0",
+   "(quinze)",
+   "Outras informações julgadas necessárias",
+   "Componentes Masculinos",
+   "15",
+   "(quinze)",
+   "O Bloco dos Animais",
+   "Era dia de Natal, quando foi fundado, há 70 anos atrás, o que viria a se tornar o G.R.E.S. Beija-Flor",
+   "de Nilópolis. Surgia naquela tarde, um bloco que ainda não possuía nome, até que Dona Eulália,",
+   "mãe dos ritmistas fundadores, ao ver que se aproximavam beija-flores de uma árvore, sugeriu dar o",
+   "nome de “Beija-Flor” ao bloco.",
+   "A partir da fundação da Beija-Flor, nasce a inspiração temática da Comissão de Frente, levando em",
+   "consideração que toda narrativa feita por um animal ou ser da natureza que ganhe características",
+   "psicológicas ou comportamentais humanas narra uma fábula, estamos aqui diante de mais uma nova",
+   "fábula.",
+   "Como pano de fundo, partimos da emblemática obra de Seans Sans, “O Carnaval dos Animais”,",
+   "que se adapta precisamente a esta recriação fabular intitulada aqui de “O Bloco dos Animais”. Em",
+   "primeiro plano, uma revoada de beija-flores representando a inspiração que dá nome ao bloco; na",
+   "sequência, a bicharada invade a Avenida, numa ação que remete ao primeiro título da Beija-Flor, no",
+   "ano de 1976, abordando a temática do jogo do bicho. Várias dessas personagens virão a seguir como",
+   "protagonistas das fábulas ilustradas em alegorias deste enredo: \"Quem Não Viu Vai Ver – As",
+   "Fábulas do Beija-Flor\", que ilustra os 70 anos de história da Agremiação, e ao mesmo tempo, recria",
+   "a cena que dá origem ao atual G.R.E.S. Beija-Flor de Nilópolis, numa ação que une fatos reais à",
+   "uma abstração infantil retratada como as belas Fábula de Esopo.",
+   "Equipe de Colaboradores:",
+   "• Figurinos: Úrsula Felix e Tania Agra",
+   "• Cenotécnico: Fernando Soares e Pedro Almeida",
+   "• Assistente cenotécnico: Israel Florêncio",
+   "• Assistentes coreográficos: Romero Monteiro, Fabrício Ligiero e Marcio Vieira",
+   "• Maquiagem: Domitila Ferreira",
+   "• Adereços: Derô Martín"
+  ],
+  "casais": [
+   "1º Mestre-Sala",
+   "Claudinho Souza",
+   "1ª Porta-Bandeira",
+   "Selminha Sorriso",
+   "2º Mestre-Sala",
+   "David Sabiá",
+   "2ª Porta-Bandeira",
+   "Fernanda Love",
+   "3º Mestre-Sala",
+   "Mosquito",
+   "3ª Porta-Bandeira",
+   "Emanuelle Martins",
+   "4º Mestre-Sala",
+   "José Roberto",
+   "4ª Porta-Bandeira",
+   "Eliana “Naninha” Fidellys",
+   "Outras informações julgadas necessárias",
+   "Idade",
+   "46 anos",
+   "Idade",
+   "47 anos",
+   "Idade",
+   "32 anos",
+   "Idade",
+   "31 anos",
+   "Idade",
+   "37 anos",
+   "Idade",
+   "22 anos",
+   "Idade",
+   "28 anos",
+   "Idade",
+   "37 anos",
+   "1º Casal de Mestre-Sala e Porta-Bandeira – Claudinho Souza e Selminha Sorriso",
+   "CASAL DE BEIJA-FLORES ENCANTADOS – BAILANDO E RODOPIANDO PELOS",
+   "ARES",
+   "O celestial casal de beija-flores encantados – ele, o narrador-personagem, ela, a ave consagrada",
+   "soberana – cruza a pista bailando e rodopiando pelos ares, conduzindo o Pavilhão e apresentando",
+   "essa viagem fabulosa de exaltação aos 70 anos de história da Agremiação nilopolitana.",
+   "Outras informações julgadas necessárias",
+   "2º Casal de Mestre-Sala e Porta-Bandeira – David Sabiá e Fernanda Love",
+   "NA GINGA DO BALELÉ – CORES NO AR",
+   "Um Olhar Sobre a África e o Despontar da Guiné Equatorial apontaram para os ideais de",
+   "unidade, paz e justiça. Na ginga do Balelé, cores no ar; e dessa mistura fizemos um Carnaval para",
+   "resgatar a alma africana onde a negritude se congraça.",
+   "3º Casal de Mestre-Sala e Porta-Bandeira – Mosquito e Emanuelle Martins",
+   "A SIMPLICIDADE DO AMOR, AQUELE BEIJO NA FLOR",
+   "Após ser coroado Rei da Música Popular Brasileira por retratar e cantar com emoção singular a",
+   "simplicidade do amor, reverenciando a plateia e se despedindo do público presente em seus shows",
+   "com aquele beijo na flor, Roberto Carlos foi homenageado com o enredo “A Simplicidade de um",
+   "Rei” (2011), consagrando-se também campeão do Carnaval na Avenida Marquês de Sapucaí.",
+   "Outras informações julgadas necessárias",
+   "4º Casal de Mestre-Sala e Porta-Bandeira – José Roberto e Eliana “Naninha” Fidellys",
+   "NOBRES SELVAGENS CRIARAM O SEU APARATO",
+   "Em “Todo Mundo Nasceu Nu” (1990), nobres selvagens criaram o seu aparato e começaram a",
+   "cobrir seus corpos nus com peles de animais, vestindo na frente e cobrindo atrás."
+  ],
+  "complementares": [
+   "Vice-Presidente de Carnaval",
+   "Almir José dos Reis",
+   "Diretor Geral de Carnaval",
+   "Outros Diretores de Carnaval",
+   "Anderson Müller e Marcelo Misailidis – Diretores Artísticos",
+   "Responsável pela Ala das Crianças",
+   "Luciana Araújo Alves de Mendonça",
+   "Total de Componentes da",
+   "Quantidade de Meninas",
+   "Quantidade de Meninos",
+   "Ala das Crianças",
+   "80",
+   "53",
+   "27",
+   "(oitenta)",
+   "(cinquenta e três)",
+   "(vinte e sete)",
+   "Responsável pela Ala das Baianas",
+   "Márcio Luiz da Silva Antônio e Lúcia Alves Boiça",
+   "Total de Componentes da",
+   "Baiana mais Idosa",
+   "Baiana mais Jovem",
+   "Ala das Baianas",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "80",
+   "Maria Gomes de Souza",
+   "Patrícia Corrêia de Melo",
+   "(oitenta)",
+   "85 anos",
+   "35 anos",
+   "Responsável pela Velha-Guarda",
+   "Dona Débora Rosa",
+   "Total de Componentes da",
+   "Componente mais Idoso",
+   "Componente mais Jovem",
+   "Velha-Guarda",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "72",
+   "Martha de Souza Costa",
+   "Sueli Martins de Souza",
+   "(setenta e dois)",
+   "94 anos",
+   "62 anos",
+   "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)",
+   "Anderson Müller (Ator e Diretor), Boni (Comunicador e Empresário), Cláudia Raia (Bailarina e",
+   "Atriz), Edson Celulari (Ator), Pinah Ayoub (Destaque e Empresária), Sônia Capeta (Destaque de",
+   "Chão), Jojo Toddynho (Cantora), Isabella Santoni (Atriz) e Yago Gomes “Mapoa Mapoona”",
+   "(Humorista / Youtuber)",
+   "Outras informações julgadas necessárias",
+   "Gabriel David – Conselheiro"
+  ],
+  "profissionais": []
+ },
+ "links": {},
+ "modelo": "ficha",
+ "noite": "domingo",
+ "noiteNome": "Domingo",
+ "ordem": 5,
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-domingo.pdf"
+}

@@ -1,0 +1,188 @@
+{
+ "ano": 2022,
+ "fonte": "LIESA – Livro Abre-Alas 2022",
+ "noites": [
+  {
+   "id": "sexta",
+   "nome": "Sexta-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sexta-feira-carnaval-2022.pdf",
+   "escolas": [
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Meninos eu vivi... Onde canta o sabiá, onde cantam Dalva e Lamartine!",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2022/imperatriz-leopoldinense/capa.webp",
+     "ordem": 1,
+     "nAlas": 40,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Angenor, José & Laurindo",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2022/mangueira/capa.webp",
+     "ordem": 2,
+     "nAlas": 26,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Resistência",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2022/salgueiro/capa.webp",
+     "ordem": 3,
+     "nAlas": 42,
+     "nAlegorias": 12
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Minha vida é uma peça",
+     "carnavalesco": "Tiago Martins",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": "img/2022/sao-clemente/capa.webp",
+     "ordem": 4,
+     "nAlas": 35,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Não há tristeza que possa suportar tanta alegria.",
+     "carnavalesco": "Marcus Ferreira e Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2022/viradouro/capa.webp",
+     "ordem": 5,
+     "nAlas": 40,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Empretecer o Pensamento É Ouvir a Voz da Beija-flor",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2022/beija-flor/capa.webp",
+     "ordem": 6,
+     "nAlas": 45,
+     "nAlegorias": 7
+    }
+   ]
+  },
+  {
+   "id": "sabado",
+   "nome": "Sábado",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sabado-carnaval-2022.pdf",
+   "escolas": [
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Ka Ríba Tí Ye – Que Nossos Caminhos se Abram. O Tuiuti Canta Histórias de Luta, Sabedoria e Resistência Negra",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/2022/paraiso-do-tuiuti/capa.webp",
+     "ordem": 1,
+     "nAlas": 48,
+     "nAlegorias": 5
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Igi Oṣè Baobá",
+     "carnavalesco": "Renato Lage e Márcia Lage",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2022/portela/capa.webp",
+     "ordem": 2,
+     "nAlas": 28,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Batuque ao Caçador",
+     "carnavalesco": "Fabio Ricardo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2022/mocidade/capa.webp",
+     "ordem": 3,
+     "nAlas": 31,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Waranã: a Reexistência Vermelha",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2022/unidos-da-tijuca/capa.webp",
+     "ordem": 4,
+     "nAlas": 38,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Fala, Majeté! Sete Chaves de Exu",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2022/grande-rio/capa.webp",
+     "ordem": 5,
+     "nAlas": 59,
+     "nAlegorias": 23
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Canta, canta, minha gente! A Vila é de Martinho!",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2022/vila-isabel/capa.webp",
+     "ordem": 6,
+     "nAlas": 36,
+     "nAlegorias": 6
+    }
+   ]
+  }
+ ]
+}

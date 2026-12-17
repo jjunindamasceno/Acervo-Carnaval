@@ -1,0 +1,188 @@
+{
+ "ano": 2011,
+ "fonte": "LIESA – Livro Abre-Alas 2011",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "O seu, o meu, o nosso Rio, abençoado por Deus e bonito por natureza!",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": "img/2011/sao-clemente/capa.webp",
+     "ordem": 1,
+     "nAlas": 47,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "A Imperatriz Adverte: Sambar faz bem à saúde",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2011/imperatriz-leopoldinense/capa.webp",
+     "ordem": 2,
+     "nAlas": 39,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Rio, azul da cor do mar",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2011/portela/capa.webp",
+     "ordem": 3,
+     "nAlas": 43,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Esta noite levarei sua alma",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2011/unidos-da-tijuca/capa.webp",
+     "ordem": 4,
+     "nAlas": 30,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Mitos e Histórias Entrelaçadas Pelos Fios de Cabelo",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2011/vila-isabel/capa.webp",
+     "ordem": 5,
+     "nAlas": 34,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "O filho fiel, sempre Mangueira",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2011/mangueira/capa.webp",
+     "ordem": 6,
+     "nAlas": 34,
+     "nAlegorias": 8
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "O Mistério da Vida",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2011/uniao-da-ilha/capa.webp",
+     "ordem": 1,
+     "nAlas": 38,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Salgueiro apresenta: O Rio no cinema",
+     "carnavalesco": "Renato Lage e Marcia Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2011/salgueiro/capa.webp",
+     "ordem": 2,
+     "nAlas": 39,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Parábola dos Divinos Semeadores",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2011/mocidade/capa.webp",
+     "ordem": 3,
+     "nAlas": 51,
+     "nAlegorias": 12
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Y-Jurerê Mirim – A Encantadora Ilha das Bruxas” (Um Conto de Cascaes)",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2011/grande-rio/capa.webp",
+     "ordem": 4,
+     "nAlas": 37,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "O sonho sempre vem pra quem sonhar...",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2011/porto-da-pedra/capa.webp",
+     "ordem": 5,
+     "nAlas": 35,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "A Simplicidade de um Rei",
+     "carnavalesco": "Alexandre Louzada, Fran Sérgio, Laíla, Ubiratan Silva e Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2011/beija-flor/capa.webp",
+     "ordem": 6,
+     "nAlas": 53,
+     "nAlegorias": 8
+    }
+   ]
+  }
+ ]
+}

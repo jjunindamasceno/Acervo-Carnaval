@@ -1,0 +1,1585 @@
+{
+ "nome": "Estação Primeira de Mangueira",
+ "slug": "mangueira",
+ "nomeLivro": "Estação Primeira De Mangueira",
+ "presidente": "Guanayra Firmino",
+ "cores": [
+  "#0f8a4b",
+  "#e85a9b"
+ ],
+ "enredo": "À Flor da Terra — No Rio da Negritude entre Dores e Paixões",
+ "carnavalesco": "Sidnei França",
+ "capa": "img/2025/mangueira/p200-194.webp",
+ "logo": "img/2025/mangueira/p202-196.webp",
+ "paginaInicial": 200,
+ "paginaFinal": 286,
+ "paginas": {
+  "sinopse": 204,
+  "justificativa": 206,
+  "pesquisa": 216,
+  "roteiro": 220,
+  "alegorias": 225,
+  "fantasias": 239,
+  "samba": 265,
+  "justSamba": 267,
+  "bateria": 276,
+  "harmonia": 278,
+  "evolucao": 279,
+  "comissao": 280,
+  "casais": 282
+ },
+ "historico": [],
+ "sinopse": [
+  "Ouça o ruído do mar. Pense em quem foi saído de Cabinda, de Luanda, de Benguela. Jogue o corpo pro centro do mundo. Prepare a mão pra bater, o pé para riscar e o peito para vibrar nos acordes e nos tremores do som. Desaterre a experiência dos bantos, unidos pelos seus traços linguísticos, e criadores de uma sofisticada visão de mundo.",
+  "A sua própria leitura da realidade se manifesta na natureza e no Cosmograma Bakongo, através da união do mundo visível e do mundo invisível. Vida e morte fazem parte do mesmo ciclo; não se anulam, complementam-se. Um entendimento sobre a existência que foi silenciado pelo racismo, na ideia de superioridade dos pensamentos brancos e pelo estabelecimento de uma outra forma predominante de refletir sobre a negritude.",
+  "Essa visão de mundo se reafirma contra as verdades históricas e contra o apagamento da sua contribuição africana de uma cidade que não se limita nas fronteiras tradicionais. O Rio também é o Atlântico. Pelo cais, o Rio também recebe o mar.",
+  "A água conduz as passagens e é no seu interior que estão guardados a memória e os mistérios ancestrais. É possível ver o invisível submerso sob o espelho d’água, conectando-se com as forças dos antepassados.",
+  "Nas kalungas, vida e morte se sobrepõem, dentre corpos, nvumbis e inquices. É o princípio da existência, água matriarcal. Local de nascimento, transição, movimento. Passagem da vida. Primeiro contato dos bantos com o mundo; elo entre dois continentes.",
+  "A cidade anuncia memórias fincadas nos seus rizomas. Guarda as dores em busca de reparação dos pretos novos e pretas novas. As entranhas do Rio revelam a verdade, expõem as marcas, devolvem o que se tenta esconder e apagar o que está à flor da pele - À Flor da Terra! A ventania de Kaiango governa os cursos espirituais, conduzindo caminhos. Finaliza e recomeça destinos que fazem a passagem e podem assim retornar ao ciclo da vida.",
+  "No plano terreno, território de contato, ressurge o choque de culturas. Era o branco a própria morte, autoritário, que impõe a sua natureza e o seu feitiço de dominação sobre as populações negras. Desse lado do Atlântico, os irmãos de cor, juntos, pela comunhão, buscam reconfigurar e estabelecer laços para promover afetos em vida. Irmanados pela ancestralidade, pelas frestas da santíssima macumba e por diferentes modos de existir, os bantos se fincam e transformam a sua realidade. Não de forma dócil ou ingênua, como incorretamente ousaram dizer, mas sim complementar, ao absorver o que alimenta a força vital. Agindo por si, com os outros.",
+  "Eles têm na natureza, nas ervas e nas plantas o seu fundamento religioso, que se manifesta nas ciências e em saberes requintados. Suas mãos curam, transformam, criam e fazem do seu trabalho um lugar no mundo, espaço de viver e exercer parte de seu conhecimento trazida como bagagem. São ferreiros, quituteiras, barbeiros, aguadeiras, trabalhadores urbanos, agentes da liberdade, seja pela compra ou pela luta, fundamentando uma outra experiência, que possibilita o trânsito e a circulação como sujeito da cidade. Donos das suas subjetividades, que também souberam enaltecer sua altivez em glória pelos caminhos do Rio.",
+  "Nos Zungus, locais de intensa convivência, essa negritude, liberta ou não, recebe, acolhe, festeja, transbordando ancestralidade, imprimindo suas marcas em sua forma de viver e de se organizar em sociedade. Panos brancos tremulam aos ventos nas janelas dessas habitações, anunciando refúgio aos necessitados, contra os sistemas vigentes impostos.",
+  "Os povos bantos são capazes de reconstruir sua terra em qualquer espaço. Com as relações comunitárias, modificam o lugar, negociam e entrelaçam culturas. Modelam novos territórios, forjam novas práticas e hábitos. Apoderam-se afrontosamente do Rio, agregando outros saberes para reformular as suas próprias experiências.",
+  "Ao ocupar a cidade, as características bantas se diluem e pulsam na identidade negra do território carioca. Nos relacionamos com a comida, com a língua e com o estrangeiro conforme as heranças e tradições desses povos. Tagarelamos de maneira banta! Ter um dengo, criar um moleque, reunir-se em quilombo, pedir na umbanda, celebrar nos gurufins, bailar como o samba, comer um quiabo pra não pegar um feitiço, batucar ao lado da cuíca, fazer macumba no ano novo. De boca em boca, mais do que palavras, práticas e formas de se vincular com a oralidade também são passadas de gerações para gerações. Esses conhecimentos fundamentais atravessam o tempo, cruzam o espaço e se revelam no cotidiano de um Rio de Janeiro tão efervescente.",
+  "Além de arquivo a céu aberto, a rua guarda as memórias, as dores, as paixões e as lutas dos bantos. Diferentes formas de existir se fazem presentes nas esquinas, ruas, vielas, por onde circulam herdeiros desses povos recriando saberes e constituindo a vida de forma revolucionária. Das cicatrizes de uma cidade caótica, surgem flores que promovem o horizonte negro. Ao andar pelo Rio, movimentar a vida, balançar o corpo, propagar conhecimentos, ensinar valores, cria-se uma forma de restabelecer conexões através do futuro ancestral. Com feridas abertas de um passado presente, persistem desaparecimentos, silenciamentos e apagamentos de uma juventude marginalizada e negra, que abre novas frestas desejando as venturas do mundo.",
+  "Olhe o céu. Escute o trânsito das kalungas. Pense na pipa e no barulho da rua. Sente os sons graves e ruidosos que estão no dia a dia carioca. Ouça os toques d’Angola, o tamborzão e a batida do funk. Prove esse solo aterrado de memória sabendo que o samba macumbado no couro da mão tem razão de ser. A cidade se veste de branco nas renovações de ciclo. A cidade continua. A cidade festeja a vida para se encantar dela. A cidade ousa viver e construir futuro. Tem uma nova chance a cada alvorada, a cada cria, a cada sol, que nasce todo dia desse mesmo chão, carregando consigo as experiências dos seus mais velhos e reinventando a liberdade.",
+  "Atrevida por natureza e banhada da ancestralidade dos bantos, a alma carioca desafia a morte, agrega diferentes vidas e faz carnaval!"
+ ],
+ "justificativa": [
+  "Apresentação",
+  "O Rio de Janeiro, cidade afro-atlântica, carrega em suas entranhas uma força que, como os corpos dos bantos que jaziam no Cemitério dos “Pretos Novos” (nomenclatura usada para classificar os africanos recém-chegados ao Rio de Janeiro), foi sistematicamente apagada, mas que nunca deixou de pulsar sobre o seu solo.",
+  "Esta é a história dos povos bantos no Rio de Janeiro, que constituíram a maioria dos cerca de 1 milhão de indivíduos que chegaram forçadamente na região do Valongo entre 1774 e 1831, deixando marcas profundas em suas formações religiosas, sociais e culturais.",
+  "O termo banto, que pode ser usado nas formas flexionadas (banta, bantos, bantas) ou original (bantu), designa cada um dos membros de uma grande família etnolinguística que engloba centenas de povos africanos. Foi utilizado pela primeira vez em 1862 pelo linguista alemão Wilhelm Bleek, que identificou nas línguas faladas por estas populações a raiz comum ntu (ser humano) e o prefixo ba (indicador de plural), formando bantu — os seres humanos, as pessoas.",
+  "A história dos bantos é uma epopeia de migrações e transformações que começa no centro do continente africano, entre os atuais Chade e República Centro-Africana. Dali, esses povos migraram para outras direções, originando diferentes reinos, de onde vieram muitos dos africanos escravizados trazidos para o Brasil. Aqui, ficaram conhecidos por denominações como angolas, congos, cabindas, benguelas e moçambiques — todas pertencentes à família etnolinguística banta. A vinda massiva desses povos ao Rio de Janeiro encontra uma metáfora precisa no próprio título do enredo. A expressão \"à flor da terra\", popularizada pela pesquisa de mestrado do historiador Júlio César Medeiros, foi originalmente usada por um viajante europeu para descrever os corpos dos africanos recém-chegados, que eram enterrados em covas rasas no Cemitério dos Pretos Novos, próximo ao Valongo, mas se destacavam aos olhos de quem passasse por conta das inundações em dias de chuva. A partir de marcas corporais e escarificações encontradas em pesquisas arqueológicas e de documentos de pesquisas históricas, identificou-se que a maioria dessas pessoas, além de meninos e homens, também era de origem banta. À flor da terra, portanto, torna-se símbolo de uma história que, mesmo quando enterrada, insiste em se revelar.",
+  "Mais do que um revisionismo histórico, o desfile apresenta uma visão inovadora ao desenterrar memórias e desafiar os reducionismos sobre a negritude carioca, geralmente pautada na experiência nagô-iorubá. A história dos bantos permaneceu por muito tempo submersa, ofuscada pelo o que alguns estudiosos chamam de \"nagocracia\" ou de “nagocentrismo”, ou seja, a predominância dos estudos sobre as influências nagô-iorubá em detrimento das outras origens africanas. Este processo de invisibilização não foi casual; representou uma forma de violência epistêmica que precisa ser reconhecida e reparada.",
+  "O direito à memória, como destaca a diretora-geral do Arquivo Nacional Mônica Lima que contribuiu para o processo de patrimonialização do Cais do Valongo, torna-se assim fundamental para a população negra carioca, mesmo quando essa memória é sensível e expõe violências e apagamentos. Mas a história que emerge vai além da dor: revela uma presença que se reinventou e permanece viva na cidade.",
+  "Ao recapturar essa história sensível, pratica-se o que a escritora e intelectual Conceição Evaristo defende como “escrevivência”, em um caminho narrativo pautado na autoria negra. O objetivo dessa prática é, conforme palavras utilizadas pela autora, “borrar” imagens do passado e provocar novas expressões e falas ancestrais.",
+  "É nesse contexto de resgate e reafirmação que se insere o enredo da Mangueira para 2025, tendo a própria escola de samba como mensageira desse discurso e dessa disputa narrativa. Para além disso: é uma história que fala da própria comunidade mangueirense e de suas raízes, já que a herança ancestral da agremiação, inserida na zona norte da cidade e de corpo predominantemente negro, é banta.",
+  "Esta ligação se estabelece de maneira ainda mais profunda por meio do terreiro de Omolocô de Tia Fé, matriarca da escola e liderança comunitária. Além disso, sua residência se assemelhava aos Zungus — casas de forte convivência banta na cidade, que mantinham portas abertas para receber pessoas em vulnerabilidade e promover o cuidado e o associativismo negro. A casa de Tia Fé, como os Zungus abordados no terceiro setor, constituía-se de forma semelhante, sendo marcada por sua característica de acolhimento e resistência.",
+  "Foi neste mesmo espaço que primeiro se tocou samba no morro e no qual os fundadores da verde e rosa se reuniram para colocar em prática seus saberes musicais e juntar os blocos carnavalescos que deram origem ao quilombo de Mangueira. Assim, ao trazer à tona a história dos povos bantos, a Matriarca das Paixões não apenas resgata um passado esquecido, mas reafirma a sua própria identidade, contribuindo para recriar e ressignificar a história cultural e social do Rio de Janeiro. Este enredo representa, portanto, um movimento de trazer à superfície — à flor da terra — uma história que, como os corpos dos pretos novos, foi enterrada mas nunca deixou de existir. É também um convite à reflexão sobre como esta herança continua viva e atuante, moldando nossa forma de ser, falar, crer e viver, e de possibilidade de construir um futuro virtuoso, valorizador desta ancestralidade.",
+  "Sendo a sociedade carioca consciente ou não que os seus antepassados carregam consigo a vivência dessa história, os povos bantos seguem na cidade, seja de forma direta, com seus descendentes, crias do Rio de Janeiro; seja em variados aspectos de religiosidade, sociabilidade, culturas, hábitos ou no próprio jeito de ser de cada carioca, que herda um Rio construído com alicerces bantos. A Mangueira ressalta como a presença banta, mesmo quando negada, sempre esteve viva — nas águas que banham suas praias, nas rezas que lhes protegem, no solo que guarda suas memórias, nos sons que ecoam por suas ruas, nos gestos e saberes que constituem a própria alma carioca. À flor da terra, a ancestralidade carioca se revela e conclama a hora de reconhecer que, para afirmar que a cidade é negra e do gueto, também é necessário dizer: o Rio é banto!",
+  "Ao desenvolver este tema, a agremiação reafirma o seu compromisso com a memória e a cultura afro-brasileira, contribuindo para uma compreensão mais profunda da formação do Rio de Janeiro. Por meio do carnaval, linguagem maior da cultura popular carioca, contamos uma história que é, ao mesmo tempo, de dor e de celebração, de resistência e de criação, de morte e de renascimento — como o próprio ciclo banto da vida intitulado Cosmograma Bakongo, que nos ensina que todo fim contém em si um novo início. Na avenida, eis o nosso recomeço.",
+  "Desenvolvimento",
+  "A Mangueira apresenta como recorte a trajetória dos bantos no Rio de Janeiro e, para dar conta de uma abordagem inédita no carnaval, faz isso de maneira multitemática, reinventando o passado aos olhos de hoje, refletindo sobre um presente de negritude e repensando o futuro sob o prisma ancestral das vidas e das filosofias bantas.",
+  "A água, princípio da Kalunga, inaugura o desfile mangueirense. É ela que conecta os dois continentes, em uma história de dor e transformação. No Rio de Janeiro, houve o principal porto de entrada de africanos escravizados nas Américas, tornando a cidade o ponto central de um complexo sistema comercial e cultural que ligava o país aos territórios africanos.",
+  "Para além da ligação intercontinental, o oceano misterioso é elemento central na cosmovisão dos bantos. Como descreve a multiartista Aline Motta, “a água guarda memória, a água é vista como um veículo, a água é uma máquina do tempo. É uma iniciação”.",
+  "Espaço de criação do mundo e da vida; divindade; oceano atravessado pelo tráfico negreiro; sinônimo de mistério e transformação. São muitos os sentidos atrelados à Kalunga, mas sempre marcada pelo movimento da vida e pelas imagéticas das águas. Sempre fundadora, tanto para a cosmologia dos bantos quanto para o início da relação dos seus povos com o Rio de Janeiro, já que chegam pelo Atlântico.",
+  "O Cosmograma Bakongo (Figura 1) é elemento central dos bantos desvendado em profundidade na obra \"O livro africano sem título: cosmologia dos bantu-kongo\", escrita por Fu-Kiau e traduzida por Tiganá Santana, compreende a existência como um ciclo contínuo em que vida e morte são separadas e ao mesmo tempo unidas pela Kalunga — nessa representação, a linha fina de água que divide o mundo dos vivos do mundo dos ancestrais.",
+  "Figura 1: Cosmograma Bakongo.",
+  "No Bakongo, a existência é separada em quatro pontos e o ser humano é um segundo sol, que nasce e se põe na Terra. Nas fases do Cosmograma, Musoni é o período de concepção e criação; Kala, de nascimento e surgimento da vida; Tukula, do auge da existência, da liderança e da maturidade; e Luvemba, da passagem para a morte. A sua representação também se dá pela imagem de uma cruz de quatro pontos, muito representada na testa de máscaras de diferentes grupos bantos (Figura 2) que até hoje ocupam as cidades desses povos.",
+  "Figura 2: Máscaras de grupos étnicos bantos fotografadas pela equipe de carnaval em uma feira popular em Angola, durante pesquisas do enredo.",
+  "A Kalunga, portanto, revela a travessia forçada dos povos bantos no Rio de Janeiro, como também demonstra a sofisticada percepção de mundo que carregam na própria travessia e no seu aporte à cidade, incluindo o Cosmograma Bakongo e na sua integração com o mundo dos vivos e dos mortos. Para além do reducionismo sobre os corpos, vieram ao território carioca aspectos que compõem o ser banto e a sua subjetividade, como as inquices.",
+  "O termo é originário do verbo kinsa, que significa cuidar ou tomar conta. As inquices são energias que fazem parte da construção do mundo e da natureza que o compõe. Antes mesmo do sentido religioso adquirido principalmente pela leitura colonial dada em solo brasileiro, as energias fazem parte da própria cosmovisão banta.",
+  "Por isso, Kaiango possui um papel central no primeiro setor do desfile. Ainda em continente africano, antes da criação do seu vínculo com a religiosidade sistematizada e determinada por pressupostos coloniais, a inquice é relacionada com o comando dos caminhos dos nvumbis (almas). Durante a Kalunga, é Kaiango que faz a relação entre o mundo físico e o mundo espiritual, concluindo o ciclo dos pretos novos que fizeram a passagem na travessia ou logo na chegada ao Rio de Janeiro.",
+  "Nesse sentido, já aportadas no território carioca, a fé e a religiosidade se tornaram elementos fundamentais para a sobrevivência de tradições no período colonial, e por essa razão formam a segunda grande cena do enredo. Reinventando a vida, os povos bantos se apropriaram de uma religião inicialmente imposta e posteriormente reconfigurada: o catolicismo. Eles inseriram suas próprias concepções e devoções nas bases das tradições cristãs, afastando-se da institucionalização e da obrigação de crer em um único ser divino.",
+  "Ao participarem das irmandades negras, por exemplo, os bantos valorizam o que fortalece a sua força vital e traz bem-estar, sem se prenderem a noções rígidas de “pureza”, ao contrário de outros povos. Nesse sentido, a troca com outras culturas ou religiões não representa uma ameaça às suas raízes, mas uma oportunidade de expansão da vida. Com essa grande adaptabilidade, também incorporaram elementos tradicionais das populações ameríndias, e recriaram e fundaram expressões de fé.",
+  "Além de diferentes terreiros de Candomblé Congo-Angola se firmarem em variadas áreas da cidade, os Omolocôs, cultos bantos difundidos no Rio entre o final do século XIX e o início do século XX, espalharem-se e deram origem à Umbanda — que possui, portanto, sua base nos fundamentos religiosos desse grupo. Sobre essa religião, Tata Tancredo arremata: “sincretismo bantu-kardecista”. As macumbas, termo genérico que visa dar conta de uma complexa e diversa forma dos bantos organizarem as suas demonstrações de fé, tornou-se marca da religiosidade do Rio de Janeiro, assim como assimilou características e imagens do catolicismo popular afro-carioca. Esta vivência banta tão evidente na religiosidade também se manifestava na sociabilidade presente nos espaços físicos da cidade, especialmente nos Zungus, que contornam o terceiro setor do desfile. Ainda que nunca retratados com grande dimensão no carnaval, esses foram relevantes cenários da negritude carioca durante as décadas de 1830 até as décadas de 1910, no início do século XX. Os Zungus foram complexos habitacionais, comerciais e festivos que se situavam na região central do Rio. Muito mais que simples espaços de moradia, constituíam-se como territórios de efervescentes trocas socioculturais, servindo de metáfora para a própria experiência banta na cidade. Nessas casas, os bantos e seus descendentes encontravam abrigo e também possibilidades de organização social e cultural. Os panos brancos voando nas suas janelas eram sinais para os que precisavam de refúgio, criando uma rede de solidariedade que desafiava o sistema escravista e racista, independentemente da falsa emancipação, já que os Zungus atravessaram o período de assinatura da Lei Áurea.",
+  "Diante da senzala social imposta, a liberdade dos Zungus (Figura 3) se manifestava de formas tão complexas quanto a sua repressão. Práticas assistencialistas como a distribuição do angu — prato de origem banta que deu nome a estes espaços, também conhecidos como “Casas de Angu” — até atividades de lazer, como batuques e jogatinas, desafiavam os parâmetros violentos de políticas públicas e policiais, o que fez com que essas habitações e seus frequentadores fossem perseguidos pelas forças oficiais e vítimas das tentativas racistas de higienização da cidade. As suas práticas, no entanto, permaneceram até os dias de hoje. Não são as quadras escolas de samba ou as favelas cariocas, também, locais de batuques, de efervescência cultural e de coletividade negra? Figura 3: Imagens de uma residência no centro da cidade na qual funcionava um Zungu. Nos dias de hoje, inclusive, “Zungu” dá nome a um guia gastronômico de culinária afro-carioca. A relação com a gastronomia, praticada nessas casas e estendida ao longo dos anos, é justamente a ponte entre o terceiro e o penúltimo quadro do desfile. A capacidade de resistência e recriação cultural dos bantos no Rio de Janeiro se expressa em múltiplas dimensões, incluindo a relação dos cariocas com os alimentos, como o quiabo, que inaugura o quarto setor.",
+  "Mesmo sob as condições mais adversas, por meio de suas filosofias e das transformações de sua religiosidade em práticas cotidianas, os bantos conseguiram preservar elementos fundamentais de sua cultura e do seu modo de agir no mundo, transformando-os em contribuições definitivas para a formação da identidade carioca ao longo do século XX e chegando ao século XXI. Isso ocorre com a oralidade, com a própria língua, com a morte, com a religião, com aquilo que é estrangeiro, e com diversos outros aspectos que constroem uma cidade cosmopolita.",
+  "Essa identidade é intensamente manifestada pela sonoridade que, conforme demonstram os estudos de Yeda Pessoa de Castro e Leda Maria Martins, deve muito de suas características às influências bantas. Muito além do vocabulário, está presente na própria estrutura da língua, no seu ritmo, na musicalidade, na sua forma peculiar de construir frases e nas ações que as palavras expressam. Este \"pretuguês\", como definiu Lélia Gonzalez, sobrevive e adorna o Rio de Janeiro até hoje, demonstrando que a língua de Camões foi temperada com dendê.",
+  "É esta memória viva e atuante que permite que descendentes das populações bantas possam escrever sua própria história ao circular pela cidade e tomá-la através do corpo, das suas roupas, da sua linguagem, das danças e do canto. É o que faz com que no asfalto a moda possa ser a do “cria”, e que o orgulho de pertencer a este território seja uma forma de reafirmar uma ancestralidade que nunca deixou de existir.",
+  "Tal construção do Rio, no entanto, segue perseguida, invisibilizada e cooptada pela branquitude e pelos sistemas opressores vigentes, que se refletem em numerosa desigualdade social e nas constantes tentativas de apagamento da existência negra — ocasionando uma indissociável relação entre a história dos pretos novos de ontem e os de hoje. Não há como atribuir à mera coincidência o fato da maioria das mortes da sociedade carioca e brasileira continue sendo de meninos e homens negros e pardos, assim como eram as taxas dos pretos novos do cemitério homônimo. Apesar do Rio de Janeiro ter sua formação com bases bantas, é justamente a alienação a esse fato e a continuidade das violências simbólicas e concretas que faz com que ainda se tenha muito o que se transformar na realidade vigente, tornando-a ainda mais banta. Nesse sentido, retomar à ancestralidade é um remédio para “ansiedade, fúria e uma tremenda aceleração do tempo”, como justifica o filósofo Ailton Krenak. Por essa razão, assimilar as filosofias dos bantos para a construção de um futuro ancestral, que conheça o passado e esteja comprometido em mudar o presente, é imprescindível para honrar a memória dos pretos novos e da negritude banta que formou essa cidade.",
+  "Na ideia de aquilombamento, a Mangueira propõe um futuro de produção de espaços de resistência e preservação cultural, apostando no afeto, nas redes de criação coletiva e na plena vivência negra na cidade, “assumindo o comando da própria história”, nas palavras de Abdias do Nascimento ao descrever os quilombos. O encerramento do desfile também celebra a negritude em suas múltiplas expressões, unindo-se a outras populações marginalizadas na elaboração de um horizonte no qual a ancestralidade banta sirva como guia para novos caminhos, acomodando diferentes povos e culturas nesse quilombo carioca mangueirense, conforme defende as filosofias bantas de acolhimento e agregação.",
+  "Esse desfecho reafirma a proposta central do enredo: demonstrar como a herança dos bantos não é apenas passado, mas uma força viva que continua apontando caminhos para o desenvolvimento da cidade.",
+  "Nessa utopia afrofuturista, que já está sendo construída pela própria existência do enredo e do desfile mangueirenses, a valorização ampla da vida, como um sol que nasce e ilumina a cidade do amanhã — tal como compreendido no início do desfile, pelo Cosmograma Bakongo — finalmente alcança a juventude negra e periférica, principalmente personificada na figura do cria. Imagem das favelas cariocas, tão perseguido pelo racismo da sociedade brasileira, é ele, como a alvorada de um sol vivo, o herdeiro banto protagonista da Mangueira. É ele o protagonista desse futuro ancestral. Setorização",
+  "O desenvolvimento do enredo se dá em cinco setores que permitem uma compreensão ampla e profunda desta presença dos bantos no Rio de Janeiro, apresentando-se tematicamente por meio da chegada e do aporte das suas cosmovisões na cidade, da sua fé, da sua sociabilidade, dos legados que seguem presentes, e, por fim, projetando um futuro a partir da perspectiva desses povos. 1º Setor - Kalungas e Cosmovisões",
+  "Em uma releitura do tráfico negreiro e da chegada de milhares de bantos no Rio de Janeiro, a Estação Primeira de Mangueira abre seu cortejo sublimando a narrativa profunda dos povos bantos sobre a Kalunga e seus múltiplos significados. Em sua cosmovisão, foi por meio das águas que os povos bantos nasceram, mas também foi com a Kalunga que tiveram seu primeiro contato com a cidade do Rio de Janeiro, pelo oceano. Além disso, no Cosmograma Bakongo, é a Kalunga que divide ao meio o mundo físico do mundo espiritual, governados pela força da natureza intitulada Kaiango.",
+  "2º Setor - Fés Para Existir",
+  "O segundo setor aborda a fé como um elemento fundamental desses povos no Rio de Janeiro. Diante do cenário de violência e imposição cristã durante o período colonial, os bantos mantinham a fé no seu senso de irmandade e na sua capacidade estratégica de adaptação. Fundindo, adaptando e recriando religiões, também desenvolveram diferentes noções de macumba, sendo pilares para a formação do Candomblé Congo-Angola, dos Omolocôs e das Umbandas.",
+  "3º Setor — Vivências de um Grande Zungu",
+  "O terceiro setor tem os Zungus como seu cenário principal para o convívio dos povos bantos e de seus descendentes nascidos no Rio de Janeiro. As “Casas de Angu”, como também eram conhecidos, são uma metáfora para a própria sociabilidade banta na cidade, tornando-se centros habitacionais, festivos, comerciais e de articulação contra as opressões de uma estrutura racista e controladora, independentemente da falsa liberdade estabelecida em 1888. Com efervescente convívio e trocas sociais, o Rio de Janeiro funcionava como um Grande Zungu.",
+  "4º Setor - O Rio de Janeiro Continua Banto",
+  "O quarto setor apresenta a relação dos cariocas com os legados bantos que seguem presentes no Rio moderno e contemporâneo, demonstrando a sua presença viva na cidade até os dias de hoje. As formas como os cariocas se conectam com a culinária, com a linguagem, com a morte, com a religiosidade, com a musicalidade, com aquilo que é estrangeiro, dentre outros aspectos que integram a dinâmica de uma cidade cosmopolita, fazem parte da maneira dos bantos serem e estarem no mundo.",
+  "5º Setor - Por um Futuro Mais Banto e Ancestral O setor final projeta um futuro pautado nas vidas e nas filosofias bantas, em que elementos-chave como o afeto e o aquilombamento - a construção de espaços de resistência e preservação cultural são necessidades fundamentais para a plena vivência na cidade. Apresentando a união de outras populações marginalizadas, o desfecho do desfile mangueirense celebra diferentes povos e culturas no quilombo verde e rosa.",
+  "Conteúdo Audiovisual",
+  "Ao compreender que a narrativa desenvolvida nesse carnaval e as próprias escolas de samba são formadas por múltiplas linguagens, os conceitos elaborados nessa justificativa também foram retratados de forma complementar em um conteúdo audiovisual produzido pela Estação Primeira de Mangueira. A partir do depoimento oral de integrantes de diferentes segmentos da escola e de pesquisadores das culturas bantas que são referenciados nesta justificativa, reforçamos a relevância de se refletir sobre um Rio de Janeiro banto.",
+  "O vídeo está disponível no link ou no QR Code a seguir.",
+  "https://www.youtube.com/watch?v=0HiMMiFFORQ",
+  "Glossário:",
+  "Bantos: Termo usado para designar o conjunto de povos localizados na região do centro-sudoeste do continente africano, agrupados pelas semelhanças etnolinguísticas. Representaram a maioria dos negros escravizados enviados para o Cais do Valongo. É o plural de \"muntu\" (pessoa). Cosmovisões: Percepções particulares sobre determinados aspectos do mundo e das relações humanas.",
+  "Cosmogra Bakongo: Ciclo que ilustra um princípio fundamental da cosmovisão banta, ao separar, com a linha horizontal da Kalunga, o mundo dos vivos e o mundo dos mortos. Representa o ciclo da vida em suas fases de Musoni (concepção), Kala (nascimento), Tukula (auge da vida) e Luvemba (morte).",
+  "Força vital: Energia agregadora, que move o mundo e as pessoas.",
+  "Inquices: Energias associadas à natureza e à criação do mundo. Expressão originária do verbo \"kinsa\", que significa cuidar ou tomar conta. Enquanto religiosidade sistematizada, são divindades do Candomblé Congo-Angola.",
+  "Kaiango: Energia associada ao fogo das profundezas da terra e aos fenômenos dos ventos, além de ser a Inquice que comanda os destinos dos Nvumbis (mortos).",
+  "Kalunga: Na cosmovisão banta, representa as ideias de mistério, grandeza, imensidão, portal e passagem, além de divindade suprema criadora da vida. No Cosmograma Bakongo, também é considerada a fina linha de água que separa o mundo espiritual do mundo terreno. Nvumbis: Para a cultura e a cosmovisão banta, significa as almas, os espíritos dos mortos. Pretos Novos e Pretas Novas: Termo usado para denominar negros e negras recém-chegados à estrutura social colonial escravocrata, principalmente para a parcela que morria durante a travessia ou logo que chegavam à cidade.",
+  "Zungus: Complexos habitacionais, comerciais e festivos que interagiam, predominantemente, bantos escravizados e libertos. Para as línguas bantos, zungu é interpretado como \"buraco\", \"toca\" ou \"casa de angu\".",
+  "JUSTIFICATIVA DA LETRA DO SAMBA",
+  "\"SOU LUANDA E BENGUELA",
+  "A DOR QUE SE REBELA",
+  "MORTE E VIDA NO OCEANO",
+  "RESISTÊNCIA QUILOMBOLA",
+  "DOS PRETOS NOVOS DE ANGOLA",
+  "DE CABINDA SUBURBANO",
+  "TRONCO FORTE EM RIBANCEIRA",
+  "FLOR DA TERRA DE MANGUEIRA",
+  "REVEL DO SANTO CRISTO QUE CONDENA\"",
+  "Na primeira estrofe, o verbo “sou” conecta de forma cíclica o início da narrativa com o refrão principal, dando sequência à identificação do narrador, que revela o orgulho de sua ancestralidade angolana, e que é, portanto, Luanda, Benguela, Cabinda, suburbano e mangueirense ao mesmo tempo. De forma poética, a letra destaca a importância dos movimentos de resistência protagonizados por seus antepassados desde a travessia e durante as práticas colonialistas. A expressão “morte e vida no oceano” traz não só o drama vivido nessa travessia, como também faz alusão à cosmovisão dos bantos e ao “Cosmograma Bakongo”, elemento fundamental da sua visão de mundo, em que morte e vida fazem parte de um mesmo ciclo, graficamente separados pela linha do mar.",
+  "Importante destacar que a expressão “à flor da terra” é originalmente trazida por um viajante alemão que observou as condições precárias como os corpos de negras e negros eram enterrados em cova rosa no Cemitério dos Pretos Novos, mas, no enredo e no corpo da letra do samba, é ressignificada para não mais simbolizar apagamentos e sim a revelar a cultura dos bantos – também carioca e mangueirense. Enquanto o título do enredo transmite a forma como a cultura e a vivência bantas estão entranhadas à flor da terra na cidade, a letra do samba traz como possibilidade a visão de que cada cria mangueirense é uma flor da terra que nasce num território onde as soluções de vida surgem das dificuldades diárias.",
+  "Já a expressão “tronco forte” ganha, nessa construção, o sentido simbólico de uma árvore forte, capaz de nascer, crescer e vicejar mesmo em ribanceira – a própria instituição Mangueira – mas também faz alusão ao tronco linguístico banto, elemento fundamental de elo entre esses povos, unidos por suas semelhanças idiomáticas e dos quais as línguas como quicongo, quimbundo, umbundo e tantas outras são originadas de um mesmo tronco linguístico.",
+  "Nessa perspectiva, a letra destaca a resiliência dos bantos, que, por ser capaz de fazer germinar tronco forte em ribanceira, foi fator preponderante para a manutenção, transmissão e integração da sua bagagem cultural na sociedade carioca.",
+  "\"MISTÉRIO DAS KALUNGAS ANCESTRAIS",
+  "QUE O TEMPO REVELOU NO CAIS",
+  "E FEZ DO RIO MINHA ÁFRICA PEQUENA\"",
+  "No trecho em destaque o samba faz alusão às Kalungas, seja no que se refere ao misticismo da Kalunga Grande (oceano), que abriga submersa o mundo espiritual, como a Kalunga pertencente à cosmovisão dos bantos, que marca o primeiro setor do desfile. O verso “Que o tempo revelou no cais” traz a localidade em que ocorreria a chegada da Kalunga, ponto de entrada de tantas vidas pretas arrancadas de seu território de origem e do seio de suas famílias, mas, por outro lado, ponto de partida para o resgate dessas histórias apagadas e para sedimentar a região da Pequena África como o epicentro cultural da cidade do Rio de Janeiro. A partir da ocupação dessa região e do restante da cidade, todo o território carioca também era, portanto, um pedaço da África. Além disso, rememora a inestimável revelação arqueológica do Cemitério dos Pretos Novos em 1996 e do Cais do Valongo em 2011 durante as obras de revitalização da região portuária materializando o passado banto vive na cidade à flor da terra.",
+  "\"Ê, MALUNGO, QUE BATE TAMBOR DE CONGO",
+  "FAZ MACUMBA, DANÇA JONGO, GINGA NA CAPOEIRA",
+  "Ê, MALUNGO, O SAMBA ESTANCOU TEU SANGUE",
+  "DE VERDE E ROSA RENASCE A NAÇÃO DE ZAMBI\"",
+  "Retirados à força de seus núcleos familiares e sociais, os irmãos de cor, provenientes das mais diversas regiões, passaram então a conviver e a construir laços a partir de suas bagagens culturais no outro lado do atlântico. Neste trecho da obra, o cria mangueirense então se refere diretamente a seus irmãos, “malungos”, forma como passaram a chamar-se mutuamente os bantos em solo carioca, destacando as participações culturais que enlaçaram suas vidas no Brasil e serviram de esteio para a sobrevivência e alastramento de suas noções e visões de mundo nos mais variados segmentos, como a música, a dança, a religiosidade, a comunicação, entre outros, como são os casos do jongo, da capoeira, o Candomblé Congo-Angola, e também o próprio samba – gênero brasileiro criado a partir dos batuques bantos. Em uma construção poética, a letra insere o samba como marca da Mangueira e como elemento representativo dessa integração que permitiu o “estancamento do sangue” dos irmãos de cor a partir de sua afirmação enquanto sujeitos protagonistas da cidade, concebendo, portanto, uma espécie de renascimento dessa verdadeira nação de Zambi em solo verde e rosa. \"BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO!",
+  "GUIA MEU CAMUTUÊ, MÃE PRETA ENSINOU",
+  "BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO!",
+  "SOB A CRUZ DO SEU, ALTAR INQUICE INCORPOROU\"",
+  "Em seguida, a letra enfatiza a manifestação religiosa banta com uma saudação à inquice Kaiango, figura poderosa que governa os caminhos entre o mundo espiritual e o físico, em uma construção que se refere ao ritual de bater folha, homenageando, ainda, o terreiro Kupapa Unsaba, conhecido como Bate Folha, situado no Rio de Janeiro e que segue em atividade até hoje. Para a saudação, optamos pela expressão “Pembelê, Kaiangô”, que significa “eu te saúdo, Kaiango”, e pedimos que essa inquice guie nossos caminhos utilizando a expressão “camutuê”, que significa cabeça. O trecho é finalizado com a expressão “sob a cruz do seu altar inquice incorporou”, uma referência ao fato de que os bantos passaram a praticar o catolicismo no contexto das chamadas irmandades negras como forma de estratégia para saudar suas entidades e se articular com as frestas possíveis de relações religiosas. Mostramos, assim, uma das características mais relevantes dos bantos: a capacidade de adaptação do seu modo de viver a diferentes realidades.",
+  "\"FORJADO NO ARREPEIO DA LEI QUE ME FEZ VADIO",
+  "LIBERTO NA SENZALA SOCIAL",
+  "MALANDRO, ARENGUEIRO, MARGINAL",
+  "NA GIRA, JOGO DE RONDA E LUNDU,",
+  "ONDE A ESCOLA DE VIDA É ZUNGU",
+  "FUI RISCO IMINENTE",
+  "O ALVO QUE A BALA INSISTE EM ACHAR",
+  "LAMENTO INFORMAR, UM SOBREVIVENTE\"",
+  "Seguindo na evolução das vivências dos bantos na cidade do Rio de Janeiro, a segunda parte do samba se inicia com uma abordagem que retrata a sociabilidade retratada pelo terceiro setor, que perpassou inclusive o período logo antes e logo depois à suposta abolição. Ao tratar das formas encontradas pelos brancos para marginalizar o povo preto nesse período, a letra adota uma abordagem mais crítica e incisiva. Assim é que, desde ao menos o Código Criminal do Império de 1831 tipificou-se o crime de vadiagem, cujo teor encontrava-se disposto no capítulo IV, “dos Vadios e Mengidos”, no artigo 295: “não tomar qualquer pessoa uma ocupação honesta e útil de que possa subsistir, despois de advertido pelo Juiz de Paz, não tendo renda suficiente”. Mais adiante, logo após a assinatura da Lei Áurea em 1888, sobreveio o Código Criminal de 1890, que não apenas manteve o delito como incrementou a pena a ele cominada, como se lê no Capítulo XII,I cujo título, não por acaso, era “Dos Vadios e Capoeiras”. O artigo 399 estipulava como crime passível de prisão por até 30 dias “Deixar de exercitar profissão, officio, ou qualquer mister em que ganhe a vida, não possuindo meios de subsistencia e domicilio certo em que habite; prover a subsistencia por meio de occupação prohibida por lei, ou manifestamente offensiva da moral e dos bons costumes.” Como se vê, o enquadramento legal foi ampliado para incluir não apenas as pessoas sem ocupação, mas também aquelas que se dedicassem a qualquer “ocupação proibida por lei ou ofensiva da moral e dos bons costumes”. De maneira indisfarçável e explícita, portanto, o objetivo era o apagamento da cultura e influência bantas, através da criminalização de manifestações que destoassem da moral e costumes brancos.",
+  "O narrador traz esse fato histórico à baila e, em tom de desabafo, revela o tratamento preconceituoso que seus antepassados recebiam da sociedade branca. Curiosamente, assim como a ressignificação da expressão “à flor da terra” na primeira estrofe do samba, temos aqui o adjetivo arengueiro (que gosta de briga) também se referindo aos sambistas do Morro da Mangueira que fundam, na década de 1920, o Bloco dos Arengueiros, precursor da escola de samba Estação Primeira de Mangueira. Neste contexto de exclusão, os Zungus, casas de acolhimento e de convivência comunitária, transformaram-se em verdadeiras escolas de vida onde os bantos puderam se conectar e aprimorar seus métodos de sobrevivência e manter vivas as conexões com sua cultura, espalhando-a pela cidade e até elaborar estratégias para obter a alforria. Vale dizer também que o Zungu é definido como “casa de angu”, trazendo para a narrativa do samba, dessa forma, esse espaço de compartilhamento de comida e coletividade.",
+  "A letra cita, exemplificativamente, algumas das manifestações exercida pelos povos bantos nesse período que se alastraram pela cidade, transformando a cultura carioca a partir dos saberes pretos muitas vezes como forma de sobrevivência e sustento: a gira, o jogo de ronda, o lundu. O narrador, olhando para o passado, se vê no presente, e, reafirmando as virtudes de seus antepassados, brada com altivez sua posição de sobrevivente frente aos métodos de apagamento da sociedade contemporânea. Neste momento, a narrativa cria um enlace temporal entre essas tentativas de apagamento a pretas e pretos nos Zungus, que eram perseguidos pelas manifestações oficiais de poder e pela polícia do Império e da Primeira República durante os séculos XIX e XX, com a violência sofrida pelos descendentes bantos nos dias atuais em toda a cidade, especialmente nas comunidades em que a bala supostamente perdida quase sempre encontra um corpo negro. \"MEU SOM POR VOCÊ CRITICADO",
+  "SEMPRE CENSURADO PELA BURGESIA",
+  "TOMOU A CIDADE DE ASSALTO",
+  "E HOJE NO ASFALTO A MODA É SER CRIA",
+  "QUER IMITAR MEU RISCADO, DESCOLORIR O CABELO",
+  "BATER CABEÇA NO MEU TERREIRO\"",
+  "A letra transmite a ideia a partir da musicalidade preta de gêneros musicais como o samba e o funk, historicamente censurada, que, sem cerimônia, entrou nos salões da sociedade, penetrou no Municipal, como já destacava o mestre Cartola em sua obra “Tempos Idos”, até transformar-se em elemento introdutor de tendências, elevando a cultura preta ao papel de protagonista. O sobrevivente mangueirense, então, destaca o apoderamento afrontoso da cultura banta pela cidade. É o som de preto e favelado que tomou a cidade de assalto sem deixar ninguém parado e se tornou referência para as novas gerações. Se antes as tendências eram ditadas pelos detentores do poder formal, hoje os filhos dos donos do poder replicam a cultura dos guetos, independentemente da aprovação dos seus familiares.",
+  "Este trecho traz de maneira simbólica algumas importantes participações bantas que seguem no cotidiano urbano carioca: as sonoridades, com ritmos, fonéticas e instrumentos trazidos e/ou transformados aqui, e as manifestações cotidianas que são herança de práticas religiosas das macumbas cariocas, produto dos povos bantos no Rio de Janeiro. Mas é importante ressaltar que temos espalhadas ao longo de toda a narrativa outras formas de participação fundamental dos bantos na construção do Rio e da língua falada na cidade, como “quilombola”, “macumba”, “jongo”, “ginga”, “samba” e “senzala” e até mesmo a dança, presente neste trecho (“riscado”). Hoje, a moda é ser cria, é a partir desse ponto que se construirá o futuro.",
+  "\"É DE ARERÊ, FORÇA DE MATAMBA",
+  "É DELA O TRONO ONDE REINA O SAMBA",
+  "SOU A VOZ DO GUETO, DONA DAS MULTIDÕES",
+  "MATRIARCA DAS PAIXÕES, MANGUEIRA",
+  "O POVO BANTO QUE FLORESCE NAS VIELAS",
+  "ORGULHO DE SER FAVELA\"",
+  "Finalizando a obra, o narrador exalta a Estação Primeira de Mangueira, instituição criada por seus antepassados. É pela conexão com a história do seu povo que se descortina um futuro ancestral como possibilidade de vida. “Arerê” neste contexto traz a ideia de festa, reunião de pessoas, mas expressa também o caráter combativo e apaixonado como o mangueirense defende a sua escola. A Mangueira, que em anos recentes trouxe para suas narrativas a presença da orixá Oyá do Candomblé Nagô, hoje exalta a inquice Matamba, associada ao Candomblé Congo-Angola dos bantos. São energias que abençoam e se aproximam da escola desde o seu característico toque de caixa.",
+  "No refrão principal, o narrador enuncia a sua condição de “cria” e, como legítimo herdeiro de toda a história da Estação Primeira, assume o papel de porta-voz da sua escola. É o morador do Morro da Mangueira, território da cidade inicialmente habitado por descendentes de escravizados que reconhece sua ancestralidade, fazendo, assim, parte de um enorme agrupamento descendente banto. Se para o quicongo a expressão “quilombo” é vinculado à ideia de multidões, a Matriarca das Paixões, como um grande quilombo, recebe todas as multidões no refrão principal do samba, em alusão ao último setor do desfile. Nesse sentido, o cria da Mangueira, que carrega com si as dores e as paixões intrínsecas à sua ancestralidade, desfila no placo sagrado do samba diante da sociedade afirmando-se como sujeito protagonista da cidade e como pilar de um futuro banto e ancestral. JUSTIFICATIVA DA MELODIA",
+  "\"SOU LUANDA E BENGUELA",
+  "A DOR QUE SE REBELA",
+  "MORTE E VIDA NO OCEANO",
+  "RESISTÊNCIA QUILOMBOLA",
+  "DOS PRETOS NOVOS DE ANGOLA",
+  "DE CABINDA SUBURBANO",
+  "TRONCO FORTE EM RIBANCEIRA",
+  "FLOR DA TERRA DE MANGUEIRA",
+  "REVEL DO SANTO CRISTO QUE CONDENA\"",
+  "Na parte musical recorremos à tonalidade de Fá Maior, visando construir um início de samba que observasse características de sambas históricos da escola, e que também se harmonizasse com a proposta do enredo de se desvincular do tom de lamentação comumente utilizado para se referir a essa historicidade.",
+  "\"MISTÉRIO DAS KALUNGAS ANCESTRAIS",
+  "QUE O TEMPO REVELOU NO CAIS",
+  "E FEZ DO RIO MINHA ÁFRICA PEQUENA\"",
+  "O samba segue em Fá maior e o encadeamento melódico inaugurado com o trecho anterior tem seu fechamento com a nota tônica, abrindo espaço para o trecho subsequente, que apresenta outras características.",
+  "\"Ê, MALUNGO, QUE BATE TAMBOR DE CONGO",
+  "FAZ MACUMBA, DANÇA JONGO, GINGA NA CAPOEIRA",
+  "Ê, MALUNGO, O SAMBA ESTANCOU TEU SANGUE",
+  "DE VERDE E ROSA RENASCE A NAÇÃO DE ZAMBI\"",
+  "Melodicamente o trecho em destaque assume uma conformação cíclica, com movimentos melódicos que se repetem, resultando, ao final, em uma espécie de falso refrão de meio. A melodia dialoga com o conteúdo da letra nas duas repetições melódicas. Na primeira delas, iniciada em \"ê, malungo\", nos valemos de uma melodia mais característica do jongo.",
+  "\"BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO!",
+  "GUIA MEU CAMUTUÊ, MÃE PRETA ENSINOU",
+  "BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO!",
+  "SOB A CRUZ DO SEU ALTAR, INQUICE INCORPOROU\"",
+  "Seguimos na tonalidade maior, característica dos sambas de roda, com destaque para a síncope que remete à ideia dos batuques africanos e que traz implícita a ideia musical das palmas de mão, tão presentes nos terreiros durante os rituais religiosos e que tanto influenciaram as rodas de samba brasileiras.",
+  "\"FORJADO NO ARREPEIO DA LEI QUE ME FEZ VADIO",
+  "LIBERTO NA SENZALA SOCIAL",
+  "MALANDRO, ARENGUEIRO, MARGINAL",
+  "NA GIRA, JOGO DE RONDA E LUNDU,",
+  "ONDE A ESCOLA DE VIDA É ZUNGU",
+  "FUI RISCO IMINENTE",
+  "O ALVO QUE A BALA INSISTE EM ACHAR",
+  "LAMENTO INFORMAR, UM SOBREVIVENTE\"",
+  "A melodia acompanha a tensão do conteúdo da letra passando para a tonalidade Fá Menor em uma construção que abre espaço para que o mangueirense possa se colocar no papel do narrador dando, assim, vida a este desabafo e, ao final do trecho, entoar a plenos pulmões o grito de sobrevivente. Nos versos \"NA GIRA, JOGO DE RONDA E LUNDU, ONDE A ESCOLA DE VIDA É ZUNGU\"",
+  "utilizamos uma melodia mais sincopada, buscando traduzir musicalmente o gingado da dança, dos batuques e da própria maneira como o narrador busca encontrar nas ruas os seus meios de subsistência.",
+  "\"MEU SOM POR VOCÊ CRITICADO",
+  "SEMPRE CENSURADO PELA BURGESIA",
+  "TOMOU A CIDADE DE ASSALTO",
+  "E HOJE NO ASFALTO A MODA É SER CRIA",
+  "QUER IMITAR MEU RISCADO, DESCOLORIR O CABELO",
+  "BATER CABEÇA NO MEU TERREIRO\"",
+  "No trecho em destaque optamos por realizar uma modulação para Lá Bemol maior e construir uma melodia mais contemporânea, de forma consentânea com a mensagem transmitida pela letra. Especificamente no trecho \"quer imitar meu riscado, descolorir o cabelo, bater cabeça no meu terreiro, o desenho melódico foi concebido tendo como referência o funk carioca, o que permitiu e facilitou, inclusive, sua adequação à bossa funk criada pela bateria. A finalização do trecho na tônica grave prepara o desfilante para entoar o bis que antecede o refrão principal do samba. \"É DE ARERÊ, FORÇA DE MATAMBA",
+  "É DELA O TRONO ONDE REINA O SAMBA",
+  "SOU A VOZ DO GUETO, DONA DAS MULTIDÕES",
+  "MATRIARCA DAS PAIXÕES, MANGUEIRA",
+  "O POVO BANTO QUE FLORESCE NAS VIELAS",
+  "ORGULHO DE SER FAVELA\"",
+  "O trecho apresenta um bis como pré-refrão em tonalidade menor imprimindo uma densidade melódica-harmônica contida na mensagem da letra, que se refere à força da inquice Matamba no plano espiritual; e, ao mesmo tempo, possui o “ataque” melódico que favorece o canto coletivo da escola na frase “É de arerê”. Já no refrão principal, optamos pela tonalidade maior buscando dar ao trecho um caráter mais popular e ao mesmo tempo a força nos desenhos melódicos que consigam transmitir a mensagem de pertencimento e orgulho, presentes na letra."
+ ],
+ "pesquisa": [
+  "Referências",
+  "Beniste, José. História dos Candomblés do Rio de Janeiro. Editora Bertrand Brasil, 2020.",
+  "Bezerra, Tenille Queiroz. Fazer emergir o mundo: cosmospoéticas caboclas como práticas de desvio",
+  "pela imagem (Mestrado em Comunicação, Mídia e Formatos Narrativos) - Centro de Artes,",
+  "Humanidades e Letras, Universidade Federal do Recôncavo da Bahia, Cachoeira, 2022.",
+  "Bispo dos Santos, Antônio. A terra dá, a terra quer. São Paulo: Ubu, 2023.",
+  "Cruz, Eliana Alves. O crime do Cais do Valongo. Rio de Janeiro: Malê, 2024.",
+  "Fu-Kiau, Bunseki. O livro africano sem título: Cosmologia dos Bantu-Kongo. Tradução de Tiganá",
+  "Santana. Rio de Janeira: Cobogó, 2024.",
+  "Hasselmann, Janaína Gonçalves. Ancestralidade e natureza: um estudo de caso sobre os saberes",
+  "tradicionais de cosmovisão africana do Nzo Nkise Nzazi (Mestrado em Patrimônio Cultural e",
+  "Sociedade) - Universidade da Região do Joinville, Joinville, 2018.",
+  "Kunzika, Emanuel. Dicionário de provérbios kikongo. Luanda: Editorial Nzila, 2008.",
+  "Krenak, Ailton. Futuro ancestral. São Paulo: Companhia das Letras, 2022.",
+  "Lopes, Nei. Bantos, malês e identidade negra. Belo Horizonte: Autêntica, 2007.",
+  "Lopes, Nei. Enciclopédia brasileira da diáspora africana. Selo Negro Edições, 2014.",
+  "Lopes, Nei. Novo Dicionário Banto do Brasil. Rio de Janeiro: Pallas, 2012.",
+  "Lopes, Nei; Simas, Luiz Antonio. Filosofias Africanas: uma introdução. Rio de Janeiro: Civilização",
+  "Brasileira, 2020.",
+  "Lima, Mônica. História, patrimônio e memória sensível: o Cais do Valongo no Rio de Janeiro.",
+  "Outros Tempos: Pesquisa em Foco-História, v. 15, n. 26, p. 98-111, 2018.",
+  "Lima, Mônica. Org. Heranças Africanas no Brasil: História, Conhecimento e Criação. Samba em",
+  "revista, edição especial, n. 11, dez. 2021.",
+  "Martins, Leda Maria. Performances do tempo espiralar, poéticas do corpo-tela. Rio de Janeiro:",
+  "Cobogó, 2021.",
+  "Medeiros, Júlio Cesar. À flor da terra: o Cemitério dos Pretos Novos no Rio de Janeiro. Dissertação",
+  "(Mestrado em História Social) - Instituto de Filosofia e Ciências Sociais, Universidade Federal do",
+  "Rio de Janeiro, Rio de Janeiro, 2006.",
+  "Motta, Aline. A água é uma máquina do tempo. eLyra: Revista da Rede Internacional",
+  "Lyracompoetics, n. 18, p. 333-337, 2021.",
+  "Nascimento, Abdias. O quilombismo: documentos de uma militância pan-africanista. 3ª Ed. São",
+  "Paulo: Editora Perspectiva; Rio de Janeiro: Ipeafro, 2019.",
+  "Nascimento, Beatriz. O negro visto por ele mesmo. São Paulo: Ubu Editora, 2022.",
+  "Pessoa de Castro, Yeda. Camões com Dendê: o português do Brasil e os falares afro-brasileiros. Rio",
+  "de Janeiro: Topbooks, 2022.",
+  "Pinto, Tancredo da Silva; Torres de Freitas, Byron. Umbanda: guia e ritual para organização de",
+  "terreiros. Rio de Janeiro: Editora Eco, 1972.",
+  "Sanches, Mônica. Org. Pretos Novos do Valongo - Escravidão e herança africana no Rio de Janeiro.",
+  "Rio de Janeiro: Bazar do Tempo, 2024.",
+  "Santana, Tiganá. A cosmologia africana dos bantu-kongo por Bunseki Fu-Kiau: tradução negra,",
+  "reflexões e diálogos a partir do Brasil. Tese (Doutorado em Letras) - Faculdade de Filosofia, Letras",
+  "e Ciências Humanas, Universidade de São Paulo, São Paulo, 2019.",
+  "Silva, Vagner Gonçalves da. Através das águas: os bantu na formação do Brasil / Vagner Gonçalves",
+  "da Silva, Tata Nksi Katuvanjesi – Walmir Damasceno, Rosenilton Silva de Oliveira, José Pedro da",
+  "Silva Neto. São Paulo: FEUSP, 2023.",
+  "Silveira, Leandro Manhães. Nas trilhas de sambistas e “povo do santo”: memórias, cultura e",
+  "territórios negros no Rio de Janeiro (1905-1950). Dissertação (Mestrado em História Social) Instituto de Ciências Humanas e Filosofia, Universidade Federal Fluminense, Niterói, 2012.",
+  "Simas, Luiz Antonio. O corpo encantado das ruas. Rio de Janeiro: Civilização Brasileira, 2019.",
+  "Simas, Luiz Antonio. Umbandas: uma história do Brasil. Rio de Janeiro: Civilização Brasileira,",
+  "2021.",
+  "Soares, Carlos Eugênio Líbano. Zungu: Rumor de Muitas Vozes. Rio de Janeiro: Arquivo Público",
+  "do Rio de Janeiro, 1998.",
+  "Wa Mukuna, Kazadi. O contato musical transatlântico: contribuição bantu na música popular",
+  "brasileira. África, n. 1, p. 97-101, 1978.",
+  "Pesquisa de Campo",
+  "Durante os dias 15 a 22 de novembro de 2024, uma delegação da Estação Primeira de Mangueira",
+  "realizou uma pesquisa de campo em Angola. O grupo, composto pelo carnavalesco, pesquisadora,",
+  "mestre de bateria, diretores musicais e cultural, além da equipe de comunicação e marketing, visitou",
+  "as cidades de Luanda, Benguela e Lubango. Durante a viagem, a delegação conheceu museus,",
+  "prestigiou apresentações de grupos culturais e musicais locais, além de estabelecer contato com",
+  "lideranças políticas, sociais e religiosas da região.",
+  "Agradecimentos",
+  "A Júlio César Medeiros, Tiganá Santana, Mônica Lima, Ivan Ignácio, Luiz Antônio Simas, Leda",
+  "Maria Martins, Kitalesi, Carolina Thomaz e ao Bate Folha (Kupapa Unsaba) e seus integrantes,",
+  "especialmente a matriarca Mam'etu Mabeji e a Ingryd Millãgre pelas contribuições nos processos de",
+  "pesquisa.",
+  "Este enredo contra o apagamento e o silenciamento dos povos bantos no Rio de Janeiro foi",
+  "construído pelas mãos de dezenas de trabalhadores, alguns deles creditados abaixo:",
+  "Equipe de Criação:",
+  "Ariel Portes, Bruno de Oliveira, Ester Domingos, Felipe Tinoco, Lucas Abelha, Sthefanye Paz e",
+  "Yuri Aguiar",
+  "Equipe de Barracão:",
+  "Direção de Carnaval: Dudu Azevedo",
+  "Direção de Barracão: Diego Firmino e Tânia Bisteka",
+  "Almoxarifado: Laura Thalyta Alves e William Alves de O. Junior",
+  "Compras: Fabio Carromeu",
+  "Portaria: Walter Candido, José Francisco Sales e Carlos Felipe",
+  "Motorista: Erivaldo Barbosa",
+  "Cozinha: Jacira de Oliveira (Tio Ciro) e Geysa Cristina",
+  "Serviços Gerais: Vinícius Florentino, Wendel Candido, Wellington Rodrigues, Lucas Monteiro e",
+  "Jaqueline Grecco",
+  "Equipe de Alegoria:",
+  "Ferreiros: Devalci Romulado, Carlos Alberto (Jhow), Ivaldo Sarmento e equipes",
+  "Movimento: Alex Salvador, Ivaldo Sarmento e equipes",
+  "Carpintaria: Fabricio de Lima Miguel e equipe",
+  "Mecânica: Kleber Loiola e equipe",
+  "Eletricista: Emanoel Messias e equipe",
+  "Iluminação e Efeitos Especiais: Allan Carvalho JPC e equipe",
+  "Hidráulico: Batista",
+  "Fibra: Claudinho Romário, Elias Esquilo e equipes",
+  "Pintura: Leandro Assis e equipe",
+  "Adereço: Chiquinho da Espuma, Delfim Figueiredo, Max Sales, Moisés Ganga, Ricardo André,",
+  "Tiago Martins e equipes",
+  "Escultores: Alex Salvador, José Teixeira Gonçalves, Leonardo Catanhede Batista, Manuel",
+  "Raimundo Cruz Lima e Willian Mansur",
+  "Captação de imagens: Léo Queiroz",
+  "Artista convidado (Comissão de Frente): Alexandre Keto",
+  "Artista convidado (Carro 02): Philipe Kaoká",
+  "Equipe de Fantasia:",
+  "Costura e modelagem de composições: Val Mendonça, Simone Santos e equipe",
+  "Placas de Vaacum Formco: Ana Paula Fortunato",
+  "Cortador: Devison Leite Lima",
+  "Adereço: Adelmo Santos, Augusto Cézar Batista, Carlos Souza, Glauber dos Anjos Costas,",
+  "Guilherme Ferreira, Gustavo Humberto da Silva Alves, Luiz Jorge Santos Rodrigues (Jorginho),",
+  "Sônia Santos e equipes",
+  "Espuma: Chiquinho da Espuma e equipe",
+  "Aderecista Convidada: Luisa Firmino",
+  "Ferragem: Junior do Arame e equipe",
+  "Vime: Vitor do Vime e equipe",
+  "Maquiagem: Rosangela Pereira e equipe",
+  "Pintura de Arte: Leandro Assis e equipe"
+ ],
+ "roteiro": [
+  {
+   "src": "img/2025/mangueira/p220-201.webp",
+   "w": 887,
+   "h": 1939
+  },
+  {
+   "src": "img/2025/mangueira/p221-202.webp",
+   "w": 884,
+   "h": 1360
+  },
+  {
+   "src": "img/2025/mangueira/p222-203.webp",
+   "w": 960,
+   "h": 1916
+  },
+  {
+   "src": "img/2025/mangueira/p223-204.webp",
+   "w": 1134,
+   "h": 2072
+  },
+  {
+   "src": "img/2025/mangueira/p224-205.webp",
+   "w": 1316,
+   "h": 1974
+  }
+ ],
+ "alegorias": [
+  {
+   "titulo": "Rizomas de Mangueira",
+   "tipo": "Elemento alegórico",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p225-206.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 225,
+   "texto": [
+    "O Pede Passagem simboliza a conexão ancestral entre a Mangueira e a África. Antes de mergulhar nos mistérios das Kalungas, o elemento cenográfico evoca a costa africana, em que o início do mar — elo de memória e ancestralidade — encontra a natureza terrestre, representada pelos rizomas, caules que crescem de múltiplas fontes e se expandem em rede. Os rizomas simbolizam de que forma os saberes, tradições, crenças e valores bantos, oriundos de diferentes regiões da África Central, espalharam-se e se enraizaram profundamente em solo carioca.",
+    "Mesmo diante da violência, a sabedoria ancestral resistiu, floresceu e formou uma rede viva de conhecimentos que atravessa gerações. É nesse encontro entre mar e terra que os elos ancestrais se entrelaçam, manifestando a força vital banta anunciada pela Estação Primeira de Mangueira.",
+    "Destaque Central — Alicia Garcia: Da costa ao mar A destaque representa justamente a transição da costa para o mar, ilustrando a partida forçada dos povos bantos da sua Terra em direção à Kalunga."
+   ]
+  },
+  {
+   "titulo": "Mistério das Kalungas Ancestrais",
+   "tipo": "Abre-alas",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p226-207.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 226,
+   "texto": [
+    "Para as cosmovisões dos povos bantos, “Kalunga” carrega significados complementares, como mar, imensidão, mistério, portal, Deus e morte. Como diz a escritora Conceição Evaristo, “Kalunga, segundo as minhas mais velhas e os meus mais velhos, antes estava na lembrança de nossas águas matriciais, princípio da vida”.",
+    "No Cosmograma Bakongo, filosofia banta representada por um diagrama das quatros etapas do ciclo da vida, Kalunga também é a linha fina de água que separa o mundo físico do mundo espiritual. Cada ser que atravessa essa fronteira segue esse movimento ininterrupto, para nascer e renascer. A partir do tráfico negreiro, Kalunga também tem em seu sentido a ideia do próprio oceano como cemitério e local de passagem da vida.",
+    "Kalunga, então, é a água misteriosa, de múltiplos sentidos, mas continuamente espaço de nascimento e renascimento, de transformação, de movimento. Quando os bantos nasceram no continente africano, ou quando foram trazidos à força para o Rio de Janeiro, terminaram e iniciaram novas vidas, seja continuando no mundo terreno e ocupando a cidade, seja indo para o mundo espiritual recomeçar o Bakongo.",
+    "Por isso, a atmosfera aquática permeia toda a alegoria, com vegetações, criaturas marinhas e seres abstratos que se relacionam com os sentidos ocultos das Kalungas. Os elementos seguem o movimento das águas e do Cosmograma Bakongo, nesse espiralar de sentidos entre vida e morte, sempre reforçando a ideia de transição e deslocamento. Rostos bantos aparecem no chão do carro, representando o surgimento da vida nas águas da Kalunga - assim como cabaças, símbolos das cosmovisões de nascimento. O Cosmograma Bakongo é ilustrado pelas movimentações circulares do carro e por cruzes colocadas em diferentes momentos da alegoria, inclusive em máscaras do grupo étnico Chokwe, reconhecidas pelas imagens talhadas na testa. A cruz, símbolo ancestral banto anterior à chegada do cristianismo no continente africano, representa os quatro pontos do Cosmograma Bakongo, divididos pela Kalunga. Por fim, destaca-se que no segundo momento do abrealas, Nkondis, esculturas bantas tradicionais, surgem com suas lanças e sua estética de pregos, representando as místicas energias que protegem e acompanham os povos bantos nessa história de travessias.",
+    "Composições superiores: Muntu em Travessia Muntu, o singular de bantu, significa pessoa, indivíduo. Na travessia pela Kalunga, os bantos trouxeram consigo a sua ancestralidade, enraizando no solo carioca tradições que moldaram o Rio de Janeiro.",
+    "Composições inferiores: Águas Matriciais As águas matriciais representam um dos sentidos de Kalunga, o princípio da vida. São espaços de nascimento e renascimento, fundamentais na trajetória dos povos bantos. Composição performática: Energia Ancestral No segundo chassi da alegoria, a performance segue o tom místico do abre-alas, invocando as energias ancestrais dos Nkondis.",
+    "Destaque Central — Nabil Samir Habib: Suprema Kalunga",
+    "Simboliza a própria força poderosa intitulada Kalunga, conhecida como “Incriado” – ou seja, aquilo que veio antes de tudo. Criador do universo, Kalunga também é uma imagem divina para os povos bantos."
+   ]
+  },
+  {
+   "titulo": "Caminho que Separa a Morte da Vida",
+   "tipo": "Tripé",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p228-209.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 228,
+   "texto": [
+    "Kaiango é a inquice responsável por governar os caminhos entre o mundo físico e o mundo espiritual, tendo relação direta com todos os nvumbis. É Kaiango, portanto, que comanda o trânsito entre os dois mundos divididos pela linha da Kalunga no Cosmograma Bakongo e, por isso, encerra o primeiro ato do desfile mangueirense. À frente do tripé, a escultura de um búfalo, signo de força que espanta a morte, faz menção à Kaiango, que também tem a sua energia vinculada ao animal. Além disso, o tripé retrata uma das matérias mais importantes dessa inquice: o fogo ancestral. Vindo das labaredas do núcleo da terra, esse componente é utilizado por Kaiango no comando dessa travessia entre mortos e vivos. Por essa razão, o fogo e a inquice são dois dos elementos que finalizam o primeiro setor mangueirense, como um portal no desfile da escola, encerrando as dualidades entre vida e morte ligadas pelas Kalungas no Cosmograma Bakongo e ocasionadas pela travessia dos povos bantos.",
+    "Destaque Central — Simara Sukarno: A Dona do Caminho",
+    "A entidade que comanda os destinos dos nvumbis, os espíritos dos mortos, após a sua passagem na vida terrena, veste-se de branco para governar os seus caminhos."
+   ]
+  },
+  {
+   "titulo": "A Fé que Guia Meu Camutuê",
+   "tipo": "2º Carro",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p229-210.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 229,
+   "texto": [
+    "O segundo carro alegórico apresenta um mosaico dos aspectos mais complexos da presença banta no Rio de Janeiro: a expressão de sua fé. Mesmo diante da imposição do catolicismo como instrumento de dominação colonial, os bantos foram capazes de preservar suas tradições por meio de elaboradas estratégias. Para sobreviver em uma sociedade que criminalizava as suas práticas religiosas, desenvolveram um sistema no qual sua ancestralidade era cultuada mesmo dentro de espaços católicos. Esse processo, longe de representar uma submissão, evidencia a visão filosófica banta de absorver e transformar tudo o que está ao seu redor, preservando a sua própria fé diante das imposições colocadas. Nesse contexto, fundaram as suas Irmandades Católicas, que emergiram como espaços fundamentais nesse processo de perpetuação de fé, já que mais do que lugares de devoção e de propagação do catolicismo, também eram espaços de ressignificação religiosa.",
+    "Além disso, nas brechas desse sistema, disseminaram-se algumas das mais importantes religiões afro-brasileiras; o Candomblé Congo-Angola, o Omolocô e a Umbanda são frutos dessa capacidade de reinvenção das tradições bantas que produziram novas formas de conexão com o sagrado no Rio de Janeiro. Assim, este carro celebra não apenas a sobrevivência da fé e das tradições religiosas dos bantos, como também a sua capacidade de transformação e adaptação, evidenciando as dualidades ocasionadas pelo encontro dos cultos afro-brasileiros com o catolicismo. Para isso, o carro apresenta semelhanças estruturais que relembram Igrejas do Rio, com destaque para a escultura de Nossa Senhora do Rosário — santa que dava nome à irmandade dos “angola” (um dos termos associados aos povos bantos no período colonial) localizada no centro da cidade — e para um grande altar rodeado de anjos.",
+    "A duplicidade de sentidos se impõe nas visões poéticas sobre a complexidade religiosa dos povos bantos em toda a alegoria. Os anjos, frequentemente usados nas imagéticas católicas, sendo negros, seguram instrumentos de inquices e entidades afro-brasileiras do Candomblé de Congo-Angola e da Umbanda.",
+    "Essas entidades, por sua vez, compõem a alegoria enquanto representações iconográficas associadas a essas crenças afrocariocas. Além disso, o altar para a imagem da santa é rodeado de jarros que rememoram as tradicionais cenas cristãs do lava-pés e do batismo e, concomitantemente, a sua importância para as liturgias das macumbas. Velas também tomam à frente da alegoria em seus múltiplos sentidos religiosos e atabaques e alguidares com oferendas preenchem as cenas lembrando as práticas dos terreiros.",
+    "Composições superiores: Vitalidade em Natureza A natureza é intrínseca à vivência banta, sendo fonte de força vital para os indivíduos. Plantas e ervas desempenham papel central em rituais de proteção e nas conexões com as Inquices no Candomblé de Congo-Angola.",
+    "Composições inferiores: Sincretismo Kumba Da língua quimbundo, o termo “kumba” possui vários significados religiosos associados à macumba, que se manifesta de maneira distinta na cidade em confluência com o sincretismo católico.",
+    "Composição performática 1: Sob a cruz do seu altar Dandalunda recria a cena do samba que indica a incorporação de uma inquice sob a cruz católica. Essa energia, associada à fertilidade e à prosperidade, protegia os bantos cariocas. Composição performática 2: Mãe Preta A Mãe Preta representa as matriarcas negras que acolhem, protegem e guardam a espiritualidade dos bantos, em sincronia com a imagem de Nossa Senhora do Rosário. Destaque Central — Robson Garrido: Zambi, Senhor da Nação",
+    "Zambi é a inquice criadora de todos os outros deuses do Candomblé Congo-Angola. Divindade suprema dentro desse sistema religioso, é reverenciado por intermédio do culto às demais entidades que criou."
+   ]
+  },
+  {
+   "titulo": "Zungus",
+   "tipo": "3º Carro",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p231-212.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 231,
+   "texto": [
+    "Os Zungus são o cenário que encerra o terceiro setor do desfile mangueirense. Fundamentais para compreender a sociabilidade do Rio de Janeiro, constituíram-se como espaços de reinvenção da experiência banta da cidade, nos quais diferentes aspectos da vida social, cultural e política se entrelaçavam diariamente entre diferentes populações negras e marginalizadas dos séculos XIX e XX.",
+    "Localizados principalmente na área hoje reconhecida como Largo São Francisco da Prainha e nas demais periferias da cidade, era lá que a negritude escravizada ou liberta encontrava um ambiente de acolhimento e expressão ampla de vida. Trazidos de África, os conhecimentos e saberes bantos, notadamente, ganhavam espaço para se estabelecerem nesse cotidiano. O trabalho praticado à frente dessas casas, ao mesmo tempo em que simbolizava práticas de subsistência, mantinha vivas as tradições de seus ancestrais. Nos Zungus, diferentes formas de lazer e de festejo eram exercidas, permitindo aos bantos e a seus descendentes que viviam no Rio de Janeiro reafirmarem a sua humanidade constantemente negada pelo sistema racista e, por determinado período, institucionalmente escravista. São pertinentes exemplos, portanto, da capacidade dos povos bantos de transformarem os espaços presentes ao seu redor. Pelas mãos da população banta, foi possível criar, no coração do Rio de Janeiro, um pedaço reinventado da África, que deixou marcas profundas na história da cidade e é representado pela primeira vez no carnaval carioca. Essas habitações também funcionavam como uma complexa rede, servindo de refúgio para aqueles que tentavam escapar da opressão vigente. Segundo relatos históricos, ao voar pelo alto das janelas desses casarios, os panos brancos formavam não apenas uma visão sublime na paisagem urbana, como também eram um código entre a população banta e negra, para sinalizar que lá eram espaços de acolhimento e cuidado. De forma cênica, o carro apresenta os Zungus e seus moradores que povoavam as ruas da cidade. Diferentes exemplos do comércio local do entorno dessas casas compõem a alegoria, assim como a sua própria ambientação interna, ilustrada nas vivências de lazer e cotidiano e nos objetos de proteção que ficavam à frente dessas habitações, como forma da negritude se precaver de diferentes perseguições que eram feitas aos Zungus. A alegoria representa essa efervescente e múltipla sociabilidade que marcou a vida dos bantos no Rio de Janeiro.",
+    "Composição Performática: Dono da Casa e das Ruas A composição performa as figuras que transitavam entre os casarios dos Zungus e as ruas cariocas. Os descendentes bantos faziam uso de suas práticas socioculturais e da sua corporeidade altiva para deturpar os sistemas de perseguição que eram, inclusive, policiais.",
+    "Composições Dianteiras: Matriarcas e Baluartes dos Zungus",
+    "As matriarcas e os baluartes da Estação Primeira de Mangueira também se fazem presentes na alegoria, representando as lideranças que compunham e comandavam os Zungus.",
+    "Composições Cênicas: Libertos na Senzala Social Espalhados por todo o carro, as composições cênicas fazem menção aos bantos e a seus descendentes que frequentavam os Zungus e faziam do seu espaço interno e externo locais de trabalho, lazer e manifestação da vida.",
+    "Composições Laterais: O Colorido da Cidade Os Zungus funcionavam como espaço de articulação, trabalho e lazer na vida dos povos bantos e de seus descendentes que coloriam o Rio de Janeiro. Diferentemente do que ocorria no restante da cidade, nos Zungus, eles eram tratados como sujeitos, podendo exercer suas subjetividades.",
+    "Destaque Central — Jorge Medeiros: Encontro de Nações A fantasia representa uma das principais características dos Zungus: espaços de encontro de diferentes nações. Era nessas casas que os bantos que viviam no Rio de Janeiro interagiam com outros povos negros, demonstrando a pluralidade étnica que formava a cidade e os seus grupos marginalizados. Destaques Laterais — Fábio Lima e Roberto dos Santos: Comerciantes dos Zungus",
+    "Os vendedores eram figuras marcantes e cativas dos Zungus, pois não apenas exerciam suas ações de comércio ao entorno das casas, como também as frequentavam para a moradia e para realização de outras atividades festivas."
+   ]
+  },
+  {
+   "titulo": "Cuíca: Fricção Ancestral",
+   "tipo": "Tripé",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p234-215.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 234,
+   "texto": [
+    "No quarto setor do desfile, que revela características do Rio de Janeiro contemporâneo sob as lentes dos bantos, o instrumento retratado celebra a amplitude da herança linguística que pulsa na cidade. A cuíca, instrumento fundamental nas baterias das escolas de samba, ecoa a sua ancestralidade africana, originária de diferentes nomes que atravessaram o Atlântico: mpwita, kwika e ku-nhika — denominações originárias das línguas bantas que revelam as raízes deste instrumento. O tripé se materializa como uma exaltação à própria cuíca, como palavra e como expressão cultural. Para os bantos e seus descendentes cariocas, cada termo é mais que um simples nome, é também um sopro vital que conecta diferentes gerações. Por isso, a herança musical da cuíca é celebrada na estrutura do elemento alegórico, que escreve seu nome se utilizando do próprio objeto, corroborando com a vibração peculiar dessa expressão. Destaque Superior — Naldo Cavalcanti: Linguagem Afrocarioca O destaque representa justamente o aporte das línguas bantas na língua portuguesa, africanizando o idioma e o território carioca.",
+    "Destaque Inferior — Ludmilla Aquino: Pretuguês Para além de um conjunto de palavras, também vieram dos bantos fonéticas e ritmos determinantes para a formação do pretuguês que marca a negra alma carioca."
+   ]
+  },
+  {
+   "titulo": "Tomou a Cidade de Assalto",
+   "tipo": "4º Carro",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p235-216.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 235,
+   "texto": [
+    "Encerrando o setor que exalta o legado da presença banta na formação da identidade carioca contemporânea, o quarto carro celebra a sonoridade que ecoa nas ruas da cidade. Para os bantos, todos os sons possuem algum significado e estabelecem ritmos que ressoam de diferentes formas. A sonoridade ganha vida no corpo e na cadência da linguagem, unindo música, movimento e dança. Voz humana, ruídos da cidade e instrumentos musicais seguem traduzindo emoções e recriando o mundo a cada aspecto que se transforma em som, como descreve Leda Maria Martins.",
+    "Nesse cenário urbano marcado pelo século XX e que chega ao século XXI, a musicalidade carioca sofreu grande influência dessa formulação sonora dos bantos, em ritmos que se tornaram emblemáticos da cultura do Rio de Janeiro, como o samba e o funk — cujas batidas do Tamborzão, implementada nos anos 2000, têm como base as células rítmicas do Candomblé CongoAngola. À frente, como palco para os componentes do carro, tambores indicam essa herança dos instrumentos de toque e de percussão, presentes nos terreiros e nas manifestações musicais bantas. Posteriormente, a alegoria se apresenta como um Rio de Janeiro tomado pela musicalidade, no qual cada caixa de som e cada amplificador compõem uma parte dessa ocupação urbana. Representada por prédios e edificações, essa cidade, de forma contraditória, rende-se à musicalidade dos bantos presente nos dias de hoje, ao mesmo tempo que segue criticando e perseguindo a população e as culturas negras. Inspiradas nas colagens do artista plástico Patrick Dougher, esculturas tradicionais dos povos bantos também integram a alegoria segurando aparelhos musicais, demonstrando o paralelo entre a origem dessa sonoridade e a sua utilidade no cotidiano contemporâneo.",
+    "A alegoria é uma celebração à sonoridade banta que, mesmo diante de tentativas históricas de silenciamento, permanece viva e pulsante.",
+    "Composições Cênicas: Passinho Um grupo de praticantes do passinho dança aos sons dos tambores dos terreiros que tanto marcam a sonoridade do funk carioca e das escolas de samba.",
+    "Composições Frontais: Lideranças Culturais Lideranças do Rio de Janeiro, que compõem as artes que influenciam até hoje a alma da cidade, desfilam como convidados.",
+    "Composições Laterais: Expressões do Som Diferentes gêneros e ritmos sofreram influência de manifestações artísticas tradicionais da África Central e dos legados bantos, espalhando-se nos sons que ocupam o Rio de Janeiro contemporâneo.",
+    "Semidestaque Frontal — Tainá Sousa: Sonoridade Urbana O gueto, principalmente por meio da juventude negra carioca, insiste em ter as suas bases sonoras pulsantes e fortemente vivas dentre as ruas, as vielas, os bailes e as manifestações artísticas do Rio.",
+    "Destaque Central Inferior — Meme dos Brilhos: Música do Gueto",
+    "A musicalidade afro-brasileira se apresenta duramente criticada e perseguida pela burguesia. No Rio de Janeiro, diferentes gêneros de origem negra e forte influência banta, como o funk, resistiram às tentativas de apagamento e criminalização e perduram até hoje no dia a dia da cidade.",
+    "Destaque Central Médio — Dill San: Batuques do Samba O samba tem forte influência dos bantos, inclusive em sua etimologia, que é originária de diferentes línguas deste tronco etnolinguístico que formaram a cultura carioca por intermédio de sua forte participação nas práticas religiosas, culturais e comunicacionais da cidade.",
+    "Destaque Central Superior — Victória Castelhano: Luzes da Cidade",
+    "A destaque representa um dos aspectos mais importantes que compõe a cidade do Rio de Janeiro em sua contemporaneidade: as luzes, que também são uma forma de demonstrar a ocupação desse território urbano."
+   ]
+  },
+  {
+   "titulo": "Quilombo das Multidões",
+   "tipo": "5º Carro",
+   "meta": [
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Alegoria"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p237-218.webp",
+     "w": 658,
+     "h": 370
+    }
+   ],
+   "pagina": 237,
+   "texto": [
+    "Na última alegoria de seu desfile, a Estação Primeira de Mangueira se consagra como a grande matriarca do quilombo urbano do Rio de Janeiro. Conforme proposto por Ailton Krenak, o “futuro ancestral” é moldado pela memória dos antepassados, em busca da construção de uma sociedade com justiça social. Nesse futuro, o passado — tão remontado pelo desfile da escola — não é apenas uma lembrança, mas um alicerce vivo que guia transformações.",
+    "A concepção de quilombo como espaço de reinvenção e resistência, desenvolvida por Abdias do Nascimento, encontra eco na alegoria, “reconstituindo no presente uma sociedade dirigida ao futuro, mas levando em conta o que ainda for útil e positivo no acervo do passado\", de acordo com o intelectual. No coração desse quilombo está a juventude, representada pelos crias e pelas novas gerações que carregam a esperança de um amanhã mais justo. Guiados pelas filosofias bantas, eles resgatam valores ancestrais como o cuidado coletivo, a convivência horizontal e a comunhão, reconfigurando as realidades urbanas em busca de igualdade. A favela, território principal da Mangueira, é apresentada como um lugar de invenção, organização e sofisticação, em oposição às narrativas de marginalização que lhe são historicamente atribuídas, além de espaço de integração entre a natureza e a tecnologia que fazem parte dessa nova experiência de viver em um quilombometrópole. Central para os pensamentos bantos, a natureza compõe a cênica da alegoria, assim como pipas se misturam à estética desse quilombo afrofuturista, remontando a possibilidade de olhar ao céu e projetar essa cidade baseada nas novas conexões e no horizonte ancestral.",
+    "Por fim, destaca-se que, se o Rio é banto, uma das bases de suas filosofias diz respeito à capacidade de integração social com outras nações e etnias, conforme demonstrado ao longo do desfile. Para o quicongo, uma das línguas bantas, o sentido da expressão “quilombo” é vinculado à ideia de multidões. No aquilombamento mangueirense, então, propomos um futuro ancestral promovido por e para as multidões e os guetos do Rio de Janeiro.",
+    "Nesse quilombo, abre-se a cidade e o enredo para as demais minorias de nossa sociedade que, juntas, projetam um futuro ancestral. Negros de diferentes matrizes, indígenas, periféricos e marginalizados, portanto, integram essa utopia.",
+    "Dona Gilda: É Dela o Trono",
+    "À frente desse quilombo-metrópole, ergue-se a figura da mulher negra, representada pela majestosa Dona Gilda, bisneta e herdeira de Tia Fé, além de presidenta da velha-guarda da Estação Primeira de Mangueira. Ela encarna o matriarcado e a força vital que, por séculos, sustentou a luta por liberdade, dignidade e igualdade. Personificada como Matamba, divindade associada à própria história da Mangueira, é dela o trono desse quilombo.",
+    "Composição Performática: José, O Cria José William, quinta geração de mangueirense, descendente de lideranças da escola, representa os crias mangueirenses que participam do quilombo afrofuturista.",
+    "Composições Frontais: Membros do Futuro Ancestral Intelectuais, artistas e atletas são convidados para compor o cenário do quilombo mangueirense, projetando com a agremiação um futuro de venturas.",
+    "Composições Laterais: Cidade das Multidões Como ensina as filosofias bantas, agregamos diferentes etnias no pensamento futurista, propondo uma cidade múltipla e enaltecedora da vida de todos os povos marginalizados, inclusive os indígenas.",
+    "Destaque Central — Brenno Santos: Olhar o Céu Na Mangueira, olhar o céu para vislumbrar o futuro é metaforicamente simbolizado pelas pipas. O figurino, com uma estética que relembra o afrofuturismo, traz as pipas como elemento central, evocando esse símbolo.",
+    "Destaques Laterais — Almir Alberto e Dário Firmino: Apoteose Ancestral",
+    "Ao término do desfile carnavalesco, a apoteose mangueirense se encerra almejando um futuro ancestral."
+   ]
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Guardiões da Ancestralidade",
+   "tipo": "Grupo Cênico 01 - Ala da Comunidade",
+   "meta": [
+    "Responsavel pela ala: Fábio Batista",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p239-220.webp",
+     "w": 332,
+     "h": 509
+    }
+   ],
+   "pagina": 239,
+   "texto": [
+    "Os guardiões da ancestralidade banta cruzaram a Kalunga, protegendo os valores, histórias e tradições desses povos. Ostentando máscaras sagradas e figurinos adornados com corais, conchas e elementos marinhos, os guardiões chancelam a íntima relação dos povos bantos com as águas. No desfile, acompanham os ancestrais bantos e o pavilhão mangueirense, símbolo absoluto da negritude carioca."
+   ]
+  },
+  {
+   "titulo": "Bantos, Nvumbis e Inquices",
+   "tipo": "Ala 01- Garra Mangueirense",
+   "meta": [
+    "Responsavel pela ala: Claudio Marcio, David Renan e Henny",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p240-221.webp",
+     "w": 278,
+     "h": 416
+    },
+    {
+     "src": "img/2025/mangueira/p240-222.webp",
+     "w": 279,
+     "h": 418
+    },
+    {
+     "src": "img/2025/mangueira/p240-223.webp",
+     "w": 272,
+     "h": 418
+    },
+    {
+     "src": "img/2025/mangueira/p240-224.webp",
+     "w": 279,
+     "h": 414
+    }
+   ],
+   "pagina": 240,
+   "texto": [
+    "A ala apresenta quatro figurinos que revelam, por meio de suas distintas formas, a diversidade das estruturas dos bantos que fizeram a travessia para o Rio de Janeiro. Eles foram sequestrados e trazidos para um novo território como uma única “coisa”, uma massa homogênea. Com a variedade das fantasias à frente do carro abre-alas, a Mangueira rompe com a referida percepção racista e reducionista, evidenciando a riqueza das diferentes esferas que compõem o ser banto e a sua subjetividade, como o duo “mwèla-ngîndu”, que significa alma-mente. Pertencentes aos indivíduos, essa configuração dupla segue na comunidade quando o corpo físico morre. Os figurinos incorporam elementos visuais característicos desses povos, como as padronagens dos Kuba (grupo étnico da região do Congo), dentes de marfim, palhas e saias rodadas.",
+    "Nas duas primeiras fantasias (A e B), há reinterpretações de trajes tradicionais usados por lideranças comunitárias bantas. Além disso, corais, conchas e estrelas-do-mar ornamentam as vestimentas, evocando o imaginário aquático associado à Kalunga e o processo de sua chegada ao Rio de Janeiro.",
+    "Os Nvumbis (C) representam as almas e são simbolizados no terceiro figurino, que ilustra, de forma figurativa, aqueles que já fizeram a passagem para o mundo espiritual pela Kalunga durante a travessia. Simbolizando a vida negra associada a essas almas, a fantasia traz um rosto banto esculpido e elevado ao topo do figurino.",
+    "As Inquices (D) são energias que formam a natureza desse povo desde o continente africano. Elas atravessaram o oceano, carregando as forças que integram e equilibram o planeta. Na representação, uma grande máscara totemizada faz referência às esculturas tradicionais bantas, utilizadas como proteção nos seus povoados."
+   ]
+  },
+  {
+   "titulo": "Futús",
+   "tipo": "Ala 02- Paixão Mangueirense",
+   "meta": [
+    "Responsavel pela ala: Cristiane Mendanha, Jacira e Sandra Glaucia",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p241-225.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 241,
+   "texto": [
+    "Assim como na Mangueira, para a cultura banta, o matriarcado negro e a ancestralidade feminina são centrais. As mulheres, guardiãs dos segredos, dos “fuxicos” e das formas de resistir, carregam os futús, ou sacos da existência. Para a cosmovisão banta, os futús são recipientes criados por Kalunga, nos quais cada ser guarda o que nutre a sua força vital. Esses sacos são transmitidos de geração em geração ao longo da vida. Forjados pela Kalunga, energia criadora do mundo, os futús são carregados pelas matriarcas negras tanto no nascimento quanto na passagem para a morte. Ao cruzarem a Kalunga para nascer, os seres herdam os futús dessas matriarcas. Ao cruzarem a Kalunga para fazer a passagem para a morte, seus futús são retirados por essas mulheres, dando continuidade ao ciclo da vida.",
+    "A ala, composta exclusivamente por mulheres mangueirenses, é inspirada em trajes tradicionais dos povos bantos, utilizando-se de elementos naturais que ajudam a compor o primeiro setor do desfile, como palhas, búzios e chifres animais. O adereço de mão é uma representação criada para ilustração dos futús, carregados e protegidos pelas componentes da escola."
+   ]
+  },
+  {
+   "titulo": "O Sopro Que Guia a Passagem",
+   "tipo": "Grupo Cênico 2 – Ala da Comunidade",
+   "meta": [
+    "Responsavel pela ala: Departamento Feminino",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p242-226.webp",
+     "w": 328,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p242-227.webp",
+     "w": 344,
+     "h": 509
+    }
+   ],
+   "pagina": 242,
+   "texto": [
+    "É Kaiango a inquice que controla o trânsito dividido pela Kalunga no Cosmograma Bakongo, governando os caminhos entre o mundo físico e o mundo espiritual. O vento é um dos elementos da natureza dessa inquice. Através dele, Kaiango comanda os nvumbis, os espíritos dos mortos, após a sua passagem pela vida terrena. O figurino evoca poeticamente o movimento dos ventos e dos sopros, que saem de dentro de uma máscara banta. Na cabeça, a representação da cruz do Cosmograma Bakongo, também presente no carro abre-alas, reforça essa relação da Inquice entre o mundo espiritual e o mundo físico.",
+    "O grupo desfila antes da coordenadora das baianas e depois da Ala 03 (baianas).",
+    "Matriarcado de Kaiango",
+    "Coordenadora das Baianas",
+    "Responsavel pela ala: Edna Costa",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. A matriarca da tradicional ala da Estação Primeira de Mangueira apresenta as baianas da escola. Seu figurino dialoga com o próprio traje da ala em que está à frente."
+   ]
+  },
+  {
+   "titulo": "Pembelê, Kaiango!",
+   "tipo": "Ala 03- Baianas",
+   "meta": [
+    "Responsavel pela ala: Edna Costa",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p243-228.webp",
+     "w": 331,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p243-229.webp",
+     "w": 359,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p243-230.webp",
+     "w": 354,
+     "h": 509
+    }
+   ],
+   "pagina": 243,
+   "texto": [
+    "Em sintonia com o Grupo Cênico 2, as baianas da Estação Primeira de Mangueira exaltam a imponência de Kaiango, rodando e cantando conforme a letra do samba: “Pembelê, Kaiango”! Salve, Kaiango! Cada giro ancestral da tradicional ala também é um chamamento que convoca os ventos dessa inquice. O figurino das baianas é inspirado nas suas vestes, utilizando búzios e palhas, e valorizando o degradê do rosa ao vermelho. O pano da costa branco cobre parcialmente os demais tons da fantasia em alusão à relação de Kaiango com os nvumbis, representados por essa cor. Sempre protagonistas dos desfiles mangueirenses, as baianas carregam em suas mãos o eruexim, instrumento sagrado que conduz os nvumbis. Morte e Vida",
+    "Grupo Cênico 3 – Ala da Comunidde",
+    "Responsavel pela ala: G'leu Cambria Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. Encerrando a transição entre morte e vida para contarmos a história dos povos bantos já habitantes fixos do Rio de Janeiro, o grupo cênico se divide nas duas cores das extremidades horizontais do Cosmograma Bakongo unidos pela Kalunga: o branco, que simboliza a passagem para a morte antes do tripé, e o preto, que simboliza a vida, desfilando após o tripé. Com figurinos inspirados em trajes bantos, o grupo coreográfico marca o momento em que Kaiango separa a morte da vida dos pretos novos. O grupo desfila antes da Musa 01 e depois do Tripé 01."
+   ]
+  },
+  {
+   "titulo": "Raios da Natureza",
+   "tipo": "Musa 01 - Karinah",
+   "meta": [
+    "Responsavel pela ala: Cleiton Marques",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p244-231.webp",
+     "w": 346,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p244-232.webp",
+     "w": 286,
+     "h": 443
+    },
+    {
+     "src": "img/2025/mangueira/p244-233.webp",
+     "w": 283,
+     "h": 439
+    }
+   ],
+   "pagina": 244,
+   "texto": [
+    "Kaiango também é associada aos raios de suas tempestades, sendo esse um dos elementos naturais vinculados a essa inquice — energia traduzida em aspectos da natureza.",
+    "Guerreiros Malungos: A Fé No Outro Ala 04- Raiz Verde e Rosa",
+    "Responsavel pela ala: André e Deise Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. A ala de dois figurinos que inaugura o segundo setor, dedicado às relações de fé dos povos bantos no Rio de Janeiro, exalta um alicerce sagrado e inegociável a eles: o outro. Para os bantos, a vida é estruturada horizontalmente, em igualdade entre todos os elementos criados pela divindade suprema. Nessa perspectiva humanista, tudo que constitui o mundo é divino, inclusive as pessoas com quem nos relacionamos. “Malungo” — que nas línguas bantas significa companheiro ou camarada, conforme explica o pesquisador Nei Lopes — era como os negros se chamavam durante a travessia atlântica. No Rio de Janeiro, esse termo e seu significado de fraternidade permaneceram vivos, simbolizando a fé na união e na proteção mútua como ferramentas de resistência contra o sistema colonial e escravista. Essa irmandade cuidadora, nascida da necessidade de sobrevivência, é representada pela ala coreografada, que exalta a associação dos malungos. A proteção simbólica é reforçada por guerreiros com lanças e escudos, expressando a união e o compromisso coletivo: uma rede viva aguerrida de autoproteção e companheirismo."
+   ]
+  },
+  {
+   "titulo": "Imposição de um Feitiço Branco",
+   "tipo": "Ala 05 - Nação Mangueirense",
+   "meta": [
+    "Responsavel pela ala: Carlos Verdal, Patricia e Robson Ramos",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p245-234.webp",
+     "w": 339,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p245-235.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 245,
+   "texto": [
+    "No processo de colonização, instalou-se uma visão de mundo que colocava os povos brancos como únicos detentores do conhecimento legítimo, impondo seus valores e crenças às populações africanas. Esse autoritarismo não apenas tentou apagar as tradições dos povos bantos, como também promoveu a morte física e simbólica de suas concepções religiosas. A relação inicial dos bantos com a fé cristã foi marcada pela violência: obrigados a renunciar às fés, viram suas crenças serem subalternizadas sob o peso da cruz imposta. A ala denuncia o catolicismo enquanto manutenção da estrutura colonial, e essa morte literal e simbólica causada pelo uso da fé como dominação. Símbolos católicos como a cruz cristã, a mitra e a chave do paraíso aparecem misturados a ossadas e caveiras, revelando a brutalidade dessa imposição religiosa.",
+    "Afrocatolicismo",
+    "Ala 06 - Ala Mimosas, Ala Au-Au-Au e Moana Responsavel pela ala: Eli Gonçalves (Chininha), Márcia Machado (Guesa), Paulo Ramos e Vinícius Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. Com o passar do tempo, o catolicismo foi absorvido pelos povos bantos como estratégia de sobrevivência. Para os bantos, aquilo que alimenta a sua força vital — ou seja, aquilo que lhes move e faz bem — é valorizado, sem a necessidade de um ideal de “pureza”. Há um entendimento de que absorver aspectos de outras sociedades e culturas não é algo negativo ou que apague as suas origens, desde que seja agregador para permitir novas possibilidades de vida e de ventura.",
+    "A partir desse princípio, entende-se que nem tudo colocado pelo colonialismo precisaria ser descartado para a sobrevivência das populações bantas, mas sim modificado e inserido em sua estrutura de pensamento e experiência do mundo, principalmente no que se refere a parte dessa população que passou a viver no novo território. Ilustrando a aplicação dessa filosofia na construção de um catolicismo negro, o figurino remonta à sobreposição de suas tradições originais sobre a religião predominante no sistema colonial. A figura de um Jesus estilizado, com inspiração em máscaras de divindades bantas, além de ícones como o Sagrado Coração e a Cruz, revela como o catolicismo foi incorporado e ressignificado por esses povos."
+   ]
+  },
+  {
+   "titulo": "Saberes de Terreiro",
+   "tipo": "Guardiões do 2º Casal de Mestre-Sala e Porta-Bandeira",
+   "meta": [
+    "Responsavel pela ala: Departamento Feminino",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p246-236.webp",
+     "w": 356,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p246-237.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 246,
+   "texto": [
+    "Para os bantos, a natureza é intrinsecamente vinculada à vida dos indivíduos — um princípio semelhante aos dos povos originários. Plantas e ervas, utilizadas em rituais de proteção religiosa e oferendas nos terreiros, tornaram-se símbolo dos saberes de origens africanas e ameríndias no Rio de Janeiro. Entidades de Caboclos foram incorporadas aos cultos afrobrasileiros, especialmente nos Candomblés de Congo-Angola, também como forma de reverência às populações originárias, que aqui estavam antes da chegada dos povos africanos. Esses elementos, valorizados pela religiosidade banta, manifestam-se aqui, no solo carioca. O figurino retrata essa conexão ancestral, incorporando diferentes tipos de plantas, ervas e raízes, exaltando seus significados e funções dentro dos terreiros. Santíssima Macumba",
+    "Ala 07 - Coração Verde e Rosa",
+    "Responsavel pela ala: Jussiara e Renata Guilherme Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. As Macumbas são um componente fundamental da religiosidade dos povos bantos no Rio de Janeiro. O termo \"Macumba\", oriundo das línguas bantas, passou a designar amplamente os cultos e rituais afro-brasileiros, refletindo a adaptação de crenças e a resistência dessas populações. À medida que os negros chegaram ao Rio, suas crenças foram profundamente transformadas pela realidade colonial, originando novas formas de fé que não apenas se integraram ao cotidiano carioca, mas também se tornaram marcas inapagáveis da cidade. Entre essas, destaca-se a religião dos Omolocôs, um dos pilares da Umbanda, originada dos cultos bantos que se espalharam pela cidade. A fantasia representa essa religiosidade múltipla das Macumbas, que, apesar do racismo persistente, passou a ser frequentada também pela população branca, tornando-se parte integrante do sincretismo religioso carioca e assumindo um papel de destaque na cidade. O figurino incorpora, portanto, elementos como búzios, palhas e estampas características desses cultos, além de cordões que remetem a adereços religiosos de terços e fios de conta da Umbanda, e de uma saia inspirada nas vestimentas tradicionais usadas nas festividades que celebram as divindades das Macumbas."
+   ]
+  },
+  {
+   "titulo": "Velas de Fé",
+   "tipo": "Musas 02 e 03 - Patrícia Souza e Layza Rebeca",
+   "meta": [
+    "Responsavel pela ala: Cleiton Marques",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p247-238.webp",
+     "w": 348,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p247-239.webp",
+     "w": 348,
+     "h": 505
+    }
+   ],
+   "pagina": 247,
+   "texto": [
+    "As velas funcionam como elementos de importante simbologia em diferentes devoções. Para o catolicismo, são imagens recorrentemente usadas para se relacionar à Luz divina, para a busca de pedidos e para a realização de promessas. Elas também são usadas nas práticas religiosas afro-brasileiras, como nos Omolocôs e na Umbanda, que têm suas bases em cultos bantos que se espalharam pelo território carioca."
+   ]
+  },
+  {
+   "titulo": "Uma Quitanda Urbana",
+   "tipo": "Ala 08 - Somos Mangueira",
+   "meta": [
+    "Responsavel pela ala: Vinicius, Sarah, Viviane Veloso e Viviane Ribeiro",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p248-240.webp",
+     "w": 188,
+     "h": 282
+    },
+    {
+     "src": "img/2025/mangueira/p248-241.webp",
+     "w": 182,
+     "h": 273
+    },
+    {
+     "src": "img/2025/mangueira/p248-242.webp",
+     "w": 201,
+     "h": 301
+    },
+    {
+     "src": "img/2025/mangueira/p248-243.webp",
+     "w": 189,
+     "h": 298
+    },
+    {
+     "src": "img/2025/mangueira/p248-244.webp",
+     "w": 183,
+     "h": 275
+    },
+    {
+     "src": "img/2025/mangueira/p248-245.webp",
+     "w": 123,
+     "h": 184
+    },
+    {
+     "src": "img/2025/mangueira/p248-246.webp",
+     "w": 336,
+     "h": 509
+    }
+   ],
+   "pagina": 248,
+   "texto": [
+    "Tendo o cenário dos Zungus como plano de fundo para enaltecer as trocas sociais dos povos bantos e de seus herdeiros do Rio de Janeiro, inauguramos o terceiro setor da escola com os trabalhos presentes na cidade. Ao entorno dessas Casas de Angu, a população negra carioca exercia seus ofícios, frutos dos conhecimentos compartilhados entre si e muitos deles adquiridos em sua terra natal. O trabalho era parte fundamental dessa vivência negra efervescente e plural, que fazia com que os bantos colorissem a cidade. Os ganhos adquiridos com seus ofícios, inclusive, serviam para a compra da liberdade de outros companheiros. A ala de seis figurinos traz diferentes profissões que ajudam a formar uma “quitanda urbana” de comércio na região central do Rio, onde se situavam os Zungus. Trajados com tons variados e estamparias de inspirações angolanas, simulando o comércio dessa localização, aguadeiras, lavadeiras, quituteiras, barbeiros, ferreiros e vendedores de erva se espalham pela ala carregando seus objetos de trabalho.",
+    "Nas Danças, Disfarces e Conchavos",
+    "Ala 09 - Ala Gatinhas e Gatões, Carcará e Vendaval Responsavel pela ala: Wallace Souza, Alex, Selma, Rafael Garcia, Clarice Failase e Katia Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. As vivências dos povos bantos nos Zungus também era marcada por articulações sociopolíticas. Indo além do lazer necessário para a sobrevivência do cotidiano e para fugir da opressão que marcava a vida dos negros cariocas, o jongo e o lundu eram realizados nos Zungus. Os encontros para a prática dessas danças de origem banta permitiam um espaço reservado para a população negra fazer conchavos contra a estrutura escravocrata e racista da sociedade carioca, planejando fugas e articulações. A ala se inspira nos figurinos utilizados para as danças do jongo e do lundu, popularizadas por meio dos negros bantos. Os desfilantes carregam nas mãos uma máscara, objeto habitualmente utilizado para ocultar a identidade, em alusão aos disfarces que figurativamente usavam nesses encontros camuflados."
+   ]
+  },
+  {
+   "titulo": "Linha de Capoeiristas de Angola",
+   "tipo": "Grupo Cênico 4 – Ala da Comunidade",
+   "meta": [
+    "Responsavel pela ala: Fábio Batista",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p249-247.webp",
+     "w": 360,
+     "h": 466
+    },
+    {
+     "src": "img/2025/mangueira/p249-248.webp",
+     "w": 231,
+     "h": 326
+    },
+    {
+     "src": "img/2025/mangueira/p249-249.webp",
+     "w": 242,
+     "h": 342
+    },
+    {
+     "src": "img/2025/mangueira/p249-250.webp",
+     "w": 233,
+     "h": 329
+    }
+   ],
+   "pagina": 249,
+   "texto": [
+    "A capoeira era uma das manifestações de origem banta praticada no interior dos Zungus como forma de interação e de proteção das pessoas que ali viviam. Por isso, a linha tradicional de capoeiristas de origem de angola retrata cenicamente essa manifestação, que funcionava entre a dança e golpes de luta.",
+    "Ferramentas da Adivinhação",
+    "Grupo de Musos - Amanda Mattos, Fernanda Oliveira e Ramon Lero Responsavel pela ala:",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. Interagindo tematicamente com a ala de passistas, o grupo de musos representa as ferramentas de adivinhação que ficam dentro do cesto do Ngombo: ossadas, madeiras e peles orgânicas. Nas tentativas de compreender o futuro e estabelecer melhores percepções para a vida, esses elementos eram usados como ferramentas nesse oráculo banto de adivinhação. Cada um dos musos representa um dos três elementos naturais citados."
+   ]
+  },
+  {
+   "titulo": "Ngombo: Adivinhações na Busca do Futuro",
+   "tipo": "Ala 10 - Passistas",
+   "meta": [
+    "Responsavel pela ala: IAmanda Mattos, Fernanda Oliveira e Ramon Lero",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p250-251.webp",
+     "w": 339,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p250-252.webp",
+     "w": 360,
+     "h": 509
+    }
+   ],
+   "pagina": 250,
+   "texto": [
+    "As populações negras possuem diferentes tipos de oráculos e, para os bantos, Ngombo, que significa cesto, era uma modalidade de adivinhação. Segundo relatos de viajantes, na tentativa dessa população negra e pobre de se proteger dos desafios da sociedade e de projetar caminhos possíveis mais virtuosos, diferentes formas de prever o futuro frequentavam os Zungus, como os Ngombos. Elementos naturais e orgânicos eram balançados nessa cestaria a cada consulta, formando uma composição diferente. A partir dos que se sobressaem, interpretações eram feitas pelos adivinhos sobre determinado assunto da vida. O figurino retrata esse cesto e sua característica de uso de materiais orgânicos.",
+    "Joia da Ascensão",
+    "Rainha da Bateria",
+    "Nome da rainha: Evenlyn Bastos",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. A rainha da bateria da Estação Primeira de Mangueira representa as joias, a riqueza e a prosperidade material que os negros bantos e seus descendentes desejavam e buscavam almejar por meio da ascensão social, dando-lhes, assim, uma nova condição de vida."
+   ]
+  },
+  {
+   "titulo": "Ascensão Negra",
+   "tipo": "Ala 11 – Bateria",
+   "meta": [
+    "Nome da Musa: Mestre Taranta Neto e Rodrigo Exploxão",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p251-253.webp",
+     "w": 339,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p251-254.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 251,
+   "texto": [
+    "A negritude carioca descendente dos povos bantos, nesse momento, buscava a liberdade, que perpassava pela ideia de prosperar financeiramente para construir melhores condições de vida para si e para seus familiares. As tentativas de ascensão social no contexto dos Zungus eram uma forma de enfrentar as mazelas e conquistar espaços em uma sociedade rígidamente hierárquica e racista, inclusive por meio de atividades como as rinhas de galo — animal que compõe o chapéu da fantasia. Nessas tentativas de acúmulo material, tentava-se romper com barreiras socialmente delimitadas para ocupar novos espaços. Por isso, o figurino é inspirado nas vestimentas que a aristocracia brasileira trajava, mas antiquadas, como roupas de segunda mão. Com a camisa bufante e, mais precisamente, com o uso de retalhos nos figurinos, a ala indica essa ascensão parcial, que não era de fato concluída em um sistema continuamente impeditivo.",
+    "Jogatinas",
+    "Ala 12 – Eternamente Mangueira",
+    "Responsavel pela ala: Adlani, Selma e Renata Calixto Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. O direito ao ócio era uma das liberdades vivenciadas pela população banta dentro dos Zungus na sua busca de prazeres cotidianos. Contra as limitações impostas pela estrutura social, ações de lazer eram historicamente associadas à marginalização. Sua prática se comportava como uma forma de romper com o sofrimento e estabelecer outras vivências no cotidiano negro da cidade. A ala representa essa relação da negritude com as jogatinas, utilizando-se de dados e cartas de baralho e seus naipes, incorporados nas vivências dos bantos a partir da sua circulação na cidade e das trocas sociais estabelecidas por essa movimentação. Na cabeça, o chapéu remete ao formato da vestimenta de Pambujira, energia das ruas e da vida mundana, em referência aos desvios das normas que os bantos e seus descendentes exerciam ao quebrar o tempo da exploração e se divertir com as jogatinas."
+   ]
+  },
+  {
+   "titulo": "Um Banquete de Angu",
+   "tipo": "Ala 13 - Sempre Mangueira",
+   "meta": [
+    "Responsavel pela ala: Adilson, José Omar e Paulo Chaves",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p252-255.webp",
+     "w": 349,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p252-256.webp",
+     "w": 354,
+     "h": 509
+    }
+   ],
+   "pagina": 252,
+   "texto": [
+    "A comida é uma forma de agregar e socializar, e os Zungus foram centros distribuidores de angu. O alimento, de origem banta, deu nome a essa palavra, que tem como uma de suas definições justamente a expressão “Casas de Angu”. A fantasia reforça a ideia de distribuição desse prato de comida, em uma ala feminina que remonta de forma lúdica às cozinheiras de angu, demonstrando o papel de liderança das mulheres negras no contexto histórico dos Zungus e a importância do compartilhamento de comida como prática de associação negra.",
+    "Aromáticas das Ruas",
+    "Musa 04 - Juliana Diniz",
+    "Responsavel pela ala: Cleiton Marques Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. As folhagens aromáticas temperavam as ruas do Rio de Janeiro. Utilizadas em diferentes pratos, são marca da culinária africana que aportou na cidade, e eram comercializadas e vendidas nas áreas dos Zungus, além de serem utilizadas nas receitas praticadas para a distribuição de alimentos nesses ambientes."
+   ]
+  },
+  {
+   "titulo": "Manchar a Cidade de Dendê",
+   "tipo": "Musa 05 - Jeniffer Dias",
+   "meta": [
+    "Responsavel pela ala: Cleiton Marques",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p253-257.webp",
+     "w": 360,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p253-258.webp",
+     "w": 350,
+     "h": 509
+    }
+   ],
+   "pagina": 253,
+   "texto": [
+    "O nome dendê é de origem das línguas bantas e o fruto vem da árvore dendezeiro, uma espécie de palmeira africana. É a matéria-prima principal do azeite de dendê, óleo popular na gastronomia do Brasil e do Rio de Janeiro. Os Zungus, por sua vez, eram abordados de forma extremamente marginalizada pela mídia impressa, com reportagens racistas que diziam que os seus frequentadores eram uma “mancha” da cidade. Amplificando o ditado que diz que “mancha de dendê não sai”, a valorização da imagem do dendê reforça a preservação e a continuidade dos hábitos culinários negros no território carioca, que tingem a cidade.",
+    "Um Rio Apimentado",
+    "Musa 06 - Tai Oliver",
+    "Responsavel pela ala: Cleiton Marques Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. Condimento utilizado em diferentes receitas africanas e afro-brasileiras, assim como a água, o sal e a farinha, a pimenta também é presente no angu, prato que era distribuído contra a fome e que despertou os Zungus. O condimento vermelho, além de ser marca dessa gastronomia, serve como metáfora para evidenciar as tensões sociais que faziam parte dos Zungus, constantemente perseguidos por serem espaços de organização negra carioca que apimentavam a cidade, promovendo esconderijos e um ambiente possível para abrigar as fugas de escravizados.."
+   ]
+  },
+  {
+   "titulo": "Comer um Quiabo Pra Não Pegar um Feitiço",
+   "tipo": "Ala 14 - Ala Panteras, Estrela Iluminada e Seresteiros",
+   "meta": [
+    "Nome do destaque: Áurea, Maria Izabel e Deisy",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p254-259.webp",
+     "w": 339,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p254-260.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 254,
+   "texto": [
+    "O quarto setor busca apresentar o fundamental envolvimento dos povos bantos para a formação do Rio de Janeiro e da alma carioca, evidenciando os legados que construíram a cidade e a maneira de se relacionar com diferentes elementos — inclusive a comida. Uma das primeiras manifestações difundidas pelos bantos em território carioca e assimiladas pelos membros da cidade foi a forma como lidamos com a culinária, principalmente desde a chegada das mulheres negras nos sistemas domésticos das cozinhas coloniais. A sua atuação nesse campo se dava desde o plantio e o cultivo de diferentes alimentos, passando pela forma como eles eram preparados e integrados à sociedade, inclusive no sentido espiritual. O quiabo, alimento de origem banta, tem uma forte relação com a proteção, algo reforçado pelo provérbio “quem come quiabo não pega feitiço”. Usado em receitas cotidianas como forma de se blindar de males, e em oferendas a diferentes divindades das macumbas cariocas, o fruto é ele mesmo um próprio amuleto de proteção. Por isso, a ala destaca esse alimento, formando um amontoado de quiabos na avenida.",
+    "Griots da Oralitura",
+    "Ala 15 – Velha Guarda",
+    "Responsavel pela ala: Dona Gilda",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. A ala retoma a relação com a oralidade herdada dos bantos. A transmissão de saberes orais é uma das práticas passadas pela comunidade banta aos seus descendentes. Apesar de serem consideradas inferiores e muitas vezes apagadas ao longo do tempo, essa forma de perpetuação de conhecimento é necessária para a preservação de valores coletivos. O termo oralitura, desenvolvido pela pesquisadora Leda Maria Martins, evidencia justamente como esses saberes orais são transmitidos por meio da voz, do corpo, dos gestos e de manifestações afro-brasileiras dentro de práticas coletivas. Na cultura do samba, o segmento da velha-guarda é um dos principais exemplos do exercício da oralitura. Os bantos possuem um olhar de admiração aos seus mais velhos, detentores das histórias e dos conhecimentos ancestrais. Ao chegarem no auge da vida, eles tornam-se pessoas experientes e líderes de suas comunidades. Com a prática da oralitura, são eles os responsáveis pela manutenção da memória, mantendo o legado das histórias, dos contos e dos preceitos de uma comunidade. Seguindo um provérbio banto, se “uma boca é uma cabaça vazia”, a ala da velha-guarda se veste justamente de cabaças, amplificando o sentido que o próprio segmento já carrega; várias bocas cheias de conhecimentos. Juntas, moldam a nossa memória ancestral."
+   ]
+  },
+  {
+   "titulo": "Palavra Plantada",
+   "tipo": "Ala 16 - Avante Mangueira",
+   "meta": [
+    "Responsavel pela Ala: Elisangela, Jaciara e Márcia",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p255-261.webp",
+     "w": 339,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p255-262.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 255,
+   "texto": [
+    "A maneira de se relacionar com a língua portuguesa falada no Rio de Janeiro também carrega heranças do legado banto. São inúmeras as palavras-ações que fazem parte do cotidiano e foram assimiladas ao longo do tempo a partir da circulação dos bantos nesse território carioca. Falamos, na verdade, o “pretuguês”, como defende a intelectual Lélia González. Derivado das línguas bantos, herdamos um vocabulário que usamos cotidianamente, símbolo de formas próprias de construir e cantar as palavras, criando uma língua única que é testemunho vivo da presença e da resistência banta em nossa cultura. A ala representa essas expressões plantadas na cidade pelos povos bantos, com o uso de espadas de Santa Bárbara, conforme evocado na obra “pretuguês”, de Rosana Paulino, e inspirados na técnica de escrita vertical em folhagens da artista Erica Modesto. Dessa forma, “bamba”, “bunda”, “dengo”, “fubá”, “ginga”, “jiló”, “pinga”, “xodó” e “zumbi” são cultivadas nos costeiros dos figurinos centrais. Além das fantasias que carregam exemplos dessas palavras plantadas na cidade, ao redor delas, semeadores dessas expressões desfilam circundando a ala com objetos de escrita e com um tinteiro presente na cabeça do figurino.."
+   ]
+  },
+  {
+   "titulo": "Umbundo, Quicongo e Quimbundo",
+   "tipo": "Musas 07, 08 e 09 - Bruna Menezes, Luciana Faustini e Andressa Verdino",
+   "meta": [
+    "Responsavel pela ala: Cleiton Marques",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p256-263.webp",
+     "w": 360,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p256-264.webp",
+     "w": 360,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p256-265.webp",
+     "w": 360,
+     "h": 509
+    }
+   ],
+   "pagina": 256,
+   "texto": [
+    "Umbundo, Quicongo e Quimbundo são as três principais línguas bantas que participam da construção do “pretuguês\" ou da língua afro-brasileira. Diversas palavras foram assimiladas pelo idioma falado no Rio de Janeiro, a partir da chegada dos povos bantos na cidade e da disseminação de sua cultura, de seus hábitos e de suas práticas."
+   ]
+  },
+  {
+   "titulo": "Um Gurufim Para Festejar a Vida!",
+   "tipo": "Ala 17 - Ala da Escola, Realidade e Amigos do Embalo",
+   "meta": [
+    "Responsavel pela ala: Áurea, Djan e João Victor",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p257-266.webp",
+     "w": 339,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p257-267.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 257,
+   "texto": [
+    "Como já apresentado, para a cosmovisão banta, morrer não é o fim, mas um momento de passagem entre esferas da experiência humana. Assim, há diversos ritos de celebração a essa ocasião, que não necessariamente envolvem a tristeza e o lamento. Nos gurufins, dentro desse olhar banto sobre a morte, beber e festejar como maneira de exaltação daquele que se foi é uma das formas de lidar com a passagem da vida sem uma noção de lamentação. Ao falar sobre a influência banta nessa relação com o falecimento, o historiador Luiz Antônio Simas comenta que “o gurufim é uma festa da morte que afirma a força imponderável da vida”. Muito presente no imaginário carioca, essa celebração originária dos povos bantos é o tema do figurino que se utiliza de elementos comuns nos cenários de velórios, como coroas de flores e porta-retratos de falecidos, misturados com o festejo do pandeiro e da cerveja, presentes na cabeça da fantasia. O Rio Celebra de Branco",
+    "Ala 18 – Apaixonados pela Mangueira Responsavel pela ala: Claudia e Luiz Claudio Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. A relação entre a virada de ano e as práticas religiosas de transições também faz parte dos legados bantos que se espalharam pela cidade. Os Omolocôs, cultos bantos difundidos no Rio de Janeiro, tornaram-se uma das bases da Umbanda e tinha em um dos seus principais nomes o pai de santo Tata Tancredo. Ele começou a organizar reuniões para o ano novo nas praias cariocas. Lá, trajados de branco como as vestes dos terreiros, festejavam a passagem dos dias 31 de dezembro para 01 de janeiro. Essa forma de celebração se popularizou pela cidade e segue com milhões de adeptos todos os anos, independentemente da religião e das origens dos praticantes, que se apropriaram de uma prática banta e afro-brasileira de celebração. A ala remonta essa relação ainda contemporânea, com o uso da cor branca e do efeito de explosão de fogos, característico do ano novo carioca."
+   ]
+  },
+  {
+   "titulo": "Samba de Fundamento Banto",
+   "tipo": "Ala 19 - Compositores",
+   "meta": [
+    "Responsavel pela ala: Pedro Terra",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p258-268.webp",
+     "w": 360,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p258-269.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 258,
+   "texto": [
+    "O samba carioca possui fundamentos e princípios bantos que também são materializados nesse gênero como legado dessas populações. Para o quimbundo, o samba, atravessado pelas vivências do semba, tem em uma de suas raízes manifestações de coletividade e circularidade. Essa aplicação do próprio corpo de maneira comunitária e festiva é característica do samba carioca, pautado nesses fundamentos bantos. Por essa razão, a ala dos sambistas compositores da Estação Primeira de Mangueira se traja como malandro, figura por muito tempo marginalizada e que hoje é predominante no imaginário do gênero afro-carioca.",
+    "Ginga Carioca",
+    "Ala 20 - Explode Mangueira",
+    "Responsavel pela ala: Anderson e Bárbara Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. No encerramento do setor que celebra a participação banta na cidade, revelamos que a capacidade de adaptação da população do Rio de Janeiro é um legado direto da influência banta, como exemplificado pela história do funk. Esses princípios bantos foram incorporados à alma carioca, refletindose na ginga característica de sua gente, que ocupa e transforma espaços com habilidade e permanência. Tal sofisticação é evidente na forma como a população negra carioca, herdeira da tradição banta, transformou o funk de uma musicalidade estrangeira a um gênero local.",
+    "Nada sintetiza melhor a alma carioca e banta do que transformar algo extrínseco em uma característica íntima da sua existência, como os bantos fizeram em diferentes momentos de sua trajetória carioca. A ala celebra essa narrativa com referência ao Movimento Black In Rio, que, influenciado pela black music norte-americana, deu origem aos bailes funks nas décadas de 1960 e 1970. O figurino reinterpreta trajes desses bailes, reforçando a identidade negra por meio de elementos como o cabelo black power. Além disso, um cordão com cifrão do real aponta para a adaptação das peças americanas, inclusive em relação à ostentação e à afirmação negra, marca do gênero no Brasil desde o seu início."
+   ]
+  },
+  {
+   "titulo": "Cabrocha do Samba",
+   "tipo": "Musa 10 - Sashya Jay",
+   "meta": [
+    "Responsavel pela ala: Cleiton Marques",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p259-270.webp",
+     "w": 353,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p259-271.webp",
+     "w": 354,
+     "h": 509
+    }
+   ],
+   "pagina": 259,
+   "texto": [
+    "No samba, gênero negro, a ideia de circularidade das rodas das quais as Cabrochas fazem parte está diretamente associada à ancestralidade banta que ainda vive fortemente nas manifestações culturais do Rio. Dona do Tamborzão",
+    "Musa 11 - Queila Mara",
+    "Responsavel pela ala: Cleiton Marques Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. As funkeiras são símbolo do gênero ressignificado pela juventude negra carioca, inclusive por intermédio da influência sonora dos toques do Candomblé de Congo-Angola que muito ditaram a musicalidade do Tamborzão do Funk. A dona do tamborzão é uma representação das mulheres funkeiras e de seu papel ativo na disseminação do funk pela cidade carioca."
+   ]
+  },
+  {
+   "titulo": "Conexões por um Chamego",
+   "tipo": "Ala 21 – Ala da escola",
+   "meta": [
+    "Responsavel pela ala: Áurea",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p260-272.webp",
+     "w": 232,
+     "h": 347
+    },
+    {
+     "src": "img/2025/mangueira/p260-273.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 260,
+   "texto": [
+    "Abrindo o último setor do desfile da verde e rosa, que propõe a construção de um futuro ancestral da cidade por meio das filosofias e do protagonismo dos povos bantos, retratamos a importância das conexões de amor e da natureza. Conforme defende o artista e intelectual multifacetado Nego Bispo, “os povos da cidade precisam acumular. Acumular dinheiro, acumular coisas. Estão desconectados da natureza, não se sentem como natureza. As cidades são estruturas colonialistas”. Indo de encontro com essa formulação da sociedade, o pensamento banto valoriza o afeto como princípio organizador das relações humanas, fundamental para a criação de um futuro que resgata e transforma a ancestralidade em potência contemporânea. Na escola dona dos maiores amores do planeta, novas construções afetivas promovem conexões transformadoras dentro das experiências urbanas, vencendo as dores impostas aos sujeitos negros ainda marginalizados e privados de carinho, e superando as tentativas de asfixiar o meio ambiente. Aflorando dos asfaltos, os girassóis se impõem sobre a realidade presente, em reverência à natureza admirada pelos povos bantos. Além disso, os elementos comuns da estética afrofuturista indicam conexões de afeto em uma cidade transformada.",
+    "É Preciso um Quilombo para Criar um Moleque Ala 22 – Ala das Crianças",
+    "Responsavel pela ala: Catarina, Carlinho e Yuri Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. Para pensar o futuro ancestral e banto da cidade, é necessário investir na comunidade como base para criação das crianças, o próprio futuro de quem irá compor a sociedade. Como tradução do provérbio “kânda diansânsa, kânda isânsa”, Tiganá Santana defende: “a comunidade cuidou de mim; eu cuidarei dessa comunidade. A vida da comunidade é um processo de receber e transmitir/passar. Ensine a uma criança, completa e cuidadosamente, sobre o que você é, enquanto comunidade, e o seu ensinamento vai continuar completa e cuidadosamente”. Sobre outro provérbio, “wabuta mbâwu ândi kayetila”, o intelectual reforça: “A criança não pertence aos pais, trata-se de uma relação coletiva e social”. Assim, são formados quilombos ao entorno dessas crianças, buscando protegê-las e ensiná-las a lidar com o dia a dia enquanto negros. Os moleques e molecas são a chave para pensar o futuro tendo como base os ensinamentos ancestrais. São as crianças da Mangueira o alicerce para a manutenção do quilombo verde e rosa e toda a sua glória. Dessa forma, a ala das crianças, enquanto segmento da agremiação e por meio da sua estética afrofuturista, representa cidadãos desse futuro ancestral."
+   ]
+  },
+  {
+   "titulo": "Novas Diásporas",
+   "tipo": "Ala 23 – Nação Verde e Rosa",
+   "meta": [
+    "Responsavel pela ala: Fabiano, Vania e Robson Oliveira",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p261-274.webp",
+     "w": 339,
+     "h": 509
+    },
+    {
+     "src": "img/2025/mangueira/p261-275.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 261,
+   "texto": [
+    "Na construção de um futuro banto, é fundamental que se exalte a participação da população africana diretamente envolvida com o Rio, compartilhando tradições e conhecimentos sobre os ancestrais em comum. A vinda da população de origem banta para o Brasil segue ocorrendo, mas de outras maneiras que reforçam a ocupação negra do Rio de Janeiro. É frequente a migração de populações contemporâneas, que se espalham pela cidade ocupando diferentes funções. A ala enaltece a vinda desses imigrantes que promovem novas diásporas na cidade. O figurino se baseia em colagens e sobreposições de tecidos, marcas estéticas do afrofuturismo, com as bandeiras de Angola, República do Congo, República Democrática do Congo e Moçambique, e a do Brasil, país que os recebe. Além disso, a bússola no cordão da fantasia e setas espalhadas pela cabeça dão a ideia desse trânsito.",
+    "Ngangas do Futuro Banto",
+    "Ala 24 – Ala da Escola",
+    "Responsavel pela ala: Pereira (SPQP)",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. Historicamente valorizadores dos ngangas, mestres de seus povoados, os bantos entendem que os detentores de conhecimento são os responsáveis pela harmonia da comunidade e pela promoção de políticas virtuosas. Para a construção desse amanhã que fortifique a ancestralidade concebida pelos povos bantos, é necessário valorizar quem já trilha o caminho de enaltecimento dessa história. Educadores, pesquisadores e lideranças disseminam os conhecimentos desses povos e praticam as filosofias bantas no seu dia a dia na construção de um amanhã que olhe para o passado e projete o futuro. Por isso, a ala celebra essa intelectualidade que ajuda a propagar as bases do nosso futuro ancestral. A roupa se ampara na estética afrofuturista e sua estampa faz menção aos livros de pesquisadores, demonstrando a vasta produção que ajudou a desenvolver o desfile e nos apoia na construção desse futuro ancestral. Na cabeça, a lâmpada simboliza as ideias carregadas por esses intelectuais."
+   ]
+  },
+  {
+   "titulo": "Vozes do Gueto",
+   "tipo": "Ala 25 – Sambar com a Mangueira",
+   "meta": [
+    "Responsavel pela ala: Flávio Marcelo e Alexandre",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p262-276.webp",
+     "w": 234,
+     "h": 351
+    },
+    {
+     "src": "img/2025/mangueira/p262-277.webp",
+     "w": 234,
+     "h": 351
+    },
+    {
+     "src": "img/2025/mangueira/p262-278.webp",
+     "w": 234,
+     "h": 351
+    },
+    {
+     "src": "img/2025/mangueira/p262-279.webp",
+     "w": 234,
+     "h": 311
+    },
+    {
+     "src": "img/2025/mangueira/p262-280.webp",
+     "w": 234,
+     "h": 311
+    }
+   ],
+   "pagina": 262,
+   "texto": [
+    "“Dûnga mu kânda ka (biena) kinkuma ko”. Em tradução de Tiganá Santana, “ser um membro da comunidade é estar pronto para enfrentar problemas”. Das vielas e dos becos da cidade, erguem-se reivindicações potentes que postulam seu lugar na história carioca e banta. São as vozes do gueto, que resistem ao silenciamento histórico e ecoam as suas visões de mundo com força renovada. Para isso, diferentes figurinos afrofuturistas compõem uma encenação de manifestação pública, como um ato que ocupa a pista da Sapucaí. Nas mãos, alto-falantes e punhos erguidos, símbolos desses protestos, juntam-se a estandartes com três diferentes imagens e pautas: o acesso à arte e à cultura pela população jovem e negra, com um menino tocando cavaquinho; a visão afirmativa da favela, em referência às vidas negras que brotam todos os dias do chão desse território, tal como o sol; e a liderança de mulheres pretas nos espaços de decisão, inclusive na imagem de uma presidenta negra. O gueto, protagonista desse futuro ancestral, nunca se calou, principalmente na Estação Primeira de Mangueira."
+   ]
+  },
+  {
+   "titulo": "Cria, o Negro Sol de um Novo Amanhecer",
+   "tipo": "Ala 26 – Raiz Mangueirense",
+   "meta": [
+    "Responsavel pela ala: Alex e Laura",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p263-281.webp",
+     "w": 339,
+     "h": 509
+    }
+   ],
+   "pagina": 263,
+   "texto": [
+    "Como herdeiros da ancestralidade carioca, as figuras dos crias das favelas do Rio de Janeiro e da Mangueira carregam em si a mesma força vital que permitiu a seus antepassados se reinventarem. Direta ou indiretamente, os crias são os descendentes dos povos bantos que aqui chegaram com suas filosofias e formaram a cidade.",
+    "No Cosmograma Bakongo, retratado na abertura do desfile, cada fase da vida também pode ser compreendida como uma fase do sol. Cada ser que nasce nesse plano, então, é a alvorada de um sol, que brota do chão, recomeçando o ciclo da vida e proporcionando novas possibilidades de reinvenção do mundo. O cria, símbolo da favela contemporânea carioca e mangueirense, é o protagonista desse futuro ancestral.",
+    "Assim como ocorreu com os pretos novos, meninos e homens negros seguem sendo a maioria das pessoas mortas e perseguidas pela sociedade que insiste em colocá-los sob a violência e a subalternização. Por isso, celebramos os crias como sóis vivos, carnavalizando a sua estética urbana e a colocando em contato com o afrofuturismo, seguindo a coloração verde e rosa que dá a tônica do último setor. Na cabeça, uma coroa sobrepõe o boné, indicando essa centralidade da juventude negra no futuro ancestral. O sol, metáfora do Bakongo, é apresentado como cordão, e o símbolo da cruz que representa essa filosofia, presente na abertura do desfile, aparece estampado na pipa do costeiro da fantasia. Esse retorno simbólico ao Bakongo é justificado não apenas pela circularidade que a linguagem do carnaval proporciona, fazendo um elo entre a abertura e o final da performance mangueirense, reforçando o arco da narrativa do enredo, como também para entender que os povos bantos renascem na cidade. No último setor, florescendo das vielas, reformulam a vida, constróem o futuro, desfilam na Mangueira."
+   ]
+  },
+  {
+   "titulo": "Presidenta Negra de um Futuro Ancestral",
+   "tipo": "Musa 12 - Thay Barbosa",
+   "meta": [
+    "Nome da Musa: Cleiton Marques",
+    "Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia."
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p264-282.webp",
+     "w": 354,
+     "h": 509
+    }
+   ],
+   "pagina": 264,
+   "texto": [
+    "Para alcançar o futuro ancestral defendido no último setor da escola, há a necessidade de defesa de mais pessoas negras em cargos de decisão e de protagonismo político. Principalmente sendo as práticas afro-brasileiras e bantas muito pautadas no matriarcado, há a necessidade de se pensar mulheres negras nesses espaços de construção. Defendendo a ideia de um horizonte cada vez mais antirracista e cada vez mais valorizador da negritude que constitui as bases da cidade do Rio de Janeiro, o final do desfile da Mangueira evoca a imagem de uma potencial primeira mulher negra presidenta da República.",
+    "Grupo de Amigos",
+    "Responsavel pela alaGrupo de Amigos Criação/Confecção: Sidnei França, Equipe de Criação, Equipe de Barracão e Equipe de Fantasia. Finalizando o desfile, esta ala, que não se configura fantasiada e avaliada no regulamento do quesito, congrega os foliões colaboradores e amigos da Estação Primeira de Mangueira."
+   ]
+  }
+ ],
+ "casais": [
+  {
+   "titulo": "Ancestrais Bantos da Negritude Carioca",
+   "tipo": "1º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Cintya Santos",
+    "Nome do Mestre-sala: Matheus Oliverio"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p282-283.webp",
+     "w": 330,
+     "h": 475
+    },
+    {
+     "src": "img/2025/mangueira/p282-284.webp",
+     "w": 327,
+     "h": 475
+    }
+   ],
+   "pagina": 282,
+   "texto": [
+    "O primeiro casal de Mestre-Sala e Porta-Bandeira da Estação Primeira de Mangueira personifica a imponência dos ancestrais bantos, antepassados da negritude carioca. Arrancados de sua terra natal, os bantos compuseram a maioria dos negros que aqui chegaram, deixando um legado profundo na identidade do Rio de Janeiro. Seus figurinos evocam padronagens inspirados nos Kuba, grupo étnico originário da região do Congo, reafirmando a herança ancestral que o casal carrega ao lado do pavilhão verde e rosa.",
+    "Ensaiadora: Celeste Lima"
+   ]
+  },
+  {
+   "titulo": "Bate Folha",
+   "tipo": "2º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Débora de Almeida",
+    "Nome do Mestre-sala: Renan Oliveira"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p283-285.webp",
+     "w": 327,
+     "h": 475
+    },
+    {
+     "src": "img/2025/mangueira/p283-286.webp",
+     "w": 327,
+     "h": 475
+    }
+   ],
+   "pagina": 283,
+   "texto": [
+    "Além de ato de proteção para se benzer, a expressão “Bate Folha” é associada a um tradicional terreiro congo-angola do Rio de Janeiro, Kupapa Unsaba, localizado no bairro de Anchieta. Por isso, o segundo casal de mestre-sala e porta-bandeira da Mangueira saúda o candomblé banto, em referência à ciência da mata e das ervas e ao próprio terreiro Bate Folha. Na roupa do casal, as energias da natureza são vistas em plena atuação, rememorando atividades sagradas de fé dessas casas religiosas.",
+    "Ensaiadora: Viviane Martins"
+   ]
+  },
+  {
+   "titulo": "Escolas de Samba: Tecnologia de Futuro",
+   "tipo": "3º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Lorenna Brito",
+    "Nome do Mestre-sala: Maycon Ferreira"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/mangueira/p284-287.webp",
+     "w": 325,
+     "h": 475
+    },
+    {
+     "src": "img/2025/mangueira/p284-288.webp",
+     "w": 327,
+     "h": 467
+    }
+   ],
+   "pagina": 284,
+   "texto": [
+    "Desenvolvendo narrativas que valorizem a ancestralidade e promovendo práticas de inclusão e aquilombamento, as escolas de samba são também personagens centrais desse futuro ancestral. Quilombos contemporâneos e representações das favelas cariocas, as agremiações promovem a contínua valorização das vidas, da arte, da religião e da cultura negra de forma afirmativa, como deve ser o futuro proposto pela Mangueira com protagonismo e base nas filosofias bantas.",
+    "Ensaiadora: Viviane Martins"
+   ]
+  }
+ ],
+ "samba": {
+  "ficha": [
+   "Ficha Técnica Samba-enredo",
+   "Presidente da ala dos compositores: Pedro Terra",
+   "Total de Componentes da ala dos compositores: 40",
+   "Autores do samba: Lequinho, Júnior Fionda, Gabriel Machado, Júlio Alves, Guilherme Sá e Paulinho Bandolim"
+  ],
+  "autores": "Lequinho, Júnior Fionda, Gabriel Machado, Júlio Alves, Guilherme Sá e Paulinho Bandolim",
+  "interprete": "",
+  "letra": [
+   "SOU LUANDA E BENGUELA",
+   "A DOR QUE SE REBELA",
+   "MORTE E VIDA NO OCEANO",
+   "RESISTÊNCIA QUILOMBOLA",
+   "DOS PRETOS NOVOS DE ANGOLA",
+   "DE CABINDA SUBURBANO",
+   "TRONCO FORTE EM RIBANCEIRA",
+   "FLOR DA TERRA DE MANGUEIRA",
+   "REVEL DO SANTO CRISTO QUE CONDENA",
+   "MISTÉRIO DAS KALUNGAS ANCESTRAIS",
+   "QUE O TEMPO REVELOU NO CAIS",
+   "E FEZ DO RIO MINHA ÁFRICA PEQUENA",
+   "Ê, MALUNGO, QUE BATE TAMBOR DE CONGO",
+   "FAZ MACUMBA, DANÇA JONGO, GINGA NA CAPOEIRA",
+   "Ê, MALUNGO, O SAMBA ESTANCOU TEU SANGUE",
+   "DE VERDE E ROSA RENASCE A NAÇÃO DE ZAMBI",
+   "BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO!",
+   "GUIA MEU CAMUTUÊ, MÃE PRETA ENSINOU",
+   "BATE FOLHA PRA BENZER, PEMBELÊ, KAIANGO!",
+   "SOB A CRUZ DO SEU ALTAR, INQUICE INCORPOROU",
+   "FORJADO NO ARREPEIO DA LEI QUE ME FEZ VADIO",
+   "LIBERTO NA SENZALA SOCIAL",
+   "MALANDRO, ARENGUEIRO, MARGINAL",
+   "NA GIRA, JOGO DE RONDA E LUNDU,",
+   "ONDE A ESCOLA DE VIDA É ZUNGU",
+   "FUI RISCO IMINENTE",
+   "O ALVO QUE A BALA INSISTE EM ACHAR",
+   "LAMENTO INFORMAR, UM SOBREVIVENTE",
+   "MEU SOM POR VOCÊ CRITICADO",
+   "SEMPRE CENSURADO PELA BURGESIA",
+   "TOMOU A CIDADE DE ASSALTO",
+   "E HOJE NO ASFALTO A MODA É SER CRIA",
+   "QUER IMITAR MEU RISCADO, DESCOLORIR O CABELO",
+   "BATER CABEÇA NO MEU TERREIRO",
+   "É DE ARERÊ, FORÇA DE MATAMBA",
+   "É DELA O TRONO ONDE REINA O SAMBA",
+   "SOU A VOZ DO GUETO, DONA DAS MULTIDÕES",
+   "MATRIARCA DAS PAIXÕES, MANGUEIRA",
+   "O POVO BANTO QUE FLORESCE NAS VIELAS",
+   "ORGULHO DE SER FAVELA"
+  ],
+  "notas": [],
+  "justificativa": [
+   "INTRODUÇÃO (PROCESSO CRIATIVO)",
+   "O enredo “À Flor da Terra — No Rio da Negritude Entre Dores e Paixões” versa sobre a presença dos povos bantos na cidade do Rio de Janeiro, suas vivências e experiências ao longo dos séculos até a contemporaneidade, enaltecendo seus elementos fundantes da cultura carioca em seus mais variados aspectos, a despeito das sucessivas tentativas de apagamento que, lamentavelmente, persistem até os dias atuais.",
+   "O samba-enredo apresenta essa narrativa a partir da perspectiva de um “cria” —simbolizando negras e negros nascidos e criados nas favelas do Rio de Janeiro, em especial o morro da Mangueira — que encarna a alma banta, carioca e mangueirense. Em suas veias corre o sangue de seus ancestrais bantos e de, maneira atemporal, a personagem sintetiza a negritude carioca como um todo, mas com um olhar especial àqueles que são parte da Estação Primeira de Mangueira. É a partir da perspectiva desse cria, portanto, que a obra se desenvolve, em seu olhar para o passado — para as dores e paixões de seus antepassados — e no olhar do presente — para as suas vivências e conquistas, em que a existência do narrador se traduz como resultado das experiências pregressas dos bantos — e, ainda, sob a perspectiva da continuidade, como um elemento fundamental para o futuro. A letra observa a narrativa do enredo, iniciando-se com referências à travessia e à cosmovisão da Kalunga, perpassando as vivências dos bantos na cidade ao longo do tempo, destacando a resiliência desse grupo como fator relevante que permitiu a integração de suas práticas religiosas, linguísticas, musicais e outras mais na cultura da sociedade carioca e brasileira, chegando até os dias atuais e as perspectivas de futuro.",
+   "Musicalmente, o samba foi construído também a partir da ideia de integrar o tradicional ao contemporâneo. A melodia da primeira parte, adequando-se ao tempo da letra, oferece soluções mais próximas do estilo tradicional, mantendo-se integralmente na tonalidade de Fá Maior. A manutenção do tom maior em todo o primeiro trecho pretendeu se adequar à leitura que o enredo pretende apresentar, evitando-se das recorrentes construções de pesar ou lamento, mas sem deixar de referenciar as dores — mas não apenas elas, também as paixões — das quais padeceram ao longo dos tempos.",
+   "No segundo trecho, iniciado em Fá Menor, seguindo a mesma ideia, a obra se reveste de características harmônicas e melódicas mais contemporâneas, à medida em que a letra também assume esse caráter, merecendo destaque a modulação para Lá Bemol e o retorno à tonalidade de Fá Menor, momento em que a melodia assume contornos com referências à musicalidade funk, proporcionando, inclusive, oportunidades para a criação de bossas pela bateria. Assim, unindo o tradicional ao contemporâneo, mas sem perder a unidade, a obra se integra ao enredo e também às características musicais da escola."
+  ]
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Mestres Taranta Neto e Rodrigo Explosão",
+   "Outros Diretores de Bateria",
+   "Alex Oliveira, Alexandre Vieira, Carlos Alberto Alves, César Ernesto Félix, Cleber Machado, José",
+   "Campos, Leandro Sann'tana, Luiz Felipe Neves, Marcio Campos",
+   "Petterson Ferreira, Richardson Vieira, Thiago Ricardo Barbosa, Ubiranei Conceição",
+   "e Wallace Fernando.",
+   "Total de Componentes da Bateria",
+   "270 (duzentos e setenta ritmistas)",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Reco-Reco",
+   "Ganzá",
+   "20",
+   "Caixa",
+   "Timbal",
+   "Tamborim",
+   "Xequere",
+   "Repinique",
+   "60",
+   "13",
+   "30",
+   "20",
+   "33",
+   "Matraca",
+   "Agogô",
+   "Cuíca",
+   "Surdos",
+   "Surdo-Mar",
+   "5",
+   "11",
+   "20",
+   "20",
+   "30",
+   "ESCLARECIMENTO MUSICAL",
+   "A bateria da Estação Primeira de Mangueira, assim como se propõe o enredo, apresentará para o",
+   "nosso desfile a influência da cultura dos bantos no cenário cultural carioca, recorrendo a",
+   "ancestralidade para contextualizar o passado e projetar um futuro que comtemple e reconheça sua",
+   "importância na construção cultural, social e política desta cidade.",
+   "A bateria imprimirá musicalmente o cotidiano de nossas comunidades, em que o silêncio diversas",
+   "vezes é interrompido pelos sons dos tiros que, constantemente, deixam suas marcas nas faixadas e",
+   "nas vidas de inocentes. Entretanto, são nessas comunidades marcadas pela violência, o reduto de",
+   "sobreviventes que seguem suas vidas cantando e criando o que marca o espectro carioca e,",
+   "analogamente, o espectro brasileiro, no cancioneiro popular: o Samba, o Funk e tantos outros",
+   "ritmos.",
+   "A partir inferências adquiridas ao longo dos anos e a visita em Angola, nossas construções musicais",
+   "trazem uma reflexão musical do que o enredo está propondo. Para esse desfile, a bateria amalgama",
+   "no samba as origens históricas do nosso enredo e o ritmos oriundos do povo Bantu. Durante a",
+   "pesquisa, que contou uma visita a Angola, os Mestres de bateria e os Diretores musicais tiveram a",
+   "oportunidade de vivenciar e experimentar diversas soluções rítmicas, a fim de que, ao longo da",
+   "nossa apresentação, possamos referendar as origens pontuadas em nosso enredo. Assim como com",
+   "as referências atuais dispostas e reverenciadas no enredo e no samba-enredo.",
+   "A primeira bossa, que inicia com trecho ‘É Malungo [...]”, temos referência do jongo, da capoeira",
+   "e dos toques de Candomblé.",
+   "A segunda intervenção musical, iniciada ao final do refrão do meio, passeia por estruturas",
+   "melódicas que nos permite variações entre os compassos simples e compostos. Temos o agogô",
+   "executando o compasso composto e todos os outros instrumentos executando o compasso simples.",
+   "O encerramento dessa convenção fica sob responsabilidade dos timbales e do timbaque, que fazem",
+   "representação dos tambores.",
+   "A retomada da bossa é executada apenas por chamada de repique com resposta das caixas",
+   "contratempo e em seguida retorno dos demais instrumentos da bateria.",
+   "Pensando literalmente em executar a sonoplastia da mensagem que o samba transmite no verso “O",
+   "alvo que a bala insiste em achar, lamento informar um sobrevivente”, a bateria executa um desenho",
+   "rítmico que remeterá ao som bélico dos disparos das armas de fogo.",
+   "A retomada fica mais uma vez na incumbência do repique com a resposta da caixa e sua tradicional",
+   "“arrastada” característica da bateria da Mangueira.",
+   "Na estrofe “Quer imitar meu riscado, descolorir o cabelo [...]”, que faz referência ao Funk e ao",
+   "“cria”, a bateria executa uma bossa com a ideia rítmica do Funk, em versões de bossas diferentes:",
+   "uma é iniciada pelo repique e com final de conversa entre caixa, tamborim, repique e surdo-mor; a",
+   "outra, a execução de um funk em um estilo mais “tradicional”. As duas versões compõem a entrega",
+   "da bossa para iniciarmos uma intervenção focada nos sons de origem Bantu, nesse momento o",
+   "protagonismo sonoro dará foco aos tambores (timbales e timbaques) e ao agogô.",
+   "A passagem final do samba, a bateria silenciará para que todo o nosso “orgulho de ser favela” ecoe",
+   "por toda a Marquês de Sapucaí."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Helton Dias",
+   "Outros Diretores de Harmonia",
+   "Bernard Oliveira, Bernardo Gonçalves, Dalton Ferreira, Danilo Santos, Erick Erasmo, Fábio",
+   "Vinícius, Guilherme Almeida, Izadora Neves, Lacyr Alves, Léo Assis, Lourival Martins, Marcelo",
+   "Radar, Marcelo Torres, Marcio Silva, Renato Kort, Shaiana Souza, Simone Rosa, Ubiratan Vaz e",
+   "Valnei Ribeiro.",
+   "Total de Componentes da Direção de Harmonia",
+   "20 (vinte)",
+   "Puxador(es) do Samba-Enredo",
+   "Dowglas Diniz (Cantor Principal) e Marquinhos Art'Samba (Cantor Principal)",
+   "Aldo Ribeiro (Cantor de apoio), Bico Doce (Cantor de apoio), Cacá nascimento (Cantora de apoio),",
+   "Leandro Santos (Cantor de apoio) e Nina Rosa (Cantora de apoio).",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Alex Senna (Violão 6 cordas), Digão do Cavaco (Cavaco tradicional),",
+   "Luiz Paulo (Cavaco afinação bandolim) e Thiago Almeida (Violão 7 cordas)."
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Conselho de Carnaval",
+   "Outros Diretores de Evolução",
+   "Conselho de Carnaval",
+   "Total de Componentes da Direção de Evolução",
+   "35 (trinta e cinco)"
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Lucas Maciel e Karina Dias",
+   "Coreógrafo(a) e Diretor(a)",
+   "Lucas Maciel e Karina Dias",
+   "Total de Componentes da",
+   "Minimo de Componentes",
+   "Comissão de Frente",
+   "15",
+   "15",
+   "(quinze)",
+   "(quinze)",
+   "Mazimo de Componentes",
+   "15",
+   "(quinze)",
+   "Nome da Comissão de Frente: À flor da terra",
+   "De Cabinda, de Luanda e de Benguela, foram retirados milhares de negros - em sua maioria",
+   "meninos e homens — forçados a atravessar o Atlântico e ocupar uma nova terra.",
+   "Os pretos novos, como eram intitulados os recém-chegados de origem banta, detinham",
+   "sofisticadas manifestações culturais e religiosas. Não apenas seus corpos, mas toda a sua vida,",
+   "toda a sua cultura, todo o seu legado permaneceram à flor da terra no chão carioca, em uma",
+   "herança negra revelada nas entranhas, brechas e rachaduras do seu solo.",
+   "Por meio da condução sagrada de Kaiango — energia ardente que dança como a natureza e",
+   "conduz os caminhos desses povos — os véus sobrepõem os bantos para que renasçam no Rio de",
+   "Janeiro. A passagem para a morte, no entanto, nunca é suficiente para silenciar a ancestralidade",
+   "que rege seu povo. Como ensina a filosofia do Cosmograma Bakongo, suas vidas seguem em",
+   "atividade na cidade contemporânea, com os descendentes diretos daqueles que um dia a sociedade",
+   "tentou esquecer.",
+   "O Rio de Janeiro agora vibra com os passos dos seus crias, os novos pretos novos, que escrevem",
+   "sua história com corpos em estado de liberdade e afirmação. Erguendo os seus olhos ao céu,",
+   "rabiscando os chãos e contemplando a vida, são eles os herdeiros daqueles que, entre dores e",
+   "paixões, esculpiram cada esquina desta cidade e hoje reafirmam: o Rio é banto! O Rio é dos",
+   "bantos!",
+   "Na Estação Primeira de Mangueira, a matriarca acolhedora e quilombo das multidões, os bantos",
+   "encontram seu porto seguro. Ali, abraçados por sua ancestralidade, tecem os sonhos do futuro.",
+   "Não mais haverá sombras de apagamento ou muros de silenciamento - a vida e a história desses",
+   "povos finalmente se impõem e se revelam, como a luz que rompe a madrugada.",
+   "Assistentes Coreográficos:",
+   "Dáwison Salustiano Da Silva",
+   "Josué dos Santos Seguro",
+   "Thiago Alves Santiago",
+   "Assistentes de Produção:",
+   "Danilo Costa Pereira",
+   "Jhenifer da Silva Conceição",
+   "Bailarinos:",
+   "Alexandre Ferreira da Silva, Caik Rodrigues da Silva, Carlos Antonio dos Santos De Souza,",
+   "Carlos Mayck dos Santos Ferreira, Daniel de Oliveira Jesus, Dáwison Salustiano Da Silva, Deivid",
+   "da Costa Vital, Douglas Bezerra de Freitas, Edson José de Oliveira Junior, Filipe Nascimento de",
+   "Lima, Flavio Lopes Sales, Gabriel Henrique da Silva Lopes, Isaías Mota Marinho, Jonatan Luiz",
+   "Cruz da Silva, Kaio Felipe de Sousa Assis, Leonardo Teixeira Clemente, Luciano Rufino da",
+   "Silva, Marcos da Silva Junior, Matheus Fontes Cruz dos Santos, Micael Dias de Oliveira, Michel",
+   "Henrique Alves Dias, Rafael Brahiam Noberto Cabral, Ricardo Luís Lopes Figueiredo, Ruan",
+   "Nogueira Costa, Sávio Amadeu Pimentel de Oliveira, Thayssa Amanda Elias de Souza, Thiago",
+   "Alves Santiago, Wanderson Bezerra Cirilo, Wesley da Silva Mendonça, Weslley Pinto de Sá,",
+   "Wesley Leonardo Santos Rangel e Yam Lohran Rafael Caetano da Silva."
+  ],
+  "profissionais": []
+ },
+ "links": {},
+ "noite": "domingo",
+ "noiteNome": "Domingo",
+ "ordem": 4,
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+}

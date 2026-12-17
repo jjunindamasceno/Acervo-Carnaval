@@ -1,0 +1,984 @@
+{
+ "nome": "São Clemente",
+ "slug": "sao-clemente",
+ "nomeLivro": "SÃO CLEMENTE",
+ "presidente": "Renato Almeida Gomes",
+ "cores": [
+  "#e8b60c",
+  "#000000"
+ ],
+ "enredo": "Mais de mil palhaços no salão",
+ "carnavalesco": "Rosa Magalhães",
+ "capa": "img/2016/sao-clemente/capa.webp",
+ "logo": null,
+ "paginaInicial": 121,
+ "paginaFinal": 158,
+ "paginas": {
+  "pesquisa": 125,
+  "historico": 126,
+  "justificativa": 129,
+  "roteiro": 131,
+  "alegorias": 135,
+  "fantasias": 138,
+  "samba": 149,
+  "bateria": 150,
+  "harmonia": 151,
+  "evolucao": 152,
+  "complementares": 153,
+  "comissao": 154,
+  "casais": 156,
+  "sinopse": 126
+ },
+ "historico": [
+  "“Mais de mil palhaços no salão”",
+  "Tanto riso, oh, quanta alegria",
+  "Mais de mil palhaços no salão....",
+  "Não me leve a mal,",
+  "Hoje é carnaval!",
+  "Zé Keti",
+  "Na época medieval, os Misterios e as Paixões (representações religiosas realizadas no interior das igrejas) podem ser vistos como a materialização da relação do homem com o riso. Se por um lado havia o sagrado inabalável, por outro tinha-se a leveza da vida comum – e as formas de expressão dessa alegria localizavam-se no polo oposto ao sagrado. A alegria representava, assim, na vida do povo, o terreno e o material, o grotesco, que era uma das formas de expressão dessa alegria, associada ao vulgar e à vida secular.",
+  "Uma figura que encarnava por excelência os motivos do grotesco popular medieval era o Diabo, por ser diametralmente oposto à Divindade. No carnaval, o diabo é festivo representando a glutonaria e a licenciosidade – o que fica expresso em sua representação – metade homem, metade animal – e em sua presença constante como figura burlesca. Foram tantas as diabruras, que faziam a plateia rir muito, que as representações medievais foram transferidas para o exterior das igrejas, tal a irreverência provocada por este senhor diabo.",
+  "Ainda durante a Idade Média, onde houvesse um poderoso, conde, barão, príncipe... haveria pelo menos um bobo da corte para divertir o senhor e seus convidados. Na cabeça, o bobo usava um chapéu com pontas e guizos, a roupa era colorida – geralmente verde e amarela. O verde representava a cor dos chapéus dos devedores e dos condenados a trabalhos forçados; o amarelo, a cor da traição e dos lacaios. Quando os Milagres e Mistérios saíram do interior das igrejas, os artistas que circulavam solitários pelas cortes e castelos passaram a se encontrar nas feiras em torno dos feudos, e foram criadas verdadeiras companhias de saltimbancos. Apresentavam espetáculos em que misturavam representação teatral, acrobacias, dança na corda etc. As feiras viram ponto de encontro de artistas de todas as artes e habilidades – dançarinos de corda, volantins, malabaristas, jograis, trovadores, adestradores de animais, pelotiqueiros, músicos, domadores de ursos, dançarinos, prestidigitadores, bonequeiros e acrobatas. Os espetáculos dos Misterios e Moralidades incorporaram mais um personagem cômico: o rústico. Até mais ou menos 1500, a comicidade desse tipo de espetáculo estava a cargo do Diabo e do Vice. O Vice era um camponês velhaco, canalha, fanfarrão e covarde, e representava todas as fraquezas humanas. Por algum motivo, ele acabava se deparando com o Diabo, sempre acompanhado por um séquito de pequenos demônios e metido em situações cômicas, que o transformavam em figura ridícula. Aparece então a palavra clown, para designar o rústico. E ele passou a ser um tipo com características bem definidas. Continuava um grosseirão, meio caipira, mas ganhou esperteza, sua linguagem evoluiu, adorava palavras difíceis.",
+  "Em 1768, o sargento inglês Philip Astley construiu um anfiteatro ao ar livre, onde pela manhã dava aulas de equitação e apresentava espetáculos equestres. Foi ele quem teve a ideia que iria revolucionar o mundo dos espetáculos – num picadeiro de 13 mts de diâmetro, mesclou exercícios equestres com proezas dos artistas de feira. O espetáculo, baseado na disciplina militar e na valorização da destreza e do perigo, deixava a plateia muito tensa, era preciso que o espectador tivesse momentos de relaxamento. É aí que surge o palhaço do circo. O clown, o campônio de quem os artistas itinerantes sempre gostaram de caçoar, veio a ser o protótipo do bufão do circo. Esse novo tipo de espetáculo logo se espalhou pela Europa e pelas Américas. Os primeiros palhaços: os pioneiros do circo moderno foram a princípio o palhaço a cavalo e o palhaço de cena.",
+  "A cara branca tradicional, feita com farinha, ou a preta, com carvão, surgiu primeiro na França, com o trio cômico que fazia cenas em que representavam padeiros, que terminavam sempre com a cara enfarinhada, jogando farinha uns nos outros. Na França, o clown equestre era chamado de paillasse –inspirado no Pagliaccio da Comedia dell’arte.",
+  "Os palhaços se dividem em dois tipos – o branco e o augusto. O branco é mais elegante, de roupas bordadas; o augusto representa quase sempre um vagabundo, com roupas enormes, inclusive os sapatos, nariz vermelho e boca acentuadamente grande. O palhaço brasileiro foi criado nas festas do Brasil Colônia. Eis a descrição de uma dessas festas – “No domingo – palhaçadas! Saíam duas companhias de gente mascarada e vestidas ao gracioso burlesco”. Todos se divertiam como palhaços, brincando pelas ruas da cidade.",
+  "Não podemos esquecer os ciganos que, na Vila Rica de Ouro Preto, realizavam comédias, bailes, máscaras etc..",
+  "No Rio de Janeiro do século XIX, existiam casas de espetáculos com atividades dedicadas quase que exclusivamente aos shows circenses.",
+  "As festas populares também tinham seus palhaços – como a folia de reis, pastoris, bois bumbás, e sobretudo a da Festa do Divino.",
+  "E assim, pouco a pouco, começava a ser desenhado o jeito brasileiro de brincar. Os palhaços cantavam a chula, cantigas entre as mais conhecidas, de versos cantados até hoje:",
+  "O raia o sol, suspende a lua,",
+  "Olha o palhaço no meio da rua",
+  "E o palhaço, o que é?",
+  "É ladrão de mulher!",
+  "A diferença do palhaço europeu do brasileiro é que o nosso não só dialogava mas também cantava! E cantavam eles muito bem... José Ramos Tinhorão, em seu livro, observa que os primeiros cantores a gravarem discos no Brasil foram os palhaços de circo. Bahiano teve a honra de ser o intérprete do primeiro samba gravado no Brasil: Pelo telefone, de Donga.",
+  "O Brasil teve grandes palhaços, que não podemos deixar de mencionar e a quem devemos apresentar nossos cumprimentos – Polydoro, cujo nome era inspirado no General Polydoro Quintanilha Jordão; Alcebiades Pereira – que era também exímio acrobata; Benjamim de Oliveira – o primeiro palhaço negro – exibia-se no circo Spinelli - era negro mas pintava a cara de branco, como faziam os palhaços. Se Bahiano gravou o primeiro samba, Benjamim participou do primeiro filme – baseado no Guarani de José de Alencar – ele foi o Peri. E mais: Eduardo das Neves, Pompílio – que não conseguiu aposentadoria, apesar das palavras de Joracy Camargo, pedindo pensão para ele – “que obtenha dos políticos que tanto riram com ele, a pensão a que têm direito os verdadeiros palhaços, mais úteis ao povo que os falsos palhaços da politicagem nacional”. E Oscarito, Grande Otelo, Mazzaropi, Fred e Carequinha, entre tantos outros que nos deliciaram com suas representações inesquecíveis.",
+  "E, por fim, não se pode deixar de citar a garotada que saiu de cara pintada, fazendo barulho pelas ruas, seguindo o exemplo dos nossos palhaços. A eles, a pátria agradece."
+ ],
+ "sinopse": [],
+ "justificativa": [
+  "O título do enredo foi tomado emprestado da música de Zé Keti, muito cantada nos salões dos bailes carnavalescos e nas rádios, quando estas ainda tocavam muito samba no período das festas de Momo.",
+  "\"Quanto riso, oh quanta alegria,",
+  "Mais de mil palhaços no salão,",
+  "O arlequim está chorando pelo amor da colombina, No meio da multidão...\"",
+  "Assisti Carequinha e Arrelia na televisão, vi filmes de Chaplin, cheguei mesmo a assistir filmes de Buster Keaton, o palhaço que jamais sorriu, e até me fantasiei de palhaço, fantasia feita pela minha avó, com cetim estampado e gola de filó. Só nunca imaginei que o palhaço fosse tão rico como tema, e foi lendo sobre eles, que fui me encantando cada vez mais pelo assunto.",
+  "O diabo engraçado, ou pelo menos fazendo rir a plateia? Figura amedrontadora, o próprio mal engraçado? Pois foi assim que os diabos medievais se apresentavam nos autos religiosos.",
+  "O povo ria mas o clero desaprovava tal situação. Foi expulso das igrejas, tal como já fora expulso no paraíso de Adão e Eva.",
+  "O livro \"Elogio a Loucura\", é um ensaio escrito em 1509, por Erasmo de Roterdão, considerado um dos livros mais influentes da civilização ocidental e um dos catalizadores da Reforma Protestante.",
+  "Acredito que assim como tomei emprestado parte da música de Zé Keti, para este enredo da São Clemente, Alice Viveiros de Castro fez o mesmo com Erasmo, quando escreveu seu livro \"Elogio a Bobagem\" traçando as origens dos palhaços e seus viéses. Assim temos uma noção dos diferentes tipos de palhaços, suas características, o histórico evolutivo dessa personagem tão complexa.",
+  "A palavra palhaço vem de \"paille\" palha, material que usavam para encher suas barrigas falsas.",
+  "E a cara branca vem dos enfarinhados, número de palhaços que jogavam farinha uns nos outros. Virou uma marca registrada da personagem.",
+  "Palhaços quase nunca falavam, alguns emitiam ruídos engraçados, outros apitavam, mas no Brasil, não só falavam como cantavam e até gravaram discos. Acredito que não tenha sido por acaso que o primeiro samba, teve sua primeira gravação na voz de um palhaço. O Brasil possui a primeira escola de circo da América do Sul, e vários livros já foram publicados sobre o assunto.",
+  "E nós da São Clemente, vamos homenagear a todos os palhaços, brasileiros ou não, do mais elegante ao mais pobre, do circo eletrônico ao circo de lona montado numa cidadezinha distante, a eles, o respeitável público agradece...",
+  "Rosa Magalhães"
+ ],
+ "pesquisa": [
+  "Enredo",
+  "“Mais de mil palhaços no salão”",
+  "Carnavalesco",
+  "Rosa Magalhães",
+  "Autor(es) do Enredo",
+  "Rosa Magalhães",
+  "Autor(es) da Sinopse do Enredo",
+  "Rosa Magalhães",
+  "Elaborador(es) do Roteiro do Desfile",
+  "Rosa Magalhães",
+  "Livro",
+  "Autor",
+  "Editora",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "01",
+  "O Elogio da",
+  "Bobagem Palhaços no Brasil",
+  "e no Mundo",
+  "Alice Viveiros de",
+  "Castro",
+  "Família Bastos",
+  "2005",
+  "Todas",
+  "02",
+  "Grande Othelo Um Artista Genial",
+  "Roberto Moura",
+  "Relume Dumará",
+  "1996",
+  "Todas",
+  "03",
+  "Oscarito - O Riso e",
+  "o Siso",
+  "Flávio Marinho",
+  "Record",
+  "2007",
+  "Todas",
+  "04",
+  "Mazzaropí - O Jeca",
+  "do Brasil",
+  "Glauco Barsalini",
+  "Atomo",
+  "2002",
+  "Todas",
+  "05",
+  "Palhaços da Cara",
+  "Preta: Francisco,",
+  "Catirina, Mateus e",
+  "Bastião, parentes",
+  "de Macunaíma no",
+  "boi,, cavalo",
+  "marinho e folia de",
+  "reis - MA - PE MG - SP",
+  "André Paula Bueno",
+  "Edusp",
+  "2014",
+  "Todas",
+  "06",
+  "O Circo no Brasil",
+  "Funarte",
+  "1998",
+  "Todas",
+  "Outras informações julgadas necessárias"
+ ],
+ "roteiro": [],
+ "roteiroTexto": [
+  "Comissão de Frente",
+  "PALHAÇOS, MÁGICOS E",
+  "CONTORCIONISTAS",
+  "Ala Abertura",
+  "DIABO REPRESENTAÇÃO MEDIEVAL",
+  "Ala 01 - Comunidade",
+  "ATORES DOS AUTOS RELIGIOSOS",
+  "VESTIDOS DE DIABO",
+  "Alegoria 01-A e 01-B",
+  "O INFERNO E O CÉU NOS AUTOS MEDIEVAIS",
+  "Ala 02 - Comunidade",
+  "DIABO REPRESENTANDO O VULGAR",
+  "E O GROTESCO",
+  "Ala 03 - Comunidade",
+  "NOBRE FEUDAL",
+  "Ala 04 - Comunidade",
+  "ARAUTO DOS BUFÕES",
+  "Ala 05 - Comunidade",
+  "BOBO DA CORTE",
+  "Ala 06 - Comunidade",
+  "MENESTREL",
+  "Ala 07 - Comunidade",
+  "BUFÕES MALABARISTAS",
+  "Alegoria 02",
+  "O CASTELO DOS BOBOS E",
+  "A CARROÇA DOS SALTIMBANCOS",
+  "Ala 08 - Comunidade",
+  "COLOMBINA E ARLEQUIM –",
+  "PERSONAGENS DA COMÉDIA",
+  "DELL’ARTE",
+  "Ala 09 - Comunidade",
+  "PALHAÇO DA COMÉDIA DELL’ARTE",
+  "Ala 10 - Comunidade",
+  "CIGANA DAS FEIRAS",
+  "Ala 11 - Comunidade",
+  "DOMADOR E SEU URSO AMESTRADO",
+  "Ala 12 – Baianas",
+  "O CIRCO",
+  "Ala 13 - Comunidade",
+  "O PALHAÇO EQUESTRE",
+  "Alegoria 03",
+  "O GRANDE CIRCO",
+  "E O RESPEITÁVEL PÚBLICO",
+  "Ala 14 - Comunidade",
+  "PHILIP ASTLEY – CRIADOR DO CIRCO",
+  "Ala 15 - Comunidade",
+  "CLOWN",
+  "Guardiões do 1º Casal de",
+  "Mestre-Sala e Porta-Bandeira",
+  "PALHAÇOS BALIZAS",
+  "1º Casal de Mestre-Sala e Porta-Bandeira",
+  "Fabrício Pires e Denadir Garcia",
+  "AMOR DE PALHAÇO",
+  "Rainha de Bateria",
+  "Raphaela Gomes",
+  "ESTRELA DO ESPETÁCULO",
+  "Ala 16 – Bateria",
+  "PALHAÇO DE CARA BRANCA",
+  "Ala 17 - Comunidade",
+  "PALHAÇO TRAPEZISTA",
+  "Ala 18 - Comunidade",
+  "PALHAÇO BRANCO",
+  "Alegoria 04",
+  "A PADARIA DOS ENFARINHADOS",
+  "Ala 19 - Comunidade",
+  "PALHAÇO DO FOLCLORE BRASILEIRO",
+  "Ala 20 - Comunidade",
+  "PALHAÇO DA FOLIA DE REI",
+  "Ala 21 - Comunidade",
+  "PALHAÇO DA FESTA POPULAR",
+  "2º Casal de Mestre-Sala e Porta-Bandeira",
+  "Anderson Lima e Munike Namour",
+  "MATEUS E CATIRINA",
+  "Ala 22 - Comunidade",
+  "PALHAÇO BOI BUMBÁ – MATEUS E",
+  "CATIRINA",
+  "3º Casal de Mestre-Sala e Porta-Bandeira",
+  "Marcelo Tchechelo e Érica Duarte",
+  "PALHAÇOS FOLCLÓRICOS",
+  "Ala 23 - Comunidade",
+  "CLÓVIS – PALHAÇO DO CARNAVAL",
+  "DE RUA",
+  "Ala 24 - Comunidade",
+  "PALHAÇOS MÚSICOS E CANTORES",
+  "Alegoria 05",
+  "OS PALHAÇOS BRASILEIROS",
+  "Ala 25 - Comunidade",
+  "ARTE CIRCENSE",
+  "Ala 26 - Comunidade",
+  "PALHAÇOS CARA PINTADA",
+  "Ala 27 - Comunidade",
+  "PALHAÇO DA COR DO BRASIL",
+  "Ala 28 - Comunidade",
+  "PANELAÇO",
+  "Ala 29 - Comunidade",
+  "O PALHAÇO SE MANIFESTA",
+  "Musa",
+  "Bruna Almeida",
+  "FOLIA BRASILEIRA",
+  "Alegoria 06",
+  "O MANIFESTO DO PALHAÇO"
+ ],
+ "alegorias": [
+  {
+   "titulo": "A alegoria representa o universo teatral da Idade Média quando os espetáculos, sempre de cunho religioso, mostravam a oposição entre o bem e o mal. Dividida em duas partes, a alegoria traz a frente a representação do inferno, com demônios acrobatas, em meio as chamas. Na segunda parte o céu é representado através da imagem de uma catedral com anjos em oração.",
+   "tipo": "Alegoria 01",
+   "meta": [],
+   "texto": [],
+   "imagens": [],
+   "pagina": 135
+  },
+  {
+   "titulo": "Artistas típicos da Idade Média e do renascimento, saltimbancos e bobos da corte atraíam a atenção de todos com suas apresentações cômicas e satíricas. A alegoria apresenta um castelo, onde os bobos divertiam os nobres, tendo a frente uma feira popular onde saltimbancos encenam seu espetáculo numa carroça.",
+   "tipo": "Alegoria 02",
+   "meta": [],
+   "texto": [],
+   "imagens": [],
+   "pagina": 135
+  },
+  {
+   "titulo": "O circo como conhecemos hoje surgiu na Inglaterra, criado por Philip Astley. No princípio apenas para apresentação de acrobacias sobre cavalos, o circo foi agregando outros números com intuito de atrair mais público. Philip Astley foi o primeiro a introduzir a figura do palhaço no circo, para descontrair a plateia entre os números de acrobacia que eram perigosos e emocionantes. 135",
+   "tipo": "Alegoria 03",
+   "meta": [],
+   "texto": [],
+   "imagens": [],
+   "pagina": 135
+  },
+  {
+   "titulo": "A PADARIA DOS ENFARINHADOS",
+   "tipo": "Alegoria 04",
+   "meta": [],
+   "texto": [
+    "A cara branca dos palhaços vem do habito de cobrirse de farinha para provocar o riso. Este costume começou na França com um grupo de atores que representavam padeiros e terminavam suas apresentações cobertos de farinha.",
+    "A alegoria traz uma brincadeira com o tema apresentando os palhaços como padeiros e confeiteiros fazendo uma grande confusão enquanto preparam seus pães e bolos.",
+    "Na parte traseira estão representados os palhaços típicos das cavalhadas de Pirenópolis abrindo o setor dos palhaços dos folclores brasileiro."
+   ],
+   "imagens": [],
+   "pagina": 136
+  },
+  {
+   "titulo": "OS PALHAÇOS BRASILEIROS",
+   "tipo": "Alegoria 05",
+   "meta": [],
+   "texto": [
+    "Em tom de homenagem saudamos os palhaços mais famosos do Brasil.",
+    "Lembramos a ligação dos nossos palhaços com o universo da música popular, do cinema e da TV. Através da figura de Carmem Miranda que acompanhada por um grupo de palhaços cantou um baião em Hollywood."
+   ],
+   "imagens": [],
+   "pagina": 136
+  },
+  {
+   "titulo": "O MANIFESTO DO PALHAÇO",
+   "tipo": "Alegoria 06",
+   "meta": [],
+   "texto": [
+    "Zé Pereira tocava bumbo no carnaval e o nosso palhaço encerra o desfile tocando pratos no panelaço do circo Brasil."
+   ],
+   "imagens": [],
+   "pagina": 136
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Diabo Representação Medieval",
+   "tipo": "Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Figura alegórica representando o diabo, personagem recorrente dos autos religiosos medievais que mostravam a luta do bem contra o mal."
+   ],
+   "imagens": [],
+   "pagina": 138
+  },
+  {
+   "titulo": "Atores dos Autos Religiosos Vestidos de Diabo",
+   "tipo": "Ala 01 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os atores que representam o personagem do diabo nos autos religiosos medievais",
+    "caracterizavam-se pela comicidade sendo por isso considerados antecessores dos atuais palhaços."
+   ],
+   "imagens": [],
+   "pagina": 138
+  },
+  {
+   "titulo": "Diabo Representando o Vulgar e o Grotesco",
+   "tipo": "Ala 02 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "O personagem do diabo caracterizava-se pela grosseria e vulgaridade, em oposição dos personagens sagrados, causavam riso no público, por isso foram tirados do interior das igrejas e transferidos para o exterior."
+   ],
+   "imagens": [],
+   "pagina": 138
+  },
+  {
+   "titulo": "Nobre Feudal",
+   "tipo": "Ala 03 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Na Idade Média os nobres viviam em castelos, nos feudos, que eram cidades estados. Nesses castelos havia sempre a figura do Bobo da Corte."
+   ],
+   "imagens": [],
+   "pagina": 139
+  },
+  {
+   "titulo": "Arauto dos Bufões",
+   "tipo": "Ala 04 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os arautos anunciavam a chegada do Senhor Feudal; participavam de desfiles pelas ruas e festas da corte.",
+    "O som de sua trombeta também anunciava a chegada dos bufões."
+   ],
+   "imagens": [],
+   "pagina": 139
+  },
+  {
+   "titulo": "Bobo da Corte",
+   "tipo": "Ala 05 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Figura cômica que animava as festas, porém tinha a liberdade de dizer as verdades ao Seu Senhor.",
+    "Quase todos os reis e fidalgos de destaque possuíam um bufão.",
+    "Shakespeare o torna personagem em várias peças teatrais."
+   ],
+   "imagens": [],
+   "pagina": 139
+  },
+  {
+   "titulo": "Menestrel",
+   "tipo": "Ala 06 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Músicos que animavam as festas da corte, as festas populares e as feiras."
+   ],
+   "imagens": [],
+   "pagina": 140
+  },
+  {
+   "titulo": "Bufões Malabaristas",
+   "tipo": "Ala 07 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os bufões animavam suas apresentações com números de acrobacia e malabarismo"
+   ],
+   "imagens": [],
+   "pagina": 140
+  },
+  {
+   "titulo": "Colombina e Arlequim Personagens da Commedia Dell’arte",
+   "tipo": "Ala 08 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "São personagens da Commedia Dell’arte, tipo de teatro popular que aparecem no século XV na Itália e que se apresentava nas ruas e praças públicas."
+   ],
+   "imagens": [],
+   "pagina": 140
+  },
+  {
+   "titulo": "Palhaço da Commedia Dell’arte",
+   "tipo": "Ala 09 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os personagens da Commedia Dell’arte, caracterizavam-se pelo aspecto cômico e caricatural englobando o ancestral do Palhaço Moderno."
+   ],
+   "imagens": [],
+   "pagina": 141
+  },
+  {
+   "titulo": "Cigana das Feiras",
+   "tipo": "Ala 10 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "As feiras eram ocasião de grandes encontros populares onde entre vendedores e barracas, artistas, músicos, e videntes se",
+    "apresentavam. Entre eles havia sempre a presença dos ciganos com suas danças típicas."
+   ],
+   "imagens": [],
+   "pagina": 141
+  },
+  {
+   "titulo": "Domardor e o Urso",
+   "tipo": "Ala 11 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os domadores de animais que mais tarde se tornariam presença constante nos circos, apresentavam-se em praças públicas atraindo grande público."
+   ],
+   "imagens": [],
+   "pagina": 141
+  },
+  {
+   "titulo": "O Circo",
+   "tipo": "Ala 12 – Baianas",
+   "meta": [
+    "Responsável: José Luiz",
+    "Criada em 1961"
+   ],
+   "texto": [
+    "O Circo foi criado por iniciativa do inglês Philip Astley, que nele introduziu a figura do palhaço para trazer o riso e a descontração entre os perigosos números de acrobacia."
+   ],
+   "imagens": [],
+   "pagina": 142
+  },
+  {
+   "titulo": "O Palhaço Esquestre",
+   "tipo": "Ala 13 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representam os palhaços",
+    "que divertiam o público",
+    "no circo de Philip Astley."
+   ],
+   "imagens": [],
+   "pagina": 142
+  },
+  {
+   "titulo": "Philip Astley Criador do Circo",
+   "tipo": "Ala 14 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Inglês, criador do primeiro circo, era militar e especialista em treinamento de cavalos, que eram a atração principal do seu espetáculo."
+   ],
+   "imagens": [],
+   "pagina": 142
+  },
+  {
+   "titulo": "Clown",
+   "tipo": "Ala 15 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Palhaços Rústicos e maltrapilhos, baseados nas figuras dos camponeses, com trajes gastos e remendados. Fazem oposição aos chamados palhaços brancos, que são finos e elegantes."
+   ],
+   "imagens": [],
+   "pagina": 143
+  },
+  {
+   "titulo": "Palhaço de Cara Branca",
+   "tipo": "Ala 16 – Bateria",
+   "meta": [
+    "Responsável: Caliquinho e Gil",
+    "Criada em 1961"
+   ],
+   "texto": [
+    "Representava a tradição de pintar o rosto de branco, vinda dos primeiros palhaços que se cobriam com farinha, os chamados enfarinhados."
+   ],
+   "imagens": [],
+   "pagina": 143
+  },
+  {
+   "titulo": "Palhaço Trapezista",
+   "tipo": "Ala 17 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Muitos palhaços têm outras aptidões além de fazer rir, são trapezistas, malabaristas e acrobatas. 143"
+   ],
+   "imagens": [],
+   "pagina": 143
+  },
+  {
+   "titulo": "Palhaço Branco",
+   "tipo": "Ala 18 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Palhaço elegante e bem vestido, sempre com roupas bordadas é o contraponto à figura do Clown."
+   ],
+   "imagens": [],
+   "pagina": 144
+  },
+  {
+   "titulo": "Palhaço do Folclore Brasileiro",
+   "tipo": "Ala 19 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Em quase todas as festas folclóricas brasileiras está presente a figura do palhaço, representado de várias formas.",
+    "Folias de Reis, Cavalhadas, Reisados e Pastoris são algumas das manifestações que trazem os palhaços."
+   ],
+   "imagens": [],
+   "pagina": 144
+  },
+  {
+   "titulo": "Palhaço da Folia de Rei",
+   "tipo": "Ala 20 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A Folia de Reis é uma das mais importantes manifestações folclóricas do Brasil. Tendo sempre um ou dois palhaços em seu cortejo. Eles cantam e dançam em frente às casas visitadas pela Folia. 144"
+   ],
+   "imagens": [],
+   "pagina": 144
+  },
+  {
+   "titulo": "Palhaço da Festa Popular",
+   "tipo": "Ala 21 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os Pastoris e Reisados são disseminados por várias regiões do país. Trazem sempre palhaços que cumprem a função de animar e apresentar o espetáculo."
+   ],
+   "imagens": [],
+   "pagina": 145
+  },
+  {
+   "titulo": "Palhaço Boi Bumbá Mateus e Catirina",
+   "tipo": "Ala 22 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Casal de personagens",
+    "cômicos, típicos das",
+    "festas de Boi Bumbá"
+   ],
+   "imagens": [],
+   "pagina": 145
+  },
+  {
+   "titulo": "Clóvis – Palhaço do Carnaval de Rua",
+   "tipo": "Ala 23 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Corruptela de Clown – São palhaços típicos do Carnaval de Rua do Rio de Janeiro. Andam em bandos e fazendo arruaças."
+   ],
+   "imagens": [],
+   "pagina": 145
+  },
+  {
+   "titulo": "Palhaços Músicos e Cantores",
+   "tipo": "Ala 24 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Na Europa os palhaços não falavam. No Brasil além de falar também cantavam e gravavam músicas populares, sendo que um deles “Baiano” gravou o primeiro samba “PELO TELEFONE” de Donga."
+   ],
+   "imagens": [],
+   "pagina": 146
+  },
+  {
+   "titulo": "Arte Circense",
+   "tipo": "Ala 25 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Os palhaços dos pequenos circos que viajam pelo interior, muitas vezes representam a única oportunidade de diversão e arte às populações menos favorecidas."
+   ],
+   "imagens": [],
+   "pagina": 146
+  },
+  {
+   "titulo": "Palhaços cara Pintada",
+   "tipo": "Ala 26 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A juventude brasileira usa a maquiagem do palhaço e os tons de verde e amarelo para protestar e reivindicar em manifestações políticas. 146"
+   ],
+   "imagens": [],
+   "pagina": 146
+  },
+  {
+   "titulo": "Palhaço da Cor do Brasil",
+   "tipo": "Ala 27 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "As cores da nossa",
+    "bandeira tingem as",
+    "roupas dos palhaços."
+   ],
+   "imagens": [],
+   "pagina": 147
+  },
+  {
+   "titulo": "Panelaço",
+   "tipo": "Ala 28 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "As panelas são usadas",
+    "como instrumentos na",
+    "nova batucada brasileira."
+   ],
+   "imagens": [],
+   "pagina": 147
+  },
+  {
+   "titulo": "O Palhaço se Manifesta",
+   "tipo": "Ala 29 – Comunidade",
+   "meta": [
+    "Responsável: Direção de Carnaval",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "E finalmente a figura tradicional do palhaço sai do palco e do picadeiro e volta pra rua, manifestando a sua alegria, apesar de tudo. 147"
+   ],
+   "imagens": [],
+   "pagina": 147
+  }
+ ],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: Rodrigo Índio, Alexandre Araújo, Fabio Rossi, Vinícius Nagem, Amado Osman, Armando Daltro, Rodrigo Telles e Davi Costa",
+   "Presidente da Ala dos Compositores: Ricardo Góes"
+  ],
+  "autores": "Rodrigo Índio, Alexandre Araújo, Fabio Rossi, Vinícius Nagem, Amado Osman, Armando Daltro, Rodrigo Telles e Davi Costa",
+  "interprete": "Leozinho Nunes",
+  "letra": [
+   "Que confusão, meu Deus do céu!",
+   "Foi travessura dos diabos",
+   "O bobo irreverente do reino fez piada",
+   "A corte encantada aplaudiu",
+   "Na feira, em cena, a arte",
+   "O céu de estrelas ilumina o chão",
+   "Espalha por todas as partes",
+   "Sorrisos pela multidão",
+   "Fascina meninos de qualquer idade",
+   "Suspense! O show começou!",
+   "Montado na felicidade, surge o palhaço!",
+   "O circo chegou!",
+   "Alô, alô! Alô, criançada, vai ter palhaçada",
+   "Quero ver você feliz...",
+   "Dou cambalhota, pirueta!",
+   "Se chorar, faço careta",
+   "Bravo! A plateia pede bis!",
+   "Tá certo ou não tá? Eu vou gargalhar",
+   "Oh! Quanta alegria!",
+   "Divino dom do riso, é Carnaval",
+   "Na festa dos “reis da folia”",
+   "A cara branca, o pastelão!",
+   "Cara-pintada, voz de uma nação",
+   "Sou saltimbanco brasileiro, me equilibro o ano inteiro",
+   "Tem marmelada e “faz-me-rir”",
+   "Acorda! Esquece a tristeza e vem cantar",
+   "“Pelo telefone” mandaram avisar",
+   "O palhaço o que é?",
+   "É ladrão de mulher!",
+   "Mas tem samba no pé",
+   "O palhaço o que é?",
+   "É doce ilusão",
+   "Sonho de criança, pura emoção",
+   "De preto e amarelo pintou meu amor!",
+   "Hoje tem São Clemente? Tem, sim senhor!",
+   "(O palhaço o que é?)"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Gilberto Caliquinho",
+   "Outros Diretores de Bateria",
+   "Tião Belo, Stalone, Kaká, Rafael, Patrick, David e Marcio",
+   "Total de Componentes da Bateria",
+   "270 (duzentos e setenta) ritmistas",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Rece-Reco",
+   "Ganzá",
+   "12",
+   "13",
+   "15",
+   "0",
+   "0",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "100",
+   "0",
+   "36",
+   "0",
+   "35",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Pandeiro",
+   "Chocalho",
+   "01",
+   "10",
+   "34",
+   "0",
+   "14",
+   "Outras informações julgadas necessárias",
+   "A bateria da São Clemente se diferencia das demais por ser a única entre as escolas de samba do Rio",
+   "a não usar apito, somente conduzir a regência com gestos.",
+   "Rainha de Bateria: Raphaela Gomes"
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Marquinho da São Clemente",
+   "Outros Diretores de Harmonia",
+   "Amendoim, Evandro, Gustavo, Regina, Zé Luiz e Jorginho",
+   "Total de Componentes da Direção de Harmonia",
+   "60 (sessenta) componentes",
+   "Puxador(es) do Samba-Enredo",
+   "Intérprete Oficial: Leozinho Nunes",
+   "Auxiliares: Anderson Paz, Maninho, Tinganá, Niu, Rosilene e Cecilia",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Douglas – Cavaco",
+   "Hugo Bruno – Cavaco",
+   "Rafael Prates – Violão",
+   "Outras informações julgadas necessárias",
+   "A harmonia da São Clemente tem como objetivo levar a técnica e a alegria para todos os seus",
+   "componentes, fazendo com que a escola cante e encante a todos com amor, garra e muita vontade de",
+   "vencer."
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Roberto Gomes",
+   "Outros Diretores de Evolução",
+   "Vários",
+   "Total de Componentes da Direção de Evolução",
+   "20 (vinte) componentes",
+   "Principais Passistas Femininos",
+   "Diana Prado",
+   "Principais Passistas Masculinos",
+   "Rafael",
+   "Outras informações julgadas necessárias",
+   "A São Clemente trabalhou intensamente nos ensaios técnicos todas as terças e sábado, buscando",
+   "aperfeiçoar o samba no pé, a garra e a vibração dos nossos componentes."
+  ],
+  "conjunto": [],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Sérgio Lobato",
+   "Coreógrafo(a) e Diretor(a)",
+   "Sérgio Lobato",
+   "Total de Componentes da",
+   "Componentes Femininos",
+   "Comissão de Frente",
+   "15",
+   "05",
+   "(quinze)",
+   "(cinco)",
+   "Outras informações julgadas necessárias",
+   "Componentes Masculinos",
+   "10",
+   "(dez)",
+   "Fantasia: Palhaços, Mágicos e Contorcionistas",
+   "O que representa: Grupo com fantasias variadas de palhaços e outros personagens circenses",
+   "como o mágico e as contorcionistas.",
+   "Inspirado nos Filmes:",
+   "BYE BYE BRASIL (1979) – Dirigido por Cacá Diegues – Considerada uma das mais importantes",
+   "produções da década de 70.",
+   "I CLOWNS (1970) - Dirigido por Federico Fellini – Sobre o fascínio humano com Palhaços.",
+   "THE CIRCUS (1928) - Escrito, Dirigido e Produzido por Sir Charles S. Chaplin.",
+   "A Caravana Rolidei São Clemente , chega a Cidade Nova , com sua Trupe de Artistas",
+   "Mambembes. Apresentam seu Grande Espetáculo de Humor, comédia e surpresas . Em grande",
+   "abertura, apresentam-se Palhaços diversos, com indumentárias e características diversas.",
+   "Em Segunda parte do Espetáculo, apresentam-se o Famoso e Galante Mágico , e o Palhaço seu",
+   "concorrente, que sonha se tornar um reconhecido Mestre das Mágicas. Tão determinado está , que",
+   "se coloca como um sombra do Mágico, a descobrir seus famosos segredos.",
+   "À partir disto, surgem surpresas, e Palhaços ao Salão.",
+   "COREÓGRAFO SÉRGIO LOBATO",
+   "Natural do Rio de Janeiro, teve sua formação Clássica, na Academia de Ballet Selma Monteiro, e",
+   "Escola Estadual de Danças Maria Olenewa (Theatro Municipal do RJ). Atuou como Bailarino no",
+   "BALLTE DO TEATRO MUNICIPAL DE NITERÓI, CIA. DO CENTRO DE DANÇA RIO,",
+   "REDE GLOBO DE TELEVISÃO, RENATO MAGALHÃES CIA. DE DANÇA, CIA. DE",
+   "BALLET DO RJ, BALLET DO RIO DE JANEIRO, entre outros.",
+   "Outras informações julgadas necessárias",
+   "Atualmente é BalletMaster convidado da CIA. DE BALLET DÉBORAH COLKER e Escolas",
+   "Nacionais.",
+   "Até Julho de 2015, foi Diretor do BALLET DO THEATRO MUNICIPAL DO RIO DE",
+   "JANEIRO. Sendo neste, anteriormente, Professor e Ensaiador.",
+   "Foi Diretor Artístico da ESCOLA DO BALLET BOLSHOI NO BRASIL.",
+   "Maitre de BALLET DA CIA. JOVEM DE BALLET DO RIO DE JANEIRO",
+   "Professor da ESCOLA ESTADUAL DE DANÇAS MARIA OLENEWA e BALLET DALAL",
+   "ACHCAR.",
+   "Fez estágios na ACADEMIA VAGANOVA E KIROV BALLET (SÃO PETERSBURGO RÚSSIA), ESCOLA DO ROYAL BALLET (LONDRES) e AMERICAN BALLET (NOVA",
+   "YORK).",
+   "Premiações como coreógrafo em concursos de Dança, Internacionais e Nacionais.",
+   "No carnaval Carioca, foi premiado com os seguintes: ESTANDARTE DE OURO, TAMBORIM",
+   "DE OURO, PLUMAS E PAETÊS, CARNAVALESCO, SAMBA NET, RÁDIO TUPY e outros.",
+   "ASSISTENTE : MARCELLA GIL",
+   "Bailarina do CORPO DE BAILE DO THEATRO MUNCIPAL DO RIO DE JANEIRO.",
+   "Foi Bailarina do GRUPO CORPO (BELO HORIZONTE)",
+   "Trabalha há nove anos com Sergio Lobato."
+  ],
+  "casais": [
+   "1º Mestre-Sala",
+   "Fabrício Pires",
+   "1ª Porta-Bandeira",
+   "Denadir Garcia",
+   "2º Mestre-Sala",
+   "Anderson Lima",
+   "2ª Porta-Bandeira",
+   "Munike Namour",
+   "3º Mestre-Sala",
+   "Marcelo Tchechelo",
+   "3ª Porta-Bandeira",
+   "Erica Duarte",
+   "Outras informações julgadas necessárias",
+   "Idade",
+   "33 anos",
+   "Idade",
+   "33 anos",
+   "Idade",
+   "29 anos",
+   "Idade",
+   "25 anos",
+   "Idade",
+   "42 anos",
+   "Idade",
+   "30 anos",
+   "1º Casal de Mestre-Sala e Porta-Bandeira",
+   "Fantasia: “Amor de palhaço”",
+   "O que representa: O velho tema de amor entre o palhaço e a bailarina, estrela do espetáculo.",
+   "Guardiões do 1º Casal de Mestre-Sala e Porta-Bandeira",
+   "Fantasia: “Palhaços balizas”",
+   "No grande desfile circense os palhaços balizas abrem alas para a apresentação do 1° Casal.",
+   "Outras informações julgadas necessárias",
+   "2º Casal de Mestre-Sala e Porta-Bandeira",
+   "Fantasia: “Mateus e Catirina”",
+   "São palhaços típicos das festas de boi-bumbá.",
+   "3º Casal de Mestre-Sala e Porta-Bandeira",
+   "Fantasia: “Palhaços folclóricos”",
+   "Representam a alegria das festas do interior do Brasil, principalmente no Nordeste."
+  ],
+  "complementares": [
+   "Vice-Presidente de Carnaval",
+   "Ricardo Gomes",
+   "Diretor Geral de Carnaval",
+   "Ricardo Gomes",
+   "Outros Diretores de Carnaval",
+   "Responsável pela Ala das Crianças",
+   "Total de Componentes da",
+   "Quantidade de Meninas",
+   "Quantidade de Meninos",
+   "Ala das Crianças",
+   "Responsável pela Ala das Baianas",
+   "José Luiz e Regina",
+   "Total de Componentes da",
+   "Baiana mais Idosa",
+   "Baiana mais Jovem",
+   "Ala das Baianas",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "90",
+   "Dona Maria José",
+   "Bianca",
+   "(noventa)",
+   "78 anos",
+   "25 anos",
+   "Responsável pela Velha-Guarda",
+   "Luzia Carvalho",
+   "Total de Componentes da",
+   "Componente mais Idoso",
+   "Componente mais Jovem",
+   "Velha-Guarda",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "15",
+   "Mariazinha",
+   "José Jorge",
+   "(quinze)",
+   "83 anos",
+   "61 anos",
+   "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)",
+   "Outras informações julgadas necessárias"
+  ],
+  "profissionais": []
+ },
+ "links": {},
+ "modelo": "ficha",
+ "noite": "segunda",
+ "noiteNome": "Segunda-feira",
+ "ordem": 3,
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2016/abre-alas-segunda.pdf"
+}

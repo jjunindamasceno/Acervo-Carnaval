@@ -1,0 +1,202 @@
+{
+ "ano": 2012,
+ "fonte": "LIESA – Livro Abre-Alas 2012",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "O Artista da Alegria dá o tom na folia!",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2012/renascer-de-jacarepagua/capa.webp",
+     "ordem": 1,
+     "nAlas": 33,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Bahia: E o povo na rua cantando... É feito uma reza, um ritual",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2012/portela/capa.webp",
+     "ordem": 2,
+     "nAlas": 48,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Jorge, Amado Jorge",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2012/imperatriz-leopoldinense/capa.webp",
+     "ordem": 3,
+     "nAlas": 36,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Por Ti, Portinari, rompendo a tela, a realidade” ]",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2012/mocidade/capa.webp",
+     "ordem": 4,
+     "nAlas": 51,
+     "nAlegorias": 11
+    },
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Da Seiva Materna ao Equilíbrio da Vida",
+     "carnavalesco": "Jaime Cezário",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2012/porto-da-pedra/capa.webp",
+     "ordem": 5,
+     "nAlas": 45,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "São Luís – O Poema Encantado do Maranhão",
+     "carnavalesco": "Laíla, Fran Sérgio, Ubiratan Silva, Victor Santos e André Cezari",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2012/beija-flor/capa.webp",
+     "ordem": 6,
+     "nAlas": 50,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Você Semba Lá... Que Eu Sambo Cá! O Canto Livre de Angola",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2012/vila-isabel/capa.webp",
+     "ordem": 7,
+     "nAlas": 32,
+     "nAlegorias": 8
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Uma Aventura Musical na Sapucaí",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": "img/2012/sao-clemente/capa.webp",
+     "ordem": 1,
+     "nAlas": 48,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "De Londres ao Rio: Era Uma Vez... Uma Ilha.",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2012/uniao-da-ilha/capa.webp",
+     "ordem": 2,
+     "nAlas": 38,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Cordel Branco e Encarnado",
+     "carnavalesco": "Renato Lage e Marcia Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2012/salgueiro/capa.webp",
+     "ordem": 3,
+     "nAlas": 38,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Vou Festejar! Sou Cacique, Sou Mangueira",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2012/mangueira/capa.webp",
+     "ordem": 4,
+     "nAlas": 50,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "O dia em que toda a realeza desembarcou na Avenida para coroar o Rei Luiz do Sertão",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2012/unidos-da-tijuca/capa.webp",
+     "ordem": 5,
+     "nAlas": 33,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Eu Acredito em Você! E Você?” (Histórias de Superação)",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2012/grande-rio/capa.webp",
+     "ordem": 6,
+     "nAlas": 33,
+     "nAlegorias": 10
+    }
+   ]
+  }
+ ]
+}

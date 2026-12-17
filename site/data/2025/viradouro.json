@@ -1,0 +1,1335 @@
+{
+ "nome": "Unidos do Viradouro",
+ "slug": "viradouro",
+ "nomeLivro": "Unidos do Viradouro",
+ "presidente": "Hélio Nunes",
+ "cores": [
+  "#c8102e",
+  "#ffffff"
+ ],
+ "enredo": "Malunguinho: O Mensageiro de Três Mundos",
+ "carnavalesco": "Tarcísio Zanon",
+ "capa": "img/2025/viradouro/p134-128.webp",
+ "logo": "img/2025/viradouro/p136-130.webp",
+ "paginaInicial": 134,
+ "paginaFinal": 199,
+ "paginas": {
+  "sinopse": 138,
+  "justificativa": 141,
+  "pesquisa": 147,
+  "roteiro": 149,
+  "alegorias": 153,
+  "fantasias": 160,
+  "samba": 182,
+  "justSamba": 184,
+  "bateria": 191,
+  "harmonia": 192,
+  "evolucao": 193,
+  "comissao": 194,
+  "casais": 196
+ },
+ "historico": [],
+ "sinopse": [
+  "Unidos do Viradouro - CARNAVAL 2025",
+  "MALUNGUINHO – O MENSAGEIRO DE TRÊS MUNDOS",
+  "EVOCAÇÃO À FALANGE DE MALUNGOS",
+  "Sobô Nirê Mafá!",
+  "De longe ouvi me chamar... A fumaça me trouxe até aqui!",
+  "Arria em terreiro encantado a falange de malungos, meus companheiros de caminho a galopar no vento e se espalhar no chão profundo feito raiz da Jurema.",
+  "Mas quem sou eu que desperta ao chamado da nação coroada de Xangô?",
+  "Sou o herói que veio do povo Bantu, o malassombro dos que me queriam sem história. Sou o libertário que ronda os campos para queimar engenho, fogo de levante alastrado no canavial! Me deram nome de João Batista, o derradeiro dos Malungos, o pavor dos tiranos, líder dos motins. Vivo na revolta que transborda em peito rebelado.",
+  "Minha chave mágica abriu tranca de senzala.",
+  "Na fuga do cativeiro, os Encantados se acostaram em meu auxílio.",
+  "Cada árvore ancestral despistava o algoz, causando perturbação no inimigo. Eram gritos aterradores ecoando no corredor da vegetação: “EU SOU MALUNGUINHO, EU SOU MALUNGUINHO”! Foi desse jeito que sobrevivi às emboscadas.",
+  "Com a minha cabeça a prêmio, desenhei estratégias de defesa da minha gente que se espalhava pelos mocambos do manguezal na beira do rio Beberibe e em toda mata ao norte de Pernambuco. De tanta provação, ressurgi virado em mensageiro de três mundos.",
+  "Mata, Jurema e Encruzilhada. A trinca onde sou Caboclo, Mestre e Exu-trunqueiro. Semente, folha...",
+  "Raiz!",
+  "Sou Reis Malunguinho! Mas me chame também de Caboclo da Mata do Catucá.",
+  "LÁ NA MATA, EU SOU CABOCLO...",
+  "Abri as trilhas para me entocar dos medonhos.",
+  "Tentaram me derrubar botando estrepes no caminho. Mas também aprendi a remover tocaia para libertar meus companheiros.",
+  "Ferido de morte, fui curado pelos Encantados e donos das folhas.",
+  "Reverti em meu favor as artimanhas dos incautos.",
+  "Amolei foice e facão, abri a boca da mata para ajudar os que merecem.",
+  "E foi assim que me deram a coroa de pena nas brenhas do Catucá.",
+  "Foi lá que acoitei meus irmãos, subi ao altar de Caboclo com a minha preaca na mão, na brecha rasgada no matagal.",
+  "Herdei a ciência dos Pajés, a sabedoria dos cocares.",
+  "No labor das matas, cada um existia pelo outro, união tramada em cipó de Japecanga. Hoje eu vivo em cada semente que estala maracá, alumio a tocha que encandeia o breu noturno. Trabalho na força das ervas, desvendando o mistério das macerações e o segredo das infusões. Passa rio, passa riacho, mas meu nome permanece.",
+  "Sou Reis Malunguinho! Mas me chame também de Mestre!",
+  "TRIUNFA, MESTRE!",
+  "Triunfei, triunfá! É Catimbó praticado na raiz.",
+  "Do meu cachimbo, sai a força da rama soprada no vento, fumaça de limpeza e descarrego. Sou o triunfo dos que alcançam a visão que vem de dentro; o guia que conduz pelo reino dos invisíveis, universo fumegante que revela a ciência dos Encantados.",
+  "Trago a força do vinho da Jurema Sagrada.",
+  "Sou o zeloso protetor dos que viajam ao interior de si, a miração que transcende a consciência. A chave que um dia abriu a tranca dos portões do cativeiro, agora fecha o corpo dos enfermos. Mestre que trabalha pela cura, faço vigília pela restauração dos aflitos. Nas taças transparentes dos rituais de mesa, meus príncipes e princesas indicam as veredas da luz. Das sete cidades encantadas da Jurema, eu arreio na Junçá, Vajucá, Manacá, Catucá, Angico e Aroeira, abrindo os portais dos outros mundos.",
+  "Sou Reis Malunguinho! Mas me chame também de guardião dos Encantos Cruzados. NA ENCRUZA, SOU GUARDIÃO...",
+  "Nos pontos onde se cruzam os mistérios e festanças, eu sou Exu-trunqueiro Meus caminhos se encontram com os daqueles que me esculpem na fé dos benfeitores. Cruzo as sete pontas com as linhas traçadas da estrela que alumia minha gente, nos símbolos magísticos que misturam todo crer.",
+  "Tranço arco e flecha com Oxê!",
+  "Moro no tronco firme a sustentar o Quilombo que vive em nós.",
+  "Ostento a coroa de Reis em procissão. Festa, arte, reparação!",
+  "Em meu nome toca o alujá ligeiro, se enfeita a Calunga do Maracatu, dançam as penas do Caboclinho de Sete Flechas, quebra a anca no Coco de Gira.",
+  "Empunho o Estandarte imponente que segue à frente dos cortejos em que o povo me anuncia nos cruzeiros.",
+  "Meu nome é João Batista!",
+  "Mas me chame de Malunguinho, o mensageiro de três mundos!",
+  "Coroado no tambor pela nação de Xangô que me convoca, EU VIM PRA TACAR FOGO NO BRASIL!!",
+  "Sobô Nirê Mafá!",
+  "Carnavalesco: Tarcísio Zanon",
+  "Consultoria: João Monteiro, pesquisador, historiador, Omo Sango e devoto da Jurema Texto: João Gustavo Melo"
+ ],
+ "justificativa": [
+  "Antes de tudo, é nosso dever agradecer, em nome da Unidos do Viradouro, aos malungos, companheiro de jornada, que nos guiaram pelas veredas das encruzas.",
+  "Sem eles, este enredo não estaria completo: João Monteiro, Ana Paula Jones, José de Arimateia (Ari), Marcus Carvalho, Sandro de Jucá, Sérgio Pires Lobato, Alexandre L'Omi L'Odó, Marlon Sanderson, Daniele Cabral, André Grimião, Gerência Regional Metropolitana Norte, Arquivo Público de Pernambuco, Biblioteca Pública Estadual de Pernambuco, Brunna Félix do Carmo (vencedora do concurso da marca do enredo), Caboclinho 7 Flechas (Paulinho), Roberto das Águas, Centro Cultural Xambá (Olinda), Leonildes de Souza, Lenira Carneiro, Misia Coutinho, Henrique Rodrigo, Hildo Leal da Rosa, Iran de Odé, Iraquitan Gomes, Solange Maria, Marisa Vianna, Ronnei Prado, Simone Prado, Museu MAMAM de Recife, Silvio Botelho, Genivaldo Francisco, Carlos Tomás, Tata Emanuel, Giovanni Cavalcanti Henderson, Júlio Jucá, Josemar Lima, Fred Logun, Cícero Iran, Jorge Arruda, Silvano Batista, Maria José, José Wanderson, Marcos Antônio, Alexandre Santos, Daniel Leite, Tuane Taladê, Zefinha de Nanã e toda a Matriz da Jurema no Brasil.",
+  "“Minha língua é ponta de espinho",
+  "Meu olhar é varante como lança",
+  "Tem cavalo manco no samba",
+  "A rasteira quem lhe dá sou eu",
+  "Capoeira e ginga pai me deu",
+  "Não atravesso o estrepe em meu caminho",
+  "Porque senão você vai experimentar",
+  "O poder e o dendê de Malunguinho",
+  "(Malunguinho, Grupo Bongar. Compositor: Guitinho da Xambá)",
+  "A Jurema Sagrada pode ser considerada a religião primaz do Brasil, uma das mais antigas formas de vivência espiritualista que o colonizador encontrou em Pindorama (Brasil). Há inúmeros registros históricos a partir do século XVII do consumo da Jurema em aldeamentos indígenas em toda faixa litorânea, desde o litoral da Paraíba a Pernambuco.",
+  "É na Jurema e na fumaça que estão as respostas de inúmeras inquietações humanas. É com a força e a raiz do Catimbó, termo antes pejorativo e hoje extremamente reparador, que celebramos a fumaça deste mato sagrado que se espalhou pelo Brasil profundo. Hoje, nossa agremiação vem para o desfile de 2025 celebrando Malunguinho, entidade do culto da Jurema (Catimbó) e personagem preto histórico do Brasil do Século XIX que se desdobra na memória coletiva neste Século XXI. TRANSBORDO A REVOLTA DOS MAIS OPRIMIDOS",
+  "Ao realizar pesquisas pelo nosso país, o pesquisador naturalista e geólogo britânico Charles Darwin registrou em suas anotações, reproduzidas no livro “Liberdade: rotinas e rupturas do escravismo no Recife – 1822 a 1850”, a seguinte reflexão: “No dia 19 de agosto, finalmente deixamos a costa do Brasil. Eu agradeço a Deus nunca mais ter que visitar um país escravista”. De fato, a escravidão foi uma experiência catastrófica, deixando de herança ao país uma série de contas a ajustar com uma população cuja existência digna foi aniquilada e a memória foi deliberadamente silenciada, retirando desses indivíduos direitos básicos por meio da violência física, simbólica e institucional. O sistema escravista roubou dos filhos da diáspora tudo o que nos humaniza: história, ancestralidade, subjetividade, desejo, legado, passado e futuro. Eram números. Nunca letras.",
+  "As palavras conservadas na oralidade sobre João Batista, nome do santo católico sincretizado com Xangô, conhecido como o último líder do Catucá, teve sua trajetória preservada pela memória comunitária dos que cultuam a Jurema sagrada. Esse conjunto de magias se une às de matriz africana ao manifestar total respeito e devoção à ancestralidade.",
+  "Ao desencarnarem, esses antepassados continuam emanando proteção e alento à sua comunidade. Espíritos benfeitores cuja história no plano terreno é contada dentro de uma determinada localidade de forma heroica e mítica, reconstituindo, assim, o passado sob o viés do encantamento, por meio da oralidade.",
+  "O único registro oficial da passagem de João Batista pelo plano terreno apenas comunicava sua morte. O documento produzido pela polícia pernambucana, datado de 18 de setembro de 1835, foi tornado público há poucas décadas e fala muito sobre o dito e o não dito a respeito dos monumentos míticos e místicos erguidos pelo povo.",
+  "Durante as pesquisas e entrevistas para a composição deste enredo, percebemos uma notável disposição dos terreiros e lideranças religiosas para que Malunguinho fosse reconhecido como de fato ele é para essas comunidades: justiceiro, benfeitor, curador e herói de uma nação que, para ser ouvida, não basta apenas falar, mas sim cantar suas divindades nos ecos dos tambores. JUREMA: FÉS ENTRECRUZADAS EM QUILOMBOS MODERNOS As raízes da Jurema se espalharam poderosamente pelo chão do Norte e Nordeste brasileiro. As populações indígenas ensinaram a utilizar a mata como a mais acessível farmácia natural. O culto à Jurema também trouxe em sua composição de crenças elementos da pajelança e xamanismo, do catolicismo popular, das religiões de matriz africana e das práticas esotéricas contemporâneas. Não à toa que muitas das casas consagradas ao culto da Jurema encontram-se em áreas onde antes havia aldeamentos quilombolas. Assim é com o antigo Catucá. Da periferia recifense às franjas do mar de Olinda, passando pelas matas e serras dos municípios de Abreu e Lima, Paulista e Goiana, até Alhandra, na Paraíba, há uma grande quantidade de praticantes da Jurema que tem em Malunguinho mais que um guia protetor: um espírito único que consegue transitar entre três mundos místicos (Mata, Jurema e Encruzilhada), manifestando-se como três entidades (Caboclo, Mestre e Exu-trunqueiro).",
+  "Figura 1 – Mapa da extensão territorial",
+  "do Quilombo do Catucá",
+  "Fonte: (CARVALHO, Marcus. 2010)",
+  "São essas instituições religiosas que preservam a memória de Malunguinho, entidade que o sistema escravista fez questão de esconder. A validação dos poderes espirituais e a legitimação histórica desses protagonistas populares se dá pelo conhecimento local sobre as próprias divindades, irrigando-as de fatos, conhecimentos e louvações que fortalecem os laços associativos, renovando ideais de coletividade.",
+  "Na Jurema, Malunguinho não é apenas detentor da chave para a libertação do cativeiro, mas também abre as porteiras do imaginário para a emancipação de uma consciência anticolonial. A violenta defesa do direito à propriedade sempre esteve acima dos direitos individuais no Brasil, sendo essa hierarquia legal um código escrito em pedra e sangue por malditos e insistentes senhores de engenho que infelizmente perduram até hoje e que legam ao Brasil o atraso endêmico.",
+  "Malunguinho é símbolo e personificação da luta pela sobrevivência histórica e de crenças em uma sociedade que vive de apagar as façanhas dos verdadeiros líderes que emergem do povo. Que venha a reparação!",
+  "MUNDOS, TRÂNSITOS E ATRAVESSAMENTOS",
+  "Assim como “Rosa Maria Egipcíaca” (2023) e “Arroboboi, Dangbé” (2024), a Unidos do Viradouro continua a perseguir a missão de trazer uma interpretação artística popular dos cultos, crenças e sagas de um Brasil pulsante em suas entranhas.",
+  "Neste desfile de 2025, a agremiação propõe uma montagem de desfile em que os três mundos não são separados por interrupções abruptas, mas sim por passagens. Assim, as alegorias relativas aos mundos (Mata, Jurema e Encruzilhada), que geralmente encerram um capítulo de um enredo, desta vez estarão no meio do setor, não sendo intervalos bruscos entre os mundos, mas simbolizadores destes. Essas passagens são dadas por meio de grupos performáticos para dar a ideia de trânsito entre esses universos míticos.",
+  "A morada da Jurema é a dos traspassamentos, dos atravessamentos, das agregações. Alguns dos elementos visuais foram baseados no conceito de encapsulamento, isto é, elementos como folhas, raízes, sementes e outros ornatos sendo apresentados sob camadas de transparência. O objetivo é provocar uma visão encantatória dos três mundos.",
+  "Tal recurso busca traduzir uma materialidade que transcende do mundo real para o espiritual, visualidade que se ancora na revelação do universo invisível da Jurema e dos segredos que habitam folhas, raízes e sementes. O tratamento em trançados, emborrachados, acetatos e outros materiais, utilizados em forma de sobreposições, busca simular o aspecto orgânico que vive no sagrado do mundo vegetal.",
+  "Assim, Malunguinho anuncia seu trânsito místico como “pernambucano, mensageiro bravio”, entidade singular que ronda as matas, trabalha na Jurema e detém a chave das encruzilhadas, atuando pela saúde física e moral da população por quem intercede com sua energia de cura, liberdade e justiça. Ao incendiar canaviais, o bravo líder do Catucá traz consigo a veia insolente dos insubordinados, dos que desviam padrões.",
+  "Malunguinho é reis, assim mesmo no plural. É aquele que restitui o equilíbrio dos mundos em que transita. O malungo, companheiro de caminho, que nunca se rendeu. Espírito encarnado que desfila para contar sua própria saga e, juntamente com a Viradouro e seu pavilhão batizado por João Batista de Xangô, vem para buscar reparação ao seu legado e a esta nação de renegados. Chegou a hora de Reis Malunguinho arriar no sagrado terreiro vermelho e branco. Acenda tudo o que for de acender!",
+  "Glossário:",
+  "Alujá ligeiro",
+  "Toque característico de Xangô, para Malunguinho, mais rápido, não cadenciado. Arria",
+  "Do verbo arriar, significa baixar, descer.",
+  "Caboclo",
+  "Entidade das matas.",
+  "Catimbó",
+  "Conjunto de atividades e crenças religiosas que utiliza a fumaça dos cachimbos como poder de conexão espiritual.",
+  "Catucá",
+  "Rede articulada de aldeamentos quilombolas erguidos em regiões da mata pernambucana. Seus líderes eram conhecidos como malungos.",
+  "Calunga",
+  "Boneca que representa um antepassado da comunidade de criação do Maracatu (mulher em sua maioria) que teve grande liderança, ou, em poucos casos, homens.",
+  "Estrepe",
+  "Técnica de guerrilha utilizada pelos povos bantu, em que várias estacas pontiagudas de madeira são posicionadas em um buraco no solo e coberto por vegetação, onde o inimigo, sem saber, cai. Japecanga",
+  "Planta bastante encontrada na Mata Atlântica, utilizada na medicina popular indígena. Dela, são feitos ornatos em formato de argola trançada e infusões em cerimônias e trabalhos espirituais. Jurema",
+  "Planta sagrada para diversas linhas religiosas, nativa especialmente do Nordeste brasileiro, da qual se fabricam bebidas, banhos e cheiros com poderes curativos e depurativos.",
+  "Malungos",
+  "Na língua kikongo, significa companheiro, amigo, camarada. Também designa uma dinastia de líderes do Catucá.",
+  "Miração",
+  "Do verbo mirar, refere-se às visões provocadas pela ingestão de ervas ou plantas, como a Jurema. Mestre",
+  "Orientadores espirituais, curandeiros das matas.",
+  "Preaca",
+  "Arco e flecha fixos, geralmente produzido à base de mulungu.",
+  "Sobô Nirê Mafá",
+  "Saudação ao Reis Malunguinho. Por oralidade, o título é dado como “Reis”, no plural. Trunqueiro",
+  "Entidade que trabalha em diversas funções, dentre elas a guarda e defesa das casas, aproximando-se também ao conceito de Exu por ser mensageiro e rapidamente dar os recados. Trunqueira também pode designar uma espécie de abrigo místico onde são assentadas as divindades da Jurema Sagrada, como os exus.",
+  "Vajucá",
+  "Uma das sete cidades encantadas da Jurema. São elas: Vajucá, Junçá, Manacá, Catucá, Angico, Aroeira e a própria Jurema."
+ ],
+ "pesquisa": [
+  "REFERÊNCIAS BIBLIOGRÁFICAS:",
+  "BARRETO, Marcus Vinicius Rios. Malunguinho: de narrativa histórica à estética digital. (Tese",
+  "Doutorado). USP, São Paulo, 2021. (Páginas consultadas: todas)",
+  "CALDAS, Lewinsohn, A. (2024). Martelo e Mateus: Princípios para a presença no conhecimento",
+  "incorporado. O Mosaico, 18(1), 1–26. https://doi.org/10.33871/21750769.2024.18.1.9241.",
+  "CARVALHO, Marcus J. M. de. Liberdade: rotinas do escravismo no Recife, 1822-1850 – 2ª Edição",
+  "Recife: Editora Universitária da UFPE, 2010. (Páginas consultadas: todas)",
+  "CARNEIRO, André Cunha Duarte (André Grimião). Zé Pelintra, o Trickster Cafuzo: o método",
+  "analético aplicado a uma comunicação transcultural. (Tese Doutorado). ECO/UFRJ. Rio de Janeiro,",
+  "2020. (Páginas consultadas: todas)",
+  "CASCUDO, Luís da Câmara. Meleagro: pesquisa do Catimbó e notas da magia branca no Brasil. 2ª",
+  "Edição. Editora Agir. Rio de Janeiro, 1978. (Páginas consultadas: todas)",
+  "DE SANTANA JUSTINO, Anderson Antonio. Práticas do Catimbó: o advento da República e o",
+  "controle das manifestações africanas e afro-brasileiras no pós-abolição. (Dissertação Mestrado).",
+  "USP. São Paulo. 2021. (Páginas consultadas: todas)",
+  "GOMES, Flávio dos Santos. Mocambos e quilombos: uma história do campesinato negro no Brasil.",
+  "Editora: Claroenigma. São Paulo, 2015. (Páginas consultadas: todas)",
+  "L’ODÓ, Alexandre L’Omi. Malunguinho: pressupostos juremológicos para sua compreensão na",
+  "Jurema Sagrada (mimeo). Casa das Matas do Reis Malunguinho e Quilombo Cultural Malunguinho,",
+  "2022. Olinda, 2022.",
+  "MELO, Emeline Apolônia de. Lei 11645/08: Uma Análise das práticas curriculares em uma escola",
+  "municipal desde o mito de Malunguinho. (Dissertação Mestrado). Universidade Federal de",
+  "Pernambuco. Recife, 2017.",
+  "MELO, Josemir Camelo de. Quilombos em Pernambuco (No Século XIX). Trabalho apresentado à",
+  "Cadeira de Métodos e Técnicos de Pesquisa. Mestrado em História. Universidade Federal de",
+  "Pernambuco. Recife, 1975. (Páginas consultadas: todas).",
+  "REIS, João José. A Morte É Uma Festa: Ritos fúnebres e revolta popular no Brasil do Século XIX.",
+  "São Paulo: Companhia das Letras, 1991. (Páginas consultadas: todas)",
+  "RODRIGUES, Aldair. Malungos e parentes: \"Sumário contra os pretos de Angola do continente de",
+  "Pernambuco\" (1779). Revista Sankofa, São Paulo, Brasil, v. 12, n. 22, p. 63–92, 2019.",
+  "REFERÊNCIAS AUDIOVISUAIS:",
+  "Glossário Musical – Playlist YouTube Unidos do Viradouro",
+  "Malunguinho - Ponto 1",
+  "Malunguinho - Ponto 2",
+  "Malunguinho - Ponto 3",
+  "Malunguinho - Ponto 4",
+  "Malunguinho - Ponto 5",
+  "Malunguinho - Ponto 6",
+  "Malunguinho - Ponto 7",
+  "Malunguinho - Ponto 8",
+  "Malunguinho - Ponto 9",
+  "Malunguinho - Ponto 10",
+  "Malunguinho - Ponto 11",
+  "Malunguinho - Ponto 12",
+  "Malunguinho - Ponto 13",
+  "Malunguinho - Ponto 14",
+  "(4416) Malunguinho - Ponto 15 - YouTube",
+  "(4416) Malunguinho - Documentário para TV - YouTube",
+  "(4416) Malunguinho - O Guerreiro do Catucá, O Rei da Jurema - YouTube",
+  "Malunguinho - Curta-Metragem",
+  "BONGAR - MALUNGUINHO (DVD 2014)",
+  "Rei Malunguinho, O grande chaveiro - com Lázaro Ramos - Calunguinha | Podcast on Spotify"
+ ],
+ "roteiro": [
+  {
+   "src": "img/2025/viradouro/p149-132.webp",
+   "w": 1122,
+   "h": 1936
+  },
+  {
+   "src": "img/2025/viradouro/p150-133.webp",
+   "w": 1062,
+   "h": 2063
+  },
+  {
+   "src": "img/2025/viradouro/p151-134.webp",
+   "w": 1074,
+   "h": 1291
+  },
+  {
+   "src": "img/2025/viradouro/p152-135.webp",
+   "w": 932,
+   "h": 2031
+  }
+ ],
+ "alegorias": [
+  {
+   "titulo": "Acenda Tudo que For de Acender",
+   "tipo": "Abre-alas",
+   "meta": [
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p153-136.webp",
+     "w": 546,
+     "h": 327
+    }
+   ],
+   "pagina": 153,
+   "texto": [
+    "Segundo a nação do Catimbó, uma semente deve ser introduzida na pele daquele que crê no poder da Jurema. Quando este se encantar e for sepultado, haverá de reviver como árvore sagrada com poderes curativos. Do seu espírito, agora renascido na mata, virão os remédios para os males do corpo e da alma. O abre-alas da Unidos do Viradouro reproduz de forma alegórica o libertário João Batista como a semente do povo bantu que brotou do chão de Congo e Angola para plantar coragem e enraizar revolta na província de Pernambuco. A alegoria apresenta nas laterais os espíritos que habitam as árvores do Catucá, protetoras de João Batista em fuga, e que o fizeram renascer como filho da Jurema, juntamente com os clãs ancestrais de diversas etnias, como os Kariri-Xocó, Fulniô e Xukuru-Kariri. A alma rebelada de João Batista, o último dos malungos, arriada no terreiro Viradouro, manifesta-se como fogo de justiça que se alastra em centelha de liberdade. É a fagulha de reparação do seu legado contra o apagamento da sua história.",
+    "Destaque central: Maurício Pina Fantasia: A Coivara da Justiça - Para os grupos étnicos espalhados ao longo do vasto território onde se localizava o Catucá, a coivara era técnica agrícola bastante usada com o objetivo de preparar o terreno para a plantação. Ramos e galhos eram queimados e, desses restos de matéria orgânica, eram feitos adubos para o solo. João Batista, sob a orientação dos guias ancestrais da mata, preparava o terreno para libertar seus irmãos do cativeiro, incendiando engenhos para fazer brotar justiça e reparação.",
+    "Composições femininas: Centelha Incandescente Composições (masculinas, femininas e curumins): Filhos da Jurema - Clãs Kariri-Xocó, Fulniô e Xukuru-Kariri"
+   ]
+  },
+  {
+   "titulo": "Evoco, Desperto, Nação Coroada",
+   "tipo": "2º Carro",
+   "meta": [
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p154-137.webp",
+     "w": 499,
+     "h": 370
+    }
+   ],
+   "pagina": 154,
+   "texto": [
+    "A nação coroada de Xangô chama Malunguinho e invoca o espírito restaurador do líder do Catucá. No quilombo, ele conduzia seus irmãos sob a proteção espiritual do ancestral N’ganga, o grande líder curador de origem bantu, conhecedor das ervas e raízes da região de Congo e Angola. Junto aos indígenas que o curaram, João Batista ganhou o título de Malunguinho, o último rei do quilombo, recebendo a coroacocar sustentada pela força espiritual dos encantados. E, assim, tornou-se um deles. A mata se transformou refúgio místico e estratégico, abrindo-se para as energias protetoras e se fechando contra os inimigos. Esta segunda alegoria dá continuidade à ideia visual do carro abre-alas, dentro da proposta de abertura da escola, que apresenta uma floresta mística, sob a orientação espiritual dos que acompanham o agora encantado Malunguinho.",
+    "Performance: Daniel Silva",
+    "Fantasia: Batista de N’ganga Obs: Em alguns momentos, de forma não obrigatória, o componente poderá descer da alegoria e interagir com o terceiro casal de mestre-sala e porta-bandeira. Composições femininas: Centelha Incandescente Composições (masculinas, femininas e curumins): Filhos da Jurema - clãs Kariri-Xocó, Fulniô e Xukuru-Kariri"
+   ]
+  },
+  {
+   "titulo": "Caboclo da Mata do Catucá",
+   "tipo": "3º Carro",
+   "meta": [
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p155-138.webp",
+     "w": 657,
+     "h": 465
+    }
+   ],
+   "pagina": 155,
+   "texto": [
+    "Me corra, me corra, Malunguinho Vai levando os contrários e abrindo os caminhos” (Ponto de Malunguinho)",
+    "Imponente e ligeiro, como a galopar na estrada do tempo, Malunguinho abre a boca da Mata como Caboclo e, com as forças dos encantados, desenvolve o segredo das macerações e infusões sagradas para curar corpo e espírito. Com a sabedoria dos pajés, trabalha a ciência das folhas e ronda a floresta protegido pelos encantados. A materialidade das transparências e das tonalidades cítricas nos elementos visuais da alegoria busca iluminar o lado oculto da mata como lugar de atravessamentos, transcendências e de práticas de magia para sarar os feridos e oferecer proteção. Em honra a Malunguinho, indígenas louvam as entidades benfeitoras das matas.",
+    "Destaque Central: Rodrigo Toti Fantasia: Ave de Rapina – O silêncio da mata é irrompido pelo som da ave de rapina, pronta para atacar e proteger o Catucá com as energias benfazejas do mundo espiritual. Composições Masculinas e Femininas – Toré Sagrado"
+   ]
+  },
+  {
+   "titulo": "Trago a Força da Jurema",
+   "tipo": "4º Carro",
+   "meta": [
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p156-139.webp",
+     "w": 649,
+     "h": 465
+    }
+   ],
+   "pagina": 156,
+   "texto": [
+    "Na qualidade de Mestre, Malunguinho é o zeloso guardião do segredo da Jurema. Bebida feita a partir das folhas e das raízes da árvore, ela dá força e saúde. A utilização do vinho da Jurema se dá como portal de abertura para uma nova consciência do mundo espiritual. Em tons suaves, a alegoria busca exprimir a ampliação dos sentidos a partir da miração, isto é, o êxtase e a revelação interior a partir da ingestão do vinho da erva sagrada. Para o povo Fulni-ô, a árvore da Jurema nasceu de uma jovem indígena que se encantou na mata. Das suas folhas, surgiu uma bebida mágica com poderes curativos, capaz de revelar a verdade interior de cada um. Da experiência de autoconhecimento, abrem-se os sete caminhos para a cidades encantadas, representados pela estrela de sete pontas.",
+    "Destaque: Luanda Ritz",
+    "Fantasia: Flor de Jurema – Na época da floração, a Jurema exibe todo seu esplendor natural e, como substância da medicina popular, ajuda no tratamento de feridas como as que cobriram o corpo de Malunguinho quando se abrigou no Catucá.",
+    "Composições: Matriarcas Ajuremadas"
+   ]
+  },
+  {
+   "titulo": "Nas Veredas da Encruza",
+   "tipo": "5º Carro",
+   "meta": [
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p157-140.webp",
+     "w": 619,
+     "h": 466
+    }
+   ],
+   "pagina": 157,
+   "texto": [
+    "Guardião que abre as portas do cativeiro e fecha o corpo dos devotados, Malunguinho agora se apresenta como Exutrunqueiro. A trunqueira é uma espécie de abrigo místico onde são assentadas as divindades da Jurema Sagrada, como os exus. Nas veredas das encruzilhadas entre os mundos, são trazidos elementos do culto à Malunguinho como o galo preto e o maracá. É o próprio Malunguinho quem abre a porteira aos folguedos dos brincantes juremeiros, na cruza dos caminhos entre a fé e a festa. Em formato de gorro de Exu, as estruturas vazadas trazem diversos elementos do culto à divindade. No interior dessas estruturas, saltam brincantes do Maracatu Rural, típicos na cultura canavieira pernambucana. Nas laterais, três figuras de Malunguinho estão em trunqueiras feitas de coco de sapucaia, onde lhe são oferecidas frutas, moedas e taças com bebidas sagradas. Destaque central: João Hélder Fantasia: Guardião da Trunqueira – Com as vestes e paramentos, além das cores tradicionais de Exu, senhor das encruzilhadas, o grande guardião traz consigo o poder de abrir e fechar a porteira mágica entre os mundos espirituais. Composições Masculinas e Femininas: Sob a Proteção de Malunguinho",
+    "Composições Performáticas: Brincantes do Maracatu Rural"
+   ]
+  },
+  {
+   "titulo": "Mensageiro Bravio: Fé e Repração",
+   "tipo": "6º Carro",
+   "meta": [
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p158-141.webp",
+     "w": 596,
+     "h": 525
+    }
+   ],
+   "pagina": 158,
+   "texto": [
+    "Malunguinho, mensageiro bravio, surge virado no Exutrunqueiro como senhor das encruzilhadas, soprando sua poderosa fumaçada com o cachimbo ao contrário. Assim é representado como divindade do catimbó, nos caminhos que se entrecruzam em três mundos mágicos. Três galos pretos simbolizam as figurações de Malunguinho, em três portais circulares com os respectivos símbolos da Mata, Jurema e Encruzilhada (flecha, estrela de sete pontas e tridente), sintetizando a passagem pelos três reinos espirituais em que transita. Senhor da chave que abre caminhos, Malunguinho é a entidade poderosa que restaura a saúde, o equilíbrio e a justiça a quem o saudar. Salve Mestre, Caboclo e Exutrunqueiro Malunguinho! Salve João Batista, que se prepara para o rito final de reparação ao seu legado de justiça em nome de um novo Brasil que renasce da chama de revolta que um dia ardeu nos canaviais.",
+    "Destaque central baixo: Susie Monassa Fantasia: Dádiva a Reis Malunguinho – Em oferenda a Malunguinho, a restauração. A missão de João Batista foi libertar e dar abrigo ao seu povo, e agora lhe é ofertada a eternidade que reluz em forma de dádiva e reparação. Destaque central médio: Edmilton Paracambi Moedas ao Senhor do Catucá – Para algumas linhas de culto a entidades espirituais, as moedas não representam uma dádiva material, mas simbolizam a passagem do tempo. Cada moeda tem sua época e seu valor. As ofertadas a Malunguinho são consideradas emblemas da sua perpetuação ao longo das gerações que mantêm viva a memória do líder quilombola e da entidade espiritual que se manifesta em três mundos.",
+    "Composições (masculinas e femininas): Festa e Reparação"
+   ]
+  },
+  {
+   "titulo": "O Rei da Mata que Mata Quem Mata o Brasil",
+   "tipo": "Tripé",
+   "meta": [
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p159-142.webp",
+     "w": 352,
+     "h": 387
+    }
+   ],
+   "pagina": 159,
+   "texto": [
+    "Segundo o professor pernambucano Marcus Carvalho, “subir ao panteão das divindades é talvez a maior homenagem que o povo pode prestar aos seus heróis”. Contra o apagamento intencional dos verdadeiros vultos desta nação, Malunguinho é eternizado em desfile como altivo paladino brasileiro em um monumento-alegoria, esculpido e matizado com as cores da arte popular, protegido pela força dos encantados. Na parte inferior do tripé, símbolos e personagens modelados pelo discurso dominante aparecem alvejados de flechas e corroídos em metal como ruínas diante do entulho colonial. Em nome dos desvalidos da pátria real, que arrie neste país-terreiro o grandioso malungo das revoltas justas, da centelha da reparação, restaurador do seu povo, mensageiro de três mundos. O rei da mata que mata quem mata o Brasil. Sobô Nirê Mafá!"
+   ]
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Falange de Malungos",
+   "tipo": "Grupo Performático",
+   "meta": [
+    "Responsavel pela ala:",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p160-143.webp",
+     "w": 277,
+     "h": 321
+    },
+    {
+     "src": "img/2025/viradouro/p160-144.webp",
+     "w": 406,
+     "h": 363
+    }
+   ],
+   "pagina": 160,
+   "texto": [
+    "Chegam à Avenida espíritos dos ancestrais desencarnados, falange de malungos que arriam no Terreiro Viradouro para zelar pelas energias que trazem João Batista à Avenida.",
+    "Obs: Os componentes deste grupo conduzem elementos sobre rodas que fazem parte da fantasia.",
+    "Chama de Liberdade, Fogo da Justiça e Fagulha Primordial Destaques Performáticos",
+    "Responsavel pela ala",
+    "Criação/Confecção: Tarcísio Zanon Botando fogo no asfalto, três destaques performáticos da escola espalham o calor da restauração e justiça.",
+    "obs:",
+    "Figurino 1: Luana Bandeira:",
+    "Fantasia: Chama de Liberdade",
+    "Figurino 2: Duda Almeida (Duda dos Cachos):",
+    "Fantasia: Fogo de Justiça",
+    "Figurino 3: Thais Timóteo:",
+    "Fantasia: Fagulha Primordial"
+   ]
+  },
+  {
+   "titulo": "Fogo no Canavial",
+   "tipo": "Ala 1A- Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p161-145.webp",
+     "w": 405,
+     "h": 351
+    },
+    {
+     "src": "img/2025/viradouro/p161-146.webp",
+     "w": 381,
+     "h": 509
+    }
+   ],
+   "pagina": 161,
+   "texto": [
+    "No terreiro Viradouro, assentamento de Xangô, o tambor chama Malunguinho e invoca a origem bantu de João Batista, o último dos Malungos. A insubmissão em forma de fogo no canavial remete às estratégias de guerrilha herdadas dos seus ancestrais da região do Congo e Angola. Malunguinho tem corpo de afronte, alma de revolta, o fogo justiceiro ateado sobre o cultivo canavieiro que sustentou por séculos a economia pernambucana, fez a fortuna dos senhores de engenho, alimentou o pavor contra a tirania dos escravizados e reconfigurou a paisagem de parte da Zona da Mata nordestina. Em tons incendiários, os figurinos da abertura remetem à chama da Justiça que se alastrou pelas plantações de cana. Vegetação que se abriu para receber Malunguinho e a falange ancestral de Malungos, que tocou fogo nas estruturas da província.",
+    "Obs: Esta ala (um dos figurinos) se prolonga, em menor volume de componentes, após o carro abre-alas para dar continuidade ao conjunto visual formado no setor.",
+    "Rastro de Braseiro",
+    "Musa",
+    "Nome da musa: Carolina Macharethe",
+    "Criação/Confecção: Tarcísio Zanon",
+    "Á frente do abre-alas, o rastro de braseiro incendeia o solo de onde brota a cana-de-açúcar."
+   ]
+  },
+  {
+   "titulo": "Fogo no Canavial",
+   "tipo": "Ala 1B – Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p162-148.webp",
+     "w": 245,
+     "h": 347
+    },
+    {
+     "src": "img/2025/viradouro/p162-149.webp",
+     "w": 254,
+     "h": 348
+    }
+   ],
+   "pagina": 162,
+   "texto": [
+    "No terreiro Viradouro, assentamento de Xangô, o tambor chama Malunguinho e invoca a origem bantu de João Batista, o último dos Malungos. A insubmissão em forma de fogo no canavial remete às estratégias de guerrilha herdada dos seus ancestrais da região do Congo e Angola. Malunguinho tem corpo de afronte, alma de revolta, o fogo justiceiro ateado sobre o cultivo canavieiro que sustentou por séculos a economia pernambucana, fez a fortuna dos senhores de engenho, alimentou o pavor contra a tirania dos escravizados e reconfigurou a paisagem de parte da Zona da Mata nordestina. Em tons incendiários, os figurinos da abertura remetem à chama da Justiça que se alastrou pelas plantações de cana. Vegetação que se abriu para receber Malunguinho e a falange ancestral de Malungos, que tocou fogo nas estruturas da província.",
+    "Obs: Esta ala (com um dos figurinos da Ala 1A) ora se apresenta em menor volume de componentes, após o carro abre-alas, para dar continuidade ao conjunto visual formado no setor.",
+    "Semente, Folha e Raiz",
+    "Ala 2A- Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon",
+    "A magia que vive nas plantas se manifesta no aprofundar da raiz do Juremá e no encantamento das folhas. É a força que veio para benzer o espírito de João Batista, que agora é semente e brota na terra do Catucá. O canavial, símbolo do labor opressivo, dá vez à regeneração da vida na mata, no grande mistério que habita a vegetação mística e protetora. Obs: Esta ala, ora apresentada em número reduzido de componentes, prolonga-se na parte de trás da alegoria para dar continuidade ao conjunto visual formado neste setor."
+   ]
+  },
+  {
+   "titulo": "Semente, Folha e Raiz",
+   "tipo": "Ala 2B- Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p163-151.webp",
+     "w": 405,
+     "h": 351
+    }
+   ],
+   "pagina": 163,
+   "texto": [
+    "A magia que vive nas plantas se manifesta no aprofundar da raiz do Juremá e no encantamento das folhas. É a força que veio para benzer o espírito de João Batista, que agora é semente e brota na terra do Catucá. O canavial, símbolo do labor opressivo, dá vez à regeneração da vida na mata, no grande mistério que habita a vegetação mística e protetora. Obs: Esta ala se prolonga desde a frente da alegoria para dar continuidade ao conjunto visual formado neste setor.",
+    "Grupo Performático",
+    "Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon",
+    "Fantasia: Pitiguari(1) – Encantado do ar, o pitiguari é a ave mágica, cujo voo abarca todo o Quilombo do Catucá para proteger e anunciar o Caboclo Malunguinho.",
+    "Performance: O Caboclo Malunguinho(2) e o Portal da Mata - O grupo de elementos performáticos (Caboclo Malunguinho e Portal da Mata - com costeiros sobre rodas que fazem parte da fantasia) se faz portal místico que abre os caminhos para Malunguinho diante do primeiro dos mundos, a Mata. Revela os espíritos que irão trabalhar pela proteção dos rebelados e a preservação dos encantamentos ancestrais.",
+    "1 - Destaque de Chão: Cristiano Morato 2 – Performance: João Victor",
+    "Grupo com Costeiros sobre rodas:",
+    "Portal da Mata"
+   ]
+  },
+  {
+   "titulo": "Ventre da Mata",
+   "tipo": "Ala 03- Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p164-152.webp",
+     "w": 247,
+     "h": 348
+    },
+    {
+     "src": "img/2025/viradouro/p164-153.webp",
+     "w": 405,
+     "h": 351
+    }
+   ],
+   "pagina": 164,
+   "texto": [
+    "Ao desencarnar, o espírito de João Batista manifesta-se como Caboclo no culto da Jurema sagrada, revelando a primeira das suas três faces espirituais. No matagal profundo, Malunguinho trabalha para curar as dores de todas as feridas. Entre folhas e penas, veste o manto dos encantados ancestrais para se tornar um deles.",
+    "Ciência dos Pajés",
+    "Ala 04 - Comunidae",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon",
+    "“De dia ele tá na folha, de noite tá espalhado”",
+    "(Ponto de Malunguinho)",
+    "Dono da sabedoria das ervas e das penas, o pajé traz consigo o poder da medicina indígena. É o conhecedor dos segredos de tudo que há entre a vida e a morte. É ele quem detém a magia da cura, a força dos encantados. Como Caboclo, Malunguinho é ungido pelos sábios xamãs. De dia, a luz refletida do Sol sobre as penas e cocares traz as cores vivas da Mata. No abrigo da noite, o segredo e os saberes das penas se revelam em forma da ave que tudo sabe, nos mistérios que habitam o Catucá.",
+    "Obs.: Alguns componentes conduzem costeiros sobre rodas representando corujas entre as folhas da mata."
+   ]
+  },
+  {
+   "titulo": "Folha do Catucá",
+   "tipo": "Ala 05 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p165-154.webp",
+     "w": 347,
+     "h": 509
+    },
+    {
+     "src": "img/2025/viradouro/p165-155.webp",
+     "w": 343,
+     "h": 457
+    }
+   ],
+   "pagina": 165,
+   "texto": [
+    "Segundo a tradição oral, Catucá era o nome dado a uma planta curativa que os indígenas cultivavam, sendo uma das sete cidades encantadas da Jurema. Essa planta deu nome ao Quilombo onde João Batista foi o último dos Malungos, líder dos refugiados. Nesse território de luta e abrigo espiritual, Malunguinho conhece os mistérios de tudo o que vive na natureza, habitando nela. Em cada ser da floresta, um protetor. Em cada folha, o segredo da cura. São energias de restauração que vivem dentro das folhagens das plantas sagradas.",
+    "A Encantada das Águas",
+    "Musa",
+    "Nome da musa: Thays Busson",
+    "Criação/Confecção: Tarcísio Zanon Do fundo dos rios do Catucá, surge a encantada das águas para proteger Malunguinho."
+   ]
+  },
+  {
+   "titulo": "Sentinelas da Mata",
+   "tipo": "Ala 06 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p166-157.webp",
+     "w": 217,
+     "h": 348
+    },
+    {
+     "src": "img/2025/viradouro/p166-158.webp",
+     "w": 360,
+     "h": 316
+    }
+   ],
+   "pagina": 166,
+   "texto": [
+    "Contra os inimigos, a força dos encantados. Pajés se conectavam com a energia dos viventes para afastar os que perseguiam os refugiados no quilombo. Agora Caboclo da Mata do Catucá, Malunguinho passa a invocar os poderes dos que defendem sua falange das tocaias. É a força da onça parda, sentinela da natureza, zeladora dos que invocam seu poder. Noite no Catucá e Gavião Preto",
+    "Personagens de chão",
+    "Personagens de chão: Valci Pelé e Vivi de Assis Criação/Confecção: Tarcísio Zanon Valci Pelé",
+    "(Coordenador da Ala de Passistas):",
+    "Noite no Catucá: Traz as cores da noite do quilombo, guiando os encantados gaviões pretos que sobrevoam a mata.",
+    "Vivi de Assis (Com a mesma fantasia das demais passistas femininas, ao lado do coordenador Valci Pelé)"
+   ]
+  },
+  {
+   "titulo": "Gavião Preto",
+   "tipo": "Ala 07 - Passistas",
+   "meta": [
+    "Responsavel pela ala: Valci Pelé",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p167-159.webp",
+     "w": 360,
+     "h": 304
+    },
+    {
+     "src": "img/2025/viradouro/p167-160.webp",
+     "w": 371,
+     "h": 495
+    }
+   ],
+   "pagina": 167,
+   "texto": [
+    "Segundo os caboclos, alguns espíritos da borda da mata se transmutavam em gavião preto para, do céu, vigiarem o território. Ave mística, é ele quem voa mais alto e enxerga mais longe para proteger o Catucá. Astuto, o gavião preto (também conhecido como urubutinga pelas populações indígenas) se movimenta nos céus e dança sobre o azul à espreita dos inimigos, tornandose um dos mais poderosos encantados da mata. Florada no Catucá",
+    "Guardiões do segundo casal",
+    "Responsavel pela ala:",
+    "Criação/Confecção: Tarcísio Zanon",
+    "Na temporada das flores, a mata transpira o colorido que brota do chão de luta na região onde floresceu o Catucá."
+   ]
+  },
+  {
+   "titulo": "À Espreita",
+   "tipo": "Rainha de bateria",
+   "meta": [
+    "Nome da rainha: Erika Januza",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p168-161.webp",
+     "w": 260,
+     "h": 347
+    },
+    {
+     "src": "img/2025/viradouro/p168-162.webp",
+     "w": 360,
+     "h": 420
+    }
+   ],
+   "pagina": 168,
+   "texto": [
+    "A grande ave do Catucá está à espreita para ajudar Malunguinho na defesa dos refugiados da Mata",
+    "Líder dos Caboclos",
+    "Mestre de Bateria",
+    "Mestre de bateria: Mestre Ciça",
+    "Criação/Confecção: Tarcísio Zanon É ele quem abre caminhos, faz a conexão dos humanos com as forças da natureza. Estrategista nas batalhas espirituais, comanda os tambores sagrados nos ritos de preparação para as lutas no Catucá."
+   ]
+  },
+  {
+   "titulo": "Estrepes no Caminho",
+   "tipo": "Ala 08 - Bateria",
+   "meta": [
+    "Responsavel pela ala: Mestre Ciça",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p169-163.webp",
+     "w": 261,
+     "h": 347
+    }
+   ],
+   "pagina": 169,
+   "texto": [
+    "“Reis Malunguinho seu portão de espinho Reis Malunguinho me bote estrepes no caminho Reis Malunguinho me tire estrepes no caminho”",
+    "Estrepes eram artefatos de combate comuns na região do Congo e Angola, território que deu João Batista à luta libertária. São armadilhas pontiagudas, colocadas na mata contra os inimigos. Da mesma forma que os estrepes, tambores também eram apreendidos como armas de guerra pelas forças que perseguiam os rebelados quilombolas. Ao reinar no Catucá, o Caboclo Malunguinho adquiriu a força mágica de retirar ou botar estrepes no caminho. Assim, nossa Furacão Vermelho e Branco chama os encantados para tirar ou botar estrepes na Avenida."
+   ]
+  },
+  {
+   "titulo": "Cipó de Japecanga",
+   "tipo": "Ala 09 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p170-164.webp",
+     "w": 242,
+     "h": 348
+    },
+    {
+     "src": "img/2025/viradouro/p170-165.webp",
+     "w": 387,
+     "h": 426
+    }
+   ],
+   "pagina": 170,
+   "texto": [
+    "Planta com ação medicinal, a japecanga concentra no cipó todo o poder curativo. Em língua Tupi, japecanga significa “fruto do cipó da casca seca”. É usado pelos pássaros da região da Zona da Mata para fazerem seus ninhos. Assim, tornam-se símbolo de força e proteção das matas e das casas de culto a Malunguinho.",
+    "Grupo Performático",
+    "Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon",
+    "Performance: Mestre da Miração / Grupo: Visão Mística – No Catimbó praticado na raiz, Malunguinho traz as cores e as penas do sobrenatural que guia seus seguidores pelos caminhos da cura. À frente dos encantados da Jurema, ele se manifesta como Mestre, abrindo os portais para segundo mundo, com seu séquito de ajuremados.",
+    "Performance:",
+    "1-Allan Oliveira (Mestre da Miração)",
+    "Grupo: Visão Mística"
+   ]
+  },
+  {
+   "titulo": "Fumaça do Cachimbo",
+   "tipo": "Ala 10 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p171-166.webp",
+     "w": 264,
+     "h": 347
+    },
+    {
+     "src": "img/2025/viradouro/p171-167.webp",
+     "w": 245,
+     "h": 339
+    }
+   ],
+   "pagina": 171,
+   "texto": [
+    "Malunguinho é o Rei, É o Braço Forte do Meu Juremá (Ponto de Malunguinho)",
+    "Do cachimbo da nação do Catimbó (que em Tupi significa fumaça de mato), sai a força da rama soprada no vento, fumaça de limpeza e descarrego. Os espíritos dos ancestrais indígenas trazem o catiço que vem do universo fumegante das ervas, abrindo os caminhos para o mundo da Jurema e o universo espiritual que se manifesta pelo poder dos sagrados vegetais.",
+    "Maracás",
+    "Ala 11 – Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon Além de Caboclo na Mata, Malunguinho é Mestre na Jurema. Ao balançar o maracá, nossos poetas evocam o axé que vive nas plantas."
+   ]
+  },
+  {
+   "titulo": "Miração",
+   "tipo": "Ala 12A – Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p172-168.webp",
+     "w": 239,
+     "h": 347
+    },
+    {
+     "src": "img/2025/viradouro/p172-169.webp",
+     "w": 405,
+     "h": 508
+    }
+   ],
+   "pagina": 172,
+   "texto": [
+    "O olhar que vem de dentro. A visão que revela a grandeza interior. Miração vem do verbo mirar, que remete às visões provocadas pela ingestão de ervas ou plantas, como a Jurema. Quem bebe da Jurema sagrada, conecta-se com a força de Malunguinho, agora manifestado como Mestre. Aquele que conduz pelo reino dos invisíveis e mostra os caminhos da cura. Em tons suaves, a fantasia também apresenta a estrela de sete pontas, símbolo magístico da perfeição, bastante presente nas casas de Jurema. Obs: Esta ala se prolonga após a quarta alegoria para dar continuidade ao conjunto visual formado neste setor.",
+    "Vinho da Erva Sagrada",
+    "Musa",
+    "Nome d musa: Lore Improta",
+    "Criação/Confecção: Tarcísio Zanon",
+    "Da bebida feita com a folha da Jurema, surge a cura para males do corpo e do espírito."
+   ]
+  },
+  {
+   "titulo": "Miração",
+   "tipo": "Ala 12B – Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p173-171.webp",
+     "w": 406,
+     "h": 337
+    }
+   ],
+   "pagina": 173,
+   "texto": [
+    "O olhar que vem de dentro. A visão que revela a grandeza interior. Miração vem do verbo mirar, que remete às visões provocadas pela ingestão de ervas ou plantas, como a Jurema. Quem bebe da Jurema sagrada, conecta-se com a força de Malunguinho, agora manifestado como Mestre. Aquele que conduz pelo reino dos invisíveis e mostra os caminhos da cura. Em tons suaves, a fantasia também apresenta a estrela de sete pontas, símbolo magístico da perfeição, bastante presente nas casas de Jurema. Obs: Esta ala se prolonga desde antes da quarta alegoria para dar continuidade ao conjunto visual formado neste setor.",
+    "Encantados nas Cidades da Jurema",
+    "Ala 13- Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon",
+    "Representam os seres de luz que habitam as sete cidades encantadas: Vajucá, Junçá, Manacá, Catucá, Angico, Aroeira e a própria Jurema. São os moradores do mundo dos encantados que arriam nas casas sagradas e que trazem a cura do mundo dos invisíveis."
+   ]
+  },
+  {
+   "titulo": "Mesas da Jurema",
+   "tipo": "Ala 14 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p174-172.webp",
+     "w": 240,
+     "h": 348
+    },
+    {
+     "src": "img/2025/viradouro/p174-173.webp",
+     "w": 406,
+     "h": 347
+    }
+   ],
+   "pagina": 174,
+   "texto": [
+    "“Malunguinho me afirme um ponto,",
+    "Malunguinho me abra a mesa",
+    "Eu quero um ponto nesta casa",
+    "Eu quero um ponto de defesa”",
+    "(Ponto de Malunguinho)",
+    "As taças transparentes dos rituais de mesa representam príncipes e princesas, encantados que habitam as sete cidades sagradas da Jurema e indicam os caminhos da luz. Malunguinho é orientador e Mestre do Catimbó que traz consigo entidades benfeitoras, mestres encantados que o acompanham nos trabalhos espirituais.",
+    "Grupo Performático",
+    "Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon Malunguinho também mora nas veredas que se cruzam. Como Exutrunqueiro, manifesta-se como o dono da chave que abre a fecha os portais das encantarias.",
+    "Performance:",
+    "Roberto Rodrigues"
+   ]
+  },
+  {
+   "titulo": "Encruzilhadas – A Chave Encantada",
+   "tipo": "Ala 15 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p175-174.webp",
+     "w": 244,
+     "h": 348
+    },
+    {
+     "src": "img/2025/viradouro/p175-175.webp",
+     "w": 360,
+     "h": 292
+    }
+   ],
+   "pagina": 175,
+   "texto": [
+    "Firmei meu ponto, sim, na Encruzilhada, sim...",
+    "(Ponto para Malunguinho)",
+    "Encruzilhada é o lugar para onde convergem estradas, ponto onde as possibilidades se apresentam. A quem do mal se proclama, a sina pode ser vagar do céu ao inferno, como consequência da postura diante das coisas do plano terreno. Guardião das trunqueiras e dos caminhos cruzados, Malunguinho detém o poder de abrir as portas dos encantes. Por isso, é chamado também de Exu-trunqueiro. A chave que um dia abriu tranca de senzala, hoje fecha o corpo dos aflitos.",
+    "Pedras de Curiaco",
+    "Casais mirins de MS e PB",
+    "Responsavel pela ala: Katia Paz",
+    "Criação/Confecção: Tarcísio Zanon As pedras de curiaco são oferendas a Exu-trunqueiro, na qualidade em que Malunguinho se manifesta. Do brilho colorido das mesas espirituais para a Avenida, os casais mirins da escola ofertam as pedras e o pavilhão a Malunguinho, manifestado como Exu-trunqueiro, aquele que abre caminhos e que também vive nas encruzilhadas."
+   ]
+  },
+  {
+   "titulo": "Brincantes da Encruza",
+   "tipo": "Grupo de Guarda dos Casais",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p176-176.webp",
+     "w": 353,
+     "h": 470
+    },
+    {
+     "src": "img/2025/viradouro/p176-177.webp",
+     "w": 229,
+     "h": 347
+    }
+   ],
+   "pagina": 176,
+   "texto": [
+    "Do terceiro mundo, o das Encruzilhadas, Malunguinho se apresenta e guia espiritualmente os folguedos da cultura popular pernambucana, como o Maracatu Rural. Muitos dos cablocos brincantes da Zona da Mata têm Malunguinho como protetor e guia espiritual.",
+    "Catimbozeira Raiz",
+    "Presidente da Ala das Baianas",
+    "Presidente da Ala das Baianas: Tia Cleia Criação/Confecção: Tarcísio Zanon O matriarcado é elemento fundante da Jurema, que tem nos feitiços preparados pelas líderes femininas uma grande força para proteção."
+   ]
+  },
+  {
+   "titulo": "Bruxarias Ibéricas",
+   "tipo": "Ala 16 - Baianas",
+   "meta": [
+    "Responsavel pela ala: Tia Cléia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p177-178.webp",
+     "w": 389,
+     "h": 490
+    },
+    {
+     "src": "img/2025/viradouro/p177-179.webp",
+     "w": 407,
+     "h": 431
+    }
+   ],
+   "pagina": 177,
+   "texto": [
+    "Malunguinho conhece as magias dos três mundos: Mata, Jurema e Encruzilhada. E seu culto traz ainda a herança ibérica da bruxaria, conhecimento místico que se cruza com os saberes indígenas e africanos. É a energia poderosa dessas entidades, zeladoras dos segredos das raízes, ervas e sementes, donas dos antigos encantamentos que se entrecruzam nos feitiços do mundo vegetal. As poderosas senhoras da magia vieram ao Brasil durante a dominação portuguesa no país e deixaram seus ensinamentos nas matas e sua contribuição para a cura dos enfermos. Assim, as baianas da Unidos do Viradouro trazem galhos na altura da cintura, simbolizando a encantaria feminina vinda da região da Península Ibérica. Com seus poderes sobrenaturais, forjam a força e a continuidade do culto à Malunguinho, representando no chapéu um assentamento à entidade, agora manifestada como Exu-trunqueiro.",
+    "Parlamento das Tramas",
+    "Musa",
+    "Nome da Musa: Bellinha Delfim",
+    "Criação/Confecção: Tarcísio Zanon É nas encruzilhadas que acontecem os encontros, as discussões e os consensos. São os pontos para onde convergem as tramas dos quilombos modernos."
+   ]
+  },
+  {
+   "titulo": "Coco de Gira",
+   "tipo": "Ala 17 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p178-181.webp",
+     "w": 406,
+     "h": 490
+    },
+    {
+     "src": "img/2025/viradouro/p178-182.webp",
+     "w": 356,
+     "h": 509
+    }
+   ],
+   "pagina": 178,
+   "texto": [
+    "Segundo os líderes da Jurema, antes de tacar fogo nos engenhos, Malunguinho reunia os seus companheiros para se confraternizar no Coco de Gira. O Coco é uma manifestação cultural popular, cujas melodias mais ágeis, não cadenciadas e letras concisas são, em boa parte, inspirados nos pontos da Jurema. A musicalidade do Coco se reflete nos corpos que dançam vestidos com flores e brilhos, na gira que circunda o sagrado em louvor a Malunguinho.",
+    "Calungas",
+    "Ala 18 - Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon As Calungas são bonecas que representam antepassados da comunidade de criação do Maracatu, mulheres em sua maioria. Em Pernambuco, Malunguinho é saudado nesse folguedo vibrante, que o reverencia por meio da corte de Calungas, vestidas no ouro de Oxum para saudar a deusa da beleza e do amor, no entrecruzamento de crenças que formam o culto a Malunguinho."
+   ]
+  },
+  {
+   "titulo": "Caboclinhos Sete Flechas",
+   "tipo": "Ala 19 - Comunidade",
+   "meta": [
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p179-183.webp",
+     "w": 363,
+     "h": 509
+    },
+    {
+     "src": "img/2025/viradouro/p179-184.webp",
+     "w": 359,
+     "h": 490
+    }
+   ],
+   "pagina": 179,
+   "texto": [
+    "Os caboclinhos são expressões pulsantes nas festas carnavalescas. Com seus cocares e penas, encenam o conhecimento profundo das ervas e das folhas. Na periferia do Recife, no bairro da Água Fria, o Caboclinho Sete Flechas, fundado por José Alfaiate, e continuado por Paulinho Sete Flechas, cultua Malunguinho e os líderes espirituais da Mata.",
+    "Cavalo Marinho – Mateus",
+    "Ala 20 – Comunidade",
+    "Responsavel pela ala: Harmonia",
+    "Criação/Confecção: Tarcísio Zanon",
+    "A brincadeira popular do Cavalo Marinho tem origem nos terreiros de chão batido, trazendo entre seus personagens Mateus, guardião da brincadeira. Cortador de cana, ele afasta as más energias e se veste como palhaço de cara pintada para entreter a plateia e louvar Malunguinho. E é com a vibração de Mateus do Cavalo Marinho que a ala dos Adolescentes chega para espalhar brincadeira pelos caminhos entrecruzados na fé e nas festas."
+   ]
+  },
+  {
+   "titulo": "Juremeiros",
+   "tipo": "Ala 21 – Vela Guarda",
+   "meta": [
+    "Responsavel pela ala: Seu Zeca",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p180-185.webp",
+     "w": 406,
+     "h": 352
+    },
+    {
+     "src": "img/2025/viradouro/p180-187.webp",
+     "w": 264,
+     "h": 352
+    }
+   ],
+   "pagina": 180,
+   "texto": [
+    "A Velha-guarda da Unidos do Viradouro presta uma homenagem aos que cultuam a Jurema Sagrada em todo o Brasil, reunidos sob o poder místico de Malunguinho, mensageiro dos três mundos, e “Reis” do Quilombo que vive em nós.",
+    "Bicho de Solta",
+    "Musa",
+    "Nome da musa: Jamilly Nzinga",
+    "Criação/Confecção: Tarcísio Zanon Entre as manifestações em louvor à Malunguinho, uma das mais importantes é “dar bicho de solta”, que consiste em soltar um galo preto na mata, como forma de devolver à natureza o bicho que não foi sacrificado."
+   ]
+  },
+  {
+   "titulo": "Malungueiros da Jurema (Homenagem à nação da Jurema)",
+   "tipo": "Grupo de Homenageados",
+   "meta": [
+    "Responsavel pela ala:",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p181-189.webp",
+     "w": 406,
+     "h": 327
+    }
+   ],
+   "pagina": 181,
+   "texto": [
+    "Os devotos e devotas da Jurema são os herdeiros de um culto ancestral que reúne valores como o respeito à natureza e a cura pela fumaça e pelas folhas.",
+    "Salve juremeiras e juremeiros de Pernambuco, do Nordeste e de toda a nação!"
+   ]
+  }
+ ],
+ "casais": [
+  {
+   "titulo": "Terreiro Viradouro",
+   "tipo": "1º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Rute Alves",
+    "Nome do Mestre-sala: Julinho Nascimento"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p196-191.webp",
+     "w": 562,
+     "h": 475
+    }
+   ],
+   "pagina": 196,
+   "texto": [
+    "A Unidos do Viradouro tem assentamento feito ao Orixá do fogo e da justiça. Sob o axé do pavilhão de mãos unidas, o nosso território sagrado se abre para erguer a bandeira em nome da reparação ao último Malunguinho, cujo nome era João Batista, santo sincretizado com Xangô.",
+    "A energia de orixá justiceiro se faz presente na força e no vigor do casal, que mantém a elegância e altivez da dança tradicional do mestre-sala e da porta-bandeira.",
+    "Com base em passos característicos do bailado, sem se furtar de inserir, de forma orgânica, movimentos inspirados em manifestações da cultura popular e afro-religiosas, Julinho e Rute seguem uma linha reverente ao símbolo máximo da nossa agremiação.",
+    "Chão riscado, pavilhão desfraldado! Está aberto o terreiro Viradouro para contar a saga de Malunguinho, o Mensageiro de Três Mundos!"
+   ]
+  },
+  {
+   "titulo": "Flor de Caeté",
+   "tipo": "2º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Amanda Poblete",
+    "Nome do Mestre-sala: Thiaguinho Mendonça"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p197-192.webp",
+     "w": 562,
+     "h": 475
+    }
+   ],
+   "pagina": 197,
+   "texto": [
+    "Erguidos na Mata Atlântica, vegetação que compõe a Zona da Mata pernambucana, os mocambos do Catucá viam explodir as cores do Caeté. O segundo casal de mestre-sala e porta-bandeira, inspirado nas formas estilizadas dessa flor nativa, exala a exuberância de um território místico de onde as forças espirituais trabalham pela manutenção vital da mata."
+   ]
+  },
+  {
+   "titulo": "O Encantado do Catucá",
+   "tipo": "3º Casal",
+   "meta": [
+    "Nome da Porta-bandeira: Duda Martins",
+    "Nome do Mestre-sala: João de Oliveira"
+   ],
+   "imagens": [
+    {
+     "src": "img/2025/viradouro/p198-193.webp",
+     "w": 562,
+     "h": 475
+    }
+   ],
+   "pagina": 198,
+   "texto": [
+    "Fugitivo do cativeiro, João Batista atravessou a boca da mata e se entocou entre as árvores. Assim, ele se encantou no Catucá. Seus passos agora passam a riscar no chão a força e o destemor das almas rebeladas. Obs: Em alguns momentos, de forma não obrigatória, um componente poderá descer da alegoria e interagir com o terceiro casal de mestre-sala e porta-bandeira."
+   ]
+  }
+ ],
+ "samba": {
+  "ficha": [
+   "Ficha Técnica Samba-enredo",
+   "Presidente da ala dos compositores: Dona Greide Moreno",
+   "Total de Componentes da ala dos compositores: 70",
+   "Autores do samba: Paulo César Feital, Inácio Rios, Marcio André Filho, Igor Federal, Vaguinho, Vitor Lajas e Chanel."
+  ],
+  "autores": "Paulo César Feital, Inácio Rios, Marcio André Filho, Igor Federal, Vaguinho, Vitor Lajas e Chanel.",
+  "interprete": "",
+  "letra": [
+   "ACENDA TUDO QUE FOR DE ACENDER",
+   "DEIXA A FUMAÇA ENTRAR",
+   "SOBÔ NIRÊ MAFÁ, SOBÔ NIRÊ!",
+   "EVOCO, DESPERTO NAÇÃO COROADA",
+   "NÃO TEMO O INIMIGO",
+   "GALOPO NA ESTRADA, A NOITE É ABRIGO",
+   "TRANSBORDO A REVOLTA DOS MAIS OPRIMIDOS",
+   "EU SOU CABOCLO DA MATA DO CATUCÁ!",
+   "EU SOU PAVOR CONTRA A TIRANIA!",
+   "DAS MATAS, O ENCANTADO",
+   "CACHIMBO JÁ FOI FACÃO AMOLADO",
+   "SALVE A RAIZ DO JUREMÁ!",
+   "Ê, JUREMEIRO! CURANDEIRO, Ó!",
+   "VINHO DA ERVA SAGRADA EU VIRO NUM GOLE SÓ",
+   "CATIÇO SUSTENTA O ZELOSO GUARDIÃO",
+   "TRAGO A FORÇA DA JUREMA NÃO MEXE COMIGO, NÃO!",
+   "ENTRE A VIDA E A MORTE, ENCANTARIAS",
+   "NAS VEREDAS DA ENCRUZA, PROTEÇÃO",
+   "O ESTANDARTE DA SORTE É QUEM ME GUIA",
+   "ALUMIA MINHA PROCISSÃO",
+   "DO PARLAMENTO DAS TRAMAS",
+   "PARA OS QUILOMBOS MODERNOS",
+   "A QUEM DO MAL SE PROCLAMA, LEVO DO CÉU PRO INFERNO",
+   "TOCA O ALUJÁ LIGEIRO, TEM COCO DE GIRA PRA SER INVOCADO",
+   "KAÔ, CONSAGRADO!",
+   "REIS MALUNGUINHO, ENCARNADO, PERNAMBUCANO MENSAGEIRO BRAVIO",
+   "O REI DA MATA QUE MATA QUEM MATA O BRASIL! (BIS)",
+   "A CHAVE DO CATIVEIRO",
+   "VIRADO NO EXU TRUNQUEIRO",
+   "VIRADOURO É CATIMBÓ! VIRADOURO É CATIMBÓ!",
+   "EU TENHO CORPO FECHADO, FECHADO TENHO MEU CORPO",
+   "PORQUE NUNCA ANDO SÓ"
+  ],
+  "notas": [],
+  "justificativa": [
+   "ACENDA TUDO QUE FOR DE ACENDER",
+   "DEIXA A FUMAÇA ENTRAR",
+   "SOBÔ NIRÊ MAFÁ, SOBÔ NIRÊ!",
+   "O samba se inicia trazendo uma atmosfera mística através da combinação de imagens sensoriais, como fogo e fumaça. O ato de “Acender tudo que for de acender” remete as velas, ervas e defumações usadas durante os rituais espirituais, especialmente os ligados às práticas da Jurema, onde Malunguinho é evocado e atraído pela “fumaça” e saudado através do dialeto ritualístico “Sobô Nirê Mafá”. A repetição da expressão de saudação ao Reis Malunguinho (“Sobô Nirê”), se apresenta como um elemento fundamental para a intensificação da energia espiritual, criação de vínculo com as entidades e fortalecimento do ato tal qual nos pontos tradicionais de Malunguinho. EVOCO, DESPERTO NAÇÃO COROADA",
+   "NÃO TEMO O INIMIGO",
+   "GALOPO NA ESTRADA",
+   "A NOITE É ABRIGO",
+   "TRANSBORDO A REVOLTA DOS MAIS OPRIMIDOS",
+   "“Evoco, desperto nação coroada/Não temo inimigo” faz referência ao chamado espiritual que Malunguinho recebe da nação coroada de Xangô. Ao despertar, Malunguinho se mostra bravo e resistente diante dos desafios enfrentados pelos oprimidos, especialmente por povos afro-indígenas, sem temer o inimigo. “Galopo na estrada / A noite é abrigo” utiliza metáforas de movimento e proteção, representando a vida dos quilombolas, que encontravam na mata refúgio e resistência. “Transbordo a revolta dos mais oprimidos” sintetiza o papel de Malunguinho como símbolo de combate contra a tirania e a opressão, além de carregar forte carga emocional e política, condensando o sentimento de luta.",
+   "EU SOU CABOCLO DA MATA DO CATUCÁ!",
+   "EU SOU PAVOR CONTRA A TIRANIA!",
+   "DAS MATAS, O ENCANTADO",
+   "CACHIMBO JÁ FOI FACÃO AMOLADO",
+   "SALVE A RAIZ DO JUREMÁ!",
+   "“Eu sou caboclo da mata do Catucá” é uma referência direta a Malunguinho, líder do quilombo do Catucá erguido em regiões da mata de Pernambuco; e reforça sua identidade como protetor das matas e símbolo de liberdade. “Eu sou pavor contra a tirania!” traduz sua luta contra a opressão e seu papel como resistência frente à escravidão e à colonização. “Das matas, o encantado” conecta Malunguinho ao universo místico, evidenciando sua transformação em uma entidade espiritual reverenciada na Jurema. “Cachimbo já foi facão amolado” é uma metáfora poderosa que representa a transição da luta física para a espiritual, onde o cachimbo, símbolo de sabedoria e proteção, substitui a arma de combate, unindo passado e presente em uma síntese poética da luta e sabedoria. “Salve a raiz do Juremá!” exalta a Jurema como base espiritual e cultural, reforçando o respeito às tradições afro-indígenas.",
+   "Ê, JUREMEIRO! CURANDEIRO, Ó!",
+   "VINHO DA ERVA SAGRADA EU VIRO NUM GOLE SÓ",
+   "CATIÇO SUSTENTA O ZELOSO GUARDIÃO",
+   "TRAGO A FORÇA DA JUREMA",
+   "NÃO MEXE COMIGO, NÃO!",
+   "“Ê, Juremeiro! Curandeiro, ó!” reverencia os praticantes da Jurema, que atuam como curandeiros e detentores de saberes ancestrais, que fazem uso ritualístico da bebida sagrada da Jurema (vinho) e das oferendas (Catiço – paralelo ao ebó em outras religiões de matriz africana) como instrumentos fundamentais para o fortalecimento da sua proteção espiritual. “Trago a força da Jurema/Não mexe comigo não!” reforça a autodefesa espiritual e a força protetora que emana de Malunguinho e da tradição da Jurema.",
+   "ENTRE A VIDA E A MORTE, ENCANTARIAS",
+   "NAS VEREDAS DA ENCRUZA, PROTEÇÃO",
+   "O ESTANDARTE DA SORTE É QUEM ME GUIA",
+   "ALUMIA MINHA PROCISSÃO",
+   "“Entre a vida e a morte, encantarias” destaca a dualidade do mundo físico e espiritual, um tema central no contexto das encantarias e das entidades protetoras da Jurema. “Nas veredas da encruza, proteção” alude às encruzilhadas, locais simbólicos de transição e conexão espiritual, onde se busca proteção e orientação, reforçando através de metáforas a ligação entre o sagrado e o cotidiano. “O estandarte da sorte é quem me guia” traz a ideia de fé e proteção guiada, simbolizada pelo estandarte, que representa tanto a espiritualidade quanto a liderança de Malunguinho. “Alumia minha procissão” é uma súplica poética que evoca luz, orientação e força coletiva, refletindo o espírito de devoção e resistência do enredo.",
+   "DO PARLAMENTO DAS TRAMAS",
+   "PARA OS QUILOMBOS MODERNOS",
+   "A QUEM DO MAL SE PROCLAMA, LEVO DO CÉU PRO INFERNO Essa estrofe estabelece uma ponte entre passado e presente, conectando a resistência histórica dos quilombos às lutas contemporâneas contra a opressão. “Do parlamento das tramas” faz alusão às intrigas e injustiças arquitetadas nas esferas de poder, reforçando o papel de resistência diante das forças dominantes. “Para os quilombos modernos” celebra a permanência do espírito quilombola, que, mesmo em novos contextos urbanos e sociais (a própria Escola de Samba), continua a ser um símbolo de liberdade e resistência. “A quem do mal se proclama, levo do céu pro inferno” é uma afirmação forte e combativa, representando o enfrentamento direto contra aqueles que perpetuam a opressão e a injustiça, trazendo uma dualidade forte, conectada às lutas espirituais e materiais. TOCA O ALUJÁ LIGEIRO, TEM COCO DE GIRA PRA SER INVOCADO KAÔ, CONSAGRADO!",
+   "Dentre as diversas maneiras de cultuar a jurema, observa-se o “Coco de Gira” e toque de “Alujá Ligeiro” (toque característico de Xangô para Malunguinho, mais rápido e não cadenciado) para permitir a consagração de Malunguinho pela nação coroada de Xangô. O verso “Kaô, Consagrado!” reforça o respeito e presença de Xangô nestes rituais, através do uso de saudação tradicional a este orixá que é representado e saudado através de sua expressão em dialeto “Kaô”. REIS MALUNGUINHO, ENCARNADO, PERNAMBUCANO MENSAGEIRO BRAVIO O REI DA MATA QUE MATA QUEM MATA O BRASIL! (BIS)",
+   "“Reis Malunguinho, encarnado, pernambucano mensageiro bravio” destaca a identidade de Malunguinho como um líder espiritual poderoso, oriundo de Pernambuco. Ele é apresentado como um \"mensageiro bravio\", um emissário que carrega a força da resistência e da luta, refletindo a sua posição como símbolo de liderança e proteção. A aliteração no verso “O rei da mata que mata quem mata o Brasil!” reforça o papel de Malunguinho como protetor do Brasil, ligado à natureza e à justiça. A metáfora de \"matar quem mata o Brasil\" sugere uma ação direta contra aqueles que ameaçam o país e seu povo, destacando a justiça e a defesa dos oprimidos. A frase também sugere uma figura forte e imbatível, capaz de eliminar as ameaças que assolam a nação. A repetição da ideia de \"matar quem mata o Brasil\" estabelece uma ideia de justiça implacável. A CHAVE DO CATIVEIRO",
+   "VIRADO NO EXU TRUNQUEIRO",
+   "VIRADOURO É CATIMBÓ! VIRADOURO É CATIMBÓ!",
+   "EU TENHO CORPO FECHADO, FECHADO TENHO MEU CORPO PORQUE NUNCA ANDO SÓ",
+   "O conceito de \"chave do cativeiro\" remete à ideia de libertação e quebra de correntes, uma metáfora para a luta pela liberdade, tanto física quanto espiritual, se alinhando diretamente à mensagem de Malunguinho como um líder que liberta os oprimidos. Durante o processo de libertação, nos pontos onde se cruzam os mistérios e celebrações, Malunguinho se apresenta como “Exu Trunqueiro”, que é sinônimo de proteção e habilidade de manipular os caminhos e as energias espirituais e cotidianas. Ao exclamar que a “Viradouro é Catimbó!”, associa-se diretamente a conexão ancestral e espiritual que a Viradouro tem, tal qual àquelas obtidas nos rituais de Catimbó, uma prática religiosa popular que mescla elementos das tradições indígenas e afro-brasileiras, como a fumaça de cachimbos que permitem o triunfo de Malunguinho como Mestre. A repetição da frase “Viradouro é Catimbó!” e “Fechado tenho o meu corpo” se apresentam, respectivamente, como um ato de consagração e confirmação, a exemplo das repetições adotadas em pontos tradicionais de Malunguinho cantados em rituais afro-brasileiros. “Eu tenho corpo fechado, fechado tenho meu corpo / Porque nunca ando só” transmite uma ideia de proteção espiritual intensa e constante que afasta qualquer mal.",
+   "JUSTIFICATIVA DA MELODIA",
+   "UMA MELODIA VALENTE, MÍSTICA, SÉRIA E PODEROSA, CAPAZ DE TRANSFORMAR DOR EM RESISTÊNCIA!",
+   "O samba, TODO EM TONALIDADE MENOR, transmite uma atmosfera de força, ancestralidade, misticidade, seriedade e poder, essencial para representar Malunguinho, entidade libertária dos oprimidos. Há uma melancolia que remete às dificuldades enfrentadas aos povos afro-indígenas no Brasil, que ao ser combinada com a batida rítmica pulsante característica do samba-enredo cria uma sensação de convocação para a luta, que transforma dor em resistência.",
+   "Os desenhos melódicos foram concebidos para garantir o perfeito entrosamento com a letra, permitindo que as palavras encaixem naturalmente na melodia, sem forçar acentuações ou truncar o canto, proporcionando fluidez e cadência, bem como favorecendo o canto coletivo e a integração com a bateria.",
+   "A melodia apresenta variações harmônicas criativas, com uso de modulações e contrapontos, que evitam a monotonia e mantêm o interesse ao longo da execução. O samba possui passagens que valorizam a performance dos desfilantes, com trechos que permitem a explosão de energia e momentos de respiro melódico, criando uma dinâmica perfeita para o desfile.",
+   "ACENDA TUDO QUE FOR DE ACENDER",
+   "DEIXA A FUMAÇA ENTRAR",
+   "SOBÔ NIRÊ MAFÁ, SOBÔ NIRÊ!",
+   "A melodia adotada nesta estrofe cria uma sensação de evocação. Os versos desta estrofe possuem uma métrica fluida, que se encaixa perfeitamente no desenho melódico. O intervalo melódico usado durante a saudação “Sobô Nirê Mafá, Sobô Nirê!” cria um efeito de convocação, facilitando a explosão vocal e a participação da comunidade, essencial no desfile. A simplicidade e a repetição do dialeto tornam a estrofe fácil de ser cantada e memorizada, enquanto sua entonação incentiva movimentos de dança que imitam gestos rituais, como o ato de acender e defumar. EVOCO, DESPERTO NAÇÃO COROADA",
+   "NÃO TEMO O INIMIGO",
+   "GALOPO NA ESTRADA, A NOITE É ABRIGO",
+   "TRANSBORDO A REVOLTA DOS MAIS OPRIMIDOS",
+   "A métrica da estrofe é bem trabalhada, permitindo que cada verso se encaixe com naturalidade na melodia. As variações rítmicas acompanham o tom narrativo e emocional do texto, alternando entre momentos mais suaves (“Galopo na estrada”) e explosivos (“Transbordo a revolta dos mais oprimidos”). Os versos curtos e marcantes facilitam a condução rítmica, permitindo que a bateria explore variações sem comprometer a fluidez. A melodia dessa estrofe é construída de maneira acessível e envolvente, com linhas melódicas que favorecem a participação do canto coletivo. O ritmo dinâmico e fluido permite uma dança contínua, especialmente nos trechos que evocam movimento, como “Transbordo a revolta dos mais oprimidos”.",
+   "EU SOU CABOCLO DA MATA DO CATUCÁ!",
+   "EU SOU PAVOR CONTRA A TIRANIA!",
+   "DAS MATAS, O ENCANTADO",
+   "CACHIMBO JÁ FOI FACÃO AMOLADO",
+   "SALVE A RAIZ DO JUREMÁ!",
+   "A melodia acompanha a força narrativa da letra, com uma base rítmica cadenciada que sustenta os versos de maneira marcante. O uso de frases afirmativas como “Eu sou caboclo” e “Eu sou pavor” encaixa perfeitamente em desenhos melódicos ascendentes, que reforçam a força e a autoridade do personagem. As pausas naturais entre as frases criam momentos de respiro, destacando ainda mais o poder dos versos. A melodia conduzida por essa estrofe favorece movimentos coreografados que remetam à força e à espiritualidade de Malunguinho. Ê, JUREMEIRO! CURANDEIRO, Ó!",
+   "VINHO DA ERVA SAGRADA EU VIRO NUM GOLE SÓ",
+   "CATIÇO SUSTENTA O ZELOSO GUARDIÃO",
+   "TRAGO A FORÇA DA JUREMA NÃO MEXE COMIGO, NÃO!",
+   "A melodia traduz com beleza e autenticidade a espiritualidade e os rituais da Jurema, com cadência que realça a solenidade dos versos e pausas estratégicas que dão ênfase a expressões de maior impacto, como “Não mexe comigo, não!”. As variações melódicas acompanham o tom espiritual e conferem uma atmosfera envolvente e mística. A repetição em “Ê, juremeiro! Curandeiro, ó!” é um convite natural ao canto coletivo, sendo de fácil memorização. Além disso, o ritmo contagiante favorece passos marcados e movimentos que remetem a rituais, valorizando a expressão corporal dos desfilantes.",
+   "ENTRE A VIDA E A MORTE, ENCANTARIAS",
+   "NAS VEREDAS DA ENCRUZA, PROTEÇÃO",
+   "O ESTANDARTE DA SORTE É QUEM ME GUIA",
+   "ALUMIA MINHA PROCISSÃO",
+   "A melodia dessa estrofe é construída de maneira a manter a mística e a solenidade da letra observada na estrofe anterior. O ritmo mantém a cadência tradicional do samba-enredo, mas incorpora variações que sugerem uma atmosfera de devoção e espiritualidade. A melodia convida a participação do público e da comunidade a uma procissão ritualística.",
+   "DO PARLAMENTO DAS TRAMAS",
+   "PARA OS QUILOMBOS MODERNOS",
+   "A QUEM DO MAL SE PROCLAMA, LEVO DO CÉU PRO INFERNO A estrutura melódica da estrofe reflete a força e a intensidade da letra, com frases marcadas que permitem uma interpretação enfática pelos intérpretes e pelos desfilantes. O contraste entre a suavidade inicial de “Do parlamento das tramas” e o tom mais vigoroso em “levo do céu pro inferno” cria um dinamismo melódico que mantém a atenção e enfatiza a mensagem da estrofe. O compasso permite tanto a clareza na articulação das palavras quanto o destaque rítmico. Os desfilantes podem expressar a intensidade do texto com movimentos coreografados que reforcem o confronto entre resistência e opressão.",
+   "TOCA O ALUJÁ LIGEIRO, TEM COCO DE GIRA PRA SER INVOCADO KAÔ, CONSAGRADO!",
+   "A melodia dessa estrofe segue uma linha ritmada e energética, que combina perfeitamente com o tema de invocação e celebração. A melodia permite uma execução rápida e marcada, sendo dividida e inspirada nos tradicionais toques de alujá ligeiro – toque característico de Xangô para Malunguinho, mais rápido e não cadenciado. A sequência melódica favorece o crescimento das palavras “Toca o Alujá ligeiro, tem coco de gira pra ser invocado”, com uma progressão que dá ênfase à urgência da invocação, enquanto “Kaô, consagrado!” se encerra com um tom reverente, destacando o aspecto sacro da saudação.",
+   "REIS MALUNGUINHO, ENCARNADO, PERNAMBUCANO MENSAGEIRO BRAVIO O REI DA MATA QUE MATA QUEM MATA O BRASIL! (BIS)",
+   "A melodia dessa estrofe é construída de maneira a enfatizar a força das palavras e o impacto de cada frase, trazendo a origem e força de Malunguinho. O ritmo é marcante e convida à expressão corporal dos desfilantes, que podem acompanhar com passos firmes e movimentos que refletem ritmos pernambucanos.",
+   "A melodia reforça o caráter heroico e imponente do “falso refrão” “O rei da mata que mata quem mata o Brasil!” com uma cadência ascendente e vibrante, criando uma sensação de grandeza e poder. As pausas estratégicas nas palavras “que mata quem mata o Brasil” permitem que a melodia ganhe mais força, enfatizando a mensagem de justiça e luta. A transição suave entre os versos e o “falso refrão” (BIS) cria uma progressão natural, mantendo a tensão e a energia ao longo da estrofe. A repetição do “falso refrão” acentua a importância da mensagem, tornando a melodia ainda mais marcante e permitindo que o público e os desfilantes participem ativamente do momento, cantando em coro.",
+   "A CHAVE DO CATIVEIRO",
+   "VIRADO NO EXU TRUNQUEIRO",
+   "VIRADOURO É CATIMBÓ! VIRADOURO É CATIMBÓ!",
+   "EU TENHO CORPO FECHADO, FECHADO TENHO MEU CORPO PORQUE NUNCA ANDO SÓ",
+   "A melodia é criada para refletir o tom vibrante e protetor da letra, com uma cadência de um grito de guerra ou de oração, algo que dá vida e energia ao tema de luta e proteção espiritual. O compasso permite que cada elemento seja destacado. O ritmo de “Viradouro é Catimbó!” é enfatizado para destacar a associação entre a escola de samba e o poder espiritual que vem das raízes e das práticas religiosas. A frase “Eu tenho corpo fechado” segue uma linha melódica que aumenta em intensidade, reforçando a ideia de proteção e poder pessoal. As repetições de “Viradouro é Catimbó!” e “Eu tenho corpo fechado”, tal qual observadas em pontos cantados em cultos catimbójurema, tornam a melodia simples de acompanhar, favorecendo a participação ativa do público e dos desfilantes. O ritmo, ao mesmo tempo forte e fluido, permite que os desfilantes se movam com liberdade, incorporando elementos de dança que expressam tanto a força espiritual quanto a energia do samba."
+  ]
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Mestre Ciça",
+   "Outros Diretores de Bateria",
+   "Marquinho, Romildo, Mauro, Monique, Marquinho Passos, Pierre, Juan, Guilherme, Ana Beatriz,",
+   "Leandro e Mateus Pestana.",
+   "Total de Componentes da Bateria",
+   "282 (duzentos e oitenta e dois ritmistas)",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Reco-Reco",
+   "Ganzá",
+   "12",
+   "12",
+   "15",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "118",
+   "40",
+   "28",
+   "Alfaia",
+   "Agogô",
+   "Cuíca",
+   "Chocalho",
+   "Atabaque",
+   "2",
+   "2",
+   "24",
+   "24",
+   "6",
+   "ESCLARECIMENTO MUSICAL",
+   "Com um elenco de 282 ritmistas (alguns deles tocando mais que um instrumento em momentos",
+   "diferentes do samba), distribuídos conforme o quadro informado na ficha técnica, a orquestra",
+   "percussiva Furacão Vermelho e Branco de Mestre Ciça, há 36 anos no comando de baterias no",
+   "Carnaval carioca, vem para mais uma vez mostrar seu vigor e técnica na Sapucaí.",
+   "Ao longo de toda a carreira do nosso Mestre, as convenções têm como marca uma total integração",
+   "ao enredo, tornando, assim, também a Furacão Vermelho e Branco narradora das histórias contadas",
+   "na Passarela do Samba.",
+   "Em 2025 não será diferente.",
+   "Para este Carnaval, poderão ser apresentadas até quatro bossas, todas fiéis às características da",
+   "agremiação, do Mestre Ciça e do próprio enredo, buscando sempre um alto nível técnico musical,",
+   "além de respeitar o balanço e a síncope características do verdadeiro samba.",
+   "Assim, destacamos as bossas (não obrigatórias): (1) Do refrão do meio (“Ê, juremeiro, curandeiro,",
+   "oh...”) com a participação de todos os naipes.",
+   "As demais bossas, caso executadas, poderão ou não vir em sequência. Em (2) “Toca o Alujá Ligeiro",
+   "Tem Coco de gira pra ser evocado”, é feita uma referência ao Alujá Ligeiro, toque de evocação a",
+   "Xangô especificamente para Malunguinho. Em (3) “Reis Malunguinho, encarnado...”, há a",
+   "participação de alfaias, instrumento típico do maracatu pernambucano, com uma sonoridade",
+   "orgânica e plenamente encaixada no contexto melódico do samba. No refrão de cabeça (4) “A chave",
+   "do cativeiro, Virado no Exu-trunqueiro, Viradouro é Catimbó”, a bossa é uma saudação aos",
+   "juremeiros por meio de uma batida que remete aos pontos de Catimbó, dando um suingue próprio",
+   "e ainda mais balanço a esse trecho do samba.",
+   "A limpeza dos naipes é outra característica a ser destacada, bem como os desenhos de tamborins,",
+   "marcados pela fluidez e encaixe dentro da melodia. Destaque também para as subidas de tamborim",
+   "(ora de 3, ora de 1).",
+   "Com foco no apuro rítmico, a Furacão Vermelho e Branco desfila com vibração, sem abrir mão de",
+   "proporcionar total conforto ao canto coletivo e à dança do corpo brincante da escola, adequando-se",
+   "ao ritmo e ao sentimento aguerrido e valente do personagem principal do enredo, Malunguinho."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Jefferson Coutinho, Marcos Mendes e Dudu Falcão",
+   "Outros Diretores de Harmonia",
+   "Igor Modesto, Michell Bvermil, César Lima, Hélio Alves, Paulinho Lins, Nélio Azevedo, Gilberto",
+   "Gonzales, Daniele Martins, Romeu Lima, Rodrigo Baeta, Julio Cesar, Daniele Assad, Gabriel",
+   "Sequeira,Wendell Eleuthério, Rui Mendes, Leonardo Morais, Karla Mendonça, Victor Souza,",
+   "Laerte Tinoco e Andreia Serique",
+   "Total de Componentes da Direção de Harmonia",
+   "72 (setenta e dois)",
+   "Puxador(es) do Samba-Enredo",
+   "Wander Pires",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Hugo Bruno (Cavaco Afinação Bandolim), Roberto Migans (Cavaco) e Rodrigo Araújo (Violão 7",
+   "Cordas)",
+   "Direção Musical:",
+   "Hugo Bruno",
+   "Cantores de apoio:",
+   "- Guto",
+   "- Debora Cruz",
+   "- Luana Mahara",
+   "- Rafael Santos",
+   "- Roger Linhares",
+   "- Vandinho Pires",
+   "Músicos:",
+   "Hugo Bruno",
+   "Roberto Migans",
+   "Rodrigo Araújo"
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Jefferson Coutinho, Marcos Mendes e Marcio Moura (Direção Artística)",
+   "Outros Diretores de Evolução",
+   "Igor Modesto, Michell, César Lima, Paulinho Lins, Nélio, Gilberto, Jonathan, Romeu, Alexandre",
+   "Pequeno, Rodrigo Baeta, Dani Assad, Rui Mendes e Wendell.",
+   "Total de Componentes da Direção de Evolução",
+   "72 (setenta e dois)"
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Priscilla Mota e Rodrigo Negri",
+   "Coreógrafo(a) e Diretor(a)",
+   "Priscilla Mota e Rodrigo Negri",
+   "Total de Componentes da",
+   "Minimo de Componentes",
+   "Comissão de Frente",
+   "15",
+   "10",
+   "(quinze)",
+   "(dez)",
+   "Mazimo de Componentes",
+   "15",
+   "(quinze)",
+   "Nome da Comissão de Frente: Sobô Nirê Mafá",
+   "A saudação a Malunguinho é única, como singular é tudo o que o cerca. Não há uma tradução",
+   "literal para esta invocação, que se manifesta como um chamado para João Batista, o derradeiro",
+   "líder do Catucá, revelar a força da ancestralidade mística que o acompanha.",
+   "Pois que ele mesmo o faça!",
+   "“Não vai ter mais cativeiro!",
+   "Reuni a falange de malungos que vieram me acompanhar.",
+   "Eu chamei um, chamei dois e chamei três,",
+   "Chamei ‘todos’ de uma vez.",
+   "Pra comigo ‘batalhar’!1",
+   "Irmãos que vieram comigo na travessia...",
+   "...e que se juntaram para se rebelar contra o poder dos tiranos.",
+   "Sobrevivi à opressão do canavial.",
+   "Recuperei a liberdade que me roubaram.",
+   "Da coragem de enfrentar algoz, fiz da chave meu amuleto protetor.",
+   "O Pajé foi meu guia.",
+   "A mata, abrigo e templo.",
+   "A Jurema, alimento.",
+   "A fumaça, visão.",
+   "E tudo, enfim, se revelou...",
+   "O encanto se manifestou em mim.",
+   "Vi os segredos do lado de lá.",
+   "Fui curado de toda dor.",
+   "E arriei neste terreiro para cantar minha saga.",
+   "Hoje, os quilombos modernos sustentados pelo Catimbó são meu novo refúgio.",
+   "Ali minha história se conservou feito semente plantada no espírito.",
+   "Coroado no poder da Jurema, eu vim para desforrar o passado.",
+   "Pelos irmãos que se foram.",
+   "Pelas almas sequestradas.",
+   "Pelas matas saqueadas.",
+   "Sou Malunguinho!",
+   "Trago a chama da justiça contra os covardes.",
+   "É HORA DE REPARAÇÃO!!",
+   "(Sobô Nirê Mafá)”",
+   "1 Trecho adaptado de um ponto de Jurema: “Setenta anos passei no pé da Jurema / Eu não tenho",
+   "pena de quem me deseja o mal / Se eu me zangar taco fogo no rochedo / Meu cachimbo é meu",
+   "segredo / Agora vou me vingar / Eu chamei um, chamei dois, eu chamei três / Chamei sete de",
+   "uma vez / Pra comigo trabalhar”.",
+   "Elemento Alegórico:",
+   "Veredas de Malunguinho"
+  ],
+  "profissionais": []
+ },
+ "links": {},
+ "noite": "domingo",
+ "noiteNome": "Domingo",
+ "ordem": 3,
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+}

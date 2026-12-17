@@ -1,0 +1,188 @@
+{
+ "ano": 2009,
+ "fonte": "LIESA – Livro Abre-Alas 2009",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "imperio-serrano",
+     "nome": "Império Serrano",
+     "enredo": "A Lenda das Sereias e os Mistérios do Mar",
+     "carnavalesco": "Márcia Lage",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2009/imperio-serrano/capa.webp",
+     "ordem": 1,
+     "nAlas": 31,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Voilá, Caxias! Para sempre Liberté, Egalité, Fraternité, Merci beaucoup, Brésil! Não tem de quê!",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2009/grande-rio/capa.webp",
+     "ordem": 2,
+     "nAlas": 37,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Neste Palco da Folia é Minha Vila que Anuncia: Theatro Municipal, a Centenária Maravilha",
+     "carnavalesco": "Alex de Souza e Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2009/vila-isabel/capa.webp",
+     "ordem": 3,
+     "nAlas": 34,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "A Mocidade apresenta: Clube Literário – Machado de Assis e Guimarães Rosa... Estrelas em poesia!",
+     "carnavalesco": "Cláudio Cavalcante (cebola)",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2009/mocidade/capa.webp",
+     "ordem": 4,
+     "nAlas": 41,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "No Chuveiro da Alegria, quem banha o corpo, lava a alma na folia",
+     "carnavalesco": "Alexandre Louzada, Fran Sérgio, Laíla e Ubiratan Silva",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2009/beija-flor/capa.webp",
+     "ordem": 5,
+     "nAlas": 60,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Tijuca 2009: Uma Odisséia Sobre o Espaço",
+     "carnavalesco": "Luiz Carlos Bruno",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2009/unidos-da-tijuca/capa.webp",
+     "ordem": 6,
+     "nAlas": 38,
+     "nAlegorias": 7
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "porto-da-pedra",
+     "nome": "Unidos do Porto da Pedra",
+     "enredo": "Não me proíbam criar, pois preciso curiar! Sou o país do futuro e tenho muito a inventar!",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2009/porto-da-pedra/capa.webp",
+     "ordem": 1,
+     "nAlas": 52,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Tambor",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2009/salgueiro/capa.webp",
+     "ordem": 2,
+     "nAlas": 40,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Imperatriz... só quer mostrar que faz samba também!",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2009/imperatriz-leopoldinense/capa.webp",
+     "ordem": 3,
+     "nAlas": 39,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "E por falar em Amor, onde anda você?",
+     "carnavalesco": "Lane Santana e Jorge Caribé",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2009/portela/capa.webp",
+     "ordem": 4,
+     "nAlas": 46,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "A Mangueira traz os Brasis do Brasil, mostrando a formação do povo brasileiro",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2009/mangueira/capa.webp",
+     "ordem": 5,
+     "nAlas": 35,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Vira-Bahia, pura energia!",
+     "carnavalesco": "Milton Cunha",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2009/viradouro/capa.webp",
+     "ordem": 6,
+     "nAlas": 39,
+     "nAlegorias": 8
+    }
+   ]
+  }
+ ]
+}

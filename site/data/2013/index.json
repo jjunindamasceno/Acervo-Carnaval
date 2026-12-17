@@ -1,0 +1,188 @@
+{
+ "ano": 2013,
+ "fonte": "LIESA – Livro Abre-Alas 2013",
+ "noites": [
+  {
+   "id": "domingo",
+   "nome": "Domingo",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf",
+   "escolas": [
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "As Sete Confluências do Rio Han - Coréia do Sul 50 anos da imigração no Brasil.",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2013/inocentes-de-belford-roxo/capa.webp",
+     "ordem": 1,
+     "nAlas": 29,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Fama",
+     "carnavalesco": "Renato Lage e Márcia Lage",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/2013/salgueiro/capa.webp",
+     "ordem": 2,
+     "nAlas": 40,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "Desceu num raio, é trovoada! O Deus Thor pede passagem pra mostrar nessa viagem a Alemanha encantada",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": "img/2013/unidos-da-tijuca/capa.webp",
+     "ordem": 3,
+     "nAlas": 30,
+     "nAlegorias": 6
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Vinícius no Plural – Paixão, Poesia e Carnaval",
+     "carnavalesco": "Alex de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e"
+     ],
+     "capa": "img/2013/uniao-da-ilha/capa.webp",
+     "ordem": 4,
+     "nAlas": 35,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Eu vou de Mocidade com Samba e Rock in Rio – Por um mundo melhor",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/2013/mocidade/capa.webp",
+     "ordem": 5,
+     "nAlas": 53,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Madureira... Onde o meu coração se deixou levar",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": "img/2013/portela/capa.webp",
+     "ordem": 6,
+     "nAlas": 47,
+     "nAlegorias": 11
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "nome": "Segunda-feira",
+   "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-segunda.pdf",
+   "escolas": [
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Horário Nobre (das 8 ou das 9, é sempre 10!)",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#e8b60c",
+      "#000000"
+     ],
+     "capa": "img/2013/sao-clemente/capa.webp",
+     "ordem": 1,
+     "nAlas": 48,
+     "nAlegorias": 12
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Cuiabá: Um Paraíso no Centro da América!",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": "img/2013/mangueira/capa.webp",
+     "ordem": 2,
+     "nAlas": 51,
+     "nAlegorias": 7
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Amigo Fiel – Do Cavalo do Amanhecer ao Mangalarga Marchador",
+     "carnavalesco": "Laíla, Fran Sérgio, Ubiratan Silva, Victor Santos, André Cezari e Bianca Behrends",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2013/beija-flor/capa.webp",
+     "ordem": 3,
+     "nAlas": 48,
+     "nAlegorias": 9
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Amo o Rio e vou à luta: Ouro Negro sem disputa!",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": "img/2013/grande-rio/capa.webp",
+     "ordem": 4,
+     "nAlas": 35,
+     "nAlegorias": 10
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Pará – O Muiraquitã do Brasil “Sobre a nudez forte da verdade, o manto diáfano da fantasia",
+     "carnavalesco": "Mário Monteiro, Kaká Monteiro e Cahê Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": "img/2013/imperatriz-leopoldinense/capa.webp",
+     "ordem": 5,
+     "nAlas": 33,
+     "nAlegorias": 8
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "A Vila Canta o Brasil Celeiro do Mundo – “Água no feijão, que chegou mais um...",
+     "carnavalesco": "Rosa Magalhães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/2013/vila-isabel/capa.webp",
+     "ordem": 6,
+     "nAlas": 34,
+     "nAlegorias": 9
+    }
+   ]
+  }
+ ]
+}

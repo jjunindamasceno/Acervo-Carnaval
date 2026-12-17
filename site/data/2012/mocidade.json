@@ -1,0 +1,1423 @@
+{
+ "nome": "Mocidade Independente de Padre Miguel",
+ "slug": "mocidade",
+ "nomeLivro": "MOCIDADE INDEPENDENTE DE PADRE MIGUEL",
+ "presidente": "Paulo Vianna",
+ "cores": [
+  "#0b7a3b",
+  "#ffffff"
+ ],
+ "enredo": "Por Ti, Portinari, rompendo a tela, a realidade” ]",
+ "carnavalesco": "Alexandre Louzada",
+ "capa": "img/2012/mocidade/capa.webp",
+ "logo": null,
+ "paginaInicial": 183,
+ "paginaFinal": 232,
+ "paginas": {
+  "pesquisa": 187,
+  "historico": 188,
+  "justificativa": 191,
+  "roteiro": 196,
+  "alegorias": 202,
+  "fantasias": 209,
+  "samba": 224,
+  "bateria": 225,
+  "harmonia": 227,
+  "evolucao": 228,
+  "conjunto": 229,
+  "comissao": 230,
+  "casais": 232,
+  "sinopse": 188
+ },
+ "historico": [
+  "Cândido Portinari nasceu no dia 29 de dezembro de 1903, numa fazenda de café em Brodowski, no Estado de São Paulo. Filho de imigrantes italianos, de origem humilde, recebeu apenas a instrução primária e desde criança manifestou sua vocação artística. Aos quinze anos de idade foi para o Rio de Janeiro em busca de um aprendizado mais sistemático em pintura, matriculando-se na Escola Nacional de Belas Artes. Em 1928 conquista o Prêmio de Viagem ao Estrangeiro da Exposição Geral de Belas-Artes, de tradição acadêmica. Vai para Paris, onde permanece durante todo o ano de 1930. Longe de sua pátria, saudoso de sua gente, Portinari decide, ao voltar para o Brasil em 1931, retratar nas suas telas o povo brasileiro, superando aos poucos sua formação acadêmica e fundindo a ciência antiga da pintura a uma personalidade experimentalista a anti-acadêmica moderna. Em 1935 obtém seu primeiro reconhecimento no exterior, a Segunda Menção Honrosa na exposição internacional do Carnegie Institute de Pittsburgh, Estados Unidos, com uma tela de grandes proporções, intitulada: CAFÉ, retratando uma cena de colheita típica de sua região de origem.",
+  "A inclinação moralista de Portinari revela-se com vigor nos painéis executados no Monumento Rodoviário situado no Eixo Rio de Janeiro – São Paulo (na hoje “Via Dutra”), em 1936, e nos afrescos do novo edifício do Ministério da Educação e Saúde, realizados entre 1936 e 1944. Estes trabalhos, como conjunto e como concepção artística, representam um marco na evolução da arte de Portinari, afirmando a opção pela temática social, que será o fio condutor de toda a sua obra a partir de então. Companheiro de poetas, escritores, jornalistas, diplomatas, Portinari participa da elite intelectual brasileira numa época em que se verificava uma notável mudança da atitude estética e na cultura do país: tempos de Arte Moderna e apoio do mecenas Getúlio Vargas que, dentre outras qualidades soube cercar-se da nata da intelectualidade brasileira de seu tempo.",
+  "No final da década de trinta consolida-se a projeção de Portinari nos Estados Unidos. Em 1939 executa três grandes painéis para o pavilhão do Brasil na Feira Mundial de Nova York. Neste mesmo ano o Museu de Arte Moderna de Nova York adquire sua tela O MORRO. Em 1940, participa de uma mostra de arte latino-americana no Riverside Museum de Nova York e expõe individualmente no Instituto de Artes de Detroit e no Museu de Arte Moderna de Nova York, com grande sucesso de público, de crítica e mesmo de venda (menor das preocupações do Artista...)",
+  "Em dezembro deste ano a Universidade de Chicago publica o primeiro livro sobre o pintor, PORTINARI, HIS LIFE AND ART, com introdução do artista Rockwell Kent e inúmeras reproduções de suas obras. Em 1941, Portinari executa quatro grandes murais na Fundação Hispânica da Biblioteca do Congresso em Washington, com temas referentes à história latino-americana. De volta ao Brasil, realiza em 1943 oito painéis conhecidos como SÉRIE BÍBLICA, fortemente influenciado pela visão “picassiana” de Guernica e sob o impacto da 2ª Guerra Mundial. Em 1944, a convite do arquiteto Oscar Niemeyer, inicia as obras de decoração do conjunto arquitetônico da Pampulha, em Belo Horizonte, Estado de Minas Gerais, destacando-se o mural SÃO FRANCISCO e a VIA SACRA, na Igreja da Pampulha. A escalada do nazi-fascismo e os horrores da guerra reforçam o caráter social e trágico de sua obra, levando-o à produção das séries RETIRANTES e MENINOS DE BRODOSWKI, entre 1944 e 1946, e à militância política, filiando-se ao Partido Comunista Brasileiro e candidatando-se a deputado, em 1945, e a senador, 1947. Ainda em 1946, Portinari volta a Paris para realizar sua primeira exposição em solo europeu, na Galerie Charpentier. A exposição teve grande repercussão, tendo sido Portinari agraciado, pelo governo francês, com a Légion d’Honneur. Em 1947 expõe no salão Peuser, de Buenos Aires e nos salões da Comissão Nacional de Belas Artes, de Montevidéu, recebendo grandes homenagens por parte de artistas, intelectuais e autoridades dos dois países.",
+  "O final da década de quarenta assinala o início da exploração dos temas históricos através da afirmação do muralismo. Em 1948, Portinari exila-se no Uruguai, por motivos políticos, onde pinta o painel A PRIMEIRA MISSA NO BRASIL, encomendado pelo banco Boavista do Brasil. Em 1949 executa o grande painel TIRADENTES, narrando episódios do julgamento e execução do herói brasileiro que lutou contra o domínio colonial português. Por este trabalho Portinari recebeu, em 1950, a medalha de ouro concedida pelo Júri do Prêmio Internacional da Paz, reunido em Varsóvia.",
+  "Em 1952, atendendo a encomenda do Banco da Bahia, realiza outro painel com temática histórica, A CHEGADA DA FAMÍLIA REAL PORTUGUESA À BAHIA e inicia os estudos para os painéis GUERRA E PAZ, oferecidos pelo governo brasileiro à nova sede da Organização das Nações Unidas. Concluídos em 1956, os painéis, medindo cerca de 14x10 m cada - os maiores pintados por Portinari - encontram-se no \"hall\" de entrada dos delgados do edifício-sede da ONU, em Nova York. Em 1955, recebe a medalha de ouro concedida pelo Internacional Fine-Arts Council de Nova York como o melhor pintor do ano. Em 1956, Portinari viaja a Israel, a convite do governo daquele país, expondo em vários museus e executando desenhos inspirados no contato com recém-criado Estado Israelense e expostos posteriormente em Bolonha, Lima, Buenos Aires e Rio de Janeiro. Neste mesmo ano Portinari recebe o Prêmio Guggenheim do Brasil, a Menção Honrosa no Concurso Internacional de Aquarela do Hallmark Art Award, de Nova York. No final da década de cinqüenta, Portinari realiza diversas exposições internacionais.",
+  "Expõe em Paris e Munique em 1957. É o único artista brasileiro a participar da exposição 50 ANOS DE ARTE MODERNA, no Palais des Beaux Arts, em Bruxelas, em 1958. Como convidado de honra, expõe 39 obras em sala especial na I Bienal de Artes Plásticas da Cidade do México, em 1958. No mesmo ano ainda, expõe em Buenos Aires. Em 1959 expõe na Galeria Wildenstein de Nova York e, juntamente com outros grandes artistas americanos como Tamayo, Cuevas, Matta, Orozco, Rivera, participa da exposição COLEÇÃO DE ARTE INTERAMERICANA, do Museo de Bellas Artes de Caracas. Candido Portinari morreu no dia 06 de fevereiro de 1962, quando preparava uma grande exposição de cerca de 200 obras a convite da Prefeitura de Milão, vítima de intoxicação pelas tintas que utilizava. Alexandre Louzada.",
+  "Divisão (Setores) do Enredo:",
+  "Primeiro Setor:",
+  "Tripé Comissão de Frente: “Rompendo a Tela, a Realidade”",
+  "02 Tripés do Abre-Alas: “Anjos da Anunciação”",
+  "Alegoria 01 – Abre-Alas – “Por Ti, Portinari – O Universo”",
+  "Segundo Setor:",
+  "Tripé: “Espantalho”",
+  "Alegoria 02 – “Entre o Cafezal e o Sonho”",
+  "Terceiro Setor:",
+  "Alegoria 03 – “Descobrimento”",
+  "Quarto Setor:",
+  "Alegoria 04 – “Azulejando Céu e Mar”",
+  "Quinto Setor:",
+  "Alegoria 05 – “Êxodo Sertanejo”",
+  "Sexto Setor:",
+  "Alegoria 06 – “Dom Quixote – Riscando Poesia em Lápis de Cor”",
+  "Sétimo Setor:",
+  "Alegoria 07 – “O Morro – Retrato da Vida Real”",
+  "Oitavo Setor:",
+  "Alegoria 08 – “Ainda Vivemos em Guerra, Porém Sonhamos Com a Paz”"
+ ],
+ "sinopse": [],
+ "justificativa": [
+  "Ao escolher Candido Portinari como tema, a Mocidade Independente vem celebrar um dos maiores nomes da pintura brasileira no cinqüentenário de seu desaparecimento. Através de suas mais importantes obras, mostraremos a trajetória deste artista que acima de tudo retratou em seus quadros e murais, a história, o povo e a vida dos brasileiros, através dos traços fortes e vigorosos carregados de dramaticidade e expressão. Esta homenagem escrita em forma de poema é a maneira mais digna encontrada para festejar este mestre que além de pintar também foi poeta e que entre outras manifestações artísticas soube tão bem ilustrar com seus desenhos os poemas de Carlos Drummond de Andrade, seu grande amigo e parceiro na versão do livro “Dom Quixote de La Mancha”, de Miguel de Cervantes.",
+  "Por fim é a Mocidade Independente que se orgulha em levar para o desfile um pouco da obra imortal de Portinari ao conhecimento do grande povo, aquele que sempre foi a sua grande fonte de inspiração.",
+  "Texto Complementar",
+  "Sinopse Mocidade Independente Padre Miguel 2012: “Por Ti, Portinari, Rompendo a tela, a realidade” Num vôo mágico, viaja o samba, a conduzir meu povo feliz em seu viajante sonho.",
+  "Solto no universo garboso, prosa em verso, na fantasia a se tornar realidade, leva os tambores da felicidade, para despertar o artista na morada celestial. Ó mestre, ergueis do sono esse quadro vazio. Sua obra vive no cantar de nossa gente. Põe nas tuas mãos o teu instrumento, tua tela hoje é o firmamento, que a arte se deixa tingir o breu da noite, com um colorido de festa, a aquarela do carnaval.",
+  "Vai, reinventa mais um lúdico céu.",
+  "Pinta por nós a nossa estrela, tu que pintaste tanto a Mocidade, deixa a tua mão deslizar Independente. Hoje, somos as tintas que envolvem as cerdas do teu pincel, e que, na mistura das cores, por ti, Portinari, rompem a tela para a realidade e brilham no samba de Padre Miguel.",
+  "Hoje, uma moldura viva e humana enquadra a tua história na pista, e teu traço se refaz nos pés, no passo do sambista,",
+  "que vai riscar murais de sonhos e estampar retratos,",
+  "cena dos Brasis que tu desenhastes.",
+  "À luz da inspiração, vem fazer reluzir em nossa mente a cândida infância de tua Brodowski querida, e reflorescer os campos com suor da lida, dos mestiços viris a lavrar a ampla terra. “Entre o cafezal e o sonho”, vem reunir retalhos e as lembranças coloridas, como as dos espantalhos a oscilar na brisa, serenos sobre as plantações.",
+  "Hoje, é um tempo que não passa.",
+  "Um turbilhão, um vento que sopra, que varre e traz recordações, e que vem devolver a ti a meninice.",
+  "Somos nós os teus meninos, sem rosto, anônimos na multidão, que fazem girar o teu mundo num rodopio frenético, como se fossem um pião, tal como um caleidoscópio a transmutar em formas a tua imaginação. Somos a quimera límpida, que balança livre num céu pontilhado, às vezes, de pequenas pipas e balões.",
+  "Viemos abrir o teu coração e revelar esse tal sentimento, que subjugou a estética, ao adulterar a técnica pela arte livre, carregada de emoção.",
+  "Nessa força da cor que se imprime, se diluem teus nativos, descobridores, heróis desbravadores, fauna e flora a percorrer paredes como ciclos, desvendando a história, o caminhar dessa nação.",
+  "Nesta hora, trazemos a alegria pintada em nossas caras.",
+  "O suor que transpira",
+  "sob as luzes deste palco é a nossa emoção que transborda, ainda que exale de nós a têmpera do mesmo povo sofrido, do caminhar errante,",
+  "em busca da terra prometida, a vitória. Imagina nós, os retirantes, embora a esconder a face dura da vida, como tão pungente retrataste, dando o tom da cor às palavras de “Guimarães” e “Graciliano”, a cor da dor, escassa, como a secura da terra do cangaço, por vez, na força do traço, a bravura sertaneja.",
+  "A nossa odisséia e a nossa missão é cantar-te, nosso estandarte, a glória, como quem procura buscar nas alturas a prova. Somos cenas bíblicas,",
+  "tal qual as que interpretastes, nos vemos Santos,",
+  "Anjos olhados por Deus, a voar nos céus azulejados.",
+  "Viemos aqui à luta,",
+  "contra o inimigo invisível, os moinhos de vento",
+  "de uma aventura inventada.",
+  "À sorte, nos imaginamos fortes, como o arauto sonhador a rabiscar no papel uma estrada escrita num poema de “Drummond”.",
+  "Somos “Dom Quixote De La Mancha”, a empunhar a lança feita de lápis de cor. Enfim, somos todos iguais esta noite, como aqueles tantos que tua mão desenhou. Somos o samba, o morro, a favela, a dança, a música, o contraste social,",
+  "trabalhadores do sonho, assim como os da vida real.",
+  "Vamos à luta,",
+  "temos as caras das tuas caras, o auto retrato da tua alma.",
+  "Somos todos em um,",
+  "a tua lembrança viva,",
+  "a eterna Mocidade,",
+  "modernista, revolucionária e guerreira que, aqui neste momento, ergue a ti um monumento, um imenso mural,",
+  "pintado com a nossa alegria, na batalha feliz deste dia, “Guerra e Paz” do carnaval.",
+  "Alexandre Louzada",
+  "Carnavalesco"
+ ],
+ "pesquisa": [
+  "Enredo",
+  "“Por Ti, Portinari: Rompendo a tela, a realidade”",
+  "Carnavalesco",
+  "Alexandre Louzada",
+  "Autor(es) do Enredo",
+  "Alexandre Louzada",
+  "Autor(es) da Sinopse do Enredo",
+  "Alexandre Louzada",
+  "Elaborador(es) do Roteiro do Desfile",
+  "Alexandre Louzada",
+  "Ano da",
+  "Edição",
+  "Páginas",
+  "Consultadas",
+  "Léo Cristiano",
+  "Editorial Ltda.",
+  "1980",
+  "Todas",
+  "Programa Petrobras",
+  "Cultural",
+  "Projeto Portinari",
+  "Petrobras",
+  "Cultural",
+  "PUC-RJ",
+  "2006/2007",
+  "Todas",
+  "Portinari – O",
+  "Menino de",
+  "Brodowski",
+  "Publicação – O",
+  "Boticário",
+  "Livrarte",
+  "2001",
+  "Todas",
+  "04",
+  "A Infância de",
+  "Portinari",
+  "Filho, Mário",
+  "Bloch Editores",
+  "1966",
+  "Pág. 119",
+  "05",
+  "Acervo do Projeto",
+  "Portinari",
+  "Cândido, João",
+  "PUC - RJ",
+  "-",
+  "Todas",
+  "Livro",
+  "Autor",
+  "Editora",
+  "01",
+  "Portinari",
+  "Bento, Antônio",
+  "02",
+  "Portinari – O",
+  "Bauzinho do Pintor",
+  "03",
+  "Outras informações julgadas necessárias",
+  " Acervo pessoal de João Cândido e estande virtual da Fundação Portinari – PUC-RJ."
+ ],
+ "roteiro": [],
+ "roteiroTexto": [
+  "Comissão de Frente",
+  "ESBOÇO, O PRIMEIRO TRAÇO",
+  "Tripé I – Comissão de Frente",
+  "ROMPENDO A TELA, A REALIDADE",
+  "1º Casal de Mestre Sala e Porta Bandeira",
+  "Robson e Ana Paula",
+  "ESTRELA GUIA",
+  "Tripé II – Abre-Alas",
+  "ANJOS DA ANUNCIAÇÃO",
+  "Tripé II – Abre-Alas",
+  "ANJOS DA ANUNCIAÇÃO",
+  "Ala 01 – Comunidade 01 (Ala Show)",
+  "CONSTELAÇÃO",
+  "Alegoria 01 – Abre-Alas",
+  "POR TI, PORTINARI – O UNIVERSO",
+  "Ala 02 – Comunidade 02",
+  "O MENINO E AS PIPAS",
+  "Ala 03 – Comunidade 03",
+  "O CIRCO DE BRODOWSKI",
+  "Ala 04 – Celebridade",
+  "O MILHARAL",
+  "Tripé III",
+  "ESPANTALHO",
+  "Ala 05 – Comunidade 04",
+  "OS ESPANTALHOS",
+  "Ala 06 – Oba Oba",
+  "CANAVIAL",
+  "Ala 07 – Comunidade 05",
+  "CAFEZAL",
+  "Alegoria 02",
+  "ENTRE O CAFEZAL E O SONHO",
+  "Ala 08 – Comunidade 06",
+  "FILHOS DA TERRA",
+  "Ala 09 – Vivo Mocidade",
+  "NAVEGANTE PORTUGUÊS",
+  "Ala 10 – Millenium",
+  "BANDEIRANTES",
+  "Rainha de Bateria",
+  "Antônia Fontenelle",
+  "RAINHA DAS CORES",
+  "Ala 11 – Bateria",
+  "PINCEL",
+  "Destaque da Ala de Passistas",
+  "George Louzada / Jefinho / Dede",
+  "Rainha da Estrelinha da Mocidade",
+  "OS MESTRES DAS CORES",
+  "Ala 12 – Passistas",
+  "AQUARELA",
+  "Ala 13 – Comunidade 07",
+  "CICLO DO OURO",
+  "Ala 14 – Comunidade 08",
+  "A INCONFIDÊNCIA",
+  "Destaque de Chão",
+  "Ana Paula Evangelista",
+  "SEDUÇÃO DO NOVO MUNDO",
+  "Alegoria 03",
+  "DESCOBRIMENTO",
+  "Ala 15 – Estrela de Luz",
+  "CENA BÍBLICA – O SACRIFÍCIO",
+  "DE ABRAÃO",
+  "Ala 16 – Fama",
+  "CENA BÍBLICA – O RAPTO",
+  "DAS CRIANÇAS",
+  "Ala 17 – Do Sol",
+  "O ANJO",
+  "Ala 18 – Comunidade 09",
+  "SÃO FRANCISCO DE ASSIS",
+  "Ala 19 – Senti Firmeza",
+  "AZULEJO – A POMBA DA PAZ",
+  "Ala 20 – Estrela Guia",
+  "AZULEJO – CAVALO MARINHO",
+  "Destaque de Chão",
+  "Fabiana Andrade",
+  "ANGÉLICA VISÃO",
+  "Alegoria 04",
+  "AZULEJANDO CÉU E MAR",
+  "Ala 21 – Comunidade 10",
+  "O FREVO",
+  "Ala 22 – Comunidade 11",
+  "URUBU",
+  "Ala 23 – Bons Amigos",
+  "CANGACEIROS",
+  "Ala 24 – Comunidade 12",
+  "RETIRANTES",
+  "2º Casal de Mestre Sala e Porta Bandeira",
+  "Feliciano e Natália",
+  "SOL QUE QUEIMA O SERTÃO",
+  "Ala 25 – Mil e Uma Noites",
+  "CARCARÁ",
+  "Alegoria 05",
+  "ÊXODO SERTANEJO",
+  "Ala 26 – Impossíveis",
+  "ALDEÃO",
+  "Ala 27 – Às de Copas",
+  "VASSALOS",
+  "Ala 28 – Comunidade 13",
+  "DULCINÉIA",
+  "Ala 29 – Comunidade 14",
+  "SANCHO PANÇA",
+  "Ala 30 – Maiorais do Samba",
+  "DOM QUIXOTE",
+  "Destaque de Chão",
+  "Ângela Bismarchi",
+  "QUIMERA MEDIEVAL",
+  "Alegoria 06",
+  "DOM QUIXOTE – RISCANDO POESIA",
+  "EM LÁPIS DE COR",
+  "Ala 31 – Ala dos Compositores",
+  "MALANDRO CARIOCA",
+  "Ala 32 – Comunidade 15",
+  "ESTANDARTE DO SAMBA",
+  "Ala 33 – O Agito",
+  "POETAS DO MORRO",
+  "Destaque da Ala",
+  "Salete Ventania",
+  "LA VAI MARIA",
+  "Ala 34 – Comunidade 16",
+  "MARIA LATA D’ÁGUA",
+  "Ala 35 – Aliados",
+  "O SAMBA DESCE O MORRO",
+  "Ala 36 – Sensação",
+  "CARNAVAL",
+  "Ala 37 – Velha Guarda",
+  "RAIZ DO SAMBA",
+  "Destaque de Chão",
+  "Gerê e Lilian",
+  "SAMBISTA E CABROCHA",
+  "Alegoria 07",
+  "O MORRO – RETRATO DA VIDA REAL",
+  "Ala 38 – Comunidade 17",
+  "O MAL",
+  "Ala 39 – Comunidade 18",
+  "OS CAVALEIROS DO APOCALIPSE &",
+  "ANJOS DA JUSTIÇA",
+  "Ala 40 – Comunidade 19",
+  "O BEM",
+  "Destaque da Ala das Baianas",
+  "Tia Nilda",
+  "MENSAGEIRA DA PAZ",
+  "Ala 41 – Baianas",
+  "A PAZ",
+  "Alegoria 08",
+  "AINDA VIVEMOS EM GUERRA,",
+  "PORÉM SONHAMOS COM A PAZ"
+ ],
+ "alegorias": [
+  {
+   "titulo": "Tripé I – Comissão de Frente ROMPENDO A TELA, A REALIDADE",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "Esta alegoria (tripé) busca mostrar o ambiente do atelier do artista, que no seu exercício de criação, a imaginação transborda para a tela, os esboços dos seus personagens e desta para a realidade do nosso desfile."
+   ],
+   "imagens": [],
+   "pagina": 202
+  },
+  {
+   "titulo": "Tripé II ANJOS DA ANUNCIAÇÃO",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "Os dois tripés retratam anjos com suas trombetas anunciando a descida do céu ao desfile da Mocidade, salpicando de estrelas o nosso chão."
+   ],
+   "imagens": [],
+   "pagina": 202
+  },
+  {
+   "titulo": "Abre-Alas POR TI, PORTINARI – O UNIVERSO",
+   "tipo": "Alegoria 01",
+   "meta": [],
+   "texto": [
+    "Imaginamos nós, assim como um fantástico sonho, que o grande mestre Cândido Portinari, hoje vive em sua morada celestial a pintar a grande tela do firmamento. Neste clima de magia, fazemos ecoar os nossos tambores para chamar a sua atenção e pedir que ele, que tantas estrelas pintou em vida em seus quadros e murais, faça da Estrela Guia de Padre Miguel, mais uma de suas obras de arte.",
+    "A alegoria representa um grande cometa a riscar o universo de estrelas, retratado aqui de forma vanguardista, como foi nosso homenageado. Cândido Portinari representado como um anjo moderno, empunhando sua paleta, onde um toque de seu mágico pincel acende em verde e branco todo o firmamento para iluminar o desfile da Mocidade Independente de Padre Miguel"
+   ],
+   "imagens": [],
+   "pagina": 202
+  },
+  {
+   "titulo": "Tripé III ESPANTALHO",
+   "tipo": "Tripé",
+   "meta": [],
+   "texto": [
+    "Inúmeras vezes Portinari estampou em suas obras os espantalhos, que se erguiam sobre as plantações nos arredores de sua cidade. Esta alegoria é uma representação deste elemento tão presente nos quadros que retratam as suas raízes rurais."
+   ],
+   "imagens": [],
+   "pagina": 202
+  },
+  {
+   "titulo": "ENTRE O CAFEZAL E O SONHO",
+   "tipo": "Alegoria 02",
+   "meta": [],
+   "texto": [
+    "“Entre o cafezal e o sonho”, é uma frase retirada do poema de Carlos Drumond de Andrade em homenagem à Cândido Portinari por ocasião de seu falecimento e que define muito bem o ambiente rural em que ele viveu sua infância no interior de São Paulo. São cenas marcantes que invadiram sua mente, resultando obras que se eternizaram tais como: “O Mestiço” e “O Lavrador”.",
+    "Uma grande moldura revela fragmentos de suas obras sobre esta temática rural, e se tornam tridimensionais. Arte e realidade se fundem e impressionam pela força de seu traço inconfundível."
+   ],
+   "imagens": [],
+   "pagina": 203
+  },
+  {
+   "titulo": "DESCOBRIMENTO",
+   "tipo": "Alegoria 03",
+   "meta": [],
+   "texto": [
+    "Através do uso do grafismo, tão marcantes nas obras de Cândido Portinari, esta alegoria retrata um dos muitos murais pintados por ele, e que revelam fases da história do nosso Brasil.",
+    "Em formas estilizadas, saltam da tela e ganham volume, a cena do nosso descobrimento. A observação dos indígenas perplexos diante da chegada dos navegantes de além-mar, em meio a um cenário onde a flora exuberante se reinventa numa geometria tropical."
+   ],
+   "imagens": [],
+   "pagina": 203
+  },
+  {
+   "titulo": "AZULEJANDO CÉU E MAR",
+   "tipo": "Alegoria 04",
+   "meta": [],
+   "texto": [
+    "Este carro retrata parte da obra de azulejaria assinada por Cândido Portinari. O mesmo azul que percorre os céus da igreja de São Francisco de Assis, às margens da Lagoa da Pampulha, em Minas Gerais, também reflete o mar que estampa as paredes do Palácio Gustavo Capanema, no Rio de Janeiro.",
+    "A suavidade dos traços desliza em tons de azul na calma que transmite a fé e a paz eterna, e que repousa sobre a lisura da louça branca, e, dela, pássaros, santos, anjos e seres das águas saltam da dureza de suas paredes. Arte que se torna viva e eterna."
+   ],
+   "imagens": [],
+   "pagina": 203
+  },
+  {
+   "titulo": "ÊXODO SERTANEJO",
+   "tipo": "Alegoria 05",
+   "meta": [],
+   "texto": [
+    "Num clima de extrema desolação, esta alegoria revela as cenas retratadas por Portinari sobre a temática da miséria que assola as terras secas do sertão. “Os Retirantes”, e “A morte de uma criança” revelam através dos traços fortes, a dramaticidade que transbordam a dor e a desesperança, numa paisagem causticante e árida, onde a morte espreita em galhos secos no olhar atento dos urubus."
+   ],
+   "imagens": [],
+   "pagina": 204
+  },
+  {
+   "titulo": "DOM QUIXOTE – RISCANDO POESIA EM LÁPIS DE COR",
+   "tipo": "Alegoria 06",
+   "meta": [],
+   "texto": [
+    "Nesta alegoria revelamos outra face do artista Cândido Portinari, que além de pintor e poeta, também emprestou seu talento como ilustrador de alguns livros. Dentre eles, talvez o mais importante trabalho nesta área, a versão da obra de Miguel de Cervantes, Dom Quixote de La Mancha, numa adaptação em forma de poesia, escrita por Carlos Drumond de Andrade. Utilizando lápis de cor, retratou as cenas da saga do “cavaleiro errante”, e esta alegoria utiliza-se desta lúdica para revelar um Dom Quixote que surge rasgando as páginas do livro, materializando-se em folhas de papel e o metal de sua armadura.",
+    "Sobre o seu cavalo “Rocinante”, empunha a lança em forma de lápis, numa atmosfera medieval, onde os adereços procuram imitar folhas e lápis coloridos, e todos os matizes de cores foram trabalhados em giz de cera para dar mais realismo a esta alegoria. 204"
+   ],
+   "imagens": [],
+   "pagina": 204
+  },
+  {
+   "titulo": "O MORRO – RETRATO DA VIDA REAL",
+   "tipo": "Alegoria 07",
+   "meta": [],
+   "texto": [
+    "... E Cândido Portinari também retratou o nosso Rio de Janeiro. Através de várias telas, imortalizou “O Choro”, “O Samba”, o morro e seus malandros, mulatas, Marias Lata d”águas e baianas, sempre mostrando a beleza e o contraste social entre a cidade e a favela. De forma lúdica, um cenário de barracos multicoloridos ressalta figuras emblemáticas de sua obra sobre a temática desta típica paisagem carioca. Inserimos nela a nossa raiz, pois a Mocidade é uma legítima representação do samba, que tem suas origens nos morros e favelas."
+   ],
+   "imagens": [],
+   "pagina": 205
+  },
+  {
+   "titulo": "AINDA VIVEMOS EM GUERRA, PORÉM SONHAMOS COM A PAZ",
+   "tipo": "Alegoria 08",
+   "meta": [],
+   "texto": [
+    "Inspirada na frase de Cândido Portinari “Ainda vivemos em guerra, porém sonhamos com a paz”, esta alegoria retrata a obra prima e talvez o último grande trabalho do artista: o painel “Guerra e Paz”, que compõe a entrada e saída da Assembléia da ONU.",
+    "Aqui os temas se invertem colocando a tão sonhada “Paz” a frente da “Guerra” e os painéis se revezam num movimento giratório onde a alegoria ressalta fragmentos desta obra, revelando o bem estar e o sofrimento representados por esculturas, adereços e a performance das composições."
+   ],
+   "imagens": [],
+   "pagina": 205
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Esboço, Primeiro Traço",
+   "tipo": "Comissão de Frente",
+   "meta": [
+    "Responsável: Renato Vieira",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Para cada obra existe um estudo, o esboço, às vezes vários, uma idéia que vai se aperfeiçoando até a concepção final. No esboço mora a imaginação do artista, é sonho que aos poucos se materializa. A partir desta idéia se forma a Comissão de Frente da Mocidade. A folha de papel que vai se dando forma, criando vida diante do artista, que pouco a pouco vai testando movimento, forma e cor até que surge a obra, a criação final impregnada de sentimento e emoção.",
+    "São treze figurinos que representam este processo de criação e dois outros que revelam a obra pronta, neste caso, o retrato do menino João Cândido e seu potro e por fim o próprio artista Cândido Portinari assinando a sua obra."
+   ],
+   "imagens": [],
+   "pagina": 209
+  },
+  {
+   "titulo": "Estrela Guia",
+   "tipo": "1º Casal de Mestre Sala e Porta Bandeira",
+   "meta": [
+    "Responsável: Robson Sensação e Ana Paula",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A fantasia do primeiro casal representa o símbolo da Mocidade, a Estrela que vai nos guiar nesta viagem lúdica ao universo de Cândido Portinari."
+   ],
+   "imagens": [],
+   "pagina": 210
+  },
+  {
+   "titulo": "Constelação",
+   "tipo": "Ala 01 – Comunidade 01",
+   "meta": [
+    "Responsável: Jhonatan",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Representa uma constelação de Estrelas que em dado momento de sua coreografia formam uma só Estrela, uma alusão ao símbolo de nossa escola."
+   ],
+   "imagens": [],
+   "pagina": 210
+  },
+  {
+   "titulo": "O Menino e As Pipas",
+   "tipo": "Ala 02 – Comunidade 02",
+   "meta": [
+    "Responsável: Rosane",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta fantasia reúne em uma só idéia uma série de quadros de Portinari: Os Meninos de Brodowski, ora ostentando um “chapéu de marcha soldado” feito de jornal ou empinando pipas coloridas no céu de sua infância camponesa."
+   ],
+   "imagens": [],
+   "pagina": 210
+  },
+  {
+   "titulo": "O Circo de Brodowski",
+   "tipo": "Ala 03 – Comunidade 03",
+   "meta": [
+    "Responsável: Rogério",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Portinari transportou para suas telas as lembranças de sua infância, dentre elas, a chegada do circo à sua cidade natal. Esta fantasia resgata a figura do palhaço dos antigos circos, emoldurados por balões coloridos que alegravam as noites de festa do interior. 210"
+   ],
+   "imagens": [],
+   "pagina": 210
+  },
+  {
+   "titulo": "O Milharal",
+   "tipo": "Ala 04 – Celebridade",
+   "meta": [
+    "Responsável: Beto Pinto",
+    "Criada em 2004"
+   ],
+   "texto": [
+    "Esta fantasia revela uma paisagem rural, tantas vezes retratada por Cândido Portinari. As plantações que cobriam os campos das regiões do interior de São Paulo, esta em questão representa o quadro “O Milharal”."
+   ],
+   "imagens": [],
+   "pagina": 211
+  },
+  {
+   "titulo": "Os Espantalhos",
+   "tipo": "Ala 05 – Comunidade 04",
+   "meta": [
+    "Responsável: Sebastiana",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A fantasia representa a figura do espantalho, que várias vezes aparecem nos quadros de Portinari. Certa vez, ele próprio declarou que os espantalhos são seus auto-retratos."
+   ],
+   "imagens": [],
+   "pagina": 211
+  },
+  {
+   "titulo": "Canavial",
+   "tipo": "Ala 06 – Oba Oba",
+   "meta": [
+    "Responsável: Sylvio",
+    "Criada em 1981"
+   ],
+   "texto": [
+    "Esta fantasia remete às plantações de cana-deaçúcar comumente encontradas nas áreas rurais de nosso país, e a seus lavradores, figuras constantes nas obras de Portinari."
+   ],
+   "imagens": [],
+   "pagina": 211
+  },
+  {
+   "titulo": "Cafezal",
+   "tipo": "Ala 07 – Comunidade 05",
+   "meta": [
+    "Responsável: Kátia Regina",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta fantasia retrata o ambiente onde nasceu nosso artista, uma fazenda de café em Brodowski. Esta inspiração resultou numa série dos mais famosos quadros de Cândido Portinari."
+   ],
+   "imagens": [],
+   "pagina": 211
+  },
+  {
+   "titulo": "Filhos da Terra",
+   "tipo": "Ala 08 – Comunidade 06",
+   "meta": [
+    "Responsável: Julio Cesar",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta fantasia revela um fragmento de um dos murais pintados por Cândido Portinari sobre a temática da História do Brasil. Um nativo adornado com folhagens em grafismo geométrico ostenta uma exuberante e colorida arara. Representa uma cena do Mural “O Descobrimento”."
+   ],
+   "imagens": [],
+   "pagina": 212
+  },
+  {
+   "titulo": "Navegante Português",
+   "tipo": "Ala 09 – Vivo Mocidade",
+   "meta": [
+    "Responsável: Marquinho",
+    "Criada em 2009"
+   ],
+   "texto": [
+    "Ainda sobre o tema do Descobrimento, esta ala reflete a chegada do navegante de além-mar à terra recém descoberta. O chapéu reproduz uma caravela, e a indumentária mescla a roupa típica da época com elementos marinhos e a emblemática geometria em sobreposição de tons utilizados na obra de Portinari."
+   ],
+   "imagens": [],
+   "pagina": 212
+  },
+  {
+   "titulo": "Bandeirantes",
+   "tipo": "Ala 10 – Millenium",
+   "meta": [
+    "Responsável: Fernando",
+    "Criada em 1999"
+   ],
+   "texto": [
+    "Outro mural pintado por Cândido Portinari versa sobre o tema das bandeiras. A ala em questão se utiliza de uma mistura de cores usadas nesta obra. A intenção da superposição do grafismo é causar o efeito tridimensional sobre a indumentária tradicional de um Bandeirante, e se aproximar da identidade do traço do artista."
+   ],
+   "imagens": [],
+   "pagina": 212
+  },
+  {
+   "titulo": "Rainha das Cores",
+   "tipo": "Rainha de Bateria",
+   "meta": [
+    "Responsável: Antonia Fontenelle",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A Rainha das Cores vem à",
+    "frente de seus “Pinceis",
+    "Coloridos”."
+   ],
+   "imagens": [],
+   "pagina": 213
+  },
+  {
+   "titulo": "Pincel",
+   "tipo": "Ala 11 – Bateria",
+   "meta": [
+    "Responsável: Mestre Beréco & Mestre Dudu",
+    "Criada em 1955"
+   ],
+   "texto": [
+    "A roupa da bateria é uma licença poética para valorizar o instrumento principal de um pintor, o pincel, mostrado aqui de forma humanizada como se as cerdas encarnassem a própria alma do artista ao imprimir na tela todo o seu sentimento através das mais variadas cores de uma paleta."
+   ],
+   "imagens": [],
+   "pagina": 213
+  },
+  {
+   "titulo": "Os Mestres das Cores",
+   "tipo": "Destaque da Ala de Passistas",
+   "meta": [
+    "Responsável: George Louzada / Jefinho e Dede",
+    "Criada em 2010"
+   ],
+   "texto": [
+    "O mestre das cores, Coordenador da Ala de Passistas comanda a “Aquarela”, junto com o Casal Mirim."
+   ],
+   "imagens": [],
+   "pagina": 213
+  },
+  {
+   "titulo": "Aquarela",
+   "tipo": "Ala 12 – Passistas",
+   "meta": [
+    "Responsável: George",
+    "Criada em 1955"
+   ],
+   "texto": [
+    "A fantasia dos passistas de Padre Miguel remete à idéia de pinceladas de tintas coloridas sobre o branco da tela a ser pintada."
+   ],
+   "imagens": [],
+   "pagina": 213
+  },
+  {
+   "titulo": "Ciclo do Ouro",
+   "tipo": "Ala 13 – Comunidade 07",
+   "meta": [
+    "Responsável: Marcio",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta fantasia resgata mais uma fase da história do Brasil, o ciclo do ouro, também retratada pelo artista, misturando a figura do garimpeiro à riqueza retirada das bateias."
+   ],
+   "imagens": [],
+   "pagina": 213
+  },
+  {
+   "titulo": "A Inconfidência",
+   "tipo": "Ala 14 – Comunidade 08",
+   "meta": [
+    "Responsável: Francisco Jose",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta fantasia retrata a cena do enforcamento de Tiradentes, que é parte do mural do mesmo nome criado por Cândido Portinari para o saguão da sede de um grande banco de nosso país."
+   ],
+   "imagens": [],
+   "pagina": 214
+  },
+  {
+   "titulo": "Sedução do Novo Mundo",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Ana Paula Evangelista",
+    "Criada em 2009"
+   ],
+   "texto": [
+    "A fantasia representa uma",
+    "Índia bela e sensual."
+   ],
+   "imagens": [],
+   "pagina": 214
+  },
+  {
+   "titulo": "Cena Bíblica – Sacrifício de Abraão",
+   "tipo": "Ala 15 – Estrela de Luz",
+   "meta": [
+    "Responsável: Alexandre",
+    "Criada em 2004"
+   ],
+   "texto": [
+    "Dentre tantos murais que Cândido Portinari pintou, um se destaca, pois revela a religiosidade que sempre acompanhou a sua vida. O mural que estampa as paredes da sede da rádio Tupi de São Paulo revela cenas do velho testamento, como esta, onde se repara traços da mesma escola seguida por Pablo Picasso."
+   ],
+   "imagens": [],
+   "pagina": 214
+  },
+  {
+   "titulo": "Cena Bíblica – O Rapto das Crianças",
+   "tipo": "Ala 16 – Fama",
+   "meta": [
+    "Responsável: Luiz Rosa",
+    "Criada em 1995"
+   ],
+   "texto": [
+    "Utilizando o preto e o branco como base, esta fantasia é mais uma cena do mural da Rádio Tupi de São Paulo, revelando a modernidade nos traços para retratar esta passagem da bíblia."
+   ],
+   "imagens": [],
+   "pagina": 214
+  },
+  {
+   "titulo": "O Anjo",
+   "tipo": "Ala 17 – Do Sol",
+   "meta": [
+    "Responsável: João Luiz",
+    "Criada em 1985"
+   ],
+   "texto": [
+    "Dentro e fora das naves que compõem a arquitetura da Igreja de São Francisco de Assis, às margens da Lagoa da Pampulha, em Belo Horizonte, existe um grande acervo da obra sacra de Portinari. Esta ala retrata os anjos do imenso painel de azulejos da fachada da igreja."
+   ],
+   "imagens": [],
+   "pagina": 215
+  },
+  {
+   "titulo": "São Francisco de Assis",
+   "tipo": "Ala 18 – Comunidade 09",
+   "meta": [
+    "Responsável: Jouvani",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "São Francisco de Assis, o protetor dos animais, aparece aqui em traje de monge, de forma a imitar azulejos e adornado de plumas em verde e amarelo como um toque de brasilidade, na liberdade de expressão, que foi uma das marcas de Cândido Portinari."
+   ],
+   "imagens": [],
+   "pagina": 215
+  },
+  {
+   "titulo": "Azulejo – A Pomba da Paz",
+   "tipo": "Ala 19 – Senti Firmeza",
+   "meta": [
+    "Responsável: Gilberto",
+    "Criada em 1985"
+   ],
+   "texto": [
+    "Ainda no conjunto da Pampulha, a pombinha azul de Portinari pontilha todo o céu retratado neste belo painel de azulejos. Esta fantasia ressalta esta figura emblemática da arte do artista em cerâmica. 215"
+   ],
+   "imagens": [],
+   "pagina": 215
+  },
+  {
+   "titulo": "Azulejo – Cavalo Marinho",
+   "tipo": "Ala 20 – Estrela Guia",
+   "meta": [
+    "Responsável: Cleide",
+    "Criada em 2004"
+   ],
+   "texto": [
+    "Como parte do painel de azulejos do Palácio Gustavo de Capanema, no Rio de Janeiro, “O Hipocampo” (cavalo marinho) e as conchas se repetem continuamente pelas paredes deste prédio, que tem o fundo do mar como temática e é uma importante obra de azulejaria de Cândido Portinari."
+   ],
+   "imagens": [],
+   "pagina": 216
+  },
+  {
+   "titulo": "Angélica Visão",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Fabiana Andrade",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A fantasia é a visão angelical",
+    "retratada por Portinari em",
+    "seus azulejos."
+   ],
+   "imagens": [],
+   "pagina": 216
+  },
+  {
+   "titulo": "O Frevo",
+   "tipo": "Ala 21 – Comunidade 10",
+   "meta": [
+    "Responsável: Marlucia",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Em certa fase de sua carreira, Cândido Portinari se voltou para o Nordeste Brasileiro, talvez influenciado pela literatura de Euclides da Cunha, Graciliano Ramos, entre outros. Esta ala representa “O Frevo”, um quadro do artista, aqui apresentado de forma rústica e em cores quentes como o sol que castiga o sertão."
+   ],
+   "imagens": [],
+   "pagina": 216
+  },
+  {
+   "titulo": "Urubu",
+   "tipo": "Ala 22 – Comunidade 11",
+   "meta": [
+    "Responsável: Marco Antônio",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta ala representa a figura tão presente nos céus que iluminam a aridez das paisagens retratadas por Cândido Portinari na série “Os Retirantes”"
+   ],
+   "imagens": [],
+   "pagina": 216
+  },
+  {
+   "titulo": "Cangaceiros",
+   "tipo": "Ala 23 – Bons Amigos",
+   "meta": [
+    "Responsável: Jorge",
+    "Criada em 1974"
+   ],
+   "texto": [
+    "Outra figura emblemática do sertão brasileiro, os cangaceiros por várias vezes foram retratado pelo artista. A fantasia revela a figura de um jagunço nordestino."
+   ],
+   "imagens": [],
+   "pagina": 217
+  },
+  {
+   "titulo": "Retirantes",
+   "tipo": "Ala 24 – Comunidade 12",
+   "meta": [
+    "Responsável: Emília",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Todo o sofrimento revelado no celebre quadro “Os Retirantes”, dá o tom e o drama desta fantasia que em trapos busca mostrar o êxodo da seca do sertão."
+   ],
+   "imagens": [],
+   "pagina": 217
+  },
+  {
+   "titulo": "Sol Que Queima O Sertão",
+   "tipo": "2º Casal de Mestre e Porta Bandeira",
+   "meta": [
+    "Responsável: Feliciano e Natália Guimarães",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A fantasia do segundo casal representa o sol inclemente que “banha” a terra seca do sertão brasileiro."
+   ],
+   "imagens": [],
+   "pagina": 217
+  },
+  {
+   "titulo": "Carcará",
+   "tipo": "Ala 25 – Mil e Uma Noites",
+   "meta": [
+    "Responsável: Georgina",
+    "Criada em 2004"
+   ],
+   "texto": [
+    "Ave de rapina, um dos símbolos do sertão, empresta o nome desta fantasia que revela a figura deste animal, sempre a espreita da morte que ronda a miséria provocada pela seca do sertão."
+   ],
+   "imagens": [],
+   "pagina": 217
+  },
+  {
+   "titulo": "Aldeão",
+   "tipo": "Ala 26 – Impossíveis",
+   "meta": [
+    "Responsável: Tereza",
+    "Criada em 1963"
+   ],
+   "texto": [
+    "Esta fantasia representa uma das cenas d"
+   ],
+   "imagens": [],
+   "pagina": 218
+  },
+  {
+   "titulo": "Vassalos",
+   "tipo": "Ala 27 – Às de Copas",
+   "meta": [
+    "Responsável: Carlos Alberto",
+    "Criada em 1955"
+   ],
+   "texto": [
+    "Sobre a mesma temática medieval e utilizando a mesma técnica de giz de cera, a fantasia retrata a figura de um vassalo."
+   ],
+   "imagens": [],
+   "pagina": 218
+  },
+  {
+   "titulo": "Dulcinéia",
+   "tipo": "Ala 28 – Comunidade 13",
+   "meta": [
+    "Responsável: Andréia Pinheiro",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "A personagem idealizada por Dom Quixote em seus delírios é aqui retratada como a mulher saída do romance, vestida em folhas de papel e colorida pelos lápis, ganha vida nesta fantasia."
+   ],
+   "imagens": [],
+   "pagina": 218
+  },
+  {
+   "titulo": "Sancho Pança",
+   "tipo": "Ala 29 – Comunidade 14",
+   "meta": [
+    "Responsável: Sheila",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Fiel escudeiro do herói empresta seu personagem a esta fantasia, que traz como adereço o seu burrico, feito em folhas de papel."
+   ],
+   "imagens": [],
+   "pagina": 218
+  },
+  {
+   "titulo": "Dom Quixote",
+   "tipo": "Ala 30 – Maiorais do Samba",
+   "meta": [
+    "Responsável: Valdir Mallet",
+    "Criada em 1976"
+   ],
+   "texto": [
+    "Figura central da história, esta fantasia retrata o herói em sua armadura reluzente, empunhando sua lança, aqui representada por um lápis de cor."
+   ],
+   "imagens": [],
+   "pagina": 219
+  },
+  {
+   "titulo": "Quimera Medieval",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Ângela Bismarchi",
+    "Criada em 2009"
+   ],
+   "texto": [
+    "A fantasia traduz com",
+    "sensualidade a mulher na",
+    "era medieval."
+   ],
+   "imagens": [],
+   "pagina": 219
+  },
+  {
+   "titulo": "Malandro Carioca",
+   "tipo": "Ala 31 – Compositores",
+   "meta": [
+    "Responsável: Jéferson Rodrigues",
+    "Criada em 1955"
+   ],
+   "texto": [
+    "Esta fantasia ressalta a figura do malandro dos morros cariocas que foram estampados em quadros do artista, quando este fez uma série de quadros sobre favelas."
+   ],
+   "imagens": [],
+   "pagina": 219
+  },
+  {
+   "titulo": "Estandarte do Samba",
+   "tipo": "Ala 32 – Comunidade 15",
+   "meta": [
+    "Responsável: Luiz Fragoso",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta fantasia retrata a figura do casal de Mestre Sala e Porta Bandeira retratados na obra “Carnaval” que mostrava os primórdios das Escolas de Samba."
+   ],
+   "imagens": [],
+   "pagina": 219
+  },
+  {
+   "titulo": "Poetas do Morro",
+   "tipo": "Ala 33 – O Agito",
+   "meta": [
+    "Responsável: Vicente",
+    "Criada em 1987"
+   ],
+   "texto": [
+    "Esta fantasia homenageia o quadro “Os Músicos” de Cândido Portinari, que mostrava a banda das gafieiras do Rio de Janeiro."
+   ],
+   "imagens": [],
+   "pagina": 219
+  },
+  {
+   "titulo": "La Vai Maria",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Salete Ventania",
+    "Criada em 2009"
+   ],
+   "texto": [
+    "Figura tradicional dos morros, a personagem por diversas vezes foi retratada em quadros sobre o tema de favelas. Está aqui representada nesta alegre fantasia adornada com “barracos” e o colorido vibrante do carnaval. Com um toque a mais de luxo e irreverência."
+   ],
+   "imagens": [],
+   "pagina": 220
+  },
+  {
+   "titulo": "Maria Lata D’Água",
+   "tipo": "Ala 34 – Comunidade 16",
+   "meta": [
+    "Responsável: Patrícia",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Figura tradicional dos morros, a personagem por diversas vezes foi retratada em quadros sobre o tema de favelas. Está aqui representada nesta alegre fantasia adornada com “barracos” e o colorido vibrante do carnaval."
+   ],
+   "imagens": [],
+   "pagina": 220
+  },
+  {
+   "titulo": "O Samba Desce o Morro",
+   "tipo": "Ala 35 – Aliados",
+   "meta": [
+    "Responsável: Dezesseis",
+    "Criada em 1973"
+   ],
+   "texto": [
+    "Esta fantasia representa a figura dos malandros e das cabrochas que descem os morros para o asfalto para mostrar o samba no pé. Adereçadas com barracos e um gato sobre os telhados, presente na obra “O Morro”."
+   ],
+   "imagens": [],
+   "pagina": 220
+  },
+  {
+   "titulo": "Carnaval",
+   "tipo": "Ala 36 – Sensação",
+   "meta": [
+    "Responsável: Waldir Castro",
+    "Criada em 1968"
+   ],
+   "texto": [
+    "Uma profusão de pandeiros traz a idéia do samba que desce a ladeira para batucar no carnaval."
+   ],
+   "imagens": [],
+   "pagina": 220
+  },
+  {
+   "titulo": "Raiz do Samba",
+   "tipo": "Ala 37 – Velha Guarda",
+   "meta": [
+    "Responsável: Macumba",
+    "Criada em 1955"
+   ],
+   "texto": [
+    "É a velha guarda da Mocidade que se integra ao enredo, numa justa homenagem a raiz do samba verdadeiro."
+   ],
+   "imagens": [],
+   "pagina": 221
+  },
+  {
+   "titulo": "Sambista e Cabrocha",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Gerê e Lilian",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Esta fantasia representa a figura dos sambistas e das cabrochas que descem os morros para o asfalto para mostrar o samba no pé."
+   ],
+   "imagens": [],
+   "pagina": 221
+  },
+  {
+   "titulo": "O Mal",
+   "tipo": "Ala 38 – Comunidade 17",
+   "meta": [
+    "Responsável: Carlos Baltazar",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Um fragmento do painel “Guerra” empresta a idéia desta fantasia que retrata o sofrimento causado pela guerra."
+   ],
+   "imagens": [],
+   "pagina": 221
+  },
+  {
+   "titulo": "Os Cavaleiros do Apocalipse & Anjos da Justiça",
+   "tipo": "Ala 39 – Comunidade 18",
+   "meta": [
+    "Responsável: Vera Lúcia",
+    "Criada em 2011"
+   ],
+   "texto": [
+    "Ainda sobre o tema da Guerra, esta ala, através da figura do cavalo negro (presente no painel Guerra), se multiplica em quatro elementos que são as conseqüências trágicas do conflito e traz também a presença do cavaleiro da justiça que esperamos triunfar sobre todo o mal. 221"
+   ],
+   "imagens": [],
+   "pagina": 221
+  },
+  {
+   "titulo": "Mensageira da Paz",
+   "tipo": "Destaque de Chão",
+   "meta": [
+    "Responsável: Tia Nilda",
+    "Criada em 1981"
+   ],
+   "texto": [
+    "A fantasia representa a força, o “axé” que só a Paz é capaz de levar aos povos."
+   ],
+   "imagens": [],
+   "pagina": 222
+  },
+  {
+   "titulo": "A Paz",
+   "tipo": "Ala 41 – Baianas",
+   "meta": [
+    "Responsável: Tia Nilda",
+    "Criada em 1955"
+   ],
+   "texto": [
+    "As baianas da Mocidade representam a Pomba da Paz, inspirada na frase do próprio Cândido Portinari: “Ainda vivemos em guerra, porém sonhamos com a paz”."
+   ],
+   "imagens": [],
+   "pagina": 222
+  }
+ ],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: Diego Nicolau, Gustavo Soares e Gabriel Teixeira",
+   "Presidente da Ala dos Compositores: Jéferson Alves Rodrigues"
+  ],
+  "autores": "Diego Nicolau, Gustavo Soares e Gabriel Teixeira",
+  "interprete": "",
+  "letra": [
+   "Eu guardei",
+   "A mais linda inspiração",
+   "Pra exaltar em sua arte",
+   "A brasilidade de sua expressão",
+   "Desperta gênio pintor",
+   "Mostra seu talento, revela o dom,",
+   "Deixa a estrela guiar,",
+   "Faz do firmamento seu eterno lar.",
+   "Solto no céu feito pipa a voar,",
+   "Quero te ver qual menino feliz,",
+   "Planta a semente do sonho em verde matiz.",
+   "Emoção me leva",
+   "Livre pincel a deslizar",
+   "Vou navegar, desbravador,",
+   "Um errante sonhador.",
+   "BIS",
+   "Voar pelas asas de um anjo",
+   "Num céu de azulejos, pedir proteção.",
+   "Vida de um retirante",
+   "No sol escaldante que queima o sertão.",
+   "Moinhos vencer, histórias de amor,",
+   "Riscar poesias em lápis de cor.",
+   "Você que do morro fez vida real,",
+   "Pintou nossos lares num lindo mural,",
+   "Você, retratando a alma, se fez ideal.",
+   "Meu samba canta mensagens de “Guerra e Paz”,",
+   "Seu nome será imortal em nosso Carnaval.",
+   "É “por ti” que a Mocidade canta,",
+   "Portinari, minha aquarela",
+   "Rompendo a tela, a realidade",
+   "Nas cores da felicidade",
+   "224",
+   "BIS"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "bateria": [
+   "Diretor Geral de Bateria",
+   "Luiz Carlos Leitão de Oliveira (Mestre Beréco) e Carlos Eduardo A. de Oliveira (Mestre Dudu)",
+   "Outros Diretores de Bateria",
+   "Dinil, Eugênio, Henrique, Celsinho e Leo",
+   "Total de Componentes da Bateria",
+   "264 (duzentos e sessenta e quatro) componentes",
+   "NÚMERO DE COMPONENTES POR GRUPO DE INSTRUMENTOS",
+   "1ª Marcação",
+   "2ª Marcação",
+   "3ª Marcação",
+   "Rece-Reco",
+   "Ganzá",
+   "10",
+   "10",
+   "16",
+   "0",
+   "0",
+   "Caixa",
+   "Tarol",
+   "Tamborim",
+   "Tan-Tan",
+   "Repinique",
+   "92",
+   "0",
+   "36",
+   "0",
+   "42",
+   "Prato",
+   "Agogô",
+   "Cuíca",
+   "Pandeiro",
+   "Chocalho",
+   "0",
+   "10",
+   "24",
+   "0",
+   "24",
+   "Outras informações julgadas necessárias",
+   "Informamos que a nossa afinação é diferente das co-irmãs. A primeira marcação é aguda, a segunda",
+   "marcação é grave. As nossas terceiras marcações são mais agudas que as nossas primeiras.",
+   "Para Tal:",
+   "A Bateria da Mocidade Independente de Padre Miguel tem uma colaboração muito grande no",
+   "carnaval. Desde a sua fundação vem mantendo o que foi criado por ela, e que hoje também",
+   "observamos nas outras escolas, que é a famosa “paradinha”, criação do saudoso Mestre André.",
+   "Houve também a evolução de alguns instrumentos criados dentro da famosa bateria nota 10 e são:",
+   "o surdo de terceira utilizado pela maioria das baterias, criado pelo nosso baluarte Tião Miquimba, as",
+   "baquetas dos tamborins foram dobradas para dar impressão de um efetivo maior neste naipe e as",
+   "platinelas também desenvolvidas por Mestre André, que nas co-irmãs são conhecidas como",
+   "chocalho. Estas são peculiaridades que ao longo do tempo foram trazendo destaque à bateria da",
+   "Mocidade.",
+   "Passado meio século a bateria da Mocidade ainda preserva o legado deixado por Mestre André, com",
+   "destaque para a batida de caixa que é exclusiva, sem falar dos nossos repiques que sempre tiveram a",
+   "responsabilidade de fazer as paradinhas e também “chamar” toda a bateria.",
+   "No desfile do carnaval 2012 colocamos em prática uma direção de bateria inovadora como é o perfil",
+   "da Mocidade Independente, que conta com dois mestres de bateria: Mestre Beréco e Mestre Dudu, e",
+   "dois coordenadores: Andrezinho e Odilon.",
+   "Mestre Odilon: Na bateria dos seus sonhos. Realizando o sonho dele e de muita gente. Bom para o",
+   "samba. Bom para o carnaval;",
+   "Andrezinho: Filho do saudoso Mestre André. Em 2009 foi coordenador da bateria da Mocidade",
+   "Independente de Padre Miguel.",
+   "Outras informações julgadas necessárias",
+   "Mestre Beréco: A frente da Bateria da Mocidade Independente de Padre Miguel nos anos de 2010 e",
+   "2011. Também nascido de berço verde e branco.",
+   "Mestre Dudu – Filho do também grande Mestre Coé, que por muitos anos esteve a frente da bateria",
+   "da Mocidade Independente de Padre Miguel. Dudu assim como Andrezinho também desde pequeno",
+   "dentro da bateria acompanhando o pai. Até se tornar Mestre.",
+   "Em outro momento do desfile usaremos antes do segundo refrão do samba, após a paradinha. A",
+   "retomada da bateria logo após a chamada do repique entrará com o surdo de segunda.",
+   "Falando de afinação das marcações, o que nos difere das nossas co-irmãs são: 1ª marcação aguda, 2ª",
+   "marcação grave e a nossa 3ª marcação mais aguda que a 1ª marcação.",
+   "Podendo ser observada durante o desfile, em determinado momento, na paradinha do segundo refrão",
+   "do samba, onde é mostrada com clareza a diferença da nossa afinação em relação a outras escolas,",
+   "percebendo-se num trocadilho com os demais naipes da bateria, o surdo de terceira alternando com",
+   "o surdo de segunda.",
+   "Com todos os naipes em plena ação, iremos destacar o andamento que é a marca registrada da",
+   "bateria da Mocidade (a cadência), proporcionando ao público a oportunidade de ouvir todos os",
+   "naipes distribuídos equilibradamente dentro da bateria.",
+   "No decorrer do desfile, quando a bateria estiver próxima da entrada do segundo recuo, será aberto",
+   "um corredor no meio da bateria, da retaguarda até a frente, onde os passistas se deslocarão ocupando",
+   "o espaço deste corredor, acompanhando a manobra da bateria, que passará direto do segundo recuo,",
+   "e depois voltará de frente para ocupar a área do segundo recuo, deixando na pista a ala de passistas",
+   "ocupando o espaço deixado pela bateria.",
+   "Em relação a fantasia da bateria, teremos uma roupa leve que representa o pincel do nosso",
+   "homenageado, o grande pintor, Cândido Portinari.",
+   "Ao sair do segundo recuo, a bateria se posicionará a frente da última alegoria.",
+   "Super Direção de Bateria."
+  ],
+  "harmonia": [
+   "Diretor Geral de Harmonia",
+   "Jeferson Rodrigues – Jefinho",
+   "Outros Diretores de Harmonia",
+   "Gerson, Marcos Salazar, Rodrigo Domingos e Marcelo Miranda",
+   "Total de Componentes da Direção de Harmonia",
+   "43 (quarenta e três) componentes.",
+   "Puxador(es) do Samba-Enredo",
+   "Luizinho Andanças",
+   "Instrumentistas Acompanhantes do Samba-Enredo",
+   "Cavaco – Evaldo Jr., André e Renan",
+   "Violão – Feijão",
+   "Outras informações julgadas necessárias",
+   "A primeira passada do samba é sem a Bateria, sendo acompanhada por um grupo base (repique,",
+   "caixa, surdo de terceira e pandeiro).",
+   "Cantores de apoio do Carro de Som:",
+   "Rogerinho, Hugo Jr, Henrique Guerra, Braguinha, Alan, Juliana Pagung e Andinho"
+  ],
+  "evolucao": [
+   "Diretor Geral de Evolução",
+   "Jefinho e Gerson",
+   "Outros Diretores de Evolução",
+   "Renato Vieira (Comissão de Frente), George Louzada (Coordenador dos Passistas) e Jhonatan (Alas",
+   "Coreografadas)",
+   "Total de Componentes da Direção de Evolução",
+   "50 (cinquenta) componentes",
+   "Principais Passistas Femininos",
+   "Laíza Bastos, Ana Pérola e Luciana Conceição",
+   "Principais Passistas Masculinos",
+   "George Louzada, Antônio Vieira, Anderson Abreu e Marcos Maia",
+   "Outras informações julgadas necessárias",
+   "A Ala de Passistas fará uma performance juntamente com a bateria. Quando a Bateria se posicionar",
+   "para entrada do 2º recuo, será aberto um corredor no meio da bateria no qual a Ala de Passistas vai",
+   "se posicionar. Conforme a Bateria entra para o 2º recuo a Ala de Passistas evolui ocupando o espaço",
+   "da Bateria."
+  ],
+  "conjunto": [
+   "Vice-Presidente de Carnaval",
+   "Ricardo Simpatia",
+   "Diretor Geral de Carnaval",
+   "Ricardo Simpatia",
+   "Outros Diretores de Carnaval",
+   "Responsável pela Ala das Crianças",
+   "Total de Componentes da",
+   "Quantidade de Meninas",
+   "Quantidade de Meninos",
+   "Ala das Crianças",
+   "Responsável pela Ala das Baianas",
+   "Tia Nilda",
+   "Total de Componentes da",
+   "Baiana mais Idosa",
+   "Baiana mais Jovem",
+   "Ala das Baianas",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "80",
+   "Ednéias Fonseca",
+   "Gisele Vieira",
+   "(oitenta)",
+   "76 anos",
+   "24 anos",
+   "Responsável pela Velha-Guarda",
+   "Sr. Wilson",
+   "Total de Componentes da",
+   "Componente mais Idoso",
+   "Componente mais Jovem",
+   "Velha-Guarda",
+   "(Nome e Idade)",
+   "(Nome e Idade)",
+   "80",
+   "Paulo Afonso",
+   "Maurício",
+   "(oitenta)",
+   "97 anos",
+   "46 anos",
+   "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)",
+   "Leandro Hassun, Zezé Mota, Regina Casé, Dil Costa, Cristian Chaves, Vereador Jorge Felippe,",
+   "Coronel Jairo e Marcos Frota",
+   "Outras informações julgadas necessárias",
+   "Onze integrantes da Velha Guarda virão no 7º carro por motivo de dificuldades de locomoção."
+  ],
+  "comissao": [
+   "Responsável pela Comissão de Frente",
+   "Renato Vieira",
+   "Coreógrafo(a) e Diretor(a)",
+   "Renato Vieira",
+   "Total de Componentes da",
+   "Componentes Femininos",
+   "Comissão de Frente",
+   "15",
+   "01",
+   "(quinze)",
+   "(um)",
+   "Outras informações julgadas necessárias",
+   "Componentes Masculinos",
+   "14",
+   "(quatorze)",
+   "DEFESA DA COMISSÃO DE FRENTE:",
+   "Coreógrafo: Renato Vieira",
+   "Assistente de Coreografia: Soraya Bastos, Fabiana Nunes, Bruno Cesário e Guilherme Linhares",
+   "O Tema:",
+   "Um Esboço, Um Traço – Comissão de Frente do G.R.E.S. Mocidade 2012 .",
+   "Cândido Portinari, pintor modernista brasileiro, produziu obras de temas diversos, com técnicas",
+   "diferenciadas e teve influência de grandes artistas. Sua admiração pela obra do pintor cubista",
+   "espanhol Pablo Picasso, modificou seu estilo e pode ser observada na dramaticidade de suas obras, a",
+   "teatralidade dos gestos, na criação de espaços abstratos, na deformação pronunciada e no embate",
+   "constante entre figura e fundo. O cubismo adotado por Portinari é produzido também por uma",
+   "espécie de jogo de luzes. Características que figuram em obras da Série Bíblica - O massacre dos",
+   "inocentes e As trombetas de Jericó de 1943, e A ressurreição de Lázaro e O pranto de Jeremias",
+   "de1944 - são exemplos.",
+   "Dentre os temas relevantes exploramos a poética pintura nacionalista de Portinari, que revela a",
+   "influência do imaginário metafísico de figuras diminutas, sem rostos, trabalhadores, anjos,",
+   "espantalhos, crianças, contrastando com a imensidão da paisagem. Os personagens desse prelúdio",
+   "representam o esboço e são dramaticamente apresentados pela abstração geométrica, inerente ao",
+   "contexto cubista, que serve de inspiração para a criação da movimentação coreográfica. O embate",
+   "entre figura e fundo supracitado ocorre neste contraste com a paisagem na medida em que os",
+   "componentes rompem a tela – a alegoria - e de esboço tornam-se realidade. O esboço que é um",
+   "delineamento inicial elaborado com o propósito de facilitar uma análise preliminar de uma obra será",
+   "criado instantaneamente, e ganhará vida através das cores alegres usadas pelo artista. A infância em",
+   "Brodowski esteve presente em suas telas, e é através da imagem de um menino, representando João",
+   "Cândido Portinari, que toda magia dessa comissão se estabelece. Obras como “Meninos com pipas”",
+   "de 1947 e “Retrato de João Cândido com cavalo” de 1941 inspiraram a narrativa do prelúdio.",
+   "Outras informações julgadas necessárias",
+   "O “traço” é um movimento dicotômico. Ao pedir para uma pessoa dar um traço, um risco num",
+   "papel, ela irá executar voluntariamente uma ação que podemos descrever como: curta, direta, forte e",
+   "livre. Porém podemos também traçar reflexivamente, uma linha prolongada, flexível, leve e",
+   "controlada. A movimentação gestual distingue-se pela fragmentação que causa a deformidade",
+   "cubista, é promovida pelos movimentos rápidos, fortes e diretos, que são caracterizados como ações",
+   "corporais e correspondem aos fatores do movimento de Tempo, Peso e Espaço. As posturas",
+   "adotadas pelo corpo no espaço respeitam os ângulos retos ocasionando formas abstratas e traços",
+   "pronunciados. As contrações do tronco, ondulações apendiculares e percursos circulares –",
+   "fundamentados nas obras em azulejos, como o painel “Conchas e hipocampos” e “Estrelas - do- mar",
+   "e Peixes” entre 1941 e 1945 - foram interpostos conscientemente para variação da fluência em livre",
+   "e controlada, em consonância com ações básicas de recolher e espalhar. Através da sistematização",
+   "dessas oposições podemos alcançar a dramaticidade no movimento. A dinâmica que ora se apresenta",
+   "direta e forte, ora flexível e leve, a modificação na direção e planos dos gestos, sua extensão e",
+   "caminho no espaço, irão proporcionar maior qualidade de movimento e expressividade, atingindo a",
+   "teatralização cênica fundamental ao espetáculo. Tal dicotomia pode ser apreciada na mais famosa",
+   "de todas as obras desse artista, os painéis “Guerra e Paz” - entre 1952 e 1956.",
+   "A figura formada pelos componentes da comissão de frente, símbolo do G.R.E.S. Mocidade é",
+   "também alusiva a primeira manifestação artística de Portinari. Quando aos nove anos colabora com",
+   "outros artistas italianos no restauro da pintura da Igreja de Brodowski, e sob sua responsabilidade",
+   "ficou a pintura das estrelas.",
+   "“Sabem por que eu pinto",
+   "tanto menino em gangorra e",
+   "balanço? Para botá-los no ar,",
+   "feito anjos.”",
+   "Candido Portinari",
+   "Arthur Barcellos Leal Morsch.",
+   "Apresentando a Comissão: Renato Vieira (Coreógrafo)"
+  ],
+  "casais": [
+   "1º Mestre Sala",
+   "Robson Sensação",
+   "1ª Porta Bandeira",
+   "Ana Paula",
+   "2º Mestre Sala",
+   "Feliciano",
+   "2ª Porta Bandeira",
+   "Natalia Guimarães",
+   "Outras informações julgadas necessárias",
+   "Idade",
+   "40 anos",
+   "Idade",
+   "38 anos",
+   "Idade",
+   "20 anos",
+   "Idade",
+   "18 anos",
+   "DEFESA DO 1º CASAL:",
+   "Fantasia: Estrela Guia",
+   "A fantasia do primeiro casal representa o símbolo da Mocidade, a Estrela que vai nos guiar nesta",
+   "viagem lúdica ao universo de Cândido Portinari.",
+   "DEFESA DO 2º CASAL:",
+   "Fantasia: Sol Que Queima o Sertão",
+   "A fantasia do segundo casal representa o sol inclemente que “banha” a terra seca do sertão brasileiro"
+  ],
+  "complementares": [],
+  "profissionais": []
+ },
+ "links": {},
+ "modelo": "ficha",
+ "noite": "domingo",
+ "noiteNome": "Domingo",
+ "ordem": 4,
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf"
+}
