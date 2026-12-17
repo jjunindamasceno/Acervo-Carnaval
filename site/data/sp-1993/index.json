@@ -1,0 +1,161 @@
+{
+ "ano": 1993,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1993-02-20",
+   "nome": "Sábado, 20/02/1993",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1993",
+   "escolas": [
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Mascaradas, Ilusões da Vida",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "O Senhor dos Elementos",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Da Fruta que Você Gosta",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Assombrações em Noite de Gala",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Marabha \"a Pérola do Oriente\"",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Mercado, Mercador, Mercadoria",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "A Chave do Tempo",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Primeiro Desejo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Carnaval - Alegria do Povo",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Talismã",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "É hoje... Um Dia de Festa",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Nem Tudo que Reluz é Ouro",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

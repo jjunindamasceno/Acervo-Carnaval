@@ -1,0 +1,193 @@
+{
+ "ano": 2002,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2002-02-08",
+   "nome": "Sexta-feira, 08/02/2002",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
+   "escolas": [
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Intolerância Não! Viva e Deixe Viver!",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Humor, Humoral, Humorizado - Nóbrega e os Filhos do Riso",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "História, Cultura, Progressos Mil - Uberlândia Faz Pulsar o Coração do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Aceito Tudo, Quem Sou Eu?... O Papel",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Xeque-Mate",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Do Néctar dos Deuses ao Alimento de Homens e Feras, \"Deleite-se ao Sabor do Leite\"",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Em Não Se Plantando, Tudo Nos Dão? Não",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2002-02-09",
+   "nome": "Sábado, 09/02/2002",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2002",
+   "escolas": [
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Guarujá, A Pérola do Atlântico",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "O Morro Canta Zeca Pagodinho, O Poeta de Xerém",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "4, Vamos Pensar... Isso Vai Dar o Que Falar!",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "O Pão Nosso de Cada Dia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Guardado à Sete Chaves",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Vou à Luta Sem Pedir Licença... Tupy or Not Tupy? Samba é a Resposta!",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Mário Covas - São Paulo - Brasil Meu Orgulho, Meu Amor",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

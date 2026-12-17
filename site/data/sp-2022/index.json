@@ -1,0 +1,193 @@
+{
+ "ano": 2022,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2022-04-22",
+   "nome": "Sexta-feira, 22/04/2022",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2022",
+   "escolas": [
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Carnavais: de lá pra cá, o que mudou? daqui pra lá, o que será?",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Carolina, a Cinderela Negra do Canindé",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Planeta Água",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "O Pequeno Príncipe no Sertão",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "O Mundo Precisa de Cada Um de Nós! A Vila é porta-voz.",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Preto Velho Conta a Saga do Café num Canto de Fé",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Adoniran",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2022-04-23",
+   "nome": "Sábado, 23/04/2022",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2022",
+   "escolas": [
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Sankofa",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Basta!",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Quelémentina, Cadê Você?",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Afoxé de Oxalá – No ‘Cortejo de Babá’, Um Canto de Luz em Tempo de Trevas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "A Evolução Está na Sua Fé… Saravá Seu Zé!",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Sanitatem",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "O Poder da Comunicação - Império, O Mensageiro das Emoções",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

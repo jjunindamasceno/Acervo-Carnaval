@@ -1,0 +1,193 @@
+{
+ "ano": 2008,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2008-02-01",
+   "nome": "Sexta-feira, 01/02/2008",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2008",
+   "escolas": [
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Nas asas dos Gaviões, rumo ao portal dos Sertões - Santana de Parnaíba: berço de bandeirantes",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Hummm... É tempo de sorvete, do oriente ao ocidente o alimento refrescante e nutritivo",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Irashai-Mase, milênios de cultura e sabedoria no centenário da imigração japonesa",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "A taça da felicidade, uma viagem pelos sentidos, a delícia do sorvete",
+     "carnavalesco": "Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Glória Paulistana - São Paulo na vanguarda da economia brasileira",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Rosaessência - O Eterno aroma",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Um vôo da águia como nunca se viu! Também somos folclore do nosso Brasil - 110 anos aprendendo com Câmara Cascudo",
+     "carnavalesco": "Augusto de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2008-02-02",
+   "nome": "Sábado, 02/02/2008",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2008",
+   "escolas": [
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Da pré-história ao DNA: A história do cabelo eu vou contar!",
+     "carnavalesco": "Rodrigo Siqueira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "És imortal...Ariano Suassuna, sua vida, sua obra, patrimônio cultural.",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "O Povo da Terra Está Abusando... O Aquecimento Global vem ai - A Vida Boa e Sustentável Pede Passagem",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "A onça vai beber água. Jaguariúna, desenvolvimento e qualidade de vida nos trilhos do tempo.",
+     "carnavalesco": "Delmo Moraes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Acorda Brasil! A saída é ter esperança",
+     "carnavalesco": "Chico Spinoza",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Bem-vindo a São Paulo. Sabe por que? Porque São Paulo é tudo de bom!!!",
+     "carnavalesco": "Zilkson Reis",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Sambando, cantando e seguindo a canção. Vem, vamos embora para a festa da MPB",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

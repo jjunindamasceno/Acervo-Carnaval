@@ -1,0 +1,193 @@
+{
+ "ano": 2010,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2010-02-12",
+   "nome": "Sexta-feira, 12/02/2010",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2010",
+   "escolas": [
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Da Antiguidade à Tecnologia: Medicina, a Nobre Arte de Salvar Vidas",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Sob Um Manto de Amor e Paz, Sou Leandro de Itaquera Desfilando o Vermelho e Branco no Meu Carnaval",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "São Luis do Maranhão – Um Universo de Encantos e Magias",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Aos Mestres com Carinho! Mancha Verde Ensina Como Criar Identidade",
+     "carnavalesco": "Cebola",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "A Indústria que Manipula o Ferro, é a Mãe de Todas as Outras!",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Cacau: um grão precioso que virou chocolate, e sem dúvida se transformou no melhor presente! '",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "80 Anos de Arte e Euforia, “É Bom no Samba, É Bom no Couro” Salve o Duplo Jubileu de Carvalho",
+     "carnavalesco": "Comissão de Carnaval (Lourival Almeida, Janaína, Neguitão, Renato Maluf, Adailson Jr., Claudio Norberto, Buiú, Miguel Bionde, Fernando Penteado, Lane Santana e Marcos Januário)",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2010-02-13",
+   "nome": "Sábado, 13/02/2010",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2010",
+   "escolas": [
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Ribeirão Preto – Região à Frente do Seu Tempo: Da Abolição ao Agronegócio, Terra de Liberdade e Riqueza!",
+     "carnavalesco": "Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Brasília, Do Sonho à Realidade... Uma Homenagem de São Paulo aos 50 Anos da Capital Coração do Brasil",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Da criação do Universo ao sonho eterno do Criador... eu sou o espelho e me espelho em quem me criou",
+     "carnavalesco": "Comissão de Carnaval (Fábio Lima, Márcio Gonçalves e Sidnei França )",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Do Além Mar, a Herança Lusitana nos Une. Ora Pois... A X-9 é Portuguesa com Certeza!",
+     "carnavalesco": "Augusto de Oliveira e Rodrigo Cadete",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Corinthians... minha vida, minha história, meu amor!",
+     "carnavalesco": "Zilkson Reis",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Itu, Fidelíssima Terra de Gigantes",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Vamos Tirar o Brasil da Gaveta",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

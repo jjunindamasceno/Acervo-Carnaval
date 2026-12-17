@@ -1,0 +1,53 @@
+{
+ "ano": 1968,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial (à época, Grupo 1)",
+ "nota": "",
+ "noites": [
+  {
+   "id": "1968",
+   "nome": "Escolas (em ordem de classificação)",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1968",
+   "escolas": [
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Vendaval Maravilhoso",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "50 Anos de Samba - Meio Século de Glórias",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "lavapes",
+     "nome": "Lavapés",
+     "enredo": "São Paulo, Presente, Passado e Futuro",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    }
+   ]
+  }
+ ]
+}

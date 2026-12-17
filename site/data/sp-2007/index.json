@@ -1,0 +1,193 @@
+{
+ "ano": 2007,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2007-02-16",
+   "nome": "Sexta-feira, 16/02/2007",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2007",
+   "escolas": [
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Siderurgia Forte Constrói um Mundo de Aço",
+     "carnavalesco": "Anselmo Brito e Carlos Negri",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Força Brasil - O país que surge da tinta, delira num carnaval de cores",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Com licença, eu vou à luta!",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Glórias e Conquistas - A Força do Império está no salto do Tigre",
+     "carnavalesco": "Comissão de Carnaval (Júnior Marques, Jorge Luís, Márcia Lage , Renato Lage e Carlos Lopes)",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Renovar é Preciso... Pra que o viver seja possível",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Vila Maria: Canta, Encanta com minha história... Cubatão Rainha das Serras",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "A Águia Radiante com o Pioneiro das Comunicações – João Jorge Saad – 70 Anos de Conquistas e Realizações",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2007-02-17",
+   "nome": "Sábado, 17/02/2007",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2007",
+   "escolas": [
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Venda como arte, comércio como sua principal representação",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "O 4º Reino - O Reino do Absurdo",
+     "carnavalesco": "Chico Spinoza",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Com Mauricio de Sousa, a Unidos do Peruche, Abre-Alas, Abre-Livros, Abre-Mentes e Faz Sonhar",
+     "carnavalesco": "Augusto de Oliveira",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Decifra-me ou Devoro-te. Apocalipse: 4 cavalheiros, 3 profecias e 4 segredos !",
+     "carnavalesco": "Cebola",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Deus fez o Homem de barro e a Águia de ouro....o Brasil feito a mão",
+     "carnavalesco": "Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Tellus Matter - O cio da Terra",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Posso ser Inocente, Debochado e Irreverente... Afinal, Sou o Riso Dessa Gente!!!",
+     "carnavalesco": "Zilkson Reis",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

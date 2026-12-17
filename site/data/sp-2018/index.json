@@ -1,0 +1,173 @@
+{
+ "ano": 2018,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2018",
+   "nome": "Escolas (em ordem de classificação)",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2018",
+   "escolas": [
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Maranhão, os tambores vão ecoar na terra da encantaria",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "A voz Marrom que não deixa o samba morrer",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "A amizade. A Mancha agradece do fundo do nosso quintal",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "O Brasil de duas Imperatrizes: De Viena para o novo mundo, Carolina Josefa Leopoldina ; De Ramos, Imperatriz Leopoldinense",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Minha música, Minha raiz! Abram a porteira para essa gente caipira e feliz!",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "O povo, a nobreza real",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Guarus – Na aurora da criação, a profecia Tupi…Prosperidade e paz aos mensageiros de Rudá",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Pelas estradas da vida, sonhos e aventuras de um herói brasileiro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Aproveitam-se de minha nobreza, você não soube, não te contaram? Suspeitei desde o principio! Não contavam com minha astúcia! Arriba Bolaños, Arriba Vila, Arriba México",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Sambar com fé eu vou",
+     "carnavalesco": "",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "A voz do samba é a voz de Deus. Depois da tempestade, vem a bonança!",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Peruche celebra Martinho: 80 anos do Dikamba da Vila",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": null
+    },
+    {
+     "slug": "independente-tricolor",
+     "nome": "Independente Tricolor",
+     "enredo": "Em cartaz: Luz, câmera e… terror. Uma produção Independente!",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "ano": 2009,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2009-02-20",
+   "nome": "Sexta-feira, 20/02/2009",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2009",
+   "escolas": [
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Do Ventre da Terra à Indomável Cobiça do Homem",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Bem-vindos à Fábrica dos Sonhos",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Da Sobrevivência à Luxúria, da Ilusão à Alucinação. Dinheiro, Mito, História e Realidade",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Uma Nova Angola se Abre para o Mundo! Em Nome da Paz, Martinho da Vila Canta a Liberdade!",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Pernambuco: Uma Nação Cultural!",
+     "carnavalesco": "Alexandre Pavão e Fábio Dias",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Amazônia... Conseguimos Conquistar com o Braço Forte... Do Esplendor da Havea Brasiliensis à Busca pela Terra sem Males",
+     "carnavalesco": "Paulo Fuhro",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "60 Anos – Coração Guerreiro, a Grande Refazenda do Samba",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2009-02-21",
+   "nome": "Sábado, 21/02/2009",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2009",
+   "escolas": [
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Leandro de Itaquera Faz a Festa das Periferias do Brasil para o Mundo. Salve, Salve Nossa Estrela Regina Casé!",
+     "carnavalesco": "Comissão de Carnaval (Anderson Paulino, Babú Energia e Mauro Xuxa)",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Guiado por Surya pelos Caminhos da Índia em Busca da Pérola Sagrada",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Da Chama da Razão ao Palco das Emoções... Sou Máquina, Sou Vida... Sou Coração Pulsando Forte na Avenida '",
+     "carnavalesco": "Comissão de Carnaval ( Sidnei França , Márcio Gonçalves, Flávio Campello e Fábio Lima)",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Ouro Preto – O Esplendor Barroco de uma Vila Rica, Relicário da Pátria, Patrimônio da Humanidade",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "O Sonho Comanda a Vida, Quando o Homem Sonha o Mundo Avança. A Fantástica Velocidade da Roda para a Evolução Humana. É Pura Adrenalina!",
+     "carnavalesco": "Zilkson Reis",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Mens Sana et Corpore Sano – O Milênio da Superação",
+     "carnavalesco": "Chico Spinoza",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "É Festa, É Feriado, É Celebração. O Tigre Comemora na Avenida e Exalta seu Pavilhão. São 15 Anos de Paixão!",
+     "carnavalesco": "Comissão de Carnaval (Júnior Marques, Troy Orh, Ney Meirelles e Roberto Szaniecki )",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

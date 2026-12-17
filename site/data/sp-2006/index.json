@@ -1,0 +1,217 @@
+{
+ "ano": 2006,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2006-02-24",
+   "nome": "Sexta-feira, 24/02/2006",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
+   "escolas": [
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Asas da Fascinação",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "A Diáspora Africana. Um Crime Contra Raça Humana",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Mamma Bahia - Ópera Negra Lídia de Oxum",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Cooperativismo, União para o Bem Comum. Uma Grande Nação se Faz com Cooperação",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Do Boi Místico ao Boi Real - De Garcia D´Ávila na Bahia ao Nelore - O Boi que come capim - A Saga pecuária no Brasil para o Mundo",
+     "carnavalesco": "Comissão de Carnaval (Júnior Marques, Roberto Szaniecki , Delmo de Moraes e Carlos Lopes)",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Das Vinhas aos Vinhos - Do Profano ao Sagrado, uma Viagem ao Mundo do Prazer com o Néctar dos Deuses",
+     "carnavalesco": "Alexandre Colla",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "São Vicente. Aqui Começou o Brasil.",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Das Lágrimas de Iaty Surge o Rio, do Imaginário Indígena a Saga de Opara. Para os Olhos do Mundo um Símbolo de Integração Nacional: Rio São Francisco",
+     "carnavalesco": "Zilkson Reis",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "2006-02-25",
+   "nome": "Sábado, 25/02/2006",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2006",
+   "escolas": [
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Santos Dumont - Brasil e França Navegando Pelos Ares",
+     "carnavalesco": "Paulo Fuhro",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Em grandes sertões veredas, o elo perdido se achou... Piauí a terra do sol me encantou, com Frank Aguiar o rei do forró eu vou",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "A Fé do Homem do Campo em Cultivar, Ensinar e Aprender",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Não Tem Desculpa",
+     "carnavalesco": "Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Em Minhas Costas o Brasil Carreguei, nas Minhas Rodas o País Levantei....com o Futuro Eu Sonhei",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "A Nova Passarágua do samba orgulhosamente apresenta Festas e tradições paulistas sobre as águas de um Novo Tietê",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Bem Aventurados Sejam Os Perseguidos, Por Causa Da Justiça Dos Homens... Porque Deles É O Reino Dos Céus",
+     "carnavalesco": "Cebola",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "X da Questão",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}

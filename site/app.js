@@ -38,7 +38,9 @@ const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c 
 const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
 const toPara = (arr, cls = "") => arr.map((p, i) =>
   `<p data-i="${i}" class="${isSub(p) ? "sub " : ""}${cls}">${esc(p)}</p>`).join("");
-const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${esc_.web.rotulo || "Página na LIESA"}</a>` :
+/* rótulo do link de origem conforme o site */
+const rotuloFonte = (u, fb) => /wikipedia\.org/.test(u || "") ? "Página na Wikipédia" : /ligasp\.com\.br/.test(u || "") ? "Página na Liga-SP" : /galeriadosamba/.test(u || "") ? "Página no Galeria do Samba" : /liesa\.org\.br/.test(u || "") ? "Página na LIESA" : fb;
+const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${rotuloFonte(esc_.web.atual || esc_.web.escola, esc_.web.rotulo || "Página na LIESA")}</a>` :
   `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
 const source = (e, page) => e.web ?
   `<p class="source">Fonte: ${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
@@ -67,6 +69,11 @@ async function route() {
   }
 }
 window.addEventListener("hashchange", route);
+/* megafone: abre o formulário já com a página atual e o navegador preenchidos */
+document.addEventListener("click", ev => {
+  const a = ev.target.closest && ev.target.closest("#relatoBtn"); if (!a) return;
+  a.href = "https://tally.so/r/vXBBRd?" + new URLSearchParams({ pagina: location.href, navegador: navigator.userAgent.slice(0, 180) });
+});
 /* começa a baixar os dados já no toque, antes do clique terminar */
 document.addEventListener("pointerdown", ev => {
   const a = ev.target.closest && ev.target.closest('a[href^="#/"]'); if (!a) return;
@@ -91,7 +98,7 @@ const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspect
 const CIDADES = [
   /* ok: true quando a competição já tem carnavais no acervo; as demais aparecem como "em breve" */
   { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", ok: true }, { nome: "Série Ouro" }] },
-  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial" }, { nome: "Acesso 1" }] },
+  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial", ok: true }, { nome: "Acesso 1" }] },
 ];
 /* anos de SP usam a chave "sp-AAAA" (pasta data/sp-AAAA); os do Rio são só o número */
 const cidadeDe = a => String(a).startsWith("sp-") ? CIDADES[1] : CIDADES[0];
@@ -327,13 +334,13 @@ async function renderYear() {
         const esc1 = (fotos[e.slug] || {}).escudo;
         return `
       <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--sh:${DESTAQUE[e.slug] || c[0]};--on-sh:${lum(DESTAQUE[e.slug] || c[0]) > 0.3 ? "#111" : "#fff"}">
-        <span class="t-ord">${e.ordem}ª</span>
+        <span class="t-ord">${e.ordem ? `${e.ordem}ª` : ""}</span>
         ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
         <span class="t-txt"><strong>${esc(e.nome)}</strong><span>${esc(e.enredo)}</span></span>
         <span class="arrow" aria-hidden="true">→</span>
       </a></li>`; }).join("")}
       </ol>
-      ${n.pdf ? `<a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>` : `${n.aviso ? `<p class="source">${esc(n.aviso)}</p>` : ""}${n.pagina ? `<a class="pill sub-pdf" href="${n.pagina}" target="_blank" rel="noopener">${ICON.doc} Escolas ${anoNum(year)} na LIESA</a>` : ""}`}
+      ${n.pdf ? `<a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>` : `${n.aviso ? `<p class="source">${esc(n.aviso)}</p>` : ""}${n.pagina ? `<a class="pill sub-pdf" href="${n.pagina}" target="_blank" rel="noopener">${ICON.doc} ${/liesa\.org\.br/.test(n.pagina) ? `Escolas ${anoNum(year)} na LIESA` : rotuloFonte(n.pagina, "Fonte").replace("Página", "Ver")}</a>` : ""}`}
       </div>
     </details>`).join("")}
   </section>
@@ -390,7 +397,7 @@ const larguraUtil = () => { const cs = getComputedStyle(app); return (app.client
 function resultadoHTML(ap, idx, fotos) {
   const escolas = Object.fromEntries(idx.noites.flatMap(n => n.escolas).map(e => [e.slug, e]));
   Object.keys(ap.escolas).forEach(s => { if (!escolas[s]) escolas[s] = { slug: s, nome: (ap.nomes || {})[s] || s }; });
-  const ordemDesfile = {}; idx.noites.forEach((n, ni) => n.escolas.forEach(e => { ordemDesfile[e.slug] = ni * 100 + e.ordem; }));
+  const ordemDesfile = {}; idx.noites.forEach((n, ni) => n.escolas.forEach((e, k) => { ordemDesfile[e.slug] = ni * 100 + (e.ordem || k + 1); }));
   Object.keys(ap.escolas).forEach((s, k) => { if (ordemDesfile[s] == null) ordemDesfile[s] = 900 + k; });
   const curto = (s) => NOME_CURTO[s] || (escolas[s] || {}).nome || s;
   const final = Object.keys(ap.escolas).sort((a, b) => ap.escolas[a].posicao - ap.escolas[b].posicao);
@@ -610,7 +617,7 @@ async function renderSchool(slug, tab, item) {
     <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2}">
       <section class="school-hero"><div class="inner">
         <div>
-          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${anoNum(year)}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
+          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${anoNum(year)}</a> › ${esc(e.noiteNome)}${e.ordem ? ` · ${e.ordem}ª escola` : ""}</div>
           <h1>${esc(e.nome)}</h1>
           <p class="enredo">“${esc(e.enredo)}”</p>
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
@@ -632,7 +639,7 @@ async function renderSchool(slug, tab, item) {
     window.scrollTo(0, 0);
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
-  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "jurados" && e.jurados)).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
+  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
   const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
   const panel = $("#panel");
   const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
@@ -650,7 +657,7 @@ function pSinopse(e) {
   const hist = e.sinopse.length ? e.historico : [];
   return `
   <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : "Histórico do enredo"}</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
-  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`}</div>
+  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">${e.web ? esc(e.web.semSinopse || "O texto da sinopse não foi disponibilizado pela escola.") : "Sinopse não identificada automaticamente. Consulte o PDF."}</p>`}</div>
   ${source(e, e.paginas.sinopse || e.paginas.historico)}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
     <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${source(e, e.paginas.historico)}` : ""}`;
@@ -717,7 +724,7 @@ function pSamba(e) {
   <div class="sec-head"><h2>Samba-enredo</h2>${pdfLink(e, e.paginas.samba)}</div>
   <div class="samba-wrap">
     <div>
-      <div class="lyrics">${s.letra.length ? s.letra.map(esc).join("\n") : `<span class="empty">Letra não identificada. Consulte o PDF.</span>`}</div>
+      <div class="lyrics">${s.letra.length ? s.letra.map(esc).join("\n") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>
       <p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>
     </div>
     <div>
@@ -758,6 +765,11 @@ function pFicha(e) {
 }
 function pJurados(e) {
   const J = e.jurados;
+  if (J && J.porEscola) { const u = J.porEscola[e.slug]; return `
+  <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
+  <p class="lead small-lead">Em São Paulo, a Liga-SP publica um arquivo por escola, com as justificativas de todos os julgadores em todos os quesitos.</p>
+  ${u ? `<div class="jurados"><a class="jurado" href="${esc(u)}" target="_blank" rel="noopener"><span class="j-k">Todos os quesitos</span><strong>${esc(e.nome)}</strong><span class="j-go">Ver justificativas ${ICON.doc}</span></a></div>` : `<p class="empty">A Liga-SP não publicou as justificativas desta escola.</p>`}
+  <p class="source">Fonte: ${esc(J._fonte)}. <a href="${esc(J.pagina)}" target="_blank" rel="noopener">Página da Liga-SP</a>.</p>`; }
   if (!J || (e.noiteIdx < 0 && J.quesitos.some(q => q.jurados.some(j => j.paginas)))) return `<p class="empty">Justificativas dos jurados ainda não disponíveis para este ano.</p>`;
   const par = Math.floor((e.ordem - 1) / 2);
   return `

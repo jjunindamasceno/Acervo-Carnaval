@@ -1,0 +1,193 @@
+{
+ "ano": 2012,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2012-02-17",
+   "nome": "Sexta-feira, 17/02/2012",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2012",
+   "escolas": [
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "É o amor",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Na ótica do meu Império, o foco é você",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Trazendo para os braços do povo o coração do Brasil, a X-9 Paulistana desbrava os sertões dessa gente varonil!",
+     "carnavalesco": "Rodrigo Cadete e Flávio Campello",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Mulheres que brilham – a força feminina no progresso social e cultural do país",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Hungria, O reino dos Justus",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "O esplendor da África no reinado da folia",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Pelas mãos do mensageiro do axé a lição de Odú Obará: a humildade",
+     "carnavalesco": "Comissão de Carnaval (Pedro Alexandre (Magoo), Troy Oliveri, Thiago de Xangô e Paolo Bianchi)",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2012-02-18",
+   "nome": "Sábado, 18/02/2012",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2012",
+   "escolas": [
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Mãe, ventre da vida e essência do amor",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "A pedra que canta também samba. Itanhaém, hoje a Pérola é você!",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Ojuobá – no céu, os Olhos do rei... na Terra, a morada dos milagres... no coração, um Obá muito amado",
+     "carnavalesco": "Sidnei França e Márcio Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Tropicália da paz e do amor. O movimento que não acabou",
+     "carnavalesco": "Cebola",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "A força infinita da criação, Vila Maria feita a mão",
+     "carnavalesco": "Chico Spinoza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Verás que o filho fiel não foge à luta – Lula, o retrato de uma nação",
+     "carnavalesco": "Comissão de Carnaval (Delmo Moraes, Igor Carneiro e Fábio Lima)",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Paz na Terra e aos homens de boa vontade",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

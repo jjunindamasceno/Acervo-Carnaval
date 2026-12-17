@@ -1,0 +1,193 @@
+{
+ "ano": 2011,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2011-03-04",
+   "nome": "Sexta-feira, 04/03/2011",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2011",
+   "escolas": [
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Abram as cortinas, o espetáculo vai começar! 100 anos do Teatro Municipal de São Paulo, Peruche vai apresentar. Bravo! Bravíssimo!",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Salve, salve São Bernardo, pedaço do meu Brasil – terra-mãe dos paulistas",
+     "carnavalesco": "Chico Spinoza",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Oxente, o que seria da gente sem essa gente. São Paulo, capital do Nordeste!",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Abra-te sésamo, a senha da sorte",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mancha-verde",
+     "nome": "Mancha Verde",
+     "enredo": "Uma ideia de gênio!",
+     "carnavalesco": "Fernando Dias",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "A música venceu!",
+     "carnavalesco": "Alexandre Louzada",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Abraão, o patriarca da fé",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2011-03-05",
+   "nome": "Sábado, 05/03/2011",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2011",
+   "escolas": [
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "Salis Sapientiae – uma história do mundo",
+     "carnavalesco": "Delmo Moraes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Com todo gás, a Águia de Ouro é fogo",
+     "carnavalesco": "Comissão de Carnaval ( Cebola , Sérgio Caputo e Bety Trindade)",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Carrossel das ilusões",
+     "carnavalesco": "Comissão de Carnaval (Fábio Lima, Márcio Gonçalves e Sidnei França )",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Teatro Amazonas: Manaus em cena",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "De eterna criança a embaixador da esperança... Renato Aragão, Didi Trapalhão!",
+     "carnavalesco": "Rodrigo Cadete e Flávio Campello",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Do mar das pérolas e das areias do deserto à cidade do futuro – Dubai, o sonho do rei Maktoum",
+     "carnavalesco": "Zilkson Reis",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Samba sabor cerveja. Admirada há milênios, a mais nova sensação nacional",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

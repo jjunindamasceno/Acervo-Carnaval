@@ -1,0 +1,101 @@
+{
+ "nome": "Vai-Vai",
+ "slug": "vai-vai",
+ "nomeLivro": "Vai-Vai",
+ "presidente": "Clarício Gonçalves",
+ "cores": [
+  "#111111",
+  "#ffffff"
+ ],
+ "enredo": "Em cartaz: A saga vencedora de um povo heróico no apogeu da vedete da Paulicéia",
+ "carnavalesco": "Marcus Tibechrani, Tati Gregório, Renato Anveres e Gleuson Pinheiro",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Danni Almeida, Vagner Almeida, Marcinho Zona Sul, Anderson Bueno, Mario Lucio, Luciano Bicudo, João 10, Xavier, Cris Viana e Tião.",
+   "Intérprete: Luiz Felipe"
+  ],
+  "autores": "Danni Almeida, Vagner Almeida, Marcinho Zona Sul, Anderson Bueno, Mario Lucio, Luciano Bicudo, João 10, Xavier, Cris Viana e Tião.",
+  "interprete": "Luiz Felipe",
+  "letra": [
+   "SE LIGA NA CENA, COISA DE CINEMA",
+   "MEU PAVILHÃO ESTÁ EM CARTAZ !",
+   "LEVANTA A BANDEIRA, NAÇÃO ALVINEGRA",
+   "E O POVO À LUTA, VAI-VAI !",
+   "NA TELA, OS SONHOS GANHAM LUZ",
+   "REVELA, NA CÂMERA, AÇÃO !",
+   "À “VERA”, A SAGA DE UM POVO VENCEDOR HEROICO PESCADOR NA IMENSIDÃO",
+   "“NOBRES” IMIGRANTES APORTARAM NESSE CHÃO",
+   "A SIMPLICIDADE MOSTRA FORÇA INTERIOR",
+   "ALEGRE, VALENTE, ARRETADO",
+   "ASSIM CONSTRUIRAM LEGADO",
+   "NO TRABALHO, O PROGRESSO DA NAÇÃO",
+   "QUEM TRABALHA TEM ALMA E CORAÇÃO",
+   "NÃO É FERRO, NEM MÁQUINA, DA EXPLORAÇÃO",
+   "FAZ VALER O SUOR, NÃO LEVE A MAL",
+   "SE DESACREDITAR, VAI PARAR GERAL !",
+   "DESENVOLVER… CRESCER COM JUSTIÇA, AFINAL",
+   "O OPERARIO TEM VALOR JUNTO AO MOVIMENTO SOCIAL",
+   "RESPEITO AO DIREITO DA MASSA",
+   "CIDADE QUE A TODOS ABRAÇA",
+   "E PASSA UM FILME, EM PRETO E BRANCO",
+   "PRA EMOCIONAR",
+   "VEDETE ! NO APOGEU… UM LINDO SONHO",
+   "BRILHA A ESTRELA PRINCIPAL",
+   "NA “BELA VISTA” DESSE CARNAVAL"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Fundação: 01/01/1930",
+   "Cores oficiais: preto e branco",
+   "Presidente: Clarício Gonçalves",
+   "Carnavalesco: Comissão de Carnaval (Gerson Anveris, Gleuson Pinheiro, Marcus Tibechrani e Tatiana Gregório)",
+   "Mestre de Bateria: Mestre Tadeu e Mestre Beto",
+   "Casal de mestre-sala e porta-bandeira: Pedro e Mirelly",
+   "Direção de Carnaval: Comissão de Carnaval",
+   "Direção de Harmonia: Paulo Mello",
+   "Rainha de bateria: Madu Fraga",
+   "Intérprete: Luiz Felipe",
+   "Coreógrafa da Comissão de Frente: Priscila Paciência e Diogo Santos",
+   "Resultado: 12ª colocada no Grupo Especial com 268,6 pontos"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2026",
+  "rotulo": "Página na Wikipédia",
+  "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2026\"",
+  "fonteLetra": "da página da escola no site da Liga-SP (2026)",
+  "nota": "Ordem, enredo e resultado: Wikipédia. Ficha técnica e letra do samba: página da escola no site da Liga-SP.",
+  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
+  "samba": "https://ligasp.com.br/escolas/vai-vai-2/",
+  "ficha": "https://ligasp.com.br/escolas/vai-vai-2/"
+ },
+ "noite": "2026-02-13",
+ "noiteNome": "Sexta-feira, 13/02/2026",
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "ficha": true,
+  "presidente": true,
+  "web": true
+ }
+}

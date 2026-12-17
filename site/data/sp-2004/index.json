@@ -1,0 +1,217 @@
+{
+ "ano": 2004,
+ "cidade": "sp",
+ "fonte": "Wikipédia",
+ "grupo": "Grupo Especial",
+ "nota": "",
+ "noites": [
+  {
+   "id": "2004-02-20",
+   "nome": "Sexta-feira, 20/02/2004",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2004",
+   "escolas": [
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "São Paulo é Como Coração de Mãe... Sempre Cabe Mais Um",
+     "carnavalesco": "Dirceu (Agá)",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Agradeço ao Índio que Cuidou, a Você que Desbravou e a Todos que Fizeram Crescer - Tatuapé, Minha Vida, Meu Amor",
+     "carnavalesco": "Babú Energia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "No Reinado da Folia o Povo Quer Ver: Minha História, 50 Anos de Glórias Brindando a São Paulo",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Sou Mais São Paulo... Ana Maria Braga Conta 450 Anos da Culinária Paulistana",
+     "carnavalesco": "Cebola e Tito Arantes Filho",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "Idéias e Paixões - Combustíveis das Revoluções",
+     "carnavalesco": "Roberto Szaniecki",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "São Paulo no Coração do Brasil. Parabéns pra Você",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Se Vens a Minha Casa Com Deus no Coração. Senta-te à Mesa e Come do Meu Pão",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Tá na Mesa! CEAGESP é Fome Zero",
+     "carnavalesco": "Marco Aurélio Ruffinn",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "2004-02-21",
+   "nome": "Sábado, 21/02/2004",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2004",
+   "escolas": [
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "\"450 Anos de Fé\". Um Encontro no Coração do Brasil",
+     "carnavalesco": "Augusto de Oliveira",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Ipiranga, Berço Esplêndido de um Povo Heróico",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#d6a419",
+      "#111111"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Dos Campos de Piratininga à Grande Metrópole. A História de São Paulo em Monumentos",
+     "carnavalesco": "Fábio Borges",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Quer Conhecer São Paulo? Vem no Bixiga Pra Ver...",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "São Paulo, 450 Anos. No Palco da Cultura que Artista Sou Eu?",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "O Novo Espelho de Narciso. Um Delírio Sobre os Heróis da Mitologia Paulistana",
+     "carnavalesco": "Paulo Führo e Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Do Além-Mar à Terra da Garoa... Salve Esta Gente Boa '",
+     "carnavalesco": "Nelson Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "nene-de-vila-matilde",
+     "nome": "Nenê de Vila Matilde",
+     "enredo": "A Águia Voa Para o Futuro, que Legal! É Bienal no Carnaval",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  }
+ ]
+}
