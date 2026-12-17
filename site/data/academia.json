@@ -1,0 +1,610 @@
+{
+ "universidades": {
+  "uerj": {
+   "sigla": "UERJ",
+   "nome": "Universidade do Estado do Rio de Janeiro",
+   "cidade": "Rio de Janeiro"
+  },
+  "uff": {
+   "sigla": "UFF",
+   "nome": "Universidade Federal Fluminense",
+   "cidade": "Niterói"
+  },
+  "unirio": {
+   "sigla": "UNIRIO",
+   "nome": "Universidade Federal do Estado do Rio de Janeiro",
+   "cidade": "Rio de Janeiro"
+  },
+  "ufrj": {
+   "sigla": "UFRJ",
+   "nome": "Universidade Federal do Rio de Janeiro",
+   "cidade": "Rio de Janeiro"
+  },
+  "fgv": {
+   "sigla": "FGV",
+   "nome": "Fundação Getulio Vargas",
+   "cidade": "Rio de Janeiro"
+  },
+  "unesp": {
+   "sigla": "UNESP",
+   "nome": "Universidade Estadual Paulista",
+   "cidade": "São Paulo"
+  },
+  "unicamp": {
+   "sigla": "UNICAMP",
+   "nome": "Universidade Estadual de Campinas",
+   "cidade": "Campinas"
+  },
+  "pucsp": {
+   "sigla": "PUC-SP",
+   "nome": "Pontifícia Universidade Católica de São Paulo",
+   "cidade": "São Paulo"
+  },
+  "ufrgs": {
+   "sigla": "UFRGS",
+   "nome": "Universidade Federal do Rio Grande do Sul",
+   "cidade": "Porto Alegre"
+  }
+ },
+ "trabalhos": [
+  {
+   "id": "santos-2026-kizombando-a-liberdade",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Kizombando a liberdade: decolonialidade e narrativas da abolição em sambas-enredo do carnaval carioca de 1988 e 1989",
+   "autor": "Gustavo da Silva Vicente dos Santos",
+   "autorAbnt": "SANTOS, Gustavo da Silva Vicente dos",
+   "orientador": "Filipe Fernandes Ribeiro Mostaro",
+   "curso": "Comunicação",
+   "ano": 2026,
+   "tema": "Samba-enredo",
+   "escolas": [
+    "vila-isabel",
+    "imperatriz-leopoldinense"
+   ],
+   "resumo": [
+    "Esta dissertação analisa a abordagem narrativa sobre o protagonismo do povo afro-brasileiro na luta pela Abolição da Escravidão do Brasil de dois sambas-enredo renomados do carnaval carioca . São eles: “Kizomba, Festa da Raça”, da Unidos de Vila Isabel para o carnaval de 1988 e “Liberdade, Liberdade! Abre as Asas Sobre Nós”, da Imperatriz Leopoldinense de 1989. Diante de um cenário em que narrativas negras ganham o protagonismo no “Maior Espetáculo da Terra”, surge a necessidade de compreender como essas obras abordam a ancestralidade desse povo historicamente silenciado. Em dois anos consecutivos os sambas-enredo supracitados foram campeões do carnaval carioca se apoderando de narrativas opostas no que diz respeito ao protagonismo do povo negro na abolição da escravidão no Brasil. O cenário desses dois desfiles englobava dois momentos marcantes da história brasileira, pois em 1988 era comemorado o Centenário da Abolição da Escravidão e em 1989 o Centenário da Proclamação da República Federativa do Brasil. A partir desses sambas-enredo essa pesquisa fará um estudo histórico das narrativas (Ricoeur, 2010) utilizadas por essas obras, com o intuito de entender de que maneira o povo negro brasileiro, neste caso simbolizado pelo elemento de comunicação “escola de samba”, conta a sua própria história para o público dentro dos desfiles do Rio de Janeiro, inserido no Carnaval Carioca. Parte-se do desenvolvimento teórico sobre as ideias de Decolonialidade e de Análise Crítica da Narrativa (Motta, 2013) para focar em como os sambas-enredo, enquanto narrativas sonoras, musicais e visuais, mobilizam símbolos e memórias coletivas nos desfiles, sendo capazes de gerar sentidos históricos e de pertencimento. É de suma importância frisar que o início da história do negro no Brasil vem da Diáspora africana, onde estes chegaram em território brasileiro sob a condição de escravizados. O ano de 1888 se acena definitivamente para a liberdade do povo negro, após anos de luta, mobilização e muito sangue derramado por parte da população negra. Com isso, os respectivos anos de 1988 e 1989 são escolhidos como marco temporal da pesquisa pois nesse momento o cenário do carnaval carioca já conta com o diferencial de magnitude e infraestrutura possibilitado pela existência do Sambódromo da Marquês de Sapucaí, palco importante dessa festa afro-brasileira e de suma importância no que diz respeito a criação de novos imaginários e identidades para a cultura brasileira. Sob fundamentação do Pensamento Decolonial, além das ideias de Identidade e Representação (Hall, 2016), esta dissertação busca, mediante reflexão crítica, ampliar o debate sobre a autoestima histórica da cultura afro-brasileira contemporânea."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/26233",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_e8a76a461029ea78d3662e3dcb4fa65c"
+  },
+  {
+   "id": "grimiao-2024-o-protagonismo-das",
+   "uni": "uff",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O protagonismo das escolas de samba na narrativa audiovisual: uma análise televisual sobre a TV Viradouro",
+   "autor": "Carolina Cardoso Grimião",
+   "autorAbnt": "GRIMIÃO, Carolina Cardoso",
+   "orientador": "Adilson Vaz Cabral Filho",
+   "curso": "Mídia e Cotidiano",
+   "ano": 2024,
+   "tema": "Mídia",
+   "escolas": [
+    "viradouro"
+   ],
+   "resumo": [
+    "Esta dissertação tem como tema as narrativas audiovisuais produzidas pelas Escolas de Samba, que, por meio dos seus canais no YouTube, tornam-se protagonistas dos seus conteúdos frente ao que é produzido pela TV tradicional. Com isso, trata dos impactos de uma recente cultura digital das mídias alternativas no nicho carnavalesco, sob a perspectiva da manutenção da identidade cotidiana desses grupos, do sentido de comunidade que os envolve e do alcance da visibilidade, bem como do protagonismo e da autonomia na formação de uma narrativa e de uma memória audiovisual autoral. Logo, o objetivo geral da pesquisa é analisar de que forma o gênero televisivo sofre alterações nesses espaços virtuais por intermédio da metodologia da Análise Televisual, compreendendo se esses conteúdos geram algum impacto na produção do tradicional conteúdo carnavalesco da TV Globo. Para tanto, realiza-se uma imersão no canal de YouTube da Unidos do Viradouro, com seus conteúdos televisivos pensados, estruturados e direcionados para a plataforma, sob a hipótese de que os modelos narrativos do gênero televisivo não só se retroalimentam, mas também se hibridizam, compreendendo essa transformação midiática no nicho carnavalesco. Assim, reflete-se sobre o que essa autonomia de conteúdos e formatos significa no contexto histórico das agremiações, principalmente na interface interativa com seus espectadores."
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/35998",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_d1c07ed0d614308d8d88e3655a5bc5bb"
+  },
+  {
+   "id": "maia-2023-a-contribuicao-lgbtqiap",
+   "uni": "fgv",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "A contribuição LGBTQIAP+ na construção dos desfiles de escolas de samba na era sambódromo da Marquês de Sapucaí",
+   "autor": "Wendell Badini Maia",
+   "autorAbnt": "MAIA, Wendell Badini",
+   "orientador": "João Marcelo Ehlert Maia",
+   "curso": "CPDOC",
+   "ano": 2023,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "Relatório técnico abordando a efetiva contribuição da comunidade LGBTQIAP+ na construção dos desfiles de Escolas de Samba do Rio de Janeiro a partir de 1984. O tema dialoga com questões estruturais relacionadas ao Carnaval, tal como homofobia e machismo, dando visibilidade a este público que tem grande participação no desenvolvimento dos desfiles, porém não recebem a devida visibilidade. A metodologia é baseada em pesquisa bibliográfica, vídeos, artigos e, principalmente, entrevistas com personagens do cenário do Carnaval, compartilhando suas vivências e experiências com o assunto. Como produto deste trabalho, será apresentado o roteiro de um documentário, evidenciando as vivências dos entrevistados no assunto e situações reais pelas quais passaram, tendo como pano de fundo o mundo do Carnaval, passando pelas quadras das agremiações e pelo Sambódromo, palco maior do espetáculo."
+   ],
+   "url": "https://hdl.handle.net/10438/34430",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/FGV_af5f3f293589a93622934055ec49cd58"
+  },
+  {
+   "id": "santos-2023-candomble-no-samba-enredo",
+   "uni": "uff",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Candomblé no samba-enredo: uma análise semiolinguística dos imaginários sociodiscursivos",
+   "autor": "André Luiz dos Santos",
+   "autorAbnt": "SANTOS, André Luiz dos",
+   "orientador": "Beatriz dos Santos Feres",
+   "curso": "Estudos de Linguagem",
+   "ano": 2023,
+   "tema": "Samba-enredo",
+   "escolas": [],
+   "resumo": [
+    "O objetivo deste trabalho é fazer uma análise, baseada na Teoria Semiolinguística de Análise do Discurso e nos estudos das Epistemologias do Sul, de como alguns sambas-enredo, subgênero do samba, auxiliam na desconstrução dos estereótipos criados acerca do candomblé. Além disso, propõe-se uma reflexão sobre a importância do conhecimento dessa matriz religiosa para a formação da identidade negra no país. Serão analisados dois sambas-enredo neste trabalho, Agbayê - Dos Orixás Renasce a Vida, GRES Arame de Ricardo, 2018 e Xangô, GRES Acadêmicos do Salgueiro, 2019. Para tanto, convém traçar caminhos para ratificar que o samba-enredo é um gênero discursivo de representatividade da cultura negra e não só uma música criada para entretenimento. Deste modo, acredita-se ser possível verificar como as canções carnavalescas constroem imaginários discursivos que promovem a quebra dos paradigmas equivocados sobre a doutrina religiosa."
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/35615",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_6b4febc73965d0dcd3f318e3d0e9b019"
+  },
+  {
+   "id": "lima-2023-escolas-de-samba",
+   "uni": "pucsp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Escolas de samba no Rio de Janeiro: cultura, apropriação dos desfiles e precarização no barracão",
+   "autor": "Bruno Souza Duarte Lima",
+   "autorAbnt": "LIMA, Bruno Souza Duarte",
+   "orientador": "Rubens Rogério Sawaya",
+   "curso": "Economia Política",
+   "ano": 2023,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "Esta dissertação busca compreender a cultura sob o domínio do capital, onde modos de vidas são exterminados ou incorporados em uma cultura dominante propícia para o desenvolvimento capitalista. Assim, como os modos de vidas, a produção cultural também é apropriada, quando passível de acomodação no mercado, e, desse modo, transformada em mercadoria, o que é intensificado pelo nascimento da indústria cultural. O desenvolvimento das escolas de samba, no Rio de Janeiro é um caso ilustrativo da apropriação de uma prática cultural movida por significados e valores distintos dos impostos pelo modo de vida ensejados pelo capital. Procuramos debater com base em uma visão materialista da cultura, o desenvolvimento das escolas de samba enquanto uma produção cultural, expressão da cultura negra, que foi apropriada pela indústria cultural, transformando-se em produto mercadológico. A partir disso, observamos as alterações nos processos de trabalho e na cultura laboral, nos barracões das agremiações, engendradas pelo processo de mercantilização, contribuindo para a precarização das relações e condições de trabalho"
+   ],
+   "url": "https://repositorio.pucsp.br/jspui/handle/handle/32610",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/PUC_SP-1_8c42337f4826d988cbf611d33fd179bb"
+  },
+  {
+   "id": "paula-2023-para-uma-poetica",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Para uma poética do samba-enredo: teoria, literatura e história",
+   "autor": "Célia Regina Silva de Paula",
+   "autorAbnt": "PAULA, Célia Regina Silva de",
+   "orientador": "Paulo Cesar Silva de Oliveira",
+   "curso": "Letras e Linguística",
+   "ano": 2023,
+   "tema": "Samba-enredo",
+   "escolas": [],
+   "resumo": [
+    "Esta dissertação tem como objetivo geral mapear as condições de produção, materialização e recepção do samba-enredo estudadas no tempo-espaço histórico, e propõe uma “poética do samba-enredo”, que difere esta forma literária das demais poéticas teorizadas. Em seguida, problematiza-se a forma samba-enredo e suas especificidades para compreendê-la como espécie literária. O lugar ocupado pelo samba-enredo no campo artístico-literário e as relações sócio históricas que definem seu posicionamento na cena cultural brasileira nos orienta no sentido de estabelecer uma teoria que dê conta do fenômeno samba-enredo, partindo de seu percurso histórico, que vai das origens ao surgimento, desenvolvimento, consolidação e atualidade para pensar teoricamente suas estruturas textuais. Com essa finalidade, o estudo de obras da Teoria Literária, especialmente as que tratam das questões de gênero e da Historiografia visam a estabelecer as relações entre obra e forma literária em suas interações no campo sociocultural. Pensa-se não somente a estrutura dos versos, mas também as formas de produção cultural e interação social, o que revela uma poética através das práticas coletivas que a configuram: parte-se do enredo partilhado pela comunidade à realização final na avenida. Neste sentido, este trabalho se concentra na materialidade do texto, sem desconhecer o percurso social desta produção. Ao longo da dissertação, analisa-se uma seleção de obras de períodos diversos, para discutir como o samba-enredo se comporta no tempo-espaço histórico e no contato com os fenômenos sociais que marcaram seu percurso. Com isso, o estudo crítico faz jus à problematização do samba-enredo no campo literário, avançando no entendimento de sua forma, o que justifica a pesquisa e mostra sua relevância."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/21667",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_0e3fa9cb133aab2cbee8e7006b3d309e"
+  },
+  {
+   "id": "coelho-2023-samba-enredo-carioca-e",
+   "uni": "uerj",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Samba-enredo carioca e outras “coisas nossas”: A percepção discursiva das contradições sociais pelo samba e pelo direito",
+   "autor": "Bruna da Penha de Mendonça Coelho",
+   "autorAbnt": "COELHO, Bruna da Penha de Mendonça",
+   "orientador": "José Ricardo Ferreira Cunha",
+   "curso": "Direito",
+   "ano": 2023,
+   "tema": "Samba-enredo",
+   "escolas": [],
+   "resumo": [
+    "A pesquisa se propõe a investigar de que forma(s) o samba-enredo carioca apreende, discursivamente, no recorte temporal de 1980 a 2023, o dispositivo procedimental de promessa ou expectativa normativa da narrativa jurídica. Parto da hipótese de que o samba compreende esse fenômeno em temporalidades e processualidades diversas das do discurso jurídico. Ao passo que o direito se ancora na pretensão de represamento das contradições sociais, a partir da neutralização discursiva dos conflitos e de lançamento de uma espécie de “solução normativa” para o futuro, o processo criativo carnavalesco alicerça as próprias bases de sua enunciação narrativa nas contradições do presente. Não pretendo proceder a uma análise dicotômica, mas, sim, atentar para a materialidade social plural envolvida. Outra precaução importante diz respeito ao esforço de não secundarizar a arte ou tomá-la como uma espécie de fuga da realidade, ou mesmo como um instrumental à assim chamada análise jurídica. Nessa linha, a introdução da tese se dedica a uma abordagem metodológica que abarca tanto as precauções que guiam o estudo na aproximação entre direito e arte, quanto os aspectos mais diretamente ligados à organização da pesquisa: problema, hipótese, conceitos, delimitações, fontes e estruturação do texto. O primeiro capítulo se debruça sobre as relações entre o direito (em sua conotação ampliada), as disputas na formulação de sentidos acerca dos fenômenos sociais e o elemento-chave da contradição. Divide-se, basicamente, em dois momentos: (i) as apreensões da construção de sentidos jurídicos e discursos sociais a partir da perspectiva do materialismo histórico dialético; (ii) os fundamentos e desdobramentos da concepção de contradição, seja em sua condição de pressuposto do pensamento, em sua compreensão na obra de Gramsci, e nas relações entre contradição social e direito. O segundo capítulo aprofunda o debate sobre discurso, cultura e samba-enredo. Passa por uma investigação sobre a noção de discurso em Bakhtin e Volóchinov, as imbricações entre cultura e ação política em Gramsci, a trajetória histórico-social das escolas de samba (permeada por contradições sociais), e uma aproximação entre discurso do direito e do samba. O terceiro e o quarto capítulos partem do aporte mais direto do material empírico, que consiste nas fontes atinentes à enunciação carnavalesca (como letras de samba e registros fotográficos, audiovisuais e fonográficos dos carnavais), bem como nos assim chamados documentos jurídicos sobre processos históricos correlatos (como justificativas a projetos de lei, pronunciamentos de agentes públicos, dentre outros). O quinto e último capítulo pretende recobrar as conexões entre os anteriores, por meio da proposta de refletir sobre as relações entre os discursos do samba-enredo e do direito a partir de uma perspectiva não dicotômica. Esse capítulo se propõe a dialogar com os múltiplos sentidos de contradição que se desvelaram ao longo da tese (e que suplantam, inclusive, o sentido traçado na delimitação inicial da hipótese de pesquisa): (i) contradição como condição do processo criativo artístico; (ii) apreensões de contradição pelo samba e pelo discurso jurídico; (iii) contradição em suas relações com a problemática da desigualdade social e da sociabilidade capitalista."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/19410",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_d0624a7d5968d32b2360ff48c06bc1fb"
+  },
+  {
+   "id": "souza-2022-o-samba-na",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O samba na escola: narrativas de rupturas e permanências nos sambas-enredo no centenário da abolição",
+   "autor": "Claudio Manoel Carneiro de Souza",
+   "autorAbnt": "SOUZA, Claudio Manoel Carneiro de",
+   "orientador": "Renata Figueiredo Moraes",
+   "curso": "Ensino de História (PROFHISTÓRIA)",
+   "ano": 2022,
+   "tema": "Samba-enredo",
+   "escolas": [],
+   "resumo": [
+    "Esse trabalho começa tratando do que é samba e seus significados. Depois desse entendimento, foram analisadas as narrativas de surgimento do samba-enredo, havendo uma vasta discussão sobre o tema. Em seguida, foi analisado o surgimento das primeiras escolas de samba e os primeiros desfiles dessas agremiações. O tópico seguinte investigou as associações de escolas de samba, como elas contribuíram para o crescimento dos desfiles das agremiações. Também foram analisadas questões políticas por trás de algumas associações carnavalescas, atualmente chamadas de ligas. No segundo capítulo foram analisados vinte seis sambas-enredo dos grupos 1 e 2 do carnaval carioca do período de 1968-1978. As investigações foram sobre as narrativas que tratassem de questões relacionadas a afro brasilidade dividindo a análise em seis eixos temáticos: Navio negreiro (com subdivisões em quinquilharias e chegada à Bahia), Trabalho escravo e resistência, Sentimentos, Democracia racial, Abolição e Cultura afro-brasileira (subdividido em capoeira e candomblé). No capítulo seguinte foram feitas análises comparativas em relação às narrativas de rupturas e permanências nos sambas-enredo do centenário da abolição das escolas de samba dos grupos 1 e 2 do carnaval carioca, em relação as obras investigadas no capítulo anterior. Esse capítulo foi dividido em dois eixos: as rupturas e as permanências nas narrativas dos sambas-enredo. O primeiro eixo foi dividido em cinco sub-eixos, que são: Zumbi dos Palmares influenciando a abolição, Nomes de mulheres negras, Países africanos, A questão socioeconômica do negro no Brasil nos cem anos da abolição e Jongo. O segundo eixo foi dividido em três sub-eixos, que são: Democracia racial, Ôôô e A Princesa e a Lei Áurea. No quarto capítulo será apresentado o trabalho que foi realizado com sambas-enredo com alunos e alunas do 9º ano da EJA da Escola Municipal Jardim Gláucia – Belford Roxo (RJ). Nas considerações finais, será abordado o atual momento das escolas de samba do Rio de Janeiro."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/19344",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_a9dca3b2ccbdfe0582196a51306393ff"
+  },
+  {
+   "id": "santos-2021-portela-cultural-historias",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Portela Cultural: histórias e pedagogias de um departamento de escola de samba",
+   "autor": "Rogerio Rodrigues Santos",
+   "autorAbnt": "SANTOS, Rogerio Rodrigues",
+   "orientador": "Amália Cristina Dias da Rocha Bezerra",
+   "curso": "Educação, Cultura e Comunicação",
+   "ano": 2021,
+   "tema": "Educação",
+   "escolas": [
+    "portela"
+   ],
+   "resumo": [
+    "Esta Dissertação, requisito parcial para a obtenção do título de Mestre em Educação, Cultura e Comunicação em Periferias Urbanas, integra os estudos das Escolas de Samba do Rio de Janeiro inseridos no campo de estudos decoloniais com base em uma abordagem transdisciplinar. O objetivo desta pesquisa é analisar como os sentidos de história, militância cultural, memória e educação decolonial são construídos na Portela pelos componentes do seu Departamento Cultural, principalmente no contexto de uma nova gestão entre 2013 e 2016. Busca-se como estes sentidos são ressignificados, enunciados como narrativas e aplicados na construção de um “Pensamento Afrodiaspórico” e de novas pedagogias centradas no território-berço da Escola de Samba Portela e no subúrbio de Oswaldo Cruz, Rio de Janeiro, notadamente, entre 2016 e 2020. Este estudo qualitativo foi realizado com base em um corpus de dados obtidos através de: memórias pessoais, análises de entrevistas e depoimentos, teses de doutorado e dissertações de mestrado, matérias de jornais e revistas, artigos de sites especializados em carnaval e publicações de rede social. Os elementos da tradição são negociados e reorganizados podendo se articular em ações diferentes e adquirir novos significados como memória, acervos e territórios, compreendidos como espaços de criação e recriação, nos quais podemos perceber a importância de uma educação decolonial na construção de sentidos atribuídos à tradição e à inovação portelenses. Ao valorizar o que são saberes e culturas populares, o Departamento Cultural evidencia o que pretende transmitir às gerações futuras. Para isso, esta pesquisa debruçou-se sobre: a história deste Departamento, o protagonismo dos seus fundadores Hiram Araújo e Antônio Candeia Filho, a atuação da Equipe PortelaWeb e o movimento e chapa denominados Portela Verdade e a reconfiguração do Portela Cultural no resgaste das tradições da agremiação. Seja na quadra, no território de Oswaldo Cruz, em outros espaços e territórios dentro e fora do Rio de Janeiro, na internet, como agente de resgate da tradição no período 2013-2016, e como promotor de ações que dão novo sentido à tradição neste período, através dos diálogos com novas expressões artísticas, linguagens e tecnologias e da inserção de ações nas plataformas digitais e nos ambientes virtuais, o Portela Cultural vem colaborando para uma educação não formal defensora da cultura dos subúrbios e das periferias cariocas ao mesmo tempo em que propõe agendas e pautas identitárias de gênero e raça, sobretudo, no contexto social da Pandemia causada pelo novo coronavírus, a partir de março de 2020."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/17957",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_8eb5a41bb3e23e43caac884c7f8c57da"
+  },
+  {
+   "id": "schmidt-2020-tradicao-e-modernidade",
+   "uni": "ufrgs",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Tradição e modernidade cultural nos desfiles das escolas de samba do Rio de Janeiro (1982-2019)",
+   "autor": "Diogo Serafim Schmidt",
+   "autorAbnt": "SCHMIDT, Diogo Serafim",
+   "orientador": "Daniel Gustavo Mocelin",
+   "curso": "Sociologia",
+   "ano": 2020,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "Os desfiles das escolas de samba do Rio de Janeiro surgiram nas primeiras décadas do século XX sob forte influência negra nos morros e favelas cariocas. De uma festa popular e tradicional os desfiles se modernizaram e se transformaram em um produto da indústria cultural propagandeado como “o maior espetáculo da Terra”. A mescla de tradição e modernidade produziu uma manifestação cultural híbrida que subsidia a seguinte questão de pesquisa: quais as combinações e disputas entre elementos tradicionais e modernos pela hegemonia dessa manifestação cultural popular? Para responder esta indagação, o estudo se ampara nas contribuições da teoria crítica sobre o fenômeno cultural. A partir dessa constatação de hibridização, mostra-se como estes elementos se combinam, disputam a hegemonia e reconfiguram os desfiles das escolas de samba. O objetivo teórico é superar o dualismo cultural/tradicional versus econômico/moderno e ressaltar conjugações entre cultura popular e indústria cultural, além de outras hibridizações possíveis. Nos estudos referenciados sobre os desfiles das escolas de samba sempre constatamos uma oposição – nem sempre declarada – entre o tradicional e o moderno. Com base nessa identificação, construiu-se indicadores de um desfile tradicional e de um desfile moderno, quase como tipos ideais de carnaval. Empiricamente, os desfiles das escolas de samba são hibridizações desses elementos tradicionais e modernos. Realizouse uma análise audiovisual entre os anos de 1982 e 2019. Como recorte temporal escolhemos o ano de 1982, dois anos antes da inauguração do Sambódromo, com o desfile crítico do Império Serrano ao modelo de escolas de samba demasiadamente comerciais. Selecionamos desfiles nos quais as próprias escolas de samba realizaram em alguma medida uma narrativa sobre o carnaval ou acerca de características do universo carnavalesco. A reflexividade das agremiações carnavalescas permitiu ver que elas também realizam uma crítica sobre os processos de mudança nos desfiles. Não é somente o olhar teórico que é crítico, mas também o objeto produz esse exercício de olhar para si mesmo e apontar perdas e ganhos no jogo híbrido entre tradição e modernidade. Os dados dos 42 desfiles selecionados foram analisados no software NVivo 12 e categorizados de acordo com os indicadores temáticos do desfile tradicional e do desfile moderno. O propósito foi desvelar as combinações entre elementos tradicionais e modernos e as disputas decorrentes em torno de um modelo hegemônico de desfile. Os resultados corroboram, em grande parte, a hipótese de que a hibridização entre elementos tradicionais e modernos nos desfiles das escolas de samba propicia a renovação da festa popular e, simultaneamente, acarreta disputas por hegemonia."
+   ],
+   "url": "https://hdl.handle.net/10183/212958",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_b861eb6f81b899a8e6248bf86aafe031"
+  },
+  {
+   "id": "raymundo-2019-a-construcao-de",
+   "uni": "ufrgs",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "A construção de uma poética da brasilidade : a formação do samba-enredo",
+   "autor": "Jackson Raymundo",
+   "autorAbnt": "RAYMUNDO, Jackson",
+   "orientador": "Luís Augusto Fischer",
+   "curso": "Letras",
+   "ano": 2019,
+   "tema": "Samba-enredo",
+   "escolas": [],
+   "resumo": [
+    "A construção de uma forma cancional peculiar, “genuinamente” brasileira e profundamente identificada com os sentidos de “brasilidade”, tem no samba-enredo a sua expressão mais patente. A busca de formas artísticas, culturais, sociais e econômicas “autenticamente” brasileiras é profícua no pensamento intelectual do país. Muitos foram os “intérpretes” do Brasil, de diferentes áreas do conhecimento e visões ideológicas, que debruçaram-se sobre a questão. Na literatura não é diferente: desde os primeiros séculos de colonização, intensificando-se com o Romantismo, a procura da “brasilidade” foi uma das tônicas da construção e do estudo das manifestações literárias nacionais. Novas perspectivas teóricas (e outras nem tanto), no entanto, apresentam modelos que desmistificam uma aparente unicidade do que vem a ser a “cultura nacional”.",
+    "País de escolarização tardia e desigualdades gritantes, que teve na sua formação a presença de uma expressiva heterogeneidade de raças, etnias e procedências regionais, o Brasil tem na sua canção popular um de seus aspectos culturais mais destacados. Entre seus diversos gêneros, o samba é aquele que se formou mais intrinsecamente ligado a uma ideia de “brasilidade”. Do encontro do carnaval com o samba, surge na década de 1930, protagonizado pelo povo negro e as comunidades periféricas, o desfile de escolas de samba, manifestação que resistiria aos distintos contextos históricos. A metodologia da presente pesquisa, adaptando modelos diversos da teoria historiográfica, da teoria literária e da linguística, analisou todos os sambas-enredo de que se tem registro escrito, gravado e/ou filmado do primeiro grupo do Rio de Janeiro. Considerando que o samba-enredo deve ser observado à luz do desfile, já que é quesito nesse carnaval competitivo e é na avenida que se dá a sua performance, os desfiles também foram estudados. Por meio da construção de blocos de sentido, foram identificadas as longuíssimas durações, longas durações, eventos e ciclos que constituem a poética do samba-enredo.",
+    "Em tempos de identidades pulverizadas, de crescente homogeneização imposta pela indústria cultural e de avanço de um fundamentalismo que tenta mudar a face do Brasil, o estudo de uma poética da brasilidade permite colocar em relevo a marca que sempre distinguiu o país: a diversidade."
+   ],
+   "url": "https://hdl.handle.net/10183/204591",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRGS-2_78c5596f94746bae2d86bb0ef99d3cfd"
+  },
+  {
+   "id": "pimenta-2019-a-escola-de",
+   "uni": "uff",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "A escola de samba em movimento: reverberações sobre o chão afro-brasileiro da Acadêmicos do Salgueiro",
+   "autor": "Vítor Gonçalves Pimenta",
+   "autorAbnt": "PIMENTA, Vítor Gonçalves",
+   "orientador": "Julio Cesar de Souza Tavares",
+   "curso": "Antropologia",
+   "ano": 2019,
+   "tema": "Cultura afro-brasileira",
+   "escolas": [
+    "salgueiro"
+   ],
+   "resumo": [
+    "Neste desfile etnográfico, busco pensar estética e politicamente a performance do chão afro-brasileiro nos ensaios e desfiles da escola de samba Acadêmicos do Salgueiro, na cidade do Rio de Janeiro. O chão da escola corresponde à comunidade do Salgueiro, ou seja, um grande grupo de corpos, que se subdivide nas diversas alas que compõem a agremiação da escola de samba, sendo responsável pelo assentamento da escola. A comunidade é formada pela ala das baianas, a ala da Velha Guarda, os três casais de mestre-sala e porta-bandeira, a ala dos/as passistas, a ala da bateria, ala dos compositores, as alas que contam o enredo da escola, os/as componentes das alegorias, e a equipe do carro de som, composta por instrumentistas, intérpretes e os/as diretores/as de harmonia. Assim, partindo de uma observação participante e dançante, e da utilização de entrevista semiestruturada, foco nas alas que contam o enredo da escola. O objetivo é evocar o movimento dos corpos da comunidade que fazem o carnaval na sua dimensão performática, refletindo sobre esta corporeidade. O desfilar se faz com corpos conectados ao chão, aos outros corpos, ao cosmos, reverenciando os corpos ancestrais que vieram anteriormente. O chão afro-brasileiro do Salgueiro ilumina os/as componentes com uma existência ligada ao corpo vivo, reconhecendo e valorizando os movimentos existenciais afro-brasileiros. O chão afro-brasileiro da escola de samba nos ensina que o encantamento e a potência do ser se dão no encontro dos corpos, quando o corpo é vida comunitária em movimento."
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/25175",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_0ec5a05029cfa451a75a804599e31db6"
+  },
+  {
+   "id": "nascimento-2018-abram-alas-pra",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Abram alas pra História! Da concepção do enredo à Sapucaí: os desfiles das escolas de samba como didática para o ensino de História em escolas de privação de liberdade",
+   "autor": "Clemir Barbosa do Nascimento",
+   "autorAbnt": "NASCIMENTO, Clemir Barbosa do",
+   "orientador": "Marcia de Almeida Gonçalves",
+   "curso": "Ensino de História (PROFHISTÓRIA)",
+   "ano": 2018,
+   "tema": "Educação",
+   "escolas": [],
+   "resumo": [
+    "Este trabalho problematiza os desfiles das escolas de samba, em particular os que possuem como enredo temas históricos, como uma ferramenta didática para auxiliar os professores de História das escolas do sistema prisional. A dissertação apresenta o surgimento das escolas em regime de privação de liberdade e a ligação das escolas de samba com a História e com a cidade do Rio de Janeiro. Para tanto, analisa a discussão do conceito de patrimônio e suas variações, passando pelas atuais políticas de patrimonialização no Brasil e pelos processos de reconhecimento do samba do Rio de Janeiro como patrimônio cultural imaterial do Brasil e das escolas de samba que desfilam no município do Rio de Janeiro como patrimônio cultural imaterial da cidade. Apresenta também um guia prático para professores das escolas do sistema prisional que tem como objetivo a execução de um projeto pedagógico cuja culminância é a montagem de um desfile de escola de samba, através de maquete, e uma exposição do processo criativo do mesmo."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/12117",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_ee58846adc0daa631eb829a388bca23a"
+  },
+  {
+   "id": "santos-2018-escolas-de-samba",
+   "uni": "uerj",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Escolas de samba do Rio de Janeiro. Entre negação e consentimento",
+   "autor": "Michel Rosadas dos Santos",
+   "autorAbnt": "SANTOS, Michel Rosadas dos",
+   "orientador": "Miguel Angelo Campos Ribeiro",
+   "curso": "Geografia",
+   "ano": 2018,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "As escolas de samba remetem a história do carnaval carioca como síntese de uma série de transformações e reinterpretações da cultura popular do Rio de Janeiro desde as primeiras décadas do século XX. Isso se deve às transformações histórico-espaciais ocasionadas pela nossa particular experiência de modernidade que ora se constituía. Partimos do pressuposto que essa invenção carnavalesca esteve e está inserida em uma realidade complexa e viva da formação social e cultural brasileira. O criador cultural é um sujeito histórico cuja liberdade de criação implica condicionamentos sociais e espaciais do seu tempo. Iremos defender a tese de que as escolas de samba são constituídas e atravessadas por ações das classes populares em conflito e negociação com as classes dominantes desde a fundação até os dias atuais. Nesse sentido é fundamental desvelar a relevância da espacialidade dessa dinâmica apontando para a ideia de que a sociedade se constitui mediante um espaço que lhe é próprio. Com base nessa discussão o objetivo geral desse trabalho é analisar as agremiações carnavalescas como resultado e resultante das contradições de consentimento e negação das classes trabalhadoras ao processo de produção do espaço urbano do Rio de Janeiro"
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/13213",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_11e3fae91b4e188a562c273b655a29de"
+  },
+  {
+   "id": "ribeiro-2018-super-escolas-de",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Super Escolas de Samba S/A: tensões e negociações no carnaval das escolas de samba do Rio de Janeiro, em 1982",
+   "autor": "Tiago Luiz dos Santos Ribeiro",
+   "autorAbnt": "RIBEIRO, Tiago Luiz dos Santos",
+   "orientador": "Luiz Felipe Ferreira",
+   "curso": "Artes",
+   "ano": 2018,
+   "tema": "História",
+   "escolas": [],
+   "resumo": [
+    "Através da investigação sobre as mudanças no regulamento para o carnaval de 1982, do Rio de Janeiro, que propôs um desfile mais enxuto num período de ascensão das escolas de samba financiadas pelo jogo do bicho, este estudo aborda questões políticas, econômicas e artísticas da festa carnavalesca carioca. Para tanto, através do protagonismo do Império Serrano, campeão daquele ano, dividimos este trabalho em três partes: as motivações do personagem, o manifesto imperial e o confronto. Desta maneira, no primeiro capítulo, nos debruçamos sobre o conceito de quatro grandes agremiações do carnaval, esmiuçamos a relação entre os contraventores do jogo do bicho e as escolas de samba, narramos o processo de feitura do regulamento e analisamos o contexto da folia carioca da virada da década de 1970 e início de 1980. Na segunda parte, através da discussão sobre o conceito de tradição, observamos a proposta discursiva do Império Serrano, de 1982, que absorveu o contexto carnavalesco do período e transformou numa espécie de manifesto. No último capítulo, através da estética do enredo Bum bum paticumbum prugurundum e das diferentes maneiras que as agremiações lidaram com o polêmico regulamento daquele carnaval, observamos como as escolas de samba se comportam diante de tensões e negociações"
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/7403",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_a9c278913d3527db0f97e13c54a143f3"
+  },
+  {
+   "id": "souza-2017-criticas-carnavalizadas-as",
+   "uni": "unesp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Críticas carnavalizadas: as escolas de samba do Rio de Janeiro e os temas de seus enredos (1979-1989)",
+   "autor": "Ynayan Lyra Souza",
+   "autorAbnt": "SOUZA, Ynayan Lyra",
+   "orientador": "Zélia Lopes da Silva",
+   "curso": "Faculdade de Ciências e Letras de Assis",
+   "ano": 2017,
+   "tema": "História",
+   "escolas": [],
+   "resumo": [
+    "Os carnavais realizados na cidade do Rio de Janeiro entre os anos de 1979 e 1989 foram marcados, no que tange aos desfiles das escolas de samba, por enredos que abordaram aspectos variados da sociedade brasileira pelo viés crítico. Nesse sentido, é preciso considerar a conjuntura de grande mobilização civil e de importantes transformações políticas, econômicas e sociais que marcaram profundamente esse período, além das inovações na própria organização dos concursos carnavalescos. O objetivo desta pesquisa concentra-se em compreender as diferentes nuances desses carnavais e a atuação das escolas de samba frente ao processo de abertura política e transição democrática, considerando dois momentos distintos que o recorte proposto abarca: o primeiro momento refere-se ao período em que o país ainda estava sob o signo de uma ditadura (1979-1985) e o segundo já sob a luz de um novo regime democrático (1986-1989). Para tal intento, este estudo apoia-se em um conjunto variado de fontes – que inclui letras de sambas-enredo, sinopses de enredos, a cobertura feita pela imprensa periódica, além de imagens e depoimentos orais."
+   ],
+   "url": "https://hdl.handle.net/11449/151884",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNSP_ce6aeadd39d2ee212f7cd77eb1ed6914"
+  },
+  {
+   "id": "santos-2017-tem-mas-acabou",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Tem, mas acabou: um estudo sobre a decoração carnavalesca do Sambódromo",
+   "autor": "Fábio Antônio Vieira dos Santos",
+   "autorAbnt": "SANTOS, Fábio Antônio Vieira dos",
+   "orientador": "Luiz Felipe Ferreira",
+   "curso": "Artes",
+   "ano": 2017,
+   "tema": "Arte e criação",
+   "escolas": [],
+   "resumo": [
+    "Nossa questão central é compreender como se deu a supressão das consagradas decorações carnavalescas características dos desfiles de escola de samba do carnaval carioca nas décadas de 1960 até início de 1980. O estudo consiste em uma investigação, no campo da cultura popular carioca, através da qual procuramos o motivo que gerou a eliminação de um dos elementos mais tradicionais da folia da cidade, e a incorporação de outros elementos decorativos após a construção do Sambódromo do Rio de Janeiro da Marquês de Sapucaí."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/7421",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_7d8903158e662f5493cebef7c6b0c5e0"
+  },
+  {
+   "id": "sousa-2016-vestidos-para-brilhar",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Vestidos para brilhar: uma análise da trajetória dos destaques das escolas de samba do Rio de Janeiro",
+   "autor": "João Gustavo Martins Melo de Sousa",
+   "autorAbnt": "SOUSA, João Gustavo Martins Melo de",
+   "orientador": "Luiz Felipe Ferreira",
+   "curso": "Artes",
+   "ano": 2016,
+   "tema": "Arte e criação",
+   "escolas": [],
+   "resumo": [
+    "Este trabalho busca analisar a trajetória trilhada pelos destaques no corpo das escolas de samba, sua fixação no imaginário popular e a importância dentro dessas agremiações carnavalescas, a partir de três personagens centrais: Olegária dos Anjos, no Império Serrano, considerada a primeira destaque das escolas de samba; Isabel Valença, no Salgueiro, que deu vida a figuras históricas brasileiras que ficaram marcados no carnaval pelos enredos apresentados pela agremiação; e Jésus Henrique, no Salgueiro, e, posteriormente, na Beija-Flor de Nilópolis, símbolo de um grupo de desfilantes que transitaram com seus trajes de luxo entre os concursos de fantasias carnavalescas e as avenidas onde acontecem os desfiles. No primeiro capítulo, abordamos a construção de narrativas de primazia no mundo carnavalesco. No segundo, apresentamos uma breve discussão sobre o papel do luxo exibido por esses componentes em suntuosas fantasias. Na terceira parte, traçamos um paralelo com a representação do sagrado por meio de uma observação da visualidade baseada na verticalidade e na elevação desses desfilantes em espécies de altares móveis, ou seja, os carros alegóricos"
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/7545",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_f2fa9be7f71a9f9340169125a386a399"
+  },
+  {
+   "id": "amorim-2014-as-baterias-das",
+   "uni": "unirio",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "As baterias das escolas de samba cariocas do grupo especial: trabalho acústico e o impacto do concurso entre as escolas no seu caráter humanizador",
+   "autor": "Lino Camenietzki Amorim",
+   "autorAbnt": "AMORIM, Lino Camenietzki",
+   "orientador": null,
+   "curso": "Música",
+   "ano": 2014,
+   "tema": "Música",
+   "escolas": [],
+   "resumo": [
+    "A partir do entendimento das práticas musicais através do conceito de trabalho acústico (ARAUJO, 1992, 2013), um tratamento da música enquanto categoria específica do trabalho humano baseado nas formulações de Karl Marx e Frederich Engels (2004), esta dissertação propõe uma análise das baterias das escolas de samba cariocas do chamado grupo especial. O objetivo principal do estudo se dá por uma investigação dos impactos dos critérios de avaliação do concurso entre as escolas de samba sobre o trabalho nas baterias, passando por uma descrição etnográfica das atividades produtivas realizadas nesse contexto. Apresentando o alto potencial humanizador presente nas atividades produtivas realizadas nas baterias, pretende-se apontar as influências da competição sobre o estímulo ou a repressão desse caráter importante do trabalho delas. Por meio da associação de dados obtidos com entrevistas, pesquisa de campo e análise de documentos e a base teórica proposta, argumenta-se principalmente que o foco das avaliações sobre o aspecto técnico da execução de uma bateria, por um lado, poderia estimular um aprimoramento desse âmbito, por outro, apresenta consequências no sentido de padronizar a execução dos diferentes grupos e inibir a utilização de determinados recursos sonoros mais complexos. Tanto a inibição quanto a padronização acabariam por gerar insatisfação e desestimular os ritmistas na realização de seu trabalho."
+   ],
+   "url": "https://hdl.handle.net/unirio/11167",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNIRIO_5ea6424ae39476ae117894f6e4f0d3a0"
+  },
+  {
+   "id": "silva-2014-azul-celeste-em",
+   "uni": "uerj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Azul celeste em vermelho: o projeto carnavalesco de Martinho e Ruça na Unidos de Vila Isabel entre 1988 e 1990",
+   "autor": "Eduardo Pires Nunes da Silva",
+   "autorAbnt": "SILVA, Eduardo Pires Nunes da",
+   "orientador": "Marilene Rosa Nogueira da Silva",
+   "curso": "História",
+   "ano": 2014,
+   "tema": "História",
+   "escolas": [
+    "vila-isabel"
+   ],
+   "resumo": [
+    "Na madrugada do dia 16 de fevereiro de 1988 a Unidos de Vila Isabel conquistou o título inédito do carnaval carioca com o enredo Kizomba Festa da Raça . Esse título foi o auge da administração de Lícia Maria Maciel Caniné, a Ruça que à época era casada com Martinho José Ferreira, o Martinho da Vila. O casal era filiado ao Partido Comunista Brasileiro, e a administração em questão se opunha politicamente a Liga Independente das Escolas de Samba, comandada pelo presidente anterior da Unidos de Vila Isabel, Aílton Guimarães Jorge, o Capitão Guimarães. Azul Celeste em Vermelho analisa a trama política carnavalesca tensionada de fins da década de 1980, focalizando na gestão da presidente Ruça empreendida entre os carnavais de 1988 e 1990. Iluminado por fontes orais e periódicos da época, o presente trabalho está interessado em discutir as memórias tramadas sobre aquela administração e seus usos políticos, por vezes partidários."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/13141",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_e1a68c2ace2422fb126d32134f9d448d"
+  },
+  {
+   "id": "faria-2014-o-g-r-e-s-academicos",
+   "uni": "uff",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "O G.R.E.S. Acadêmicos do Salgueiro e as representações do negro nos desfiles das escolas de samba nos anos 1960",
+   "autor": "Guilherme José Motta Faria",
+   "autorAbnt": "FARIA, Guilherme José Motta",
+   "orientador": "Martha Campos Abreu",
+   "curso": "História",
+   "ano": 2014,
+   "tema": "História",
+   "escolas": [
+    "salgueiro"
+   ],
+   "resumo": [
+    "Na década de 1960, as Escolas de Samba conquistaram o protagonismo do Carnaval carioca e renovaram os vínculos com o Poder Público, com a imprensa e com a classe média carioca. O G.R.E.S Salgueiro ocupou lugar destacado nessa História, pois foi considerada a Escola que “revolucionou” os desfiles daquele período, especialmente por meio de seu maior nome, o Carnavalesco Fernando Pamplona. A partir de publicações de cronistas, jornalistas e pesquisadores, de entrevistas com sambistas e profissionais envolvidos com a montagem do Carnaval e por meio de notícias do Jornal do Brasil, esta tese procura mostrar os limites das versões que construíram a ideia do pioneirismo do Salgueiro na modernização dos desfiles e na introdução de temáticas afro-brasileiras. Complementarmente, procurará situar as chamadas inovações temáticas dos desfiles dos anos 60 num contexto mais amplo, onde diversos sujeitos sociais atuaram, e numa teia de significados bem mais complexa e plural, mobilizada por intelectuais e militantes ligados aos movimentos negros. Mesmo não conquistando o reconhecimento na bibliografia sobre as associações culturais, as escolas de samba do Rio de Janeiro desempenharam um papel relevante no levantamento de temas e discussões acerca da história do negro na sociedade brasileira."
+   ],
+   "url": "https://app.uff.br/riuff/handle/1/14688",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFF-2_9bbd905ca3aea5524bf83fdfcc010279"
+  },
+  {
+   "id": "vargues-2012-sambando-e-lutando",
+   "uni": "uerj",
+   "tipo": "Tese de doutorado",
+   "nivel": "D",
+   "titulo": "Sambando e lutando: nascimento e crise das escolas de samba do Rio de Janeiro",
+   "autor": "Guilherme Ferreira Vargues",
+   "autorAbnt": "VARGUES, Guilherme Ferreira",
+   "orientador": "Diana Nogueira de Oliveira Lima",
+   "curso": "Sociologia",
+   "ano": 2012,
+   "tema": "História",
+   "escolas": [
+    "portela"
+   ],
+   "resumo": [
+    "Este estudo retrata a trajetória de duas lideranças fundamentais não só no plano da Escola de Samba GRES Portela como na trajetória em geral das Escolas de Samba do Rio de Janeiro. A escolha dos dois personagens, além da conhecida relevância de ambos na história do carnaval carioca, se dá pelo fato de que os dois aparecem como importantes referências de suas agremiações carnavalescas representando e organizando interesses coletivos. Pretendo comparar a trajetória desses dois personagens inserindo ambos em seus contextos históricos. Respectivamente as primeiras três décadas do século XX, e os anos de 1960 até 1980. Elaborando uma pesquisa que compõe um balanço acerca das transformações nas Escolas de Samba do Rio de Janeiro, que ao longo do tempo se forjaram como representação máxima dos festejos carnavalescos da cidade. Analisar as Escolas de Samba pode ajudar a compreender o movimento da cultura popular na história recente da cidade, e como essa se articulou com sociedade e política."
+   ],
+   "url": "http://www.bdtd.uerj.br/handle/1/15468",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UERJ_52a73a42d56dc5e3bd3b2cba5043fab8"
+  },
+  {
+   "id": "sampaio-2011-o-universo-carnavalesco",
+   "uni": "unirio",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O universo carnavalesco de Rosa Magalhães sob uma perspectiva cenográfica",
+   "autor": "André Sanches Sampaio",
+   "autorAbnt": "SAMPAIO, André Sanches",
+   "orientador": null,
+   "curso": "Artes Cênicas",
+   "ano": 2011,
+   "tema": "Arte e criação",
+   "escolas": [],
+   "resumo": [
+    "Investigar modos como uma profissional, artista do carnaval e do teatro, produz conhecimentos em suas práticas cotidianas, e de que forma estes conhecimentos dialogam com sua formação acadêmica, foi o objetivo maior desta pesquisa. Nesse sentido, a ação investigativa procurou reconstituir os singulares caminhos percorridos por Rosa Magalhães na construção de um estilo artístico próprio, compreendendo, também, como o universo carnavalesco, no qual estava inserida, influenciou em sua concepção artística. O desafio assumido foi o de exercitar uma escrita que dialogasse com narrativas, conversas e imagens, abrindo possibilidades para um texto potencializador da experiência cotidiana. A opção teórico-metodológica, pela investigação narrativa, possibilitou a exploração de modos de narrar próprios da linguagem cenográfica. A conversa realizada com a artista, onde fotografias e vídeos dos seus carnavais estiveram presentes, permitiu a recuperação de memórias, tecendo uma rede de informações com o objetivo de reviver sua trajetória. Rosa Magalhães, tomada por sua cultura e tradição, deixa transparecer continuamente intensas marcas pessoais ao associar, constantemente, suas paixões, desejos e necessidades aos trabalhos realizados, fruto da união de preferências éticas e estéticas, relacionadas a tempos e espaços. A conexão estabelecida pela artista entre a linguagem teatral e carnavalesca, o contato com o mundo ao seu redor e os contínuos intercâmbios de ideias, contribuíram para a construção de uma estética própria de fazer carnaval."
+   ],
+   "url": "https://hdl.handle.net/unirio/11414",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNIRIO_2c94c583904b421520ecf2e082b610a8"
+  },
+  {
+   "id": "boscarino-junior-2006-o-apito-no",
+   "uni": "unirio",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O apito no samba: os diferentes matizes do samba-enredo na cidade do Rio de Janeiro",
+   "autor": "Alberto Boscarino Júnior",
+   "autorAbnt": "BOSCARINO JÚNIOR, Alberto",
+   "orientador": null,
+   "curso": "Música",
+   "ano": 2006,
+   "tema": "Samba-enredo",
+   "escolas": [],
+   "resumo": [
+    "Esta dissertação propõe uma análise semiológica das transformações da forma e da estrutura do samba-enredo na cidade do Rio de Janeiro, seguindo o conceito de análise paradigmática proposto por Nicolas Ruwet e, para tanto, consideramos os parâmetros melodia, harmonia, ritmo e forma. Ademais, investigamos a relação deste gênero musical com a indústria cultural, com o objetivo de apreender o processo histórico-musical e sócio-cultural ocorrido no interior das escolas de samba e inclusive sua relação com a sociedade brasileira. Com base em discografia e bibliografia específicas, demonstramos que o samba-enredo é um gênero musical autônomo, e destacamos as principais transformações ocorridas no transcurso das últimas sete décadas."
+   ],
+   "url": "https://hdl.handle.net/unirio/11862",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNIRIO_7d6c59efbae7f02fa2c55ea740b7db6c"
+  },
+  {
+   "id": "matos-2005-o-rio-de",
+   "uni": "unesp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O Rio de Janeiro das escolas de samba: lugar, identidade e imagem urbana",
+   "autor": "Marcelo Pereira Matos",
+   "autorAbnt": "MATOS, Marcelo Pereira",
+   "orientador": "Solange Terezinha de Lima Guimarães",
+   "curso": "Instituto de Geociências e Ciências Exatas",
+   "ano": 2005,
+   "tema": "Sociedade",
+   "escolas": [],
+   "resumo": [
+    "As escolas de samba, um dos símbolos da cultura carioca, são consideradas aqui como um elemento ilustrativo para um entendimento da metrópole carioca enquanto espaço vivido e espaço construído. É um tema bastante explorado por antropólogos e historiadores, mas pouco abordado a partir de sua dimensão geográfica. O objetivo principal deste trabalho consiste em revelar a construção, a percepção, a interpretação e a representação do sentido de lugar por parte dos sambistas cariocas. A dinâmica sócio-espacial das escolas de samba é analisada com base nos conceitos de Lugar, Identidade e Imagem Urbana, que servem de suporte teórico-metodológico para a inclusão destas agremiações culturais no debate geográfico."
+   ],
+   "url": "https://hdl.handle.net/11449/95608",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNSP_ae018ef4b8a3496f140ab0a27ca2e51e"
+  },
+  {
+   "id": "vizeu-2004-o-samba-enredo-carioca",
+   "uni": "unicamp",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "O samba-enredo carioca e suas transformações nas decadas de 70 e 80 : uma analise musical",
+   "autor": "Carla Maria de Oliveira Vizeu",
+   "autorAbnt": "VIZEU, Carla Maria de Oliveira",
+   "orientador": "José Roberto Zan",
+   "curso": "Música (Instituto de Artes)",
+   "ano": 2004,
+   "tema": "Samba-enredo",
+   "escolas": [],
+   "resumo": [
+    "O objetivo desta dissertação é verificar as transformações ocorridas no samba-enredo durante as décadas de 70 e 80 e as possíveis influências do processo de racionalização da festa carnavalesca e do desfile das escolas de samba sobre esta música, levando em consideração a entrada e consolidação desta no mercado fonográfico no período. Apresenta também um breve histórico das escolas de samba, além de considerações sobre as mudanças na indústria cultural brasileira dos anos 70 e 80."
+   ],
+   "url": "https://hdl.handle.net/20.500.12733/1598951",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UNICAMP-30_6d90c8750a3efbb23a5e515e8d00af34"
+  },
+  {
+   "id": "guimaraes-1992-carnavalesco-o-profissional",
+   "uni": "ufrj",
+   "tipo": "Dissertação de mestrado",
+   "nivel": "M",
+   "titulo": "Carnavalesco, o profissional que a faz escola \"no Carnaval Carioca\"",
+   "autor": "Helenise Monteiro Guimarães",
+   "autorAbnt": "GUIMARÃES, Helenise Monteiro",
+   "orientador": null,
+   "curso": "Artes Visuais (Escola de Belas Artes)",
+   "ano": 1992,
+   "tema": "Arte e criação",
+   "escolas": [],
+   "resumo": [
+    "Análise do profissional carnavalesco, levantando historicamente seu surgimento nas Escolas de Samba e seus antecessores, os “técnicos” dos Ranchos e Grandes Sociedades. Análise de seu campo de trabalho, as transformações havidas nos desfile das Escolas de Samba, nas décadas de 60, 70 e 80, e as alterações dos matérias e técnicas introduzidas pelos carnavalescos que colaboraram nestas transformações. Descrição de sua relação profissional e os aspectos da regulamentação e reconhecimento desta profissão. Descrição das etapas de seu trabalho e das atividades por ele exercidas, que totalizam um número de quinze funções. Análise de seu papel cultural na Escola de Samba e definição do perfil deste profissional."
+   ],
+   "url": "https://hdl.handle.net/11422/2382",
+   "repositorio": null,
+   "bdtd": "https://bdtd.ibict.br/vufind/Record/UFRJ_767a5b5c0001c0fe09e38a7a0519cfa7"
+  }
+ ],
+ "fonte": "Metadados e resumos conferidos na Biblioteca Digital Brasileira de Teses e Dissertações (BDTD/IBICT) e nos repositórios institucionais.",
+ "atualizado": "2026-12-17"
+}

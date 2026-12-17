@@ -53,6 +53,7 @@ async function route() {
   try {
     const cid = CIDADES.find(c => c.slug === parts[0]);
     if (cid && parts.length === 1) await renderCidade(cid, anos);
+    else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos);
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
     else if (parts[0] && anos.includes(parts[0])) await renderYear();
@@ -68,6 +69,7 @@ document.addEventListener("pointerdown", ev => {
   const a = ev.target.closest && ev.target.closest('a[href^="#/"]'); if (!a) return;
   const [y, slug] = a.getAttribute("href").replace(/^#\/?/, "").split("/");
   if (y === "escola") { getJSON("data/titulos.json").catch(() => {}); return; }
+  if (y === "academia") { getJSON("data/academia.json").catch(() => {}); return; }
   if (!/^\d{4}$/.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
   if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
@@ -126,7 +128,110 @@ async function renderLanding(anos) {
         <span class="cid-comps">${c.competicoes.length ? c.competicoes.map(k => `<span class="cid-comp"><i></i>${esc(k.nome)}</span>`).join("") : `<span class="cid-comp"><i></i>Em breve</span>`}</span></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>`).join("")}
+  </section>
+  <section class="cidades academia-entrada">
+    <a class="cidade-row" href="#/academia" style="--cc:#6b4fa0">
+      <span class="cid-txt"><span class="cid-nome">Academia</span>
+        <span class="cid-comps"><span class="cid-comp"><i></i>Teses e dissertações sobre carnaval</span></span></span>
+      <span class="arrow" aria-hidden="true">→</span>
+    </a>
   </section>`;
+  window.scrollTo(0, 0);
+}
+
+/* ---------- academia ---------- */
+/* link do Google Forms para envio de trabalhos; enquanto vazio, a caixa avisa que o formulário vem em breve */
+const FORM_ACADEMIA = "";
+const COR_ACAD = "#6b4fa0";
+const ICO_EXT = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>`;
+const ICO_COPIA = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>`;
+const nivelCurso = (w) => (w.nivel === "D" ? "Doutorado" : "Mestrado");
+
+async function renderAcademia() {
+  const ac = await getJSON("data/academia.json");
+  document.title = "Academia · Acervo Carnaval";
+  clearSchoolColors();
+  const porUni = {};
+  ac.trabalhos.forEach(w => (porUni[w.uni] ||= []).push(w));
+  const unis = Object.keys(porUni).sort((a, b) => porUni[b].length - porUni[a].length || ac.universidades[a].sigla.localeCompare(ac.universidades[b].sigla));
+  app.innerHTML = `
+  <section class="year-head cidade-head" style="--cc:${COR_ACAD}">
+    <div class="crumbs"><a href="#/">Acervo</a> › Academia</div>
+    <h1>Academia</h1>
+    <p class="lead">Teses e dissertações sobre escolas de samba e carnaval, com crédito aos autores, cursos e universidades. Cada ficha leva ao trabalho no repositório oficial.</p>
+    <div class="cid-barra"></div>
+  </section>
+  <section class="bloco acad-unis">
+    ${unis.map(u => { const U = ac.universidades[u]; return `
+    <details class="sub uni">
+      <summary><span class="uni-sigla">${esc(U.sigla)}</span><span class="uni-nome">${esc(U.nome)}</span><span class="sub-chev" aria-hidden="true"></span></summary>
+      <ol class="acad-lista">${porUni[u].map(w => `
+        <li><a href="#/academia/${w.id}">
+          <span class="acad-tema">${esc(w.tema)}</span>
+          <span class="acad-tit">${esc(w.titulo)}</span>
+          <span class="acad-meta">${esc(w.curso)} · ${esc(w.autor)} · ${w.ano}</span>
+        </a></li>`).join("")}
+      </ol>
+    </details>`; }).join("")}
+  </section>
+  <section class="acad-envio">
+    <h2>Seu trabalho pode estar aqui</h2>
+    <p>Defendeu um TCC, dissertação, tese ou publicou um artigo sobre carnaval ou escolas de samba? Envie os dados pelo formulário. Publicamos a ficha com o resumo e o link para o trabalho no repositório oficial, sempre com a sua autorização.</p>
+    ${FORM_ACADEMIA ? `<a class="pill solid-acad" href="${FORM_ACADEMIA}" target="_blank" rel="noopener">Enviar meu trabalho ${ICO_EXT}</a>` : `<span class="pill" aria-disabled="true">Formulário em breve</span>`}
+  </section>
+  <p class="fonte">${esc(ac.fonte)} Os textos dos resumos são dos próprios autores e pertencem a eles.</p>`;
+  window.scrollTo(0, 0);
+}
+
+function abntDe(w, U) {
+  const [t1, ...t2] = w.titulo.split(":");
+  const tit = t2.length ? `${t1.trim()}: ${t2.join(":").trim()}` : w.titulo;
+  const curso = /^(Faculdade|Instituto|CPDOC)/.test(w.curso) ? "" : ` em ${w.curso.replace(/\s*\(.*\)$/, "")}`;
+  return { html: `${esc(w.autorAbnt)}. <strong>${esc(t2.length ? t1.trim() : w.titulo)}</strong>${t2.length ? ": " + esc(t2.join(":").trim()) : ""}. ${w.ano}. ${w.nivel === "D" ? "Tese" : "Dissertação"} (${nivelCurso(w)}${esc(curso)}) – ${esc(U.nome)}, ${esc(U.cidade)}, ${w.ano}. Disponível em: ${esc(w.url)}.`,
+           txt: `${w.autorAbnt}. ${tit}. ${w.ano}. ${w.nivel === "D" ? "Tese" : "Dissertação"} (${nivelCurso(w)}${curso}) – ${U.nome}, ${U.cidade}, ${w.ano}. Disponível em: ${w.url}.` };
+}
+
+async function renderFicha(id) {
+  const [ac, idx] = await Promise.all([getJSON("data/academia.json"), getJSON(`data/${year}/index.json`).catch(() => null)]);
+  const w = ac.trabalhos.find(t => t.id === id);
+  if (!w) throw new Error("trabalho não encontrado");
+  const U = ac.universidades[w.uni];
+  const escolas = idx ? idx.noites.flatMap(n => n.escolas) : [];
+  const ligadas = w.escolas.map(s => escolas.find(e => e.slug === s)).filter(Boolean);
+  const ref = abntDe(w, U);
+  document.title = `${w.titulo} · Academia · Acervo Carnaval`;
+  clearSchoolColors();
+  const linha = (rot, val) => val ? `<div><b>${rot}</b>${val}</div>` : "";
+  app.innerHTML = `
+  <section class="year-head ficha-head" style="--cc:${COR_ACAD}">
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/academia">Academia</a> › ${esc(U.sigla)}</div>
+    <p class="acad-kicker">${esc(w.tema)} · ${esc(w.tipo)} · ${w.ano}</p>
+    <h1 class="ficha-tit">${esc(w.titulo)}</h1>
+    <p class="ficha-autor">${esc(w.autor)}</p>
+    <div class="cid-barra"></div>
+  </section>
+  <section class="ficha-corpo">
+    <div class="facts">
+      ${linha("Autoria", esc(w.autor))}
+      ${linha("Orientação", w.orientador ? esc(w.orientador) : "")}
+      ${linha("Curso / programa", `${nivelCurso(w)} · ${esc(w.curso)}`)}
+      ${linha("Universidade", `${esc(U.nome)} (${esc(U.sigla)})`)}
+      ${linha("Ano", w.ano)}
+      ${ligadas.length ? linha("Escolas citadas", ligadas.map(e => `<a href="#/escola/${e.slug}">${esc(e.nome)}</a>`).join(", ")) : ""}
+    </div>
+    <h2 class="label ficha-label">Resumo</h2>
+    <div class="reading ficha-resumo">${w.resumo.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    <p class="ficha-acoes"><a class="pill solid-acad" href="${esc(w.url)}" target="_blank" rel="noopener">Ler o trabalho completo ${ICO_EXT}</a></p>
+    <h2 class="label ficha-label">Como citar (ABNT)</h2>
+    <div class="abnt"><p>${ref.html}</p><button class="pill abnt-copia" type="button">${ICO_COPIA} <span>Copiar</span></button></div>
+    <p class="fonte">Resumo e dados reproduzidos do repositório da ${esc(U.sigla)}, conferidos na <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Biblioteca Digital Brasileira de Teses e Dissertações (IBICT)</a>. Todos os direitos pertencem ao autor.</p>
+  </section>`;
+  const bt = app.querySelector(".abnt-copia");
+  bt.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(ref.txt); bt.querySelector("span").textContent = "Copiado"; }
+    catch { const r = document.createRange(); r.selectNodeContents(app.querySelector(".abnt p")); getSelection().removeAllRanges(); getSelection().addRange(r); }
+    setTimeout(() => { bt.querySelector("span").textContent = "Copiar"; }, 1800);
+  });
   window.scrollTo(0, 0);
 }
 
