@@ -684,7 +684,7 @@ function pSinopse(e) {
   const sin = e.sinopse.length ? e.sinopse : e.historico;
   const hist = e.sinopse.length ? e.historico : [];
   return `
-  <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : "Histórico do enredo"}</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
+  <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">${e.web ? esc(e.web.semSinopse || "O texto da sinopse não foi disponibilizado pela escola.") : "Sinopse não identificada automaticamente. Consulte o PDF."}</p>`}</div>
   ${source(e, e.paginas.sinopse || e.paginas.historico)}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
@@ -753,7 +753,7 @@ function pSamba(e) {
   <div class="samba-wrap">
     <div>
       <div class="lyrics">${s.letra.length ? s.letra.map(esc).join("\n") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>
-      <p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>
+      ${!s.letra.length ? "" : s.fonteLetra ? `<p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>` : `<p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>`}
     </div>
     <div>
       <div class="listen-box">
