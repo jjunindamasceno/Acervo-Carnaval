@@ -24,7 +24,7 @@ LIMPA = [r"^Grêmio Recreativo( Cultural)?( e)?( Social)? Escola de Samba ", r"^
          r"^Sociedade ", r"^Associação Cultural e Social Escola de Samba ", r" \(escola de samba\)$", r" \(São Paulo\)$", r" \(escola de samba de São Paulo\)$"]
 NOME = {"Nenê da Vila Matilde": "Nenê de Vila Matilde", "Vila Maria": "Unidos de Vila Maria", "X-9-Paulistana": "X-9 Paulistana", "Tatuapé": "Acadêmicos do Tatuapé", "Estrela do 3º Milênio": "Estrela do Terceiro Milênio"}
 COR = {  # cores dos pavilhões (as oficiais das escolas)
-    "vai-vai": ["#111111", "#ffffff"], "mocidade-alegre": ["#0b7a3b", "#c8102e"], "rosas-de-ouro": ["#1f4fa8", "#e85d9e"],
+    "vai-vai": ["#111111", "#ffffff"], "mocidade-alegre": ["#7a1f2b", "#0b7a3b"], "rosas-de-ouro": ["#1f4fa8", "#e85d9e"],
     "gavioes-da-fiel": ["#111111", "#ffffff"], "x-9-paulistana": ["#0b7a3b", "#ffffff"], "imperio-de-casa-verde": ["#1f4fa8", "#ffffff"],
     "mancha-verde": ["#0b7a3b", "#ffffff"], "academicos-do-tatuape": ["#1f4fa8", "#ffffff"], "aguia-de-ouro": ["#1f4fa8", "#d6a419"],
     "dragoes-da-real": ["#1f4fa8", "#ffffff"], "tom-maior": ["#d6a419", "#c8102e"], "unidos-de-vila-maria": ["#1f4fa8", "#ffffff"],

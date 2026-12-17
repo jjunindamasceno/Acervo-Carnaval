@@ -15,7 +15,7 @@ const getJSON = async (url) => {
 let year = localStorage.getItem("aa.year") || null;
 
 /* cores dos pavilhões (fonte: Wikipédia / identidade das agremiações) */
-const PAVILHAO = {
+const PAVILHAO = { "mocidade-alegre": ["#7a1f2b", "#0b7a3b"],
   "academicos-de-niteroi": ["#1d3f9a", "#ffffff"],
   "imperatriz-leopoldinense": ["#0a7a3d", "#ffffff", "#c9a227"],
   "portela": ["#1a4fb3", "#ffffff"],
