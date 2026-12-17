@@ -283,7 +283,7 @@ async function renderCidade(cid, anos) {
       <a class="year-row so-campea" href="#/${a}">
         <span class="year-num">${a}</span>
         
-        ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${esc(camp.nome)}</strong></span>` : `<span></span>`}
+        ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; }).join("")}
   </section>`).join("") : `<p class="lead" style="margin-top:28px">Os carnavais de ${esc(cid.nome)} ainda não foram adicionados ao acervo.</p>`}`;

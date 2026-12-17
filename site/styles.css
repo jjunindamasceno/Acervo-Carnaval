@@ -234,6 +234,8 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .year-champ small{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
 .year-champ strong{font-family:var(--serif);font-weight:700;font-size:clamp(1.05rem,2.2vw,1.3rem);color:var(--sc1);line-height:1.2}
 [data-tema=escuro] .year-champ strong{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
+.year-champ .yc-n{color:var(--sc1)}.year-champ .yc-e{color:var(--ink);font-weight:400}
+[data-tema=escuro] .year-champ .yc-n{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
 @media (max-width:640px){
   .year-row{row-gap:6px}
   .year-champ{grid-column:2;grid-row:2;align-items:flex-start;text-align:left;flex-direction:row;align-items:baseline;gap:8px}
