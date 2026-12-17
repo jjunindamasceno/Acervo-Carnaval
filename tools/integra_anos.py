@@ -51,7 +51,7 @@ for slug, lst in tit["escolas"].items():
         por_ano.setdefault(str(t["ano"]), []).append(slug)
 for a in anos:
     if a in por_ano:
-        v = sorted(por_ano[a])
+        v = sorted(por_ano[a], key=lambda x: (x != "portela", x))  # 2017: Portela proclamada primeiro, Mocidade depois
         camp[a] = v[0] if len(v) == 1 else v
 camp["_fonte"] = camp.get("_fonte", "") .split(" Anos anteriores")[0] + \
     " Anos anteriores: Wikipédia, \"Lista de campeãs do carnaval do Rio de Janeiro\" (ver titulos.json)."

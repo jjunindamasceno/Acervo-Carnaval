@@ -3,47 +3,56 @@
   "uerj": {
    "sigla": "UERJ",
    "nome": "Universidade do Estado do Rio de Janeiro",
-   "cidade": "Rio de Janeiro"
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ"
   },
   "uff": {
    "sigla": "UFF",
    "nome": "Universidade Federal Fluminense",
-   "cidade": "Niterói"
+   "cidade": "Niterói",
+   "uf": "RJ"
   },
   "unirio": {
    "sigla": "UNIRIO",
    "nome": "Universidade Federal do Estado do Rio de Janeiro",
-   "cidade": "Rio de Janeiro"
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ"
   },
   "ufrj": {
    "sigla": "UFRJ",
    "nome": "Universidade Federal do Rio de Janeiro",
-   "cidade": "Rio de Janeiro"
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ"
   },
   "fgv": {
    "sigla": "FGV",
    "nome": "Fundação Getulio Vargas",
-   "cidade": "Rio de Janeiro"
+   "cidade": "Rio de Janeiro",
+   "uf": "RJ"
   },
   "unesp": {
    "sigla": "UNESP",
    "nome": "Universidade Estadual Paulista",
-   "cidade": "São Paulo"
+   "cidade": "São Paulo",
+   "uf": "SP"
   },
   "unicamp": {
    "sigla": "UNICAMP",
    "nome": "Universidade Estadual de Campinas",
-   "cidade": "Campinas"
+   "cidade": "Campinas",
+   "uf": "SP"
   },
   "pucsp": {
    "sigla": "PUC-SP",
    "nome": "Pontifícia Universidade Católica de São Paulo",
-   "cidade": "São Paulo"
+   "cidade": "São Paulo",
+   "uf": "SP"
   },
   "ufrgs": {
    "sigla": "UFRGS",
    "nome": "Universidade Federal do Rio Grande do Sul",
-   "cidade": "Porto Alegre"
+   "cidade": "Porto Alegre",
+   "uf": "RS"
   }
  },
  "trabalhos": [

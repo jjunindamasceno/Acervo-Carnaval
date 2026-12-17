@@ -155,42 +155,64 @@ async function renderAcademia() {
   const ac = await getJSON("data/academia.json");
   document.title = "Academia · Acervo Carnaval";
   clearSchoolColors();
+  const REG = { Sudeste: ["RJ", "SP", "MG", "ES"], Sul: ["RS", "SC", "PR"], Nordeste: ["BA", "SE", "AL", "PE", "PB", "RN", "CE", "PI", "MA"], Norte: ["PA", "AM", "AP", "RR", "RO", "AC", "TO"], "Centro-Oeste": ["DF", "GO", "MT", "MS"] };
+  const regiao = uf => Object.keys(REG).find(r => REG[r].includes(uf)) || "Outras";
+  const temas = [...new Set(ac.trabalhos.map(w => w.tema))].sort((a, b) => a.localeCompare(b, "pt"));
+  const item = w => `
+        <li><a href="#/academia/${w.id}">
+          <span class="acad-tema">${esc(w.tema)}</span>
+          <span class="acad-tit">${esc(w.titulo)}</span>
+          <span class="acad-meta">${[w.curso, w.autor, w.ano].filter(Boolean).map(esc).join(" · ")}</span>
+        </a></li>`;
   const porUni = {};
   ac.trabalhos.forEach(w => (porUni[w.uni] ||= []).push(w));
-  const unis = Object.keys(porUni).sort((a, b) => porUni[b].length - porUni[a].length || ac.universidades[a].sigla.localeCompare(ac.universidades[b].sigla));
+  const porReg = {};
+  Object.keys(porUni).forEach(u => (porReg[regiao(ac.universidades[u].uf)] ||= []).push(u));
+  const ordReg = Object.keys(porReg).sort((a, b) => porReg[b].reduce((n, u) => n + porUni[u].length, 0) - porReg[a].reduce((n, u) => n + porUni[u].length, 0));
   app.innerHTML = `
   <section class="year-head cidade-head" style="--cc:${COR_ACAD}">
     <div class="crumbs"><a href="#/">Acervo</a> › Academia</div>
     <h1>Academia</h1>
     <p class="lead">Teses e dissertações sobre escolas de samba e carnaval, com crédito aos autores, cursos e universidades. Cada ficha leva ao trabalho no repositório oficial.</p>
+    <p class="acad-conta">${ac.trabalhos.length} trabalhos · ${Object.keys(porUni).length} instituições</p>
     <div class="cid-barra"></div>
   </section>
+  <nav class="acad-temas" aria-label="Filtrar por tema">
+    <button type="button" class="chip on" data-t="">Todos</button>
+    ${temas.map(t => `<button type="button" class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join("")}
+  </nav>
   <section class="bloco acad-unis">
-    ${unis.map(u => { const U = ac.universidades[u]; return `
+    ${ordReg.map(r => `
+    <h2 class="label acad-reg">${r}</h2>
+    ${porReg[r].sort((a, b) => porUni[b].length - porUni[a].length || ac.universidades[a].sigla.localeCompare(ac.universidades[b].sigla)).map(u => { const U = ac.universidades[u]; return `
     <details class="sub uni">
-      <summary><span class="uni-sigla">${esc(U.sigla)}</span><span class="uni-nome">${esc(U.nome)}</span><span class="sub-chev" aria-hidden="true"></span></summary>
-      <ol class="acad-lista">${porUni[u].map(w => `
-        <li><a href="#/academia/${w.id}">
-          <span class="acad-tema">${esc(w.tema)}</span>
-          <span class="acad-tit">${esc(w.titulo)}</span>
-          <span class="acad-meta">${esc(w.curso)} · ${esc(w.autor)} · ${w.ano}</span>
-        </a></li>`).join("")}
+      <summary><span class="uni-sigla">${esc(U.sigla)}</span><span class="uni-nome">${esc(U.nome)}</span><span class="uni-n">${porUni[u].length}</span><span class="sub-chev" aria-hidden="true"></span></summary>
+      <ol class="acad-lista">${porUni[u].map(item).join("")}
       </ol>
-    </details>`; }).join("")}
+    </details>`; }).join("")}`).join("")}
   </section>
+  <section class="bloco acad-filtro" hidden><ol class="acad-lista"></ol></section>
   <section class="acad-envio">
     <h2>Seu trabalho pode estar aqui</h2>
     <p>Defendeu um TCC, dissertação, tese ou publicou um artigo sobre carnaval ou escolas de samba? Envie os dados pelo formulário. Publicamos a ficha com o resumo e o link para o trabalho no repositório oficial, sempre com a sua autorização.</p>
     ${FORM_ACADEMIA ? `<a class="pill solid-acad" href="${FORM_ACADEMIA}" target="_blank" rel="noopener">Enviar meu trabalho ${ICO_EXT}</a>` : `<span class="pill" aria-disabled="true">Formulário em breve</span>`}
   </section>
   <p class="fonte">${esc(ac.fonte)} Os textos dos resumos são dos próprios autores e pertencem a eles.</p>`;
+  const nav = app.querySelector(".acad-temas"), unisEl = app.querySelector(".acad-unis"), filtro = app.querySelector(".acad-filtro");
+  nav.addEventListener("click", ev => {
+    const b = ev.target.closest(".chip"); if (!b) return;
+    nav.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b));
+    const t = b.dataset.t;
+    unisEl.hidden = !!t; filtro.hidden = !t;
+    if (t) filtro.querySelector("ol").innerHTML = ac.trabalhos.filter(w => w.tema === t).map(w => item({ ...w, curso: [ac.universidades[w.uni].sigla, w.curso].filter(Boolean).join(" · ") })).join("");
+  });
   window.scrollTo(0, 0);
 }
 
 function abntDe(w, U) {
   const [t1, ...t2] = w.titulo.split(":");
   const tit = t2.length ? `${t1.trim()}: ${t2.join(":").trim()}` : w.titulo;
-  const curso = /^(Faculdade|Instituto|CPDOC)/.test(w.curso) ? "" : ` em ${w.curso.replace(/\s*\(.*\)$/, "")}`;
+  const curso = !w.curso || /^(Faculdade|Instituto|CPDOC|Escola|Centro|Departamento)/.test(w.curso) ? "" : ` em ${w.curso.replace(/\s*\(.*\)$/, "")}`;
   return { html: `${esc(w.autorAbnt)}. <strong>${esc(t2.length ? t1.trim() : w.titulo)}</strong>${t2.length ? ": " + esc(t2.join(":").trim()) : ""}. ${w.ano}. ${w.nivel === "D" ? "Tese" : "Dissertação"} (${nivelCurso(w)}${esc(curso)}) – ${esc(U.nome)}, ${esc(U.cidade)}, ${w.ano}. Disponível em: ${esc(w.url)}.`,
            txt: `${w.autorAbnt}. ${tit}. ${w.ano}. ${w.nivel === "D" ? "Tese" : "Dissertação"} (${nivelCurso(w)}${curso}) – ${U.nome}, ${U.cidade}, ${w.ano}. Disponível em: ${w.url}.` };
 }
@@ -218,13 +240,13 @@ async function renderFicha(id) {
     <div class="facts">
       ${linha("Autoria", esc(w.autor))}
       ${linha("Orientação", w.orientador ? esc(w.orientador) : "")}
-      ${linha("Curso / programa", `${nivelCurso(w)} · ${esc(w.curso)}`)}
+      ${linha("Curso / programa", [nivelCurso(w), w.curso].filter(Boolean).map(esc).join(" · "))}
       ${linha("Universidade", `${esc(U.nome)} (${esc(U.sigla)})`)}
       ${linha("Ano", w.ano)}
       ${ligadas.length ? linha("Escolas citadas", ligadas.map(e => `<a href="#/escola/${e.slug}">${esc(e.nome)}</a>`).join(", ")) : ""}
     </div>
-    <h2 class="label ficha-label">Resumo</h2>
-    <div class="reading ficha-resumo">${w.resumo.map(p => `<p>${esc(p)}</p>`).join("")}</div>
+    ${w.resumo.length ? `<h2 class="label ficha-label">Resumo</h2>
+    <div class="reading ficha-resumo">${w.resumo.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : `<p class="ficha-semres">O resumo está disponível no repositório da instituição.</p>`}
     <p class="ficha-acoes"><a class="pill solid-acad" href="${esc(w.url)}" target="_blank" rel="noopener">Ler o trabalho completo ${ICO_EXT}</a></p>
     <h2 class="label ficha-label">Como citar (ABNT)</h2>
     <div class="abnt"><p>${ref.html}</p><button class="pill abnt-copia" type="button">${ICO_COPIA} <span>Copiar</span></button></div>
@@ -427,7 +449,7 @@ async function renderTitulos(slug, anos) {
   if (!info) throw new Error("escola não encontrada");
   const lista = (tit.escolas[slug] || []).slice().sort((a, b) => b.ano - a.ano);
   const c = coresDe(slug, info.cores), cor = corLinha(slug, info.cores);
-  const escudo = ((imgs[year] || {})[slug] || {}).escudo;
+  const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => /^\d+$/.test(a)).sort().reverse().map(a => (imgs[a][slug] || {}).escudo).find(Boolean);
   document.title = `${info.nome} · títulos · Acervo Carnaval`;
   clearSchoolColors();
   const nAnos = new Set(lista.map(t => t.ano)).size;

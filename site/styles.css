@@ -426,7 +426,16 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 
 /* ---------- academia ---------- */
 .academia-entrada{margin-top:clamp(28px,6vw,44px)}
-.acad-unis{margin-top:36px}
+.acad-unis{margin-top:8px}
+.acad-conta{margin:6px 0 0;font-size:.86rem;color:var(--muted)}
+.acad-temas{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.acad-temas .chip{font:inherit;font-size:.8rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.acad-temas .chip.on{background:#6b4fa0;border-color:#6b4fa0;color:#fff}
+[data-tema=escuro] .acad-temas .chip.on{background:#8d72c6;border-color:#8d72c6}
+.acad-reg{margin:34px 0 4px}
+.acad-filtro{margin-top:24px}
+.uni-n{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.ficha-semres{color:var(--muted);margin:28px 0 0}
 .uni summary{gap:16px}
 .uni-sigla{font-family:var(--serif);font-weight:600;font-size:1.3rem;min-width:5.2ch;color:var(--ink)}
 .uni-nome{flex:1;min-width:0;font-size:.9rem;color:var(--muted)}
