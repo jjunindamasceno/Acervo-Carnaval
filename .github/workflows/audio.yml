@@ -1,0 +1,94 @@
+name: Gerar narrações (áudio)
+# Gera os MP3 das sinopses e justificativas com Kokoro (voz pm_alex), um ano por job,
+# e guarda os arquivos como anexos da release "narracoes" (fora do site, que tem limite de 1 GB).
+on:
+  workflow_dispatch:
+    inputs:
+      anos:
+        description: "Anos separados por espaço"
+        default: "2025 2024 2023 2022 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: narracoes
+  cancel-in-progress: false
+env:
+  TAG: narracoes
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      anos: ${{ steps.m.outputs.anos }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: m
+        run: echo "anos=$(echo '${{ inputs.anos }}' | python3 -c 'import sys,json;print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"
+      - name: Release que guarda os áudios
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target main --title "Narrações em áudio" \
+            --notes "Narrações geradas por voz de IA (Kokoro, voz pm_alex) a partir dos textos dos Livros Abre-Alas da LIESA. Uso pessoal e acadêmico, sem fins lucrativos; os textos pertencem às escolas e à LIESA."
+
+  gerar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        ano: ${{ fromJSON(needs.preparar.outputs.anos) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -q && sudo apt-get install -y -q espeak-ng ffmpeg
+      - run: pip install -q kokoro-onnx==0.6.1 soundfile==0.14.0
+      - uses: actions/cache@v4
+        with:
+          path: kmodel
+          key: kokoro-v1.0
+      - name: Modelo de voz
+        run: |
+          mkdir -p kmodel
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          [ -s kmodel/kokoro-v1.0.onnx ] || curl -sSL -o kmodel/kokoro-v1.0.onnx $B/kokoro-v1.0.onnx
+          [ -s kmodel/voices-v1.0.bin ] || curl -sSL -o kmodel/voices-v1.0.bin $B/voices-v1.0.bin
+      - name: Gerar ${{ matrix.ano }}
+        env:
+          AUDIO_OUT: out
+          AUDIO_BASE: https://github.com/${{ github.repository }}/releases/download/narracoes/
+        run: mkdir -p out && python tools/gerar_audio.py kmodel/kokoro-v1.0.onnx kmodel/voices-v1.0.bin site ${{ matrix.ano }}
+      - name: Enviar MP3 para a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ls out/*.mp3 >/dev/null 2>&1 && gh release upload "$TAG" out/*.mp3 --clobber || echo "nada novo"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio-json-${{ matrix.ano }}
+          path: site/data/${{ matrix.ano }}/audio.json
+
+  salvar:
+    needs: gerar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-json-*
+          path: baixados
+      - name: Gravar audio.json de cada ano e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for d in baixados/audio-json-*; do a=${d##*-}; cp "$d/audio.json" "site/data/$a/audio.json"; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/*/audio.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Narrações em áudio: $(ls baixados | sed 's/audio-json-//' | sort | tr '\n' ' ')"
+          git pull --rebase -q && git push
+          gh workflow run pages.yml

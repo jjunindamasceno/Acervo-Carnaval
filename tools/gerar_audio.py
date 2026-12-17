@@ -5,6 +5,10 @@ Uso: python gerar_audio.py <modelo.onnx> <voices.bin> <site_dir> <ano> [voz]
 Saída: site/audio/<ano>/<escola>/<secao>.mp3 e site/data/<ano>/audio.json
 (com o instante de início de cada parágrafo, para destacar e pular parágrafos).
 Retomável: seções já geradas são puladas.
+
+Hospedagem externa (anos anteriores, para não estourar o limite do GitHub Pages):
+  AUDIO_OUT=<pasta> AUDIO_BASE=<url/> grava <ano>-<escola>-<secao>.mp3 em AUDIO_OUT
+  e registra no audio.json o endereço AUDIO_BASE + nome do arquivo.
 """
 import json, os, subprocess, sys, tempfile, time
 import numpy as np, soundfile as sf
@@ -17,6 +21,7 @@ k = Kokoro(MODEL, VOICES)
 data_dir = os.path.join(SITE, "data", ANO)
 manifest_path = os.path.join(data_dir, "audio.json")
 manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
+OUT_DIR = os.environ.get("AUDIO_OUT"); BASE = os.environ.get("AUDIO_BASE")
 
 def secoes(d):
     sin = d["sinopse"] or d["historico"]
@@ -28,10 +33,16 @@ for noite in idx["noites"]:
         d = json.load(open(os.path.join(data_dir, e["slug"] + ".json")))
         for sec, paras in secoes(d):
             if not paras: continue
-            out_rel = f"audio/{ANO}/{e['slug']}/{sec}.mp3"
-            out = os.path.join(SITE, out_rel)
-            if manifest.get(e["slug"], {}).get(sec, {}).get("voz") == VOZ and os.path.exists(out):
-                continue
+            if BASE:
+                nome = f"{ANO}-{e['slug']}-{sec}.mp3"
+                out_rel, out = BASE + nome, os.path.join(OUT_DIR, nome)
+                feito = manifest.get(e["slug"], {}).get(sec, {})
+                if feito.get("voz") == VOZ and feito.get("src") == out_rel: continue
+            else:
+                out_rel = f"audio/{ANO}/{e['slug']}/{sec}.mp3"
+                out = os.path.join(SITE, out_rel)
+                if manifest.get(e["slug"], {}).get(sec, {}).get("voz") == VOZ and os.path.exists(out):
+                    continue
             os.makedirs(os.path.dirname(out), exist_ok=True)
             t0 = time.time(); chunks, marks, sr, pos = [], [], 24000, 0.0
             for p in paras:
