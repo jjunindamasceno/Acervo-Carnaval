@@ -26,7 +26,7 @@ const PAVILHAO = {
   "unidos-da-tijuca": ["#0a5c8a", "#e9b10c"],
   "paraiso-do-tuiuti": ["#1f4fa8", "#f2c200"],
   "vila-isabel": ["#1e7fd6", "#ffffff"],
-  "grande-rio": ["#0a7a3b", "#c8102e", "#ffffff"],
+  "grande-rio": ["#8c1c2b", "#0a7a3b", "#ffffff"], /* grená como cor principal, para distinguir das escolas verdes */
   "salgueiro": ["#c8102e", "#ffffff"],
 };
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
