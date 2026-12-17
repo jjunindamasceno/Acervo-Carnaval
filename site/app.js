@@ -302,7 +302,7 @@ async function renderCidade(cid, anos) {
         ${camps.length ? `<span class="year-champ" style="--sc1:${coresDe(camps[0].slug, camps[0].cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : i.previa ? `<span class="year-champ breve"><small>Campeã</small><strong>em breve</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; };
-      const todos = idxs.slice().reverse(), recentes = todos.filter(([, i]) => i.previa), antigos = todos.filter(([, i]) => !i.previa);
+      const todos = idxs.slice().reverse(), recentes = [], antigos = todos;
       const dec = a => Math.floor(+anoNum(a) / 10) * 10, decadas = [...new Set(antigos.map(([a]) => dec(a)))];
       const corpo = recentes.map(row).join("") + decadas.map((d, n) => { const l = antigos.filter(([a]) => dec(a) === d);
         return `<details class="sub decada"${n === 0 ? " open" : ""}><summary><span class="sub-tit"><strong>Anos ${d}</strong><span>${l.length} ${l.length > 1 ? "carnavais" : "carnaval"} · ${anoNum(l[l.length - 1][0])}–${anoNum(l[0][0])}</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo">${l.map(row).join("")}</div></details>`; }).join("");
