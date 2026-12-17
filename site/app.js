@@ -77,8 +77,26 @@ async function route() {
     console.error(err);
     app.innerHTML = `<div class="hero"><h1>Ops.</h1><p>Não foi possível carregar este conteúdo. Verifique a conexão e tente novamente.</p><p><a href="#/">Voltar ao início</a></p></div>`;
   }
+  memoriaCaixas();
+  /* ao voltar (botão voltar), retoma a rolagem onde a pessoa estava */
+  const y = history.state && history.state.y;
+  if (y) requestAnimationFrame(() => window.scrollTo(0, y));
 }
 window.addEventListener("hashchange", route);
+/* memória das caixinhas: o que a pessoa abriu ou fechou continua assim quando ela volta à página (vale até fechar a aba) */
+const MEM_CAIXAS = "aa.caixas";
+function memoriaCaixas() {
+  let mem = {}; try { mem = JSON.parse(sessionStorage.getItem(MEM_CAIXAS)) || {}; } catch (e) {}
+  const pg = location.hash.replace(/^#\/?/, "") || "inicio";
+  app.querySelectorAll("details").forEach((d, i) => {
+    const k = `${pg}|${i}|${(d.querySelector("summary")?.textContent || "").trim().slice(0, 40)}`;
+    if (k in mem) d.open = mem[k];
+    d.addEventListener("toggle", () => { mem[k] = d.open; try { sessionStorage.setItem(MEM_CAIXAS, JSON.stringify(mem)); } catch (e) {} });
+  });
+}
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+let rolT = 0;
+window.addEventListener("scroll", () => { clearTimeout(rolT); rolT = setTimeout(() => { try { history.replaceState({ ...(history.state || {}), y: scrollY }, ""); } catch (e) {} }, 150); }, { passive: true });
 /* megafone: abre o formulário já com a página atual e o navegador preenchidos */
 document.addEventListener("click", ev => {
   const a = ev.target.closest && ev.target.closest("#relatoBtn"); if (!a) return;
