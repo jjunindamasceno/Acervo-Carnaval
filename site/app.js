@@ -38,18 +38,18 @@ const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c 
 const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
 const toPara = (arr, cls = "") => arr.map((p, i) =>
   `<p data-i="${i}" class="${isSub(p) ? "sub " : ""}${cls}">${esc(p)}</p>`).join("");
-const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} Página na LIESA</a>` :
+const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${esc_.web.rotulo || "Página na LIESA"}</a>` :
   `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
 const source = (e, page) => e.web ?
-  `<p class="source">Fonte: LIESA, <em>Memória – Outros Carnavais ${year}</em>, página da ${esc(e.nomeLivro)}. ${esc(e.web.nota)} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
-  `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${year}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a>.</p>`;
+  `<p class="source">Fonte: ${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
+  `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a>.</p>`;
 
 /* ---------- roteador ---------- */
 async function route() {
   tts.detachView();
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
   const anos = await getJSON("data/anos.json");
-  if (!year || !anos.includes(year)) year = anos[anos.length - 1];
+  if (!year || !anos.includes(year)) year = anos.filter(a => /^\d/.test(a)).pop();
   if (parts[0] && anos.includes(parts[0])) year = parts[0];
   localStorage.setItem("aa.year", year);
   document.body.classList.toggle("pg-inicio", !parts.length);
@@ -73,7 +73,7 @@ document.addEventListener("pointerdown", ev => {
   const [y, slug] = a.getAttribute("href").replace(/^#\/?/, "").split("/");
   if (y === "escola") { getJSON("data/titulos.json").catch(() => {}); return; }
   if (y === "academia") { getJSON("data/academia.json").catch(() => {}); return; }
-  if (!/^\d{4}$/.test(y || "")) return;
+  if (!/^(sp-)?\d{4}$/.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
   if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
 }, { passive: true });
@@ -93,7 +93,10 @@ const CIDADES = [
   { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", ok: true }, { nome: "Série Ouro" }] },
   { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial" }, { nome: "Acesso 1" }] },
 ];
-const cidadeDoAno = () => CIDADES[0]; /* por enquanto todos os anos do acervo são do Rio */
+/* anos de SP usam a chave "sp-AAAA" (pasta data/sp-AAAA); os do Rio são só o número */
+const cidadeDe = a => String(a).startsWith("sp-") ? CIDADES[1] : CIDADES[0];
+const cidadeDoAno = () => cidadeDe(year);
+const anoNum = a => String(a).replace(/^sp-/, "");
 
 /* serpentinas em movimento contínuo + confetes caindo */
 function festa() {
@@ -265,43 +268,50 @@ async function renderFicha(id) {
 async function renderCidade(cid, anos) {
   document.title = `${cid.nome} · Acervo Carnaval`;
   clearSchoolColors();
-  const [idxs, campeas] = await Promise.all([Promise.all(anos.map(a => getJSON(`data/${a}/index.json`).then(i => [a, i]))), getJSON("data/campeas.json").catch(() => ({}))]);
+  const meus = anos.filter(a => cidadeDe(a) === cid);
+  const [idxs, campeas] = await Promise.all([Promise.all(meus.map(a => getJSON(`data/${a}/index.json`).then(i => [a, i]))), getJSON("data/campeas.json").catch(() => ({}))]);
   app.innerHTML = `
   <section class="year-head cidade-head" style="--cc:${cid.cor}">
     <div class="crumbs"><a href="#/">Acervo</a> › ${esc(cid.nome)}</div>
     <h1>${esc(cid.nome)}</h1>
     <div class="cid-barra"></div>
   </section>
-  ${cid.competicoes.some(k => k.ok) ? cid.competicoes.filter(k => k.ok).map(k => `
-  <section class="years">
-    <h2 class="label">${esc(k.nome)}</h2>
-    ${idxs.slice().reverse().map(([a, i]) => {
+  <section class="years comps">
+    ${cid.competicoes.map(k => { if (!k.ok) return `
+    <div class="sub comp breve"><div class="comp-sum"><span class="sub-tit"><strong>${esc(k.nome)}</strong><span>em breve no acervo</span></span></div></div>`;
+      const row = ([a, i]) => {
       const esc_ = i.noites.flatMap(n => n.escolas);
       const cs = [].concat(campeas[a] || []), camps = cs.map(sl => esc_.find(e => e.slug === sl)).filter(Boolean);
-      const camp = camps.length ? { ...camps[0], nome: camps.map(c => c.nome).join(" e ") } : null; /* 2017: título dividido */
       return `
       <a class="year-row so-campea" href="#/${a}">
-        <span class="year-num">${a}</span>
-        
-        ${camp ? `<span class="year-champ" style="--sc1:${coresDe(camp.slug, camp.cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : `<span></span>`}
+        <span class="year-num">${anoNum(a)}</span>
+        ${camps.length ? `<span class="year-champ" style="--sc1:${coresDe(camps[0].slug, camps[0].cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
-      </a>`; }).join("")}
-  </section>`).join("") : `<p class="lead" style="margin-top:28px">Os carnavais de ${esc(cid.nome)} ainda não foram adicionados ao acervo.</p>`}`;
+      </a>`; };
+      const todos = idxs.slice().reverse(), recentes = todos.filter(([a]) => +anoNum(a) >= 2007), antigos = todos.filter(([a]) => +anoNum(a) < 2007);
+      const dec = a => Math.floor(+anoNum(a) / 10) * 10, decadas = [...new Set(antigos.map(([a]) => dec(a)))];
+      const corpo = recentes.map(row).join("") + decadas.map(d => { const l = antigos.filter(([a]) => dec(a) === d);
+        return `<details class="sub decada"><summary><span class="sub-tit"><strong>Anos ${d}</strong><span>${l.length} ${l.length > 1 ? "carnavais" : "carnaval"} · ${anoNum(l[l.length - 1][0])}–${anoNum(l[0][0])}</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo">${l.map(row).join("")}</div></details>`; }).join("");
+      return `
+    <details class="sub comp" open><summary><span class="sub-tit"><strong>${esc(k.nome)}</strong><span>${todos.length} ${todos.length > 1 ? "carnavais" : "carnaval"}${todos.length ? ` · ${anoNum(todos[todos.length - 1][0])}–${anoNum(todos[0][0])}` : ""}</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
+      <div class="sub-corpo">${corpo}</div></details>`; }).join("")}
+  </section>`;
   window.scrollTo(0, 0);
 }
 
 /* ---------- ano ---------- */
 async function renderYear() {
-  const [idx, imgs, ap] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json"), getJSON(`data/${year}/apuracao.json`).catch(() => null)]);
+  const [idx, imgs, ap, cl] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json"), getJSON(`data/${year}/apuracao.json`).catch(() => null), getJSON(`data/${year}/classificacao.json`).catch(() => null)]);
   const fotos = imgs[year] || {};
-  document.title = `Carnaval ${year} · Acervo Carnaval`;
+  document.title = `Carnaval ${anoNum(year)} · Acervo Carnaval`;
   clearSchoolColors();
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
   app.innerHTML = `
   <section class="year-head">
-    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › ${year}</div>
-    <h1>Carnaval ${year}</h1>
-    <p class="lead">Grupo Especial</p>
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › ${anoNum(year)}</div>
+    <h1>Carnaval ${anoNum(year)}</h1>
+    <p class="lead">${esc(idx.grupo || "Grupo Especial")}</p>
+    ${idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : ""}
   </section>
   <section class="bloco">
     <h2 class="bloco-tit">Desfiles</h2>
@@ -323,13 +333,34 @@ async function renderYear() {
         <span class="arrow" aria-hidden="true">→</span>
       </a></li>`; }).join("")}
       </ol>
-      ${n.pdf ? `<a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>` : `${n.aviso ? `<p class="source">${esc(n.aviso)}</p>` : ""}${n.pagina ? `<a class="pill sub-pdf" href="${n.pagina}" target="_blank" rel="noopener">${ICON.doc} Escolas ${year} na LIESA</a>` : ""}`}
+      ${n.pdf ? `<a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>` : `${n.aviso ? `<p class="source">${esc(n.aviso)}</p>` : ""}${n.pagina ? `<a class="pill sub-pdf" href="${n.pagina}" target="_blank" rel="noopener">${ICON.doc} Escolas ${anoNum(year)} na LIESA</a>` : ""}`}
       </div>
     </details>`).join("")}
   </section>
-  ${ap ? resultadoHTML(ap, idx, fotos) : ""}`;
+  ${ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : ""}`;
   if (ap) ligarBump();
   window.scrollTo(0, 0);
+}
+
+/* ---------- classificação sem mapa de notas (anos antigos) ---------- */
+function classifSimplesHTML(cl, idx, fotos) {
+  const escolas = Object.fromEntries(idx.noites.flatMap(n => n.escolas).map(e => [e.slug, e]));
+  const lista = Object.entries(cl).filter(([s]) => !s.startsWith("_")).sort((a, b) => a[1].pos - b[1].pos);
+  if (!lista.length) return "";
+  return `
+  <section class="bloco resultado">
+    <h2 class="bloco-tit">Classificação final</h2>
+    <ol class="ranking">
+    ${lista.map(([s, c]) => { const info = escolas[s] || { nome: c.nome || s }, esc1 = (fotos[s] || {}).escudo;
+      return `<li><a class="r-row" href="#/${year}/${s}" style="--sc1:${corLinha(s, info.cores)}">
+      <span class="r-pos">${c.pos}º</span>
+      ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
+      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${c.pontos ? `${esc(c.pontos)} pontos` : ""}${c.obs ? `${c.pontos ? " · " : ""}${esc(c.obs)}` : ""}</span></span>
+      ${c.pos === 1 ? `<span class="r-marca champ" title="Campeã">${ICO_TROFEU}<span class="sr">Campeã</span></span>` : `<span class="r-marca"></span>`}
+    </a></li>`; }).join("")}
+    </ol>
+    ${cl._fonte ? `<p class="source">${esc(cl._fonte)}</p>` : ""}
+  </section>`;
 }
 
 /* ---------- resultado: classificação e apuração ---------- */
@@ -470,7 +501,7 @@ async function renderTitulos(slug, anos) {
   const nAnos = new Set(lista.map(t => t.ano)).size;
   app.innerHTML = `
   <section class="tit-head" style="--sc1:${cor}">
-    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › <a href="#/${year}">${year}</a> › Títulos</div>
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cidadeDoAno().slug}">${cidadeDoAno().nome}</a> › <a href="#/${year}">${anoNum(year)}</a> › Títulos</div>
     <div class="tit-id">
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
@@ -568,7 +599,7 @@ async function renderSchool(slug, tab, item) {
   e.jurados = jurados;
   e.noiteIdx = ix.noites.findIndex(n => n.escolas.some(x => x.slug === slug));
   e.classif = classif[slug] || null;
-  document.title = `${e.nome} · Carnaval ${year} · Acervo Carnaval`;
+  document.title = `${e.nome} · Carnaval ${anoNum(year)} · Acervo Carnaval`;
   const cores = coresDe(slug, e.cores);
   const [c1, c2] = cores;
   const onC1 = lum(c1) > 0.3 ? "#111" : "#fff";
@@ -579,7 +610,7 @@ async function renderSchool(slug, tab, item) {
     <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2}">
       <section class="school-hero"><div class="inner">
         <div>
-          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${year}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
+          <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${anoNum(year)}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
           <h1>${esc(e.nome)}</h1>
           <p class="enredo">“${esc(e.enredo)}”</p>
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
@@ -587,8 +618,8 @@ async function renderSchool(slug, tab, item) {
             <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
           </div>` : ""}
           <dl>
-            <div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>
-            <div><dt>Presidente</dt><dd>${esc(e.presidente)}</dd></div>
+            ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>` : ""}
+            ${e.presidente ? `<div><dt>Presidente</dt><dd>${esc(e.presidente)}</dd></div>` : ""}
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${esc(e.samba.interprete)}</dd></div>` : ""}
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
@@ -601,7 +632,7 @@ async function renderSchool(slug, tab, item) {
     window.scrollTo(0, 0);
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
-  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha", "jurados"].includes(k)).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
+  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "jurados" && e.jurados)).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
   const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
   const panel = $("#panel");
   const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
@@ -680,14 +711,14 @@ function reflow(lines) {
 }
 function pSamba(e) {
   const s = e.samba;
-  const q = encodeURIComponent(`${e.nome} samba enredo ${year}`);
+  const q = encodeURIComponent(`${e.nome} samba enredo ${anoNum(year)}`);
   const yt = e.links.youtube, sp = e.links.spotify;
   return `
   <div class="sec-head"><h2>Samba-enredo</h2>${pdfLink(e, e.paginas.samba)}</div>
   <div class="samba-wrap">
     <div>
       <div class="lyrics">${s.letra.length ? s.letra.map(esc).join("\n") : `<span class="empty">Letra não identificada. Consulte o PDF.</span>`}</div>
-      <p class="source">Letra transcrita ${e.web ? `da página da escola na memória da LIESA (${year})` : `do Livro Abre-Alas ${year} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>
+      <p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>
     </div>
     <div>
       <div class="listen-box">
@@ -753,7 +784,7 @@ function pJurados(e) {
     ${J.mapa ? `<a class="pill" href="${J.mapa}" target="_blank" rel="noopener">${ICON.doc} Mapa geral de notas</a>` : ""}
     <a class="pill" href="${J.pagina}" target="_blank" rel="noopener">Página oficial da LIESA</a>
   </div>
-  <p class="source">Fonte: LIESA – Justificativas dos julgadores, Carnaval ${year}. Os PDFs abrem no site oficial da LIESA.</p>`;
+  <p class="source">Fonte: LIESA – Justificativas dos julgadores, Carnaval ${anoNum(year)}. Os PDFs abrem no site oficial da LIESA.</p>`;
 }
 function pPesquisa(e) {
   return `

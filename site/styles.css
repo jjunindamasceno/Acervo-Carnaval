@@ -484,3 +484,16 @@ body.pg-inicio .site-foot::before{content:"";position:absolute;top:0;left:clamp(
 .notas .n-tot small{display:block;font-size:.7rem;color:#b3261e;font-weight:500}
 .res-nota{margin-top:14px}
 @media (hover:hover){.jurado.indisp:hover{border-color:var(--line);transform:none}}
+
+.ano-nota{max-width:760px;margin-top:14px;color:var(--muted);font-size:.95rem;line-height:1.6}
+.decada .sub-corpo{padding-top:0}
+.decada .year-row:last-child{border-bottom:0}
+/* caixas por competição na página da cidade */
+.comps{margin-top:26px}
+.comp{border:1px solid var(--line);border-radius:14px;padding:0 18px;margin-bottom:14px}
+.comp>summary .sub-tit strong{font-size:1.5rem}
+.comp>.sub-corpo{padding-bottom:6px}
+.comp .year-row:first-child{border-top:1px solid var(--line)}
+.comp .decada{border-top:1px solid var(--line)}
+.comp.breve{opacity:.6}
+.comp-sum{display:flex;align-items:center;padding:16px 4px}
