@@ -389,7 +389,7 @@ const ICO_TROFEU = `<svg class="ic-res" viewBox="0 0 24 24" fill="none" stroke="
 const ICO_DESCE = `<svg class="ic-res" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6.5 13.5 12 19l5.5-5.5"/></svg>`;
 const ICO_REPLAY = `<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.4-5.7"/><path d="M4 4v4.5h4.5"/></svg>`;
 const NOME_CURTO = { "academicos-de-niteroi": "Niterói", "imperatriz-leopoldinense": "Imperatriz", "portela": "Portela", "mangueira": "Mangueira", "mocidade": "Mocidade", "beija-flor": "Beija-Flor", "viradouro": "Viradouro", "unidos-da-tijuca": "Tijuca", "paraiso-do-tuiuti": "Tuiuti", "vila-isabel": "Vila Isabel", "grande-rio": "Grande Rio", "salgueiro": "Salgueiro" };
-const fmtPts = (v) => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const fmtPts = (v) => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 2 });
 const corLinha = (slug, cores) => { const c = coresDe(slug, cores); return lum(c[0]) > .45 ? (c.find(x => lum(x) < .45) || "#16140f") : c[0]; };
 
 /* posição de cada escola depois de cada quesito lido (desempate pela ordem oficial, entre os quesitos já lidos) */
@@ -408,7 +408,11 @@ function etapasApuracao(ap, ordemDesfile) {
 }
 
 const larguraUtil = () => { const cs = getComputedStyle(app); return (app.clientWidth || 360) - parseFloat(cs.paddingLeft || 0) - parseFloat(cs.paddingRight || 0); };
-function resultadoHTML(ap, idx, fotos) {
+function resultadoHTML(ap0, idx, fotos) {
+  /* anos antigos: colunas de bônus/penalidades (ap.extras) e ajuste ao resultado oficial entram no gráfico como uma última etapa */
+  const temAjuste = Object.values(ap0.escolas).some(e => e.ajuste), temX = !!(ap0.extras || temAjuste);
+  const ap = !temX ? ap0 : { ...ap0, quesitos: [...ap0.quesitos, "Bônus, penalidades e ajustes"], curtos: [...ap0.curtos, "Bônus/pen."],
+    escolas: Object.fromEntries(Object.entries(ap0.escolas).map(([s, e]) => [s, { ...e, totais: [...e.totais, Math.round((e.total - e.totais.reduce((a, b) => a + b, 0)) * 100) / 100] }])) };
   const escolas = Object.fromEntries(idx.noites.flatMap(n => n.escolas).map(e => [e.slug, e]));
   Object.keys(ap.escolas).forEach(s => { if (!escolas[s]) escolas[s] = { slug: s, nome: (ap.nomes || {})[s] || s }; });
   const ordemDesfile = {}; idx.noites.forEach((n, ni) => n.escolas.forEach((e, k) => { ordemDesfile[e.slug] = ni * 100 + (e.ordem || k + 1); }));
@@ -471,6 +475,8 @@ function resultadoHTML(ap, idx, fotos) {
 
   /* todas as notas; conforme o regulamento do ano, a menor (ou a menor e a maior) nota de cada quesito é descartada */
   const regra = ap.regra || "descarte", nj = ap.jurados || 4;
+  const ex0 = Object.values(ap0.escolas)[0], njq = ap0.quesitos.map((_, q) => Math.max(...Object.values(ap0.escolas).map(e => e.notas[q].length)));
+  const nNotas = njq.reduce((a, b) => a + b, 0);
   const descarte = (ns) => {
     if (regra === "soma") return [];
     const lo = ns.indexOf(Math.min(...ns));
@@ -478,16 +484,17 @@ function resultadoHTML(ap, idx, fotos) {
     return [lo];
   };
   const extenso = ["", "uma", "duas", "três", "quatro", "cinco"];
-  const legenda = regra === "soma" ? `Neste ano todas as ${extenso[nj]} notas de cada quesito eram somadas, sem descarte.`
+  const legenda = regra === "soma" ? `Neste ano ${nj === 2 ? "as duas" : `todas as ${extenso[nj]}`} notas de cada quesito eram somadas, sem descarte.`
     : regra === "descarte2" ? `<span class="desc-ex">9,8</span> notas descartadas: em cada quesito, a maior e a menor das ${extenso[nj]} notas saem e as outras três são somadas.`
     : `<span class="desc-ex">9,8</span> nota descartada: em cada quesito, a menor das ${extenso[nj]} notas sai e as outras são somadas. Quando há notas iguais, só uma delas é descartada.`;
-  const fmtNota = (v) => Number.isInteger(v) ? String(v) : fmtPts(v);
+  const fmtNota = (v) => Number.isInteger(v) ? String(v) : v.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
   const tabela = `<div class="notas-wrap"><table class="notas">
-    <thead><tr><th rowspan="2" class="n-esc">Escola</th>${ap.quesitos.map(q => `<th colspan="${nj + 1}" class="n-q">${esc(q)}</th>`).join("")}<th rowspan="2" class="n-tot">Total</th></tr>
-    <tr>${ap.quesitos.map(() => Array.from({ length: nj }, (_, j) => `<th>J${j + 1}</th>`).join("") + `<th class="n-sub">Soma</th>`).join("")}</tr></thead>
-    <tbody>${final.map(s => { const e = ap.escolas[s]; return `<tr><th class="n-esc">${e.posicao}º ${esc(curto(s))}</th>${e.notas.map((ns, q) => { const d = descarte(ns); return ns.map((v, j) => `<td${d.includes(j) ? ' class="desc" title="Nota descartada"' : ""}>${fmtNota(v)}</td>`).join("") + `<td class="n-sub">${fmtPts(e.totais[q])}</td>`; }).join("")}<td class="n-tot"><strong>${fmtPts(e.total)}</strong>${e.penalidade ? `<small title="Penalidade">−${fmtPts(e.penalidade)}</small>` : ""}</td></tr>`; }).join("")}</tbody>
+    <thead><tr><th rowspan="2" class="n-esc">Escola</th>${ap0.quesitos.map((q, k) => `<th colspan="${njq[k] + 1}" class="n-q">${esc(q)}</th>`).join("")}${(ap0.extras || []).map(x => `<th rowspan="2" class="n-x">${esc(x)}</th>`).join("")}${temAjuste ? `<th rowspan="2" class="n-x">Ajuste</th>` : ""}<th rowspan="2" class="n-tot">Total</th></tr>
+    <tr>${ap0.quesitos.map((_, k) => Array.from({ length: njq[k] }, (_, j) => `<th>J${j + 1}</th>`).join("") + `<th class="n-sub">Soma</th>`).join("")}</tr></thead>
+    <tbody>${final.map(s => { const e = ap0.escolas[s]; return `<tr><th class="n-esc">${e.posicao}º ${esc(curto(s))}</th>${e.notas.map((ns, q) => { const d = descarte(ns); return Array.from({ length: njq[q] }, (_, j) => j < ns.length ? `<td${d.includes(j) ? ' class="desc" title="Nota descartada"' : ""}>${fmtNota(ns[j])}</td>` : `<td>–</td>`).join("") + `<td class="n-sub">${fmtPts(e.totais[q])}</td>`; }).join("")}${(ap0.extras || []).map((_, k) => `<td class="n-x">${e.extras && e.extras[k] ? (e.extras[k] > 0 ? "+" : "−") + fmtNota(Math.abs(e.extras[k])) : "0"}</td>`).join("")}${temAjuste ? `<td class="n-x">${e.ajuste ? (e.ajuste > 0 ? "+" : "−") + fmtNota(Math.abs(e.ajuste)) : ""}</td>` : ""}<td class="n-tot"><strong>${fmtPts(e.total)}</strong>${e.penalidade ? `<small title="Penalidade">−${fmtPts(e.penalidade)}</small>` : ""}</td></tr>`; }).join("")}</tbody>
   </table></div>
-  <p class="notas-leg">${legenda} Arraste a tabela para o lado para ver todos os quesitos.</p>`;
+  <p class="notas-leg">${legenda}${ap0.extras ? ` Nas colunas ${ap0.extras.map(x => `“${esc(x)}”`).join(", ")}, os pontos somados (+) ou descontados (−) pelo regulamento da época.` : ""} Arraste a tabela para o lado para ver todos os quesitos.</p>
+  ${ap0.notaAjuste ? `<p class="notas-leg">${esc(ap0.notaAjuste)}</p>` : ""}`;
 
   return `
   <section class="bloco resultado">
@@ -498,7 +505,7 @@ function resultadoHTML(ap, idx, fotos) {
   <section class="bloco apuracao">
     <h2 class="bloco-tit">Apuração nota a nota</h2>
     <details class="sub">
-      <summary><span class="sub-tit"><strong>Tabela</strong><span>As ${ap.quesitos.length * nj} notas de cada escola</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
+      <summary><span class="sub-tit"><strong>Tabela</strong><span>As ${nNotas} notas de cada escola</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
       <div class="sub-corpo">${tabela}</div>
     </details>
     <h3 class="sub-h">Gráfico</h3>
@@ -506,7 +513,7 @@ function resultadoHTML(ap, idx, fotos) {
     <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${nq}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
     <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>
     <p class="bump-resumo" aria-live="polite"></p>
-    <p class="fonte">Fonte: ${ap.mapaNome ? `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">${esc(ap.mapaNome)}</a>, com totais conferidos na <a href="${esc(ap.oficial)}" target="_blank" rel="noopener">classificação oficial da LIESA</a>` : `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>`}.</p>
+    <p class="fonte">Fonte: ${ap.mapaNome ? `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">${esc(ap.mapaNome)}</a>${ap.oficial ? `, com totais conferidos na <a href="${esc(ap.oficial)}" target="_blank" rel="noopener">classificação oficial da LIESA</a>` : ", com totais conferidos com a classificação do acervo"}` : `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>`}.</p>
   </section>`;
 }
 

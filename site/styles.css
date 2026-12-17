@@ -351,6 +351,8 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .notas thead tr:nth-child(2) th{font-size:.72rem}
 .notas thead tr:nth-child(2) th:nth-child(5n+1),.notas tbody td:nth-child(5n+2){border-left:1px solid var(--line)}
 .notas .n-sub{font-weight:600;color:var(--ink)}
+.notas .n-x{border-left:1px solid var(--line);color:var(--muted);font-size:.85em;white-space:nowrap}
+.notas th.n-x{white-space:normal;min-width:5.5em;max-width:8em;line-height:1.25}
 .notas .n-tot{border-left:1px solid var(--line);padding-right:12px}
 .notas td.desc,.desc-ex{color:var(--muted);text-decoration:underline;text-decoration-color:#c8102e;text-decoration-thickness:2px;text-underline-offset:4px}
 [data-tema=escuro] .notas td.desc,[data-tema=escuro] .desc-ex{text-decoration-color:#ff5a6e}

@@ -1,0 +1,487 @@
+{
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1979\" (mapa de notas por julgador, seção Grupo 1 B); totais conferidos com a classificação do acervo.",
+ "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1979",
+ "mapaNome": "Wikipédia, mapa de notas",
+ "quesitos": [
+  "Bateria",
+  "Harmonia",
+  "Samba-Enredo",
+  "Mestre-Sala e Porta-Bandeira",
+  "Evolução",
+  "Fantasias",
+  "Enredo",
+  "Comissão de Frente"
+ ],
+ "curtos": [
+  "Bateria",
+  "Harmonia",
+  "Samba",
+  "MS & PB",
+  "Evolução",
+  "Fantasias",
+  "Enredo",
+  "Comissão"
+ ],
+ "desempate": [
+  7,
+  6,
+  5,
+  4,
+  3,
+  2,
+  1,
+  0
+ ],
+ "jurados": 2,
+ "regra": "soma",
+ "escolas": {
+  "vila-isabel": {
+   "notas": [
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    19.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    19.0,
+    20.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 163.0,
+   "posicao": 1,
+   "extras": [
+    5.0,
+    5.0,
+    5.0
+   ]
+  },
+  "imperio-serrano": {
+   "notas": [
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    19.0,
+    18.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 162.0,
+   "posicao": 2,
+   "extras": [
+    5.0,
+    5.0,
+    5.0
+   ]
+  },
+  "arrastao-de-cascadura": {
+   "notas": [
+    [
+     8.0,
+     9.0
+    ],
+    [
+     8.0,
+     10.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    17.0,
+    18.0,
+    15.0,
+    19.0,
+    18.0,
+    15.0,
+    16.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 140.0,
+   "posicao": 3,
+   "extras": [
+    4.0,
+    5.0,
+    5.0
+   ]
+  },
+  "arranco": {
+   "notas": [
+    [
+     8.0,
+     10.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     9.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     8.0,
+     7.0
+    ],
+    [
+     9.0,
+     8.0
+    ],
+    [
+     8.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    18.0,
+    14.0,
+    16.0,
+    18.0,
+    20.0,
+    15.0,
+    17.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 139.0,
+   "posicao": 4,
+   "extras": [
+    3.0,
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-de-lucas": {
+   "notas": [
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     6.0
+    ],
+    [
+     8.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     8.0,
+     9.0
+    ],
+    [
+     10.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    15.0,
+    14.0,
+    18.0,
+    19.0,
+    18.0,
+    14.0,
+    17.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 139.0,
+   "posicao": 5,
+   "extras": [
+    4.0,
+    5.0,
+    5.0
+   ]
+  },
+  "caprichosos-de-pilares": {
+   "notas": [
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     5.0,
+     8.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     7.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    15.0,
+    16.0,
+    18.0,
+    18.0,
+    14.0,
+    13.0,
+    19.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 133.0,
+   "posicao": 6,
+   "extras": [
+    3.0,
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-do-cabucu": {
+   "notas": [
+    [
+     7.0,
+     8.0
+    ],
+    [
+     6.0,
+     9.0
+    ],
+    [
+     6.0,
+     9.0
+    ],
+    [
+     9.0,
+     7.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     9.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    15.0,
+    15.0,
+    15.0,
+    16.0,
+    14.0,
+    15.0,
+    16.0,
+    9.0
+   ],
+   "penalidade": 0.0,
+   "total": 128.0,
+   "posicao": 7,
+   "extras": [
+    3.0,
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-da-ponte": {
+   "notas": [
+    [
+     8.0,
+     7.0
+    ],
+    [
+     6.0,
+     7.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     4.0,
+     7.0
+    ],
+    [
+     6.0,
+     7.0
+    ],
+    [
+     7.0,
+     0.0
+    ]
+   ],
+   "totais": [
+    15.0,
+    13.0,
+    15.0,
+    16.0,
+    16.0,
+    11.0,
+    13.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 118.0,
+   "posicao": 8,
+   "extras": [
+    2.0,
+    5.0,
+    5.0
+   ]
+  }
+ },
+ "nomes": {
+  "vila-isabel": "Unidos de Vila Isabel",
+  "imperio-serrano": "Império Serrano",
+  "arrastao-de-cascadura": "Arrastão de Cascadura",
+  "arranco": "Arranco",
+  "unidos-de-lucas": "Unidos de Lucas",
+  "caprichosos-de-pilares": "Caprichosos de Pilares",
+  "unidos-do-cabucu": "Unidos do Cabuçu",
+  "unidos-da-ponte": "Unidos da Ponte"
+ },
+ "extras": [
+  "Alegorias e Adereços",
+  "Concentração e Início de Desfile",
+  "Cronometragem"
+ ],
+ "rebaixadas": []
+}

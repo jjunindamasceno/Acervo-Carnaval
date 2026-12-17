@@ -1,0 +1,811 @@
+{
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2000\" (mapa de notas por julgador, seção Grupo A); totais conferidos com a classificação do acervo.",
+ "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2000",
+ "mapaNome": "Wikipédia, mapa de notas",
+ "quesitos": [
+  "Mestre-Sala e Porta-Bandeira",
+  "Comissão de Frente",
+  "Fantasias",
+  "Alegorias e Adereços",
+  "Conjunto",
+  "Enredo",
+  "Evolução",
+  "Harmonia",
+  "Samba-Enredo",
+  "Bateria"
+ ],
+ "curtos": [
+  "MS & PB",
+  "Comissão",
+  "Fantasias",
+  "Alegorias",
+  "Conjunto",
+  "Enredo",
+  "Evolução",
+  "Harmonia",
+  "Samba",
+  "Bateria"
+ ],
+ "desempate": [
+  9,
+  8,
+  7,
+  6,
+  5,
+  4,
+  3,
+  2,
+  1,
+  0
+ ],
+ "jurados": 2,
+ "regra": "soma",
+ "escolas": {
+  "imperio-serrano": {
+   "notas": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 200.0,
+   "posicao": 1,
+   "extras": [
+    -0.0
+   ]
+  },
+  "paraiso-do-tuiuti": {
+   "notas": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     9.0
+    ],
+    [
+     8.5,
+     10.0
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    20.0,
+    18.5,
+    18.5,
+    19.5,
+    20.0,
+    19.0,
+    20.0,
+    20.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 195.5,
+   "posicao": 2,
+   "extras": [
+    -0.0
+   ]
+  },
+  "em-cima-da-hora": {
+   "notas": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.5
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    20.0,
+    20.0,
+    19.0,
+    19.5,
+    20.0,
+    18.0,
+    19.0,
+    20.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 195.5,
+   "posicao": 3,
+   "extras": [
+    -0.0
+   ]
+  },
+  "sao-clemente": {
+   "notas": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     8.5,
+     9.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     10.0,
+     8.5
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    19.5,
+    20.0,
+    19.0,
+    20.0,
+    17.5,
+    20.0,
+    19.5,
+    18.5,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 194.0,
+   "posicao": 4,
+   "extras": [
+    -0.0
+   ]
+  },
+  "inocentes-de-belford-roxo": {
+   "notas": [
+    [
+     10.0,
+     9.5
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     8.5
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.5
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     9.5
+    ],
+    [
+     9.5,
+     10.0
+    ]
+   ],
+   "totais": [
+    19.5,
+    20.0,
+    19.0,
+    19.0,
+    18.5,
+    20.0,
+    19.5,
+    20.0,
+    19.0,
+    19.5
+   ],
+   "penalidade": 0.0,
+   "total": 194.0,
+   "posicao": 5,
+   "extras": [
+    -0.0
+   ]
+  },
+  "academicos-de-santa-cruz": {
+   "notas": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     9.5
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.5
+    ],
+    [
+     8.0,
+     9.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     9.5
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.5
+    ]
+   ],
+   "totais": [
+    20.0,
+    18.5,
+    19.5,
+    19.0,
+    19.5,
+    17.0,
+    19.0,
+    19.5,
+    20.0,
+    19.5
+   ],
+   "penalidade": 0.0,
+   "total": 191.5,
+   "posicao": 6,
+   "extras": [
+    -0.0
+   ]
+  },
+  "imperio-da-tijuca": {
+   "notas": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     9.0
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     10.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    18.5,
+    19.5,
+    19.0,
+    20.0,
+    19.0,
+    18.0,
+    19.0,
+    20.0,
+    19.5
+   ],
+   "penalidade": 0.0,
+   "total": 190.5,
+   "posicao": 7,
+   "extras": [
+    1.0
+   ],
+   "ajuste": -3.0
+  },
+  "estacio-de-sa": {
+   "notas": [
+    [
+     10.0,
+     9.5
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.5,
+     9.5
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     9.5,
+     9.0
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    19.5,
+    20.0,
+    19.5,
+    20.0,
+    19.0,
+    18.0,
+    19.0,
+    18.5,
+    19.5,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 190.5,
+   "posicao": 8,
+   "extras": [
+    2.0
+   ],
+   "ajuste": -4.5
+  },
+  "academicos-da-rocinha": {
+   "notas": [
+    [
+     9.5,
+     10.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     9.0,
+     9.5
+    ],
+    [
+     9.0,
+     9.5
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     9.5,
+     10.0
+    ],
+    [
+     9.5,
+     9.0
+    ],
+    [
+     9.5,
+     9.0
+    ],
+    [
+     9.0,
+     9.5
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    19.5,
+    18.0,
+    18.5,
+    18.5,
+    18.0,
+    19.5,
+    18.5,
+    18.5,
+    18.5,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 187.5,
+   "posicao": 9,
+   "extras": [
+    -0.0
+   ]
+  },
+  "unidos-do-jacarezinho": {
+   "notas": [
+    [
+     10.0,
+     9.0
+    ],
+    [
+     9.0,
+     9.5
+    ],
+    [
+     10.0,
+     9.5
+    ],
+    [
+     8.5,
+     9.5
+    ],
+    [
+     9.0,
+     8.5
+    ],
+    [
+     9.0,
+     9.5
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     9.5,
+     8.5
+    ],
+    [
+     9.5,
+     9.5
+    ],
+    [
+     9.5,
+     9.5
+    ]
+   ],
+   "totais": [
+    19.0,
+    18.5,
+    19.5,
+    18.0,
+    17.5,
+    18.5,
+    19.0,
+    18.0,
+    19.0,
+    19.0
+   ],
+   "penalidade": 0.0,
+   "total": 186.0,
+   "posicao": 10,
+   "extras": [
+    -0.0
+   ]
+  },
+  "academicos-do-cubango": {
+   "notas": [
+    [
+     9.5,
+     9.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     8.5,
+     10.0
+    ],
+    [
+     8.5,
+     9.0
+    ],
+    [
+     8.5,
+     8.0
+    ],
+    [
+     8.0,
+     7.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     9.0,
+     8.0
+    ],
+    [
+     8.0,
+     9.0
+    ],
+    [
+     10.0,
+     9.5
+    ]
+   ],
+   "totais": [
+    18.5,
+    16.0,
+    18.5,
+    17.5,
+    16.5,
+    15.0,
+    18.0,
+    17.0,
+    17.0,
+    19.5
+   ],
+   "penalidade": 0.0,
+   "total": 173.5,
+   "posicao": 11,
+   "extras": [
+    -0.0
+   ]
+  },
+  "unidos-do-cabucu": {
+   "notas": [
+    [
+     9.0,
+     8.0
+    ],
+    [
+     6.0,
+     5.0
+    ],
+    [
+     8.0,
+     9.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     6.0
+    ],
+    [
+     7.5,
+     7.0
+    ],
+    [
+     9.0,
+     8.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.5
+    ],
+    [
+     9.5,
+     10.0
+    ]
+   ],
+   "totais": [
+    17.0,
+    11.0,
+    17.0,
+    15.0,
+    14.0,
+    14.5,
+    17.0,
+    18.0,
+    15.5,
+    19.5
+   ],
+   "penalidade": 0.0,
+   "total": 158.5,
+   "posicao": 12,
+   "extras": [
+    3.0
+   ],
+   "ajuste": -3.0
+  }
+ },
+ "nomes": {
+  "imperio-serrano": "Império Serrano",
+  "paraiso-do-tuiuti": "Paraíso do Tuiuti",
+  "em-cima-da-hora": "Em Cima da Hora",
+  "sao-clemente": "São Clemente",
+  "inocentes-de-belford-roxo": "Inocentes de Belford Roxo",
+  "academicos-de-santa-cruz": "Acadêmicos de Santa Cruz",
+  "imperio-da-tijuca": "Império da Tijuca",
+  "estacio-de-sa": "Estácio de Sá",
+  "academicos-da-rocinha": "Acadêmicos da Rocinha",
+  "unidos-do-jacarezinho": "Unidos do Jacarezinho",
+  "academicos-do-cubango": "Acadêmicos do Cubango",
+  "unidos-do-cabucu": "Unidos do Cabuçu"
+ },
+ "extras": [
+  "Penalizações"
+ ],
+ "rebaixadas": [],
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos do Cabuçu, Estácio de Sá, Império da Tijuca. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+}
