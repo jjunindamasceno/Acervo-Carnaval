@@ -30,7 +30,7 @@ const PAVILHAO = { "mocidade-alegre": ["#7a1f2b", "#0b7a3b"],
   "salgueiro": ["#c8102e", "#ffffff"],
   /* São Paulo */
   "barroca-zona-sul": ["#e2468f", "#1e7a3c"], /* verde e rosa; rosa como cor principal */
-  "dragoes-da-real": ["#e30613", "#16140f", "#ffffff"], /* vermelho, preto e branco */
+  "dragoes-da-real": ["#e30613", "#ffffff", "#16140f"], /* vermelho, branco e preto */
   "estrela-do-terceiro-milenio": ["#1f5aa6", "#c8102e"], /* azul do escudo como cor principal */
   "mocidade-unida-da-mooca": ["#d7262e", "#0b8a2e"], /* vermelho e verde */
   "rosas-de-ouro": ["#1f4fa8", "#e85d9e"],
