@@ -30,7 +30,7 @@ for a in anos:
                 full = os.path.join(SITE, src)
                 webp = os.path.splitext(full)[0] + ".webp"
                 if not full.endswith(".webp") and os.path.exists(full):
-                    subprocess.run(["convert", full, "-resize", "1400x1400>", "-quality", "84", webp], check=True)
+                    subprocess.run(["convert", full, "-quality", "93", "-define", "webp:method=6", webp], check=True)
                     if os.path.basename(full).startswith("capa."): os.remove(full)
                 rel = os.path.relpath(webp, SITE)
                 ent["capa"] = rel

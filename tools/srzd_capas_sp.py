@@ -175,7 +175,7 @@ def main():
                 if os.path.exists(raw): os.remove(raw)
                 print("falhou", a, sl, src); continue
         dst = f"{site}/img/{PRE}{a}/{sl}/capa.webp"; os.makedirs(os.path.dirname(dst), exist_ok=True)
-        r = subprocess.run(["convert", raw + "[0]", "-auto-orient", "-resize", "900x900>", "-quality", "82", dst])
+        r = subprocess.run(["convert", raw + "[0]", "-auto-orient", "-colorspace", "sRGB", "-strip", "-resize", "2400x2400>", "-quality", "93", "-define", "webp:method=6", dst])
         if r.returncode: print("convert falhou", raw); continue
         cur["capa"] = f"img/{PRE}{a}/{sl}/capa.webp"
         cur["capaFonte"] = "SRZD (divulgação da escola)"
