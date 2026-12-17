@@ -209,7 +209,8 @@ REBAIXADAS = {"2007": ["estacio-de-sa"], "2008": ["sao-clemente"], "2009": ["imp
     "2015": ["viradouro"], "2016": ["estacio-de-sa"], "2017": [], "2018": [], "2019": ["imperatriz-leopoldinense", "imperio-serrano"],
     "2020": ["estacio-de-sa", "uniao-da-ilha"], "2022": ["sao-clemente"], "2023": ["imperio-serrano"], "2024": ["porto-da-pedra"],
     "2025": ["unidos-de-padre-miguel"]}
-NOTAS_ANO = {"2017": "Não houve rebaixamento em 2017: a LIESA cancelou a descida após os acidentes nos desfiles da Paraíso do Tuiuti e da Unidos da Tijuca.",
+CAMPEAS_DIVIDIDO = {"2017": ["portela", "mocidade"]}  # Mocidade declarada campeã pela plenária da LIESA (abr/2017)
+NOTAS_ANO = {"2017": "Título dividido: a Portela venceu a apuração, mas em abril de 2017 a plenária da LIESA declarou a Mocidade também campeã, após reconhecer erro na avaliação de um julgador de Enredo. Não houve rebaixamento: a LIESA cancelou a descida após os acidentes nos desfiles da Paraíso do Tuiuti e da Unidos da Tijuca.",
              "2018": "Grande Rio e Império Serrano seriam rebaixadas, mas a plenária da LIESA de 28 de fevereiro de 2018 cancelou o rebaixamento.",
              "2011": "Grande Rio, Portela e União da Ilha desfilaram sem concorrer ao título, por causa do incêndio na Cidade do Samba.",
              "2020": "O Livro Abre-Alas de segunda-feira está corrompido no site da LIESA (arquivo vazio); para as escolas dessa noite, sinopses, sambas e fichas vêm das páginas de cada escola na memória da LIESA."}
@@ -242,6 +243,7 @@ def classif_de(ap):
     for i, s in enumerate(fin):
         e = ap["escolas"][s]; c = {"pos": e["posicao"], "pontos": f"{e['total']:.1f}".replace(".", ",").replace(",0", "")}
         if s in ap.get("rebaixadas", []): c["rebaixada"] = True
+        if s in ap.get("campeas", []) and c["pos"] > 1: c["campea"] = True
         for v in (fin[i - 1] if i else None, fin[i + 1] if i + 1 < len(fin) else None):
             if v and ap["escolas"][v]["total"] == e["total"]:
                 q = next((k for k in ap["desempate"] if ap["escolas"][v]["totais"][k] != e["totais"][k]), None)
@@ -260,6 +262,7 @@ if __name__ == "__main__":
         ap["nomes"] = {s: TODAS.get(s, s) for s in ap["escolas"]}
         if ano in NOTAS_ANO: ap["nota"] = NOTAS_ANO[ano]
         ap["rebaixadas"] = REBAIXADAS.get(ano, [])
+        if ano in CAMPEAS_DIVIDIDO: ap["campeas"] = CAMPEAS_DIVIDIDO[ano]
         J = jurados_de(ano)
         print("   jurados:", sum(len(q["jurados"]) for q in J["quesitos"]) if J else 0, [q["nome"] for q in J["quesitos"]] if J else "")
         if os.environ.get("GRAVA"):

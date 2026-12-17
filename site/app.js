@@ -375,12 +375,12 @@ function resultadoHTML(ap, idx, fotos) {
   };
   const linhas = final.map((s, i) => {
     const e = ap.escolas[s], esc1 = (fotos[s] || {}).escudo, info = escolas[s] || { nome: s };
-    const marca = i === 0 ? `<span class="r-marca champ" title="Campeã">${ICO_TROFEU}<span class="sr">Campeã</span></span>`
+    const marca = (i === 0 || (ap.campeas || []).includes(s)) ? `<span class="r-marca champ" title="Campeã">${ICO_TROFEU}<span class="sr">Campeã</span></span>`
       : rebaixadas.includes(s) ? `<span class="r-marca down" title="Rebaixada">${ICO_DESCE}<span class="sr">Rebaixada</span></span>` : `<span class="r-marca"></span>`;
     return `<li><a class="r-row" href="#/escola/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
       <span class="r-pos">${e.posicao}º</span>
       ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
-      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${fmtPts(e.total)} pontos${desempate(s)}${rebaixadas.includes(s) ? " · rebaixada" : ""}</span></span>
+      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${fmtPts(e.total)} pontos${i > 0 && (ap.campeas || []).includes(s) ? " · campeã (título dividido)" : desempate(s)}${rebaixadas.includes(s) ? " · rebaixada" : ""}</span></span>
       ${marca}
     </a></li>`;
   }).join("");
@@ -582,9 +582,9 @@ async function renderSchool(slug, tab, item) {
           <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${year}">${year}</a> › ${esc(e.noiteNome)} · ${e.ordem}ª escola</div>
           <h1>${esc(e.nome)}</h1>
           <p class="enredo">“${esc(e.enredo)}”</p>
-          ${e.classif ? `<div class="placing${e.classif.pos === 1 ? " champ" : ""}">
-            <span class="pos">${e.classif.pos === 1 ? "Campeã" : `${e.classif.pos}º lugar`}</span>
-            <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
+          ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
+            <span class="pos">${e.classif.pos === 1 || e.classif.campea ? "Campeã" : `${e.classif.pos}º lugar`}</span>
+            <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
           </div>` : ""}
           <dl>
             <div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>
@@ -731,13 +731,17 @@ function pJurados(e) {
   const par = Math.floor((e.ordem - 1) / 2);
   return `
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
-  <p class="lead small-lead">As justificativas são manuscritas pelos julgadores e publicadas pela LIESA. ${J.quesitos.some(q => q.jurados.some(j => j.paginas)) ? "Cada botão abre o PDF oficial do jurado direto na página desta escola." : "Cada botão abre o PDF oficial do jurado, com as justificativas de todas as escolas na ordem dos desfiles."}${J.quesitos.reduce((n, q) => n + q.jurados.length, 0) < 20 ? " A LIESA só disponibiliza parte das justificativas deste ano." : ""}</p>
+  <p class="lead small-lead">As justificativas são manuscritas pelos julgadores e publicadas pela LIESA. ${J.quesitos.some(q => q.jurados.some(j => j.paginas)) ? "Cada botão abre o PDF oficial do jurado direto na página desta escola." : "Cada botão abre o PDF oficial do jurado, com as justificativas de todas as escolas na ordem dos desfiles."}${J.quesitos.reduce((n, q) => n + q.jurados.length, 0) < 20 ? " A LIESA só disponibiliza parte das justificativas deste ano." : ""}${J.quesitos.some(q => q.jurados.some(j => j.indisponivel)) ? ` ${J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0)} arquivos deste ano estão vazios no próprio site da LIESA e aparecem desativados.` : ""}</p>
   <div class="quesitos">
     ${J.quesitos.map(q => `
     <section class="quesito">
       <h3>${esc(q.nome)}</h3>
       <div class="jurados">
-        ${q.jurados.map((j, k) => `<a class="jurado" href="${j.pdf}${j.paginas ? `#page=${j.paginas[e.noiteIdx][par]}` : ""}" target="_blank" rel="noopener">
+        ${q.jurados.map((j, k) => j.indisponivel ? `<div class="jurado indisp" title="O arquivo publicado pela LIESA está vazio">
+          <span class="j-k">Jurado ${k + 1}</span>
+          <strong>${esc(j.nome)}</strong>
+          <span class="j-go">Arquivo vazio no site da LIESA</span>
+        </div>` : `<a class="jurado" href="${j.pdf}${j.paginas ? `#page=${j.paginas[e.noiteIdx][par]}` : ""}" target="_blank" rel="noopener">
           <span class="j-k">Jurado ${k + 1}</span>
           <strong>${esc(j.nome)}</strong>
           <span class="j-go">Ver justificativa ${ICON.doc}</span>

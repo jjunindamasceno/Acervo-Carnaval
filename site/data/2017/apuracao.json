@@ -918,6 +918,10 @@
   "portela": "Portela",
   "mangueira": "Estação Primeira de Mangueira"
  },
- "nota": "Não houve rebaixamento em 2017: a LIESA cancelou a descida após os acidentes nos desfiles da Paraíso do Tuiuti e da Unidos da Tijuca.",
- "rebaixadas": []
+ "nota": "Título dividido: a Portela venceu a apuração, mas em abril de 2017 a plenária da LIESA declarou a Mocidade também campeã, após reconhecer erro na avaliação de um julgador de Enredo. Não houve rebaixamento: a LIESA cancelou a descida após os acidentes nos desfiles da Paraíso do Tuiuti e da Unidos da Tijuca.",
+ "rebaixadas": [],
+ "campeas": [
+  "portela",
+  "mocidade"
+ ]
 }

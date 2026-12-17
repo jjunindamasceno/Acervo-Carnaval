@@ -259,6 +259,7 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .jurado .j-k{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .jurado strong{font-weight:600;font-size:.98rem}
 .jurado .j-go{font-size:.8rem;color:var(--c1);display:inline-flex;align-items:center;gap:5px;margin-top:6px}
+.jurado.indisp{opacity:.55;border-style:dashed}.jurado.indisp .j-go{color:var(--muted)}
 [data-tema=escuro] .jurado .j-go{color:color-mix(in srgb,var(--c1) 55%,#fff)}
 .actions-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 @media (max-width:640px){.jurados{grid-template-columns:1fr 1fr}.jurado{padding:12px}}
@@ -480,3 +481,4 @@ body.pg-inicio .site-foot::before{content:"";position:absolute;top:0;left:clamp(
 @media (max-width:760px){.acad-temas{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:calc(-1*var(--pad,20px));padding-bottom:4px}.acad-temas::-webkit-scrollbar{display:none}.acad-temas .chip{flex:none}}
 .notas .n-tot small{display:block;font-size:.7rem;color:#b3261e;font-weight:500}
 .res-nota{margin-top:14px}
+@media (hover:hover){.jurado.indisp:hover{border-color:var(--line);transform:none}}

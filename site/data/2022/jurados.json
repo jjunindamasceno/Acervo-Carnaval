@@ -15,15 +15,18 @@
     },
     {
      "nome": "Regina Oliva",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/regina-oliva-fantasias.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/regina-oliva-fantasias.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Sérgio Henrique",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/sergio-henrique-fantasias.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/sergio-henrique-fantasias.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Wagner Louza",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/wagner-lousa-fantasias.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/wagner-lousa-fantasias.pdf",
+     "indisponivel": true
     }
    ]
   },
@@ -32,7 +35,8 @@
    "jurados": [
     {
      "nome": "Bruno Marques",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/bruno-marques-harmonia.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/bruno-marques-harmonia.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Deborah Weiterschan",
@@ -69,7 +73,8 @@
     },
     {
      "nome": "Rafaela Riveiro",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/rafaela-riveiro-ribeiro-comissao-de-frente.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/rafaela-riveiro-ribeiro-comissao-de-frente.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Paola Novaes",
@@ -82,7 +87,8 @@
    "jurados": [
     {
      "nome": "Clayton Fábio Oliveira",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/clayton-fabio-oliveira-samba-enredo.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/clayton-fabio-oliveira-samba-enredo.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Felipe Trotta",
@@ -90,7 +96,8 @@
     },
     {
      "nome": "Alessandro Ventura",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/alessandro-ventura-samba-enredo.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/alessandro-ventura-samba-enredo.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Alfredo",
@@ -98,7 +105,8 @@
     },
     {
      "nome": "Alice Serrano",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/alice-serrano-samba-enredo.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/alice-serrano-samba-enredo.pdf",
+     "indisponivel": true
     }
    ]
   },
@@ -111,7 +119,8 @@
     },
     {
      "nome": "Philipe Galdino Davis",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/philipe-galdino-davis-bateria.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/philipe-galdino-davis-bateria.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Rafael Barros Castro",
@@ -144,11 +153,13 @@
     },
     {
      "nome": "Soter Bentes",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/soter-bentes-alegorias-e-aderecos.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/soter-bentes-alegorias-e-aderecos.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Walber Ângelo de Freitas",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/walber-angelo-de-freitas-alegorias-e-aderecos.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/walber-angelo-de-freitas-alegorias-e-aderecos.pdf",
+     "indisponivel": true
     }
    ]
   },
@@ -157,7 +168,8 @@
    "jurados": [
     {
      "nome": "Carolina Vieira",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/carolina-vieira-thomaz-enredo.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/carolina-vieira-thomaz-enredo.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Johnny Soares",
@@ -182,11 +194,13 @@
    "jurados": [
     {
      "nome": "Mônica Barbosa",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/monica-barbosa-mestre-sala-e-porta-bandeira.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/monica-barbosa-mestre-sala-e-porta-bandeira.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Teresa Petsold",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/teresa-petsold-mestre-sala-e-porta-bandeira.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/teresa-petsold-mestre-sala-e-porta-bandeira.pdf",
+     "indisponivel": true
     },
     {
      "nome": "João Wlamir",
@@ -207,23 +221,28 @@
    "jurados": [
     {
      "nome": "Gustavo Paso",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/gustavo-paso-evolucao.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/gustavo-paso-evolucao.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Gerson Martins",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/gersom-martins-evolucao.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/gersom-martins-evolucao.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Verônica Cristina",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/veronica-torres-evolucao.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/veronica-torres-evolucao.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Mateus Dutra",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/mateus-dutra-evolucao.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/mateus-dutra-evolucao.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Lucila de",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/lucila-de-beaurepaire-evolucao.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/lucila-de-beaurepaire-evolucao.pdf",
+     "indisponivel": true
     }
    ]
   }

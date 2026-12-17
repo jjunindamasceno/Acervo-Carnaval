@@ -11,7 +11,8 @@
     },
     {
      "nome": "Rodrigo Lima",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/01-harmonia/02-rodrigo-lima.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/01-harmonia/02-rodrigo-lima.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Bruno Marques",
@@ -28,7 +29,8 @@
    "jurados": [
     {
      "nome": "Artur Nunes Gomes",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/02-enredo/01-artur-nunes-gomes.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/02-enredo/01-artur-nunes-gomes.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Carolina Vieira Thomaz",
@@ -36,7 +38,8 @@
     },
     {
      "nome": "Johnny Soares",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/02-enredo/03-johnny-soares.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/02-enredo/03-johnny-soares.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Marcelo Figueira",
@@ -61,7 +64,8 @@
     },
     {
      "nome": "Mila Schiavo",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/03-bateria/04-mila-schiavo.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/03-bateria/04-mila-schiavo.pdf",
+     "indisponivel": true
     }
    ]
   },
@@ -70,11 +74,13 @@
    "jurados": [
     {
      "nome": "Madson Oliveira",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/04-alegorias-e-aderecos/01-madson-oliveira.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/04-alegorias-e-aderecos/01-madson-oliveira.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Soter Bentes",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/04-alegorias-e-aderecos/02-soter-bentes.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/04-alegorias-e-aderecos/02-soter-bentes.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Fernando Lima",
@@ -91,7 +97,8 @@
    "jurados": [
     {
      "nome": "Regina Oliva",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/05-fantasias/01-regina-oliva.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/05-fantasias/01-regina-oliva.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Wagner Louza",
@@ -99,11 +106,13 @@
     },
     {
      "nome": "Sérgio Henrique",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/05-fantasias/03-sergio-henrique.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/05-fantasias/03-sergio-henrique.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Paulo Paradela",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/05-fantasias/04-paulo-paradela.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/05-fantasias/04-paulo-paradela.pdf",
+     "indisponivel": true
     }
    ]
   },
@@ -112,11 +121,13 @@
    "jurados": [
     {
      "nome": "Alfredo Del-Penho",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/06-samba-enredo/01-alfredo-del-penho.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/06-samba-enredo/01-alfredo-del-penho.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Alessandro Ventura",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/06-samba-enredo/02-alessandro-ventura.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/06-samba-enredo/02-alessandro-ventura.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Alice Serrano",
@@ -133,11 +144,13 @@
    "jurados": [
     {
      "nome": "Paola Novaes",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/07-comissao-de-frente/01-paola-novaes.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/07-comissao-de-frente/01-paola-novaes.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Raphael David",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/07-comissao-de-frente/02-raphael-david.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/07-comissao-de-frente/02-raphael-david.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Rafaela Riveiro Ribeiro",
@@ -145,7 +158,8 @@
     },
     {
      "nome": "Raffael Araújo",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/07-comissao-de-frente/04-raffael-araujo.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/07-comissao-de-frente/04-raffael-araujo.pdf",
+     "indisponivel": true
     }
    ]
   },
@@ -154,11 +168,13 @@
    "jurados": [
     {
      "nome": "Paulo Rodrigues",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/08-mestre-sala-e-porta-bandeira/01-paulo-rodrigues.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/08-mestre-sala-e-porta-bandeira/01-paulo-rodrigues.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Fernando Bersot",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/08-mestre-sala-e-porta-bandeira/02-fernando-bersot.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/08-mestre-sala-e-porta-bandeira/02-fernando-bersot.pdf",
+     "indisponivel": true
     },
     {
      "nome": "João Wlamir",
@@ -175,7 +191,8 @@
    "jurados": [
     {
      "nome": "Verônica Torres",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/09-evolucao/01-veronica-torres.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/09-evolucao/01-veronica-torres.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Gerson Martins",
@@ -183,11 +200,13 @@
     },
     {
      "nome": "Lucila de Beaurepaire",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/09-evolucao/03-lucila-de-beaurepaire.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/09-evolucao/03-lucila-de-beaurepaire.pdf",
+     "indisponivel": true
     },
     {
      "nome": "Mateus Dutra",
-     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/09-evolucao/04-mateus-dutra.pdf"
+     "pdf": "https://liesa.org.br/downloads/carnaval/justificativas/2023/09-evolucao/04-mateus-dutra.pdf",
+     "indisponivel": true
     }
    ]
   }
