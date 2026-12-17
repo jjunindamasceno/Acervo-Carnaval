@@ -11780,10 +11780,22 @@
    "escudo": "fotos/acervo/leao-de-nova-iguacu/escudo.webp"
   },
   "academicos-de-santa-cruz": {
-   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
+   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1994/academicos-de-santa-cruz/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Santa_Cruz_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg"
+   }
   },
   "unidos-do-jacarezinho": {
-   "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp"
+   "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1994/unidos-do-jacarezinho/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Unidos_do_Jacarezinho_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg"
+   }
   },
   "arranco": {
    "escudo": "fotos/acervo/arranco/escudo.webp"
@@ -11798,7 +11810,13 @@
    "escudo": "fotos/acervo/unidos-de-lucas/escudo.webp"
   },
   "lins-imperial": {
-   "escudo": "fotos/acervo/lins-imperial/escudo.webp"
+   "escudo": "fotos/acervo/lins-imperial/escudo.webp",
+   "desfile": {
+    "src": "img/ouro-1994/lins-imperial/desfile.webp",
+    "autor": "Armando Borges from New York, Brazil",
+    "licenca": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File%3ADesfile_da_Escola_de_Samba_Lins_Imperial_-_Samb%C3%B3dromo_da_Marqu%C3%AAs_de_Sapuca%C3%AD%2C_1994.jpg"
+   }
   },
   "independentes-de-cordovil": {},
   "academicos-do-cubango": {
