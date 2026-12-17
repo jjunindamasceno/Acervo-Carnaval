@@ -498,3 +498,7 @@ body.pg-inicio .site-foot::before{content:"";position:absolute;top:0;left:clamp(
 .comp.breve{opacity:.6}
 .comp-sum{display:flex;align-items:center;padding:16px 4px}
 a.icon-btn{color:inherit;text-decoration:none}
+.tabs a.breve{opacity:.55}
+.tabs a.breve small{font-size:.7em;font-weight:400}
+.placing.breve .pos{background:transparent;border:1px solid currentColor}
+.year-champ.breve strong{font-style:italic;opacity:.7}

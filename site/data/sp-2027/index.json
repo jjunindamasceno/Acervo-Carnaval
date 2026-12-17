@@ -1,0 +1,194 @@
+{
+ "ano": 2027,
+ "cidade": "sp",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP (prévia do carnaval)",
+ "grupo": "Grupo Especial",
+ "previa": true,
+ "nota": "Carnaval 2027 ainda não aconteceu: ordem, enredos e sambas vêm da SASP e da imprensa. Resultado, notas e justificativas dos jurados entram no acervo depois dos desfiles.",
+ "noites": [
+  {
+   "id": "2027-02-05",
+   "nome": "Sexta-feira, 05/02/2027",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2027",
+   "escolas": [
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Sem Vacilar, Sem Me Exibir, Sou Jovelina a Pérola Negra",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "vai-vai",
+     "nome": "Vai-Vai",
+     "enredo": "Três Obás de Xangô - A Mãe Bahia Em Cantos, Cores e Memórias",
+     "carnavalesco": "Alexandre Louzada e Victor Santos",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Elekô Obá Xirê",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "dragoes-da-real",
+     "nome": "Dragões da Real",
+     "enredo": "Sob As Bençãos de Xangô a Coroação do Príncipe Reinaldo",
+     "carnavalesco": "Jorge Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Congo Kinshasa: o coração da África, a herança viva de um povo que resiste ao tempo",
+     "carnavalesco": "Wagner Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Modupé, Cardeais!",
+     "carnavalesco": "Renan Ribeiro",
+     "cores": [
+      "#d6a419",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "camisa-verde-e-branco",
+     "nome": "Camisa Verde e Branco",
+     "enredo": "Ajuruetês - O voo da Terra Brazil",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  },
+  {
+   "id": "2027-02-06",
+   "nome": "Sábado, 06/02/2027",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2027",
+   "escolas": [
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "Sob o Céu do Interior, Brilha o Sonho Caipira: Jaguariúna, a Capital Country do Brasil",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "gavioes-da-fiel",
+     "nome": "Gaviões da Fiel",
+     "enredo": "É noite de gira na casa de Ogum",
+     "carnavalesco": "Júlio Poloni e Rayner Pereira",
+     "cores": [
+      "#111111",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-alegre",
+     "nome": "Mocidade Alegre",
+     "enredo": "Sete anos de mar, sete léguas de encanto: a Nau que venceu o diabo sob a benção do sagrado manto",
+     "carnavalesco": "Caio Araújo",
+     "cores": [
+      "#7a1f2b",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Eu Sou o Pão da Vida",
+     "carnavalesco": "Flávio Campello",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Incrível, Fantástico, Extraordinário",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Ojuara: O Homem que Desafiou o Diabo",
+     "carnavalesco": "David Eslavick",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Ogbódirin, Ògbóni",
+     "carnavalesco": "Nicolas Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    }
+   ]
+  }
+ ]
+}

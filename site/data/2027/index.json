@@ -1,0 +1,178 @@
+{
+ "ano": 2027,
+ "cidade": "rj",
+ "fonte": "LIESA – site oficial (prévia do carnaval)",
+ "grupo": "Grupo Especial",
+ "previa": true,
+ "nota": "Carnaval 2027 ainda não aconteceu: ordem, enredos, sinopses, sambas e fichas vêm do site da LIESA. Resultado, notas, justificativas dos jurados e o Livro Abre-Alas entram no acervo depois dos desfiles.",
+ "noites": [
+  {
+   "id": "2027-02-07",
+   "nome": "Domingo, 07/02/2027",
+   "pdf": null,
+   "pagina": "https://liesa.org.br/carnavalescolas.html",
+   "escolas": [
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "Utopia Brasil: Darcy Ribeiro",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#d4a017"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Zeneida - O Sopro do Pó de Louro",
+     "carnavalesco": "João Vitor Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Ciata: A Mãe Preta do Samba",
+     "carnavalesco": "Renato Lage",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "vila-isabel",
+     "nome": "Unidos de Vila Isabel",
+     "enredo": "Torto Arado: Sobre a terra há de viver sempre o mais forte",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    }
+   ]
+  },
+  {
+   "id": "2027-02-08",
+   "nome": "Segunda-feira, 08/02/2027",
+   "pdf": null,
+   "pagina": "https://liesa.org.br/carnavalescolas.html",
+   "escolas": [
+    {
+     "slug": "mocidade",
+     "nome": "Mocidade Independente de Padre Miguel",
+     "enredo": "Latinamente Independente – Nosso norte é o Sul em Remanifesto",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-tijuca",
+     "nome": "Unidos da Tijuca",
+     "enredo": "A Cabeça do Santo",
+     "carnavalesco": "Lucas Milato",
+     "cores": [
+      "#1b6fa8",
+      "#e8b60c"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "salgueiro",
+     "nome": "Acadêmicos do Salgueiro",
+     "enredo": "Laroyê Xica da Silva: A História por trás da História",
+     "carnavalesco": "Jorge Silveira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "A memória do rei e o sumiço de Dona Júlia",
+     "carnavalesco": "Leandro Vieira",
+     "cores": [
+      "#0b7a3b",
+      "#d4af37"
+     ],
+     "capa": null,
+     "ordem": 8
+    }
+   ]
+  },
+  {
+   "id": "2027-02-09",
+   "nome": "Terça-feira, 09/02/2027",
+   "pdf": null,
+   "pagina": "https://liesa.org.br/carnavalescolas.html",
+   "escolas": [
+    {
+     "slug": "portela",
+     "nome": "Portela",
+     "enredo": "Ao Mestre, com carinho",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f5fbf",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "viradouro",
+     "nome": "Unidos do Viradouro",
+     "enredo": "Griô",
+     "carnavalesco": "Tarcísio Zanon",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Sankofa Tabon: Os retornados da Costa do Ouro e a Estrela Negra da Liberdade",
+     "carnavalesco": "Antônio Gonzaga",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "mangueira",
+     "nome": "Estação Primeira de Mangueira",
+     "enredo": "Oyá Por Nós",
+     "carnavalesco": "Sidnei França",
+     "cores": [
+      "#0f8a4b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

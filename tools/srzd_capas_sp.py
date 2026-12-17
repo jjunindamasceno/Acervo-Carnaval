@@ -6,6 +6,8 @@ Lê páginas salvas, procura imagens cuja legenda (alt) fala em logo/logotipo do
 identifica escola e ano e grava site/img/sp-AAAA/<slug>/capa.webp + imagens.json.
 """
 import re, sys, json, glob, os, html, unicodedata, subprocess
+RJ = os.environ.get("CIDADE") == "rj"  # CIDADE=rj: carnavais do Rio (data/AAAA)
+PRE = "" if RJ else "sp-"
 
 def norm(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -26,10 +28,14 @@ APELIDO = {
     "imperador do ipiranga": "imperador-do-ipiranga", "leandro de itaquera": "leandro-de-itaquera",
     "morro da casa verde": "morro-da-casa-verde", "sao lucas": "unidos-de-sao-lucas",
 }
+if RJ:
+    APELIDO = {"tuiuti": "paraiso-do-tuiuti", "imperatriz": "imperatriz-leopoldinense", "tijuca": "unidos-da-tijuca", "marica": "uniao-de-marica",
+               "grande rio": "grande-rio", "vila isabel": "vila-isabel", "mocidade": "mocidade", "beija flor": "beija-flor", "viradouro": "viradouro",
+               "mangueira": "mangueira", "salgueiro": "salgueiro", "portela": "portela", "niteroi": "academicos-de-niteroi"}
 
 def escolas(site):
     d = {}
-    for f in glob.glob(f"{site}/data/sp-*/index.json"):
+    for f in glob.glob(f"{site}/data/{PRE}[0-9]*/index.json"):
         j = json.load(open(f))
         a = j["ano"] if "ano" in j else int(re.search(r"(\d{4})", f).group(1))
         for n in j["noites"]:
@@ -89,6 +95,7 @@ def main():
             if not anos: continue
             ano = anos[0]
             if ano not in esc: continue
+            if RJ and re.search(r"paulic|mocidade alegre|mooca|s[aã]o paulo|\bSP\b", alt, re.I): continue
             slug = acha_escola(alt, esc[ano])
             if not slug: continue
             k = (ano, slug)
@@ -101,7 +108,8 @@ def main():
     for f in sorted(glob.glob(pgdir + "/*.html")):
         s = open(f, errors="ignore").read()
         tit = meta(s, "og:title"); pub = meta(s, "article:published_time")[:10]; url = meta(s, "og:url")
-        if not pub or not re.search(r"\b(logo|logotipo|logomarca)\b", tit, re.I): continue
+        if not pub or not re.search(r"\b(logo|logotipo|logomarca|arte do enredo)\b", tit, re.I): continue
+        if RJ and re.search(r"paulic|mocidade alegre|mooca|s[aã]o paulo|\bSP\b", tit, re.I): continue
         if re.search(r"concurso|liga|santista|carnaval de s[aã]o paulo 20\d\d\b.*logomarca", tit, re.I): continue
         anos = [int(x) for x in re.findall(r"\b(20[0-3]\d)\b", tit)]
         y, mth = int(pub[:4]), int(pub[5:7])
@@ -135,9 +143,19 @@ def main():
             (2026, "estrela-do-terceiro-milenio")}  # arte de outro ano
     for k in BLOQ: achados.pop(k, None)
     # legenda errada no SRZD ("2024"), mas é a arte de 2025 (Afoxé Filhos de Gandhy)
-    achados[(2025, "colorado-do-bras")] = ("https://srzd.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-10-at-19.02.52.jpeg",
+    if not RJ: achados[(2025, "colorado-do-bras")] = ("https://srzd.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-10-at-19.02.52.jpeg",
         "Logotipo do enredo da Colorado do Brás (Carnaval 2025)",
         "https://srzd.com/blog/carnaval/sao-paulo/afoxe-filhos-degandhy-logotipo-do-enredo-colorado-do-bras/", "2024-05-15", True)
+    if RJ:
+        achados = {k: v for k, v in achados.items() if k[0] >= 2027}  # anos até 2026 têm a arte do Livro Abre-Alas
+        achados.pop((2027, "vila-isabel"), None)  # só um detalhe da arte
+        for sl, src, u in [("grande-rio", "https://srzd.com/wp-content/uploads/2026/06/HLlbsPMW4AAHnUH.jpg", "https://srzd.com/blog/carnaval/rio-de-janeiro/carnaval-2027-grande-rio-finalmente-revela-seu-enredo/"),
+                           ("imperatriz-leopoldinense", "https://srzd.com/wp-content/uploads/2026/05/ar.png", "https://srzd.com/blog/carnaval/rio-de-janeiro/imperatriz-leopoldinense-enredo-carnaval-2027/")]:
+            achados[(2027, sl)] = (src, "arte do enredo 2027", u, "2026", True)
+    else:
+        achados.pop((2027, "mocidade-unida-da-mooca"), None)  # quadro de vídeo, não a arte
+    if os.environ.get("SO_ANO"):
+        achados = {k: v for k, v in achados.items() if k[0] == int(os.environ["SO_ANO"])}
     if modo == "--listar":
         for (a, sl), v in sorted(achados.items()):
             print(a, sl, "|", v[1][:90], "|", v[0])
@@ -147,7 +165,7 @@ def main():
     imgs = json.load(open(f"{site}/data/imagens.json"))
     n = 0
     for (a, sl), (src, alt, url, pub, ex) in sorted(achados.items()):
-        key = f"sp-{a}"
+        key = f"{PRE}{a}"
         cur = imgs.setdefault(key, {}).setdefault(sl, {})
         if cur.get("capa") and not cur.get("capaFonte", "").startswith("SRZD"): continue
         raw = os.path.join(cache, f"{a}-{sl}.img")
@@ -156,10 +174,10 @@ def main():
             if r.returncode or os.path.getsize(raw) < 2000:
                 if os.path.exists(raw): os.remove(raw)
                 print("falhou", a, sl, src); continue
-        dst = f"{site}/img/sp-{a}/{sl}/capa.webp"; os.makedirs(os.path.dirname(dst), exist_ok=True)
+        dst = f"{site}/img/{PRE}{a}/{sl}/capa.webp"; os.makedirs(os.path.dirname(dst), exist_ok=True)
         r = subprocess.run(["convert", raw + "[0]", "-auto-orient", "-resize", "900x900>", "-quality", "82", dst])
         if r.returncode: print("convert falhou", raw); continue
-        cur["capa"] = f"img/sp-{a}/{sl}/capa.webp"
+        cur["capa"] = f"img/{PRE}{a}/{sl}/capa.webp"
         cur["capaFonte"] = "SRZD (divulgação da escola)"
         cur["capaLink"] = url
         n += 1

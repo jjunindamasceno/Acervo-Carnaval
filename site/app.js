@@ -292,7 +292,7 @@ async function renderCidade(cid, anos) {
       return `
       <a class="year-row so-campea" href="#/${a}">
         <span class="year-num">${anoNum(a)}</span>
-        ${camps.length ? `<span class="year-champ" style="--sc1:${coresDe(camps[0].slug, camps[0].cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : `<span></span>`}
+        ${camps.length ? `<span class="year-champ" style="--sc1:${coresDe(camps[0].slug, camps[0].cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : i.previa ? `<span class="year-champ breve"><small>Campeã</small><strong>em breve</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; };
       const todos = idxs.slice().reverse(), recentes = todos.filter(([a]) => +anoNum(a) >= 2007), antigos = todos.filter(([a]) => +anoNum(a) < 2007);
@@ -344,7 +344,7 @@ async function renderYear() {
       </div>
     </details>`).join("")}
   </section>
-  ${ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : ""}`;
+  ${ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : idx.previa ? `<section class="bloco resultado"><h2 class="bloco-tit">Classificação final</h2><p class="empty">Em breve. A apuração acontece depois dos desfiles.</p></section>` : ""}`;
   if (ap) ligarBump();
   window.scrollTo(0, 0);
 }
@@ -624,7 +624,7 @@ async function renderSchool(slug, tab, item) {
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
             <span class="pos">${e.classif.pos === 1 || e.classif.campea ? "Campeã" : `${e.classif.pos}º lugar`}</span>
             <span class="pts">${esc(e.classif.pontos)} pontos${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
-          </div>` : ""}
+          </div>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
           <dl>
             ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>` : ""}
             ${e.presidente ? `<div><dt>Presidente</dt><dd>${esc(e.presidente)}</dd></div>` : ""}
@@ -632,7 +632,7 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
-        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}">${e.fotos.capaFonte ? `<figcaption>Arte do enredo · ${e.fotos.capaLink ? `<a href="${esc(e.fotos.capaLink)}" target="_blank" rel="noopener">${esc(e.fotos.capaFonte)}</a>` : esc(e.fotos.capaFonte)}</figcaption>` : ""}</figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
+        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>
@@ -640,11 +640,12 @@ async function renderSchool(slug, tab, item) {
     window.scrollTo(0, 0);
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
-  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}">${l}</a>`).join("");
+  const breve = (e.web && e.web.breve) || [];
+  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
   const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
   const panel = $("#panel");
   const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
-  panel.innerHTML = R(e, tab);
+  panel.innerHTML = breve.includes(tab) ? pBreve(e, tab) : R(e, tab);
   wirePanel(e, tab, panel);
   if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
   if (item) { const el = document.getElementById(item); el && setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 60); }
@@ -653,6 +654,11 @@ async function renderSchool(slug, tab, item) {
 
 const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">${ICON.play} <span>${label}</span></button>`;
 
+function pBreve(e, tab) {
+  const nome = (TABS.find(([k]) => k === tab) || [, ""])[1];
+  const quando = cidadeDoAno().slug === "rj" && tab !== "jurados" ? `O Livro Abre-Alas ${anoNum(year)} da LIESA é publicado na semana do carnaval; ${nome.toLowerCase()} entra${tab === "casais" ? "m" : ""} no acervo assim que sair.` : `As justificativas dos jurados entram no acervo depois da apuração.`;
+  return `<div class="sec-head"><h2>${esc(nome)}</h2></div><p class="empty">Em breve. ${quando}</p>`;
+}
 function pSinopse(e) {
   const sin = e.sinopse.length ? e.sinopse : e.historico;
   const hist = e.sinopse.length ? e.historico : [];
