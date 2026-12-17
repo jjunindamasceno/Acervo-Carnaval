@@ -78,7 +78,7 @@ document.addEventListener("click", ev => {
 document.addEventListener("pointerdown", ev => {
   const a = ev.target.closest && ev.target.closest('a[href^="#/"]'); if (!a) return;
   const [y, slug] = a.getAttribute("href").replace(/^#\/?/, "").split("/");
-  if (y === "escola") { getJSON("data/titulos.json").catch(() => {}); return; }
+  if (y === "escola") { getJSON(cidadeDoAno().slug === "sp" ? "data/titulos-sp.json" : "data/titulos.json").catch(() => {}); return; }
   if (y === "academia") { getJSON("data/academia.json").catch(() => {}); return; }
   if (!/^(sp-)?\d{4}$/.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
@@ -295,10 +295,10 @@ async function renderCidade(cid, anos) {
         ${camps.length ? `<span class="year-champ" style="--sc1:${coresDe(camps[0].slug, camps[0].cores)[0]}"><small>${camps.length > 1 ? "Campeãs" : "Campeã"}</small><strong>${camps.map(c => `<span class="yc-n" style="--sc1:${coresDe(c.slug, c.cores)[0]}">${esc(c.nome)}</span>`).join(`<span class="yc-e"> e </span>`)}</strong></span>` : i.previa ? `<span class="year-champ breve"><small>Campeã</small><strong>em breve</strong></span>` : `<span></span>`}
         <span class="arrow" aria-hidden="true">→</span>
       </a>`; };
-      const todos = idxs.slice().reverse(), recentes = todos.filter(([a]) => +anoNum(a) >= 2007), antigos = todos.filter(([a]) => +anoNum(a) < 2007);
+      const todos = idxs.slice().reverse(), recentes = todos.filter(([, i]) => i.previa), antigos = todos.filter(([, i]) => !i.previa);
       const dec = a => Math.floor(+anoNum(a) / 10) * 10, decadas = [...new Set(antigos.map(([a]) => dec(a)))];
-      const corpo = recentes.map(row).join("") + decadas.map(d => { const l = antigos.filter(([a]) => dec(a) === d);
-        return `<details class="sub decada"><summary><span class="sub-tit"><strong>Anos ${d}</strong><span>${l.length} ${l.length > 1 ? "carnavais" : "carnaval"} · ${anoNum(l[l.length - 1][0])}–${anoNum(l[0][0])}</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo">${l.map(row).join("")}</div></details>`; }).join("");
+      const corpo = recentes.map(row).join("") + decadas.map((d, n) => { const l = antigos.filter(([a]) => dec(a) === d);
+        return `<details class="sub decada"${n === 0 ? " open" : ""}><summary><span class="sub-tit"><strong>Anos ${d}</strong><span>${l.length} ${l.length > 1 ? "carnavais" : "carnaval"} · ${anoNum(l[l.length - 1][0])}–${anoNum(l[0][0])}</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo">${l.map(row).join("")}</div></details>`; }).join("");
       return `
     <details class="sub comp" open><summary><span class="sub-tit"><strong>${esc(k.nome)}</strong><span>${todos.length} ${todos.length > 1 ? "carnavais" : "carnaval"}${todos.length ? ` · ${anoNum(todos[todos.length - 1][0])}–${anoNum(todos[0][0])}` : ""}</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
       <div class="sub-corpo">${corpo}</div></details>`; }).join("")}
@@ -359,7 +359,7 @@ function classifSimplesHTML(cl, idx, fotos) {
     <h2 class="bloco-tit">Classificação final</h2>
     <ol class="ranking">
     ${lista.map(([s, c]) => { const info = escolas[s] || { nome: c.nome || s }, esc1 = (fotos[s] || {}).escudo;
-      return `<li><a class="r-row" href="#/${year}/${s}" style="--sc1:${corLinha(s, info.cores)}">
+      return `<li><a class="r-row" href="#/escola/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
       <span class="r-pos">${c.pos}º</span>
       ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
       <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${c.pontos ? `${esc(c.pontos)} pontos` : ""}${c.obs ? `${c.pontos ? " · " : ""}${esc(c.obs)}` : ""}${c.desempate ? ` · desempate em ${esc(c.desempate)}` : ""}</span></span>
@@ -498,12 +498,13 @@ function resultadoHTML(ap, idx, fotos) {
 
 /* ---------- títulos de uma escola ---------- */
 async function renderTitulos(slug, anos) {
-  const [tit, imgs, idx] = await Promise.all([getJSON("data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`)]);
+  const SP = cidadeDoAno().slug === "sp";
+  const [tit, imgs, idx] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`)]);
   const info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
   if (!info) throw new Error("escola não encontrada");
   const lista = (tit.escolas[slug] || []).slice().sort((a, b) => b.ano - a.ano);
   const c = coresDe(slug, info.cores), cor = corLinha(slug, info.cores);
-  const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => /^\d+$/.test(a)).sort().reverse().map(a => (imgs[a][slug] || {}).escudo).find(Boolean);
+  const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => (SP ? /^sp-\d+$/ : /^\d+$/).test(a)).sort().reverse().map(a => (imgs[a][slug] || {}).escudo).find(Boolean);
   document.title = `${info.nome} · títulos · Acervo Carnaval`;
   clearSchoolColors();
   const nAnos = new Set(lista.map(t => t.ano)).size;
@@ -513,20 +514,20 @@ async function renderTitulos(slug, anos) {
     <div class="tit-id">
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
-      <p class="tit-conta">${lista.length ? `${lista.length} ${lista.length === 1 ? "título" : "títulos"} no carnaval carioca` : "Ainda sem títulos na primeira divisão do carnaval carioca"}</p></div>
+      <p class="tit-conta">${lista.length ? `${lista.length} ${lista.length === 1 ? "título" : "títulos"} ${SP ? "no carnaval paulistano" : "no carnaval carioca"}` : `Ainda sem títulos na primeira divisão do carnaval ${SP ? "paulistano" : "carioca"}`}</p></div>
     </div>
     ${stripe(c)}
   </section>
   ${lista.length ? `<ol class="titulos">${lista.map(t => {
-    const noAcervo = anos.includes(String(t.ano));
-    const enredo = t.enredo ? (noAcervo ? `<a href="#/${t.ano}/${slug}">${esc(t.enredo)}</a>` : esc(t.enredo)) : `<span class="tit-sem">Enredo não registrado</span>`;
+    const chave = (SP ? "sp-" : "") + t.ano, noAcervo = anos.includes(chave);
+    const enredo = t.enredo ? (noAcervo ? `<a href="#/${chave}/${slug}">${esc(t.enredo)}</a>` : esc(t.enredo)) : `<span class="tit-sem">Enredo não registrado</span>`;
     return `<li style="--sc1:${cor}">
       <span class="tit-trofeu">${ICO_TROFEU}</span>
       <span class="tit-ano">${t.ano}</span>
       <span class="tit-txt"><span class="tit-enredo">${enredo}</span>${t.nota ? `<span class="tit-nota">${esc(t.nota)}</span>` : ""}</span>
     </li>`; }).join("")}</ol>` : ""}
-  <p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${year}</a></p>
-  <p class="fonte">Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p>`;
+  <p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${anoNum(year)}</a></p>
+  <p class="fonte">${SP ? `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p>` : `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p>`}`;
   window.scrollTo(0, 0);
 }
 
