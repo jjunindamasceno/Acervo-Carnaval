@@ -6657,13 +6657,14 @@
  },
  "2027": {
   "uniao-de-marica": {
-   "escudo": "fotos/acervo/uniao-de-marica/escudo.webp"
+   "escudo": "fotos/acervo/uniao-de-marica/escudo.webp",
+   "capa": "img/2027/uniao-de-marica/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2027/beija-flor/capa.webp",
-   "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/a-sapucai-vai-incorporar-beija-flor-escolhe-samba-carnaval-2027/"
+   "capaFonte": "Divulgação da escola"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
@@ -6684,7 +6685,9 @@
    "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/nosso-norte-e-o-sul-em-manifesto-veja-a-arte-do-enredo-da-mocidade/"
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
+   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
+   "capa": "img/2027/unidos-da-tijuca/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
@@ -6699,7 +6702,9 @@
    "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/imperatriz-leopoldinense-enredo-carnaval-2027/"
   },
   "portela": {
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "capa": "img/2027/portela/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
@@ -6710,8 +6715,7 @@
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2027/grande-rio/capa.webp",
-   "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/carnaval-2027-grande-rio-finalmente-revela-seu-enredo/"
+   "capaFonte": "Divulgação da escola"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
