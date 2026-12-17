@@ -39,7 +39,7 @@ const PAVILHAO = { "mocidade-alegre": ["#7a1f2b", "#0b7a3b"],
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
 const DESTAQUE = { "rosas-de-ouro": "#f4b8cf" }; /* cor de destaque ao passar o cursor, quando difere da principal (Rosas de Ouro: rosa-bebê do escudo) */
 const LETRA_DESTAQUE = { "rosas-de-ouro": "#1f4fa8" }; /* cor da letra sobre o destaque */
-const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#16140f", "#ffffff"];
+const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#8a8a8a", "#d9d9d9"];
 const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
 
 /* ---------- utilidades de texto ---------- */

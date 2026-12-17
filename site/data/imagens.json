@@ -1362,7 +1362,10 @@
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp"
   },
-  "fio-de-ouro": {},
+  "fio-de-ouro": {
+   "escudo": "fotos/acervo/fio-de-ouro/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
   "imperio-do-cambuci": {
    "escudo": "fotos/acervo/imperio-do-cambuci/escudo.webp"
   }
@@ -1392,7 +1395,10 @@
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp"
   },
-  "fio-de-ouro": {},
+  "fio-de-ouro": {
+   "escudo": "fotos/acervo/fio-de-ouro/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp"
   }
@@ -6880,6 +6886,10 @@
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp"
+  },
+  "folha-azul-dos-marujos": {
+   "escudo": "fotos/acervo/folha-azul-dos-marujos/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1969": {
@@ -6888,6 +6898,10 @@
   },
   "imperio-do-cambuci": {
    "escudo": "fotos/acervo/imperio-do-cambuci/escudo.webp"
+  },
+  "folha-azul-dos-marujos": {
+   "escudo": "fotos/acervo/folha-azul-dos-marujos/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1970": {
@@ -6896,6 +6910,10 @@
   },
   "academicos-do-ipiranga": {
    "escudo": "fotos/acervo/academicos-do-ipiranga/escudo.webp"
+  },
+  "folha-azul-dos-marujos": {
+   "escudo": "fotos/acervo/folha-azul-dos-marujos/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1971": {
@@ -6932,6 +6950,10 @@
   },
   "morro-da-casa-verde": {
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo.webp"
+  },
+  "flor-de-maio": {
+   "escudo": "fotos/acervo/flor-de-maio/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1975": {
@@ -6952,6 +6974,14 @@
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp"
+  },
+  "fio-de-ouro": {
+   "escudo": "fotos/acervo/fio-de-ouro/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "falcao-do-morro-itaquerense": {
+   "escudo": "fotos/acervo/falcao-do-morro-itaquerense/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1976": {
@@ -6975,6 +7005,14 @@
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp"
+  },
+  "fio-de-ouro": {
+   "escudo": "fotos/acervo/fio-de-ouro/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "falcao-do-morro-itaquerense": {
+   "escudo": "fotos/acervo/falcao-do-morro-itaquerense/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1974": {
@@ -6992,6 +7030,18 @@
   },
   "lavapes": {
    "escudo": "fotos/acervo/lavapes/escudo.webp"
+  },
+  "falcao-do-morro-itaquerense": {
+   "escudo": "fotos/acervo/falcao-do-morro-itaquerense/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "flor-de-maio": {
+   "escudo": "fotos/acervo/flor-de-maio/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "fio-de-ouro": {
+   "escudo": "fotos/acervo/fio-de-ouro/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1977": {
@@ -7012,6 +7062,18 @@
   },
   "flor-da-vila-dalila": {
    "escudo": "fotos/acervo/flor-da-vila-dalila/escudo.webp"
+  },
+  "falcao-do-morro-itaquerense": {
+   "escudo": "fotos/acervo/falcao-do-morro-itaquerense/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "folha-azul-dos-marujos": {
+   "escudo": "fotos/acervo/folha-azul-dos-marujos/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "fio-de-ouro": {
+   "escudo": "fotos/acervo/fio-de-ouro/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1978": {
@@ -7038,6 +7100,14 @@
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp"
+  },
+  "folha-azul-dos-marujos": {
+   "escudo": "fotos/acervo/folha-azul-dos-marujos/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "falcao-do-morro-itaquerense": {
+   "escudo": "fotos/acervo/falcao-do-morro-itaquerense/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1979": {
@@ -7061,6 +7131,18 @@
   },
   "morro-da-casa-verde": {
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo.webp"
+  },
+  "filhotes-da-x-9": {
+   "escudo": "fotos/acervo/filhotes-da-x-9/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "folha-azul-dos-marujos": {
+   "escudo": "fotos/acervo/folha-azul-dos-marujos/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "falcao-do-morro-itaquerense": {
+   "escudo": "fotos/acervo/falcao-do-morro-itaquerense/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1980": {
@@ -7090,6 +7172,14 @@
   },
   "flor-da-vila-dalila": {
    "escudo": "fotos/acervo/flor-da-vila-dalila/escudo.webp"
+  },
+  "filhotes-da-x-9": {
+   "escudo": "fotos/acervo/filhotes-da-x-9/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "falcao-do-morro-itaquerense": {
+   "escudo": "fotos/acervo/falcao-do-morro-itaquerense/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1981": {
@@ -7122,6 +7212,10 @@
   },
   "imperio-do-cambuci": {
    "escudo": "fotos/acervo/imperio-do-cambuci/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1982": {
@@ -7148,6 +7242,10 @@
   },
   "imperio-do-cambuci": {
    "escudo": "fotos/acervo/imperio-do-cambuci/escudo.webp"
+  },
+  "filhotes-da-x-9": {
+   "escudo": "fotos/acervo/filhotes-da-x-9/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1983": {
@@ -7165,6 +7263,18 @@
   },
   "uniao-independente-da-vila-prudente": {
    "escudo": "fotos/acervo/uniao-independente-da-vila-prudente/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "primeira-de-vila-carolina": {
+   "escudo": "fotos/acervo/primeira-de-vila-carolina/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "filhotes-da-x-9": {
+   "escudo": "fotos/acervo/filhotes-da-x-9/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1984": {
@@ -7185,6 +7295,14 @@
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp"
+  },
+  "primeira-de-vila-carolina": {
+   "escudo": "fotos/acervo/primeira-de-vila-carolina/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1985": {
@@ -7237,6 +7355,10 @@
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1987": {
@@ -7306,6 +7428,14 @@
   },
   "perola-negra": {
    "escudo": "fotos/acervo/perola-negra/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "imperial": {
+   "escudo": "fotos/acervo/imperial/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1990": {
@@ -7338,6 +7468,14 @@
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp"
+  },
+  "imperial": {
+   "escudo": "fotos/acervo/imperial/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1991": {
@@ -7367,6 +7505,10 @@
   },
   "unidos-de-sao-lucas": {
    "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo.webp"
+  },
+  "imperial": {
+   "escudo": "fotos/acervo/imperial/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1992": {
@@ -7396,6 +7538,10 @@
   },
   "primeira-da-aclimacao": {
    "escudo": "fotos/acervo/primeira-da-aclimacao/escudo.webp"
+  },
+  "imperial": {
+   "escudo": "fotos/acervo/imperial/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1993": {
@@ -7422,6 +7568,14 @@
   },
   "unidos-de-sao-miguel": {
    "escudo": "fotos/acervo/unidos-de-sao-miguel/escudo.webp"
+  },
+  "imperial": {
+   "escudo": "fotos/acervo/imperial/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1994": {
@@ -7451,6 +7605,14 @@
   },
   "uniao-independente-da-vila-prudente": {
    "escudo": "fotos/acervo/uniao-independente-da-vila-prudente/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "unidos-de-guaianases": {
+   "escudo": "fotos/acervo/unidos-de-guaianases/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1995": {
@@ -7480,6 +7642,10 @@
   },
   "perola-negra": {
    "escudo": "fotos/acervo/perola-negra/escudo.webp"
+  },
+  "combinados-de-sapopemba": {
+   "escudo": "fotos/acervo/combinados-de-sapopemba/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1996": {
@@ -7509,6 +7675,10 @@
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp"
+  },
+  "combinados-de-sapopemba": {
+   "escudo": "fotos/acervo/combinados-de-sapopemba/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1997": {
@@ -7538,6 +7708,10 @@
   },
   "camisa-verde-e-branco": {
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-1998": {
@@ -7593,6 +7767,10 @@
   },
   "imperio-do-cambuci": {
    "escudo": "fotos/acervo/imperio-do-cambuci/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2000": {
@@ -7691,6 +7869,10 @@
   },
   "unidos-de-sao-lucas": {
    "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2004": {
@@ -7714,6 +7896,10 @@
   },
   "morro-da-casa-verde": {
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2005": {
@@ -7734,6 +7920,10 @@
   },
   "unidos-de-sao-lucas": {
    "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo.webp"
+  },
+  "combinados-de-sapopemba": {
+   "escudo": "fotos/acervo/combinados-de-sapopemba/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2006": {
@@ -7760,6 +7950,10 @@
   },
   "unidos-de-sao-lucas": {
    "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo.webp"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2007": {
@@ -7786,6 +7980,14 @@
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp"
+  },
+  "flor-de-liz": {
+   "escudo": "fotos/acervo/flor-de-liz/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "imperial": {
+   "escudo": "fotos/acervo/imperial/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2008": {
@@ -7806,6 +8008,14 @@
   },
   "barroca-zona-sul": {
    "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp"
+  },
+  "unidos-do-vale-encantado": {
+   "escudo": "fotos/acervo/unidos-do-vale-encantado/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+  },
+  "prova-de-fogo": {
+   "escudo": "fotos/acervo/prova-de-fogo/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2009": {
@@ -7829,6 +8039,10 @@
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp"
+  },
+  "combinados-de-sapopemba": {
+   "escudo": "fotos/acervo/combinados-de-sapopemba/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2010": {
@@ -7852,6 +8066,10 @@
   },
   "unidos-do-peruche": {
    "escudo": "fotos/acervo/unidos-do-peruche/escudo.webp"
+  },
+  "flor-de-liz": {
+   "escudo": "fotos/acervo/flor-de-liz/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2011": {
@@ -7927,6 +8145,10 @@
   },
   "morro-da-casa-verde": {
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo.webp"
+  },
+  "unidos-de-santa-barbara": {
+   "escudo": "fotos/acervo/unidos-de-santa-barbara/escudo.webp",
+   "escudoFonte": "Foto do pavilhão · acervo SASP (sasp.com.br)"
   }
  },
  "sp-a1-2014": {

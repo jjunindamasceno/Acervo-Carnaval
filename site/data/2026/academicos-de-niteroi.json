@@ -3,7 +3,10 @@
  "slug": "academicos-de-niteroi",
  "nomeLivro": "Acadêmicos de Niterói",
  "presidente": "Wallace Palhares",
- "cores": null,
+ "cores": [
+  "#1f4fa8",
+  "#ffffff"
+ ],
  "enredo": "Do Alto do Mulungu Surge a Esperança: Lula, o operário do Brasil",
  "carnavalesco": "Tiago Martins",
  "capa": "img/2026/academicos-de-niteroi/p002-1.jpg",

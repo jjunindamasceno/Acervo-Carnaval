@@ -67,7 +67,10 @@
      "nome": "Acadêmicos de Niterói",
      "enredo": "A Rosa do Impossível",
      "carnavalesco": "",
-     "cores": null,
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
      "capa": null,
      "ordem": 5
     },

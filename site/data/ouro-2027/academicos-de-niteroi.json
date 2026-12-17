@@ -3,7 +3,10 @@
  "slug": "academicos-de-niteroi",
  "nomeLivro": "Acadêmicos de Niterói",
  "presidente": "",
- "cores": null,
+ "cores": [
+  "#1f4fa8",
+  "#ffffff"
+ ],
  "enredo": "A Rosa do Impossível",
  "carnavalesco": "",
  "capa": null,

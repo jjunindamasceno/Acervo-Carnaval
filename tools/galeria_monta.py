@@ -98,7 +98,7 @@ for ano in range(A0, A1 + 1):
         ficha = {a.lower(): b for a, b in d["ficha"]}
         nome = r["nome"] or d["nome"]
         if slug not in cores_cache: cores_cache[slug] = cores_de(r["g"])
-        cores = cores_cache[slug] or ["#16140f", "#ffffff"]
+        cores = cores_cache[slug] or ["#8a8a8a", "#d9d9d9"]  # sem fonte: cinza neutro, não preto/branco
         url = f"{B}escolas-de-samba/{r['g']}/{ano}/"
         e = {"nome": nome, "slug": slug, "nomeLivro": nome, "presidente": ficha.get("presidente", ""), "cores": cores,
              "enredo": c.get("enredo") or r["enredo"], "carnavalesco": c.get("carnavalesco") or c.get("carnavalescos") or c.get("carnavalesca") or "",

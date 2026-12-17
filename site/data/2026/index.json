@@ -12,7 +12,10 @@
      "nome": "Acadêmicos de Niterói",
      "enredo": "Do Alto do Mulungu Surge a Esperança: Lula, o operário do Brasil",
      "carnavalesco": "Tiago Martins",
-     "cores": null,
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
      "capa": "img/2026/academicos-de-niteroi/p002-1.jpg",
      "ordem": 1,
      "nAlas": 20,

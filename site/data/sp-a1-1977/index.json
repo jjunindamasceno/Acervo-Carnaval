@@ -18,7 +18,7 @@
      "enredo": "Manoa, um Sonho Dourado",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#c8102e",
       "#ffffff"
      ],
      "capa": null,
@@ -30,7 +30,8 @@
      "enredo": "Glórias e histórias da Lapa",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#0b7a3b",
+      "#c8102e",
       "#ffffff"
      ],
      "capa": null,
@@ -42,7 +43,7 @@
      "enredo": "Assombrações do Recife Velho",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#c8102e",
       "#ffffff"
      ],
      "capa": null,
@@ -54,6 +55,7 @@
      "enredo": "As Minas de Prata",
      "carnavalesco": "",
      "cores": [
+      "#c8102e",
       "#16140f",
       "#ffffff"
      ],
@@ -66,7 +68,8 @@
      "enredo": "Tobias de Aguiar",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
+      "#1f4fa8",
+      "#f2c200",
       "#ffffff"
      ],
      "capa": null,
@@ -78,8 +81,8 @@
      "enredo": "não disponível",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
-      "#ffffff"
+      "#0b7a3b",
+      "#e85a9b"
      ],
      "capa": null,
      "ordem": 6
@@ -102,7 +105,7 @@
      "enredo": "Caleidoscópio de Glórias",
      "carnavalesco": "",
      "cores": [
-      "#16140f",
+      "#1f4fa8",
       "#ffffff"
      ],
      "capa": null,
@@ -114,7 +117,7 @@
      "enredo": "Reisado Alagoano",
      "carnavalesco": "",
      "cores": [
-      "#e85d9e",
+      "#1f4fa8",
       "#ffffff"
      ],
      "capa": null,
@@ -126,8 +129,9 @@
      "enredo": "Recordar é Viver",
      "carnavalesco": "",
      "cores": [
-      "#16140f",
-      "#ffffff"
+      "#1f4fa8",
+      "#ffffff",
+      "#f2c200"
      ],
      "capa": null,
      "ordem": 10
@@ -138,8 +142,9 @@
      "enredo": "São Paulo, Rei do Café",
      "carnavalesco": "",
      "cores": [
-      "#3a3a3a",
-      "#ffffff"
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
      ],
      "capa": null,
      "ordem": 11
@@ -150,8 +155,8 @@
      "enredo": "não disponível",
      "carnavalesco": "",
      "cores": [
-      "#16140f",
-      "#ffffff"
+      "#8a8a8a",
+      "#d9d9d9"
      ],
      "capa": null,
      "ordem": 12

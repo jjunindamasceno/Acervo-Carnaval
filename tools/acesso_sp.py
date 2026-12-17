@@ -105,7 +105,7 @@ for ano in range(A0, A1 + 1):
         ne = {"id": nid, "nome": nnome, "pdf": None, "pagina": pag, "escolas": []}
         for i, x in enumerate(sorted(noites[dt], key=lambda x: x["ordem"] or 99), 1):
             nome, cores = conh.get(x["slug"], (titulo(x["nome"]), []))
-            cores = cores or ["#16140f", "#ffffff"]
+            cores = cores or ["#8a8a8a", "#d9d9d9"]  # sem fonte: cinza neutro
             url = f"{BASE}a_escola_carnaval_dados.asp?rg_carnaval={x['id']}" if x["id"] else pag
             det = M.detalhes(x["id"]) if x["id"] else None
             e = {"nome": nome, "slug": x["slug"], "nomeLivro": nome, "presidente": "", "cores": cores, "enredo": x["enredo"],
