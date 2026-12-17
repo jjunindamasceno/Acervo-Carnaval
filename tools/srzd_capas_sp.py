@@ -7,7 +7,8 @@ identifica escola e ano e grava site/img/sp-AAAA/<slug>/capa.webp + imagens.json
 """
 import re, sys, json, glob, os, html, unicodedata, subprocess
 RJ = os.environ.get("CIDADE") == "rj"  # CIDADE=rj: carnavais do Rio (data/AAAA)
-PRE = "" if RJ else "sp-"
+PRE = os.environ.get("PRE", "" if RJ else "sp-")  # PRE=ouro- (Série Ouro) ou sp-a1- (Acesso 1 SP)
+ACESSO = PRE in ("ouro-", "sp-a1-")
 
 def norm(s):
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -32,6 +33,17 @@ if RJ:
     APELIDO = {"tuiuti": "paraiso-do-tuiuti", "imperatriz": "imperatriz-leopoldinense", "tijuca": "unidos-da-tijuca", "marica": "uniao-de-marica",
                "grande rio": "grande-rio", "vila isabel": "vila-isabel", "mocidade": "mocidade", "beija flor": "beija-flor", "viradouro": "viradouro",
                "mangueira": "mangueira", "salgueiro": "salgueiro", "portela": "portela", "niteroi": "academicos-de-niteroi"}
+    if ACESSO:
+        APELIDO.update({"cubango": "academicos-do-cubango", "santa cruz": "academicos-de-santa-cruz", "sossego": "academicos-do-sossego",
+            "vigario geral": "academicos-de-vigario-geral", "jacarezinho": "unidos-do-jacarezinho", "bangu": "unidos-de-bangu",
+            "unidos da ponte": "unidos-da-ponte", "padre miguel": "unidos-de-padre-miguel", "upm": "unidos-de-padre-miguel",
+            "acari": "uniao-do-parque-acari", "inocentes": "inocentes-de-belford-roxo", "porto da pedra": "porto-da-pedra",
+            "imperio serrano": "imperio-serrano", "estacio": "estacio-de-sa", "uniao da ilha": "uniao-da-ilha", "ilha": "uniao-da-ilha",
+            "sao clemente": "sao-clemente", "em cima da hora": "em-cima-da-hora", "lins imperial": "lins-imperial", "tradicao": "tradicao",
+            "arranco": "arranco", "botafogo": "botafogo-samba-clube", "imperio da tijuca": "imperio-da-tijuca", "rocinha": "academicos-da-rocinha",
+            "caprichosos": "caprichosos-de-pilares", "sereno": "sereno-de-campo-grande", "campo grande": "sereno-de-campo-grande",
+            "alegria da zona sul": "alegria-da-zona-sul", "renascer": "renascer-de-jacarepagua", "vila isabel": "vila-isabel",
+            "viradouro": "viradouro", "tuiuti": "paraiso-do-tuiuti", "marica": "uniao-de-marica", "santa marta": "unidos-de-santa-marta"})
 
 def escolas(site):
     d = {}
@@ -143,17 +155,22 @@ def main():
             (2026, "estrela-do-terceiro-milenio")}  # arte de outro ano
     for k in BLOQ: achados.pop(k, None)
     # legenda errada no SRZD ("2024"), mas é a arte de 2025 (Afoxé Filhos de Gandhy)
-    if not RJ: achados[(2025, "colorado-do-bras")] = ("https://srzd.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-10-at-19.02.52.jpeg",
+    if not RJ and not ACESSO: achados[(2025, "colorado-do-bras")] = ("https://srzd.com/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-10-at-19.02.52.jpeg",
         "Logotipo do enredo da Colorado do Brás (Carnaval 2025)",
         "https://srzd.com/blog/carnaval/sao-paulo/afoxe-filhos-degandhy-logotipo-do-enredo-colorado-do-bras/", "2024-05-15", True)
-    if RJ:
+    if RJ and not ACESSO:
         achados = {k: v for k, v in achados.items() if k[0] >= 2027}  # anos até 2026 têm a arte do Livro Abre-Alas
         achados.pop((2027, "vila-isabel"), None)  # só um detalhe da arte
         for sl, src, u in [("grande-rio", "https://srzd.com/wp-content/uploads/2026/06/HLlbsPMW4AAHnUH.jpg", "https://srzd.com/blog/carnaval/rio-de-janeiro/carnaval-2027-grande-rio-finalmente-revela-seu-enredo/"),
                            ("imperatriz-leopoldinense", "https://srzd.com/wp-content/uploads/2026/05/ar.png", "https://srzd.com/blog/carnaval/rio-de-janeiro/imperatriz-leopoldinense-enredo-carnaval-2027/")]:
             achados[(2027, sl)] = (src, "arte do enredo 2027", u, "2026", True)
-    else:
+    elif not ACESSO:
         achados.pop((2027, "mocidade-unida-da-mooca"), None)  # quadro de vídeo, não a arte
+    if ACESSO:  # legendas que citam outra escola homônima ou arte de outro ano (conferido em 17/12/2026)
+        for k in [(2019, "mocidade-unida-da-mooca"), (2024, "colorado-do-bras"), (2024, "mocidade-unida-da-mooca"), (2026, "academicos-do-tucuruvi"),
+                  (2019, "camisa-verde-e-branco"), (2024, "nene-de-vila-matilde"), (2025, "nene-de-vila-matilde"), (2018, "unidos-de-bangu"), (2019, "unidos-de-padre-miguel"), (2024, "em-cima-da-hora"), (2025, "tradicao")]:
+            # Nenê 2025: a arte certa ("Um quê de poesia") veio na matéria marcada como 2024; foi movida à mão
+            if PRE == ("sp-a1-" if k[1] in ("mocidade-unida-da-mooca", "colorado-do-bras", "academicos-do-tucuruvi", "camisa-verde-e-branco", "nene-de-vila-matilde") else "ouro-"): achados.pop(k, None)
     if os.environ.get("SO_ANO"):
         achados = {k: v for k, v in achados.items() if k[0] == int(os.environ["SO_ANO"])}
     if modo == "--listar":
