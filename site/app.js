@@ -21,7 +21,7 @@ const getJSON = async (url) => {
 let year = localStorage.getItem("aa.year") || null;
 
 /* cores dos pavilhões (fonte: Wikipédia / identidade das agremiações) */
-const PAVILHAO = { "mocidade-alegre": ["#7a1f2b", "#0b7a3b"],
+const PAVILHAO = {
   "academicos-de-niteroi": ["#1d3f9a", "#ffffff"],
   "imperatriz-leopoldinense": ["#0a7a3d", "#ffffff", "#c9a227"],
   "portela": ["#1a4fb3", "#ffffff"],
@@ -37,11 +37,23 @@ const PAVILHAO = { "mocidade-alegre": ["#7a1f2b", "#0b7a3b"],
   /* São Paulo */
   "barroca-zona-sul": ["#e2468f", "#1e7a3c"], /* verde e rosa; rosa como cor principal */
   "dragoes-da-real": ["#e30613", "#ffffff", "#16140f"], /* vermelho, branco e preto */
-  "estrela-do-terceiro-milenio": ["#1f5aa6", "#c8102e"], /* azul do escudo como cor principal */
-  "mocidade-unida-da-mooca": ["#d7262e", "#0b8a2e"], /* vermelho e verde */
-  "rosas-de-ouro": ["#1f4fa8", "#e85d9e"],
+  "estrela-do-terceiro-milenio": ["#1f5aa6", "#c8102e", "#ffffff"], /* azul, vermelho e branco; azul do escudo como cor principal */
+  "mocidade-unida-da-mooca": ["#d7262e", "#0b8a2e", "#ffffff"], /* vermelho, verde e branco */
+  "rosas-de-ouro": ["#1f4fa8", "#e85d9e", "#ffffff"],
   "independente-tricolor": ["#e30613", "#ffffff", "#16140f"], /* vermelho, branco e preto */
+  /* cores oficiais conferidas na ficha de cada escola na Wikipédia (dez. 2026): as que têm três ou quatro cores */
+  "perola-negra": ["#1f4fa8", "#c8102e", "#16140f", "#ffffff"],      /* azul, vermelho, preto e branco */
+  "mocidade-alegre": ["#7a1f2b", "#0b7a3b", "#ffffff"],               /* vermelho, verde e branco */
+  "tom-maior": ["#d6a419", "#c8102e", "#ffffff"],                     /* amarelo, vermelho e branco */
+  "academicos-do-tucuruvi": ["#1f4fa8", "#f2c200", "#c8102e", "#ffffff"], /* azul, amarelo, vermelho e branco */
+  "aguia-de-ouro": ["#1f4fa8", "#ffffff", "#d6a419"],                 /* azul, branco e dourado */
+  "mancha-verde": ["#0b7a3b", "#c8102e", "#ffffff"],                  /* verde, vermelho e branco */
+  "unidos-do-jacarezinho": ["#e85a9b", "#ffffff"],                    /* rosa e branco */
+  "arranco": ["#1f4fa8", "#ffffff"],                                  /* azul e branco */
 };
+/* barrinha ao lado do nome: com duas cores, a principal ocupa 60%; com três ou mais, partes iguais */
+const barraCores = c => c.length < 3 ? `linear-gradient(${c[0]} 0 60%,${c[1] || c[0]} 60%)`
+  : `linear-gradient(${c.map((x, i) => `${x} ${(i * 100 / c.length).toFixed(1)}% ${((i + 1) * 100 / c.length).toFixed(1)}%`).join(",")})`;
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
 const DESTAQUE = { "rosas-de-ouro": "#f4b8cf" }; /* cor de destaque ao passar o cursor, quando difere da principal (Rosas de Ouro: rosa-bebê do escudo) */
 const LETRA_DESTAQUE = { "rosas-de-ouro": "#1f4fa8" }; /* cor da letra sobre o destaque */
@@ -518,7 +530,7 @@ async function renderYear(sim) {
         const c = coresDe(e.slug, e.cores);
         const esc1 = (fotos[e.slug] || {}).escudo;
         return `
-      <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--sh:${DESTAQUE[e.slug] || c[0]};--on-sh:${LETRA_DESTAQUE[e.slug] || (lum(DESTAQUE[e.slug] || c[0]) > 0.3 ? "#111" : "#fff")}">
+      <li><a class="topic" href="#/${year}/${e.slug}" style="--sc1:${c[0]};--sc2:${c[1] || c[0]};--scb:${barraCores(c)};--sh:${DESTAQUE[e.slug] || c[0]};--on-sh:${LETRA_DESTAQUE[e.slug] || (lum(DESTAQUE[e.slug] || c[0]) > 0.3 ? "#111" : "#fff")}">
         <span class="t-ord">${e.ordem ? `${e.ordem}ª` : ""}</span>
         ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
         <span class="t-txt"><strong>${esc(e.nome)}</strong><span>${esc(e.enredo)}</span></span>
