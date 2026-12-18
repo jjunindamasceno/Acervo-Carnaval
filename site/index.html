@@ -22,15 +22,24 @@
   var app = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true, forca = /[?&]abertura/.test(location.search);
   if (!app && !forca) return;
   var cores = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e", "#7a3fb5"];
+  function folha(ang, cor, L, w, capa, d, a0, dur) {
+    var lado = ang === 0 ? 0 : (ang > 0 ? 1 : -1), curva = capa ? 0 : lado * Math.min(Math.abs(ang) / 80, 1) * L * 0.16;
+    return '<div class="f" style="--a:' + ang.toFixed(1) + 'deg;--a0:' + a0 + 'deg;--d:' + d.toFixed(3) + 's;--dur:' + dur + 's;z-index:' + (capa ? 1 : 100 - Math.round(Math.abs(ang))) + '">' +
+      '<svg width="1" height="' + L + '" viewBox="0 ' + (-L) + ' 1 ' + L + '"><path d="M0 0 Q ' + (-curva).toFixed(1) + ' ' + (-L * 0.55).toFixed(1) + ' 0 ' + (-L) + '" fill="none" stroke="' + cor + '" stroke-width="' + w + '" stroke-linecap="round"/></svg></div>';
+  }
   function mostra() {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.querySelector(".abertura")) return;
-    var pgs = "";
-    for (var i = 0; i < 11; i++) pgs += '<i style="--c:' + cores[i % 6] + ';--r:' + (-75 + i * 15) + 'deg;--d:' + (0.45 + Math.abs(i - 5) * 0.045).toFixed(2) + 's;z-index:' + (10 - Math.abs(i - 5)) + '"></i>';
+    /* 31 folhas finas, as cores se alternando; a capa esquerda abre primeiro e as folhas vêm atrás dela */
+    var n = 31, abre = 82, cap = 88, L = Math.min(innerWidth * 0.33, 140), h = folha(-cap, "var(--ink)", L + 6, 6, 1, 0, cap, 0.75);
+    for (var i = 0; i < n; i++) { var ang = -abre + 2 * abre * i / (n - 1);
+      h += folha(ang, cores[i % cores.length], L - Math.abs(ang) * 0.06, 2.6, 0, 0.12 + (n - 1 - i) * 0.018, cap - 2, 0.7); }
+    h += folha(cap, "var(--ink)", L + 6, 6, 1, 0, cap, 0.1);
     var el = document.createElement("div"); el.className = "abertura"; el.setAttribute("aria-hidden", "true");
-    el.innerHTML = '<div class="ab-leque">' + pgs + '</div><div class="ab-nome">Acervo <em>Carnaval</em></div>';
+    el.innerHTML = '<div class="ab-livro">' + h + '</div><div class="ab-nome">Acervo <em>Carnaval</em></div>';
     document.body.appendChild(el);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add("aberto"); }); });
     var sai = function () { if (el.classList.contains("fim")) return; el.classList.add("fim"); setTimeout(function () { el.remove(); }, 450); };
-    el.addEventListener("click", sai); setTimeout(sai, 2100);
+    el.addEventListener("click", sai); setTimeout(sai, 2300);
   }
   mostra();
   var saiu = 0;
