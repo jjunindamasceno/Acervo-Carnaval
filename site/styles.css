@@ -723,7 +723,7 @@ div.palp-slot{cursor:default}
 .tj-p.camp{fill:#d4a017}.tj-p.reb{fill:#c8102e}.tj-p.ac{fill:var(--muted)}
 .tj-leg{font-size:.76rem;color:var(--muted);margin:10px 0 0;line-height:1.6}
 .lg{display:inline-block;width:9px;height:9px;border-radius:50%;margin:0 2px 0 8px;vertical-align:-1px}.lg:first-child{margin-left:0}
-.lg.camp{background:#d4a017}.lg.reb{background:#c8102e}.lg.ac{background:var(--muted)}
+.lg.camp{background:#d4a017}.lg.reb{background:#a39d94}.lg.ac{background:repeating-linear-gradient(45deg,var(--muted) 0 2px,transparent 2px 4px);box-shadow:inset 0 0 0 1px var(--muted)}
 .rx-dest{font-size:.95rem;margin:0 0 14px}
 .rx{list-style:none;margin:0;padding:0;display:grid;gap:9px}
 .rx li{display:grid;grid-template-columns:minmax(92px,34%) 1fr 34px;align-items:center;gap:10px;font-size:.84rem}
@@ -844,18 +844,18 @@ a.quadra svg{flex:none}
 .tb-b{fill:var(--sc1);opacity:.88;transform-box:fill-box;transform-origin:bottom;transform:scaleY(0)}
 .tb.on .tb-b{animation:tb-sobe .6s cubic-bezier(.3,1.2,.5,1) forwards;animation-delay:var(--d)}
 .tb-b.camp{fill:#d4a017;opacity:1}
-.tb-b.reb{fill:#c8102e;opacity:.85}
+.tb-b.reb{fill:#a39d94;opacity:1}
 .tb-b.ac{fill:url(#tbListra);opacity:1}
 .tb a:hover .tb-b{opacity:1}
 @keyframes tb-sobe{to{transform:scaleY(1)}}
 .tb-n{font:700 11px Inter,system-ui,sans-serif;fill:#fff;text-anchor:middle;opacity:0;paint-order:stroke;stroke:color-mix(in srgb,var(--sc1) 88%,var(--paper));stroke-width:5px;stroke-linejoin:round}
-.tb-n.camp{stroke:#d4a017}.tb-n.reb{stroke:color-mix(in srgb,#c8102e 85%,var(--paper))}.tb-n.ac{fill:var(--ink);stroke:var(--soft)}
-.tb-n.fora{fill:var(--ink);stroke:var(--paper)}
+.tb-n.camp{stroke:#d4a017}.tb-n.reb{stroke:#a39d94}.tb-n.ac{fill:var(--ink);stroke:var(--soft)}
 .tb.on .tb-n{animation:tb-surge .3s forwards;animation-delay:calc(var(--d) + .45s)}
 .tb-est{font-size:13px;fill:#d4a017;text-anchor:middle;opacity:0}
 .tb.on .tb-est{animation:tb-surge .3s forwards;animation-delay:.9s}
 .tb-a{font:600 10px Inter,system-ui,sans-serif;fill:var(--muted);text-anchor:middle}
-.tb-dec{font:700 9px Inter,system-ui,sans-serif;fill:var(--muted);opacity:.7;letter-spacing:.04em}
+.tb-a.dec{font-weight:800;fill:var(--ink)}
+.tb-div{stroke:var(--line);stroke-width:1;stroke-dasharray:2 3}
 .tb-l{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linejoin:round;opacity:0}
 .tb-l.tr{stroke-dasharray:3 4}
 .tb.on .tb-l{animation:tb-surge .5s .7s forwards}
@@ -957,3 +957,13 @@ a.quadra svg{flex:none}
 @keyframes abSobe{to{opacity:1;transform:none}}
 @keyframes abReflexo{from{background-position:110% 0,0 0}to{background-position:-10% 0,0 0}}
 @media (prefers-reduced-motion:reduce){.abertura{display:none}}
+
+/* legenda da trajetória em lista */
+.tj-legl{list-style:none;margin:12px 0 0;padding:0;font-size:.76rem;color:var(--muted);line-height:1.45;display:grid;gap:5px}
+.tj-legl li{display:grid;grid-template-columns:118px 1fr;gap:8px;align-items:baseline}
+.tj-legl li::before{content:none}
+.lg-k{font-weight:700;color:var(--ink);white-space:nowrap}
+.lg-k::before{content:"– ";color:var(--muted);font-weight:400}
+.tj-legl .lg{margin:0 5px 0 0}
+/* tema escuro: contorno claro para os escudos de letras escuras não sumirem no fundo */
+[data-tema=escuro] :is(.school-hero .logo,.t-escudo,.tit-escudo,.tj-esc){filter:drop-shadow(0 0 .6px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.95)) drop-shadow(0 0 6px rgba(255,255,255,.12))}
