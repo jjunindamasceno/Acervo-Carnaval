@@ -518,11 +518,31 @@ const pDecod = (cod, slugs, cfg) => { const [a = "", b = ""] = String(cod).split
   return st.top.length === cfg.top && st.cai.length === cfg.cai && st.top.concat(st.cai).every(Boolean) && new Set(st.top.concat(st.cai)).size === cfg.top + cfg.cai ? st : null; };
 const pUrl = (cid, cod) => `${location.origin}${location.pathname}#/palpite/${cid}/ver/${cod}`;
 
+/* placar do palpite depois da apuração: 5 por posição exata no G6/G5, 2 por escola certa fora da posição, +5 pela campeã, 5 por rebaixada certa */
+function placarPalpite(st, cl, cfg, porSlug) {
+  const pos = Object.fromEntries(Object.entries(cl).filter(([k, v]) => !k.startsWith("_") && v && v.pos).map(([k, v]) => [k, +v.pos]));
+  const ordem = Object.keys(pos).sort((a, b) => pos[a] - pos[b]);
+  const flag = ordem.filter(s => cl[s].rebaixada);
+  const caiu = new Set(flag.length ? flag : ordem.slice(-cfg.cai));
+  let pts = 0;
+  const linhas = st.top.map((s, i) => {
+    const real = pos[s], exato = real === i + 1, dentro = real && real <= cfg.top;
+    const p = (exato ? 5 : dentro ? 2 : 0) + (i === 0 && exato ? 5 : 0); pts += p;
+    return { s, rot: ordinal(i), real, p, tipo: exato ? "ok" : dentro ? "quase" : "erro" };
+  });
+  st.cai.forEach(s => { const ok = caiu.has(s), p = ok ? 5 : 0; pts += p; linhas.push({ s, rot: "↓", real: pos[s], p, tipo: ok ? "ok" : "erro", cai: true }); });
+  const max = cfg.top * 5 + 5 + cfg.cai * 5;
+  const nota = pts >= max * .75 ? "Craque da apuração!" : pts >= max * .5 ? "Mandou bem." : pts >= max * .25 ? "Acertou uma parte." : "Fica para o ano que vem.";
+  return `<section class="caixa palp-placar"><div class="pp-topo"><div class="pp-n" style="--v:${(pts / max * 100).toFixed(0)}"><b>${pts}</b><span>de ${max}</span></div>
+    <div><h3>${nota}</h3><p class="small-lead">Placar do palpite com o resultado oficial da apuração.</p></div></div>
+    <ol class="pp-l">${linhas.map((l, i) => { const e = porSlug[l.s]; return `<li class="${l.tipo}" style="--i:${i}"><span class="pp-r">${l.rot}</span><span class="pp-e">${esc(e ? curto(e) : l.s)}</span><span class="pp-real">${l.real ? `ficou em ${l.real}º` : "—"}</span><b>${l.p ? `+${l.p}` : "0"}</b></li>`; }).join("")}</ol>
+    <p class="tj-leg">Pontuação: 5 por posição exata no ${cfg.topNome}, 2 por escola certa no ${cfg.topNome} fora da posição, mais 5 se acertar a campeã, e 5 por rebaixada certa.</p></section>`;
+}
 async function renderPalpite(cid, cod) {
   if (!PALP[cid]) cid = "rj";
   const cfg = PALP[cid];
-  const [idx, imgs] = await Promise.all([getJSON(`data/${cfg.ano}/index.json`), getJSON("data/imagens.json")]);
-  const fotos = imgs[cfg.ano] || {};
+  const [idx, imgs, cl] = await Promise.all([getJSON(`data/${cfg.ano}/index.json`), getJSON("data/imagens.json"), getJSON(`data/${cfg.ano}/classificacao.json`).catch(() => null)]);
+  const fotos = imgs[cfg.ano] || {}, saiu = temResultado(cl);
   const escolas = idx.noites.flatMap(n => n.escolas);
   const porSlug = Object.fromEntries(escolas.map(e => [e.slug, e]));
   const slugs = escolas.map(e => e.slug).sort();
@@ -551,8 +571,9 @@ async function renderPalpite(cid, cod) {
     <section class="year-head palp-head">
       <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cfg.ano}">${cfg.nome} 2027</a> › Bolão</div>
       <h1>Palpite 2027</h1>
-      <p class="lead">${visto ? `Alguém apostou assim no Grupo Especial ${cid === "rj" ? "do Rio" : "de São Paulo"}. Concorda?` : "Este link de palpite não é válido."}</p>
+      <p class="lead">${visto ? `Alguém apostou assim no Grupo Especial ${cid === "rj" ? "do Rio" : "de São Paulo"}. ${saiu ? "Veja quanto esse palpite fez:" : "Concorda?"}` : "Este link de palpite não é válido."}</p>
     </section>
+    ${visto && saiu ? placarPalpite(visto, cl, cfg, porSlug) : ""}
     ${visto ? `<section class="palp palp-ro"><div class="palp-board">${quadro(visto, true)}</div></section>` : ""}
     <p class="palp-acoes"><a class="pill solid palp-go" href="#/palpite/${cid}">Fazer o meu palpite</a></p>`;
     window.scrollTo(0, 0); return;
@@ -568,9 +589,10 @@ async function renderPalpite(cid, cod) {
     <section class="year-head palp-head">
       <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cfg.ano}">${cfg.nome} 2027</a> › Bolão</div>
       <h1>Bolão 2027</h1>
-      <p class="lead">Os palpites fecharam no primeiro desfile (${dataF}). ${meu ? "Este foi o seu:" : "Agora é torcer e esperar a apuração."}</p>
+      <p class="lead">Os palpites fecharam no primeiro desfile (${dataF}). ${saiu ? (meu ? "Veja quanto o seu palpite fez:" : "A apuração já saiu.") : meu ? "Este foi o seu:" : "Agora é torcer e esperar a apuração."}</p>
       ${tabs}
     </section>
+    ${meu && saiu ? placarPalpite(meu, cl, cfg, porSlug) : ""}
     ${meu ? `<section class="palp palp-ro"><div class="palp-board">${quadro(meu, true)}</div></section>` : ""}`;
     window.scrollTo(0, 0); return;
   }
@@ -1351,6 +1373,7 @@ const linkEnvio = e => `${FORM_ENVIO}?desfile=${encodeURIComponent(`${e.nome} ${
 const colabBox = (e, oque) => `<div class="colab"><h3>Você tem ${esc(oque)} deste desfile?</h3><p>Ajude a completar o acervo. Conferimos cada envio antes de publicar e, se você quiser, damos o crédito a você.</p><a class="bt" href="${linkEnvio(e)}" target="_blank" rel="noopener">Enviar material</a></div>`;
 /* fim da página da escola: compartilhar, a escola em outros carnavais e anterior/próxima da mesma noite */
 function fimEscola(e, slug, ix, imgs) {
+  storyAtual = { e, slug, chave: year };
   const fila = ix.noites.flatMap(n => n.escolas.map(x => ({ ...x, noite: n.nome })));
   const i = fila.findIndex(x => x.slug === slug);
   const ant = fila[i - 1], prox = fila[i + 1];
@@ -1365,7 +1388,8 @@ function fimEscola(e, slug, ix, imgs) {
   return `<section class="esc-fim">${pedeArte}
     <div class="esc-share"><p class="k">Compartilhar</p><div>
       <a class="pill" data-share href="https://wa.me/?text=${tit}%20${encodeURIComponent(urlDesfile)}" target="_blank" rel="noopener">WhatsApp</a>
-      <button type="button" class="pill" data-copia="${esc(urlDesfile)}">Copiar link</button></div></div>
+      <button type="button" class="pill" data-copia="${esc(urlDesfile)}">Copiar link</button>
+      ${e.fotos.capa || e.fotos.escudo ? `<button type="button" class="pill" data-story>Imagem para story</button>` : ""}</div></div>
     ${outros.length > 1 ? `<p class="k">${esc(e.nome)} em outros carnavais</p><div class="esc-outros">${outros.map(a => `<a href="#/${a}/${slug}"${a === year ? ` aria-current="page"` : ""}><img loading="lazy" src="${esc(imgs[a][slug].capaM || imgs[a][slug].capa)}" alt="Arte de ${anoNum(a)}"><span>${anoNum(a)}${compIdx(a) ? "*" : ""}</span></a>`).join("")}</div>
     <p class="esc-ver"><a href="#/escola/${slug}">Títulos e todos os carnavais →</a></p>` : `<p class="esc-ver"><a href="#/escola/${slug}">Títulos e todos os carnavais da escola →</a></p>`}
     <nav class="pn">${nav(ant, "a")}${nav(prox, "p")}</nav>
@@ -1373,6 +1397,84 @@ function fimEscola(e, slug, ix, imgs) {
 }
 app.addEventListener("click", ev => { const b = ev.target.closest("[data-copia]"); if (!b) return;
   const u = b.dataset.copia || location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = "Link copiado"; setTimeout(() => b.textContent = "Copiar link", 1800); }).catch(() => prompt("Copie o link:", u)); });
+
+/* imagem do desfile no formato Stories (1080×1920): arte do enredo, escola, enredo e colocação */
+async function desenhaStory(e, slug, chave) {
+  const W = 1080, H = 1920, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const x = cv.getContext("2d");
+  const SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(["800 80px Fraunces", '800 80px "J reto"', "italic 500 50px Fraunces", "500 40px Fraunces", "700 30px Inter", "500 30px Inter"].map(f => document.fonts.load(f, "J Aa").catch(() => {})));
+  const carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  const [logo, capa, escudo] = await Promise.all([carrega("icon.svg"), carrega(e.fotos.capa || e.fotos.capaM), carrega(e.fotos.escudo)]);
+  const cores = coresDe(slug, e.cores), INK = "#16140f", MUT = "#6f6a60", LINE = "#e4dfd4";
+  x.fillStyle = "#f7f5f0"; x.fillRect(0, 0, W, H);
+  /* faixas com as cores da escola, no topo e no rodapé */
+  cores.forEach((c, k) => { x.fillStyle = c; x.fillRect(0, k * 14, W, 14); x.fillRect(0, H - (k + 1) * 14, W, 14); });
+  const espaco = v => { try { x.letterSpacing = v; } catch (er) {} };
+  const cabe = (t, peso, fam, tam, max, min = 24) => { let z = tam; do { x.font = `${peso} ${z}px ${fam}`; if (x.measureText(t).width <= max) break; z -= 2; } while (z > min); return z; };
+  const quebra = (t, max) => { const ps = t.split(/\s+/), ls = []; let l = ""; ps.forEach(w => { const n = l ? l + " " + w : w; if (x.measureText(n).width > max && l) { ls.push(l); l = w; } else l = n; }); if (l) ls.push(l); return ls; };
+  /* marca */
+  if (logo) x.drawImage(logo, 90, 110, 72, 72);
+  x.textBaseline = "alphabetic"; x.fillStyle = INK; x.font = `700 42px ${SER}`; x.fillText("Acervo", 180, 160);
+  const wA = x.measureText("Acervo ").width; x.fillStyle = MUT; x.font = `500 42px ${SER}`; x.fillText("Carnaval", 180 + wA, 160);
+  espaco("4px"); x.fillStyle = MUT; x.font = `700 26px ${SAN}`;
+  const sub = `CARNAVAL ${anoNum(chave)} · ${cidadeDe(chave).nome.toUpperCase()}${compIdx(chave) ? ` · ${compDe(chave).nome.toUpperCase()}` : ""}`;
+  cabe(sub, 700, SAN, 26, W - 180, 18); x.fillText(sub, 90, 250); espaco("0px");
+  /* arte do enredo (ou o escudo, quando não há arte) */
+  let y = 300;
+  const caixa = (im, bw, bh) => { const r = Math.min(bw / im.width, bh / im.height); return [im.width * r, im.height * r]; };
+  if (capa) {
+    const [w, h] = caixa(capa, W - 180, 900), cx = (W - w) / 2;
+    x.save(); x.shadowColor = "rgba(0,0,0,.22)"; x.shadowBlur = 40; x.shadowOffsetY = 14;
+    x.beginPath(); x.roundRect(cx, y, w, h, 22); x.fillStyle = "#fff"; x.fill(); x.restore();
+    x.save(); x.beginPath(); x.roundRect(cx, y, w, h, 22); x.clip(); x.drawImage(capa, cx, y, w, h); x.restore();
+    y += h + 70;
+  } else if (escudo) { const [w, h] = caixa(escudo, 640, 640); x.drawImage(escudo, (W - w) / 2, y + 110, w, h); y += 900; }
+  /* escola */
+  let tx = 90;
+  if (capa && escudo) { const [w, h] = caixa(escudo, 110, 110); x.drawImage(escudo, 90 + (110 - w) / 2, y - 20 + (110 - h) / 2, w, h); tx = 230; }
+  x.fillStyle = INK; let zN = cabe(e.nome, 800, SER, 76, W - 90 - tx, 44), lsN = [e.nome];
+  if (zN < 62 && e.nome.includes(" ")) { x.font = `800 64px ${SER}`; lsN = quebra(e.nome, W - 90 - tx).slice(0, 2); zN = Math.min(...lsN.map(l => cabe(l, 800, SER, 64, W - 90 - tx, 40))); }
+  x.font = `800 ${zN}px ${SER}`; lsN.forEach((l, k) => x.fillText(l, tx, y + 58 + k * zN * 1.1));
+  y += 130 + (lsN.length - 1) * zN * 1.1;
+  /* enredo */
+  if (e.enredo) {
+    x.fillStyle = INK; x.font = `italic 500 46px Fraunces, Georgia, serif`;
+    let ls = quebra(`“${e.enredo}”`, W - 180);
+    if (ls.length > 3) { x.font = `italic 500 38px Fraunces, Georgia, serif`; ls = quebra(`“${e.enredo}”`, W - 180); }
+    if (ls.length > 4) { ls = ls.slice(0, 4); ls[3] = ls[3].replace(/\s*\S*$/, "…”"); }
+    const lh = parseInt(x.font.match(/(\d+)px/)[1]) * 1.25;
+    ls.forEach((l, k) => x.fillText(l, 90, y + k * lh)); y += ls.length * lh + 30;
+  }
+  /* colocação */
+  const cl = e.classif;
+  if (cl && cl.pos) {
+    const camp = cl.pos === 1 || cl.campea, rot = camp ? "★ CAMPEÃ" : `${cl.pos}º LUGAR`;
+    espaco("3px"); x.font = `700 30px ${SAN}`; const tw = x.measureText(rot).width + 56;
+    x.fillStyle = camp ? "#c99a1e" : cores[0]; x.beginPath(); x.roundRect(90, y, tw, 64, 32); x.fill();
+    x.fillStyle = camp || lum(cores[0]) < .3 ? "#fff" : INK; x.fillText(rot, 118, y + 43); espaco("0px");
+    if (cl.pontos) { x.fillStyle = MUT; x.font = `500 30px ${SAN}`; x.fillText(`${cl.pontos} pontos`, 90 + tw + 24, y + 43); }
+  }
+  /* rodapé */
+  x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(90, H - 210); x.lineTo(W - 90, H - 210); x.stroke();
+  x.textAlign = "center"; x.fillStyle = MUT; x.font = `500 28px ${SAN}`;
+  x.fillText("Sinopse, samba, alas e alegorias no Acervo Carnaval", W / 2, H - 150);
+  x.fillStyle = INK; x.font = `600 28px ${SAN}`; x.fillText(location.host + location.pathname.replace(/index\.html$/, "").replace(/\/$/, ""), W / 2, H - 108);
+  x.textAlign = "left";
+  return new Promise(ok => cv.toBlob(ok, "image/png"));
+}
+let storyAtual = null;
+app.addEventListener("click", async ev => {
+  const b = ev.target.closest("[data-story]"); if (!b || !storyAtual) return;
+  const { e, slug, chave } = storyAtual, rot = b.textContent; b.disabled = true; b.textContent = "Gerando…";
+  try {
+    const blob = await desenhaStory(e, slug, chave), nome = `${slug}-${anoNum(chave)}-story.png`;
+    const file = new File([blob], nome, { type: "image/png" });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: `${e.nome} ${anoNum(chave)}` }); } catch (er) { /* cancelado */ } }
+    else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+  } catch (er) { console.error(er); }
+  b.disabled = false; b.textContent = rot;
+});
 
 const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">${ICON.play} <span>${label}</span></button>`;
 
