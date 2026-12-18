@@ -984,3 +984,6 @@ a.quadra svg{flex:none}
 .cd-cid a small{font-weight:400;color:var(--muted);font-size:.72rem}
 @media (hover:hover){.cd-cid a:hover{border-color:var(--ink)}}
 .cd-cid a:focus:not(:focus-visible){outline:none;border-color:var(--line)}
+.cdg li:has(>a){padding:0}
+.cdg li>a{display:block;padding:8px 0 7px;color:inherit;text-decoration:none;border-radius:12px}
+@media (hover:hover){.cdg li:has(>a):hover{border-color:var(--ink)}}

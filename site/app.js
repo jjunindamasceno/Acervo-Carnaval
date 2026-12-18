@@ -164,6 +164,8 @@ document.addEventListener("click", ev => { const a = ev.target.closest("a[data-i
   /* iOS antigo, sem x-safari: entrega ao app Calendário pelo endereço webcal */
   const t = setTimeout(() => { if (!document.hidden) location.href = a.href.replace(/^https?:/, "webcal:"); }, 1200);
   document.addEventListener("visibilitychange", () => clearTimeout(t), { once: true }); });
+/* dia da contagem regressiva: guarda a noite para a página do ano abri-la */
+document.addEventListener("click", ev => { const a = ev.target.closest(".cdg a[data-noite]"); if (a) sessionStorage.setItem("aa.noite", a.dataset.noite); });
 /* lembretes no calendário: a pessoa escolhe a cidade (arquivos gerados por tools/lembretes.py) */
 function lembretesHTML(chaves, idxs, prox) {
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
@@ -182,12 +184,17 @@ async function contagemInicio(anos) {
   const dias = [...new Set(idxs.flatMap(i => i ? i.noites.map(dataNoite) : []).filter(t => t != null))].sort((a, b) => a - b);
   if (!dias.length || diasAte(dias[dias.length - 1]) < 0) return "";
   const d0 = diasAte(dias[0]), iHoje = dias.findIndex(t => diasAte(t) === 0);
+  /* cada dia leva à noite de desfiles: Grupo Especial do Rio primeiro, depois o de São Paulo, depois as outras divisões */
+  const ordem = [String(prox), `sp-${prox}`, ...chaves.filter(k => k !== String(prox) && k !== `sp-${prox}`)];
+  const noiteDe = t => { for (const k of ordem) { const i = idxs[chaves.indexOf(k)]; const n = i && i.noites.find(n => dataNoite(n) === t); if (n) return [k, n]; } return []; };
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
   const topo = d0 > 0 ? `<span class="n">${d0}</span><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
     : iHoje >= 0 ? `<span class="n">Hoje</span><span class="t"><b>${iHoje + 1}º dia de carnaval</b></span>`
     : `<span class="t"><b>Carnaval em andamento</b></span>`;
   return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="linha">${topo}</div>
-    <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t); return `<li class="${d < 0 ? "passou" : d === 0 ? "hoje" : ""}">${SEM[x.getUTCDay()]}<b>${x.getUTCDate()}</b>${MES[x.getUTCMonth()]}</li>`; }).join("")}</ol>
+    <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t), [k, n] = noiteDe(t);
+      const dentro = `${SEM[x.getUTCDay()]}<b>${x.getUTCDate()}</b>${MES[x.getUTCMonth()]}`;
+      return `<li class="${d < 0 ? "passou" : d === 0 ? "hoje" : ""}">${k ? `<a href="#/${k}" data-noite="${esc(n.id || "")}" aria-label="Desfiles de ${x.getUTCDate()}/${x.getUTCMonth() + 1} (${k.startsWith("sp-") ? "São Paulo" : "Rio de Janeiro"})">${dentro}</a>` : dentro}</li>`; }).join("")}</ol>
     ${d0 > 0 ? lembretesHTML(chaves, idxs, prox) : ""}</section>`;
 }
 
@@ -491,7 +498,7 @@ async function renderYear(sim) {
   <section class="bloco">
     <h2 class="bloco-tit">Desfiles</h2>
     ${idx.noites.map(n => `
-    <details class="sub">
+    <details class="sub" data-noite="${esc(n.id || "")}">
       <summary><span class="sub-tit"><strong>${esc(n.nome)}</strong><span>${n.escolas.length} escolas</span>${seloNoite(n, temRes)}</span>
         <span class="sub-escudos" aria-hidden="true">${n.escolas.map(e => { const f = (fotos[e.slug] || {}).escudo; return f ? `<img src="${esc(f)}" alt="" loading="lazy">` : ""; }).join("")}</span>
         <span class="sub-chev" aria-hidden="true"></span></summary>
@@ -515,7 +522,11 @@ async function renderYear(sim) {
   ${aoVivo ? `<section class="av"></section>` : ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : idx.previa ? `<section class="bloco resultado"><h2 class="bloco-tit">Classificação final</h2><p class="empty">Em breve. A apuração acontece depois dos desfiles${SPde(year) || compIdx(year) ? "" : ", e esta página vai acompanhar a leitura das notas ao vivo, com o gráfico andando quesito a quesito"}.</p>${SPde(year) || compIdx(year) ? "" : `<p><a class="pill" href="#/${+anoNum(year) - 1}/ao-vivo">Ver como vai funcionar, com a apuração de ${+anoNum(year) - 1}</a></p>`}</section>` : ""}`;
   if (aoVivo) ligarAoVivo(idx, fotos, aoVivo, !!sim);
   else if (ap) ligarBump();
+  /* vindo da contagem regressiva: abre a noite escolhida */
+  const noite = sessionStorage.getItem("aa.noite"); sessionStorage.removeItem("aa.noite");
+  const alvo = noite && app.querySelector(`details[data-noite="${CSS.escape(noite)}"]`);
   if (sim) requestAnimationFrame(() => app.querySelector(".av")?.scrollIntoView({ block: "start" }));
+  else if (alvo) { alvo.open = true; requestAnimationFrame(() => { const y = alvo.getBoundingClientRect().top + scrollY - 70; window.scrollTo(0, y); }); }
   else
   window.scrollTo(0, 0);
 }
