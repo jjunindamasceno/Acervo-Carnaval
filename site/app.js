@@ -1908,7 +1908,7 @@ function pJurados(e) {
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
   <p class="lead small-lead">Em São Paulo, a Liga-SP publica um arquivo por escola, com as justificativas de todos os julgadores em todos os quesitos.</p>
   ${u ? `<div class="jurados"><a class="jurado" href="${esc(u)}" target="_blank" rel="noopener"><span class="j-k">Todos os quesitos</span><strong>${esc(e.nome)}</strong><span class="j-go">Ver justificativas ${ICON.doc}</span></a></div>` : `<p class="empty">A Liga-SP não publicou as justificativas desta escola.</p>`}
-  <p class="source">Fonte: ${esc(J._fonte)}. <a href="${esc(J.pagina)}" target="_blank" rel="noopener">Página da Liga-SP</a>.</p>`; }
+  <p class="source">Fonte: ${esc(J._fonte)}. <a href="${esc(J.pagina)}" target="_blank" rel="noopener">Página da Liga-SP</a>.${J._nota ? ` ${esc(J._nota)}` : ""}</p>`; }
   if (!J || (e.noiteIdx < 0 && J.quesitos.some(q => q.jurados.some(j => j.paginas)))) return `<p class="empty">Justificativas dos jurados ainda não disponíveis para este ano.</p>`;
   const par = Math.floor((e.ordem - 1) / 2);
   return `
