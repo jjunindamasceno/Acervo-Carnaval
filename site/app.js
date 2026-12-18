@@ -987,7 +987,7 @@ async function renderTitulos(slug, anos, cid) {
   app.onclick = ev => { const b = ev.target.closest("[data-vis]"); if (!b) return;
     app.querySelectorAll("[data-vis]").forEach(x => x.setAttribute("aria-pressed", x === b));
     ["art", "tit", "des"].forEach(v => { const el = app.querySelector(".vis-" + v); if (el) el.hidden = b.dataset.vis !== v; });
-    if (b.dataset.vis === "des") ligarDesempenho(slug, SP, anos, hl, cor); };
+    if (b.dataset.vis === "des") ligarDesempenho(slug, SP, anos, hl, cor, escudo); };
   window.scrollTo(0, 0);
 }
 
@@ -1046,31 +1046,31 @@ async function raioXHTML(slug, SP, anos, cor) {
     if (anoNum(a) < 1990) break;
   }
   if (usados.length < 3) return "";
-  const perde = {}, media = {}, nAnos = {};
-  for (const [, ap] of usados) {
+  const perde = {}, nAnos = {}, porAno = {};
+  for (const [a, ap] of usados) {
     const nj = ap.jurados || 4, regra = ap.regra || "descarte", conta = regra === "soma" ? nj : regra === "descarte2" ? nj - 2 : nj - 1;
     ap.quesitos.forEach((q, i) => {
-      const k = normQ(q), max = conta * 10, esc_ = Object.values(ap.escolas);
-      const perd = e => Math.max(0, Math.round((max - e.totais[i]) * 10));
-      perde[k] = (perde[k] || 0) + perd(ap.escolas[slug]);
-      media[k] = (media[k] || 0) + esc_.reduce((t, e) => t + perd(e), 0) / esc_.length;
-      nAnos[k] = (nAnos[k] || 0) + 1;
+      const k = normQ(q), p = Math.max(0, Math.round((conta * 10 - ap.escolas[slug].totais[i]) * 10));
+      perde[k] = (perde[k] || 0) + p; nAnos[k] = (nAnos[k] || 0) + 1;
+      if (p) (porAno[k] = porAno[k] || []).push([a, p]);
     });
   }
   const linhas = Object.keys(perde).filter(k => nAnos[k] >= Math.ceil(usados.length / 2)).sort((a, b) => perde[b] - perde[a]);
   const total = linhas.reduce((t, k) => t + perde[k], 0);
   if (!total) return `<p class="small-lead">Nos ${usados.length} últimos carnavais com mapa de notas, a escola não perdeu nenhum décimo.</p>`;
-  const mx = Math.max(...linhas.map(k => Math.max(perde[k], media[k])));
-  const pior = linhas[0], comp = perde[pior] - media[pior];
+  const mx = Math.max(...linhas.map(k => perde[k]));
   const ini = anoNum(usados[usados.length - 1][0]), fim = anoNum(usados[0][0]);
-  return `<p class="rx-dest">O quesito em que a escola mais perdeu pontos foi <strong>${esc(pior)}</strong>: ${Math.round(perde[pior] / total * 100)}% dos décimos perdidos${comp > 0.5 ? `, acima da média das escolas` : ""}.</p>
-  <ol class="rx">${linhas.map(k => `<li><span class="rx-q">${esc(k)}</span><span class="rx-tr"><span class="rx-b" style="--w:${(perde[k] / mx * 100).toFixed(1)}%;--sc1:${cor}"></span><span class="rx-m" style="left:${(media[k] / mx * 100).toFixed(1)}%" title="Média das escolas: ${(media[k] / 10).toLocaleString("pt-BR", { maximumFractionDigits: 1 })} pontos"></span></span><b>${(perde[k] / 10).toLocaleString("pt-BR", { maximumFractionDigits: 1 })}</b></li>`).join("")}</ol>
-  <p class="tj-leg">Pontos perdidos em cada quesito, somados nos ${usados.length} últimos carnavais com mapa de notas no acervo (${ini}–${fim}), já com o descarte. <span class="rx-m-leg"></span> média das escolas no mesmo período.</p>`;
+  const pts = v => (v / 10).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  return `<p class="small-lead">Quantos pontos a escola perdeu em cada quesito nos ${usados.length} últimos carnavais com mapa de notas (${ini}–${fim}). Toque num quesito para ver os anos em que mais perdeu.</p>
+  <ol class="rx">${linhas.map(k => { const top = (porAno[k] || []).sort((x, y) => y[1] - x[1]).slice(0, 3);
+    return `<li><details${perde[k] ? "" : " class=\"zero\""}><summary><span class="rx-q">${esc(k)}</span><span class="rx-tr"><span class="rx-b" style="--w:${Math.max(perde[k] / mx * 100, perde[k] ? 3 : 0).toFixed(1)}%;--sc1:${cor}"></span></span><b>${perde[k] ? `−${pts(perde[k])}` : "0"}</b></summary>
+    ${top.length ? `<ul class="rx-anos">${top.map(([a, p]) => `<li><a href="#/${a}/${slug}">${anoNum(a)}</a><span>−${pts(p)} ${p === 10 ? "ponto" : "pontos"}</span></li>`).join("")}</ul>` : `<p class="rx-anos vazio">Não perdeu nenhum décimo neste quesito.</p>`}</details></li>`; }).join("")}</ol>
+  <p class="tj-leg">Somas já com o descarte de notas de cada ano.</p>`;
 }
-async function ligarDesempenho(slug, SP, anos, hl, cor) {
+async function ligarDesempenho(slug, SP, anos, hl, cor, escudo) {
   const caixa = app.querySelector(".vis-des"); if (!caixa || caixa.dataset.ok) return; caixa.dataset.ok = 1;
   const tj = trajetoriaSVG(hl.map(r => ({ ...r, slug })), cor);
-  caixa.innerHTML = `${tj ? `<section class="caixa"><h3>Trajetória</h3><p class="small-lead">Colocação em cada carnaval do acervo.</p>${tj}</section>` : ""}
+  caixa.innerHTML = `${tj ? `<section class="caixa tj-caixa"><div class="tj-cab"><div><h3>Trajetória</h3><p class="small-lead">Colocação em cada carnaval do acervo.</p></div>${escudo ? `<img class="tj-esc" src="${esc(escudo)}" alt="">` : ""}</div>${tj}</section>` : ""}
     <section class="caixa"><h3>Raio-x dos quesitos</h3><div class="rx-corpo"><p class="small-lead">Carregando as apurações…</p></div></section>`;
   const svg = caixa.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = caixa.querySelector(".tj-wrap"); w.scrollLeft = w.scrollWidth; }
   const rx = await raioXHTML(slug, SP, anos, cor);
@@ -1130,7 +1130,7 @@ async function renderJulgamento(aba = "hoje") {
   const hoje = `
   <section class="caixa jg-funil"><h3>Da avenida à apuração</h3><p class="small-lead">Grupo Especial do Rio, regras de 2026.</p>
     <ol class="jf">
-      <li style="--i:0"><b>54</b><span>julgadores: <strong>6 por quesito</strong>, em 4 módulos ao longo da pista</span></li>
+      <li style="--i:0"><b>54</b><span>julgadores: <strong>6 por quesito</strong>, em 4 módulos ao longo da avenida</span></li>
       <li style="--i:1"><b>4</b><span>notas lidas por quesito: nos módulos com duas cabines, um sorteio escolhe qual nota vale</span></li>
       <li style="--i:2"><b>3</b><span>notas contam: <strong>a menor é descartada</strong></span></li>
       <li style="--i:3"><b>270</b><span>pontos no máximo: 9 quesitos × 3 notas × 10</span></li>
@@ -1253,31 +1253,35 @@ async function renderJurado(verParcial) {
   if (verParcial) {
     const linhas = escolas.map(e => { const ns = quesitos.map(q => d[e.slug] && d[e.slug][q] && d[e.slug][q].n).filter(v => v != null);
       const perd = Math.round(ns.reduce((t, v) => t + (10 - v), 0) * 10) / 10;
-      return { e, n: ns.length, perd, tot: Math.round((quesitos.length * 10 - perd) * 10) / 10 }; }).filter(r => r.n);
-    linhas.sort((a, b) => a.perd - b.perd || b.n - a.n);
-    let pos = 0; linhas.forEach((r, i) => { r.pos = i && r.perd === linhas[i - 1].perd && r.n === linhas[i - 1].n ? linhas[i - 1].pos : (pos = i + 1); });
+      return { e, n: ns.length, perd, tot: Math.round((quesitos.length * 10 - perd) * 10) / 10 }; });
+    const comNota = linhas.filter(r => r.n).length;
+    linhas.sort((a, b) => (!a.n - !b.n) || a.perd - b.perd || b.n - a.n);
+    let pos = 0; linhas.forEach((r, i) => { r.pos = !r.n ? null : i && r.perd === linhas[i - 1].perd && r.n === linhas[i - 1].n ? linhas[i - 1].pos : (pos = i + 1); });
     const max = quesitos.length * 10;
-    const txt = `Minha parcial (${anoNum(year)}, jurado no Acervo Carnaval):\n` + linhas.map(r => `${r.pos}º ${curto(r.e)}: ${fmtN(r.tot)}${r.n < quesitos.length ? ` (${r.n}/${quesitos.length} quesitos)` : ""}`).join("\n");
+    const txt = `Minha parcial (${anoNum(year)}, jurado no Acervo Carnaval):\n` + linhas.filter(r => r.n).map(r => `${r.pos}º ${curto(r.e)}: ${fmtN(r.tot)}${r.n < quesitos.length ? ` (${r.n}/${quesitos.length} quesitos)` : ""}`).join("\n");
     app.innerHTML = `${head}
     <nav class="jg-abas"><a href="#/${year}/jurado">Dar notas</a><a class="on" href="#/${year}/jurado/parcial">Minha parcial</a></nav>
-    ${linhas.length ? `<section class="caixa jr-parc"><h3>Sua classificação</h3>
+    ${comNota ? `<section class="caixa jr-parc"><h3>Sua classificação</h3>
       <p class="small-lead">Pelas suas notas, não as oficiais. Ordenada pelos pontos perdidos, para funcionar mesmo no meio dos desfiles.</p>
       <ol class="jr-rank">${linhas.map((r, i) => { const c = corLinha(r.e.slug, r.e.cores), o = oficial && oficial[r.e.slug];
         return `<li style="--sc1:${c};--i:${i}"><details><summary>
-          <span class="jr-pos">${r.pos}º</span>${escudo(r.e.slug) ? `<img src="${esc(escudo(r.e.slug))}" alt="" loading="lazy">` : `<span class="jr-sem"></span>`}
-          <span class="jr-nm"><b>${esc(curto(r.e))}</b><small>${r.n < quesitos.length ? `parcial: ${r.n} de ${quesitos.length} quesitos` : "todos os quesitos"}${o && o.pos ? ` · oficial: ${o.pos}º` : ""}</small></span>
-          <span class="jr-tot"><b>${fmtN(r.tot)}</b><small>${r.perd ? `−${fmtN(r.perd)}` : "sem perdas"}</small></span></summary>
-          <ul class="jr-det">${quesitos.map(q => { const x = d[r.e.slug] && d[r.e.slug][q]; return x && x.n != null ? `<li><span>${esc(q)}</span><b class="${x.n < 10 ? "perdeu" : ""}">${fmtN(x.n)}</b>${x.j ? `<p>${esc(x.j)}</p>` : ""}</li>` : ""; }).join("")}</ul>
+          <span class="jr-pos">${r.pos ? `${r.pos}º` : "–"}</span>${escudo(r.e.slug) ? `<img src="${esc(escudo(r.e.slug))}" alt="" loading="lazy">` : `<span class="jr-sem"></span>`}
+          <span class="jr-nm"><b>${esc(curto(r.e))}</b><small>${!r.n ? "sem notas ainda" : r.n < quesitos.length ? `parcial: ${r.n} de ${quesitos.length} quesitos` : "todos os quesitos"}${o && o.pos ? ` · oficial: ${o.pos}º` : ""}</small></span>
+          <span class="jr-tot">${r.n ? `<b>${fmtN(r.tot)}</b><small>${r.perd ? `−${fmtN(r.perd)}` : "sem perdas"}</small>` : `<small>—</small>`}</span></summary>
+          <ul class="jr-det">${quesitos.map(q => { const x = d[r.e.slug] && d[r.e.slug][q]; return x && x.n != null ? `<li><span>${esc(q)}</span><b class="${x.n < 10 ? "perdeu" : ""}">${fmtN(x.n)}</b>${x.j ? `<p>${esc(x.j)}</p>` : ""}</li>` : `<li class="falta"><span>${esc(q)}</span><b>—</b></li>`; }).join("")}</ul>
+          ${r.n < quesitos.length ? `<p class="jr-ir"><a href="#/${year}/jurado" data-ir="${r.e.slug}">${r.n ? "Completar as notas" : "Dar as notas"} desta escola →</a></p>` : ""}
         </details></li>`; }).join("")}</ol>
       <p class="tj-leg">Total máximo: ${max} pontos (${quesitos.length} quesitos × 10, uma nota sua por quesito). Toque numa escola para rever suas notas e justificativas.</p>
       <p class="palp-acoes"><button type="button" class="pill solid" data-copia-txt>Copiar minha parcial</button></p></section>`
       : `<section class="caixa"><p>Você ainda não deu nenhuma nota. <a href="#/${year}/jurado">Comece pela primeira escola →</a></p></section>`}`;
-    app.onclick = ev => { const b = ev.target.closest("[data-copia-txt]"); if (!b) return;
+    app.onclick = ev => { const ir = ev.target.closest("[data-ir]"); if (ir) { sessionStorage.setItem("aa.jurado.ir", ir.dataset.ir); return; }
+      const b = ev.target.closest("[data-copia-txt]"); if (!b) return;
       (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => { b.textContent = "Parcial copiada"; setTimeout(() => b.textContent = "Copiar minha parcial", 1800); }).catch(() => prompt("Copie:", txt)); };
     window.scrollTo(0, 0); return;
   }
 
-  let atual = escolas.find(e => nDe(e.slug) < quesitos.length) || escolas[0];
+  const ir = sessionStorage.getItem("aa.jurado.ir"); sessionStorage.removeItem("aa.jurado.ir");
+  let atual = escolas.find(e => e.slug === ir) || escolas.find(e => nDe(e.slug) < quesitos.length) || escolas[0];
   const chips = () => escolas.map(e => { const n = nDe(e.slug), c = corLinha(e.slug, e.cores);
     return `<button type="button" class="jr-chip${e.slug === atual.slug ? " on" : ""}${n === quesitos.length ? " ok" : ""}" data-esc="${e.slug}" style="--sc1:${c};--v:${(n / quesitos.length * 100).toFixed(0)}">
       <span class="jr-anel">${escudo(e.slug) ? `<img src="${esc(escudo(e.slug))}" alt="" loading="lazy">` : ""}</span><span>${esc(curto(e))}</span></button>`; }).join("");

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aberturas com o livro · Acervo Carnaval</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--ink:#16140f;--mut:#6f6a60;--c1:#d6a419;--c2:#d6457a;--c3:#2457c5;--c4:#0e8a4f;--c5:#c8102e;--c6:#7a3fb5}
+*{box-sizing:border-box}
+body{margin:0;background:#ebe6dc;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+header{max-width:980px;margin:0 auto;padding:28px 20px 6px}
+h1{font-family:Fraunces,Georgia,serif;font-size:1.9rem;margin:0 0 6px}
+header p{margin:0;color:var(--mut);line-height:1.5}
+.grade{max-width:980px;margin:0 auto;padding:18px 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:24px}
+.op{display:flex;flex-direction:column;gap:10px}
+.op h2{font-family:Fraunces,Georgia,serif;font-size:1.15rem;margin:0}
+.op h2 span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:700 .8rem Inter,sans-serif;margin-right:6px;vertical-align:2px}
+.op p{margin:0;font-size:.85rem;color:var(--mut);line-height:1.45}
+.rep{align-self:flex-start;font:600 .85rem Inter,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid #d5cec1;background:#fff;cursor:pointer}
+.tela{position:relative;aspect-ratio:9/19;border-radius:30px;background:var(--bg);overflow:hidden;box-shadow:0 0 0 7px #16140f,0 14px 30px rgba(0,0,0,.25);margin:7px}
+.site{position:absolute;inset:0;padding:38px 14px;opacity:0}
+.site i{display:block;height:9px;border-radius:5px;background:#e4dfd4;margin:0 0 9px}
+.site i.t{height:16px;width:70%;background:#d9d3c6;margin-bottom:16px}
+.site i.c{height:90px;border-radius:12px}
+.palco{position:absolute;inset:0}
+.on .site{animation:abre .45s var(--fim,2.1s) ease forwards}
+.on .palco{animation:some .45s var(--fim,2.1s) ease forwards}
+@keyframes abre{to{opacity:1}}
+@keyframes some{to{opacity:0;transform:scale(1.06)}}
+.marca{position:absolute;left:0;right:0;top:63%;text-align:center;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(15px,2.2vw,19px);white-space:nowrap;opacity:0;transform:translateY(8px)}
+.marca em{font-style:normal;font-weight:600;color:var(--mut)}
+.on .marca{animation:sobe .45s var(--marca,1.3s) ease forwards}
+@keyframes sobe{to{opacity:1;transform:none}}
+
+/* livro: duas metades; as folhas giram pela lombada (centro) */
+.livro{position:absolute;left:50%;top:42%;width:72%;aspect-ratio:1.45;transform:translate(-50%,-50%);perspective:700px}
+.metade{position:absolute;top:0;bottom:0;width:50%;background:#fffdf8;box-shadow:0 10px 18px -8px rgba(0,0,0,.35)}
+.metade.esq{left:0;border-radius:8px 2px 2px 8px;background:linear-gradient(90deg,#fffdf8 80%,#ece5d6)}
+.metade.dir{right:0;border-radius:2px 8px 8px 2px;background:linear-gradient(270deg,#fffdf8 80%,#ece5d6)}
+.folha{position:absolute;top:2%;bottom:2%;left:50%;width:48%;transform-origin:left center;border-radius:2px 7px 7px 2px}
+.folha::after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(90deg,rgba(0,0,0,.18),transparent 30%)}
+.ac{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(34px,5vw,46px)/1 Georgia,'Times New Roman',serif;letter-spacing:-2px;color:var(--ink)}
+
+/* ---------- 1. Folheando ---------- */
+.o1{--fim:2.3s;--marca:1.55s}
+.o1 .capa{position:absolute;top:0;bottom:0;left:50%;width:50%;transform-origin:left center;background:var(--ink);border-radius:2px 8px 8px 2px;--z0:30;--z1:10;display:grid;place-items:center;color:#f7f5f0;font:700 22px Georgia,serif;backface-visibility:hidden}
+.o1 .livro{transform:translate(-50%,-50%) scale(.85)}
+.o1.on .livro{animation:chega .5s ease forwards}
+@keyframes chega{to{transform:translate(-50%,-50%) scale(1)}}
+.o1.on .capa{animation:vira .55s .25s cubic-bezier(.5,0,.3,1) forwards,zz .01s .5s forwards}
+.o1 .folha{background:var(--c)}
+.o1.on .folha{animation:vira .5s cubic-bezier(.5,0,.3,1) var(--d) forwards,zz .01s calc(var(--d) + .25s) forwards}
+@keyframes vira{to{transform:rotateY(-180deg)}}
+@keyframes zz{to{z-index:var(--z1)}}
+.o1 .folha,.o1 .capa{z-index:var(--z0)}
+.o1 .metade.dir .ac{opacity:0}
+.o1.on .metade.dir .ac{animation:sobe .4s 1.3s ease forwards}
+
+/* ---------- 2. Leque de páginas ---------- */
+.o2{--fim:2.2s;--marca:1.35s}
+.o2 .leque{position:absolute;left:50%;top:44%;width:0;height:0}
+.o2 .pg{position:absolute;left:-14px;bottom:0;width:26px;height:96px;border-radius:14px 14px 4px 4px;background:var(--c);transform-origin:50% 100%;transform:rotate(0) scaleY(.2);opacity:0}
+.o2.on .pg{animation:abreLeque .7s cubic-bezier(.3,1.4,.5,1) forwards;animation-delay:var(--d)}
+@keyframes abreLeque{0%{opacity:1;transform:rotate(0) scaleY(.2)}100%{opacity:1;transform:rotate(var(--r)) scaleY(1)}}
+.o2 .miolo{position:absolute;left:50%;top:44%;width:84px;height:62px;transform:translate(-50%,-30%) scale(.6);background:#fffdf8;border-radius:6px;box-shadow:0 8px 16px -6px rgba(0,0,0,.35);opacity:0}
+.o2.on .miolo{animation:mioloPula .5s .6s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes mioloPula{to{opacity:1;transform:translate(-50%,-30%) scale(1)}}
+.o2 .miolo::before{content:"";position:absolute;left:50%;top:6px;bottom:6px;width:1px;background:#e3dccd}
+.o2 .miolo .ac{font-size:30px}
+
+/* ---------- 3. Páginas que viram confete ---------- */
+.o3{--fim:2.3s;--marca:1.4s}
+.o3 .folha{background:var(--c)}
+.o3.on .folha{animation:voa 1s cubic-bezier(.4,0,.3,1) forwards;animation-delay:var(--d)}
+@keyframes voa{0%{transform:rotateY(0)}45%{transform:rotateY(-160deg) translateY(0);opacity:1}100%{transform:rotateY(-200deg) translate(var(--x),-150px) rotate(var(--r)) scale(.15);opacity:0}}
+.o3 .cf{position:absolute;left:50%;top:40%;width:7px;height:11px;border-radius:2px;opacity:0}
+.o3.on .cf{animation:chove 1s cubic-bezier(.2,.7,.3,1) forwards;animation-delay:var(--d)}
+@keyframes chove{0%{opacity:0;transform:translate(0,0) rotate(0)}15%{opacity:1}100%{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
+.o3 .metade .ac{opacity:0}
+.o3.on .metade.dir .ac{animation:sobe .4s 1.05s ease forwards}
+
+/* ---------- 4. Prateleira do acervo ---------- */
+.o4{--fim:2.4s;--marca:1.6s}
+.o4 .estante{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);display:flex;align-items:flex-end;gap:3px;height:110px}
+.o4 .lomb{width:17px;height:var(--h);background:var(--c);border-radius:3px;position:relative;transform:translateY(-140%);opacity:0}
+.o4 .lomb::after{content:"";position:absolute;left:3px;right:3px;top:14%;height:3px;background:rgba(255,255,255,.55);border-radius:2px;box-shadow:0 7px 0 rgba(255,255,255,.35)}
+.o4.on .lomb{animation:cai .45s cubic-bezier(.3,1.5,.5,1) forwards;animation-delay:var(--d)}
+@keyframes cai{to{transform:none;opacity:1}}
+.o4.on .lomb.sai{animation:cai .45s cubic-bezier(.3,1.5,.5,1) forwards,puxa .5s .85s ease-in forwards;animation-delay:var(--d),.85s}
+@keyframes puxa{to{transform:translateY(-30px) scale(1.4);opacity:0}}
+.o4.on .lomb:not(.sai){animation:cai .45s cubic-bezier(.3,1.5,.5,1) forwards,afasta .4s .9s ease forwards;animation-delay:var(--d),.9s}
+@keyframes afasta{to{opacity:0;transform:translateY(12px)}}
+.o4 .aberto{opacity:0;transform:translate(-50%,-50%) scale(.4) rotate(-6deg)}
+.o4.on .aberto{animation:abreLivro .55s 1.15s cubic-bezier(.3,1.5,.5,1) forwards}
+@keyframes abreLivro{to{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(0)}}
+.o4 .aberto .metade.esq{border-left:5px solid var(--c2)}
+.o4 .aberto .metade.dir{border-right:5px solid var(--c2)}
+
+@media (prefers-reduced-motion:reduce){.on *{animation-duration:.01s!important;animation-delay:0s!important}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Aberturas com o livro</h1>
+  <p>Quatro ideias de animação (cerca de 2 segundos) com o livro de páginas coloridas. Aparece só quando o site é aberto como app pela tela inicial, e um toque pula. Para quem prefere menos movimento, entra direto.</p>
+</header>
+<main class="grade">
+  <section class="op"><h2><span>1</span>Folheando</h2>
+    <p>O livro chega fechado, a capa abre e as páginas coloridas passam rápido, uma de cada cor. Na última aparece o “Ac”.</p>
+    <div class="tela o1"><div class="palco">
+      <div class="livro"><div class="metade esq"></div><div class="metade dir"><div class="ac">Ac</div></div>
+        <div class="folha" style="--z0:21;--z1:16;--c:var(--c6);--d:1.0s"></div><div class="folha" style="--z0:22;--z1:15;--c:var(--c5);--d:.9s"></div><div class="folha" style="--z0:23;--z1:14;--c:var(--c4);--d:.8s"></div>
+        <div class="folha" style="--z0:24;--z1:13;--c:var(--c3);--d:.7s"></div><div class="folha" style="--z0:25;--z1:12;--c:var(--c2);--d:.6s"></div><div class="folha" style="--z0:26;--z1:11;--c:var(--c1);--d:.5s"></div>
+        <div class="capa">Ac</div></div>
+      <div class="marca">Acervo <em>Carnaval</em></div></div>
+      <div class="site"><i class="t"></i><i></i><i></i><i class="c"></i><i></i><i></i></div></div>
+    <button class="rep" type="button">Repetir</button></section>
+
+  <section class="op"><h2><span>2</span>Leque de páginas</h2>
+    <p>As páginas se abrem em leque atrás do livro, como um adereço de mão, e o livrinho com o “Ac” pula no centro.</p>
+    <div class="tela o2"><div class="palco">
+      <div class="leque" id="leque"></div>
+      <div class="miolo"><div class="ac">Ac</div></div>
+      <div class="marca">Acervo <em>Carnaval</em></div></div>
+      <div class="site"><i class="t"></i><i></i><i></i><i class="c"></i><i></i><i></i></div></div>
+    <button class="rep" type="button">Repetir</button></section>
+
+  <section class="op"><h2><span>3</span>Páginas viram confete</h2>
+    <p>O livro já aberto folheia sozinho e cada página sai voando e se desfaz em confete da mesma cor. Fica o “Ac” na página.</p>
+    <div class="tela o3"><div class="palco">
+      <div class="livro"><div class="metade esq"></div><div class="metade dir"><div class="ac">Ac</div></div>
+        <div class="folha" style="--c:var(--c6);--d:.55s;--x:70px;--r:40deg"></div><div class="folha" style="--c:var(--c5);--d:.45s;--x:-60px;--r:-50deg"></div><div class="folha" style="--c:var(--c4);--d:.35s;--x:40px;--r:70deg"></div>
+        <div class="folha" style="--c:var(--c3);--d:.25s;--x:-30px;--r:-30deg"></div><div class="folha" style="--c:var(--c2);--d:.15s;--x:20px;--r:55deg"></div><div class="folha" style="--c:var(--c1);--d:.05s;--x:-80px;--r:-65deg"></div></div>
+      <div id="conf"></div>
+      <div class="marca">Acervo <em>Carnaval</em></div></div>
+      <div class="site"><i class="t"></i><i></i><i></i><i class="c"></i><i></i><i></i></div></div>
+    <button class="rep" type="button">Repetir</button></section>
+
+  <section class="op"><h2><span>4</span>Prateleira do acervo</h2>
+    <p>Livros coloridos caem numa estante, um deles é puxado e se abre no centro com o “Ac”. Bem “acervo”.</p>
+    <div class="tela o4"><div class="palco">
+      <div class="estante">
+        <div class="lomb" style="--c:var(--c1);--h:84px;--d:.05s"></div><div class="lomb" style="--c:var(--c3);--h:100px;--d:.12s"></div><div class="lomb" style="--c:var(--c4);--h:76px;--d:.19s"></div>
+        <div class="lomb sai" style="--c:var(--c2);--h:108px;--d:.26s"></div><div class="lomb" style="--c:var(--c5);--h:90px;--d:.33s"></div><div class="lomb" style="--c:var(--c6);--h:80px;--d:.4s"></div><div class="lomb" style="--c:var(--c1);--h:96px;--d:.47s"></div></div>
+      <div class="livro aberto"><div class="metade esq"></div><div class="metade dir"><div class="ac">Ac</div></div></div>
+      <div class="marca">Acervo <em>Carnaval</em></div></div>
+      <div class="site"><i class="t"></i><i></i><i></i><i class="c"></i><i></i><i></i></div></div>
+    <button class="rep" type="button">Repetir</button></section>
+</main>
+<script>
+const cores = ["--c1","--c2","--c3","--c4","--c5","--c6"];
+const lq = document.getElementById("leque");
+for (let i = 0; i < 11; i++) { const r = -75 + i * 15, d = document.createElement("div"); d.className = "pg";
+  d.style.cssText = `--c:var(${cores[i % 6]});--r:${r}deg;--d:${(.05 + Math.abs(i - 5) * .04).toFixed(2)}s`; lq.appendChild(d); }
+const cf = document.getElementById("conf");
+for (let i = 0; i < 42; i++) { const a = Math.random() * Math.PI * 2, v = 50 + Math.random() * 90, d = document.createElement("i"); d.className = "cf";
+  d.style.cssText = `background:var(${cores[i % 6]});--x:${(Math.cos(a) * v).toFixed(0)}px;--y:${(Math.sin(a) * v - 40).toFixed(0)}px;--r:${(Math.random() * 720 - 360).toFixed(0)}deg;--d:${(.45 + (i % 6) * .1 + Math.random() * .1).toFixed(2)}s`; cf.appendChild(d); }
+const roda = t => { t.classList.remove("on"); void t.offsetWidth; t.classList.add("on"); };
+document.querySelectorAll(".op").forEach(op => { const t = op.querySelector(".tela"); op.querySelector(".rep").onclick = () => roda(t); setTimeout(() => roda(t), 300); });
+</script>
+</body>
+</html>
