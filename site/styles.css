@@ -993,3 +993,24 @@ main{overflow-wrap:break-word}
 [data-tema=escuro] .tit-enredo a{color:color-mix(in srgb,var(--sc1) 55%,#fff)}
 .busca-grupo{margin:14px 0 4px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .busca-grupo:first-child{margin-top:0}
+
+/* ---------- carnavalescos ---------- */
+.cv-head,.cv-lista,.cv-tit,.cv-ac{--sc1:var(--ink)}
+.cv-head .tit-id{margin-bottom:12px}
+.cv-num{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px;margin:0 0 8px}
+.cv-num div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--paper)}
+.cv-num dt{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.cv-num dd{margin:2px 0 0;font-family:var(--serif);font-weight:700;font-size:1.6rem;font-variant-numeric:tabular-nums}
+.cv-ac{margin-top:14px}
+.cv-ac a{color:inherit}
+.cv-chips{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.cv-chips a{display:inline-flex;align-items:baseline;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 13px;color:var(--ink);text-decoration:none;font-size:.9rem}
+.cv-chips span{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
+@media (hover:hover){.cv-chips a:hover{border-color:var(--ink)}}
+.hc-meta .cv-esc,.hc-meta a{color:inherit;text-decoration-thickness:1px;text-underline-offset:2px}
+.cv-todos{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--line)}
+.cv-todos a{display:flex;flex-direction:column;gap:2px;padding:11px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
+.cv-todos b{font-family:var(--serif);font-size:1.05rem}
+.cv-todos span{font-size:.8rem;color:var(--muted)}
+.cv-todos strong{color:#9a7614}
+[data-tema=escuro] .cv-todos strong{color:#e0b93a}
