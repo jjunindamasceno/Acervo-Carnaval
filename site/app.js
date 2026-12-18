@@ -2165,8 +2165,18 @@ const TEMAS = {
   escuro: { nome: "Noite", cor: "#121110", ico: `<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>` },
 };
 const ORDEM_TEMAS = ["claro", "leitura", "escuro"];
+/* escudos de letras pretas: no tema escuro entra a versão clara (branca) do próprio escudo */
+const ESCUDO_CLARO = { "fotos/palpite/viradouro.webp": "fotos/palpite/viradouro-claro.webp", "fotos/acervo/vai-vai/escudo.webp": "fotos/acervo/vai-vai/escudo-claro.webp" };
+function escudosTema(raiz) {
+  const dk = document.documentElement.dataset.tema === "escuro";
+  const imgs = raiz.tagName === "IMG" ? [raiz] : raiz.querySelectorAll ? raiz.querySelectorAll("img") : [];
+  imgs.forEach(i => { const o = i.dataset.orig || i.getAttribute("src"), c = ESCUDO_CLARO[o]; if (!c) return;
+    i.dataset.orig = o; const n = dk ? c : o; if (i.getAttribute("src") !== n) i.setAttribute("src", n); });
+}
+new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => n.nodeType === 1 && escudosTema(n)))).observe(document.body, { childList: true, subtree: true });
 function aplicaTema(t) {
   document.documentElement.dataset.tema = t;
+  escudosTema(document.body);
   const prox = TEMAS[ORDEM_TEMAS[(ORDEM_TEMAS.indexOf(t) + 1) % 3]];
   const b = $("#temaBtn");
   b.innerHTML = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${TEMAS[t].ico}</svg>`;
