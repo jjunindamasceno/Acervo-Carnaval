@@ -1660,6 +1660,15 @@ function escudoTopo(src, nome, info, c1) {
   }
   return `<span class="logo-disco" style="--k:${(info.k * 0.94).toFixed(3)}">${img}</span>`;
 }
+/* letra do samba: aceita um verso por item (com "" separando estrofes) ou uma estrofe por item
+   com os versos separados por quebra de linha; devolve sempre um verso por item, com "" entre estrofes */
+function versosLetra(letra) {
+  if (!letra.some(l => l.includes("\n"))) return letra;
+  const out = [];
+  letra.forEach((estrofe, i) => { if (i && out[out.length - 1] !== "") out.push("");
+    estrofe.split("\n").forEach(v => out.push(v.trim())); });
+  return out;
+}
 async function renderSchool(slug, tab, item) {
   const [e, links, imgs, audio, jurados, ix, classif, escK] = await Promise.all([
     getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json"),
@@ -2048,7 +2057,7 @@ function pSamba(e) {
   <div class="sec-head"><h2>Samba-enredo</h2>${pdfLink(e, e.paginas.samba)}</div>
   <div class="samba-wrap">
     <div>
-      <div class="lyrics">${s.letra.length ? s.letra.map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>${!s.letra.length && e.web ? colabBox(e, "a letra do samba") : ""}
+      <div class="lyrics">${s.letra.length ? versosLetra(s.letra).map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>${!s.letra.length && e.web ? colabBox(e, "a letra do samba") : ""}
       ${!s.letra.length ? "" : s.fonteLetra ? `<p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>` : `<p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>`}
     </div>
     <div>
