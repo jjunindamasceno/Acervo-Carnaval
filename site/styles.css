@@ -831,3 +831,9 @@ ul.jg-ex li{line-height:1.4}
 .jg-cid{display:flex;gap:6px;margin:0 0 14px}
 .jg-cid button{font:inherit;font-weight:600;font-size:.88rem;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
 .jg-cid button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+/* links de carnavalesco e quadra */
+a.carnav{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:color-mix(in srgb,currentColor 40%,transparent)}
+a.carnav:hover{text-decoration-color:currentColor}
+a.quadra{display:inline-flex;align-items:center;gap:5px;color:inherit}
+a.quadra svg{flex:none}
+.tit-id a.quadra.pill{margin-top:8px;font-size:.85rem;padding:5px 12px}

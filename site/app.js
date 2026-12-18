@@ -959,7 +959,8 @@ async function renderTitulos(slug, anos, cid) {
     <div class="tit-id">
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
-      <p class="tit-conta">${lista.length ? `${lista.length} ${lista.length === 1 ? "título" : "títulos"} ${SP ? "no carnaval paulistano" : "no carnaval carioca"}` : `Ainda sem títulos na primeira divisão do carnaval ${SP ? "paulistano" : "carioca"}`}</p></div>
+      <p class="tit-conta">${lista.length ? `${lista.length} ${lista.length === 1 ? "título" : "títulos"} ${SP ? "no carnaval paulistano" : "no carnaval carioca"}` : `Ainda sem títulos na primeira divisão do carnaval ${SP ? "paulistano" : "carioca"}`}</p>
+      ${escolaAtiva(hl) ? `<a class="quadra pill" href="${linkQuadra(info.nome, SP ? "São Paulo" : "Rio de Janeiro")}" target="_blank" rel="noopener">${ICO_PINO} Quadra no mapa</a>` : ""}</div>
     </div>
     ${stripe(c)}
   </section>
@@ -1464,6 +1465,7 @@ async function renderSchool(slug, tab, item) {
     getJSON(`data/${year}/index.json`),
     getJSON(`data/${year}/classificacao.json`).catch(() => ({})),
   ]);
+  const hist = await getJSON(`data/historico-${cidadeDoAno().slug}.json`).catch(() => ({}));
   e.audio = audio[slug] || {};
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
@@ -1489,9 +1491,10 @@ async function renderSchool(slug, tab, item) {
             <span class="pts">${e.classif.pontos ? `${esc(e.classif.pontos)} pontos` : ""}${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 && !compIdx(year) && +anoNum(year) >= 1984 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
           </div>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
           <dl>
-            ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${esc(e.carnavalesco)}</dd></div>` : ""}
+            ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${linkCarnav(e.carnavalesco)}</dd></div>` : ""}
             ${e.presidente ? `<div><dt>Presidente</dt><dd>${esc(e.presidente)}</dd></div>` : ""}
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${esc(e.samba.interprete)}</dd></div>` : ""}
+            ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
@@ -1514,6 +1517,29 @@ async function renderSchool(slug, tab, item) {
   if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
   if (item) { const el = document.getElementById(item); el && setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 60); }
   tts.attachView(e);
+}
+
+/* quadra da escola: busca no Google Maps pelo nome (o acervo não guarda endereços); só para escolas que desfilaram nos últimos anos */
+const linkQuadra = (nome, cidade) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`Quadra ${nome}, ${cidade}`)}`;
+const escolaAtiva = hl => (hl || []).some(r => +anoNum(r.a) >= new Date().getFullYear() - 3);
+const ICO_PINO = `<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>`;
+/* carnavalescos: cada nome vira um link para a busca no Google; "Comissão de Carnaval" fica como texto e os nomes entre parênteses ganham link */
+function linkCarnav(txt) {
+  const partes = [], seps = [];
+  let prof = 0, ini = 0;
+  for (let i = 0; i < txt.length; i++) {
+    const ch = txt[i];
+    if (ch === "(") prof++; else if (ch === ")") prof = Math.max(0, prof - 1);
+    else if (!prof) { const m = /^(\s*,\s*|\s+e\s+|\s*&\s*|\s*\/\s*)/.exec(txt.slice(i)); if (m) { partes.push(txt.slice(ini, i)); seps.push(m[1]); i += m[1].length - 1; ini = i + 1; } }
+  }
+  partes.push(txt.slice(ini));
+  const um = p => { const t = p.trim(); if (!t) return esc(p);
+    const com = /^(Comiss[ãa]o de Carnaval)\s*\((.*)\)\s*$/i.exec(t);
+    if (com) return `${esc(com[1])} (${linkCarnav(com[2].trim())})`;
+    if (/^Comiss[ãa]o de Carnaval$/i.test(t)) return esc(t);
+    const q = t.replace(/\(in memori(?:am|an)\)/i, "").replace(/[()]/g, " ").replace(/\s+/g, " ").trim();
+    return `<a class="carnav" href="https://www.google.com/search?q=${encodeURIComponent(`${q} carnavalesco`)}" target="_blank" rel="noopener" title="Pesquisar ${esc(q)} no Google">${esc(t)}</a>`; };
+  return partes.map((p, i) => um(p) + (i < seps.length ? esc(seps[i]) : "")).join("");
 }
 
 /* caixa "colabore": pede o material que falta, com o desfile já preenchido no formulário */
