@@ -80,6 +80,7 @@ async function route() {
     else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
     else if (parts[0] === "estatisticas") await renderEstatisticas(anos);
+    else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
     else if (parts[0] && anos.includes(parts[0])) await renderYear();
     else await renderLanding(anos);
@@ -414,7 +415,7 @@ async function renderCidade(cid, anos) {
 }
 
 /* ---------- ano ---------- */
-async function renderYear() {
+async function renderYear(sim) {
   const [idx, imgs, ap, cl] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json"), getJSON(`data/${year}/apuracao.json`).catch(() => null), getJSON(`data/${year}/classificacao.json`).catch(() => null)]);
   const fotos = imgs[year] || {};
   document.title = `Carnaval ${anoNum(year)} · Acervo Carnaval`;
@@ -422,6 +423,14 @@ async function renderYear() {
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
   const temRes = temResultado(cl);
   const datas = idx.noites.map(dataNoite).filter(t => t != null);
+  /* apuração ao vivo: depois do primeiro desfile e antes do resultado oficial entrar no acervo */
+  let aoVivo = null;
+  if (sim && ap) aoVivo = simulacaoAoVivo(ap, idx);
+  else if (!ap && !temRes && datas.length && diasAte(Math.min(...datas)) <= 0) {
+    const url = `data/${year}/aovivo.json`;
+    const av0 = await fetch(`${url}?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+    if (av0) aoVivo = () => fetch(`${url}?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null);
+  }
   let cdAno = "";
   if (datas.length && !temRes) {
     const d0 = diasAte(Math.min(...datas)), dN = diasAte(Math.max(...datas)), iH = datas.findIndex(t => diasAte(t) === 0);
@@ -461,8 +470,11 @@ async function renderYear() {
       </div>
     </details>`).join("")}
   </section>
-  ${ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : idx.previa ? `<section class="bloco resultado"><h2 class="bloco-tit">Classificação final</h2><p class="empty">Em breve. A apuração acontece depois dos desfiles.</p></section>` : ""}`;
-  if (ap) ligarBump();
+  ${aoVivo ? `<section class="av"></section>` : ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : idx.previa ? `<section class="bloco resultado"><h2 class="bloco-tit">Classificação final</h2><p class="empty">Em breve. A apuração acontece depois dos desfiles${SPde(year) || compIdx(year) ? "" : ", e esta página vai acompanhar a leitura das notas ao vivo, com o gráfico andando quesito a quesito"}.</p>${SPde(year) || compIdx(year) ? "" : `<p><a class="pill" href="#/${+anoNum(year) - 1}/ao-vivo">Ver como vai funcionar, com a apuração de ${+anoNum(year) - 1}</a></p>`}</section>` : ""}`;
+  if (aoVivo) ligarAoVivo(idx, fotos, aoVivo, !!sim);
+  else if (ap) ligarBump();
+  if (sim) requestAnimationFrame(() => app.querySelector(".av")?.scrollIntoView({ block: "start" }));
+  else
   window.scrollTo(0, 0);
 }
 
@@ -989,7 +1001,7 @@ function historicoHTML(slug, l, cor, anos) {
 }
 
 /* animação: as linhas são desenhadas quesito a quesito, com o escudo de cada escola andando na ponta */
-function animarBump(svg) {
+function animarBump(svg, desde = 0) {
   const x0 = +svg.dataset.x0, step = +svg.dataset.step, nq = +svg.dataset.nq;
   const rev = svg.querySelector(".b-rev"), etapa = app.querySelector(".bump-etapa"), replay = app.querySelector(".bump-replay");
   const esc_ = [...svg.querySelectorAll(".b-esc")].map(g => ({ head: g.querySelector(".b-head"), ys: g.dataset.ys.split(",").map(Number) }));
@@ -1003,12 +1015,13 @@ function animarBump(svg) {
   const rotulo = (k) => { etapa.innerHTML = `<strong>${esc(Q[k] || "")}</strong> · ${k + 1} de ${nq}`; };
   if (svg.__raf) cancelAnimationFrame(svg.__raf);
   svg.classList.add("anim"); replay.hidden = true;
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { desenhar(nq - 1); svg.classList.remove("anim"); etapa.textContent = ""; return; }
-  desenhar(0); rotulo(0);
-  const seg = MOVE + PAUSA, total = INICIO + (nq - 1) * seg; let t0 = null;
+  if (nq < 2 || matchMedia("(prefers-reduced-motion: reduce)").matches) { if (nq < 2) { rev.setAttribute("width", x0 + 1); esc_.forEach(e => e.head.setAttribute("transform", `translate(${x0} ${e.ys[0]})`)); } else desenhar(nq - 1); svg.classList.remove("anim"); etapa.textContent = ""; return; }
+  desde = Math.max(0, Math.min(desde, nq - 1));
+  desenhar(desde); rotulo(desde);
+  const seg = MOVE + PAUSA, ini = desde ? 0 : INICIO; let t0 = null;
   const quadro = (now) => {
     if (!svg.isConnected) return;
-    t0 ??= now; const el = now - t0 - INICIO;
+    t0 ??= now; const el = now - t0 - ini + desde * seg;
     if (el < 0) { svg.__raf = requestAnimationFrame(quadro); return; }
     const k = Math.floor(el / seg), r = el - k * seg;
     if (el >= (nq - 1) * seg) { desenhar(nq - 1); rotulo(nq - 1); svg.classList.remove("anim"); replay.hidden = false; return; }
@@ -1019,15 +1032,15 @@ function animarBump(svg) {
   svg.__raf = requestAnimationFrame(quadro);
 }
 
-function ligarBump() {
+function ligarBump(desde = 0, agora = false) {
   const svg = app.querySelector(".bump"); if (!svg) return;
-  /* começa sozinho quando o gráfico aparece na tela */
-  const x0 = +svg.dataset.x0;
-  svg.querySelector(".b-rev").setAttribute("width", x0 + 1);
-  svg.querySelectorAll(".b-esc").forEach(g => { const y = g.dataset.ys.split(",")[0]; g.querySelector(".b-head").setAttribute("transform", `translate(${x0} ${y})`); });
+  /* começa sozinho quando o gráfico aparece na tela; ao vivo, anima só o trecho novo (a partir do quesito "desde") */
+  const x0 = +svg.dataset.x0, step = +svg.dataset.step;
+  svg.querySelector(".b-rev").setAttribute("width", x0 + desde * step + 1);
+  svg.querySelectorAll(".b-esc").forEach(g => { const y = g.dataset.ys.split(",")[desde]; g.querySelector(".b-head").setAttribute("transform", `translate(${x0 + desde * step} ${y})`); });
   svg.classList.add("anim");
-  const io = new IntersectionObserver((ents) => { if (ents.some(e => e.isIntersecting)) { io.disconnect(); animarBump(svg); } }, { threshold: .45 });
-  io.observe(svg);
+  if (desde || agora) animarBump(svg, desde);
+  else { const io = new IntersectionObserver((ents) => { if (ents.some(e => e.isIntersecting)) { io.disconnect(); animarBump(svg); } }, { threshold: .45 }); io.observe(svg); }
   app.querySelector(".bump-replay").addEventListener("click", () => animarBump(svg));
   const out = app.querySelector(".bump-resumo");
   let fixo = null;
@@ -1044,6 +1057,137 @@ function ligarBump() {
     svg.addEventListener("pointerleave", () => marcar(fixo));
     app.querySelectorAll(".ranking [data-bump]").forEach(a => { a.addEventListener("pointerenter", () => !fixo && marcar(a.dataset.bump)); a.addEventListener("pointerleave", () => marcar(fixo)); });
   }
+}
+
+/* ---------- apuração ao vivo ----------
+   data/<ano>/aovivo.json, atualizado durante a leitura das notas:
+   { aoVivo, atualizado (ISO), encerrado, jurados, regra ("descarte"|"descarte2"|"soma"), quesitos e curtos (na ordem de leitura),
+     desempate (índices), fonte, escolas: { slug: { notas: [[notas do 1º quesito lido], [...]] } }, penalidades: { slug: pontos } }
+   A página consulta o arquivo a cada 30 s; o gráfico anda até o último quesito lido. Em #/<ano>/ao-vivo, simulação com uma apuração já encerrada. */
+const AV_INTERVALO = 30000;
+const somaQ = (ns, nj, regra) => {
+  if (!ns || !ns.length) return 0;
+  const tot = ns.reduce((a, b) => a + b, 0);
+  if (regra === "soma" || ns.length < nj) return tot;
+  const lo = ns.indexOf(Math.min(...ns)); let d = ns[lo];
+  if (regra === "descarte2") { const hi = ns.findIndex((v, i) => i !== lo && v === Math.max(...ns)); d += ns[hi]; }
+  return Math.round((tot - d) * 100) / 100;
+};
+function estadoAoVivo(av) {
+  const nj = av.jurados || 4, regra = av.regra || "descarte", slugs = Object.keys(av.escolas), nq = av.quesitos.length;
+  const nNotas = (s, q) => ((av.escolas[s].notas || [])[q] || []).length;
+  let lidos = 0; while (lidos < nq && slugs.every(s => nNotas(s, lidos) >= nj)) lidos++;
+  const parcial = lidos < nq && slugs.some(s => nNotas(s, lidos) > 0);
+  /* posições e gráfico só mudam com o quesito inteiro lido: no meio de um quesito, quem já teve as notas lidas estaria 30 pontos à frente das outras */
+  const passos = lidos;
+  const ap = { quesitos: av.quesitos.slice(0, passos), desempate: (av.desempate || []).filter(i => i < passos),
+    escolas: Object.fromEntries(slugs.map(s => [s, { totais: Array.from({ length: passos }, (_, q) => somaQ((av.escolas[s].notas || [])[q], nj, regra)) }])) };
+  const lidasNoAtual = parcial ? slugs.filter(s => nNotas(s, lidos) >= nj).length : 0;
+  const atual = parcial ? Object.fromEntries(slugs.filter(s => nNotas(s, lidos) > 0).map(s => [s, { soma: somaQ(av.escolas[s].notas[lidos], nj, regra), completa: nNotas(s, lidos) >= nj }])) : {};
+  const notasLidas = slugs.reduce((t, s) => t + (av.escolas[s].notas || []).reduce((a, ns) => a + (ns || []).length, 0), 0);
+  return { ap, passos, lidos, parcial, lidasNoAtual, atual, nEsc: slugs.length, nq, notasLidas };
+}
+function aoVivoHTML(av, idx, fotos, sim) {
+  const st = estadoAoVivo(av), { ap, passos, nq } = st;
+  const escolas = Object.fromEntries(idx.noites.flatMap(n => n.escolas).map(e => [e.slug, e]));
+  const ordemDesfile = {}; idx.noites.forEach((n, ni) => n.escolas.forEach((e, k) => { ordemDesfile[e.slug] = ni * 100 + (e.ordem || k + 1); }));
+  Object.keys(av.escolas).forEach((s, k) => { if (ordemDesfile[s] == null) ordemDesfile[s] = 900 + k; });
+  const curto = (s) => NOME_CURTO[s] || CURTO[s] || (escolas[s] || {}).nome || s;
+  const pen = av.penalidades || {};
+  const et = passos ? etapasApuracao(ap, ordemDesfile) : [];
+  const ult = et[passos - 1], ant = et[passos - 2];
+  const ordem = ult ? ult.ord : Object.keys(av.escolas).sort((a, b) => ordemDesfile[a] - ordemDesfile[b]);
+  const hora = av.atualizado ? new Date(av.atualizado).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit" }) : "";
+  const estado = av.encerrado ? `<span class="av-sel fim">Apuração encerrada</span>`
+    : `<span class="av-sel"><i></i>${sim ? "Simulação" : "Ao vivo"}</span>${hora && !sim ? `<span class="av-hora">atualizado às ${hora}</span>` : ""}`;
+  const etapa = !passos && !st.parcial ? `A leitura das notas ainda não começou. Esta página se atualiza sozinha.`
+    : st.parcial ? `Lendo <strong>${esc(av.quesitos[st.lidos])}</strong>, quesito ${st.lidos + 1} de ${nq} · ${st.lidasNoAtual} de ${st.nEsc} escolas`
+    : st.lidos < nq ? `<strong>${esc(av.quesitos[st.lidos - 1])}</strong> lido · ${st.lidos} de ${nq} quesitos` : `Todos os ${nq} quesitos lidos`;
+  const linhas = ordem.map((s, i) => {
+    const info = escolas[s] || { nome: s }, esc1 = (fotos[s] || {}).escudo;
+    const pts = ult ? Math.round((ult.pts[s] - (pen[s] || 0)) * 100) / 100 : null;
+    const d = ult && ant ? ant.pos[s] - ult.pos[s] : 0;
+    const seta = d > 0 ? `<span class="av-d sobe" title="Subiu ${d}">▲${d}</span>` : d < 0 ? `<span class="av-d desce" title="Caiu ${-d}">▼${-d}</span>` : `<span class="av-d"></span>`;
+    return `<li><a class="r-row" href="#/${year}/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
+      <span class="r-pos">${ult ? `${i + 1}º` : "–"}</span>
+      ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
+      <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${pts != null ? `${fmtPts(pts)} pontos` : `${ordemDesfile[s] % 100}ª a desfilar`}${pen[s] ? ` · −${fmtPts(pen[s])} de penalidade` : ""}${st.parcial ? (st.atual[s] ? ` · <b class="av-q">${esc((av.curtos || av.quesitos)[st.lidos])}: ${st.atual[s].completa ? fmtPts(st.atual[s].soma) : "lendo…"}</b>` : "") : ""}</span></span>
+      ${seta}
+    </a></li>`;
+  }).join("");
+  /* gráfico: o eixo já mostra todos os quesitos; a linha anda até o último lido */
+  let grafico = "";
+  if (passos) {
+    const n = ordem.length;
+    const W = Math.round(Math.min(760, Math.max(320, larguraUtil() - 8))), estreito = W < 520;
+    const padL = estreito ? 34 : 46, padR = estreito ? 112 : 140, padT = 18, rowH = estreito ? 30 : 34, H = padT + (n - 1) * rowH + (estreito ? 84 : 72);
+    const stepX = (W - padL - padR) / (nq - 1), X = (k) => padL + k * stepX, Y = (p) => padT + (p - 1) * rowH;
+    const rh = estreito ? 9 : 11;
+    const lines = ordem.map(s => {
+      const info = escolas[s] || {}, cor = corLinha(s, info.cores), esc1 = (fotos[s] || {}).escudo;
+      const d = et.map((e, k) => (k ? "L" : "M") + X(k).toFixed(1) + " " + Y(e.pos[s])).join(" ");
+      const dots = et.map((e, k) => `<circle cx="${X(k).toFixed(1)}" cy="${Y(e.pos[s])}" r="3.4"><title>${esc(info.nome)} · depois de ${esc(av.quesitos[k])}: ${e.pos[s]}º, ${fmtPts(e.pts[s])} pts</title></circle>`).join("");
+      const pf = ult.pos[s];
+      return `<g class="b-esc" data-bump="${s}" data-ys="${et.map(e => Y(e.pos[s])).join(",")}" style="--sc1:${cor}" tabindex="0">
+        <g class="b-trilha" clip-path="url(#b-rev)"><path class="b-hit" d="${d}"/><path class="b-line" d="${d}"/>${dots}</g>
+        <g class="b-head" transform="translate(${X(passos - 1)} ${Y(pf)})"><circle class="b-ring" r="${rh + 1.5}"/>${esc1 ? `<clipPath id="bh-${s}"><circle r="${rh}"/></clipPath><image href="${esc(esc1)}" x="${-rh}" y="${-rh}" width="${2 * rh}" height="${2 * rh}" clip-path="url(#bh-${s})" preserveAspectRatio="xMidYMid meet"/>` : ""}</g>
+        <text class="b-nome" x="${X(passos - 1) + rh + 6}" y="${Y(pf) + 4}">${pf}º ${esc(curto(s))}</text>
+      </g>`;
+    }).join("");
+    const eixo = (av.curtos || av.quesitos).map((q, k) => `<text class="b-eixo${k >= passos ? " futuro" : ""}" x="${X(k) + 4}" y="${Y(n) + 18}" transform="rotate(${estreito ? -55 : -35} ${X(k) + 4} ${Y(n) + 18})"><title>${esc(av.quesitos[k])}</title>${esc(q)}</text>`).join("");
+    const grade = av.quesitos.map((_, k) => `<line class="b-grade${k >= passos ? " futuro" : ""}" x1="${X(k)}" x2="${X(k)}" y1="${padT - 8}" y2="${Y(n) - rowH + 8}"/>`).join("");
+    window.__bumpResumo = Object.fromEntries(ordem.map(s => { const ps = et.map(e => e.pos[s]);
+      return [s, `<strong>${esc((escolas[s] || {}).nome || s)}</strong>: ${ps[0]}º depois de ${esc(av.quesitos[0])}; agora em ${ps[passos - 1]}º. Melhor posição até aqui: ${Math.min(...ps)}º.`]; }));
+    window.__bumpQuesitos = av.quesitos;
+    grafico = `<h3 class="sub-h">Gráfico</h3>
+    <p class="small-lead">Posição de cada escola depois de cada quesito, na ordem da leitura. A linha anda quando todas as escolas tiverem as notas do quesito lidas. Toque numa escola para destacar a trajetória dela.</p>
+    <div class="bump-wrap"><svg class="bump ao-vivo${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${passos}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
+    <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>
+    <p class="bump-resumo" aria-live="polite"></p>`;
+  }
+  return `<section class="bloco resultado av" data-passos="${passos}">
+    <div class="av-top">${estado}</div>
+    <h2 class="bloco-tit">Apuração${av.encerrado ? "" : " ao vivo"}</h2>
+    <p class="av-etapa" aria-live="polite">${etapa}</p>
+    <ol class="ranking">${linhas}</ol>
+    ${grafico}
+    <p class="fonte">${sim ? `Simulação com as notas reais da apuração de ${anoNum(year)}, lidas uma escola por vez. ` : ""}${av.fonte ? `Fonte: ${esc(av.fonte)}. ` : ""}A classificação considera os quesitos já lidos por inteiro. O resultado oficial é o mapa de notas da liga.</p>
+  </section>`;
+}
+/* liga a seção ao vivo: desenha, anima só o trecho novo e busca atualizações */
+function ligarAoVivo(idx, fotos, fonte, sim) {
+  let ultimo = "", passosAntes = 0;
+  const desenhar = (av) => {
+    const chave = JSON.stringify(av.escolas) + av.encerrado; if (chave === ultimo) return; ultimo = chave;
+    const velho = app.querySelector(".av"); if (!velho) return false;
+    const y = window.scrollY, foco = velho.querySelector(".bump.foco .b-esc.on");
+    velho.outerHTML = aoVivoHTML(av, idx, fotos, sim);
+    window.scrollTo(0, y);
+    const svg = app.querySelector(".av .bump"), passos = +app.querySelector(".av").dataset.passos;
+    if (svg) { ligarBump(!passosAntes ? 0 : Math.min(passosAntes, passos) - 1, passosAntes > 0); if (foco) svg.querySelector(`.b-esc[data-bump="${foco.dataset.bump}"]`)?.dispatchEvent(new MouseEvent("click", { bubbles: true })); }
+    passosAntes = passos;
+  };
+  const tick = async () => {
+    if (!app.querySelector(".av")) return clearInterval(timer);
+    try { const av = await fonte(); if (av) desenhar(av); if (av && av.encerrado) clearInterval(timer); } catch (e) {}
+  };
+  const timer = setInterval(tick, sim ? 900 : AV_INTERVALO);
+  tick();
+}
+/* simulação: revela a apuração encerrada de um ano, uma escola por vez em cada quesito */
+function simulacaoAoVivo(apu, idx) {
+  const slugs = Object.keys(apu.escolas), nq = apu.quesitos.length, nj = apu.jurados || 4;
+  let passo = 0; const total = nq * slugs.length;
+  /* as notas são lidas na ordem dos desfiles */
+  const od = {}; idx.noites.forEach((n, ni) => n.escolas.forEach((e, k) => { od[e.slug] = ni * 100 + (e.ordem || k + 1); }));
+  const ordem = slugs.slice().sort((a, b) => (od[a] ?? 999) - (od[b] ?? 999));
+  return async () => {
+    if (passo > total) return null;
+    const esc_ = Object.fromEntries(slugs.map(s => [s, { notas: [] }]));
+    for (let i = 0; i < passo; i++) { const q = Math.floor(i / slugs.length), s = ordem[i % slugs.length]; esc_[s].notas[q] = apu.escolas[s].notas[q]; }
+    passo++;
+    return { aoVivo: true, encerrado: passo > total, jurados: nj, regra: apu.regra || "descarte", quesitos: apu.quesitos, curtos: apu.curtos, desempate: apu.desempate, escolas: esc_ };
+  };
 }
 
 /* ---------- escola ---------- */

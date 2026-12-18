@@ -687,3 +687,19 @@ div.palp-slot{cursor:default}
 .lyrics+.colab{margin-top:18px}
 .esc-arte{font-size:.9rem;color:var(--muted);margin:0 0 22px}.esc-arte a{color:var(--ink);font-weight:600}
 .pn a.pn-a{justify-content:flex-start;text-align:left}.pn a>span,.pn a>div{min-width:0}
+/* apuração ao vivo */
+.av-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+.av-sel{display:inline-flex;align-items:center;gap:7px;background:#c8102e;color:#fff;font-weight:700;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px}
+.av-sel i{width:8px;height:8px;border-radius:50%;background:#fff;animation:av-pulso 1.4s ease-in-out infinite}
+.av-sel.fim{background:var(--ink);color:var(--bg)}
+.av-hora{font-size:.8rem;color:var(--muted)}
+@keyframes av-pulso{50%{opacity:.25}}
+@media (prefers-reduced-motion:reduce){.av-sel i{animation:none}}
+.av-etapa{font-size:.95rem;color:var(--muted);margin:0 0 14px}.av-etapa strong{color:var(--ink)}
+.av-d{min-width:34px;text-align:right;font-size:.78rem;font-weight:700;font-variant-numeric:tabular-nums}
+.av-d.sobe{color:#0a7d3b}.av-d.desce{color:#c8102e}
+[data-tema=escuro] .av-d.sobe{color:#4fd27f}[data-tema=escuro] .av-d.desce{color:#ff5a6e}
+.av .ranking li{transition:transform .4s}
+.b-eixo.futuro{opacity:.45}.b-grade.futuro{stroke-dasharray:3 4}
+.b-esc circle.b-parc{fill:var(--bg)!important;stroke:var(--sc1)!important;stroke-width:1.8!important}
+.av-q{font-weight:600;color:var(--ink)}.av-esp{opacity:.7}
