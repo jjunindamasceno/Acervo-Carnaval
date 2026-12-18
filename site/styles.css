@@ -688,6 +688,7 @@ div.palp-slot{cursor:default}
 .colab p{margin:0 0 14px;font-size:.93rem;color:#4b463d;text-indent:0;padding:0}
 .colab .bt{display:inline-block;background:#16140f;color:#fff;border-radius:999px;padding:10px 18px;font-weight:600;font-size:.9rem;text-decoration:none}
 .lyrics+.colab{margin-top:18px}
+.estrofe-pede{margin:14px 0 0;font-size:.88rem;color:var(--muted)}.estrofe-pede a{color:inherit;font-weight:600}
 .esc-arte{font-size:.9rem;color:var(--muted);margin:0 0 22px}.esc-arte a{color:var(--ink);font-weight:600}
 .pn a.pn-a{justify-content:flex-start;text-align:left}.pn a>span,.pn a>div{min-width:0}
 /* apuração ao vivo */
