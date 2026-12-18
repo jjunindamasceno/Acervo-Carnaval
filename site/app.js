@@ -154,6 +154,11 @@ const seloNoite = (n, temRes) => { const t = dataNoite(n); if (t == null) return
   if (d === 0) return `<span class="selo hoje">hoje</span>`;
   return temRes ? "" : `<span class="selo apur">aguardando apuração</span>`; };
 const temResultado = cl => !!cl && (Array.isArray(cl) ? cl.length > 0 : Object.keys(cl).some(k => !k.startsWith("_")));
+/* no app instalado do iPhone o arquivo de calendário abre numa janela interna que fica em branco:
+   lá ele vai para o Safari de verdade (x-safari-https, iOS 17+), que oferece "Adicionar tudo" ao Calendário */
+document.addEventListener("click", ev => { const a = ev.target.closest("a[data-ics]"); if (!a) return;
+  const iosApp = navigator.standalone === true || (/iP(hone|ad|od)/.test(navigator.userAgent) && matchMedia("(display-mode: standalone)").matches);
+  if (iosApp) { ev.preventDefault(); location.href = "x-safari-" + a.href; } });
 /* lembretes no calendário: a pessoa escolhe a cidade (arquivos gerados por tools/lembretes.py) */
 function lembretesHTML(chaves, idxs, prox) {
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
@@ -162,7 +167,7 @@ function lembretesHTML(chaves, idxs, prox) {
   const op = [["Rio de Janeiro", String(prox), "lembretes-rio.ics"], ["São Paulo", `sp-${prox}`, "lembretes-sp.ics"]].filter(([, k]) => estreia(k));
   if (!op.length) return "";
   return `<div class="cd-lembrete"><p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><b>Lembretes no calendário</b></p>
-    <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" target="_blank" rel="noopener">${n}<small>${estreia(k)}</small></a>`).join("")}</div></div>`;
+    <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" data-ics>${n}<small>${estreia(k)}</small></a>`).join("")}</div></div>`;
 }
 /* bloco da tela inicial: conta até o primeiro desfile do próximo carnaval cadastrado (todas as divisões das duas cidades) */
 async function contagemInicio(anos) {
