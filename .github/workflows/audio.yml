@@ -93,7 +93,9 @@ jobs:
           for d in baixados/audio-json-*; do a=${d#baixados/audio-json-}; cp "$d/audio.json" "site/data/$a/audio.json"; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/*/audio.json
+          sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
+          python3 tools/intro_audio.py site   # primeiros 30 s de cada narração no próprio site (tocam na hora)
+          git add site/data/*/audio.json site/audio/intro
           git diff --cached --quiet && exit 0
           git commit -m "Narrações em áudio: $(ls baixados | sed 's/audio-json-//' | sort | tr '\n' ' ' | cut -c1-200)"
           git pull --rebase -q && git push
