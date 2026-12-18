@@ -598,7 +598,7 @@ div.palp-slot{cursor:default}
 .cdg{position:relative;margin:4px 0 30px;padding:22px 0 0}
 .cdg::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;border-radius:2px;background:linear-gradient(90deg,#d6a419,#d6457a,#2457c5,#0e8a4f,#c8102e)}
 .cdg .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
-.cdg .linha{display:flex;align-items:baseline;gap:12px;margin:6px 0 14px}
+.cdg .linha{display:flex;align-items:baseline;gap:12px;margin:0 0 14px}
 .cdg .n{font-family:var(--serif);font-weight:700;font-size:4.6rem;line-height:.9;letter-spacing:-.04em}
 .cdg .t{color:var(--muted);font-size:.98rem;line-height:1.35}
 .cdg .t b{color:var(--ink);font-weight:600}

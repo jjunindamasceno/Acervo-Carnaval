@@ -133,10 +133,10 @@ async function contagemInicio(anos) {
   if (!dias.length || diasAte(dias[dias.length - 1]) < 0) return "";
   const d0 = diasAte(dias[0]), iHoje = dias.findIndex(t => diasAte(t) === 0);
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
-  const topo = d0 > 0 ? `<span class="n">${d0}</span><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval</span>`
+  const topo = d0 > 0 ? `<span class="n">${d0}</span><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
     : iHoje >= 0 ? `<span class="n">Hoje</span><span class="t"><b>${iHoje + 1}º dia de carnaval</b></span>`
     : `<span class="t"><b>Carnaval em andamento</b></span>`;
-  return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="k">Carnaval ${prox}</div><div class="linha">${topo}</div>
+  return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="linha">${topo}</div>
     <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t); return `<li class="${d < 0 ? "passou" : d === 0 ? "hoje" : ""}">${SEM[x.getUTCDay()]}<b>${x.getUTCDate()}</b>${MES[x.getUTCMonth()]}</li>`; }).join("")}</ol></section>`;
 }
 
