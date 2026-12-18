@@ -25,7 +25,7 @@
   function mostra() {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.querySelector(".abertura")) return;
     var pgs = "";
-    for (var i = 0; i < 11; i++) pgs += '<i style="--c:' + cores[i % 6] + ';--r:' + (-75 + i * 15) + 'deg;--d:' + (0.45 + Math.abs(i - 5) * 0.045).toFixed(2) + 's"></i>';
+    for (var i = 0; i < 11; i++) pgs += '<i style="--c:' + cores[i % 6] + ';--r:' + (-75 + i * 15) + 'deg;--d:' + (0.45 + Math.abs(i - 5) * 0.045).toFixed(2) + 's;z-index:' + (10 - Math.abs(i - 5)) + '"></i>';
     var el = document.createElement("div"); el.className = "abertura"; el.setAttribute("aria-hidden", "true");
     el.innerHTML = '<div class="ab-leque">' + pgs + '</div><div class="ab-nome">Acervo <em>Carnaval</em></div>';
     document.body.appendChild(el);
