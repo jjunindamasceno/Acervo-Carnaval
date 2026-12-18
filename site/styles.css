@@ -939,3 +939,16 @@ a.quadra svg{flex:none}
 .rx-anos.vazio{color:var(--muted)}
 .jr-det li.falta span,.jr-det li.falta b{color:var(--muted)}
 .jr-ir{margin:0;padding:0 12px 12px 56px;font-size:.85rem}
+
+/* abertura do app: o nome sobe e o leque de páginas abre atrás dele */
+.abertura{position:fixed;inset:0;z-index:9999;background:var(--bg);display:grid;place-items:center;cursor:pointer;transition:opacity .45s ease,transform .45s ease}
+.abertura.fim{opacity:0;transform:scale(1.04);pointer-events:none}
+.ab-leque{position:absolute;left:50%;top:50%;width:0;height:0}
+.ab-leque i{position:absolute;left:-15px;bottom:0;width:30px;height:min(34vw,150px);border-radius:15px 15px 4px 4px;background:var(--c);opacity:0;transform-origin:50% 100%;transform:rotate(0) scaleY(.15);animation:abLeque .75s cubic-bezier(.3,1.35,.5,1) forwards;animation-delay:var(--d)}
+@keyframes abLeque{0%{opacity:.9;transform:rotate(0) scaleY(.15)}100%{opacity:.78;transform:rotate(var(--r)) scaleY(1)}}
+.ab-nome{position:relative;font-family:var(--serif);font-weight:800;font-size:clamp(30px,9vw,44px);letter-spacing:-.01em;color:var(--ink);white-space:nowrap;padding:10px 22px;
+  opacity:0;transform:translateY(40px);animation:abNome .55s .05s cubic-bezier(.2,.8,.2,1) forwards}
+.ab-nome::before{content:"";position:absolute;inset:-14px -26px;z-index:-1;border-radius:50%;background:radial-gradient(closest-side,var(--bg) 62%,color-mix(in srgb,var(--bg) 80%,transparent) 80%,transparent)}
+.ab-nome em{font-style:normal;font-weight:600;color:var(--muted)}
+@keyframes abNome{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.abertura{display:none}}
