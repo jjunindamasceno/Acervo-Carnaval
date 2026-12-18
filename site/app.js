@@ -113,6 +113,33 @@ document.addEventListener("pointerdown", ev => {
   if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
 }, { passive: true });
 
+/* ---------- contagem regressiva: datas das noites nos index.json, dia contado no horário de Brasília ---------- */
+const hojeBR = () => { const [a, m, d] = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(new Date()).split("-").map(Number); return Date.UTC(a, m - 1, d); };
+const dataNoite = n => { const m = /(\d{2})\/(\d{2})\/(\d{4})/.exec((n && n.nome) || ""); return m ? Date.UTC(+m[3], m[2] - 1, +m[1]) : null; };
+const diasAte = t => Math.round((t - hojeBR()) / 864e5);
+const nDias = d => `${d} ${d === 1 ? "dia" : "dias"}`;
+const seloNoite = (n, temRes) => { const t = dataNoite(n); if (t == null) return ""; const d = diasAte(t);
+  if (d > 1) return `<span class="selo">em ${nDias(d)}</span>`;
+  if (d === 1) return `<span class="selo">amanhã</span>`;
+  if (d === 0) return `<span class="selo hoje">hoje</span>`;
+  return temRes ? "" : `<span class="selo apur">aguardando apuração</span>`; };
+const temResultado = cl => !!cl && (Array.isArray(cl) ? cl.length > 0 : Object.keys(cl).some(k => !k.startsWith("_")));
+/* bloco da tela inicial: conta até o primeiro desfile do próximo carnaval cadastrado (todas as divisões das duas cidades) */
+async function contagemInicio(anos) {
+  const prox = Math.max(...anos.map(a => +String(a).slice(-4)));
+  const chaves = anos.filter(a => String(a).endsWith(String(prox)));
+  const idxs = await Promise.all(chaves.map(k => getJSON(`data/${k}/index.json`).catch(() => null)));
+  const dias = [...new Set(idxs.flatMap(i => i ? i.noites.map(dataNoite) : []).filter(t => t != null))].sort((a, b) => a - b);
+  if (!dias.length || diasAte(dias[dias.length - 1]) < 0) return "";
+  const d0 = diasAte(dias[0]), iHoje = dias.findIndex(t => diasAte(t) === 0);
+  const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+  const topo = d0 > 0 ? `<span class="n">${d0}</span><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval</span>`
+    : iHoje >= 0 ? `<span class="n">Hoje</span><span class="t"><b>${iHoje + 1}º dia de carnaval</b></span>`
+    : `<span class="t"><b>Carnaval em andamento</b></span>`;
+  return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="k">Carnaval ${prox}</div><div class="linha">${topo}</div>
+    <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t); return `<li class="${d < 0 ? "passou" : d === 0 ? "hoje" : ""}">${SEM[x.getUTCDay()]}<b>${x.getUTCDate()}</b>${MES[x.getUTCMonth()]}</li>`; }).join("")}</ol></section>`;
+}
+
 /* ---------- tela inicial ---------- */
 const clearSchoolColors = () => { document.body.style.removeProperty("--c1"); document.body.style.removeProperty("--on-c1"); };
 const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true">
@@ -164,10 +191,12 @@ function festa() {
 async function renderLanding(anos) {
   document.title = "Acervo Carnaval";
   clearSchoolColors();
+  const cd = await contagemInicio(anos).catch(() => "");
   app.innerHTML = `
   <section class="welcome inicio">
     ${festa()}
   </section>
+  ${cd}
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
     ${CIDADES.map(c => `
@@ -347,19 +376,28 @@ async function renderYear() {
   document.title = `Carnaval ${anoNum(year)} · Acervo Carnaval`;
   clearSchoolColors();
   const total = idx.noites.reduce((a, n) => a + n.escolas.length, 0);
+  const temRes = temResultado(cl);
+  const datas = idx.noites.map(dataNoite).filter(t => t != null);
+  let cdAno = "";
+  if (datas.length && !temRes) {
+    const d0 = diasAte(Math.min(...datas)), dN = diasAte(Math.max(...datas)), iH = datas.findIndex(t => diasAte(t) === 0);
+    if (d0 > 0) cdAno = `<div class="cd-ano"><b>${d0}</b><span>${d0 === 1 ? "dia" : "dias"} para o primeiro<br>desfile de ${anoNum(year)}</span></div>`;
+    else if (iH >= 0) cdAno = `<div class="cd-ano"><b>Hoje</b><span>${iH + 1}ª noite<br>de desfiles</span></div>`;
+    else if (dN < 0) cdAno = `<p class="ano-nota">Desfiles encerrados. Aguardando a apuração.</p>`;
+  }
   app.innerHTML = `
   <section class="year-head">
     <div class="crumbs">${trilhaAno(year, false)}</div>
     <h1>Carnaval ${anoNum(year)}${compIdx(year) ? ` <span class="h1-comp">${esc(compDe(year).nome)}</span>` : ""}</h1>
     ${compIdx(year) && !/^Segunda divisão/.test(idx.nota || "") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
-    ${idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : ""}
+    ${cdAno && /^Em breve\.?$/.test(idx.nota || "") ? cdAno : idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : cdAno}
   </section>
   ${year === "2027" || year === "sp-2027" ? `<a class="palp-cta" href="#/palpite/${year === "2027" ? "rj" : "sp"}"><span class="k">Bolão 2027</span><strong>Quem vai ser campeã?</strong><span>Monte o seu ${year === "2027" ? "G6" : "G5"}, aposte ${year === "2027" ? "na rebaixada" : "nas rebaixadas"} e compartilhe entre os amigos →</span></a>` : ""}
   <section class="bloco">
     <h2 class="bloco-tit">Desfiles</h2>
     ${idx.noites.map(n => `
     <details class="sub">
-      <summary><span class="sub-tit"><strong>${esc(n.nome)}</strong><span>${n.escolas.length} escolas</span></span>
+      <summary><span class="sub-tit"><strong>${esc(n.nome)}</strong><span>${n.escolas.length} escolas</span>${seloNoite(n, temRes)}</span>
         <span class="sub-escudos" aria-hidden="true">${n.escolas.map(e => { const f = (fotos[e.slug] || {}).escudo; return f ? `<img src="${esc(f)}" alt="" loading="lazy">` : ""; }).join("")}</span>
         <span class="sub-chev" aria-hidden="true"></span></summary>
       <div class="sub-corpo">
@@ -449,7 +487,22 @@ async function renderPalpite(cid, cod) {
     window.scrollTo(0, 0); return;
   }
 
+  /* palpites fecham quando começa o primeiro desfile do Grupo Especial da cidade */
+  const fecha = Math.min(...idx.noites.map(dataNoite).filter(t => t != null)), dF = isFinite(fecha) ? diasAte(fecha) : 1;
+  const dataF = isFinite(fecha) ? `${new Date(fecha).getUTCDate()}/${new Date(fecha).getUTCMonth() + 1}` : "";
   const todos = pLoad();
+  if (dF <= 0) {
+    const meu = todos[cid] && todos[cid].top && pDecod(pCodigo(todos[cid], slugs), slugs, cfg);
+    app.innerHTML = `
+    <section class="year-head palp-head">
+      <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${cfg.ano}">${cfg.nome} 2027</a> › Bolão</div>
+      <h1>Bolão 2027</h1>
+      <p class="lead">Os palpites fecharam no primeiro desfile (${dataF}). ${meu ? "Este foi o seu:" : "Agora é torcer e esperar a apuração."}</p>
+      ${tabs}
+    </section>
+    ${meu ? `<section class="palp palp-ro"><div class="palp-board">${quadro(meu, true)}</div></section>` : ""}`;
+    window.scrollTo(0, 0); return;
+  }
   const st = todos[cid] && todos[cid].top ? todos[cid] : { top: Array(cfg.top).fill(null), cai: Array(cfg.cai).fill(null) };
   st.top = st.top.slice(0, cfg.top).map(s => porSlug[s] ? s : null); st.cai = st.cai.slice(0, cfg.cai).map(s => porSlug[s] ? s : null);
   while (st.top.length < cfg.top) st.top.push(null); while (st.cai.length < cfg.cai) st.cai.push(null);
@@ -464,6 +517,7 @@ async function renderPalpite(cid, cod) {
     <h1>Bolão 2027</h1>
     <p class="lead">Monte o ${cfg.topNome} ${cid === "rj" ? "do Rio" : "de São Paulo"} na ordem e aposte ${cfg.cai > 1 ? `nas ${cfg.cai} escolas que vão cair` : "na escola que vai cair"}. Depois é só compartilhar.</p>
     ${tabs}
+    ${dataF ? `<p class="palp-faltam"><i></i><span>Faltam <b>${nDias(dF)}</b> · palpites fecham no 1º desfile (${dataF})</span></p>` : ""}
   </section>
   <section class="palp">
     <div class="palp-board" id="palpBoard"></div>

@@ -1,6 +1,6 @@
 /* Abre-Alas Digital — visual minimalista; cada escola recebe as cores do pavilhão (--c1, --c2, --c3). */
-/* só a letra J vem da Literata (SIL OFL): o J da Fraunces tem gancho que desce da linha */
-@font-face{font-family:"J reto";src:url(fonts/j-reto.woff2?v=2) format("woff2");unicode-range:U+004A;font-weight:100 900;font-display:swap}
+/* só as letras J e j vêm da Literata (SIL OFL): o J e o j da Fraunces têm gancho */
+@font-face{font-family:"J reto";src:url(fonts/j-reto.woff2?v=3) format("woff2");unicode-range:U+004A,U+006A;font-weight:100 900;font-display:swap}
 :root{
   --bg:#f7f5f0; --paper:#ffffff; --ink:#16140f; --muted:#6f6a60; --line:#e4dfd4; --soft:#efebe3;
   --c1:#16140f; --c2:#16140f; --on-c1:#fff;
@@ -593,3 +593,27 @@ div.palp-slot{cursor:default}
 .palp-prox{position:sticky;top:70px;z-index:2;margin:0 0 10px;padding:8px 14px;border-radius:999px;background:var(--paper);border:1px solid var(--line);font-size:.88rem;display:inline-block}
 .palp-prox strong{font-weight:700}
 @media (min-width:761px){.palp-prox{position:static}}
+
+/* contagem regressiva: tela inicial, noites do ano e bolão */
+.cdg{position:relative;margin:4px 0 30px;padding:22px 0 0}
+.cdg::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;border-radius:2px;background:linear-gradient(90deg,#d6a419,#d6457a,#2457c5,#0e8a4f,#c8102e)}
+.cdg .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.cdg .linha{display:flex;align-items:baseline;gap:12px;margin:6px 0 14px}
+.cdg .n{font-family:var(--serif);font-weight:700;font-size:4.6rem;line-height:.9;letter-spacing:-.04em}
+.cdg .t{color:var(--muted);font-size:.98rem;line-height:1.35}
+.cdg .t b{color:var(--ink);font-weight:600}
+.cdg ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(54px,1fr));gap:6px;max-width:520px}
+.cdg li{text-align:center;padding:8px 0 7px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.cdg li b{display:block;font-family:var(--serif);font-size:1.35rem;letter-spacing:0;color:var(--ink);text-transform:none;line-height:1.15}
+.cdg li.passou{opacity:.45}
+.cdg li.hoje{background:#c8102e;border-color:#c8102e;color:#fff}.cdg li.hoje b{color:#fff}
+.sub-tit .selo{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#8a6d00;background:#f6ecc9;border-radius:99px;padding:2px 9px;margin-top:4px;width:max-content}
+.sub-tit .selo.hoje{background:#c8102e;color:#fff}
+.sub-tit .selo.apur{background:var(--soft);color:var(--muted)}
+:root[data-tema=escuro] .sub-tit .selo:not(.hoje):not(.apur){background:#3a3220;color:#e8c95c}
+.cd-ano{margin:14px 0 4px;display:flex;align-items:baseline;gap:10px}
+.cd-ano b{font-family:var(--serif);font-size:3.4rem;line-height:1;letter-spacing:-.03em}
+.cd-ano span{color:var(--muted);font-size:.95rem;line-height:1.35}
+.palp-faltam{display:flex;gap:8px;align-items:center;font-size:.82rem;color:var(--muted);margin:10px 0 0}
+.palp-faltam b{color:var(--ink)}
+.palp-faltam i{width:8px;height:8px;border-radius:50%;background:#c8102e;flex:none}
