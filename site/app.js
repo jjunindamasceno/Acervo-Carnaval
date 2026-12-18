@@ -133,7 +133,7 @@ async function route() {
 }
 window.addEventListener("hashchange", route);
 /* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
-const GC_CODIGO = "";
+const GC_CODIGO = "jjunindamasceno";
 function contarVisita() {
   if (!GC_CODIGO || location.hostname === "localhost") return;
   const caminho = "/" + location.hash.replace(/^#\/?/, "").split("/").slice(0, 3).join("/");
