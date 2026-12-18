@@ -1634,12 +1634,13 @@ const TABS = [
   ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
 ];
 async function renderSchool(slug, tab, item) {
-  const [e, links, imgs, audio, jurados, ix, classif] = await Promise.all([
+  const [e, links, imgs, audio, jurados, ix, classif, escK] = await Promise.all([
     getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json"),
     getJSON(`data/${year}/audio.json`).catch(() => ({})),
     getJSON(`data/${year}/jurados.json`).catch(() => null),
     getJSON(`data/${year}/index.json`),
     getJSON(`data/${year}/classificacao.json`).catch(() => ({})),
+    getJSON("data/escudo-k.json").catch(() => ({})),
   ]);
   const hist = await getJSON(`data/historico-${cidadeDoAno().slug}.json`).catch(() => ({}));
   e.audio = audio[slug] || {};
@@ -1674,7 +1675,7 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
-        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
+        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.escudo ? `<span class="logo-disco"${escK[e.fotos.escudo] ? ` style="--k:${escK[e.fotos.escudo]}"` : ""}><img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}"></span>` : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>

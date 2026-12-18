@@ -23,6 +23,7 @@ jobs:
           python3 tools/opcionais.py site
           python3 tools/busca.py site
           python3 tools/carnavalescos.py site
+          python3 tools/escudos_disco.py
           python3 tools/estatisticas.py site
       - uses: actions/upload-pages-artifact@v3
         with:
