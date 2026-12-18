@@ -49,7 +49,9 @@ def main():
     for c in arquivos():
         p = os.path.join(SITE, c)
         im = Image.open(p)
-        if im.width > im.height * 1.25: continue          # bandeira: fica como está
+        if im.width > im.height * 1.25:                   # imagem larga: bandeira de verdade fica como está;
+            a = im.convert("RGBA")                        # logo largo sem fundo (Portela, Porto da Pedra) segue
+            if sum(a.getpixel(q)[3] < 40 for q in [(0, 0), (a.width-1, 0), (0, a.height-1), (a.width-1, a.height-1)]) < 3: continue
         im, m, ref = mascara(im)
         w, h = im.size
         ys = [y for y in range(h) if any(m[y])]

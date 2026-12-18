@@ -51,9 +51,15 @@ const PAVILHAO = {
   "unidos-do-jacarezinho": ["#e85a9b", "#ffffff"],                    /* rosa e branco */
   "arranco": ["#1f4fa8", "#ffffff"],                                  /* azul e branco */
 };
-/* escola que só tem a bandeira (imagem larga, não um escudo redondo): a imagem ganha a classe "bandeira" e aparece maior */
+/* imagem larga no lugar do escudo: se tem fundo próprio é a bandeira da escola (classe "bandeira": moldura branca e sombra);
+   se o fundo é transparente é um logo largo, como o da Portela (classe "largo": solto, sem moldura) */
+const fundoTransparente = i => { try { const N = 32, c = document.createElement("canvas"); c.width = c.height = N;
+  const x = c.getContext("2d"); x.drawImage(i, 0, 0, N, N); const d = x.getImageData(0, 0, N, N).data;
+  let t = 0, n = 0; for (let k = 0; k < N; k++) for (const [px, py] of [[k, 0], [k, N - 1], [0, k], [N - 1, k]]) { n++; if (d[(py * N + px) * 4 + 3] < 40) t++; }
+  return t / n > 0.4; } catch (e) { return false; } };
 document.addEventListener("load", ev => { const i = ev.target;
-  if (i.tagName === "IMG" && i.matches(".logo,.t-escudo,.tit-escudo") && i.naturalWidth > i.naturalHeight * 1.25) i.classList.add("bandeira"); }, true);
+  if (i.tagName === "IMG" && i.matches(".logo,.t-escudo,.tit-escudo") && i.naturalWidth > i.naturalHeight * 1.25)
+    i.classList.add(fundoTransparente(i) ? "largo" : "bandeira"); }, true);
 /* barrinha ao lado do nome: com duas cores, a principal ocupa 60%; com três ou mais, partes iguais */
 const barraCores = c => c.length < 3 ? `linear-gradient(${c[0]} 0 60%,${c[1] || c[0]} 60%)`
   : `linear-gradient(${c.map((x, i) => `${x} ${(i * 100 / c.length).toFixed(1)}% ${((i + 1) * 100 / c.length).toFixed(1)}%`).join(",")})`;
