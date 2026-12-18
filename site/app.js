@@ -1125,18 +1125,20 @@ function fimEscola(e, slug, ix, imgs) {
   const outros = Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno() && imgs[a][slug] && imgs[a][slug].capa)
     .sort((x, y) => anoNum(y) - anoNum(x) || compIdx(x) - compIdx(y));
   const tit = encodeURIComponent(`${e.nome} ${anoNum(year)}: “${e.enredo}”`);
+  /* endereço da página estática do desfile: a prévia do WhatsApp mostra capa, título e resumo */
+  const urlDesfile = new URL(`d/${year}/${slug}/`, document.baseURI).href;
   const pedeArte = !e.fotos.capa ? `<p class="esc-arte">Não temos a arte do enredo deste desfile. <a href="${linkEnvio(e)}" target="_blank" rel="noopener">Tem? Envie para o acervo →</a></p>` : "";
   return `<section class="esc-fim">${pedeArte}
     <div class="esc-share"><p class="k">Compartilhar</p><div>
-      <a class="pill" data-share href="https://wa.me/?text=${tit}%20${encodeURIComponent(location.href.split("#")[0] + "#/" + year + "/" + slug)}" target="_blank" rel="noopener">WhatsApp</a>
-      <button type="button" class="pill" data-copia>Copiar link</button></div></div>
+      <a class="pill" data-share href="https://wa.me/?text=${tit}%20${encodeURIComponent(urlDesfile)}" target="_blank" rel="noopener">WhatsApp</a>
+      <button type="button" class="pill" data-copia="${esc(urlDesfile)}">Copiar link</button></div></div>
     ${outros.length > 1 ? `<p class="k">${esc(e.nome)} em outros carnavais</p><div class="esc-outros">${outros.map(a => `<a href="#/${a}/${slug}"${a === year ? ` aria-current="page"` : ""}><img loading="lazy" src="${esc(imgs[a][slug].capaM || imgs[a][slug].capa)}" alt="Arte de ${anoNum(a)}"><span>${anoNum(a)}${compIdx(a) ? "*" : ""}</span></a>`).join("")}</div>
     <p class="esc-ver"><a href="#/escola/${slug}">Títulos e todos os carnavais →</a></p>` : `<p class="esc-ver"><a href="#/escola/${slug}">Títulos e todos os carnavais da escola →</a></p>`}
     <nav class="pn">${nav(ant, "a")}${nav(prox, "p")}</nav>
   </section>`;
 }
 app.addEventListener("click", ev => { const b = ev.target.closest("[data-copia]"); if (!b) return;
-  const u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = "Link copiado"; setTimeout(() => b.textContent = "Copiar link", 1800); }).catch(() => prompt("Copie o link:", u)); });
+  const u = b.dataset.copia || location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = "Link copiado"; setTimeout(() => b.textContent = "Copiar link", 1800); }).catch(() => prompt("Copie o link:", u)); });
 
 const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">${ICON.play} <span>${label}</span></button>`;
 

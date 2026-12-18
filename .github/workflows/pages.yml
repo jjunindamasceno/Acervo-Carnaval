@@ -16,6 +16,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
+      - name: Páginas de cada desfile (Google e WhatsApp) e sitemap
+        run: |
+          pip install -q pillow
+          python3 tools/paginas.py site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
