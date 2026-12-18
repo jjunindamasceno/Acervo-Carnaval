@@ -1029,11 +1029,12 @@ main{overflow-wrap:break-word}
   box-shadow:0 10px 26px rgba(0,0,0,.35)}
 @media (max-width:760px){.logo-disco{--d:150px;--aro:4px;order:-1}.school-hero .logo-disco .logo.bandeira{width:min(64vw,220px)}}
 .logo-livre,.logo-cartao{justify-self:center;display:grid;place-items:center}
-.school-hero .logo-livre .logo{width:190px;max-width:none;max-height:210px;aspect-ratio:auto;padding:0;background:none;border-radius:0;object-fit:contain;
+.school-hero .logo-livre .logo{width:200px;max-width:none;max-height:220px;aspect-ratio:auto;padding:0;background:none;border-radius:0;object-fit:contain;
   filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
 .school-hero .logo-cartao .logo{width:200px;max-width:none;aspect-ratio:auto;padding:0;background:#fff;border:4px solid #fff;border-radius:14px;
   filter:none;box-shadow:0 10px 26px rgba(0,0,0,.35)}
-@media (max-width:760px){.logo-livre,.logo-cartao{order:-1}.school-hero .logo-livre .logo{width:150px;max-height:170px}.school-hero .logo-cartao .logo{width:min(56vw,180px)}}
+@media (max-width:760px){.logo-livre,.logo-cartao{order:-1}.school-hero .logo-livre .logo{width:165px;max-height:185px}.school-hero .logo-cartao .logo{width:min(56vw,180px)}}
+.school-hero .logo-livre.contorno .logo{filter:drop-shadow(0 0 .8px #fff) drop-shadow(0 0 .8px #fff) drop-shadow(0 6px 10px rgba(0,0,0,.35))}
 .t-escudo.largo{width:62px}
 .tit-escudo.largo{width:130px}
 .school-hero .logo-livre .logo.largo{width:230px;max-height:none}

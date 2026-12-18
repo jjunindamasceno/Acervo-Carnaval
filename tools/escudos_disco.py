@@ -6,16 +6,25 @@
    que contém todo o desenho e grava em data/escudo-k.json o fator k:
    largura da caixa da imagem / diâmetro útil do disco. Escudo redondo
    tem k perto de 1 (ocupa o disco inteiro); escudo quadrado, perto de 0,71.
-3. Classifica o jeito de mostrar no topo (campo m):
-   "l" livre: fundo transparente; o site mostra sem disco se as cores da
-       borda do desenho (campo p) contrastam com a cor do topo da escola;
-   "d" disco: fundo branco liso, o desenho vai no disco branco;
+3. Escudo com fundo branco liso: o branco que encosta na borda vira transparente
+   (o branco de dentro do desenho fica). Imagens largas (bandeiras) e as da lista
+   MANTER_FUNDO ficam como estão.
+4. Classifica o jeito de mostrar no topo (campo m):
+   "l" livre: o desenho tem contorno fechado (redondo ou de escudo, sem partes
+       soltas): aparece recortado, sem disco. Se as cores da borda (campo p) ou
+       do desenho (campo a) se parecem com a cor do topo, o site põe um contorno
+       claro fino para não sumir;
+   "d" disco: desenho com partes soltas (letreiro embaixo, estrelas, ramos),
+       que precisa do disco branco para ficar arrumado;
    "c" cartão: fundo próprio colorido ou foto; vai inteiro num cartão de
        cantos arredondados, sem recorte.
 Idempotente: rodar de novo não corta nada que já foi cortado.
 """
 import glob, json, math, os
+import numpy as np
 from PIL import Image
+from scipy import ndimage
+from scipy.spatial import ConvexHull
 
 SITE = os.path.join(os.path.dirname(__file__), "..", "site")
 
@@ -31,6 +40,51 @@ def arquivos():
     for p in glob.glob(os.path.join(SITE, "fotos/acervo/*/escudo*")) + glob.glob(os.path.join(SITE, "fotos/palpite/*.webp")):
         caminhos.add(os.path.relpath(p, SITE))
     return sorted(c for c in caminhos if "bola" not in c and os.path.exists(os.path.join(SITE, c)))
+
+MANTER_FUNDO = {"fotos/acervo/academicos-da-rocinha/escudo.webp"}   # sem o fundo, o desenho desbota
+FORCAR_DISCO = {"unidos-de-manguinhos"}   # sobras cinzas nos cantos do arquivo: o disco esconde
+CARTAO = {"botafogo-samba-clube", "fio-de-ouro", "combinados-de-sapopemba"}  # fundo próprio / foto
+# letreiros com miolo de letra branco opaco: (arquivo, linha a partir da qual fica o letreiro)
+MIOLO_LETRAS = {"fotos/palpite/mangueira.webp": 380}
+
+def tirar_fundo(c, im):
+    a = np.array(im.convert("RGBA")).astype(int)
+    if (a[[0, 0, -1, -1], [0, -1, 0, -1], 3] < 40).sum() >= 3:
+        return None                                            # já é transparente
+    dist = 255 * 3 - a[..., :3].sum(-1)                        # distância do branco
+    lab, _ = ndimage.label(dist < 60)
+    borda = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    if not borda: return None
+    fundo = np.isin(lab, list(borda))
+    viz = ndimage.binary_dilation(fundo) & ~fundo              # contorno suave, sem serrilhado branco
+    a[..., 3] = np.where(fundo, 0, a[..., 3])
+    alfa = np.clip((dist - 15) / 90, 0, 1)
+    a[..., 3] = np.where(viz, (a[..., 3] * np.maximum(alfa, .35)).astype(int), a[..., 3])
+    return Image.fromarray(a.astype("uint8"))
+
+def tirar_miolo(im, y0):
+    a = np.array(im.convert("RGBA")).astype(int)
+    branco = (a[..., :3].min(-1) > 200) & (a[..., 3] > 128)
+    branco[:y0] = False
+    lab, n = ndimage.label(branco)
+    for i in range(1, n + 1):
+        r = lab == i
+        if r.sum() < 0.002 * r.size and not (r[:, 0].any() or r[:, -1].any() or r[-1].any()):
+            a[..., 3] = np.where(ndimage.binary_dilation(r), 0, a[..., 3])
+    return Image.fromarray(a.astype("uint8"))
+
+def forma(im):
+    """(fração do maior pedaço, solidez): contorno fechado tem os dois altos."""
+    m = np.array(im.convert("RGBA"))[..., 3] >= 128
+    cheio = ndimage.binary_fill_holes(m)
+    lab, n = ndimage.label(cheio)
+    if n == 0: return 0, 0
+    tam = np.bincount(lab.ravel())[1:]
+    comp = lab == tam.argmax() + 1
+    ys, xs = np.nonzero(comp)
+    try: casco = ConvexHull(np.c_[xs, ys]).volume
+    except Exception: casco = comp.sum()
+    return tam.max() / tam.sum(), comp.sum() / max(casco, 1)
 
 def mascara(im):
     """Pixels de desenho: opacos e diferentes da cor dos cantos."""
@@ -49,6 +103,12 @@ def main():
     for c in arquivos():
         p = os.path.join(SITE, c)
         im = Image.open(p)
+        if im.width <= im.height * 1.25 and c not in MANTER_FUNDO and not any(x in c for x in CARTAO):
+            novo = tirar_fundo(c, im)
+            if novo is not None:
+                novo.save(p, "WEBP", quality=92, method=6); im = Image.open(p); print("sem fundo", c)
+        if c in MIOLO_LETRAS:
+            novo = tirar_miolo(im, MIOLO_LETRAS[c]); novo.save(p, "WEBP", quality=92, method=6); im = Image.open(p)
         if im.width > im.height * 1.25:                   # imagem larga: bandeira de verdade fica como está;
             a = im.convert("RGBA")                        # logo largo sem fundo (Portela, Porto da Pedra) segue
             if sum(a.getpixel(q)[3] < 40 for q in [(0, 0), (a.width-1, 0), (0, a.height-1), (a.width-1, a.height-1)]) < 3: continue
@@ -93,9 +153,11 @@ def main():
                     if px[x, y][3] >= 128:
                         q = tuple(min(255, (v // 32) * 32 + 16) for v in px[x, y][:3])
                         area[q] = area.get(q, 0) + 1
-            ks[c] = {"k": k, "m": "l", "p": paleta(cont), "a": paleta(area)}
+            maior, sol = forma(im)
+            fechado = maior >= 0.97 and sol >= 0.78 and not any(x in c for x in FORCAR_DISCO)
+            ks[c] = {"k": k, "m": "l" if fechado else "d", "p": paleta(cont), "a": paleta(area)}
         else:
-            ks[c] = {"k": k, "m": "d" if branco else "c"}
+            ks[c] = {"k": k, "m": "c" if any(x in c for x in CARTAO) or not branco else "d"}
     json.dump(ks, open(os.path.join(SITE, "data/escudo-k.json"), "w"), separators=(",", ":"), sort_keys=True)
     print(len(ks), "escudos medidos")
 

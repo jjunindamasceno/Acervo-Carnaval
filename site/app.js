@@ -1640,18 +1640,23 @@ const TABS = [
   ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
 ];
 /* Escudo no topo do desfile (dados de tools/escudos_disco.py):
-   livre  = fundo transparente e borda do desenho contrastando com a cor do topo;
-   disco  = fundo branco, ou borda parecida com a cor do topo (sumiria): disco branco de aro fino;
+   livre  = desenho com contorno fechado (redondo ou de escudo): recortado, sem disco; se a borda ou o
+            desenho se parecem com a cor do topo, ganha um contorno claro fino para não sumir;
+   disco  = desenho com partes soltas (letreiro, estrelas, ramos): disco branco de aro fino;
    cartão = fundo próprio colorido ou foto: cartão de cantos arredondados, sem recorte. */
 function escudoTopo(src, nome, info, c1) {
   const img = `<img class="logo" src="${esc(src)}" alt="${esc(nome)}">`;
   if (!info) return `<span class="logo-disco">${img}</span>`;
   if (info.m === "c") return `<span class="logo-cartao">${img}</span>`;
-  if (info.m === "l" && /^#[0-9a-f]{6}$/i.test(c1)) {
-    const n = parseInt(c1.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
-    const perto = (pal) => (pal || []).reduce((s, [h, w]) => { const m = parseInt(h.slice(1), 16);
-      return s + (Math.hypot((m >> 16) - r, ((m >> 8) & 255) - g, (m & 255) - b) < 110 ? w : 0); }, 0);
-    if (perto(info.p) < 0.08 && perto(info.a) < 0.25) return `<span class="logo-livre">${img}</span>`;
+  if (info.m === "l") {
+    let some = false;
+    if (/^#[0-9a-f]{6}$/i.test(c1)) {
+      const n = parseInt(c1.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255;
+      const perto = (pal) => (pal || []).reduce((s, [h, w]) => { const m = parseInt(h.slice(1), 16);
+        return s + (Math.hypot((m >> 16) - r, ((m >> 8) & 255) - g, (m & 255) - b) < 110 ? w : 0); }, 0);
+      some = perto(info.p) >= 0.3 || perto(info.a) >= 0.45;
+    }
+    return `<span class="logo-livre${some ? " contorno" : ""}">${img}</span>`;
   }
   return `<span class="logo-disco" style="--k:${(info.k * 0.94).toFixed(3)}">${img}</span>`;
 }
