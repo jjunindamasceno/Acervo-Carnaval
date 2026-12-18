@@ -44,8 +44,15 @@ const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c 
 
 /* ---------- utilidades de texto ---------- */
 const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
-const toPara = (arr, cls = "") => arr.map((p, i) =>
-  `<p data-i="${i}" class="${isSub(p) ? "sub " : ""}${cls}">${esc(p)}</p>`).join("");
+/* glossários colados num parágrafo só ("Termo – definição; Termo – definição; …") viram um verbete por linha */
+const RX_VERB = /; (?=[A-ZÀ-Ý][^;–—:]{0,40} [–—-] )/;
+const verbetes = (p) => {
+  const it = p.split(RX_VERB);
+  if (it.length < 3) return null;
+  return it.map(v => { const m = v.match(/^([^–—]{1,60}?) ([–—-]) ([\s\S]*)$/); return m ? `<span class="verb"><strong>${esc(m[1])}</strong> ${m[2]} ${esc(m[3])}</span>` : `<span class="verb">${esc(v)}</span>`; }).join("");
+};
+const toPara = (arr, cls = "") => arr.map((p, i) => { const v = verbetes(p);
+  return `<p data-i="${i}" class="${v ? "verbetes " : isSub(p) ? "sub " : ""}${cls}">${v || esc(p)}</p>`; }).join("");
 /* rótulo do link de origem conforme o site */
 const rotuloFonte = (u, fb) => /wikipedia\.org/.test(u || "") ? "Página na Wikipédia" : /ligasp\.com\.br/.test(u || "") ? "Página na Liga-SP" : /galeriadosamba/.test(u || "") ? "Página no Galeria do Samba" : /liesa\.org\.br/.test(u || "") ? "Página na LIESA" : fb;
 const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${rotuloFonte(esc_.web.atual || esc_.web.escola, esc_.web.rotulo || "Página na LIESA")}</a>` :
@@ -71,7 +78,8 @@ async function route() {
     if (cid && parts.length === 1) await renderCidade(cid, anos);
     else if (parts[0] === "palpite") await renderPalpite(parts[1] || "rj", parts[2] === "ver" ? parts[3] : null);
     else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
-    else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos);
+    else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
+    else if (parts[0] === "estatisticas") await renderEstatisticas(anos);
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
     else if (parts[0] && anos.includes(parts[0])) await renderYear();
     else await renderLanding(anos);
@@ -192,15 +200,47 @@ function festa() {
   return `<div class="festa" aria-hidden="true"><div class="confetes">${conf}</div><svg class="serpentina viva" viewBox="0 0 600 140" preserveAspectRatio="xMidYMid slice">${ondas.map(onda).join("")}</svg></div>`;
 }
 
+const ICO_LUPA = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>`;
+/* card "Último carnaval": campeã mais recente do RJ e de SP (Grupo Especial) */
+async function ultimoCarnaval(anos) {
+  const imgs = await getJSON("data/imagens.json");
+  const achar = async (lista) => { for (const a of lista) { const cl = await getJSON(`data/${a}/classificacao.json`).catch(() => null); if (temResultado(cl)) return [a, cl]; } return null; };
+  const rj = anos.filter(a => /^\d{4}$/.test(a)).sort().reverse().slice(0, 3);
+  const sp = anos.filter(a => /^sp-\d{4}$/.test(a)).sort().reverse().slice(0, 3);
+  const res = (await Promise.all([achar(rj), achar(sp)])).filter(Boolean);
+  if (!res.length) return "";
+  const cards = await Promise.all(res.map(async ([a, cl]) => {
+    const ord = Object.entries(cl).filter(([k]) => !k.startsWith("_")).sort((x, y) => x[1].pos - y[1].pos);
+    const idx = await getJSON(`data/${a}/index.json`);
+    const info = {}; idx.noites.forEach(n => n.escolas.forEach(e => info[e.slug] = e));
+    const [s1, c1] = ord[0], [s2, c2] = ord[1] || [];
+    const e1 = info[s1] || { nome: s1 }, f = (imgs[a] || {})[s1] || {};
+    const cap = f.capaM || f.capa || f.escudo;
+    return `<a class="ult" href="#/${a}" style="--sc1:${corLinha(s1, e1.cores)}">
+      ${cap ? `<img src="${esc(cap)}" alt="" loading="lazy" class="${f.capa ? "" : "esc"}">` : ""}
+      <span><span class="k">${esc(cidadeDe(a).nome)} · ${anoNum(a)}</span>
+      <strong>${esc(e1.nome)}, campeã</strong>
+      <span class="m">${c1.pontos ? `${esc(c1.pontos)} pontos` : ""}${s2 ? ` · vice: ${esc((info[s2] || { nome: s2 }).nome)}` : ""}</span>
+      <span class="v">Classificação e notas →</span></span></a>`;
+  }));
+  return `<h2 class="label inicio-sec">Último carnaval</h2><section class="ults">${cards.join("")}</section>`;
+}
 async function renderLanding(anos) {
   document.title = "Acervo Carnaval";
   clearSchoolColors();
-  const cd = await contagemInicio(anos).catch(() => "");
+  const [cd, ult] = await Promise.all([contagemInicio(anos).catch(() => ""), ultimoCarnaval(anos).catch(() => "")]);
   app.innerHTML = `
   <section class="welcome inicio">
     ${festa()}
   </section>
   ${cd}
+  <button type="button" class="busca-ini" onclick="document.getElementById('searchBtn').click()">${ICO_LUPA}<span>Busque escola, enredo, ano ou samba…</span></button>
+  ${ult}
+  <h2 class="label inicio-sec">Explore</h2>
+  <nav class="explore">
+    <a href="#/estatisticas"><b>Estatísticas</b><span>Quem mais venceu</span></a>
+    <a href="#/palpite/rj"><b>Bolão 2027</b><span>Faça seus palpites</span></a>
+  </nav>
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
     ${CIDADES.map(c => `
@@ -832,7 +872,10 @@ function resultadoHTML(ap0, idx, fotos) {
 }
 
 /* ---------- títulos de uma escola ---------- */
-async function renderTitulos(slug, anos) {
+async function renderTitulos(slug, anos, cid) {
+  /* #/escola/<slug>/sp ou /rj escolhe a cidade; sem isso, vale a do último ano visitado */
+  if (cid === "sp" && !SPde(year)) year = anos.filter(a => /^sp-\d{4}$/.test(a)).filter(a => +anoNum(a) <= new Date().getFullYear()).pop();
+  if (cid === "rj" && SPde(year)) year = anos.filter(a => /^\d{4}$/.test(a)).filter(a => +a <= new Date().getFullYear()).pop();
   const SP = cidadeDoAno().slug === "sp";
   const [tit, imgs, idx, hist] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`), getJSON(`data/historico-${SP ? "sp" : "rj"}.json`).catch(() => ({}))]);
   let info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
@@ -849,6 +892,12 @@ async function renderTitulos(slug, anos) {
   document.title = `${info.nome} · títulos · Acervo Carnaval`;
   clearSchoolColors();
   const nAnos = new Set(lista.map(t => t.ano)).size;
+  /* artes do enredo de todos os carnavais da escola no acervo, do mais recente ao mais antigo */
+  const hl = (hist[slug] || {}).l || [];
+  const titAnos = new Set(lista.map(t => (SP ? "sp-" : "") + t.ano));
+  const artes = Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno() && imgs[a][slug] && imgs[a][slug].capa)
+    .sort((x, y) => anoNum(y) - anoNum(x) || compIdx(x) - compIdx(y))
+    .map(a => { const r = hl.find(h => h.a === a) || {}; return { a, img: imgs[a][slug].capaM || imgs[a][slug].capa, e: r.e, c: r.c || titAnos.has(a) }; });
   app.innerHTML = `
   <section class="tit-head" style="--sc1:${cor}">
     <div class="crumbs">${trilhaAno(year)} › Títulos</div>
@@ -859,6 +908,9 @@ async function renderTitulos(slug, anos) {
     </div>
     ${stripe(c)}
   </section>
+  ${artes.length ? `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos e carnavais</button><button type="button" aria-pressed="false" data-vis="art">Artes ano a ano</button></div>` : ""}
+  <div class="vis-art" hidden><div class="artes">${artes.map(r => `<a href="#/${r.a}/${slug}"><figure>${r.c ? `<span class="art-camp">${ICO_TROFEU} campeã</span>` : ""}<img loading="lazy" src="${esc(r.img)}" alt="Arte do enredo de ${anoNum(r.a)}"><figcaption>${anoNum(r.a)}${compIdx(r.a) ? ` <em>${esc(compDe(r.a).nome)}</em>` : ""}<small>${esc(r.e || "")}</small></figcaption></figure></a>`).join("")}</div></div>
+  <div class="vis-tit">
   ${lista.length ? `<ol class="titulos">${lista.map(t => {
     const chave = (SP ? "sp-" : "") + t.ano, noAcervo = anos.includes(chave);
     const enredo = t.enredo ? (noAcervo ? `<a href="#/${chave}/${slug}">${esc(t.enredo)}</a>` : esc(t.enredo)) : `<span class="tit-sem">Enredo não registrado</span>`;
@@ -868,8 +920,43 @@ async function renderTitulos(slug, anos) {
       <span class="tit-txt"><span class="tit-enredo">${enredo}</span>${t.nota ? `<span class="tit-nota">${esc(t.nota)}</span>` : ""}</span>
     </li>`; }).join("")}</ol>` : ""}
   ${historicoHTML(slug, (hist[slug] || {}).l || [], cor, anos)}
+  </div>
   <p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${anoNum(year)}</a></p>
   <p class="fonte">${SP ? `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p>` : `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p>`}`;
+  app.onclick = ev => { const b = ev.target.closest("[data-vis]"); if (!b) return;
+    app.querySelectorAll("[data-vis]").forEach(x => x.setAttribute("aria-pressed", x === b));
+    app.querySelector(".vis-art").hidden = b.dataset.vis !== "art"; app.querySelector(".vis-tit").hidden = b.dataset.vis !== "tit"; };
+  window.scrollTo(0, 0);
+}
+
+/* ---------- estatísticas: títulos por escola ---------- */
+async function renderEstatisticas(anos) {
+  const [rj, sp, imgs] = await Promise.all([getJSON("data/titulos.json"), getJSON("data/titulos-sp.json"), getJSON("data/imagens.json")]);
+  const hists = await Promise.all([getJSON("data/historico-rj.json").catch(() => ({})), getJSON("data/historico-sp.json").catch(() => ({}))]);
+  document.title = "Estatísticas · Acervo Carnaval";
+  clearSchoolColors();
+  /* nome, cores e escudo: do carnaval mais recente da escola no acervo */
+  const infoDe = async (slug, cid) => {
+    const chaves = anos.filter(a => (cid === "sp" ? /^sp-(a1-)?\d{4}$/ : /^(ouro-)?\d{4}$/).test(a)).sort((x, y) => anoNum(y) - anoNum(x));
+    const esc_ = chaves.map(a => (imgs[a] || {})[slug] && imgs[a][slug].escudo).find(Boolean);
+    const h = (hists[cid === "sp" ? 1 : 0][slug] || {});
+    for (const a of chaves) { const ix = await getJSON(`data/${a}/index.json`).catch(() => null); const e = ix && ix.noites.flatMap(n => n.escolas).find(x => x.slug === slug); if (e) return { nome: e.nome, cores: e.cores, escudo: esc_ }; }
+    return { nome: h.n || slug, cores: null, escudo: esc_ };
+  };
+  const bloco = async (tit, cid, titulo) => {
+    const ord = Object.entries(tit.escolas).map(([s, l]) => [s, l.length]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+    const infos = await Promise.all(ord.map(([s]) => infoDe(s, cid)));
+    const mx = ord[0][1], total = ord.reduce((t, x) => t + x[1], 0);
+    return `<h2 class="est-h">${titulo}</h2><p class="small-lead">${ord.length} escolas campeãs · ${total} títulos, contando os divididos</p>
+    <ol class="est-bars">${ord.map(([s, n], i) => { const f = infos[i], cor = corLinha(s, f.cores);
+      return `<li><a href="#/escola/${s}/${cid}" style="--sc1:${cor}">${f.escudo ? `<img src="${esc(f.escudo)}" alt="" loading="lazy">` : `<span class="est-sem"></span>`}<span class="est-nome">${esc(f.nome)}</span><span class="est-tr"><span class="est-f" style="width:${Math.max(n / mx * 100, 6)}%"></span><b>${n}</b></span></a></li>`; }).join("")}</ol>`;
+  };
+  const [bRJ, bSP] = await Promise.all([bloco(rj, "rj", "Rio de Janeiro"), bloco(sp, "sp", "São Paulo")]);
+  app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › Estatísticas</div>
+  <h1 class="est-tit">Quem mais venceu</h1>
+  <p class="lead">Títulos de cada escola na primeira divisão. Toque numa escola para ver os anos e os enredos.</p>
+  ${bRJ}${bSP}
+  <p class="fonte">Fonte: Wikipédia, listas de campeãs do carnaval do <a href="${esc(rj.fonteUrl)}" target="_blank" rel="noopener">Rio de Janeiro</a> e de <a href="${esc(sp.fonteUrl)}" target="_blank" rel="noopener">São Paulo</a>, com base em Galeria do Samba e Sambario. Títulos divididos contam para cada campeã.</p>`;
   window.scrollTo(0, 0);
 }
 
@@ -1003,10 +1090,11 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
         </div>
-        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
+        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.escudo ? `<img class="logo" src="${esc(e.fotos.escudo)}" alt="${esc(e.nome)}">` : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>
+      ${fimEscola(e, slug, ix, imgs)}
     </div>`;
     window.scrollTo(0, 0);
   }
@@ -1023,6 +1111,33 @@ async function renderSchool(slug, tab, item) {
   tts.attachView(e);
 }
 
+/* caixa "colabore": pede o material que falta, com o desfile já preenchido no formulário */
+const FORM_ENVIO = "https://tally.so/r/laAY8k";
+const linkEnvio = e => `${FORM_ENVIO}?desfile=${encodeURIComponent(`${e.nome} ${anoNum(year)}${compIdx(year) ? ` (${compDe(year).nome})` : ""}`)}`;
+const colabBox = (e, oque) => `<div class="colab"><h3>Falta ${esc(oque)} deste desfile</h3><p>Se você tem, ajude a completar o acervo. Todo envio é conferido e publicado com a fonte, e o seu nome entra nos créditos se quiser.</p><a class="bt" href="${linkEnvio(e)}" target="_blank" rel="noopener">Enviar material</a></div>`;
+/* fim da página da escola: compartilhar, a escola em outros carnavais e anterior/próxima da mesma noite */
+function fimEscola(e, slug, ix, imgs) {
+  const fila = ix.noites.flatMap(n => n.escolas.map(x => ({ ...x, noite: n.nome })));
+  const i = fila.findIndex(x => x.slug === slug);
+  const ant = fila[i - 1], prox = fila[i + 1];
+  const escudo = s => ((imgs[year] || {})[s] || {}).escudo;
+  const nav = (x, lado) => x ? `<a class="pn-${lado}" href="#/${year}/${x.slug}">${escudo(x.slug) ? `<img src="${esc(escudo(x.slug))}" alt="" loading="lazy">` : ""}<span><small>${lado === "a" ? "← Anterior" : "Próxima →"}${x.ordem ? ` · ${x.ordem}ª` : ""}</small><b>${esc(x.nome)}</b></span></a>` : `<span></span>`;
+  const outros = Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno() && imgs[a][slug] && imgs[a][slug].capa)
+    .sort((x, y) => anoNum(y) - anoNum(x) || compIdx(x) - compIdx(y));
+  const tit = encodeURIComponent(`${e.nome} ${anoNum(year)}: “${e.enredo}”`);
+  const pedeArte = !e.fotos.capa ? `<p class="esc-arte">Não temos a arte do enredo deste desfile. <a href="${linkEnvio(e)}" target="_blank" rel="noopener">Tem? Envie para o acervo →</a></p>` : "";
+  return `<section class="esc-fim">${pedeArte}
+    <div class="esc-share"><p class="k">Compartilhar</p><div>
+      <a class="pill" data-share href="https://wa.me/?text=${tit}%20${encodeURIComponent(location.href.split("#")[0] + "#/" + year + "/" + slug)}" target="_blank" rel="noopener">WhatsApp</a>
+      <button type="button" class="pill" data-copia>Copiar link</button></div></div>
+    ${outros.length > 1 ? `<p class="k">${esc(e.nome)} em outros carnavais</p><div class="esc-outros">${outros.map(a => `<a href="#/${a}/${slug}"${a === year ? ` aria-current="page"` : ""}><img loading="lazy" src="${esc(imgs[a][slug].capaM || imgs[a][slug].capa)}" alt="Arte de ${anoNum(a)}"><span>${anoNum(a)}${compIdx(a) ? "*" : ""}</span></a>`).join("")}</div>
+    <p class="esc-ver"><a href="#/escola/${slug}">Títulos e todos os carnavais →</a></p>` : `<p class="esc-ver"><a href="#/escola/${slug}">Títulos e todos os carnavais da escola →</a></p>`}
+    <nav class="pn">${nav(ant, "a")}${nav(prox, "p")}</nav>
+  </section>`;
+}
+app.addEventListener("click", ev => { const b = ev.target.closest("[data-copia]"); if (!b) return;
+  const u = location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = "Link copiado"; setTimeout(() => b.textContent = "Copiar link", 1800); }).catch(() => prompt("Copie o link:", u)); });
+
 const listenBtn = (id, label = "Ouvir") => `<button class="pill listen" data-listen="${id}">${ICON.play} <span>${label}</span></button>`;
 
 function pBreve(e, tab) {
@@ -1035,7 +1150,7 @@ function pSinopse(e) {
   const hist = e.sinopse.length ? e.historico : [];
   return `
   <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
-  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">${e.web ? esc(e.web.semSinopse || "O texto da sinopse não foi disponibilizado pela escola.") : "Sinopse não identificada automaticamente. Consulte o PDF."}</p>`}</div>
+  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : (e.web ? colabBox(e, "a sinopse") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`)}</div>
   ${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
     <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${source(e, e.paginas.historico)}` : ""}`;
@@ -1102,7 +1217,7 @@ function pSamba(e) {
   <div class="sec-head"><h2>Samba-enredo</h2>${pdfLink(e, e.paginas.samba)}</div>
   <div class="samba-wrap">
     <div>
-      <div class="lyrics">${s.letra.length ? s.letra.map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>
+      <div class="lyrics">${s.letra.length ? s.letra.map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>${!s.letra.length && e.web ? colabBox(e, "a letra do samba") : ""}
       ${!s.letra.length ? "" : s.fonteLetra ? `<p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>` : `<p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>`}
     </div>
     <div>
@@ -1190,7 +1305,7 @@ function wirePanel(e, tab, panel) {
       const txt = t.closest(".ala").querySelector(".txt");
       txt.classList.toggle("clamp"); t.textContent = txt.classList.contains("clamp") ? "Ler tudo" : "Recolher";
     } else if (t.matches("[data-zoom]")) {
-      const lb = $("#lightbox"); $("img", lb).src = t.src; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal();
+      const lb = $("#lightbox"); $("img", lb).src = t.dataset.full || t.src; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal();
     } else if (t.closest("[data-listen]")) {
       const id = t.closest("[data-listen]").dataset.listen;
       const block = panel.querySelector(`[data-read="${id}"]`);
@@ -1432,7 +1547,7 @@ function doSearch() {
 }
 $("#searchInput").addEventListener("input", () => searchIndex && doSearch());
 $("#searchResults").addEventListener("click", ev => { if (ev.target.closest("a")) $("#searchDlg").close(); });
-app.addEventListener("click", ev => { const t = ev.target; if (t.matches(".school-hero [data-zoom]")) { const lb = $("#lightbox"); $("img", lb).src = t.src; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal(); } });
+app.addEventListener("click", ev => { const t = ev.target; if (t.matches(".school-hero [data-zoom]")) { const lb = $("#lightbox"); $("img", lb).src = t.dataset.full || t.src; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal(); } });
 $("#lightbox").addEventListener("click", ev => { if (ev.target.id === "lightbox" || ev.target.tagName === "IMG") $("#lightbox").close(); });
 
 /* ---------- PWA ---------- */

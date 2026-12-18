@@ -4,27 +4,32 @@
   "academicos-de-niteroi": {
    "escudo": "fotos/2026/academicos-de-niteroi/escudo.webp",
    "capa": "fotos/2026/academicos-de-niteroi/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/academicos-de-niteroi/capa-enredo.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "fotos/2026/imperatriz-leopoldinense/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/imperatriz-leopoldinense/capa-enredo.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "fotos/2026/mangueira/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/mangueira/capa-enredo.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "fotos/2026/salgueiro/capa-enredo.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)"
+   "capaFonte": "Carnavalesco (divulgação da escola)",
+   "capaM": "fotos/2026/salgueiro/capa-enredo.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "fotos/2026/viradouro/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/viradouro/capa-enredo.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
@@ -34,17 +39,20 @@
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "fotos/2026/portela/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/portela/capa-enredo.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "fotos/2026/mocidade/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/mocidade/capa-enredo.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "fotos/2026/vila-isabel/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/vila-isabel/capa-enredo.m.webp"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
@@ -54,12 +62,14 @@
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "fotos/2026/grande-rio/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/grande-rio/capa-enredo.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "fotos/2026/beija-flor/capa-enredo.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "fotos/2026/beija-flor/capa-enredo.m.webp"
   }
  },
  "2007": {
@@ -86,7 +96,8 @@
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2007/mocidade/capa-enredo.webp",
-   "capaFonte": "Arte do enredo 2007 · acervo Galeria do Samba"
+   "capaFonte": "Arte do enredo 2007 · acervo Galeria do Samba",
+   "capaM": "img/2007/mocidade/capa-enredo.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
@@ -96,12 +107,14 @@
   "porto-da-pedra": {
    "capa": "img/2007/porto-da-pedra/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2007",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/2007/porto-da-pedra/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2007/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2007"
+   "capaFonte": "LIESA, Livro Abre-Alas 2007",
+   "capaM": "img/2007/unidos-da-tijuca/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
@@ -111,7 +124,8 @@
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2007/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2007"
+   "capaFonte": "LIESA, Livro Abre-Alas 2007",
+   "capaM": "img/2007/portela/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
@@ -133,12 +147,14 @@
   "sao-clemente": {
    "capa": "img/2008/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2008",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2008/sao-clemente/capa.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/2008/porto-da-pedra/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2008",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/2008/porto-da-pedra/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
@@ -148,27 +164,32 @@
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2008/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2008"
+   "capaFonte": "LIESA, Livro Abre-Alas 2008",
+   "capaM": "img/2008/portela/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2008/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2008"
+   "capaFonte": "LIESA, Livro Abre-Alas 2008",
+   "capaM": "img/2008/mangueira/capa.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2008/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2008"
+   "capaFonte": "LIESA, Livro Abre-Alas 2008",
+   "capaM": "img/2008/viradouro/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2008/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2008"
+   "capaFonte": "LIESA, Livro Abre-Alas 2008",
+   "capaM": "img/2008/mocidade/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2008/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2008"
+   "capaFonte": "LIESA, Livro Abre-Alas 2008",
+   "capaM": "img/2008/unidos-da-tijuca/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
@@ -178,7 +199,8 @@
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2008/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2008"
+   "capaFonte": "LIESA, Livro Abre-Alas 2008",
+   "capaM": "img/2008/vila-isabel/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
@@ -188,19 +210,22 @@
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2008/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2008"
+   "capaFonte": "LIESA, Livro Abre-Alas 2008",
+   "capaM": "img/2008/beija-flor/capa.m.webp"
   }
  },
  "2009": {
   "imperio-serrano": {
    "capa": "img/2009/imperio-serrano/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2009",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/2009/imperio-serrano/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2009/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2009"
+   "capaFonte": "LIESA, Livro Abre-Alas 2009",
+   "capaM": "img/2009/grande-rio/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
@@ -210,32 +235,38 @@
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2009/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2009"
+   "capaFonte": "LIESA, Livro Abre-Alas 2009",
+   "capaM": "img/2009/mocidade/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2009/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2009"
+   "capaFonte": "LIESA, Livro Abre-Alas 2009",
+   "capaM": "img/2009/beija-flor/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2009/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2009"
+   "capaFonte": "LIESA, Livro Abre-Alas 2009",
+   "capaM": "img/2009/unidos-da-tijuca/capa.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/2009/porto-da-pedra/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2009",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/2009/porto-da-pedra/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2009/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2009"
+   "capaFonte": "LIESA, Livro Abre-Alas 2009",
+   "capaM": "img/2009/salgueiro/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2009/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2009"
+   "capaFonte": "LIESA, Livro Abre-Alas 2009",
+   "capaM": "img/2009/imperatriz-leopoldinense/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
@@ -245,7 +276,8 @@
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2009/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2009"
+   "capaFonte": "LIESA, Livro Abre-Alas 2009",
+   "capaM": "img/2009/mangueira/capa.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
@@ -257,52 +289,62 @@
   "uniao-da-ilha": {
    "capa": "img/2010/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2010",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2010/uniao-da-ilha/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2010/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/imperatriz-leopoldinense/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2010/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/unidos-da-tijuca/capa.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2010/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/viradouro/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2010/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/salgueiro/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2010/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/beija-flor/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2010/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/mocidade/capa.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/2010/porto-da-pedra/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2010",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/2010/porto-da-pedra/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2010/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/portela/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2010/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2010"
+   "capaFonte": "LIESA, Livro Abre-Alas 2010",
+   "capaM": "img/2010/grande-rio/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
@@ -319,161 +361,192 @@
   "sao-clemente": {
    "capa": "img/2011/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2011",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2011/sao-clemente/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2011/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/imperatriz-leopoldinense/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2011/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/portela/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2011/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/unidos-da-tijuca/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2011/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/vila-isabel/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2011/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/mangueira/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2011/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2011",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2011/uniao-da-ilha/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2011/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/salgueiro/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2011/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/mocidade/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2011/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/grande-rio/capa.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/2011/porto-da-pedra/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2011",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/2011/porto-da-pedra/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2011/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2011"
+   "capaFonte": "LIESA, Livro Abre-Alas 2011",
+   "capaM": "img/2011/beija-flor/capa.m.webp"
   }
  },
  "2012": {
   "renascer-de-jacarepagua": {
    "capa": "img/2012/renascer-de-jacarepagua/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2012",
-   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp"
+   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp",
+   "capaM": "img/2012/renascer-de-jacarepagua/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2012/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/portela/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2012/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/imperatriz-leopoldinense/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2012/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/mocidade/capa.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/2012/porto-da-pedra/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2012",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/2012/porto-da-pedra/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2012/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/beija-flor/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2012/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/vila-isabel/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2012/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2012",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2012/sao-clemente/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2012/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2012",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2012/uniao-da-ilha/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2012/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/salgueiro/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2012/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/mangueira/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2012/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/unidos-da-tijuca/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2012/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2012"
+   "capaFonte": "LIESA, Livro Abre-Alas 2012",
+   "capaM": "img/2012/grande-rio/capa.m.webp"
   }
  },
  "2013": {
   "inocentes-de-belford-roxo": {
    "capa": "img/2013/inocentes-de-belford-roxo/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2013",
-   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp"
+   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp",
+   "capaM": "img/2013/inocentes-de-belford-roxo/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2013/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/salgueiro/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2013/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/unidos-da-tijuca/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2013/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2013",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2013/uniao-da-ilha/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2013/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/mocidade/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2013/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/portela/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2013/sao-clemente/capa.webp",
@@ -483,27 +556,32 @@
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2013/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/mangueira/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2013/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/beija-flor/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2013/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/grande-rio/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2013/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/imperatriz-leopoldinense/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2013/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2013"
+   "capaFonte": "LIESA, Livro Abre-Alas 2013",
+   "capaM": "img/2013/vila-isabel/capa.m.webp"
   }
  },
  "2014": {
@@ -515,7 +593,8 @@
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2014/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/grande-rio/capa.m.webp"
   },
   "sao-clemente": {
    "escudo": "fotos/acervo/sao-clemente/escudo.webp",
@@ -525,64 +604,76 @@
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2014/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/mangueira/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2014/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/salgueiro/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2014/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/beija-flor/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2014/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/mocidade/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2014/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2014",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2014/uniao-da-ilha/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2014/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/vila-isabel/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2014/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/imperatriz-leopoldinense/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2014/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/portela/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2014/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2014"
+   "capaFonte": "LIESA, Livro Abre-Alas 2014",
+   "capaM": "img/2014/unidos-da-tijuca/capa.m.webp"
   }
  },
  "2015": {
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2015/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/viradouro/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2015/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/mangueira/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2015/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/mocidade/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
@@ -592,49 +683,58 @@
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2015/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/salgueiro/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2015/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/grande-rio/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2015/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2015",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2015/sao-clemente/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2015/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/portela/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2015/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/beija-flor/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2015/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2015",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2015/uniao-da-ilha/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2015/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/imperatriz-leopoldinense/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2015/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2015"
+   "capaFonte": "LIESA, Livro Abre-Alas 2015",
+   "capaM": "img/2015/unidos-da-tijuca/capa.m.webp"
   }
  },
  "2016": {
   "estacio-de-sa": {
    "capa": "img/2016/estacio-de-sa/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2016",
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "capaM": "img/2016/estacio-de-sa/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2016/uniao-da-ilha/capa.webp",
@@ -644,32 +744,38 @@
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2016/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/beija-flor/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2016/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/grande-rio/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2016/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/mocidade/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2016/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/unidos-da-tijuca/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2016/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/vila-isabel/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2016/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/salgueiro/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2016/sao-clemente/capa.webp",
@@ -679,131 +785,156 @@
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2016/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/portela/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2016/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/imperatriz-leopoldinense/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2016/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2016"
+   "capaFonte": "LIESA, Livro Abre-Alas 2016",
+   "capaM": "img/2016/mangueira/capa.m.webp"
   }
  },
  "2017": {
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
    "capa": "img/2017/paraiso-do-tuiuti/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/paraiso-do-tuiuti/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2017/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/grande-rio/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2017/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/imperatriz-leopoldinense/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2017/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/vila-isabel/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2017/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/salgueiro/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2017/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/beija-flor/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2017/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2017",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2017/uniao-da-ilha/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2017/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2017",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2017/sao-clemente/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2017/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/mocidade/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2017/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/unidos-da-tijuca/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2017/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/portela/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2017/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2017"
+   "capaFonte": "LIESA, Livro Abre-Alas 2017",
+   "capaM": "img/2017/mangueira/capa.m.webp"
   }
  },
  "2018": {
   "imperio-serrano": {
    "capa": "img/2018/imperio-serrano/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2018",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/2018/imperio-serrano/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2018/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2018",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2018/sao-clemente/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2018/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/vila-isabel/capa.m.webp"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
    "capa": "img/2018/paraiso-do-tuiuti/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/paraiso-do-tuiuti/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2018/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/grande-rio/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2018/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/mangueira/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2018/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/mocidade/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2018/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/unidos-da-tijuca/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2018/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/portela/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2018/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2018",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2018/uniao-da-ilha/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
@@ -813,34 +944,40 @@
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2018/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/imperatriz-leopoldinense/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2018/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2018"
+   "capaFonte": "LIESA, Livro Abre-Alas 2018",
+   "capaM": "img/2018/beija-flor/capa.m.webp"
   }
  },
  "2019": {
   "imperio-serrano": {
    "capa": "img/2019/imperio-serrano/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2019",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/2019/imperio-serrano/capa.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2019/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/viradouro/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2019/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/grande-rio/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2019/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/salgueiro/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
@@ -850,37 +987,44 @@
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2019/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/imperatriz-leopoldinense/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2019/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/unidos-da-tijuca/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2019/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2019",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2019/sao-clemente/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2019/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/vila-isabel/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2019/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/portela/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2019/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2019",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2019/uniao-da-ilha/capa.m.webp"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
    "capa": "img/2019/paraiso-do-tuiuti/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/paraiso-do-tuiuti/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
@@ -890,59 +1034,70 @@
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2019/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2019"
+   "capaFonte": "LIESA, Livro Abre-Alas 2019",
+   "capaM": "img/2019/mocidade/capa.m.webp"
   }
  },
  "2020": {
   "estacio-de-sa": {
    "capa": "img/2020/estacio-de-sa/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2020",
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "capaM": "img/2020/estacio-de-sa/capa.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2020/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2020"
+   "capaFonte": "LIESA, Livro Abre-Alas 2020",
+   "capaM": "img/2020/viradouro/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2020/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2020"
+   "capaFonte": "LIESA, Livro Abre-Alas 2020",
+   "capaM": "img/2020/mangueira/capa.m.webp"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
    "capa": "img/2020/paraiso-do-tuiuti/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2020"
+   "capaFonte": "LIESA, Livro Abre-Alas 2020",
+   "capaM": "img/2020/paraiso-do-tuiuti/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2020/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2020"
+   "capaFonte": "LIESA, Livro Abre-Alas 2020",
+   "capaM": "img/2020/grande-rio/capa.m.webp"
   },
   "uniao-da-ilha": {
    "capa": "img/2020/uniao-da-ilha/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2020",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/2020/uniao-da-ilha/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2020/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2020"
+   "capaFonte": "LIESA, Livro Abre-Alas 2020",
+   "capaM": "img/2020/portela/capa.m.webp"
   },
   "sao-clemente": {
    "escudo": "fotos/acervo/sao-clemente/escudo.webp",
    "capa": "img/2020/sao-clemente/capa-enredo.webp",
-   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba"
+   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
+   "capaM": "img/2020/sao-clemente/capa-enredo.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2020/vila-isabel/capa-enredo.webp",
-   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba"
+   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
+   "capaM": "img/2020/vila-isabel/capa-enredo.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2020/salgueiro/capa-enredo.webp",
-   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba"
+   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
+   "capaM": "img/2020/salgueiro/capa-enredo.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
@@ -952,7 +1107,8 @@
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2020/mocidade/capa-enredo.webp",
-   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba"
+   "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
+   "capaM": "img/2020/mocidade/capa-enredo.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
@@ -964,7 +1120,8 @@
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2022/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/imperatriz-leopoldinense/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
@@ -974,17 +1131,20 @@
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2022/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/salgueiro/capa.m.webp"
   },
   "sao-clemente": {
    "capa": "img/2022/sao-clemente/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2022",
-   "escudo": "fotos/acervo/sao-clemente/escudo.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo.webp",
+   "capaM": "img/2022/sao-clemente/capa.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2022/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/viradouro/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
@@ -994,7 +1154,8 @@
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
    "capa": "img/2022/paraiso-do-tuiuti/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/paraiso-do-tuiuti/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
@@ -1004,29 +1165,34 @@
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2022/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/mocidade/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2022/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/unidos-da-tijuca/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2022/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/grande-rio/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2022/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2022"
+   "capaFonte": "LIESA, Livro Abre-Alas 2022",
+   "capaM": "img/2022/vila-isabel/capa.m.webp"
   }
  },
  "2023": {
   "imperio-serrano": {
    "capa": "img/2023/imperio-serrano/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2023",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/2023/imperio-serrano/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
@@ -1036,27 +1202,32 @@
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2023/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/mocidade/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2023/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/unidos-da-tijuca/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2023/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/salgueiro/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2023/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/mangueira/capa.m.webp"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
    "capa": "img/2023/paraiso-do-tuiuti/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/paraiso-do-tuiuti/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
@@ -1066,74 +1237,88 @@
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2023/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/vila-isabel/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2023/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/imperatriz-leopoldinense/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2023/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/beija-flor/capa.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2023/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2023"
+   "capaFonte": "LIESA, Livro Abre-Alas 2023",
+   "capaM": "img/2023/viradouro/capa.m.webp"
   }
  },
  "2024": {
   "porto-da-pedra": {
    "capa": "img/2024/porto-da-pedra/capa.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2024",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/2024/porto-da-pedra/capa.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2024/beija-flor/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/beija-flor/capa.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2024/salgueiro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/salgueiro/capa.m.webp"
   },
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2024/grande-rio/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/grande-rio/capa.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2024/unidos-da-tijuca/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/unidos-da-tijuca/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2024/imperatriz-leopoldinense/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/imperatriz-leopoldinense/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
    "capa": "img/2024/mocidade/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/mocidade/capa.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2024/portela/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/portela/capa.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2024/vila-isabel/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/vila-isabel/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2024/mangueira/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/mangueira/capa.m.webp"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
@@ -1143,49 +1328,58 @@
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2024/viradouro/capa.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2024"
+   "capaFonte": "LIESA, Livro Abre-Alas 2024",
+   "capaM": "img/2024/viradouro/capa.m.webp"
   }
  },
  "2025": {
   "unidos-de-padre-miguel": {
    "capa": "img/2025/unidos-de-padre-miguel/p004-1.webp",
    "capaFonte": "LIESA, Livro Abre-Alas 2025",
-   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp",
+   "capaM": "img/2025/unidos-de-padre-miguel/p004-1.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
    "capa": "img/2025/imperatriz-leopoldinense/capa-enredo.webp",
-   "capaFonte": "Arte oficial do enredo (G.R.E.S. Imperatriz Leopoldinense)"
+   "capaFonte": "Arte oficial do enredo (G.R.E.S. Imperatriz Leopoldinense)",
+   "capaM": "img/2025/imperatriz-leopoldinense/capa-enredo.m.webp"
   },
   "viradouro": {
    "escudo": "fotos/2026/viradouro/escudo.webp",
    "capa": "img/2025/viradouro/capa-enredo.webp",
-   "capaFonte": "Arte oficial do enredo"
+   "capaFonte": "Arte oficial do enredo",
+   "capaM": "img/2025/viradouro/capa-enredo.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
    "capa": "img/2025/mangueira/p202-196.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2025"
+   "capaFonte": "LIESA, Livro Abre-Alas 2025",
+   "capaM": "img/2025/mangueira/p202-196.m.webp"
   },
   "unidos-da-tijuca": {
    "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
    "capa": "img/2025/unidos-da-tijuca/p004-2.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2025"
+   "capaFonte": "LIESA, Livro Abre-Alas 2025",
+   "capaM": "img/2025/unidos-da-tijuca/p004-2.m.webp"
   },
   "beija-flor": {
    "escudo": "fotos/2026/beija-flor/escudo.webp",
    "capa": "img/2025/beija-flor/capa-enredo.webp",
-   "capaFonte": "Arte oficial do enredo"
+   "capaFonte": "Arte oficial do enredo",
+   "capaM": "img/2025/beija-flor/capa-enredo.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2025/salgueiro/p182-164.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2025"
+   "capaFonte": "LIESA, Livro Abre-Alas 2025",
+   "capaM": "img/2025/salgueiro/p182-164.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2025/vila-isabel/p263-243.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2025"
+   "capaFonte": "LIESA, Livro Abre-Alas 2025",
+   "capaM": "img/2025/vila-isabel/p263-243.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
@@ -1200,12 +1394,14 @@
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2025/grande-rio/p158-127.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2025"
+   "capaFonte": "LIESA, Livro Abre-Alas 2025",
+   "capaM": "img/2025/grande-rio/p158-127.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp",
    "capa": "img/2025/portela/p244-198.webp",
-   "capaFonte": "LIESA, Livro Abre-Alas 2025"
+   "capaFonte": "LIESA, Livro Abre-Alas 2025",
+   "capaM": "img/2025/portela/p244-198.m.webp"
   }
  },
  "1995": {
@@ -3099,7 +3295,8 @@
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
    "capa": "img/sp-2018/imperio-de-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-do-enredo-2018-da-imperio-de-casa-verde/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-do-enredo-2018-da-imperio-de-casa-verde/",
+   "capaM": "img/sp-2018/imperio-de-casa-verde/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp",
@@ -3111,25 +3308,29 @@
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
    "capa": "img/sp-2018/rosas-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-do-enredo-2018-da-rosas-de-ouro/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-do-enredo-2018-da-rosas-de-ouro/",
+   "capaM": "img/sp-2018/rosas-de-ouro/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
    "capa": "img/sp-2018/unidos-de-vila-maria/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-do-enredo-2018-da-unidos-de-vila-maria/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-do-enredo-2018-da-unidos-de-vila-maria/",
+   "capaM": "img/sp-2018/unidos-de-vila-maria/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp",
    "capa": "img/sp-2018/vai-vai/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/vai-vai-define-titulo-do-enredo-e-divulga-logomarca/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/vai-vai-define-titulo-do-enredo-e-divulga-logomarca/",
+   "capaM": "img/sp-2018/vai-vai/capa.m.webp"
   },
   "x-9-paulistana": {
    "escudo": "fotos/acervo/x-9-paulistana/escudo.webp",
    "capa": "img/sp-2018/x-9-paulistana/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-enredo-da-x-9-paulistana/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logomarca-enredo-da-x-9-paulistana/",
+   "capaM": "img/sp-2018/x-9-paulistana/capa.m.webp"
   },
   "unidos-do-peruche": {
    "escudo": "fotos/acervo/unidos-do-peruche/escudo.webp"
@@ -3155,7 +3356,8 @@
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
    "capa": "img/sp-2019/academicos-do-tucuruvi/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/liberdade-veja-a-logo-do-enredo-2019-da-academicos-do-tucuruvi/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/liberdade-veja-a-logo-do-enredo-2019-da-academicos-do-tucuruvi/",
+   "capaM": "img/sp-2019/academicos-do-tucuruvi/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp",
@@ -3167,7 +3369,8 @@
    "escudo": "fotos/acervo/x-9-paulistana/escudo.webp",
    "capa": "img/sp-2019/x-9-paulistana/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logomarca-do-enredo-2019-da-x-9-paulistana/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logomarca-do-enredo-2019-da-x-9-paulistana/",
+   "capaM": "img/sp-2019/x-9-paulistana/capa.m.webp"
   },
   "tom-maior": {
    "escudo": "fotos/acervo/tom-maior/escudo.webp"
@@ -3176,13 +3379,15 @@
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
    "capa": "img/sp-2019/aguia-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/eu-quero-falar-de-voce-veja-a-logo-do-enredo-da-aguia-de-ouro/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/eu-quero-falar-de-voce-veja-a-logo-do-enredo-da-aguia-de-ouro/",
+   "capaM": "img/sp-2019/aguia-de-ouro/capa.m.webp"
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
    "capa": "img/sp-2019/dragoes-da-real/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/dragoes-da-real-veja-a-logomarca-do-enredo-2019/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/dragoes-da-real-veja-a-logomarca-do-enredo-2019/",
+   "capaM": "img/sp-2019/dragoes-da-real/capa.m.webp"
   },
   "mocidade-alegre": {
    "escudo": "fotos/acervo/mocidade-alegre/escudo.webp"
@@ -3191,19 +3396,22 @@
    "escudo": "fotos/acervo/vai-vai/escudo.webp",
    "capa": "img/sp-2019/vai-vai/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-o-logo-oficial-do-enredo-2019-da-vai-vai/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-o-logo-oficial-do-enredo-2019-da-vai-vai/",
+   "capaM": "img/sp-2019/vai-vai/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
    "capa": "img/sp-2019/rosas-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logomarca-do-enredo-2019-da-sociedade-rosas-de-ouro/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logomarca-do-enredo-2019-da-sociedade-rosas-de-ouro/",
+   "capaM": "img/sp-2019/rosas-de-ouro/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
    "capa": "img/sp-2019/unidos-de-vila-maria/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logo-do-enredo-2019-da-unidos-de-vila-maria/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logo-do-enredo-2019-da-unidos-de-vila-maria/",
+   "capaM": "img/sp-2019/unidos-de-vila-maria/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp"
@@ -3217,7 +3425,8 @@
    "escudo": "fotos/acervo/tom-maior/escudo.webp",
    "capa": "img/sp-2020/tom-maior/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/tom-maior-divulga-sinopse-logotipo-oficial-enredo-e-coisa-de-preto/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/tom-maior-divulga-sinopse-logotipo-oficial-enredo-e-coisa-de-preto/",
+   "capaM": "img/sp-2020/tom-maior/capa.m.webp"
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp"
@@ -3226,19 +3435,22 @@
    "escudo": "fotos/acervo/mancha-verde/escudo.webp",
    "capa": "img/sp-2020/mancha-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/pai-perdoai-eles-nao-sabem-o-que-fazem-enredo-mancha-verde-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/pai-perdoai-eles-nao-sabem-o-que-fazem-enredo-mancha-verde-2020/",
+   "capaM": "img/sp-2020/mancha-verde/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp",
    "capa": "img/sp-2020/academicos-do-tatuape/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-o-logotipo-do-enredo-da-academicos-do-tatuape-para-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-o-logotipo-do-enredo-da-academicos-do-tatuape-para-2020/",
+   "capaM": "img/sp-2020/academicos-do-tatuape/capa.m.webp"
   },
   "imperio-de-casa-verde": {
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
    "capa": "img/sp-2020/imperio-de-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logo-oficial-enredo-2020-imperio-casa-verde/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logo-oficial-enredo-2020-imperio-casa-verde/",
+   "capaM": "img/sp-2020/imperio-de-casa-verde/capa.m.webp"
   },
   "x-9-paulistana": {
    "escudo": "fotos/acervo/x-9-paulistana/escudo.webp",
@@ -3250,19 +3462,22 @@
    "escudo": "fotos/acervo/perola-negra/escudo.webp",
    "capa": "img/sp-2020/perola-negra/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/perola-negra-enredo-historia-povo-cigano/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/perola-negra-enredo-historia-povo-cigano/",
+   "capaM": "img/sp-2020/perola-negra/capa.m.webp"
   },
   "colorado-do-bras": {
    "escudo": "fotos/acervo/colorado-do-bras/escudo.webp",
    "capa": "img/sp-2020/colorado-do-bras/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logo-oficial-enredo-2020-colorado-do-bras/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logo-oficial-enredo-2020-colorado-do-bras/",
+   "capaM": "img/sp-2020/colorado-do-bras/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp",
    "capa": "img/sp-2020/gavioes-da-fiel/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logo-enredo-da-gavioes-da-fiel-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logo-enredo-da-gavioes-da-fiel-2020/",
+   "capaM": "img/sp-2020/gavioes-da-fiel/capa.m.webp"
   },
   "mocidade-alegre": {
    "escudo": "fotos/acervo/mocidade-alegre/escudo.webp"
@@ -3274,7 +3489,8 @@
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
    "capa": "img/sp-2020/unidos-de-vila-maria/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-logotipo-enredo-unidos-de-vila-maria-carnaval-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-logotipo-enredo-unidos-de-vila-maria-carnaval-2020/",
+   "capaM": "img/sp-2020/unidos-de-vila-maria/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp"
@@ -3303,7 +3519,8 @@
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
    "capa": "img/sp-2022/dragoes-da-real/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/dragoes-da-real-2022-veja-o-logotipo-do-enredo-que-exalta-adoniran-barbosa/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/dragoes-da-real-2022-veja-o-logotipo-do-enredo-que-exalta-adoniran-barbosa/",
+   "capaM": "img/sp-2022/dragoes-da-real/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp"
@@ -3324,7 +3541,8 @@
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
    "capa": "img/sp-2022/rosas-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/em-enredo-sobre-cura-rosas-vacina-bolsonaro/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/em-enredo-sobre-cura-rosas-vacina-bolsonaro/",
+   "capaM": "img/sp-2022/rosas-de-ouro/capa.m.webp"
   },
   "imperio-de-casa-verde": {
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp"
@@ -3335,85 +3553,99 @@
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp",
    "capa": "img/sp-2023/independente-tricolor/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/independente-tricolor/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp",
    "capa": "img/sp-2023/academicos-do-tatuape/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/academicos-do-tatuape/capa.m.webp"
   },
   "barroca-zona-sul": {
    "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp",
    "capa": "img/sp-2023/barroca-zona-sul/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/barroca-zona-sul/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
    "capa": "img/sp-2023/unidos-de-vila-maria/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/unidos-de-vila-maria/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
    "capa": "img/sp-2023/rosas-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/rosas-de-ouro/capa.m.webp"
   },
   "tom-maior": {
    "escudo": "fotos/acervo/tom-maior/escudo.webp",
    "capa": "img/sp-2023/tom-maior/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/tom-maior/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp",
    "capa": "img/sp-2023/gavioes-da-fiel/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/gavioes-da-fiel/capa.m.webp"
   },
   "estrela-do-terceiro-milenio": {
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp",
    "capa": "img/sp-2023/estrela-do-terceiro-milenio/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/estrela-do-terceiro-milenio/capa.m.webp"
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
    "capa": "img/sp-2023/academicos-do-tucuruvi/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/academicos-do-tucuruvi/capa.m.webp"
   },
   "mancha-verde": {
    "escudo": "fotos/acervo/mancha-verde/escudo.webp",
    "capa": "img/sp-2023/mancha-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/mancha-verde/capa.m.webp"
   },
   "imperio-de-casa-verde": {
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
    "capa": "img/sp-2023/imperio-de-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/imperio-de-casa-verde/capa.m.webp"
   },
   "mocidade-alegre": {
    "escudo": "fotos/acervo/mocidade-alegre/escudo.webp",
    "capa": "img/sp-2023/mocidade-alegre/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/mocidade-alegre/capa.m.webp"
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
    "capa": "img/sp-2023/aguia-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/aguia-de-ouro/capa.m.webp"
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
    "capa": "img/sp-2023/dragoes-da-real/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-logotipos-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2023/dragoes-da-real/capa.m.webp"
   }
  },
  "sp-2024": {
@@ -3421,43 +3653,50 @@
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
    "capa": "img/sp-2024/camisa-verde-e-branco/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/adriano-imperador-homenageado-enredo-camisa-verde-e-branco/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/adriano-imperador-homenageado-enredo-camisa-verde-e-branco/",
+   "capaM": "img/sp-2024/camisa-verde-e-branco/capa.m.webp"
   },
   "barroca-zona-sul": {
    "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp",
    "capa": "img/sp-2024/barroca-zona-sul/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/barroca-zona-sul/capa.m.webp"
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
    "capa": "img/sp-2024/dragoes-da-real/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/dragoes-da-real/capa.m.webp"
   },
   "independente-tricolor": {
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp",
    "capa": "img/sp-2024/independente-tricolor/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/independente-tricolor/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp",
    "capa": "img/sp-2024/academicos-do-tatuape/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/academicos-do-tatuape/capa.m.webp"
   },
   "mancha-verde": {
    "escudo": "fotos/acervo/mancha-verde/escudo.webp",
    "capa": "img/sp-2024/mancha-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-lancar-enredo-mancha-verde-revela-calendario-do-concurso-de-samba/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-lancar-enredo-mancha-verde-revela-calendario-do-concurso-de-samba/",
+   "capaM": "img/sp-2024/mancha-verde/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
    "capa": "img/sp-2024/rosas-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/rosas-de-ouro/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp"
@@ -3466,37 +3705,43 @@
    "escudo": "fotos/acervo/tom-maior/escudo.webp",
    "capa": "img/sp-2024/tom-maior/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aysu-uma-historia-de-amor-veja-logotipo-enredo-tom-maior/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aysu-uma-historia-de-amor-veja-logotipo-enredo-tom-maior/",
+   "capaM": "img/sp-2024/tom-maior/capa.m.webp"
   },
   "mocidade-alegre": {
    "escudo": "fotos/acervo/mocidade-alegre/escudo.webp",
    "capa": "img/sp-2024/mocidade-alegre/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/mocidade-alegre/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp",
    "capa": "img/sp-2024/gavioes-da-fiel/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/gavioes-da-fiel/capa.m.webp"
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
    "capa": "img/sp-2024/aguia-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aguia-de-ouro-define-data-para-revelar-samba-fantasias-enredo-exalta-radio/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aguia-de-ouro-define-data-para-revelar-samba-fantasias-enredo-exalta-radio/",
+   "capaM": "img/sp-2024/aguia-de-ouro/capa.m.webp"
   },
   "imperio-de-casa-verde": {
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
    "capa": "img/sp-2024/imperio-de-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/imperio-de-casa-verde/capa.m.webp"
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
    "capa": "img/sp-2024/academicos-do-tucuruvi/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-especial-sao-paulo-carnaval-2024-2/",
+   "capaM": "img/sp-2024/academicos-do-tucuruvi/capa.m.webp"
   }
  },
  "sp-2025": {
@@ -3504,31 +3749,36 @@
    "escudo": "fotos/acervo/colorado-do-bras/escudo.webp",
    "capa": "img/sp-2025/colorado-do-bras/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/afoxe-filhos-degandhy-logotipo-do-enredo-colorado-do-bras/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/afoxe-filhos-degandhy-logotipo-do-enredo-colorado-do-bras/",
+   "capaM": "img/sp-2025/colorado-do-bras/capa.m.webp"
   },
   "barroca-zona-sul": {
    "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp",
    "capa": "img/sp-2025/barroca-zona-sul/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/barroca-zona-sul-veja-o-logotipo-do-enredo-para-o-carnaval-2025/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/barroca-zona-sul-veja-o-logotipo-do-enredo-para-o-carnaval-2025/",
+   "capaM": "img/sp-2025/barroca-zona-sul/capa.m.webp"
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
    "capa": "img/sp-2025/dragoes-da-real/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/dragoes-da-real/capa.m.webp"
   },
   "mancha-verde": {
    "escudo": "fotos/acervo/mancha-verde/escudo.webp",
    "capa": "img/sp-2025/mancha-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/mancha-verde/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp",
    "capa": "img/sp-2025/academicos-do-tatuape/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/academicos-do-tatuape/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp"
@@ -3537,49 +3787,57 @@
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
    "capa": "img/sp-2025/camisa-verde-e-branco/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/camisa-convoca-compositores-explanacao-enredo-cazuza/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/camisa-convoca-compositores-explanacao-enredo-cazuza/",
+   "capaM": "img/sp-2025/camisa-verde-e-branco/capa.m.webp"
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
    "capa": "img/sp-2025/aguia-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/aguia-de-ouro/capa.m.webp"
   },
   "imperio-de-casa-verde": {
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
    "capa": "img/sp-2025/imperio-de-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-lancar-enredo-imperio-de-casa-verde-marca-data-para-festa/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-lancar-enredo-imperio-de-casa-verde-marca-data-para-festa/",
+   "capaM": "img/sp-2025/imperio-de-casa-verde/capa.m.webp"
   },
   "mocidade-alegre": {
    "escudo": "fotos/acervo/mocidade-alegre/escudo.webp",
    "capa": "img/sp-2025/mocidade-alegre/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/mocidade-alegre/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp",
    "capa": "img/sp-2025/gavioes-da-fiel/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/gavioes-da-fiel/capa.m.webp"
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
    "capa": "img/sp-2025/academicos-do-tucuruvi/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/academicos-do-tucuruvi/capa.m.webp"
   },
   "estrela-do-terceiro-milenio": {
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp",
    "capa": "img/sp-2025/estrela-do-terceiro-milenio/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/estrela-do-terceiro-milenio/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp",
    "capa": "img/sp-2025/vai-vai/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2025-conheca-enredos-grupo-especial-sao-paulo/",
+   "capaM": "img/sp-2025/vai-vai/capa.m.webp"
   }
  },
  "sp-2026": {
@@ -3587,31 +3845,36 @@
    "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo.webp",
    "capa": "img/sp-2026/mocidade-unida-da-mooca/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-na-sexta-feira/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-na-sexta-feira/",
+   "capaM": "img/sp-2026/mocidade-unida-da-mooca/capa.m.webp"
   },
   "colorado-do-bras": {
    "escudo": "fotos/acervo/colorado-do-bras/escudo.webp",
    "capa": "img/sp-2026/colorado-do-bras/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/a-bruxa-esta-solta-conheca-enredo-colorado-do-bras-2026/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/a-bruxa-esta-solta-conheca-enredo-colorado-do-bras-2026/",
+   "capaM": "img/sp-2026/colorado-do-bras/capa.m.webp"
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
    "capa": "img/sp-2026/dragoes-da-real/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-na-sexta-feira/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-na-sexta-feira/",
+   "capaM": "img/sp-2026/dragoes-da-real/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp",
    "capa": "img/sp-2026/academicos-do-tatuape/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/academicos-do-tatuape-veja-o-logotipo-do-enredo-para-o-carnaval-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/academicos-do-tatuape-veja-o-logotipo-do-enredo-para-o-carnaval-2027/",
+   "capaM": "img/sp-2026/academicos-do-tatuape/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
    "capa": "img/sp-2026/rosas-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/atual-campea-rosas-de-ouro-divulga-enredo-carnaval-2026/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/atual-campea-rosas-de-ouro-divulga-enredo-carnaval-2026/",
+   "capaM": "img/sp-2026/rosas-de-ouro/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp",
@@ -3623,31 +3886,36 @@
    "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp",
    "capa": "img/sp-2026/barroca-zona-sul/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-na-sexta-feira/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-na-sexta-feira/",
+   "capaM": "img/sp-2026/barroca-zona-sul/capa.m.webp"
   },
   "imperio-de-casa-verde": {
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
    "capa": "img/sp-2026/imperio-de-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/",
+   "capaM": "img/sp-2026/imperio-de-casa-verde/capa.m.webp"
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
    "capa": "img/sp-2026/aguia-de-ouro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aguia-de-ouro-revela-enredo-carnaval-2026/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aguia-de-ouro-revela-enredo-carnaval-2026/",
+   "capaM": "img/sp-2026/aguia-de-ouro/capa.m.webp"
   },
   "mocidade-alegre": {
    "escudo": "fotos/acervo/mocidade-alegre/escudo.webp",
    "capa": "img/sp-2026/mocidade-alegre/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/",
+   "capaM": "img/sp-2026/mocidade-alegre/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp",
    "capa": "img/sp-2026/gavioes-da-fiel/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/",
+   "capaM": "img/sp-2026/gavioes-da-fiel/capa.m.webp"
   },
   "estrela-do-terceiro-milenio": {
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp"
@@ -3656,13 +3924,15 @@
    "escudo": "fotos/acervo/tom-maior/escudo.webp",
    "capa": "img/sp-2026/tom-maior/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-sp-2026-conheca-os-enredos-das-escolas-que-desfilam-no-sabado/",
+   "capaM": "img/sp-2026/tom-maior/capa.m.webp"
   },
   "camisa-verde-e-branco": {
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
    "capa": "img/sp-2026/camisa-verde-e-branco/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/camisa-verde-e-branco-logotipo-do-enredo-abre-caminhos/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/camisa-verde-e-branco-logotipo-do-enredo-abre-caminhos/",
+   "capaM": "img/sp-2026/camisa-verde-e-branco/capa.m.webp"
   }
  },
  "1932": {
@@ -5211,7 +5481,8 @@
   "portela": {
    "capa": "img/1975/portela/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1975 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "capaM": "img/1975/portela/capa-enredo.m.webp"
   },
   "vila-isabel": {
    "escudo": "fotos/2026/vila-isabel/escudo.webp"
@@ -5250,7 +5521,8 @@
   "portela": {
    "capa": "img/1976/portela/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1976 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/portela/escudo.webp"
+   "escudo": "fotos/2026/portela/escudo.webp",
+   "capaM": "img/1976/portela/capa-enredo.m.webp"
   },
   "salgueiro": {
    "escudo": "fotos/2026/salgueiro/escudo.webp"
@@ -6624,7 +6896,8 @@
   "unidos-da-tijuca": {
    "capa": "img/2006/unidos-da-tijuca/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2006 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp"
+   "escudo": "fotos/2026/unidos-da-tijuca/escudo.webp",
+   "capaM": "img/2006/unidos-da-tijuca/capa-enredo.m.webp"
   },
   "portela": {
    "escudo": "fotos/2026/portela/escudo.webp"
@@ -6642,7 +6915,8 @@
   "mocidade": {
    "capa": "img/2006/mocidade/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2006 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/mocidade/escudo.webp"
+   "escudo": "fotos/2026/mocidade/escudo.webp",
+   "capaM": "img/2006/mocidade/capa-enredo.m.webp"
   },
   "salgueiro": {
    "capa": "img/2006/salgueiro/capa-enredo.webp",
@@ -6684,7 +6958,8 @@
    "escudo": "fotos/2026/vila-isabel/escudo.webp",
    "capa": "img/2027/vila-isabel/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/vila-isabel-decide-pela-juncao-de-dois-sambas-para-o-carnaval-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/vila-isabel-decide-pela-juncao-de-dois-sambas-para-o-carnaval-2027/",
+   "capaM": "img/2027/vila-isabel/capa.m.webp"
   },
   "mocidade": {
    "escudo": "fotos/2026/mocidade/escudo.webp",
@@ -6701,7 +6976,8 @@
    "escudo": "fotos/2026/salgueiro/escudo.webp",
    "capa": "img/2027/salgueiro/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/laroye-xica-da-silva-ouca-o-samba-do-salgueiro-para-o-carnaval-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/laroye-xica-da-silva-ouca-o-samba-do-salgueiro-para-o-carnaval-2027/",
+   "capaM": "img/2027/salgueiro/capa.m.webp"
   },
   "imperatriz-leopoldinense": {
    "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
@@ -6723,7 +6999,8 @@
   "grande-rio": {
    "escudo": "fotos/2026/grande-rio/escudo.webp",
    "capa": "img/2027/grande-rio/capa.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "img/2027/grande-rio/capa.m.webp"
   },
   "mangueira": {
    "escudo": "fotos/2026/mangueira/escudo.webp",
@@ -6737,13 +7014,15 @@
    "escudo": "fotos/acervo/perola-negra/escudo.webp",
    "capa": "img/sp-2027/perola-negra/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-todos-enredos-grupo-especial-carnaval-sao-paulo-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-todos-enredos-grupo-especial-carnaval-sao-paulo-2027/",
+   "capaM": "img/sp-2027/perola-negra/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp",
    "capa": "img/sp-2027/vai-vai/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-grupo-esoecial-sp-tem-oito-enredos-divulgados/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-grupo-esoecial-sp-tem-oito-enredos-divulgados/",
+   "capaM": "img/sp-2027/vai-vai/capa.m.webp"
   },
   "barroca-zona-sul": {
    "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp",
@@ -6755,7 +7034,8 @@
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
    "capa": "img/sp-2027/dragoes-da-real/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-grupo-esoecial-sp-tem-oito-enredos-divulgados/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-grupo-esoecial-sp-tem-oito-enredos-divulgados/",
+   "capaM": "img/sp-2027/dragoes-da-real/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp",
@@ -6765,25 +7045,29 @@
   "mocidade-unida-da-mooca": {
    "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo.webp",
    "capa": "img/sp-2027/mocidade-unida-da-mooca/capa.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "img/sp-2027/mocidade-unida-da-mooca/capa.m.webp"
   },
   "camisa-verde-e-branco": {
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
    "capa": "img/sp-2027/camisa-verde-e-branco/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/camisa-verde-e-branco-revela-enredo-carnaval-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/camisa-verde-e-branco-revela-enredo-carnaval-2027/",
+   "capaM": "img/sp-2027/camisa-verde-e-branco/capa.m.webp"
   },
   "imperio-de-casa-verde": {
    "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
    "capa": "img/sp-2027/imperio-de-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/capital-country-do-brasil-e-o-enredo-da-imperio-de-casa-verde/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/capital-country-do-brasil-e-o-enredo-da-imperio-de-casa-verde/",
+   "capaM": "img/sp-2027/imperio-de-casa-verde/capa.m.webp"
   },
   "gavioes-da-fiel": {
    "escudo": "fotos/acervo/gavioes-da-fiel/escudo.webp",
    "capa": "img/sp-2027/gavioes-da-fiel/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-gavioes-define-samba-nesta-sexta-enquete-aponta-favorito/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-gavioes-define-samba-nesta-sexta-enquete-aponta-favorito/",
+   "capaM": "img/sp-2027/gavioes-da-fiel/capa.m.webp"
   },
   "mocidade-alegre": {
    "escudo": "fotos/acervo/mocidade-alegre/escudo.webp",
@@ -6794,24 +7078,28 @@
    "escudo": "fotos/acervo/tom-maior/escudo.webp",
    "capa": "img/sp-2027/tom-maior/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-todos-enredos-grupo-especial-carnaval-sao-paulo-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-todos-enredos-grupo-especial-carnaval-sao-paulo-2027/",
+   "capaM": "img/sp-2027/tom-maior/capa.m.webp"
   },
   "estrela-do-terceiro-milenio": {
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp",
    "capa": "img/sp-2027/estrela-do-terceiro-milenio/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-grupo-esoecial-sp-tem-oito-enredos-divulgados/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2027-grupo-esoecial-sp-tem-oito-enredos-divulgados/",
+   "capaM": "img/sp-2027/estrela-do-terceiro-milenio/capa.m.webp"
   },
   "colorado-do-bras": {
    "escudo": "fotos/acervo/colorado-do-bras/escudo.webp",
    "capa": "img/sp-2027/colorado-do-bras/capa.webp",
-   "capaFonte": "Divulgação da escola"
+   "capaFonte": "Divulgação da escola",
+   "capaM": "img/sp-2027/colorado-do-bras/capa.m.webp"
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
    "capa": "img/sp-2027/academicos-do-tucuruvi/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/ogbodirin-ogboni-enredo-academicos-do-tucuruvi-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/ogbodirin-ogboni-enredo-academicos-do-tucuruvi-2027/",
+   "capaM": "img/sp-2027/academicos-do-tucuruvi/capa.m.webp"
   }
  },
  "ouro-1952": {
@@ -8309,7 +8597,8 @@
    "escudo": "fotos/acervo/leandro-de-itaquera/escudo.webp",
    "capa": "img/sp-a1-2019/leandro-de-itaquera/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logomarca-do-enredo-2019-da-leandro-de-itaquera/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-a-logomarca-do-enredo-2019-da-leandro-de-itaquera/",
+   "capaM": "img/sp-a1-2019/leandro-de-itaquera/capa.m.webp"
   },
   "camisa-verde-e-branco": {
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp"
@@ -8326,13 +8615,15 @@
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp",
    "capa": "img/sp-a1-2020/estrela-do-terceiro-milenio/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/estrela-do-terceiro-milenio-divulga-logotipo-do-enredo-para-o-carnaval-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/estrela-do-terceiro-milenio-divulga-logotipo-do-enredo-para-o-carnaval-2020/",
+   "capaM": "img/sp-a1-2020/estrela-do-terceiro-milenio/capa.m.webp"
   },
   "nene-de-vila-matilde": {
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp",
    "capa": "img/sp-a1-2020/nene-de-vila-matilde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logotipo-enredo-2020-nene-vila-matilde/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logotipo-enredo-2020-nene-vila-matilde/",
+   "capaM": "img/sp-a1-2020/nene-de-vila-matilde/capa.m.webp"
   },
   "independente-tricolor": {
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
@@ -8341,31 +8632,36 @@
    "escudo": "fotos/acervo/leandro-de-itaquera/escudo.webp",
    "capa": "img/sp-a1-2020/leandro-de-itaquera/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/leandro-de-itaquera-divulga-logotipo-enredo-para-carnaval-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/leandro-de-itaquera-divulga-logotipo-enredo-para-carnaval-2020/",
+   "capaM": "img/sp-a1-2020/leandro-de-itaquera/capa.m.webp"
   },
   "mocidade-unida-da-mooca": {
    "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo.webp",
    "capa": "img/sp-a1-2020/mocidade-unida-da-mooca/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/mocidade-unida-da-mooca-veja-o-logotipo-do-enredo-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/mocidade-unida-da-mooca-veja-o-logotipo-do-enredo-2020/",
+   "capaM": "img/sp-a1-2020/mocidade-unida-da-mooca/capa.m.webp"
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
    "capa": "img/sp-a1-2020/academicos-do-tucuruvi/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logotipo-oficial-enredo-2020-academicos-do-tucuruvi/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/veja-logotipo-oficial-enredo-2020-academicos-do-tucuruvi/",
+   "capaM": "img/sp-a1-2020/academicos-do-tucuruvi/capa.m.webp"
   },
   "camisa-verde-e-branco": {
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
    "capa": "img/sp-a1-2020/camisa-verde-e-branco/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carlinhos-brown-enredo-carnaval-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carlinhos-brown-enredo-carnaval-2020/",
+   "capaM": "img/sp-a1-2020/camisa-verde-e-branco/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp",
    "capa": "img/sp-a1-2020/vai-vai/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/vai-vai-divulga-logo-oficial-do-enredo-para-o-carnaval-2020/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/vai-vai-divulga-logo-oficial-do-enredo-para-o-carnaval-2020/",
+   "capaM": "img/sp-a1-2020/vai-vai/capa.m.webp"
   }
  },
  "sp-a1-2022": {
@@ -8388,7 +8684,8 @@
    "escudo": "fotos/acervo/x-9-paulistana/escudo.webp",
    "capa": "img/sp-a1-2022/x-9-paulistana/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/x-9-paulistana-mostra-facil-leitura-em-enredo-indigena/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/x-9-paulistana-mostra-facil-leitura-em-enredo-indigena/",
+   "capaM": "img/sp-a1-2022/x-9-paulistana/capa.m.webp"
   },
   "leandro-de-itaquera": {
    "escudo": "fotos/acervo/leandro-de-itaquera/escudo.webp"
@@ -8402,49 +8699,57 @@
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp",
    "capa": "img/sp-a1-2023/nene-de-vila-matilde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/nene-de-vila-matilde/capa.m.webp"
   },
   "x-9-paulistana": {
    "escudo": "fotos/acervo/x-9-paulistana/escudo.webp",
    "capa": "img/sp-a1-2023/x-9-paulistana/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/x-9-paulistana/capa.m.webp"
   },
   "camisa-verde-e-branco": {
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
    "capa": "img/sp-a1-2023/camisa-verde-e-branco/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/camisa-verde-e-branco/capa.m.webp"
   },
   "vai-vai": {
    "escudo": "fotos/acervo/vai-vai/escudo.webp",
    "capa": "img/sp-a1-2023/vai-vai/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/vai-vai/capa.m.webp"
   },
   "morro-da-casa-verde": {
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo.webp",
    "capa": "img/sp-a1-2023/morro-da-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/morro-da-casa-verde/capa.m.webp"
   },
   "colorado-do-bras": {
    "escudo": "fotos/acervo/colorado-do-bras/escudo.webp",
    "capa": "img/sp-a1-2023/colorado-do-bras/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/colorado-do-bras/capa.m.webp"
   },
   "perola-negra": {
    "escudo": "fotos/acervo/perola-negra/escudo.webp",
    "capa": "img/sp-a1-2023/perola-negra/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/perola-negra/capa.m.webp"
   },
   "mocidade-unida-da-mooca": {
    "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo.webp",
    "capa": "img/sp-a1-2023/mocidade-unida-da-mooca/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2023-veja-os-logotipos-dos-enredos-do-grupo-de-acesso-1-de-sao-paulo/",
+   "capaM": "img/sp-a1-2023/mocidade-unida-da-mooca/capa.m.webp"
   }
  },
  "sp-a1-2024": {
@@ -8452,13 +8757,15 @@
    "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp",
    "capa": "img/sp-a1-2024/dom-bosco-de-itaquera/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-sao-paulo-carnaval-2024/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-sao-paulo-carnaval-2024/",
+   "capaM": "img/sp-a1-2024/dom-bosco-de-itaquera/capa.m.webp"
   },
   "torcida-jovem": {
    "escudo": "fotos/acervo/torcida-jovem/escudo.webp",
    "capa": "img/sp-a1-2024/torcida-jovem/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-titulo-torcida-jovem-enredo-carnaval-2024/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-titulo-torcida-jovem-enredo-carnaval-2024/",
+   "capaM": "img/sp-a1-2024/torcida-jovem/capa.m.webp"
   },
   "nene-de-vila-matilde": {
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp"
@@ -8467,7 +8774,8 @@
    "escudo": "fotos/acervo/perola-negra/escudo.webp",
    "capa": "img/sp-a1-2024/perola-negra/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-sao-paulo-carnaval-2024/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-sao-paulo-carnaval-2024/",
+   "capaM": "img/sp-a1-2024/perola-negra/capa.m.webp"
   },
   "colorado-do-bras": {
    "escudo": "fotos/acervo/colorado-do-bras/escudo.webp"
@@ -8476,7 +8784,8 @@
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
    "capa": "img/sp-a1-2024/unidos-de-vila-maria/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-sao-paulo-carnaval-2024/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-sao-paulo-carnaval-2024/",
+   "capaM": "img/sp-a1-2024/unidos-de-vila-maria/capa.m.webp"
   },
   "estrela-do-terceiro-milenio": {
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp",
@@ -8493,62 +8802,72 @@
    "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo.webp",
    "capa": "img/sp-a1-2025/unidos-de-sao-lucas/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/da-bahia-para-o-brasil-ijexa-e-tema-do-enredo-da-sao-lucas-2025/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/da-bahia-para-o-brasil-ijexa-e-tema-do-enredo-da-sao-lucas-2025/",
+   "capaM": "img/sp-a1-2025/unidos-de-sao-lucas/capa.m.webp"
   },
   "mocidade-unida-da-mooca": {
    "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo.webp",
    "capa": "img/sp-a1-2025/mocidade-unida-da-mooca/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-video-enredo-exaltar-ailton-krenak-anhembi/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-video-enredo-exaltar-ailton-krenak-anhembi/",
+   "capaM": "img/sp-a1-2025/mocidade-unida-da-mooca/capa.m.webp"
   },
   "independente-tricolor": {
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp",
    "capa": "img/sp-a1-2025/independente-tricolor/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/",
+   "capaM": "img/sp-a1-2025/independente-tricolor/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
    "capa": "img/sp-a1-2025/unidos-de-vila-maria/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/",
+   "capaM": "img/sp-a1-2025/unidos-de-vila-maria/capa.m.webp"
   },
   "tom-maior": {
    "escudo": "fotos/acervo/tom-maior/escudo.webp",
    "capa": "img/sp-a1-2025/tom-maior/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/angola-tom-maior-decide-reeditar-enredo-historico-para-disputar-acesso/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/angola-tom-maior-decide-reeditar-enredo-historico-para-disputar-acesso/",
+   "capaM": "img/sp-a1-2025/tom-maior/capa.m.webp"
   },
   "nene-de-vila-matilde": {
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp",
    "capa": "img/sp-a1-2025/nene-de-vila-matilde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/",
+   "capaM": "img/sp-a1-2025/nene-de-vila-matilde/capa.m.webp"
   },
   "x-9-paulistana": {
    "escudo": "fotos/acervo/x-9-paulistana/escudo.webp",
    "capa": "img/sp-a1-2025/x-9-paulistana/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/confira-enredos-que-irao-passar-pelo-anhembi-em-2025/",
+   "capaM": "img/sp-a1-2025/x-9-paulistana/capa.m.webp"
   },
   "dom-bosco-de-itaquera": {
    "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp",
    "capa": "img/sp-a1-2025/dom-bosco-de-itaquera/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnavalesco-da-dom-bosco-cita-diferencial-de-enredo-sobre-o-circo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnavalesco-da-dom-bosco-cita-diferencial-de-enredo-sobre-o-circo/",
+   "capaM": "img/sp-a1-2025/dom-bosco-de-itaquera/capa.m.webp"
   }
  },
  "sp-a1-2026": {
   "camisa-12": {
    "escudo": "fotos/acervo/camisa-12/escudo.webp",
    "capa": "img/sp-a1-2026/camisa-12/capa.webp",
-   "capaFonte": "Divulgação da escola (redes sociais)"
+   "capaFonte": "Divulgação da escola (redes sociais)",
+   "capaM": "img/sp-a1-2026/camisa-12/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
    "capa": "img/sp-a1-2026/unidos-de-vila-maria/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/unidos-de-vila-maria-lanca-enredo-para-o-carnaval-2026/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/unidos-de-vila-maria-lanca-enredo-para-o-carnaval-2026/",
+   "capaM": "img/sp-a1-2026/unidos-de-vila-maria/capa.m.webp"
   },
   "academicos-do-tucuruvi": {
    "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
@@ -8563,25 +8882,29 @@
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp",
    "capa": "img/sp-a1-2026/nene-de-vila-matilde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/esquina-mais-famosa-de-sao-paulo-vira-enredo-do-carnaval-2026/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/esquina-mais-famosa-de-sao-paulo-vira-enredo-do-carnaval-2026/",
+   "capaM": "img/sp-a1-2026/nene-de-vila-matilde/capa.m.webp"
   },
   "perola-negra": {
    "escudo": "fotos/acervo/perola-negra/escudo.webp",
    "capa": "img/sp-a1-2026/perola-negra/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-o-enredo-da-perola-negra-para-o-carnaval-2026/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-o-enredo-da-perola-negra-para-o-carnaval-2026/",
+   "capaM": "img/sp-a1-2026/perola-negra/capa.m.webp"
   },
   "dom-bosco-de-itaquera": {
    "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp",
    "capa": "img/sp-a1-2026/dom-bosco-de-itaquera/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/anhembi-enredo-inspirado-album-milton-nascimento/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/anhembi-enredo-inspirado-album-milton-nascimento/",
+   "capaM": "img/sp-a1-2026/dom-bosco-de-itaquera/capa.m.webp"
   },
   "independente-tricolor": {
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp",
    "capa": "img/sp-a1-2026/independente-tricolor/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2026-leia-a-sinopse-do-enredo-da-independente-tricolor/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/carnaval-2026-leia-a-sinopse-do-enredo-da-independente-tricolor/",
+   "capaM": "img/sp-a1-2026/independente-tricolor/capa.m.webp"
   }
  },
  "sp-a1-2027": {
@@ -8589,13 +8912,15 @@
    "escudo": "fotos/acervo/x-9-paulistana/escudo.webp",
    "capa": "img/sp-a1-2027/x-9-paulistana/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-carnaval-sao-paulo-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-carnaval-sao-paulo-2027/",
+   "capaM": "img/sp-a1-2027/x-9-paulistana/capa.m.webp"
   },
   "dom-bosco-de-itaquera": {
    "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp",
    "capa": "img/sp-a1-2027/dom-bosco-de-itaquera/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-lancar-enredo-dom-bosco-de-itaquera-informa-samba-enredo/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/apos-lancar-enredo-dom-bosco-de-itaquera-informa-samba-enredo/",
+   "capaM": "img/sp-a1-2027/dom-bosco-de-itaquera/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp"
@@ -8603,7 +8928,8 @@
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
    "capa": "img/sp-a1-2027/aguia-de-ouro/capa.webp",
-   "capaFonte": "Divulgação da escola (redes sociais)"
+   "capaFonte": "Divulgação da escola (redes sociais)",
+   "capaM": "img/sp-a1-2027/aguia-de-ouro/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
@@ -8615,19 +8941,22 @@
    "escudo": "fotos/acervo/mancha-verde/escudo.webp",
    "capa": "img/sp-a1-2027/mancha-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-carnaval-sao-paulo-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-carnaval-sao-paulo-2027/",
+   "capaM": "img/sp-a1-2027/mancha-verde/capa.m.webp"
   },
   "morro-da-casa-verde": {
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo.webp",
    "capa": "img/sp-a1-2027/morro-da-casa-verde/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-carnaval-sao-paulo-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-carnaval-sao-paulo-2027/",
+   "capaM": "img/sp-a1-2027/morro-da-casa-verde/capa.m.webp"
   },
   "independente-tricolor": {
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp",
    "capa": "img/sp-a1-2027/independente-tricolor/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aluja-independente-tricolor-apresenta-samba-enredo-para-o-carnaval-2027/"
+   "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/aluja-independente-tricolor-apresenta-samba-enredo-para-o-carnaval-2027/",
+   "capaM": "img/sp-a1-2027/independente-tricolor/capa.m.webp"
   }
  },
  "ouro-1954": {
@@ -9330,7 +9659,8 @@
   "lins-imperial": {
    "capa": "img/ouro-1972/lins-imperial/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1972 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/lins-imperial/escudo.webp"
+   "escudo": "fotos/acervo/lins-imperial/escudo.webp",
+   "capaM": "img/ouro-1972/lins-imperial/capa-enredo.m.webp"
   },
   "sao-clemente": {
    "escudo": "fotos/acervo/sao-clemente/escudo.webp"
@@ -9429,7 +9759,8 @@
   "lins-imperial": {
    "capa": "img/ouro-1974/lins-imperial/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1974 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/lins-imperial/escudo.webp"
+   "escudo": "fotos/acervo/lins-imperial/escudo.webp",
+   "capaM": "img/ouro-1974/lins-imperial/capa-enredo.m.webp"
   },
   "tupy-de-bras-de-pina": {
    "escudo": "fotos/acervo/tupy-de-bras-de-pina/escudo.webp"
@@ -9826,7 +10157,8 @@
   "lins-imperial": {
    "capa": "img/ouro-1983/lins-imperial/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1983 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/lins-imperial/escudo.webp"
+   "escudo": "fotos/acervo/lins-imperial/escudo.webp",
+   "capaM": "img/ouro-1983/lins-imperial/capa-enredo.m.webp"
   },
   "paraiso-do-tuiuti": {
    "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp"
@@ -10815,7 +11147,8 @@
   "caprichosos-de-pilares": {
    "capa": "img/ouro-2009/caprichosos-de-pilares/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2009 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp",
+   "capaM": "img/ouro-2009/caprichosos-de-pilares/capa-enredo.m.webp"
   }
  },
  "ouro-2010": {
@@ -10873,14 +11206,16 @@
   "paraiso-do-tuiuti": {
    "capa": "img/ouro-2010/paraiso-do-tuiuti/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2010 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp"
+   "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
+   "capaM": "img/ouro-2010/paraiso-do-tuiuti/capa-enredo.m.webp"
   }
  },
  "ouro-2011": {
   "renascer-de-jacarepagua": {
    "capa": "img/ouro-2011/renascer-de-jacarepagua/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2011 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp"
+   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp",
+   "capaM": "img/ouro-2011/renascer-de-jacarepagua/capa-enredo.m.webp"
   },
   "viradouro": {
    "capa": "img/ouro-2011/viradouro/capa-enredo.webp",
@@ -10890,7 +11225,8 @@
   "estacio-de-sa": {
    "capa": "img/ouro-2011/estacio-de-sa/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2011 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "capaM": "img/ouro-2011/estacio-de-sa/capa-enredo.m.webp"
   },
   "academicos-do-cubango": {
    "capa": "img/ouro-2011/academicos-do-cubango/capa-enredo.webp",
@@ -10989,7 +11325,8 @@
   "viradouro": {
    "capa": "img/ouro-2013/viradouro/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2013 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "capaM": "img/ouro-2013/viradouro/capa-enredo.m.webp"
   },
   "imperio-serrano": {
    "capa": "img/ouro-2013/imperio-serrano/capa-enredo.webp",
@@ -11009,7 +11346,8 @@
   "caprichosos-de-pilares": {
    "capa": "img/ouro-2013/caprichosos-de-pilares/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2013 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp",
+   "capaM": "img/ouro-2013/caprichosos-de-pilares/capa-enredo.m.webp"
   },
   "unidos-de-padre-miguel": {
    "capa": "img/ouro-2013/unidos-de-padre-miguel/capa-enredo.webp",
@@ -11024,7 +11362,8 @@
   "porto-da-pedra": {
    "capa": "img/ouro-2013/porto-da-pedra/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2013 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/ouro-2013/porto-da-pedra/capa-enredo.m.webp"
   },
   "academicos-de-santa-cruz": {
    "capa": "img/ouro-2013/academicos-de-santa-cruz/capa-enredo.webp",
@@ -11034,7 +11373,8 @@
   "academicos-do-cubango": {
    "capa": "img/ouro-2013/academicos-do-cubango/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2013 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp",
+   "capaM": "img/ouro-2013/academicos-do-cubango/capa-enredo.m.webp"
   },
   "uniao-do-parque-curicica": {
    "capa": "img/ouro-2013/uniao-do-parque-curicica/capa-enredo.webp",
@@ -11064,7 +11404,8 @@
   "sereno-de-campo-grande": {
    "capa": "img/ouro-2013/sereno-de-campo-grande/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2013 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/sereno-de-campo-grande/escudo.webp"
+   "escudo": "fotos/acervo/sereno-de-campo-grande/escudo.webp",
+   "capaM": "img/ouro-2013/sereno-de-campo-grande/capa-enredo.m.webp"
   },
   "unidos-do-jacarezinho": {
    "capa": "img/ouro-2013/unidos-do-jacarezinho/capa-enredo.webp",
@@ -11081,7 +11422,8 @@
   "viradouro": {
    "capa": "img/ouro-2014/viradouro/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2014 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "capaM": "img/ouro-2014/viradouro/capa-enredo.m.webp"
   },
   "estacio-de-sa": {
    "capa": "img/ouro-2014/estacio-de-sa/capa-enredo.webp",
@@ -11109,7 +11451,8 @@
   "uniao-do-parque-curicica": {
    "capa": "img/ouro-2014/uniao-do-parque-curicica/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2014 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/uniao-do-parque-curicica/escudo.webp"
+   "escudo": "fotos/acervo/uniao-do-parque-curicica/escudo.webp",
+   "capaM": "img/ouro-2014/uniao-do-parque-curicica/capa-enredo.m.webp"
   },
   "paraiso-do-tuiuti": {
    "capa": "img/ouro-2014/paraiso-do-tuiuti/capa-enredo.webp",
@@ -11119,7 +11462,8 @@
   "caprichosos-de-pilares": {
    "capa": "img/ouro-2014/caprichosos-de-pilares/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2014 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo.webp",
+   "capaM": "img/ouro-2014/caprichosos-de-pilares/capa-enredo.m.webp"
   },
   "inocentes-de-belford-roxo": {
    "capa": "img/ouro-2014/inocentes-de-belford-roxo/capa-enredo.webp",
@@ -11174,22 +11518,26 @@
   "imperio-serrano": {
    "capa": "img/ouro-2015/imperio-serrano/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/ouro-2015/imperio-serrano/capa-enredo.m.webp"
   },
   "academicos-do-cubango": {
    "capa": "img/ouro-2015/academicos-do-cubango/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp",
+   "capaM": "img/ouro-2015/academicos-do-cubango/capa-enredo.m.webp"
   },
   "paraiso-do-tuiuti": {
    "capa": "img/ouro-2015/paraiso-do-tuiuti/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp"
+   "escudo": "fotos/2026/paraiso-do-tuiuti/escudo.webp",
+   "capaM": "img/ouro-2015/paraiso-do-tuiuti/capa-enredo.m.webp"
   },
   "imperio-da-tijuca": {
    "capa": "img/ouro-2015/imperio-da-tijuca/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "capaM": "img/ouro-2015/imperio-da-tijuca/capa-enredo.m.webp"
   },
   "caprichosos-de-pilares": {
    "capa": "img/ouro-2015/caprichosos-de-pilares/capa-enredo.webp",
@@ -11199,7 +11547,8 @@
   "inocentes-de-belford-roxo": {
    "capa": "img/ouro-2015/inocentes-de-belford-roxo/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp"
+   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp",
+   "capaM": "img/ouro-2015/inocentes-de-belford-roxo/capa-enredo.m.webp"
   },
   "renascer-de-jacarepagua": {
    "capa": "img/ouro-2015/renascer-de-jacarepagua/capa-enredo.webp",
@@ -11209,7 +11558,8 @@
   "academicos-de-santa-cruz": {
    "capa": "img/ouro-2015/academicos-de-santa-cruz/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
+   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp",
+   "capaM": "img/ouro-2015/academicos-de-santa-cruz/capa-enredo.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/ouro-2015/porto-da-pedra/capa-enredo.webp",
@@ -11229,12 +11579,14 @@
   "unidos-de-bangu": {
    "capa": "img/ouro-2015/unidos-de-bangu/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp",
+   "capaM": "img/ouro-2015/unidos-de-bangu/capa-enredo.m.webp"
   },
   "em-cima-da-hora": {
    "capa": "img/ouro-2015/em-cima-da-hora/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2015 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp"
+   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp",
+   "capaM": "img/ouro-2015/em-cima-da-hora/capa-enredo.m.webp"
   }
  },
  "ouro-2016": {
@@ -11254,7 +11606,8 @@
   "imperio-serrano": {
    "capa": "img/ouro-2016/imperio-serrano/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2016 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/ouro-2016/imperio-serrano/capa-enredo.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/ouro-2016/porto-da-pedra/capa-enredo.webp",
@@ -11269,7 +11622,8 @@
   "imperio-da-tijuca": {
    "capa": "img/ouro-2016/imperio-da-tijuca/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2016 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "capaM": "img/ouro-2016/imperio-da-tijuca/capa-enredo.m.webp"
   },
   "renascer-de-jacarepagua": {
    "capa": "img/ouro-2016/renascer-de-jacarepagua/capa-enredo.webp",
@@ -11284,7 +11638,8 @@
   "alegria-da-zona-sul": {
    "capa": "img/ouro-2016/alegria-da-zona-sul/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2016 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/alegria-da-zona-sul/escudo.webp"
+   "escudo": "fotos/acervo/alegria-da-zona-sul/escudo.webp",
+   "capaM": "img/ouro-2016/alegria-da-zona-sul/capa-enredo.m.webp"
   },
   "uniao-do-parque-curicica": {
    "capa": "img/ouro-2016/uniao-do-parque-curicica/capa-enredo.webp",
@@ -11311,32 +11666,38 @@
   "imperio-serrano": {
    "capa": "img/ouro-2017/imperio-serrano/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/ouro-2017/imperio-serrano/capa-enredo.m.webp"
   },
   "viradouro": {
    "capa": "img/ouro-2017/viradouro/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "capaM": "img/ouro-2017/viradouro/capa-enredo.m.webp"
   },
   "estacio-de-sa": {
    "capa": "img/ouro-2017/estacio-de-sa/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "capaM": "img/ouro-2017/estacio-de-sa/capa-enredo.m.webp"
   },
   "unidos-de-padre-miguel": {
    "capa": "img/ouro-2017/unidos-de-padre-miguel/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp",
+   "capaM": "img/ouro-2017/unidos-de-padre-miguel/capa-enredo.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/ouro-2017/porto-da-pedra/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/ouro-2017/porto-da-pedra/capa-enredo.m.webp"
   },
   "academicos-da-rocinha": {
    "capa": "img/ouro-2017/academicos-da-rocinha/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp"
+   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp",
+   "capaM": "img/ouro-2017/academicos-da-rocinha/capa-enredo.m.webp"
   },
   "imperio-da-tijuca": {
    "capa": "img/ouro-2017/imperio-da-tijuca/capa-enredo.webp",
@@ -11361,29 +11722,34 @@
   "academicos-do-sossego": {
    "capa": "img/ouro-2017/academicos-do-sossego/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-do-sossego/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-sossego/escudo.webp",
+   "capaM": "img/ouro-2017/academicos-do-sossego/capa-enredo.m.webp"
   },
   "academicos-de-santa-cruz": {
    "capa": "img/ouro-2017/academicos-de-santa-cruz/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
+   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp",
+   "capaM": "img/ouro-2017/academicos-de-santa-cruz/capa-enredo.m.webp"
   },
   "alegria-da-zona-sul": {
    "capa": "img/ouro-2017/alegria-da-zona-sul/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/alegria-da-zona-sul/escudo.webp"
+   "escudo": "fotos/acervo/alegria-da-zona-sul/escudo.webp",
+   "capaM": "img/ouro-2017/alegria-da-zona-sul/capa-enredo.m.webp"
   },
   "uniao-do-parque-curicica": {
    "capa": "img/ouro-2017/uniao-do-parque-curicica/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2017 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/uniao-do-parque-curicica/escudo.webp"
+   "escudo": "fotos/acervo/uniao-do-parque-curicica/escudo.webp",
+   "capaM": "img/ouro-2017/uniao-do-parque-curicica/capa-enredo.m.webp"
   }
  },
  "ouro-2018": {
   "viradouro": {
    "capa": "img/ouro-2018/viradouro/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2018 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/viradouro/escudo.webp"
+   "escudo": "fotos/2026/viradouro/escudo.webp",
+   "capaM": "img/ouro-2018/viradouro/capa-enredo.m.webp"
   },
   "unidos-de-padre-miguel": {
    "capa": "img/ouro-2018/unidos-de-padre-miguel/capa-enredo.webp",
@@ -11393,7 +11759,8 @@
   "porto-da-pedra": {
    "capa": "img/ouro-2018/porto-da-pedra/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2018 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/ouro-2018/porto-da-pedra/capa-enredo.m.webp"
   },
   "inocentes-de-belford-roxo": {
    "capa": "img/ouro-2018/inocentes-de-belford-roxo/capa-enredo.webp",
@@ -11413,7 +11780,8 @@
   "imperio-da-tijuca": {
    "capa": "img/ouro-2018/imperio-da-tijuca/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2018 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "capaM": "img/ouro-2018/imperio-da-tijuca/capa-enredo.m.webp"
   },
   "alegria-da-zona-sul": {
    "capa": "img/ouro-2018/alegria-da-zona-sul/capa-enredo.webp",
@@ -11428,17 +11796,20 @@
   "academicos-de-santa-cruz": {
    "capa": "img/ouro-2018/academicos-de-santa-cruz/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2018 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
+   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp",
+   "capaM": "img/ouro-2018/academicos-de-santa-cruz/capa-enredo.m.webp"
   },
   "academicos-da-rocinha": {
    "capa": "img/ouro-2018/academicos-da-rocinha/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2018 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp"
+   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp",
+   "capaM": "img/ouro-2018/academicos-da-rocinha/capa-enredo.m.webp"
   },
   "unidos-de-bangu": {
    "capa": "img/ouro-2018/unidos-de-bangu/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2018 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp",
+   "capaM": "img/ouro-2018/unidos-de-bangu/capa-enredo.m.webp"
   },
   "academicos-do-sossego": {
    "capa": "img/ouro-2018/academicos-do-sossego/capa-enredo.webp",
@@ -11450,22 +11821,26 @@
   "estacio-de-sa": {
    "capa": "img/ouro-2019/estacio-de-sa/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "capaM": "img/ouro-2019/estacio-de-sa/capa-enredo.m.webp"
   },
   "academicos-do-cubango": {
    "capa": "img/ouro-2019/academicos-do-cubango/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp",
+   "capaM": "img/ouro-2019/academicos-do-cubango/capa-enredo.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/ouro-2019/porto-da-pedra/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/ouro-2019/porto-da-pedra/capa-enredo.m.webp"
   },
   "imperio-da-tijuca": {
    "capa": "img/ouro-2019/imperio-da-tijuca/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "capaM": "img/ouro-2019/imperio-da-tijuca/capa-enredo.m.webp"
   },
   "academicos-de-santa-cruz": {
    "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
@@ -11473,12 +11848,14 @@
   "unidos-de-padre-miguel": {
    "capa": "img/ouro-2019/unidos-de-padre-miguel/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp",
+   "capaM": "img/ouro-2019/unidos-de-padre-miguel/capa-enredo.m.webp"
   },
   "renascer-de-jacarepagua": {
    "capa": "img/ouro-2019/renascer-de-jacarepagua/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp"
+   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp",
+   "capaM": "img/ouro-2019/renascer-de-jacarepagua/capa-enredo.m.webp"
   },
   "unidos-de-bangu": {
    "capa": "img/ouro-2019/unidos-de-bangu/capa-enredo.webp",
@@ -11488,7 +11865,8 @@
   "inocentes-de-belford-roxo": {
    "capa": "img/ouro-2019/inocentes-de-belford-roxo/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp"
+   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp",
+   "capaM": "img/ouro-2019/inocentes-de-belford-roxo/capa-enredo.m.webp"
   },
   "unidos-da-ponte": {
    "capa": "img/ouro-2019/unidos-da-ponte/capa-enredo.webp",
@@ -11503,7 +11881,8 @@
   "academicos-do-sossego": {
    "capa": "img/ouro-2019/academicos-do-sossego/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2019 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-do-sossego/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-sossego/escudo.webp",
+   "capaM": "img/ouro-2019/academicos-do-sossego/capa-enredo.m.webp"
   },
   "alegria-da-zona-sul": {
    "capa": "img/ouro-2019/alegria-da-zona-sul/capa-enredo.webp",
@@ -11515,12 +11894,14 @@
   "imperatriz-leopoldinense": {
    "capa": "img/ouro-2020/imperatriz-leopoldinense/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp"
+   "escudo": "fotos/2026/imperatriz-leopoldinense/escudo.webp",
+   "capaM": "img/ouro-2020/imperatriz-leopoldinense/capa-enredo.m.webp"
   },
   "unidos-de-padre-miguel": {
    "capa": "img/ouro-2020/unidos-de-padre-miguel/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp",
+   "capaM": "img/ouro-2020/unidos-de-padre-miguel/capa-enredo.m.webp"
   },
   "porto-da-pedra": {
    "capa": "img/ouro-2020/porto-da-pedra/capa-enredo.webp",
@@ -11540,7 +11921,8 @@
   "imperio-da-tijuca": {
    "capa": "img/ouro-2020/imperio-da-tijuca/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "capaM": "img/ouro-2020/imperio-da-tijuca/capa-enredo.m.webp"
   },
   "academicos-de-santa-cruz": {
    "capa": "img/ouro-2020/academicos-de-santa-cruz/capa-enredo.webp",
@@ -11555,17 +11937,20 @@
   "imperio-serrano": {
    "capa": "img/ouro-2020/imperio-serrano/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capaM": "img/ouro-2020/imperio-serrano/capa-enredo.m.webp"
   },
   "unidos-de-bangu": {
    "capa": "img/ouro-2020/unidos-de-bangu/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp",
+   "capaM": "img/ouro-2020/unidos-de-bangu/capa-enredo.m.webp"
   },
   "academicos-de-vigario-geral": {
    "capa": "img/ouro-2020/academicos-de-vigario-geral/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-de-vigario-geral/escudo.webp"
+   "escudo": "fotos/acervo/academicos-de-vigario-geral/escudo.webp",
+   "capaM": "img/ouro-2020/academicos-de-vigario-geral/capa-enredo.m.webp"
   },
   "unidos-da-ponte": {
    "capa": "img/ouro-2020/unidos-da-ponte/capa-enredo.webp",
@@ -11575,12 +11960,14 @@
   "renascer-de-jacarepagua": {
    "capa": "img/ouro-2020/renascer-de-jacarepagua/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp"
+   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo.webp",
+   "capaM": "img/ouro-2020/renascer-de-jacarepagua/capa-enredo.m.webp"
   },
   "academicos-da-rocinha": {
    "capa": "img/ouro-2020/academicos-da-rocinha/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2020 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp"
+   "escudo": "fotos/acervo/academicos-da-rocinha/escudo.webp",
+   "capaM": "img/ouro-2020/academicos-da-rocinha/capa-enredo.m.webp"
   }
  },
  "ouro-2022": {
@@ -11595,7 +11982,8 @@
   "uniao-da-ilha": {
    "capa": "img/ouro-2022/uniao-da-ilha/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2022 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/ouro-2022/uniao-da-ilha/capa-enredo.m.webp"
   },
   "inocentes-de-belford-roxo": {
    "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp"
@@ -11635,19 +12023,22 @@
   "academicos-do-cubango": {
    "capa": "img/ouro-2022/academicos-do-cubango/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2022 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-cubango/escudo.webp",
+   "capaM": "img/ouro-2022/academicos-do-cubango/capa-enredo.m.webp"
   }
  },
  "ouro-2023": {
   "porto-da-pedra": {
    "capa": "img/ouro-2023/porto-da-pedra/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/ouro-2023/porto-da-pedra/capa-enredo.m.webp"
   },
   "unidos-de-padre-miguel": {
    "capa": "img/ouro-2023/unidos-de-padre-miguel/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp",
+   "capaM": "img/ouro-2023/unidos-de-padre-miguel/capa-enredo.m.webp"
   },
   "inocentes-de-belford-roxo": {
    "capa": "img/ouro-2023/inocentes-de-belford-roxo/capa-enredo.webp",
@@ -11657,7 +12048,8 @@
   "imperio-da-tijuca": {
    "capa": "img/ouro-2023/imperio-da-tijuca/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp"
+   "escudo": "fotos/acervo/imperio-da-tijuca/escudo.webp",
+   "capaM": "img/ouro-2023/imperio-da-tijuca/capa-enredo.m.webp"
   },
   "academicos-de-niteroi": {
    "capa": "img/ouro-2023/academicos-de-niteroi/capa-enredo.webp",
@@ -11667,7 +12059,8 @@
   "uniao-da-ilha": {
    "capa": "img/ouro-2023/uniao-da-ilha/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capaM": "img/ouro-2023/uniao-da-ilha/capa-enredo.m.webp"
   },
   "sao-clemente": {
    "capa": "img/ouro-2023/sao-clemente/capa-enredo.webp",
@@ -11677,7 +12070,8 @@
   "estacio-de-sa": {
    "capa": "img/ouro-2023/estacio-de-sa/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "capaM": "img/ouro-2023/estacio-de-sa/capa-enredo.m.webp"
   },
   "unidos-de-bangu": {
    "capa": "img/ouro-2023/unidos-de-bangu/capa-enredo.webp",
@@ -11692,17 +12086,20 @@
   "unidos-da-ponte": {
    "capa": "img/ouro-2023/unidos-da-ponte/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp"
+   "escudo": "fotos/acervo/unidos-da-ponte/escudo.webp",
+   "capaM": "img/ouro-2023/unidos-da-ponte/capa-enredo.m.webp"
   },
   "arranco": {
    "capa": "img/ouro-2023/arranco/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/arranco/escudo.webp"
+   "escudo": "fotos/acervo/arranco/escudo.webp",
+   "capaM": "img/ouro-2023/arranco/capa-enredo.m.webp"
   },
   "em-cima-da-hora": {
    "capa": "img/ouro-2023/em-cima-da-hora/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2023 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp"
+   "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp",
+   "capaM": "img/ouro-2023/em-cima-da-hora/capa-enredo.m.webp"
   },
   "lins-imperial": {
    "capa": "img/ouro-2023/lins-imperial/capa-enredo.webp",
@@ -11729,7 +12126,8 @@
    "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
    "capa": "img/ouro-2024/estacio-de-sa/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/veja-a-logo-do-enredo-da-estacio-de-sa-para-2024/"
+   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/veja-a-logo-do-enredo-da-estacio-de-sa-para-2024/",
+   "capaM": "img/ouro-2024/estacio-de-sa/capa.m.webp"
   },
   "uniao-de-marica": {
    "escudo": "fotos/acervo/uniao-de-marica/escudo.webp"
@@ -11753,7 +12151,8 @@
    "escudo": "fotos/acervo/academicos-de-vigario-geral/escudo.webp",
    "capa": "img/ouro-2024/academicos-de-vigario-geral/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/rio-conheca-o-enredo-2024-da-vigario-geral-veja-a-logomarca/"
+   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/rio-conheca-o-enredo-2024-da-vigario-geral-veja-a-logomarca/",
+   "capaM": "img/ouro-2024/academicos-de-vigario-geral/capa.m.webp"
   },
   "unidos-de-bangu": {
    "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp"
@@ -11791,12 +12190,14 @@
   "porto-da-pedra": {
    "capa": "img/ouro-2025/porto-da-pedra/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2025 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
+   "capaM": "img/ouro-2025/porto-da-pedra/capa-enredo.m.webp"
   },
   "uniao-da-ilha": {
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
    "capa": "img/ouro-2025/uniao-da-ilha/capa.webp",
-   "capaFonte": "Divulgação da escola (redes sociais)"
+   "capaFonte": "Divulgação da escola (redes sociais)",
+   "capaM": "img/ouro-2025/uniao-da-ilha/capa.m.webp"
   },
   "uniao-de-marica": {
    "capa": "img/ouro-2025/uniao-de-marica/capa-enredo.webp",
@@ -11811,12 +12212,14 @@
   "arranco": {
    "capa": "img/ouro-2025/arranco/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2025 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/arranco/escudo.webp"
+   "escudo": "fotos/acervo/arranco/escudo.webp",
+   "capaM": "img/ouro-2025/arranco/capa-enredo.m.webp"
   },
   "uniao-do-parque-acari": {
    "capa": "img/ouro-2025/uniao-do-parque-acari/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2025 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/uniao-do-parque-acari/escudo.webp"
+   "escudo": "fotos/acervo/uniao-do-parque-acari/escudo.webp",
+   "capaM": "img/ouro-2025/uniao-do-parque-acari/capa-enredo.m.webp"
   },
   "em-cima-da-hora": {
    "capa": "img/ouro-2025/em-cima-da-hora/capa-enredo.webp",
@@ -11831,7 +12234,8 @@
   "botafogo-samba-clube": {
    "capa": "img/ouro-2025/botafogo-samba-clube/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2025 · acervo Galeria do Samba",
-   "escudo": "fotos/acervo/botafogo-samba-clube/escudo.webp"
+   "escudo": "fotos/acervo/botafogo-samba-clube/escudo.webp",
+   "capaM": "img/ouro-2025/botafogo-samba-clube/capa-enredo.m.webp"
   },
   "sao-clemente": {
    "escudo": "fotos/acervo/sao-clemente/escudo.webp"
@@ -11845,7 +12249,8 @@
    "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
    "capa": "img/ouro-2025/imperio-serrano/capa.webp",
    "capaFonte": "SRZD (divulgação da escola)",
-   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/veja-a-logo-do-enredo-2025-do-imperio-serrano/"
+   "capaLink": "https://srzd.com/blog/carnaval/rio-de-janeiro/veja-a-logo-do-enredo-2025-do-imperio-serrano/",
+   "capaM": "img/ouro-2025/imperio-serrano/capa.m.webp"
   },
   "unidos-da-ponte": {
    "capa": "img/ouro-2025/unidos-da-ponte/capa-enredo.webp",
@@ -11867,7 +12272,8 @@
   "imperio-serrano": {
    "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
    "capa": "img/ouro-2026/imperio-serrano/capa.webp",
-   "capaFonte": "Divulgação da escola (redes sociais)"
+   "capaFonte": "Divulgação da escola (redes sociais)",
+   "capaM": "img/ouro-2026/imperio-serrano/capa.m.webp"
   },
   "unidos-de-padre-miguel": {
    "escudo": "fotos/acervo/unidos-de-padre-miguel/escudo.webp",
@@ -11886,7 +12292,8 @@
   "estacio-de-sa": {
    "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
    "capa": "img/ouro-2026/estacio-de-sa/capa.webp",
-   "capaFonte": "Divulgação da escola (redes sociais)"
+   "capaFonte": "Divulgação da escola (redes sociais)",
+   "capaM": "img/ouro-2026/estacio-de-sa/capa.m.webp"
   },
   "porto-da-pedra": {
    "escudo": "fotos/acervo/porto-da-pedra/escudo.webp"
@@ -11922,7 +12329,8 @@
    "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp",
    "capa": "img/ouro-2026/unidos-do-jacarezinho/capa.webp",
    "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/sinopse-do-enredo-do-jacarezinho-sobre-xande-de-pilares-para-o-carnaval-2026/"
+   "capaLink": "https://carnavalesco.com.br/sinopse-do-enredo-do-jacarezinho-sobre-xande-de-pilares-para-o-carnaval-2026/",
+   "capaM": "img/ouro-2026/unidos-do-jacarezinho/capa.m.webp"
   }
  },
  "ouro-2027": {
@@ -11934,12 +12342,14 @@
   "unidos-do-jacarezinho": {
    "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo.webp",
    "capa": "img/ouro-2027/unidos-do-jacarezinho/capa.webp",
-   "capaFonte": "Divulgação da escola; enviada ao acervo por colaborador"
+   "capaFonte": "Divulgação da escola; enviada ao acervo por colaborador",
+   "capaM": "img/ouro-2027/unidos-do-jacarezinho/capa.m.webp"
   },
   "porto-da-pedra": {
    "escudo": "fotos/acervo/porto-da-pedra/escudo.webp",
    "capa": "img/ouro-2027/porto-da-pedra/capa.webp",
-   "capaFonte": "Divulgação da escola; enviada ao acervo por colaborador"
+   "capaFonte": "Divulgação da escola; enviada ao acervo por colaborador",
+   "capaM": "img/ouro-2027/porto-da-pedra/capa.m.webp"
   },
   "academicos-de-vigario-geral": {
    "escudo": "fotos/acervo/academicos-de-vigario-geral/escudo.webp",
@@ -11949,7 +12359,8 @@
   "academicos-de-niteroi": {
    "escudo": "fotos/2026/academicos-de-niteroi/escudo.webp",
    "capa": "img/ouro-2027/academicos-de-niteroi/capa.webp",
-   "capaFonte": "Divulgação da escola (redes sociais)"
+   "capaFonte": "Divulgação da escola (redes sociais)",
+   "capaM": "img/ouro-2027/academicos-de-niteroi/capa.m.webp"
   },
   "uniao-da-ilha": {
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
@@ -11965,7 +12376,8 @@
    "escudo": "fotos/acervo/unidos-de-bangu/escudo.webp",
    "capa": "img/ouro-2027/unidos-de-bangu/capa.webp",
    "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/unidos-de-bangu-homenageara-marquinho-pqd-com-enredo-inspirado-na-obra-a-outra-ceia-para-o-carnaval-2027/"
+   "capaLink": "https://carnavalesco.com.br/unidos-de-bangu-homenageara-marquinho-pqd-com-enredo-inspirado-na-obra-a-outra-ceia-para-o-carnaval-2027/",
+   "capaM": "img/ouro-2027/unidos-de-bangu/capa.m.webp"
   },
   "academicos-de-santa-cruz": {
    "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp",
@@ -11998,7 +12410,8 @@
   "imperio-serrano": {
    "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
    "capa": "img/ouro-2027/imperio-serrano/capa.webp",
-   "capaFonte": "Divulgação da escola (redes sociais)"
+   "capaFonte": "Divulgação da escola (redes sociais)",
+   "capaM": "img/ouro-2027/imperio-serrano/capa.m.webp"
   },
   "em-cima-da-hora": {
    "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp",
@@ -12014,7 +12427,8 @@
   "uniao-do-parque-acari": {
    "escudo": "fotos/acervo/uniao-do-parque-acari/escudo.webp",
    "capa": "img/ouro-2027/uniao-do-parque-acari/capa.webp",
-   "capaFonte": "Divulgação da escola; enviada ao acervo por colaborador"
+   "capaFonte": "Divulgação da escola; enviada ao acervo por colaborador",
+   "capaM": "img/ouro-2027/uniao-do-parque-acari/capa.m.webp"
   }
  }
 }
