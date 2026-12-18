@@ -162,7 +162,7 @@ function lembretesHTML(chaves, idxs, prox) {
   const op = [["Rio de Janeiro", String(prox), "lembretes-rio.ics"], ["São Paulo", `sp-${prox}`, "lembretes-sp.ics"]].filter(([, k]) => estreia(k));
   if (!op.length) return "";
   return `<div class="cd-lembrete"><p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><b>Lembretes no calendário</b>
-    <small>Aviso aos 40, 30, 20, 10, 3, 2 e 1 dia antes da estreia, e no dia. Escolha a cidade:</small></p>
+    <small>Contagem até a estreia do carnaval. Escolha a cidade:</small></p>
     <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" target="_blank" rel="noopener">${n}<small>estreia ${estreia(k)}</small></a>`).join("")}</div></div>`;
 }
 /* bloco da tela inicial: conta até o primeiro desfile do próximo carnaval cadastrado (todas as divisões das duas cidades) */
