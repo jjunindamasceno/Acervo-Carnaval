@@ -42,7 +42,7 @@ def arquivos():
     return sorted(c for c in caminhos if "bola" not in c and os.path.exists(os.path.join(SITE, c)))
 
 MANTER_FUNDO = {"fotos/acervo/academicos-da-rocinha/escudo.webp"}   # sem o fundo, o desenho desbota
-FORCAR_DISCO = {"unidos-de-manguinhos"}   # sobras cinzas nos cantos do arquivo: o disco esconde
+FORCAR_DISCO = {"unidos-de-manguinhos", "inocentes-da-baixada"}   # sobras cinzas ou contorno serrilhado no arquivo: o disco esconde
 CARTAO = {"botafogo-samba-clube", "fio-de-ouro", "combinados-de-sapopemba"}  # fundo próprio / foto
 # letreiros com miolo de letra branco opaco: (arquivo, linha a partir da qual fica o letreiro)
 MIOLO_LETRAS = {"fotos/palpite/mangueira.webp": 380}
@@ -60,6 +60,23 @@ def tirar_fundo(c, im):
     a[..., 3] = np.where(fundo, 0, a[..., 3])
     alfa = np.clip((dist - 15) / 90, 0, 1)
     a[..., 3] = np.where(viz, (a[..., 3] * np.maximum(alfa, .35)).astype(int), a[..., 3])
+    return Image.fromarray(a.astype("uint8"))
+
+def limpar_borda(im):
+    """Tira a franja clara (até 2,5 px) que sobra no contorno depois de remover o fundo
+    e os pontinhos soltos minúsculos. Branco largo de verdade (anel, fundo do escudo) fica."""
+    a = np.array(im.convert("RGBA")).astype(int)
+    tr = a[..., 3] < 40
+    rgb = a[..., :3]
+    claro = (rgb.min(-1) > 190) & ((rgb.max(-1) - rgb.min(-1)) < 40) & ~tr
+    d = ndimage.distance_transform_edt(~tr)
+    largo = ndimage.binary_dilation(claro & (d >= 3.5) & (d <= 7), iterations=4)
+    franja = claro & (d <= 2.5) & ~largo
+    op = ~tr & ~franja
+    lab, n = ndimage.label(op)
+    tam = np.bincount(lab.ravel()); tam[0] = 0
+    ilha = np.isin(lab, np.nonzero((tam > 0) & (tam < max(6, 0.00015 * op.size)))[0])
+    a[..., 3] = np.where(franja | ilha, 0, a[..., 3])
     return Image.fromarray(a.astype("uint8"))
 
 def tirar_miolo(im, y0):
@@ -106,6 +123,7 @@ def main():
         if im.width <= im.height * 1.25 and c not in MANTER_FUNDO and not any(x in c for x in CARTAO):
             novo = tirar_fundo(c, im)
             if novo is not None:
+                novo = limpar_borda(novo)
                 novo.save(p, "WEBP", quality=92, method=6); im = Image.open(p); print("sem fundo", c)
         if c in MIOLO_LETRAS:
             novo = tirar_miolo(im, MIOLO_LETRAS[c]); novo.save(p, "WEBP", quality=92, method=6); im = Image.open(p)
