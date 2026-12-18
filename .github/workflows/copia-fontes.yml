@@ -1,0 +1,81 @@
+name: Cópia das fontes (PDFs, áudios e páginas)
+# Baixa uma cópia de cada PDF, áudio e página de fonte citados no site (lista em tools/fontes.json)
+# e guarda em releases em RASCUNHO (só o dono do repositório vê), para o caso de as fontes saírem do ar.
+# PDFs ficam um por arquivo; áudios e páginas, em pacotes .tar.gz. O manifesto de cada lote vai para docs/copias/.
+on:
+  push:
+    branches: [main]
+    paths: ["tools/fontes.json"]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 6 3 */3 *"   # a cada 3 meses, para pegar fontes novas
+permissions:
+  contents: write
+concurrency:
+  group: copia-fontes
+  cancel-in-progress: false
+jobs:
+  copiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        lote: [pdf-liesa, pdf-outros, audio-sp, paginas-galeria, paginas-sasp, paginas-outros]
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LOTE: ${{ matrix.lote }}
+      TAG: copia-${{ matrix.lote }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Release de rascunho do lote
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --draft --title "Cópia das fontes: $LOTE" \
+            --notes "Cópia de segurança, para uso pessoal e acadêmico sem fins lucrativos, das fontes citadas no Acervo Carnaval. Os direitos pertencem aos autores e às instituições de origem (LIESA, Liga-SP, SASP, Galeria do Samba e outras). Rascunho privado: não é publicado."
+          gh release view "$TAG" --json assets -q '.assets[].name' > ja.txt || true
+          wc -l ja.txt
+      - name: Baixar
+        run: python3 tools/copia_fontes.py "$LOTE" out $([ "${LOTE#pdf}" != "$LOTE" ] && echo ja.txt)
+      - name: Enviar
+        run: |
+          cd out
+          if [ "${LOTE#pdf}" != "$LOTE" ]; then
+            ls arquivos | head -1 >/dev/null && find arquivos -type f -print0 | xargs -0 -r -n 50 gh release upload "$TAG" --clobber
+          else
+            tar -czf - -C arquivos . | split -b 1900m -d - "$LOTE.tar.gz.part"
+            gh release upload "$TAG" "$LOTE".tar.gz.part* --clobber
+          fi
+          gh release upload "$TAG" "$LOTE.json" --clobber
+      - uses: actions/upload-artifact@v4
+        with:
+          name: manifesto-${{ matrix.lote }}
+          path: out/${{ matrix.lote }}.json
+
+  manifestos:
+    needs: copiar
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: manifesto-*
+          path: baixados
+          merge-multiple: true
+      - name: Guardar manifestos e resumo
+        run: |
+          mkdir -p docs/copias && cp baixados/*.json docs/copias/ 2>/dev/null || true
+          python3 - <<'PY'
+          import json, glob
+          linhas = ["# Cópias das fontes", "", "| Lote | Copiados | Falhas |", "|---|---|---|"]
+          for f in sorted(glob.glob("docs/copias/*.json")):
+              m = json.load(open(f)); ok = sum(1 for v in m.values() if v.get("status") in (200, "já salvo"))
+              linhas.append(f"| {f.split('/')[-1][:-5]} | {ok} | {len(m) - ok} |")
+          open("docs/copias/README.md", "w").write("\n".join(linhas) + "\n\nAs cópias estão nas releases em rascunho `copia-*` do repositório (visíveis só para o dono).\n")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/copias
+          git diff --cached --quiet && exit 0
+          git commit -m "Cópia das fontes: manifestos atualizados"
+          git pull --rebase -q && git push
