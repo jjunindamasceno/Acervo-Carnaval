@@ -1076,7 +1076,7 @@ async function renderSchool(slug, tab, item) {
     <div id="schoolRoot" data-slug="${year}/${slug}" style="--c1:${c1};--on-c1:${onC1};--c2:${c2}">
       <section class="school-hero"><div class="inner">
         <div>
-          <div class="crumbs">${trilhaAno(year)} › ${esc(e.noiteNome)}${e.ordem ? ` · ${e.ordem}ª escola` : ""}</div>
+          <div class="crumbs"><a href="#/${year}">${anoNum(year)}</a></div>
           <h1>${esc(e.nome)}</h1>
           ${e.enredo ? `<p class="enredo">“${esc(e.enredo)}”</p>` : e.web && e.web.previa ? `<p class="enredo enredo-breve">Enredo ainda não reunido no acervo</p>` : ""}
           ${e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
