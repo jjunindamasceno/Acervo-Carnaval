@@ -966,3 +966,8 @@ a.quadra svg{flex:none}
 .tj-legl .lg{width:16px;height:4px;border-radius:2px;margin:0 8px 0 0;vertical-align:3px}
 /* tema escuro: contorno claro para os escudos de letras escuras não sumirem no fundo */
 [data-tema=escuro] :is(.school-hero .logo,.t-escudo,.tit-escudo,.tj-esc){filter:drop-shadow(0 0 .6px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.95)) drop-shadow(0 0 6px rgba(255,255,255,.12))}
+/* botão de lembretes da contagem regressiva */
+.cd-lembrete{display:grid;grid-template-columns:auto 1fr;column-gap:8px;align-items:center;margin-top:14px;padding:10px 14px;border:1px solid var(--line);border-radius:14px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem;background:var(--paper)}
+.cd-lembrete .ic{width:18px;height:18px;grid-row:span 2}
+.cd-lembrete small{font-weight:400;color:var(--muted);font-size:.74rem}
+.cd-lembrete:hover{border-color:var(--ink)}

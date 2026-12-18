@@ -1,0 +1,20 @@
+name: Lembretes da contagem para o carnaval
+# Todo dia às 9h07 (Brasília): se faltarem 40, 30, 20, 10, 3, 2, 1 ou 0 dias para o primeiro desfile
+# do Grupo Especial do Rio, manda a notificação para quem ativou os lembretes no app (OneSignal).
+on:
+  schedule:
+    - cron: "7 12 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lembrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enviar lembrete do dia
+        env:
+          ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
+          ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        run: python3 tools/lembretes.py enviar | tee -a "$GITHUB_STEP_SUMMARY"

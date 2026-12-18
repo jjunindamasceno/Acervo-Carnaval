@@ -167,7 +167,8 @@ async function contagemInicio(anos) {
     : iHoje >= 0 ? `<span class="n">Hoje</span><span class="t"><b>${iHoje + 1}º dia de carnaval</b></span>`
     : `<span class="t"><b>Carnaval em andamento</b></span>`;
   return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="linha">${topo}</div>
-    <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t); return `<li class="${d < 0 ? "passou" : d === 0 ? "hoje" : ""}">${SEM[x.getUTCDay()]}<b>${x.getUTCDate()}</b>${MES[x.getUTCMonth()]}</li>`; }).join("")}</ol></section>`;
+    <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t); return `<li class="${d < 0 ? "passou" : d === 0 ? "hoje" : ""}">${SEM[x.getUTCDay()]}<b>${x.getUTCDate()}</b>${MES[x.getUTCMonth()]}</li>`; }).join("")}</ol>
+    ${d0 > 0 ? `<a class="cd-lembrete" href="lembretes-carnaval.ics" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Lembretes no calendário<small>avisos até a estreia do Rio (dom, 7/2): 40, 30, 20, 10, 3, 2 e 1 dia antes, e no dia</small></a>` : ""}</section>`;
 }
 
 /* ---------- tela inicial ---------- */
