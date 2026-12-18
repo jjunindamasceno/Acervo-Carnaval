@@ -90,7 +90,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          for d in baixados/audio-json-*; do a=${d#baixados/audio-json-}; cp "$d/audio.json" "site/data/$a/audio.json"; done
+          for d in baixados/audio-json-*; do a=${d#baixados/audio-json-}; f=$(find "$d" -name audio.json | head -1); [ -n "$f" ] && mkdir -p "site/data/$a" && cp "$f" "site/data/$a/audio.json"; done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
