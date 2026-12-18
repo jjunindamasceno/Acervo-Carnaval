@@ -953,4 +953,5 @@ a.quadra svg{flex:none}
 @media (prefers-reduced-motion:reduce){.abertura{display:none}}
 /* páginas afinam até a base e a do meio fica por cima, tapando o ponto onde todas se encontram */
 .ab-leque i{clip-path:polygon(0 0,100% 0,100% 62%,58% 100%,42% 100%,0 62%)}
-.ab-leque i:nth-child(6){clip-path:none;width:34px;left:-17px;border-radius:17px 17px 17px 17px / 17px 17px 22px 22px}
+.ab-leque i:nth-child(6){clip-path:none;width:34px;left:-17px;border-radius:17px 17px 0 0}
+.ab-leque i:nth-child(6)::after{content:"";position:absolute;left:50%;bottom:-3px;width:56px;height:calc(55% + 3px);margin-left:-28px;background:var(--c);clip-path:polygon(19.6% 0,80.4% 0,100% 100%,0 100%)}
