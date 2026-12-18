@@ -34,7 +34,7 @@ def captura(u):
 
 def salva(u):
     req = urllib.request.Request("https://web.archive.org/save/" + u, headers=UA)
-    with urllib.request.urlopen(req, timeout=300) as r:
+    with urllib.request.urlopen(req, timeout=90) as r:
         return r.status
 
 
@@ -53,7 +53,7 @@ def main():
             st = salva(u); novos += 1; print(f"+ salvo ({st}) {u}")
         except Exception as e:
             falhas += 1; print(f"✗ {u}: {e}")
-        time.sleep(20)  # o Save Page Now aceita poucos pedidos por minuto
+        time.sleep(12)  # o Save Page Now aceita poucos pedidos por minuto
     print(f"\n{ok} já arquivados, {novos} enviados agora, {falhas} falhas.")
 
 

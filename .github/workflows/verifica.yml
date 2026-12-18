@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Cópia dos PDFs no Internet Archive
         continue-on-error: true
+        timeout-minutes: 40
         run: python3 tools/arquiva.py site | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Verificar dados e links
         id: v
