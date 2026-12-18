@@ -176,6 +176,47 @@ def fonte_pdf(key):
     _lay[key] = tok_fonte(linhas) if linhas else None
     return _lay[key]
 
+_geo = {}
+def fonte_pdf_geo(key):
+    """1b. Mesmo PDF, lido pela posição das linhas (PyMuPDF): em vários anos a LIESA separa as estrofes
+    só com um espaço vertical um pouco maior (~7pt), que o pdftotext não transforma em linha em branco.
+    Quebra onde o vão entre duas linhas passa de 2,2pt (as linhas seguidas ficam a 0–1pt); "BIS" marca a estrofe em que cai."""
+    if not re.fullmatch(r"\d{4}", key): return None
+    if key in _geo: return _geo[key]
+    try: import pymupdf
+    except ImportError: _geo[key] = None; return None
+    pdfs = sorted(p for d in PDFS for p in glob.glob(f"{d}/*.pdf")
+                  if re.search(rf"(^|[^0-9]){key}([^0-9]|$)", os.path.basename(p)))
+    out = []
+    for pth in pdfs:
+        try: doc = pymupdf.open(pth)
+        except Exception: continue
+        for pg in doc:
+            linhas, bis = [], []
+            for bl in pg.get_text("dict")["blocks"]:
+                for ln in bl.get("lines", []):
+                    t = "".join(sp["text"] for sp in ln["spans"]).strip()
+                    if not t: continue
+                    x0, y0, x1, y1 = ln["bbox"]
+                    if BIS.match(t): bis.append((y0 + y1) / 2); continue
+                    linhas.append([y0, y1, x0, t])
+            linhas.sort(key=lambda r: (round(r[0]), r[2]))
+            fila = []  # junta pedaços da mesma linha visual
+            for r in linhas:
+                if fila and abs(r[0] - fila[-1][0]) < 2: fila[-1][3] += " " + r[3]; fila[-1][1] = max(fila[-1][1], r[1])
+                else: fila.append(r)
+            est = []
+            for r in fila:
+                h = r[1] - r[0]
+                if est and r[0] - est[-1][-1][1] <= max(2.2, 0.17 * h) and r[0] >= est[-1][-1][0]: est[-1].append(r)
+                else: est.append([r])
+            for e in est:
+                for r in e: out.append(("t", re.sub(r"\s{2,}", " ", r[3])))
+                if any(e[0][0] - 2 <= y <= e[-1][1] + 2 for y in bis): out.append(("B",))
+                out.append(("b",))
+    _geo[key] = out or None
+    return _geo[key]
+
 def fonte_sasp(url):
     m = re.search(r"rg_carnaval=(\d+)", url or "")
     if not m: return None
@@ -323,8 +364,13 @@ def main(site, grava):
         if re.fullmatch(r"\d{4}", key) and int(key) >= 2007:
             fp = fonte_pdf(key)
             if fp: nova = alinha(versos, fp); via = "pdf" if nova else None
+            if not nova or "" not in nova:
+                fg = fonte_pdf_geo(key)
+                if fg:
+                    ng = alinha(versos, fg)
+                    if ng and "" in ng: nova, via = ng, "pdf-posição"
         if not nova and "SASP" in ((j.get("web") or {}).get("fonteLetra") or ""):
-            fs = fonte_sasp((j.get("web") or {}).get("samba"))
+            fs = fonte_sasp((j.get("web") or {}).get("samba") or (j.get("web") or {}).get("escola"))
             if fs: nova = alinha(versos, fs); via = "sasp" if nova else None
         if not nova and int(re.sub(r"\D", "", key)[-4:]) >= 2019:
             nova, sid = fonte_sambario(versos); via = "sambario" if nova else None
