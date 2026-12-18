@@ -912,6 +912,8 @@ async function renderTitulos(slug, anos, cid) {
     const ix = await getJSON(`data/${a}/index.json`).catch(() => null);
     info = ix && ix.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
   }
+  /* escola só existe na outra cidade (ex.: vindo de São Paulo para uma escola carioca): troca de cidade */
+  if (!info && !cid) return renderTitulos(slug, anos, SP ? "rj" : "sp");
   if (!info) throw new Error("escola não encontrada");
   const lista = (tit.escolas[slug] || []).slice().sort((a, b) => b.ano - a.ano);
   const c = coresDe(slug, info.cores), cor = corLinha(slug, info.cores);
@@ -935,7 +937,8 @@ async function renderTitulos(slug, anos, cid) {
     </div>
     ${stripe(c)}
   </section>
-  ${artes.length ? `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos e carnavais</button><button type="button" aria-pressed="false" data-vis="art">Artes ano a ano</button></div>` : ""}
+  ${artes.length ? `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="art">Artes</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>` : `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>`}
+  <div class="vis-des" hidden></div>
   <div class="vis-art" hidden><div class="artes">${artes.map(r => `<a href="#/${r.a}/${slug}"><figure>${r.c ? `<span class="art-camp">${ICO_TROFEU} campeã</span>` : ""}<img loading="lazy" src="${esc(r.img)}" alt="Arte do enredo de ${anoNum(r.a)}"><figcaption>${anoNum(r.a)}${compIdx(r.a) ? ` <em>${esc(compDe(r.a).nome)}</em>` : ""}<small>${esc(r.e || "")}</small></figcaption></figure></a>`).join("")}</div></div>
   <div class="vis-tit">
   ${lista.length ? `<ol class="titulos">${lista.map(t => {
@@ -952,8 +955,78 @@ async function renderTitulos(slug, anos, cid) {
   <p class="fonte">${SP ? `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p>` : `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p>`}`;
   app.onclick = ev => { const b = ev.target.closest("[data-vis]"); if (!b) return;
     app.querySelectorAll("[data-vis]").forEach(x => x.setAttribute("aria-pressed", x === b));
-    app.querySelector(".vis-art").hidden = b.dataset.vis !== "art"; app.querySelector(".vis-tit").hidden = b.dataset.vis !== "tit"; };
+    ["art", "tit", "des"].forEach(v => { const el = app.querySelector(".vis-" + v); if (el) el.hidden = b.dataset.vis !== v; });
+    if (b.dataset.vis === "des") ligarDesempenho(slug, SP, anos, hl, cor); };
   window.scrollTo(0, 0);
+}
+
+/* ---------- desempenho da escola: trajetória e raio-x dos quesitos ---------- */
+const QNORM = [[/comiss/, "Comissão de Frente"], [/bateria/, "Bateria"], [/mestre|sala/, "Mestre-sala e Porta-bandeira"], [/alegori/, "Alegorias e Adereços"],
+  [/harmon/, "Harmonia"], [/fantasi/, "Fantasias"], [/samba|melodia|letra/, "Samba-enredo"], [/enredo/, "Enredo"], [/evolu/, "Evolução"], [/conjunto/, "Conjunto"]];
+const normQ = q => { const n = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); const m = QNORM.find(([r]) => r.test(n)); return m ? m[1] : q; };
+function trajetoriaSVG(hl, cor) {
+  const l = hl.filter(r => r.p && !r.pv).map(r => ({ ano: +anoNum(r.a), p: r.p, ac: compIdx(r.a) === 1, c: r.c, r: r.r, e: r.e, a: r.a })).sort((x, y) => x.ano - y.ano || x.ac - y.ac);
+  if (l.length < 3) return "";
+  /* escola que só desfilou no acesso: as posições do acesso usam a escala inteira */
+  const soAc = l.every(r => r.ac); if (soAc) l.forEach(r => { r.ac = false; r.soAc = true; });
+  const a0 = l[0].ano, a1 = l[l.length - 1].ano, temAc = l.some(r => r.ac);
+  const maxP = Math.min(20, Math.max(...l.filter(r => !r.ac).map(r => r.p), 6));
+  const passo = 9, padL = 34, padR = 18, W = Math.max(Math.round(larguraUtil() - 34), padL + padR + (a1 - a0) * passo), H = 230;
+  const topo = 14, base = temAc ? H - 62 : H - 30, X = a => padL + (a - a0) * (W - padL - padR) / Math.max(1, a1 - a0);
+  const Y = r => r.ac ? base + 22 : topo + (Math.min(r.p, maxP) - 1) * (base - topo) / (maxP - 1);
+  /* linha só entre anos seguidos, na mesma divisão */
+  let d = "", ant = null;
+  l.forEach(r => { d += (ant && r.ano - ant.ano === 1 && r.ac === ant.ac ? "L" : "M") + X(r.ano).toFixed(1) + " " + Y(r).toFixed(1) + " "; ant = r; });
+  const pts = l.map(r => `<a href="#/${r.a}/${r.slug || ""}"><circle class="tj-p${r.c ? " camp" : ""}${r.r ? " reb" : ""}${r.ac ? " ac" : ""}" cx="${X(r.ano).toFixed(1)}" cy="${Y(r).toFixed(1)}" r="${r.c ? 4.6 : 3}"><title>${r.ano}${r.ac ? " · acesso" : ""}: ${r.p}º${r.c ? " · campeã" : ""}${r.r ? " · rebaixada" : ""}${r.e ? ` · ${esc(r.e)}` : ""}</title></circle></a>`).join("");
+  /* marcas de década; em trajetórias curtas, ano a ano (ou de dois em dois) */
+  const salto = a1 - a0 < 12 ? (a1 - a0 < 7 ? 1 : 2) : 10;
+  const decs = []; for (let a = salto === 10 ? Math.ceil(a0 / 10) * 10 : a0; a <= a1; a += salto) decs.push(a);
+  const eixo = decs.map(a => `<line class="tj-g" x1="${X(a)}" x2="${X(a)}" y1="${topo - 6}" y2="${base + (temAc ? 30 : 6)}"/><text class="tj-t" x="${X(a)}" y="${H - 6}">${a}</text>`).join("");
+  const ylHtml = `<div class="tj-ylab" aria-hidden="true">${[1, Math.ceil(maxP / 2), maxP].map(p => `<span style="top:${Y({ p })}px">${p}º</span>`).join("")}${temAc ? `<span style="top:${base + 22}px">Ac.</span>` : ""}</div>`;
+  return `<div class="tj-box">${ylHtml}<div class="tj-wrap"><svg class="tj" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="--sc1:${cor}" role="img" aria-label="Colocação da escola em cada carnaval">${eixo}<path class="tj-l" d="${d}" pathLength="1"/>${pts}</svg></div></div>
+  <p class="tj-leg">${soAc ? "Posições na divisão de acesso. " : ""}<span class="lg camp"></span> campeã <span class="lg reb"></span> rebaixada${temAc ? ` <span class="lg ac"></span> divisão de acesso` : ""} · toque num ponto para ver o ano</p>`;
+}
+async function raioXHTML(slug, SP, anos, cor) {
+  const chaves = anos.filter(a => (SP ? /^sp-\d{4}$/ : /^\d{4}$/).test(a)).sort((x, y) => anoNum(y) - anoNum(x));
+  const usados = [];
+  for (const a of chaves) {
+    if (usados.length >= 10) break;
+    const ap = await getJSON(`data/${a}/apuracao.json`).catch(() => null);
+    if (ap && ap.escolas[slug]) usados.push([a, ap]);
+    if (anoNum(a) < 1990) break;
+  }
+  if (usados.length < 3) return "";
+  const perde = {}, media = {}, nAnos = {};
+  for (const [, ap] of usados) {
+    const nj = ap.jurados || 4, regra = ap.regra || "descarte", conta = regra === "soma" ? nj : regra === "descarte2" ? nj - 2 : nj - 1;
+    ap.quesitos.forEach((q, i) => {
+      const k = normQ(q), max = conta * 10, esc_ = Object.values(ap.escolas);
+      const perd = e => Math.max(0, Math.round((max - e.totais[i]) * 10));
+      perde[k] = (perde[k] || 0) + perd(ap.escolas[slug]);
+      media[k] = (media[k] || 0) + esc_.reduce((t, e) => t + perd(e), 0) / esc_.length;
+      nAnos[k] = (nAnos[k] || 0) + 1;
+    });
+  }
+  const linhas = Object.keys(perde).filter(k => nAnos[k] >= Math.ceil(usados.length / 2)).sort((a, b) => perde[b] - perde[a]);
+  const total = linhas.reduce((t, k) => t + perde[k], 0);
+  if (!total) return `<p class="small-lead">Nos ${usados.length} últimos carnavais com mapa de notas, a escola não perdeu nenhum décimo.</p>`;
+  const mx = Math.max(...linhas.map(k => Math.max(perde[k], media[k])));
+  const pior = linhas[0], comp = perde[pior] - media[pior];
+  const ini = anoNum(usados[usados.length - 1][0]), fim = anoNum(usados[0][0]);
+  return `<p class="rx-dest">O quesito em que a escola mais perdeu pontos foi <strong>${esc(pior)}</strong>: ${Math.round(perde[pior] / total * 100)}% dos décimos perdidos${comp > 0.5 ? `, acima da média das escolas` : ""}.</p>
+  <ol class="rx">${linhas.map(k => `<li><span class="rx-q">${esc(k)}</span><span class="rx-tr"><span class="rx-b" style="--w:${(perde[k] / mx * 100).toFixed(1)}%;--sc1:${cor}"></span><span class="rx-m" style="left:${(media[k] / mx * 100).toFixed(1)}%" title="Média das escolas: ${(media[k] / 10).toLocaleString("pt-BR", { maximumFractionDigits: 1 })} pontos"></span></span><b>${(perde[k] / 10).toLocaleString("pt-BR", { maximumFractionDigits: 1 })}</b></li>`).join("")}</ol>
+  <p class="tj-leg">Pontos perdidos em cada quesito, somados nos ${usados.length} últimos carnavais com mapa de notas no acervo (${ini}–${fim}), já com o descarte. <span class="rx-m-leg"></span> média das escolas no mesmo período.</p>`;
+}
+async function ligarDesempenho(slug, SP, anos, hl, cor) {
+  const caixa = app.querySelector(".vis-des"); if (!caixa || caixa.dataset.ok) return; caixa.dataset.ok = 1;
+  const tj = trajetoriaSVG(hl.map(r => ({ ...r, slug })), cor);
+  caixa.innerHTML = `${tj ? `<section class="caixa"><h3>Trajetória</h3><p class="small-lead">Colocação em cada carnaval do acervo.</p>${tj}</section>` : ""}
+    <section class="caixa"><h3>Raio-x dos quesitos</h3><div class="rx-corpo"><p class="small-lead">Carregando as apurações…</p></div></section>`;
+  const svg = caixa.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = caixa.querySelector(".tj-wrap"); w.scrollLeft = w.scrollWidth; }
+  const rx = await raioXHTML(slug, SP, anos, cor);
+  const corpo = caixa.querySelector(".rx-corpo");
+  if (!rx) corpo.closest(".caixa").remove(); else { corpo.innerHTML = rx; requestAnimationFrame(() => corpo.querySelector(".rx")?.classList.add("on")); }
+  if (!caixa.children.length) caixa.innerHTML = `<p class="empty">Ainda não há carnavais suficientes desta escola no acervo para estes gráficos.</p>`;
 }
 
 /* ---------- estatísticas: títulos por escola ---------- */
