@@ -427,9 +427,11 @@ async function renderYear(sim) {
   let aoVivo = null;
   if (sim && ap) aoVivo = simulacaoAoVivo(ap, idx);
   else if (!ap && !temRes && datas.length && diasAte(Math.min(...datas)) <= 0) {
-    const url = `data/${year}/aovivo.json`;
-    const av0 = await fetch(`${url}?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
-    if (av0) aoVivo = () => fetch(`${url}?t=${Date.now()}`, { cache: "no-store" }).then(r => r.ok ? r.json() : null);
+    /* o arquivo do próprio site, se houver; senão, o serviço que recebe as notas lançadas no formulário */
+    for (const url of [`data/${year}/aovivo.json?t=`, `${AV_SERVICO}?ano=${encodeURIComponent(year)}&t=`]) {
+      const busca = () => fetch(url + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null);
+      if (await busca().catch(() => null)) { aoVivo = busca; break; }
+    }
   }
   let cdAno = "";
   if (datas.length && !temRes) {
@@ -1065,6 +1067,7 @@ function ligarBump(desde = 0, agora = false) {
      desempate (índices), fonte, escolas: { slug: { notas: [[notas do 1º quesito lido], [...]] } }, penalidades: { slug: pontos } }
    A página consulta o arquivo a cada 30 s; o gráfico anda até o último quesito lido. Em #/<ano>/ao-vivo, simulação com uma apuração já encerrada. */
 const AV_INTERVALO = 30000;
+const AV_SERVICO = "https://acervo-apuracao.netlify.app/api/aovivo";
 const somaQ = (ns, nj, regra) => {
   if (!ns || !ns.length) return 0;
   const tot = ns.reduce((a, b) => a + b, 0);
@@ -1075,17 +1078,18 @@ const somaQ = (ns, nj, regra) => {
 };
 function estadoAoVivo(av) {
   const nj = av.jurados || 4, regra = av.regra || "descarte", slugs = Object.keys(av.escolas), nq = av.quesitos.length;
-  const nNotas = (s, q) => ((av.escolas[s].notas || [])[q] || []).length;
+  /* cada escola traz as notas de cada quesito (notas) ou só a soma já com o descarte (totais, como lança o formulário) */
+  const nNotas = (s, q) => { const e = av.escolas[s]; return e.totais ? (e.totais[q] != null ? nj : 0) : ((e.notas || [])[q] || []).length; };
+  const somaDe = (s, q) => { const e = av.escolas[s]; return e.totais ? (e.totais[q] ?? 0) : somaQ((e.notas || [])[q], nj, regra); };
   let lidos = 0; while (lidos < nq && slugs.every(s => nNotas(s, lidos) >= nj)) lidos++;
   const parcial = lidos < nq && slugs.some(s => nNotas(s, lidos) > 0);
   /* posições e gráfico só mudam com o quesito inteiro lido: no meio de um quesito, quem já teve as notas lidas estaria 30 pontos à frente das outras */
   const passos = lidos;
   const ap = { quesitos: av.quesitos.slice(0, passos), desempate: (av.desempate || []).filter(i => i < passos),
-    escolas: Object.fromEntries(slugs.map(s => [s, { totais: Array.from({ length: passos }, (_, q) => somaQ((av.escolas[s].notas || [])[q], nj, regra)) }])) };
+    escolas: Object.fromEntries(slugs.map(s => [s, { totais: Array.from({ length: passos }, (_, q) => somaDe(s, q)) }])) };
   const lidasNoAtual = parcial ? slugs.filter(s => nNotas(s, lidos) >= nj).length : 0;
-  const atual = parcial ? Object.fromEntries(slugs.filter(s => nNotas(s, lidos) > 0).map(s => [s, { soma: somaQ(av.escolas[s].notas[lidos], nj, regra), completa: nNotas(s, lidos) >= nj }])) : {};
-  const notasLidas = slugs.reduce((t, s) => t + (av.escolas[s].notas || []).reduce((a, ns) => a + (ns || []).length, 0), 0);
-  return { ap, passos, lidos, parcial, lidasNoAtual, atual, nEsc: slugs.length, nq, notasLidas };
+  const atual = parcial ? Object.fromEntries(slugs.filter(s => nNotas(s, lidos) > 0).map(s => [s, { soma: somaDe(s, lidos), completa: nNotas(s, lidos) >= nj }])) : {};
+  return { ap, passos, lidos, parcial, lidasNoAtual, atual, nEsc: slugs.length, nq };
 }
 function aoVivoHTML(av, idx, fotos, sim) {
   const st = estadoAoVivo(av), { ap, passos, nq } = st;
