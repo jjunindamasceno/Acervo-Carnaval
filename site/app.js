@@ -94,6 +94,10 @@ const copiaIA = u => `https://web.archive.org/web/2id_/${u}`;
 /* ---------- roteador ---------- */
 async function route() {
   const voltando = !!history.state;  /* entrada criada por link chega sem estado; voltar/avançar traz o estado gravado abaixo */
+  /* a rolagem da página anterior não pode vazar para a nova: cancela o salvamento pendente e não grava nada enquanto a página carrega */
+  clearTimeout(rolT); roteando = true;
+  document.documentElement.style.scrollBehavior = "auto";  /* troca de página salta direto ao topo; a rolagem suave do CSS animava a página inteira e podia parar no meio */
+  const yVolta = voltando ? history.state.y : 0;
   tts.detachView();
   app.onclick = null; app.oninput = null;
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
@@ -124,8 +128,8 @@ async function route() {
   contarVisita();
   try { history.replaceState({ ...(history.state || {}), v: 1 }, ""); } catch (e) {}
   /* ao voltar (botão voltar), retoma a rolagem onde a pessoa estava */
-  const y = history.state && history.state.y;
-  if (y) requestAnimationFrame(() => window.scrollTo(0, y));
+  if (yVolta) requestAnimationFrame(() => window.scrollTo(0, yVolta));
+  setTimeout(() => { roteando = false; document.documentElement.style.scrollBehavior = ""; }, 400);
 }
 window.addEventListener("hashchange", route);
 /* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
@@ -153,8 +157,8 @@ function memoriaCaixas(voltando) {
   try { sessionStorage.setItem(MEM_CAIXAS, JSON.stringify(mem)); } catch (e) {}
 }
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
-let rolT = 0;
-window.addEventListener("scroll", () => { clearTimeout(rolT); rolT = setTimeout(() => { try { history.replaceState({ ...(history.state || {}), y: scrollY }, ""); } catch (e) {} }, 150); }, { passive: true });
+let rolT = 0, roteando = false;
+window.addEventListener("scroll", () => { clearTimeout(rolT); if (roteando) return; rolT = setTimeout(() => { try { history.replaceState({ ...(history.state || {}), y: scrollY }, ""); } catch (e) {} }, 150); }, { passive: true });
 /* megafone: abre o formulário já com a página atual e o navegador preenchidos */
 document.addEventListener("click", ev => {
   const a = ev.target.closest && ev.target.closest("#relatoBtn"); if (!a) return;
@@ -1722,7 +1726,7 @@ async function renderSchool(slug, tab, item) {
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
   const breve = (e.web && e.web.breve) || [];
   $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
-  const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
+  const on = $("#tabs .on"), tb = $("#tabs"); if (on) tb.scrollLeft = on.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;  /* só rola a barra de lado; scrollIntoView descia a página até as abas */
   const panel = $("#panel");
   const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
   panel.innerHTML = breve.includes(tab) ? pBreve(e, tab) : R(e, tab);
