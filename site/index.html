@@ -17,18 +17,27 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<script>/* abertura animada: só no app instalado (tela inicial), uma vez por sessão; um toque pula; ?abertura força para ver no navegador */
+<script>/* abertura animada: no app instalado (tela inicial), ao abrir e ao voltar depois de 1 min fora; um toque pula; ?abertura força no navegador */
 (function () {
-  var app = matchMedia("(display-mode: standalone)").matches || navigator.standalone, forca = /[?&]abertura/.test(location.search);
-  if (!forca && (!app || sessionStorage.getItem("aa.abertura") || matchMedia("(prefers-reduced-motion: reduce)").matches)) return;
-  sessionStorage.setItem("aa.abertura", 1);
-  var cores = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e", "#7a3fb5"], pgs = "";
-  for (var i = 0; i < 11; i++) pgs += '<i style="--c:' + cores[i % 6] + ';--r:' + (-75 + i * 15) + 'deg;--d:' + (0.45 + Math.abs(i - 5) * 0.045).toFixed(2) + 's"></i>';
-  var el = document.createElement("div"); el.className = "abertura"; el.setAttribute("aria-hidden", "true");
-  el.innerHTML = '<div class="ab-leque">' + pgs + '</div><div class="ab-nome">Acervo <em>Carnaval</em></div>';
-  document.body.appendChild(el);
-  var sai = function () { if (el.classList.contains("fim")) return; el.classList.add("fim"); setTimeout(function () { el.remove(); }, 450); };
-  el.addEventListener("click", sai); setTimeout(sai, 2100);
+  var app = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true, forca = /[?&]abertura/.test(location.search);
+  if (!app && !forca) return;
+  var cores = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e", "#7a3fb5"];
+  function mostra() {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.querySelector(".abertura")) return;
+    var pgs = "";
+    for (var i = 0; i < 11; i++) pgs += '<i style="--c:' + cores[i % 6] + ';--r:' + (-75 + i * 15) + 'deg;--d:' + (0.45 + Math.abs(i - 5) * 0.045).toFixed(2) + 's"></i>';
+    var el = document.createElement("div"); el.className = "abertura"; el.setAttribute("aria-hidden", "true");
+    el.innerHTML = '<div class="ab-leque">' + pgs + '</div><div class="ab-nome">Acervo <em>Carnaval</em></div>';
+    document.body.appendChild(el);
+    var sai = function () { if (el.classList.contains("fim")) return; el.classList.add("fim"); setTimeout(function () { el.remove(); }, 450); };
+    el.addEventListener("click", sai); setTimeout(sai, 2100);
+  }
+  mostra();
+  var saiu = 0;
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) saiu = Date.now(); else if (saiu && Date.now() - saiu > 60000) mostra();
+  });
+  addEventListener("pageshow", function (e) { if (e.persisted) mostra(); });
 })();
 </script>
 <header class="topbar">
