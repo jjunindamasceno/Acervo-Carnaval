@@ -47,10 +47,13 @@ const PAVILHAO = {
   "tom-maior": ["#d6a419", "#c8102e", "#ffffff"],                     /* amarelo, vermelho e branco */
   "academicos-do-tucuruvi": ["#1f4fa8", "#f2c200", "#c8102e", "#ffffff"], /* azul, amarelo, vermelho e branco */
   "aguia-de-ouro": ["#1f4fa8", "#ffffff", "#d6a419"],                 /* azul, branco e dourado */
-  "mancha-verde": ["#0b7a3b", "#c8102e", "#ffffff"],                  /* verde, vermelho e branco */
+  "mancha-verde": ["#0b7a3b", "#ffffff"],                             /* verde e branco */
   "unidos-do-jacarezinho": ["#e85a9b", "#ffffff"],                    /* rosa e branco */
   "arranco": ["#1f4fa8", "#ffffff"],                                  /* azul e branco */
 };
+/* escola que só tem a bandeira (imagem larga, não um escudo redondo): a imagem ganha a classe "bandeira" e aparece maior */
+document.addEventListener("load", ev => { const i = ev.target;
+  if (i.tagName === "IMG" && i.matches(".logo,.t-escudo,.tit-escudo") && i.naturalWidth > i.naturalHeight * 1.25) i.classList.add("bandeira"); }, true);
 /* barrinha ao lado do nome: com duas cores, a principal ocupa 60%; com três ou mais, partes iguais */
 const barraCores = c => c.length < 3 ? `linear-gradient(${c[0]} 0 60%,${c[1] || c[0]} 60%)`
   : `linear-gradient(${c.map((x, i) => `${x} ${(i * 100 / c.length).toFixed(1)}% ${((i + 1) * 100 / c.length).toFixed(1)}%`).join(",")})`;

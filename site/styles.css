@@ -1016,3 +1016,8 @@ main{overflow-wrap:break-word}
 .cv-todos strong{color:#9a7614}
 [data-tema=escuro] .cv-todos strong{color:#e0b93a}
 [data-tema=escuro] .est-f[data-escura]{background:#fff}
+/* escolas que só têm a bandeira: imagem larga, mostrada maior que um escudo */
+.school-hero .logo.bandeira{max-width:none;width:min(100%,240px)}
+@media (max-width:760px){.school-hero .logo.bandeira{max-width:none;width:min(60vw,200px)}}
+.t-escudo.bandeira{width:62px}
+.tit-escudo.bandeira{width:124px}
