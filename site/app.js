@@ -768,8 +768,8 @@ async function desenhaPalpite(cfg, st, porSlug, fotos) {
     x.fillStyle = INK; cabe(curto(e), 600, SAN, 42, W - 90 - 230); x.fillText(curto(e), 220, y + 65); y += 98; });
   /* rodapé */
   x.fillStyle = MUT; x.font = `500 28px ${SAN}`; x.textAlign = "center";
-  x.fillText("Faça o seu palpite no Acervo Carnaval", W / 2, H - 170);
-  x.fillStyle = INK; x.font = `600 28px ${SAN}`; x.fillText(location.host + location.pathname.replace(/index\.html$/, "").replace(/\/$/, ""), W / 2, H - 128);
+  x.fillText("Faça o seu palpite no", W / 2, H - 170);
+  x.fillStyle = INK; x.font = `700 34px ${SER}`; x.fillText("Acervo Carnaval", W / 2, H - 124);
   x.textAlign = "left";
   return new Promise(ok => cv.toBlob(ok, "image/png"));
 }
@@ -1691,9 +1691,9 @@ function fimEscola(e, slug, ix, imgs) {
 app.addEventListener("click", ev => { const b = ev.target.closest("[data-copia]"); if (!b) return;
   const u = b.dataset.copia || location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = "Link copiado"; setTimeout(() => b.textContent = "Copiar link", 1800); }).catch(() => prompt("Copie o link:", u)); });
 
-/* imagem do desfile no formato Stories (1080×1920): arte do enredo, escola, enredo e colocação */
+/* imagem do desfile no formato Stories (1080×1920): tudo num eixo central — marca, arte, escudo, escola, enredo e colocação */
 async function desenhaStory(e, slug, chave) {
-  const W = 1080, H = 1920, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const W = 1080, H = 1920, CX = W / 2, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
   const x = cv.getContext("2d");
   const SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
   await Promise.all(["800 80px Fraunces", '800 80px "J reto"', "italic 500 50px Fraunces", "500 40px Fraunces", "700 30px Inter", "500 30px Inter"].map(f => document.fonts.load(f, "J Aa").catch(() => {})));
@@ -1701,59 +1701,70 @@ async function desenhaStory(e, slug, chave) {
   const [logo, capa, escudo] = await Promise.all([carrega("icon.svg"), carrega(e.fotos.capa || e.fotos.capaM), carrega(e.fotos.escudo)]);
   const cores = coresDe(slug, e.cores), INK = "#16140f", MUT = "#6f6a60", LINE = "#e4dfd4";
   x.fillStyle = "#f7f5f0"; x.fillRect(0, 0, W, H);
-  /* faixas com as cores da escola, no topo e no rodapé */
-  cores.forEach((c, k) => { x.fillStyle = c; x.fillRect(0, k * 14, W, 14); x.fillRect(0, H - (k + 1) * 14, W, 14); });
+  /* faixa com as cores da escola, em partes iguais, no topo e no rodapé */
+  const faixa = y => cores.forEach((c, k) => { x.fillStyle = c; x.fillRect(Math.round(k * W / cores.length), y, Math.ceil(W / cores.length) + 1, 18); });
+  faixa(0); faixa(H - 18);
   const espaco = v => { try { x.letterSpacing = v; } catch (er) {} };
-  const cabe = (t, peso, fam, tam, max, min = 24) => { let z = tam; do { x.font = `${peso} ${z}px ${fam}`; if (x.measureText(t).width <= max) break; z -= 2; } while (z > min); return z; };
+  const cabe = (t, fonte, tam, max, min = 24) => { let z = tam; do { x.font = fonte(z); if (x.measureText(t).width <= max) break; z -= 2; } while (z > min); return z; };
   const quebra = (t, max) => { const ps = t.split(/\s+/), ls = []; let l = ""; ps.forEach(w => { const n = l ? l + " " + w : w; if (x.measureText(n).width > max && l) { ls.push(l); l = w; } else l = n; }); if (l) ls.push(l); return ls; };
-  /* marca */
-  if (logo) x.drawImage(logo, 90, 110, 72, 72);
-  x.textBaseline = "alphabetic"; x.fillStyle = INK; x.font = `700 42px ${SER}`; x.fillText("Acervo", 180, 160);
-  const wA = x.measureText("Acervo ").width; x.fillStyle = MUT; x.font = `500 42px ${SER}`; x.fillText("Carnaval", 180 + wA, 160);
-  espaco("4px"); x.fillStyle = MUT; x.font = `700 26px ${SAN}`;
-  const sub = `CARNAVAL ${anoNum(chave)} · ${cidadeDe(chave).nome.toUpperCase()}${compIdx(chave) ? ` · ${compDe(chave).nome.toUpperCase()}` : ""}`;
-  cabe(sub, 700, SAN, 26, W - 180, 18); x.fillText(sub, 90, 250); espaco("0px");
-  /* arte do enredo (ou o escudo, quando não há arte) */
-  let y = 300;
   const caixa = (im, bw, bh) => { const r = Math.min(bw / im.width, bh / im.height); return [im.width * r, im.height * r]; };
-  if (capa) {
-    const [w, h] = caixa(capa, W - 180, 900), cx = (W - w) / 2;
+  x.textAlign = "center"; x.textBaseline = "alphabetic";
+  /* marca, centralizada */
+  x.font = `700 44px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 44px ${SER}`; const wC = x.measureText("Carnaval").width;
+  const wM = 64 + 16 + wA + wC, mx = CX - wM / 2;
+  if (logo) x.drawImage(logo, mx, 92, 64, 64);
+  x.textAlign = "left"; x.fillStyle = INK; x.font = `700 44px ${SER}`; x.fillText("Acervo", mx + 80, 140);
+  x.fillStyle = MUT; x.font = `500 44px ${SER}`; x.fillText("Carnaval", mx + 80 + wA, 140); x.textAlign = "center";
+  espaco("4px"); x.fillStyle = MUT;
+  const sub = `CARNAVAL ${anoNum(chave)} · ${cidadeDe(chave).nome.toUpperCase()}${compIdx(chave) ? ` · ${compDe(chave).nome.toUpperCase()}` : ""}`;
+  cabe(sub, z => `700 ${z}px ${SAN}`, 26, W - 180, 18); x.fillText(sub, CX, 214); espaco("0px");
+  /* mede o bloco central para centralizá-lo na vertical entre o cabeçalho e o rodapé */
+  const topoLivre = 270, baseLivre = H - 250, larg = W - 200;
+  const temCapa = !!capa; let [cw, ch] = temCapa ? caixa(capa, W - 220, 860) : escudo ? caixa(escudo, 520, 520) : [0, 0];
+  const escH = temCapa && escudo ? 120 : 0;
+  let zN = cabe(e.nome, z => `800 ${z}px ${SER}`, 76, larg, 46), lsN = [e.nome];
+  if (zN < 60 && e.nome.includes(" ")) { x.font = `800 62px ${SER}`; lsN = quebra(e.nome, larg).slice(0, 2); zN = Math.min(...lsN.map(l => cabe(l, z => `800 ${z}px ${SER}`, 62, larg, 40))); }
+  let lsE = [], zE = 44;
+  if (e.enredo) { x.font = `italic 500 44px Fraunces, Georgia, serif`; lsE = quebra(`“${e.enredo}”`, larg);
+    if (lsE.length > 2) { zE = 38; x.font = `italic 500 38px Fraunces, Georgia, serif`; lsE = quebra(`“${e.enredo}”`, larg); }
+    if (lsE.length > 3) { lsE = lsE.slice(0, 3); lsE[2] = lsE[2].replace(/\s*\S*$/, "…”"); } }
+  const cl = e.classif, temCl = !!(cl && cl.pos);
+  const resto = [escH ? 34 + escH : 0, 40 + lsN.length * zN * 1.1, lsE.length ? 14 + lsE.length * zE * 1.3 : 0, temCl ? 44 + 66 : 0].reduce((t, v) => t + v, 0);
+  /* se o texto for longo, a arte encolhe para não encostar no rodapé */
+  const folga = baseLivre - topoLivre - 40 - resto;
+  if (ch > folga) { const k = folga / ch; cw *= k; ch *= k; }
+  const alturas = [ch, resto];
+  let y = topoLivre + Math.max(0, (baseLivre - topoLivre - alturas.reduce((t, v) => t + v, 0)) / 2);
+  /* arte do enredo (ou o escudo, quando não há arte) */
+  if (temCapa) {
+    const cx0 = CX - cw / 2;
     x.save(); x.shadowColor = "rgba(0,0,0,.22)"; x.shadowBlur = 40; x.shadowOffsetY = 14;
-    x.beginPath(); x.roundRect(cx, y, w, h, 22); x.fillStyle = "#fff"; x.fill(); x.restore();
-    x.save(); x.beginPath(); x.roundRect(cx, y, w, h, 22); x.clip(); x.drawImage(capa, cx, y, w, h); x.restore();
-    y += h + 70;
-  } else if (escudo) { const [w, h] = caixa(escudo, 640, 640); x.drawImage(escudo, (W - w) / 2, y + 110, w, h); y += 900; }
+    x.beginPath(); x.roundRect(cx0, y, cw, ch, 22); x.fillStyle = "#fff"; x.fill(); x.restore();
+    x.save(); x.beginPath(); x.roundRect(cx0, y, cw, ch, 22); x.clip(); x.drawImage(capa, cx0, y, cw, ch); x.restore();
+  } else if (escudo) x.drawImage(escudo, CX - cw / 2, y, cw, ch);
+  y += ch;
+  if (escH) { y += 34; const [w, h] = caixa(escudo, escH, escH); x.drawImage(escudo, CX - w / 2, y + (escH - h) / 2, w, h); y += escH; }
   /* escola */
-  let tx = 90;
-  if (capa && escudo) { const [w, h] = caixa(escudo, 110, 110); x.drawImage(escudo, 90 + (110 - w) / 2, y - 20 + (110 - h) / 2, w, h); tx = 230; }
-  x.fillStyle = INK; let zN = cabe(e.nome, 800, SER, 76, W - 90 - tx, 44), lsN = [e.nome];
-  if (zN < 62 && e.nome.includes(" ")) { x.font = `800 64px ${SER}`; lsN = quebra(e.nome, W - 90 - tx).slice(0, 2); zN = Math.min(...lsN.map(l => cabe(l, 800, SER, 64, W - 90 - tx, 40))); }
-  x.font = `800 ${zN}px ${SER}`; lsN.forEach((l, k) => x.fillText(l, tx, y + 58 + k * zN * 1.1));
-  y += 130 + (lsN.length - 1) * zN * 1.1;
+  y += 40; x.fillStyle = INK; x.font = `800 ${zN}px ${SER}`;
+  lsN.forEach((l, k) => x.fillText(l, CX, y + zN * 0.82 + k * zN * 1.1)); y += lsN.length * zN * 1.1;
   /* enredo */
-  if (e.enredo) {
-    x.fillStyle = INK; x.font = `italic 500 46px Fraunces, Georgia, serif`;
-    let ls = quebra(`“${e.enredo}”`, W - 180);
-    if (ls.length > 3) { x.font = `italic 500 38px Fraunces, Georgia, serif`; ls = quebra(`“${e.enredo}”`, W - 180); }
-    if (ls.length > 4) { ls = ls.slice(0, 4); ls[3] = ls[3].replace(/\s*\S*$/, "…”"); }
-    const lh = parseInt(x.font.match(/(\d+)px/)[1]) * 1.25;
-    ls.forEach((l, k) => x.fillText(l, 90, y + k * lh)); y += ls.length * lh + 30;
-  }
-  /* colocação */
-  const cl = e.classif;
-  if (cl && cl.pos) {
-    const camp = cl.pos === 1 || cl.campea, rot = camp ? "★ CAMPEÃ" : `${cl.pos}º LUGAR`;
-    espaco("3px"); x.font = `700 30px ${SAN}`; const tw = x.measureText(rot).width + 56;
-    x.fillStyle = camp ? "#c99a1e" : cores[0]; x.beginPath(); x.roundRect(90, y, tw, 64, 32); x.fill();
-    x.fillStyle = camp || lum(cores[0]) < .3 ? "#fff" : INK; x.fillText(rot, 118, y + 43); espaco("0px");
-    if (cl.pontos) { x.fillStyle = MUT; x.font = `500 30px ${SAN}`; x.fillText(`${cl.pontos} pontos`, 90 + tw + 24, y + 43); }
+  if (lsE.length) { y += 14; x.fillStyle = "#3a352c"; x.font = `italic 500 ${zE}px Fraunces, Georgia, serif`;
+    lsE.forEach((l, k) => x.fillText(l, CX, y + zE * 0.95 + k * zE * 1.3)); y += lsE.length * zE * 1.3; }
+  /* colocação: selo e pontos lado a lado, centralizados juntos */
+  if (temCl) {
+    y += 44;
+    const camp = cl.pos === 1 || cl.campea, rot = camp ? "★ CAMPEÃ" : `${cl.pos}º LUGAR`, pts = cl.pontos ? `${cl.pontos} pontos` : "";
+    espaco("3px"); x.font = `700 30px ${SAN}`; const tw = x.measureText(rot).width + 60; espaco("0px");
+    x.font = `500 30px ${SAN}`; const pw = pts ? x.measureText(pts).width + 24 : 0;
+    const bx = CX - (tw + pw) / 2;
+    x.fillStyle = camp ? "#c99a1e" : corLinha(slug, e.cores); x.beginPath(); x.roundRect(bx, y, tw, 66, 33); x.fill();
+    espaco("3px"); x.fillStyle = "#fff"; x.font = `700 30px ${SAN}`; x.fillText(rot, bx + tw / 2, y + 44); espaco("0px");
+    if (pts) { x.textAlign = "left"; x.fillStyle = MUT; x.font = `500 30px ${SAN}`; x.fillText(pts, bx + tw + 24, y + 44); x.textAlign = "center"; }
   }
   /* rodapé */
-  x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(90, H - 210); x.lineTo(W - 90, H - 210); x.stroke();
-  x.textAlign = "center"; x.fillStyle = MUT; x.font = `500 28px ${SAN}`;
-  x.fillText("Sinopse, samba, alas e alegorias no Acervo Carnaval", W / 2, H - 150);
-  x.fillStyle = INK; x.font = `600 28px ${SAN}`; x.fillText(location.host + location.pathname.replace(/index\.html$/, "").replace(/\/$/, ""), W / 2, H - 108);
-  x.textAlign = "left";
+  x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(140, H - 200); x.lineTo(W - 140, H - 200); x.stroke();
+  x.fillStyle = MUT; x.font = `500 28px ${SAN}`; x.fillText("Sinopse, samba, alas e alegorias no", CX, H - 140);
+  x.fillStyle = INK; x.font = `700 34px ${SER}`; x.fillText("Acervo Carnaval", CX, H - 92);
   return new Promise(ok => cv.toBlob(ok, "image/png"));
 }
 let storyAtual = null;
