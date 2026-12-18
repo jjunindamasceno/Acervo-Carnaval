@@ -68,12 +68,19 @@ RX_LOCAL = re.compile(r'"((?:audio|fotos|img)/[^"]+)"')
 
 
 def urls_dos_dados(site):
+    """Só os links que o site usa: campos cujo valor inteiro é um endereço. Fica de fora a bibliografia
+    reproduzida dos livros (campo "pesquisa") e endereços citados dentro de textos: são parte do documento original."""
     onde = {}
+    def anda(o, f):
+        if isinstance(o, dict):
+            for k, v in o.items():
+                if k != "pesquisa": anda(v, f)
+        elif isinstance(o, list):
+            for v in o: anda(v, f)
+        elif isinstance(o, str) and re.fullmatch(r"https?://\S+", o.strip()):
+            onde.setdefault(o.strip().split("#")[0], os.path.relpath(f, site))
     for f in glob.glob(os.path.join(site, "data", "**", "*.json"), recursive=True):
-        t = open(f, encoding="utf-8").read()
-        for u in RX_URL.findall(t):
-            u = u.split("#")[0].rstrip(".,;)")
-            onde.setdefault(u, os.path.relpath(f, site))
+        anda(json.load(open(f, encoding="utf-8")), f)
     return onde
 
 
@@ -81,7 +88,7 @@ def testa(u):
     for metodo in ("HEAD", "GET"):
         req = urllib.request.Request(u, method=metodo, headers={"User-Agent": UA, **({"Range": "bytes=0-1023"} if metodo == "GET" else {})})
         try:
-            with urllib.request.urlopen(req, timeout=25) as r:
+            with urllib.request.urlopen(req, timeout=12) as r:
                 return r.status
         except urllib.error.HTTPError as e:
             if metodo == "HEAD" and e.code in (400, 403, 405, 406, 429, 500, 501, 503): continue
