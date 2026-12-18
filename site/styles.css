@@ -943,7 +943,7 @@ a.quadra svg{flex:none}
 /* abertura do app: o nome sobe e o leque de páginas abre atrás dele */
 .abertura{position:fixed;inset:0;z-index:9999;background:var(--bg);display:grid;place-items:center;cursor:pointer;transition:opacity .45s ease,transform .45s ease}
 .abertura.fim{opacity:0;transform:scale(1.04);pointer-events:none}
-.ab-leque{position:absolute;left:50%;top:calc(50% - clamp(26px,6.5vw,34px));width:0;height:0}
+.ab-leque{position:absolute;left:50%;top:calc(50% - clamp(26px,6.5vw,34px) - 10px);width:0;height:0}
 .ab-leque i{position:absolute;left:-15px;bottom:0;width:30px;height:min(32vw,140px);border-radius:15px;background:var(--c);opacity:0;transform-origin:50% 100%;transform:rotate(0) scaleY(.15);animation:abLeque .75s cubic-bezier(.3,1.35,.5,1) forwards;animation-delay:var(--d)}
 @keyframes abLeque{0%{opacity:1;transform:rotate(0) scaleY(.15)}100%{opacity:1;transform:rotate(var(--r)) scaleY(1)}}
 .ab-nome{position:relative;font-family:var(--serif);font-weight:800;font-size:clamp(30px,9vw,44px);letter-spacing:-.01em;color:var(--ink);white-space:nowrap;padding:10px 22px;
@@ -953,4 +953,4 @@ a.quadra svg{flex:none}
 @media (prefers-reduced-motion:reduce){.abertura{display:none}}
 /* páginas afinam até a base e a do meio fica por cima, tapando o ponto onde todas se encontram */
 .ab-leque i{clip-path:polygon(0 0,100% 0,100% 62%,58% 100%,42% 100%,0 62%)}
-.ab-leque i:nth-child(6){clip-path:none;width:34px;left:-17px;bottom:-3px;height:calc(min(32vw,140px) + 3px);border-radius:17px 17px 0 0}
+.ab-leque i:nth-child(6){clip-path:none;width:34px;left:-17px;bottom:-14px;height:calc(min(32vw,140px) + 14px);border-radius:17px}
