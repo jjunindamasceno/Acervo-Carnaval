@@ -1165,6 +1165,8 @@ async function ligarDesempenho(slug, SP, anos, hl, cor, escudo) {
 
 /* ---------- estatísticas: títulos por escola ---------- */
 /* ---------- julgamento: como as escolas são julgadas hoje e como era antes ---------- */
+/* espelho das narrações (Cloudflare Pages, workflow espelho-audio.yml); vazio = usa as releases do GitHub */
+const AUDIO_CDN = "";
 const MANUAL_2026 = "https://liesa.org.br/downloads/carnaval/Manual-do-Julgador-Carnaval-2026.pdf";
 /* critérios do Manual do Julgador LIESA 2026 (fls. 52–66), resumidos; peso = valor máximo do subquesito (o mínimo é 90% dele) */
 const QUESITOS_HOJE = [
@@ -1713,6 +1715,8 @@ async function renderSchool(slug, tab, item) {
   ]);
   const hist = await getJSON(`data/historico-${cidadeDoAno().slug}.json`).catch(() => ({}));
   e.audio = audio[slug] || {};
+  /* narrações guardadas nas releases do GitHub: se houver espelho com tipo audio/mpeg (melhor no iPhone), usa ele */
+  if (AUDIO_CDN) for (const k in e.audio) { const a = e.audio[k]; if (/\/releases\/download\//.test(a.src)) e.audio[k] = { ...a, src: AUDIO_CDN + a.src.split("/").pop() }; }
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
   e.jurados = jurados;
@@ -2217,7 +2221,8 @@ const tts = (() => {
     au.addEventListener("loadedmetadata", () => { au.currentTime = t; if (tocar) au.play().catch(() => {}); }, { once: true });
     au.load();
   });
-  au.addEventListener("playing", () => { aRetry = 0; });
+  au.addEventListener("playing", () => { aRetry = 0; player.classList.remove("carregando"); });
+  au.addEventListener("waiting", () => { if (mode === "audio" && playing) { player.classList.add("carregando"); $(".player-kicker").textContent = "Carregando o áudio…"; } });
   const mmss = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
   function playAudio(entry, block, t, k, startPara = 0) {
     if (mode === "audio" && key === k && !isNaN(startPara) && startPara === 0 && aEntry === entry && queue.length === 0) { playing ? pause() : resume(); return; }
@@ -2231,7 +2236,8 @@ const tts = (() => {
     if (au.readyState >= 1) au.currentTime = alvo;
     else if (alvo) au.addEventListener("loadedmetadata", () => { au.currentTime = alvo; }, { once: true });
     au.play().catch((er) => { if (er && er.name === "NotAllowedError") { playing = false; paint(); } });
-    player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true; $(".player-kicker").textContent = "Ouvindo";
+    player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true;
+    if (au.paused || au.readyState < 3) { $(".player-kicker").textContent = "Carregando o áudio…"; player.classList.add("carregando"); }
     playing = true; paint();
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Acervo Carnaval · narração" });
   }
@@ -2240,7 +2246,7 @@ const tts = (() => {
     const t = au.currentTime; let i = 0; while (i + 1 < aMarks.length && aMarks[i + 1] <= t + 0.05) i++;
     if (i !== aIdx && aEls[i]) { aIdx = i; highlight({ el: aEls[i] }); }
     $("#playerBar").style.width = `${(t / (au.duration || 1)) * 100}%`;
-    $(".player-kicker").textContent = `Ouvindo · ${mmss(t)} / ${mmss(au.duration || 0)}`;
+    if (!au.paused && t > 0) { player.classList.remove("carregando"); $(".player-kicker").textContent = `Ouvindo · ${mmss(t)} / ${mmss(au.duration || 0)}`; }
   });
   au.addEventListener("ended", () => { if (mode === "audio") finish(); });
   au.addEventListener("pause", () => { if (mode === "audio" && playing && !au.ended) { playing = false; paint(); } });
