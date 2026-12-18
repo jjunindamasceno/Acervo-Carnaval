@@ -41,9 +41,9 @@ def arquivos():
         caminhos.add(os.path.relpath(p, SITE))
     return sorted(c for c in caminhos if "bola" not in c and os.path.exists(os.path.join(SITE, c)))
 
-MANTER_FUNDO = {"fotos/acervo/academicos-da-rocinha/escudo.webp"}   # sem o fundo, o desenho desbota
+MANTER_FUNDO = set()   # (a Rocinha tinha fundo mantido; trocada em 12/2026 pelo escudo redondo recortado da bandeira na Wikipédia)
 FORCAR_DISCO = {"unidos-de-manguinhos", "inocentes-da-baixada"}   # sobras cinzas ou contorno serrilhado no arquivo: o disco esconde
-CARTAO = {"botafogo-samba-clube", "fio-de-ouro", "combinados-de-sapopemba"}  # fundo próprio / foto
+CARTAO = {"botafogo-samba-clube", "fio-de-ouro"}  # fundo próprio / foto
 # letreiros com miolo de letra branco opaco: (arquivo, linha a partir da qual fica o letreiro)
 MIOLO_LETRAS = {"fotos/palpite/mangueira.webp": 380}
 
