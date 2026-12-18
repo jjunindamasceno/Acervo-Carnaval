@@ -1,0 +1,38 @@
+name: Verificação mensal do acervo
+# Todo dia 3, confere a coerência dos dados e testa os links externos.
+# Se houver link quebrado ou dado inconsistente, abre (ou atualiza) uma issue com o relatório.
+on:
+  schedule:
+    - cron: "17 9 3 * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cópia dos PDFs no Internet Archive
+        continue-on-error: true
+        run: python3 tools/arquiva.py site | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Verificar dados e links
+        id: v
+        run: |
+          set +e
+          python3 tools/verifica.py site --saida relatorio.md > /dev/null
+          echo "status=$?" >> "$GITHUB_OUTPUT"
+          cat relatorio.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Abrir ou atualizar issue
+        if: steps.v.outputs.status != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create verificacao --color d4a017 --description "Relatório da verificação mensal" 2>/dev/null || true
+          n=$(gh issue list --label verificacao --state open --json number -q '.[0].number')
+          if [ -n "$n" ]; then
+            gh issue comment "$n" --body-file relatorio.md
+          else
+            gh issue create --title "Verificação do acervo: itens para corrigir" --label verificacao --body-file relatorio.md
+          fi

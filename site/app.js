@@ -60,7 +60,9 @@ const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pi
 const source = (e, page, sec) => e.web && sec && e.web.fontes && e.web.fontes[sec] ?
   `<p class="source">Fonte: ${esc(e.web.fontes[sec])}.</p>` : e.web ?
   `<p class="source">Fonte: ${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
-  `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a>.</p>`;
+  `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a> · <a href="${copiaIA(e.pdf)}#page=${page || e.paginaInicial}" target="_blank" rel="noopener" title="Se o site da LIESA estiver fora do ar">cópia no Internet Archive</a>.</p>`;
+/* cópia de segurança do PDF no Internet Archive (Wayback Machine): "2id_" abre a captura mais recente, com o arquivo original */
+const copiaIA = u => `https://web.archive.org/web/2id_/${u}`;
 
 /* ---------- roteador ---------- */
 async function route() {
