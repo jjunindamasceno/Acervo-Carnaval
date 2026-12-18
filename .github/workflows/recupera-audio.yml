@@ -1,0 +1,41 @@
+name: Recuperar audio.json de uma geração de narrações
+# Pega os audio.json gerados por uma execução de "Gerar narrações" e grava no site (com os trechos iniciais).
+on:
+  push:
+    branches: [main]
+    paths: [".github/recupera-audio.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  recuperar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Execução de origem
+        run: echo "RUN=$(grep -v '^#' .github/recupera-audio.txt | tr -d ' \n')" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: audio-json-*
+          path: baixados
+          run-id: ${{ env.RUN }}
+          github-token: ${{ github.token }}
+      - name: Gravar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -x
+          find baixados -type f | head
+          for d in baixados/audio-json-*; do a=${d#baixados/audio-json-}; f=$(find "$d" -name audio.json | head -1); [ -n "$f" ] && mkdir -p "site/data/$a" && cp "$f" "site/data/$a/audio.json"; done
+          sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
+          python3 tools/intro_audio.py site
+          git status --short | head -20
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data site/audio/intro
+          if git diff --cached --quiet; then echo "nada mudou"; exit 1; fi
+          git commit -m "Narrações em áudio: recupera audio.json da execução $RUN"
+          git pull --rebase -q origin main
+          git push origin HEAD:main
+          gh workflow run pages.yml
