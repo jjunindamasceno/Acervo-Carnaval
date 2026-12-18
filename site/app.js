@@ -68,7 +68,7 @@ const copiaIA = u => `https://web.archive.org/web/2id_/${u}`;
 async function route() {
   const voltando = !!history.state;  /* entrada criada por link chega sem estado; voltar/avançar traz o estado gravado abaixo */
   tts.detachView();
-  app.onclick = null;
+  app.onclick = null; app.oninput = null;
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
   const anos = await getJSON("data/anos.json");
   if (!year || !anos.includes(year)) year = anos.filter(a => /^\d/.test(a)).pop();
@@ -84,6 +84,7 @@ async function route() {
     else if (parts[0] === "estatisticas") await renderEstatisticas(anos);
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
+    else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
     else if (parts[0] && anos.includes(parts[0])) await renderYear();
     else await renderLanding(anos);
@@ -464,7 +465,8 @@ async function renderYear(sim) {
     ${compIdx(year) && !/^Segunda divisão/.test(idx.nota || "") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
     ${cdAno && /^Em breve\.?$/.test(idx.nota || "") ? cdAno : idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : cdAno}
   </section>
-  ${year === "2027" || year === "sp-2027" ? `<a class="palp-cta" href="#/palpite/${year === "2027" ? "rj" : "sp"}"><span class="k">Bolão 2027</span><strong>Quem vai ser campeã?</strong><span>Monte o seu ${year === "2027" ? "G6" : "G5"}, aposte ${year === "2027" ? "na rebaixada" : "nas rebaixadas"} e compartilhe entre os amigos →</span></a>` : ""}
+  <div class="cta-par">${!temRes ? `<a class="palp-cta jr-cta" href="#/${year}/jurado"><span class="k">Seja jurado</span><strong>Dê as suas notas durante os desfiles</strong><span>Nota e justificativa em cada quesito, e a sua parcial das escolas →</span></a>` : ""}
+  ${year === "2027" || year === "sp-2027" ? `<a class="palp-cta" href="#/palpite/${year === "2027" ? "rj" : "sp"}"><span class="k">Bolão 2027</span><strong>Quem vai ser campeã?</strong><span>Monte o seu ${year === "2027" ? "G6" : "G5"}, aposte ${year === "2027" ? "na rebaixada" : "nas rebaixadas"} e compartilhe entre os amigos →</span></a>` : ""}</div>
   <section class="bloco">
     <h2 class="bloco-tit">Desfiles</h2>
     ${idx.noites.map(n => `
@@ -536,11 +538,13 @@ function placarPalpite(st, cl, cfg, porSlug) {
   });
   st.cai.forEach(s => { const ok = caiu.has(s), p = ok ? 5 : 0; pts += p; linhas.push({ s, rot: "↓", real: pos[s], p, tipo: ok ? "ok" : "erro", cai: true }); });
   const max = cfg.top * 5 + 5 + cfg.cai * 5;
-  const nota = pts >= max * .75 ? "Craque da apuração!" : pts >= max * .5 ? "Mandou bem." : pts >= max * .25 ? "Acertou uma parte." : "Fica para o ano que vem.";
-  return `<section class="caixa palp-placar"><div class="pp-topo"><div class="pp-n" style="--v:${(pts / max * 100).toFixed(0)}"><b>${pts}</b><span>de ${max}</span></div>
-    <div><h3>${nota}</h3><p class="small-lead">Placar do palpite com o resultado oficial da apuração.</p></div></div>
-    <ol class="pp-l">${linhas.map((l, i) => { const e = porSlug[l.s]; return `<li class="${l.tipo}" style="--i:${i}"><span class="pp-r">${l.rot}</span><span class="pp-e">${esc(e ? curto(e) : l.s)}</span><span class="pp-real">${l.real ? `ficou em ${l.real}º` : "—"}</span><b>${l.p ? `+${l.p}` : "0"}</b></li>`; }).join("")}</ol>
-    <p class="tj-leg">Pontuação: 5 por posição exata no ${cfg.topNome}, 2 por escola certa no ${cfg.topNome} fora da posição, mais 5 se acertar a campeã, e 5 por rebaixada certa.</p></section>`;
+  /* nota de 0 a 100: o aproveitamento do palpite */
+  const f = 100 / max, n100 = Math.round(pts * f), num = v => (Math.round(v * f * 10) / 10).toLocaleString("pt-BR");
+  const nota = n100 >= 75 ? "Craque da apuração!" : n100 >= 50 ? "Mandou bem." : n100 >= 25 ? "Acertou uma parte." : "Fica para o ano que vem.";
+  return `<section class="caixa palp-placar"><div class="pp-topo"><div class="pp-n" style="--v:${n100}"><b>${n100}</b><span>de 100</span></div>
+    <div><h3>${nota}</h3><p class="small-lead"><b>${n100}% de aproveitamento</b> no palpite, comparado com o resultado oficial da apuração.</p></div></div>
+    <ol class="pp-l">${linhas.map((l, i) => { const e = porSlug[l.s]; return `<li class="${l.tipo}" style="--i:${i}"><span class="pp-r">${l.rot}</span><span class="pp-e">${esc(e ? curto(e) : l.s)}</span><span class="pp-real">${l.real ? `ficou em ${l.real}º` : "—"}</span><b>${l.p ? `+${num(l.p)}` : "0"}</b></li>`; }).join("")}</ol>
+    <p class="tj-leg">Nota de 0 a 100: ${num(5)} por posição exata no ${cfg.topNome}, ${num(2)} por escola certa no ${cfg.topNome} fora da posição, mais ${num(5)} se acertar a campeã, e ${num(5)} por rebaixada certa.</p></section>`;
 }
 async function renderPalpite(cid, cod) {
   if (!PALP[cid]) cid = "rj";
@@ -1220,6 +1224,101 @@ const NOTA_EMP = {
   rj2017: "A Portela venceu na apuração por 0,1; em abril, a LIESA acatou recurso da Mocidade contra um 9,9 e dividiu o título.",
   rj1984: "Primeiro carnaval do Sambódromo, com desfiles em duas noites e um Supercampeonato.",
 };
+
+/* ---------- modo jurado: a pessoa dá as próprias notas e vê a parcial dela (não oficial) ---------- */
+const NOTAS_J = [10, 9.9, 9.8, 9.7, 9.6, 9.5, 9.4, 9.3, 9.2, 9.1, 9];
+const fmtN = v => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const jKey = a => `aa.jurado.${a}`;
+const jLoad = a => { try { return JSON.parse(localStorage.getItem(jKey(a))) || {}; } catch (e) { return {}; } };
+const jSave = (a, d) => localStorage.setItem(jKey(a), JSON.stringify(d));
+async function renderJurado(verParcial) {
+  const [idx, imgs, apu, cl] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json"),
+    getJSON(`data/${year}/apuracao.json`).catch(() => null), getJSON(`data/${year}/classificacao.json`).catch(() => null)]);
+  const fotos = imgs[year] || {};
+  const escolas = idx.noites.flatMap(n => n.escolas.map(e => ({ ...e, noite: n.nome })));
+  const quesitos = apu && apu.quesitos ? apu.quesitos.map(normQ) : QUESITOS_HOJE.map(x => x.q);
+  const ajuda = q => QUESITOS_HOJE.find(x => x.q === normQ(q));
+  const nomeAno = `${anoNum(year)}${compIdx(year) ? ` · ${compDe(year).nome}` : ""} · ${cidadeDoAno().nome}`;
+  const oficial = temResultado(cl) ? cl : null;
+  document.title = `Seja jurado · ${anoNum(year)} · Acervo Carnaval`;
+  clearSchoolColors();
+  let d = jLoad(year);
+  const nDe = s => quesitos.filter(q => d[s] && d[s][q] && d[s][q].n != null).length;
+  const total = () => escolas.reduce((t, e) => t + nDe(e.slug), 0);
+  const escudo = s => (fotos[s] || {}).escudo || "";
+  const head = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/${year}">${anoNum(year)}</a> › Seja jurado</div>
+    <h1 class="est-tit">Seja jurado</h1>
+    <p class="lead">${esc(nomeAno)}. Dê a sua nota a cada quesito e justifique, como os julgadores oficiais. Fica salvo só neste aparelho.</p>`;
+
+  if (verParcial) {
+    const linhas = escolas.map(e => { const ns = quesitos.map(q => d[e.slug] && d[e.slug][q] && d[e.slug][q].n).filter(v => v != null);
+      const perd = Math.round(ns.reduce((t, v) => t + (10 - v), 0) * 10) / 10;
+      return { e, n: ns.length, perd, tot: Math.round((quesitos.length * 10 - perd) * 10) / 10 }; }).filter(r => r.n);
+    linhas.sort((a, b) => a.perd - b.perd || b.n - a.n);
+    let pos = 0; linhas.forEach((r, i) => { r.pos = i && r.perd === linhas[i - 1].perd && r.n === linhas[i - 1].n ? linhas[i - 1].pos : (pos = i + 1); });
+    const max = quesitos.length * 10;
+    const txt = `Minha parcial (${anoNum(year)}, jurado no Acervo Carnaval):\n` + linhas.map(r => `${r.pos}º ${curto(r.e)}: ${fmtN(r.tot)}${r.n < quesitos.length ? ` (${r.n}/${quesitos.length} quesitos)` : ""}`).join("\n");
+    app.innerHTML = `${head}
+    <nav class="jg-abas"><a href="#/${year}/jurado">Dar notas</a><a class="on" href="#/${year}/jurado/parcial">Minha parcial</a></nav>
+    ${linhas.length ? `<section class="caixa jr-parc"><h3>Sua classificação</h3>
+      <p class="small-lead">Pelas suas notas, não as oficiais. Ordenada pelos pontos perdidos, para funcionar mesmo no meio dos desfiles.</p>
+      <ol class="jr-rank">${linhas.map((r, i) => { const c = corLinha(r.e.slug, r.e.cores), o = oficial && oficial[r.e.slug];
+        return `<li style="--sc1:${c};--i:${i}"><details><summary>
+          <span class="jr-pos">${r.pos}º</span>${escudo(r.e.slug) ? `<img src="${esc(escudo(r.e.slug))}" alt="" loading="lazy">` : `<span class="jr-sem"></span>`}
+          <span class="jr-nm"><b>${esc(curto(r.e))}</b><small>${r.n < quesitos.length ? `parcial: ${r.n} de ${quesitos.length} quesitos` : "todos os quesitos"}${o && o.pos ? ` · oficial: ${o.pos}º` : ""}</small></span>
+          <span class="jr-tot"><b>${fmtN(r.tot)}</b><small>${r.perd ? `−${fmtN(r.perd)}` : "sem perdas"}</small></span></summary>
+          <ul class="jr-det">${quesitos.map(q => { const x = d[r.e.slug] && d[r.e.slug][q]; return x && x.n != null ? `<li><span>${esc(q)}</span><b class="${x.n < 10 ? "perdeu" : ""}">${fmtN(x.n)}</b>${x.j ? `<p>${esc(x.j)}</p>` : ""}</li>` : ""; }).join("")}</ul>
+        </details></li>`; }).join("")}</ol>
+      <p class="tj-leg">Total máximo: ${max} pontos (${quesitos.length} quesitos × 10, uma nota sua por quesito). Toque numa escola para rever suas notas e justificativas.</p>
+      <p class="palp-acoes"><button type="button" class="pill solid" data-copia-txt>Copiar minha parcial</button></p></section>`
+      : `<section class="caixa"><p>Você ainda não deu nenhuma nota. <a href="#/${year}/jurado">Comece pela primeira escola →</a></p></section>`}`;
+    app.onclick = ev => { const b = ev.target.closest("[data-copia-txt]"); if (!b) return;
+      (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => { b.textContent = "Parcial copiada"; setTimeout(() => b.textContent = "Copiar minha parcial", 1800); }).catch(() => prompt("Copie:", txt)); };
+    window.scrollTo(0, 0); return;
+  }
+
+  let atual = escolas.find(e => nDe(e.slug) < quesitos.length) || escolas[0];
+  const chips = () => escolas.map(e => { const n = nDe(e.slug), c = corLinha(e.slug, e.cores);
+    return `<button type="button" class="jr-chip${e.slug === atual.slug ? " on" : ""}${n === quesitos.length ? " ok" : ""}" data-esc="${e.slug}" style="--sc1:${c};--v:${(n / quesitos.length * 100).toFixed(0)}">
+      <span class="jr-anel">${escudo(e.slug) ? `<img src="${esc(escudo(e.slug))}" alt="" loading="lazy">` : ""}</span><span>${esc(curto(e))}</span></button>`; }).join("");
+  const ficha = () => { const e = atual, i = escolas.indexOf(e), c = coresDe(e.slug, e.cores), cl1 = corLinha(e.slug, e.cores), x = d[e.slug] || {};
+    const semJust = quesitos.filter(q => x[q] && x[q].n != null && !(x[q].j || "").trim()).length;
+    return `<div class="jr-esc" style="--sc1:${cl1}">
+      <div class="jr-topo">${escudo(e.slug) ? `<img src="${esc(escudo(e.slug))}" alt="">` : ""}<div><small>${esc(e.noite)}${e.ordem ? ` · ${e.ordem}ª a desfilar` : ""}</small><h2>${esc(e.nome)}</h2>${e.enredo ? `<p>“${esc(e.enredo)}”</p>` : ""}</div></div>
+      ${stripe(c)}
+      ${quesitos.map((q, k) => { const v = x[q] || {}, h = ajuda(q);
+        return `<section class="caixa jr-q${v.n != null ? " feito" : ""}" data-q="${esc(q)}" style="--i:${k}">
+          <div class="jr-qh"><h3>${h ? `<span aria-hidden="true">${h.ico}</span> ` : ""}${esc(q)}</h3><b class="jr-v">${v.n != null ? fmtN(v.n) : "–"}</b></div>
+          <div class="jr-notas" role="radiogroup" aria-label="Nota de ${esc(q)}">${NOTAS_J.map(n => `<button type="button" role="radio" aria-checked="${v.n === n}" data-n="${n}" class="${v.n === n ? "on" : ""}">${fmtN(n)}</button>`).join("")}</div>
+          <textarea rows="2" placeholder="Justificativa: o que você viu${v.n === 10 ? "" : " e por que tirou décimos"}?" data-j>${esc(v.j || "")}</textarea>
+          ${h ? `<details class="jr-ajuda"><summary>O que avaliar</summary><p>${h.sub.map(([s, p]) => `<b>${esc(s)}</b> (até ${p.toLocaleString("pt-BR")})`).join(" · ")}</p>
+            <p><span class="jr-k">Tira ponto:</span> ${h.pen.map(esc).join("; ")}.</p><p><span class="jr-k">Não conta:</span> ${h.nao.map(esc).join("; ")}.</p></details>` : ""}
+        </section>`; }).join("")}
+      ${semJust ? `<p class="jr-aviso">${semJust} nota${semJust > 1 ? "s" : ""} sem justificativa. Os julgadores oficiais justificam todas, inclusive o 10.</p>` : ""}
+      <nav class="jr-nav">${i > 0 ? `<button type="button" class="pill" data-esc="${escolas[i - 1].slug}">← ${esc(curto(escolas[i - 1]))}</button>` : "<span></span>"}
+        ${i < escolas.length - 1 ? `<button type="button" class="pill solid" data-esc="${escolas[i + 1].slug}">${esc(curto(escolas[i + 1]))} →</button>` : `<a class="pill solid" href="#/${year}/jurado/parcial">Ver minha parcial →</a>`}</nav>
+    </div>`; };
+  const barra = () => { const t = total(), m = escolas.length * quesitos.length;
+    return `<div class="jr-prog"><i style="width:${(t / m * 100).toFixed(1)}%"></i></div><span>${t} de ${m} notas</span><a class="pill solid" href="#/${year}/jurado/parcial">Ver parcial</a>`; };
+  app.innerHTML = `${head}
+    <nav class="jg-abas"><a class="on" href="#/${year}/jurado">Dar notas</a><a href="#/${year}/jurado/parcial">Minha parcial</a></nav>
+    <div class="jr-chips" id="jrChips">${chips()}</div>
+    <div id="jrFicha">${ficha()}</div>
+    <div class="jr-barra" id="jrBarra">${barra()}</div>`;
+  const pinta = (rolar) => { $("#jrChips").innerHTML = chips(); $("#jrFicha").innerHTML = ficha(); $("#jrBarra").innerHTML = barra();
+    const on = $("#jrChips .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" }); if (rolar) window.scrollTo({ top: $("#jrChips").getBoundingClientRect().top + scrollY - 90 }); };
+  const grava = (q, campo, val) => { d = jLoad(year); d[atual.slug] = d[atual.slug] || {}; d[atual.slug][q] = d[atual.slug][q] || {}; d[atual.slug][q][campo] = val; jSave(year, d); };
+  app.onclick = ev => {
+    const be = ev.target.closest("[data-esc]"); if (be) { atual = escolas.find(e => e.slug === be.dataset.esc); pinta(true); return; }
+    const bn = ev.target.closest("[data-n]"); if (bn) { const sec = bn.closest("[data-q]"), q = sec.dataset.q, n = +bn.dataset.n;
+      const ja = d[atual.slug] && d[atual.slug][q] && d[atual.slug][q].n === n; grava(q, "n", ja ? null : n);
+      sec.querySelectorAll("[data-n]").forEach(b => { const on = !ja && +b.dataset.n === n; b.classList.toggle("on", on); b.setAttribute("aria-checked", on); });
+      sec.classList.toggle("feito", !ja); sec.querySelector(".jr-v").textContent = ja ? "–" : fmtN(n);
+      $("#jrChips").innerHTML = chips(); $("#jrBarra").innerHTML = barra(); }
+  };
+  app.oninput = ev => { const t = ev.target.closest("[data-j]"); if (!t) return; grava(t.closest("[data-q]").dataset.q, "j", t.value); };
+  window.scrollTo(0, 0);
+}
 
 async function renderEstatisticas(anos) {
   const [rj, sp, imgs] = await Promise.all([getJSON("data/titulos.json"), getJSON("data/titulos-sp.json"), getJSON("data/imagens.json")]);
