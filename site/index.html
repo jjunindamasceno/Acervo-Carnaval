@@ -22,26 +22,35 @@
   var app = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true, forca = /[?&]abertura/.test(location.search);
   if (!app && !forca) return;
   var cores = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e", "#7a3fb5"];
-  function mostra() {
+  /* se o app recarregou para pegar a versão nova no meio da abertura, ela não recomeça: entra já pronta e some */
+  var pronta = sessionStorage.getItem("aa.abPronta"); if (pronta) sessionStorage.removeItem("aa.abPronta");
+  function mostra(pronta) {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.querySelector(".abertura")) return;
         /* fitas curtas, penduradas do alto; descem junto com o reflexo no nome */
     var alt = [0.17, 0.22, 0.15, 0.25, 0.19, 0.21], f = "";
     for (var i = 0; i < 6; i++) f += '<i style="--c:' + cores[i] + ';--h:' + Math.round(alt[i] * innerHeight) + 'px;--d:' + (0.15 + Math.abs(i - 2.5) * 0.06).toFixed(2) + 's"></i>';
-    var el = document.createElement("div"); el.className = "abertura"; el.setAttribute("aria-hidden", "true");
+    var el = document.createElement("div"); el.className = "abertura " + (pronta ? "pronto" : "espera"); el.setAttribute("aria-hidden", "true");
     el.innerHTML = '<div class="ab-fitas">' + f + '</div><div class="ab-nome"><span class="t">Acervo <em>Carnaval</em></span></div>';
     document.body.appendChild(el);
     /* a cor muda de tinta para cinza onde começa "Carnaval": mede para o reflexo atravessar o nome todo de uma vez */
     var t = el.querySelector(".t"), em = t.querySelector("em");
-    t.style.setProperty("--x", ((em.offsetLeft - t.offsetLeft) / t.offsetWidth * 100).toFixed(2) + "%");
-    var sai = function () { if (el.classList.contains("fim")) return; el.classList.add("fim"); setTimeout(function () { el.remove(); }, 300); };
-    el.addEventListener("click", sai); setTimeout(sai, 1400);
+    var mede = function () { t.style.setProperty("--x", ((em.offsetLeft - t.offsetLeft) / t.offsetWidth * 100).toFixed(2) + "%"); };
+    var sai = function () { if (el.classList.contains("fim")) return;
+      if (window.__abRecarga) { window.__abRecarga(); return; } /* versão nova esperando: recarrega por baixo da abertura */
+      el.classList.add("fim"); setTimeout(function () { el.remove(); }, 300); };
+    el.addEventListener("click", sai); mede();
+    if (pronta) { setTimeout(sai, 150); return; }
+    /* espera a fonte do nome (no máximo 0,45 s) para o texto não trocar de letra no meio da animação */
+    var vai = function () { if (!el.classList.contains("espera")) return; mede(); el.classList.remove("espera"); setTimeout(sai, 1400); };
+    if (document.fonts && document.fonts.load) document.fonts.load('800 40px Fraunces').then(vai, vai);
+    setTimeout(vai, 450);
   }
-  mostra();
+  mostra(pronta);
   var saiu = 0;
   document.addEventListener("visibilitychange", function () {
-    if (document.hidden) saiu = Date.now(); else if (saiu && Date.now() - saiu > 60000) mostra();
+    if (document.hidden) saiu = Date.now(); else if (saiu && Date.now() - saiu > 60000) mostra(false);
   });
-  addEventListener("pageshow", function (e) { if (e.persisted) mostra(); });
+  addEventListener("pageshow", function (e) { if (e.persisted) mostra(false); });
 })();
 </script>
 <header class="topbar">

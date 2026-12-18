@@ -2229,7 +2229,10 @@ $("#lightbox").addEventListener("click", ev => { if (ev.target.id === "lightbox"
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
   const hadController = !!navigator.serviceWorker.controller;
   let reloaded = false;
-  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (!hadController || reloaded) return; reloaded = true;
+    /* com a abertura na tela, espera ela terminar e recarrega por baixo dela, sem repetir a animação */
+    if (document.querySelector(".abertura:not(.fim)")) window.__abRecarga = () => { sessionStorage.setItem("aa.abPronta", "1"); location.reload(); };
+    else location.reload(); });
   navigator.serviceWorker.register("sw.js").then(r => {
     r.update();
     /* no iPhone o app volta do segundo plano sem recarregar: procura versão nova sempre que ele reaparece */
