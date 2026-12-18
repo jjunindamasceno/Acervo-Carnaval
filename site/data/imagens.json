@@ -6612,7 +6612,9 @@
    "escudo": "fotos/2026/viradouro/escudo.webp"
   },
   "mangueira": {
-   "escudo": "fotos/2026/mangueira/escudo.webp"
+   "escudo": "fotos/2026/mangueira/escudo.webp",
+   "capa": "img/2006/mangueira/capa.webp",
+   "capaFonte": "Revista de Carnaval 2006 da Mangueira (capa, arte de J. Borges); enviada ao acervo por colaborador"
   },
   "beija-flor": {
    "capa": "img/2006/beija-flor/capa-enredo.webp",
@@ -11934,8 +11936,7 @@
   "academicos-de-vigario-geral": {
    "escudo": "fotos/acervo/academicos-de-vigario-geral/escudo.webp",
    "capa": "img/ouro-2027/academicos-de-vigario-geral/capa.webp",
-   "capaFonte": "Carnavalesco (divulgação da escola)",
-   "capaLink": "https://carnavalesco.com.br/leia-a-sinopse-do-enredo-da-vigario-geral-para-o-carnaval-2027/"
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "academicos-de-niteroi": {
    "escudo": "fotos/2026/academicos-de-niteroi/escudo.webp",
@@ -11955,7 +11956,9 @@
    "capaLink": "https://carnavalesco.com.br/unidos-de-bangu-homenageara-marquinho-pqd-com-enredo-inspirado-na-obra-a-outra-ceia-para-o-carnaval-2027/"
   },
   "academicos-de-santa-cruz": {
-   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp"
+   "escudo": "fotos/acervo/academicos-de-santa-cruz/escudo.webp",
+   "capa": "img/ouro-2027/academicos-de-santa-cruz/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "inocentes-de-belford-roxo": {
    "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp",
@@ -11976,10 +11979,14 @@
    "capaLink": "https://carnavalesco.com.br/unidos-de-padre-miguel-2027-leia-a-sinopse-do-enredo/"
   },
   "arranco": {
-   "escudo": "fotos/acervo/arranco/escudo.webp"
+   "escudo": "fotos/acervo/arranco/escudo.webp",
+   "capa": "img/ouro-2027/arranco/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "imperio-serrano": {
-   "escudo": "fotos/acervo/imperio-serrano/escudo.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo.webp",
+   "capa": "img/ouro-2027/imperio-serrano/capa.webp",
+   "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "em-cima-da-hora": {
    "escudo": "fotos/acervo/em-cima-da-hora/escudo.webp",

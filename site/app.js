@@ -50,7 +50,8 @@ const toPara = (arr, cls = "") => arr.map((p, i) =>
 const rotuloFonte = (u, fb) => /wikipedia\.org/.test(u || "") ? "Página na Wikipédia" : /ligasp\.com\.br/.test(u || "") ? "Página na Liga-SP" : /galeriadosamba/.test(u || "") ? "Página no Galeria do Samba" : /liesa\.org\.br/.test(u || "") ? "Página na LIESA" : fb;
 const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${rotuloFonte(esc_.web.atual || esc_.web.escola, esc_.web.rotulo || "Página na LIESA")}</a>` :
   `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
-const source = (e, page) => e.web ?
+const source = (e, page, sec) => e.web && sec && e.web.fontes && e.web.fontes[sec] ?
+  `<p class="source">Fonte: ${esc(e.web.fontes[sec])}.</p>` : e.web ?
   `<p class="source">Fonte: ${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
   `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a>.</p>`;
 
@@ -1011,7 +1012,7 @@ async function renderSchool(slug, tab, item) {
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
   const breve = (e.web && e.web.breve) || [];
-  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
+  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
   const on = $("#tabs .on"); on && on.scrollIntoView({ inline: "center", block: "nearest" });
   const panel = $("#panel");
   const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
@@ -1035,7 +1036,7 @@ function pSinopse(e) {
   return `
   <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : `<p class="empty">${e.web ? esc(e.web.semSinopse || "O texto da sinopse não foi disponibilizado pela escola.") : "Sinopse não identificada automaticamente. Consulte o PDF."}</p>`}</div>
-  ${source(e, e.paginas.sinopse || e.paginas.historico)}
+  ${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
     <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${source(e, e.paginas.historico)}` : ""}`;
 }
@@ -1043,7 +1044,7 @@ function pJust(e) {
   return `
   <div class="sec-head"><h2>Justificativa do enredo</h2>${listenBtn("justificativa", "Ouvir justificativa")}</div>
   <div class="reading" data-read="justificativa" data-title="Justificativa · ${esc(e.nome)}">${e.justificativa.length ? toPara(e.justificativa, "clickable") : `<p class="empty">Não identificada automaticamente. Consulte o PDF.</p>`}</div>
-  ${source(e, e.paginas.justificativa)}`;
+  ${source(e, e.paginas.justificativa, "justificativa")}`;
 }
 function card(e, c, kind, i) {
   const id = `${kind}-${i}`;
@@ -1177,9 +1178,9 @@ function pJurados(e) {
 }
 function pPesquisa(e) {
   return `
-  <div class="sec-head"><h2>Pesquisa e referências</h2>${pdfLink(e, e.paginas.pesquisa)}</div>
+  <div class="sec-head"><h2>Pesquisa e referências</h2>${e.web && e.web.fontes && e.web.fontes.pesquisa ? "" : pdfLink(e, e.paginas.pesquisa)}</div>
   <div class="ficha"><pre>${esc(e.pesquisa.join("\n")) || "—"}</pre></div>
-  ${source(e, e.paginas.pesquisa)}`;
+  ${source(e, e.paginas.pesquisa, "pesquisa")}`;
 }
 
 function wirePanel(e, tab, panel) {
