@@ -24,17 +24,17 @@
   var cores = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e", "#7a3fb5"];
   function mostra() {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches || document.querySelector(".abertura")) return;
-        /* fitas curtas, penduradas do alto; descem entre 0,4 e 0,6 s, junto com o reflexo no nome */
+        /* fitas curtas, penduradas do alto; descem junto com o reflexo no nome */
     var alt = [0.17, 0.22, 0.15, 0.25, 0.19, 0.21], f = "";
-    for (var i = 0; i < 6; i++) f += '<i style="--c:' + cores[i] + ';--h:' + Math.round(alt[i] * innerHeight) + 'px;--d:' + (0.4 + Math.abs(i - 2.5) * 0.08).toFixed(2) + 's"></i>';
+    for (var i = 0; i < 6; i++) f += '<i style="--c:' + cores[i] + ';--h:' + Math.round(alt[i] * innerHeight) + 'px;--d:' + (0.15 + Math.abs(i - 2.5) * 0.06).toFixed(2) + 's"></i>';
     var el = document.createElement("div"); el.className = "abertura"; el.setAttribute("aria-hidden", "true");
     el.innerHTML = '<div class="ab-fitas">' + f + '</div><div class="ab-nome"><span class="t">Acervo <em>Carnaval</em></span></div>';
     document.body.appendChild(el);
     /* a cor muda de tinta para cinza onde começa "Carnaval": mede para o reflexo atravessar o nome todo de uma vez */
     var t = el.querySelector(".t"), em = t.querySelector("em");
     t.style.setProperty("--x", ((em.offsetLeft - t.offsetLeft) / t.offsetWidth * 100).toFixed(2) + "%");
-    var sai = function () { if (el.classList.contains("fim")) return; el.classList.add("fim"); setTimeout(function () { el.remove(); }, 450); };
-    el.addEventListener("click", sai); setTimeout(sai, 2400);
+    var sai = function () { if (el.classList.contains("fim")) return; el.classList.add("fim"); setTimeout(function () { el.remove(); }, 300); };
+    el.addEventListener("click", sai); setTimeout(sai, 1400);
   }
   mostra();
   var saiu = 0;
