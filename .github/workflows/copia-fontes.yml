@@ -5,7 +5,7 @@ name: Cópia das fontes (PDFs, áudios e páginas)
 on:
   push:
     branches: [main]
-    paths: ["tools/fontes.json"]
+    paths: ["tools/fontes.json", ".github/copia-lotes.txt"]
   workflow_dispatch:
   schedule:
     - cron: "17 6 3 */3 *"   # a cada 3 meses, para pegar fontes novas
@@ -15,13 +15,30 @@ concurrency:
   group: copia-fontes
   cancel-in-progress: false
 jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    outputs:
+      lotes: ${{ steps.l.outputs.lotes }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: l
+        run: |
+          TODOS='["pdf-liesa","pdf-outros","audio-sp","paginas-galeria","paginas-sasp","paginas-outros"]'
+          # um push que só muda .github/copia-lotes.txt refaz apenas os lotes listados nele
+          if [ "${{ github.event_name }}" = "push" ] && ! git diff --name-only HEAD~1 HEAD | grep -q '^tools/fontes.json$'; then
+            echo "lotes=$(grep -v '^#' .github/copia-lotes.txt | python3 -c 'import sys,json;print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"
+          else echo "lotes=$TODOS" >> "$GITHUB_OUTPUT"; fi
+
   copiar:
+    needs: preparar
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
       fail-fast: false
       matrix:
-        lote: [pdf-liesa, pdf-outros, audio-sp, paginas-galeria, paginas-sasp, paginas-outros]
+        lote: ${{ fromJSON(needs.preparar.outputs.lotes) }}
     env:
       GH_TOKEN: ${{ github.token }}
       LOTE: ${{ matrix.lote }}
@@ -40,7 +57,16 @@ jobs:
         run: |
           cd out
           if [ "${LOTE#pdf}" != "$LOTE" ]; then
-            ls arquivos | head -1 >/dev/null && find arquivos -type f -print0 | xargs -0 -r -n 50 gh release upload "$TAG" --clobber
+            ok=0; falhas=0
+            for f in arquivos/*; do
+              [ -f "$f" ] || continue
+              for t in 1 2 3 4; do
+                if gh release upload "$TAG" "$f" --clobber >/dev/null 2>&1; then ok=$((ok+1)); break; fi
+                [ $t = 4 ] && { falhas=$((falhas+1)); echo "::warning::não enviou $f"; }
+                sleep $((t*15))
+              done
+            done
+            echo "enviados: $ok, falhas: $falhas"
           else
             tar -czf - -C arquivos . | split -b 1900m -d - "$LOTE.tar.gz.part"
             gh release upload "$TAG" "$LOTE".tar.gz.part* --clobber
