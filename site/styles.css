@@ -982,4 +982,5 @@ a.quadra svg{flex:none}
 .cd-cid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .cd-cid a{display:flex;flex-direction:column;align-items:center;padding:9px 6px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.88rem}
 .cd-cid a small{font-weight:400;color:var(--muted);font-size:.72rem}
-.cd-cid a:hover{border-color:var(--ink)}
+@media (hover:hover){.cd-cid a:hover{border-color:var(--ink)}}
+.cd-cid a:focus:not(:focus-visible){outline:none;border-color:var(--line)}

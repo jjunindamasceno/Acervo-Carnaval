@@ -158,7 +158,12 @@ const temResultado = cl => !!cl && (Array.isArray(cl) ? cl.length > 0 : Object.k
    lá ele vai para o Safari de verdade (x-safari-https, iOS 17+), que oferece "Adicionar tudo" ao Calendário */
 document.addEventListener("click", ev => { const a = ev.target.closest("a[data-ics]"); if (!a) return;
   const iosApp = navigator.standalone === true || (/iP(hone|ad|od)/.test(navigator.userAgent) && matchMedia("(display-mode: standalone)").matches);
-  if (iosApp) { ev.preventDefault(); location.href = "x-safari-" + a.href; } });
+  a.blur();
+  if (!iosApp) return;
+  ev.preventDefault(); location.href = "x-safari-" + a.href;
+  /* iOS antigo, sem x-safari: entrega ao app Calendário pelo endereço webcal */
+  const t = setTimeout(() => { if (!document.hidden) location.href = a.href.replace(/^https?:/, "webcal:"); }, 1200);
+  document.addEventListener("visibilitychange", () => clearTimeout(t), { once: true }); });
 /* lembretes no calendário: a pessoa escolhe a cidade (arquivos gerados por tools/lembretes.py) */
 function lembretesHTML(chaves, idxs, prox) {
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
