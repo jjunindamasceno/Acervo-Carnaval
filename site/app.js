@@ -82,6 +82,7 @@ async function route() {
     else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
     else if (parts[0] === "estatisticas") await renderEstatisticas(anos);
+    else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
     else if (parts[0] && anos.includes(parts[0])) await renderYear();
@@ -256,6 +257,7 @@ async function renderLanding(anos) {
   <nav class="explore">
     <a href="#/estatisticas"><b>Estatísticas</b><span>Quem mais venceu</span></a>
     <a href="#/palpite/rj"><b>Bolão 2027</b><span>Faça seus palpites</span></a>
+    <a href="#/julgamento"><b>Julgamento</b><span>Como as notas são dadas</span></a>
   </nav>
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
@@ -1054,6 +1056,151 @@ async function ligarDesempenho(slug, SP, anos, hl, cor) {
 }
 
 /* ---------- estatísticas: títulos por escola ---------- */
+/* ---------- julgamento: como as escolas são julgadas hoje e como era antes ---------- */
+const MANUAL_2026 = "https://liesa.org.br/downloads/carnaval/Manual-do-Julgador-Carnaval-2026.pdf";
+/* critérios do Manual do Julgador LIESA 2026 (fls. 52–66), resumidos; peso = valor máximo do subquesito (o mínimo é 90% dele) */
+const QUESITOS_HOJE = [
+  { q: "Bateria", cor: "#c8102e", ico: "🥁", res: "O ritmo e a cadência que conduzem o samba e a evolução da escola.",
+    sub: [["Manutenção da cadência", 4], ["Conjugação dos instrumentos", 3], ["Criatividade e versatilidade", 3]],
+    pen: ["Alteração brusca de andamento", "Bossas e paradinhas mal executadas"], nao: ["Número de ritmistas", "Pane no som da avenida", "Parar ou não no recuo"] },
+  { q: "Samba-enredo", cor: "#d6a419", ico: "🎶", res: "Letra e melodia que traduzem o enredo e sustentam o canto coletivo.",
+    sub: [["Desenvolvimento do enredo", 4], ["Riqueza poética e melódica", 4], ["Funcionalidade", 2]],
+    pen: ["Rimas pobres, só para encher o samba"], nao: ["Seguir a ordem do desfile", "Se os componentes cantam (isso é Harmonia)", "Pane no som"] },
+  { q: "Harmonia", cor: "#2457c5", ico: "🎤", res: "O canto da escola inteira, em sintonia com intérpretes, músicos e bateria.",
+    sub: [["Canto da escola", 4], ["Harmonia instrumental", 3], ["Harmonia vocal", 3]],
+    pen: ["Canto irregular, priorizando só partes do samba"], nao: ["Afinação dos componentes (são amadores)", "Canto da bateria, velha-guarda e baianas", "Buracos entre alas (isso é Evolução)"] },
+  { q: "Evolução", cor: "#0e8a4f", ico: "🚶", res: "Como a escola se desloca: fluidez, ritmo e organização, sem correria nem buracos.",
+    sub: [["Fluência", 5], ["Espontaneidade", 3], ["Evolução do componente", 2]],
+    pen: ["Retrocesso de alas ou alegorias", "Buracos e invasão de alas"], nao: ["Espaços técnicos (casal, comissão, recuo da bateria)", "Se os componentes cantam"] },
+  { q: "Enredo", cor: "#7b3fa0", ico: "📖", res: "A história contada na avenida: clareza, coerência e criatividade do roteiro.",
+    sub: [["Concepção", 3], ["Realização", 5], ["Criatividade", 2]],
+    pen: ["Alas ou alegorias faltando ou fora do roteiro do Abre-Alas", "Troca de ordem que prejudique a narrativa"], nao: ["Se o tema é brasileiro ou não", "Merchandising"] },
+  { q: "Alegorias e Adereços", cor: "#d6457a", ico: "🎭", res: "Os carros e elementos cenográficos: concepção, acabamento e impacto visual.",
+    sub: [["Concepção", 5], ["Realização", 5]],
+    pen: ["Objetos estranhos à vista (escadas, caixas, isopor)", "Falta de acabamento ou danos", "Gerador sem decoração", "Alegoria prevista que não desfilou"], nao: ["Cores diferentes das fotos do Abre-Alas", "Tripé da comissão de frente", "Quantidade de carros"] },
+  { q: "Fantasias", cor: "#e07a1f", ico: "👑", res: "Os trajes dos componentes: adequação ao enredo, criatividade e acabamento.",
+    sub: [["Concepção", 5], ["Realização", 5]],
+    pen: ["Falta de chapéus, calçados e complementos", "Muitas peças quebradas numa ala"], nao: ["Fantasias de alegorias, comissão e casal", "Cores diferentes das fotos do Abre-Alas"] },
+  { q: "Comissão de Frente", cor: "#1a8f8f", ico: "✨", res: "O grupo que abre o desfile, saúda o público e apresenta a escola.",
+    sub: [["Indumentária e tripé", 2], ["Concepção", 2], ["Apresentação", 4], ["Criatividade", 2]],
+    pen: ["Queda de partes da fantasia que prejudique a apresentação", "Danos ao tripé ou elemento cenográfico"], nao: ["Não usar tripé, se for a proposta", "Componentes que já desfilaram em outra escola"] },
+  { q: "Mestre-sala e Porta-bandeira", cor: "#8a5a2b", ico: "🚩", res: "O casal que conduz e apresenta o pavilhão, símbolo maior da escola.",
+    sub: [["Indumentária", 3], ["Coreografia", 3], ["Sincronismo e harmonia", 4]],
+    pen: ["Tropeço ou queda", "Pavilhão enrolado ou entregue ao mestre-sala", "Perda de partes da fantasia"], nao: ["Os guardiões em volta do casal", "Substituição do casal durante o desfile"] },
+];
+const ROT_REGRA = { soma: "todas as notas somam", descarte: "descarta a menor", descarte2: "descarta a maior e a menor" };
+const qLinha = q => { const n = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); return /melodia/.test(n) ? "Melodia" : /letra/.test(n) ? "Letra do samba" : normQ(q); };
+
+async function renderJulgamento(aba = "hoje") {
+  const [jg, trj, tsp, hrj, hsp, cl26] = await Promise.all([getJSON("data/julgamento.json"), getJSON("data/titulos.json"), getJSON("data/titulos-sp.json"),
+    getJSON("data/historico-rj.json").catch(() => ({})), getJSON("data/historico-sp.json").catch(() => ({})), getJSON("data/2026/classificacao.json").catch(() => ({}))]);
+  document.title = "Julgamento · Acervo Carnaval";
+  clearSchoolColors();
+  const ABAS = [["hoje", "Hoje"], ["quesitos", "Quesitos"], ["antes", "Antigamente"], ["empates", "Empates"]];
+  if (!ABAS.some(([k]) => k === aba)) aba = "hoje";
+  const fonte = t => `<p class="tj-leg jg-fonte">${t}</p>`;
+
+  /* --- hoje --- */
+  const empate26 = Object.entries(cl26).filter(([k, v]) => !k.startsWith("_") && v.desempate).sort((a, b) => a[1].pos - b[1].pos);
+  const nomeRJ = s => (hrj[s] || {}).n || s, nomeSP = s => (hsp[s] || {}).n || s;
+  const hoje = `
+  <section class="caixa jg-funil"><h3>Da avenida à apuração</h3><p class="small-lead">Grupo Especial do Rio, regras de 2026.</p>
+    <ol class="jf">
+      <li style="--i:0"><b>54</b><span>julgadores: <strong>6 por quesito</strong>, em 4 módulos ao longo da pista</span></li>
+      <li style="--i:1"><b>4</b><span>notas lidas por quesito: nos módulos com duas cabines, um sorteio escolhe qual nota vale</span></li>
+      <li style="--i:2"><b>3</b><span>notas contam: <strong>a menor é descartada</strong></span></li>
+      <li style="--i:3"><b>270</b><span>pontos no máximo: 9 quesitos × 3 notas × 10</span></li>
+    </ol>
+  </section>
+  <div class="jg-par">
+    <section class="caixa jg-mini" style="--sc1:#2457c5"><h3>A nota</h3><p>De <b>9,0 a 10</b>, em décimos. Zero só se a escola não apresentar o quesito. Cada quesito é dividido em subquesitos, e o julgador soma as notas deles.</p></section>
+    <section class="caixa jg-mini" style="--sc1:#0e8a4f"><h3>A justificativa</h3><p>Toda nota é justificada por escrito, <b>inclusive o 10</b>, explicando o desempenho em cada subquesito.</p></section>
+    <section class="caixa jg-mini" style="--sc1:#d6a419"><h3>Só o seu quesito</h3><p>O julgador avalia apenas o que vê do seu módulo, e só o seu quesito, sem se deixar levar pelo desfile como um todo.</p></section>
+  </div>
+  <section class="caixa"><h3>E se der empate?</h3>
+    <p>As escolas empatadas em pontos são comparadas quesito a quesito, numa ordem definida antes da apuração. Em 2026, foi a ordem inversa da leitura das notas, começando pelo samba-enredo.</p>
+    ${empate26.length ? `<ul class="jg-ex">${[...new Set(empate26.map(([, v]) => v.pontos))].map(pt => { const g = empate26.filter(([, v]) => v.pontos === pt);
+      return `<li><b>${g.map(([s, v]) => `${esc(nomeRJ(s))} (${v.pos}º)`).join(" × ")}</b>: ${esc(pt)} pontos cada, desempate em <b>${esc(g[0][1].desempate)}</b>.</li>`; }).join("")}</ul><p class="tj-leg">Empates da apuração de 2026.</p>` : ""}
+  </section>
+  ${fonte(`Fontes: LIESA, <a href="${MANUAL_2026}" target="_blank" rel="noopener">Manual do Julgador, Carnaval 2026</a> (corpo de julgadores, escala das notas e critérios); ordem de leitura e desempate: SRzd, 18/02/2026; resultado: mapa de notas oficial no acervo.`)}`;
+
+  /* --- quesitos --- */
+  const quesitos = `
+  <p class="small-lead">Toque num quesito para ver os subquesitos, o que tira ponto e o que o julgador não deve levar em conta. As barras mostram o peso de cada subquesito na nota de 10.</p>
+  <div class="jq">${QUESITOS_HOJE.map((x, i) => `
+    <details class="caixa jq-c" style="--sc1:${x.cor};--i:${i}">
+      <summary><span class="jq-i" aria-hidden="true">${x.ico}</span><span><b>${esc(x.q)}</b><small>${esc(x.res)}</small></span></summary>
+      <div class="jq-sub" role="img" aria-label="Pesos: ${x.sub.map(([n, p]) => `${n} ${p}`).join(", ")}">${x.sub.map(([n, p], k) => `<span style="--w:${p * 10}%;--k:${k}"><em>${esc(n)}</em><b>${p.toLocaleString("pt-BR")}</b></span>`).join("")}</div>
+      <p class="jq-faixa">Cada subquesito vale de 90% ao máximo: por exemplo, ${esc(x.sub[0][0].toLowerCase())} vai de ${(x.sub[0][1] * .9).toLocaleString("pt-BR")} a ${x.sub[0][1].toLocaleString("pt-BR")}.</p>
+      <div class="jq-cols"><div><h4>Tira ponto</h4><ul>${x.pen.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div>
+      <div><h4>Não conta</h4><ul>${x.nao.map(t => `<li>${esc(t)}</li>`).join("")}</ul></div></div>
+    </details>`).join("")}</div>
+  ${fonte(`Fonte: LIESA, <a href="${MANUAL_2026}" target="_blank" rel="noopener">Manual do Julgador, Carnaval 2026</a>, fls. 52–66 (resumo; o texto completo tem mais critérios em cada quesito).`)}`;
+
+  /* --- antigamente --- */
+  const antes = cid => {
+    const l = jg[cid] || []; if (!l.length) return "";
+    /* períodos com a mesma regra de contagem */
+    const per = []; l.forEach(r => { const u = per[per.length - 1]; if (u && u.j === r.j && u.r === r.r) u.f = r.a; else per.push({ i: r.a, f: r.a, j: r.j, r: r.r }); });
+    const esc_ = []; l.forEach(r => { if (!r.g) return; const u = esc_[esc_.length - 1]; if (u && u.g === r.g) u.f = r.a; else esc_.push({ i: r.a, f: r.a, g: r.g }); });
+    const ROT_G = { inteira: "notas inteiras", meio: "meio ponto (7,5; 8,5…)", decimo: "décimos (9,7; 9,8…)" };
+    const linhas = [...new Set(l.flatMap(r => r.q.map(qLinha)))];
+    const atuais = new Set(QUESITOS_HOJE.map(x => x.q));
+    linhas.sort((a, b) => (atuais.has(a) - atuais.has(b)) || a.localeCompare(b));
+    const W = Math.max(Math.round(larguraUtil() - 34), l.length * 5 + 112), cw = (W - 120) / l.length, rh = 18;
+    const H = linhas.length * rh + 26;
+    const cel = linhas.map((q, y) => `<text class="jm-q${atuais.has(q) ? "" : " fora"}" x="114" y="${y * rh + 13}">${esc(q.replace("Mestre-sala e Porta-bandeira", "Casal (MS e PB)").replace("Alegorias e Adereços", "Alegorias"))}</text>` +
+      l.map((r, x) => r.q.some(z => qLinha(z) === q) ? `<rect class="jm-c${atuais.has(q) ? "" : " fora"}" x="${(120 + x * cw).toFixed(1)}" y="${y * rh + 3}" width="${Math.max(cw - 1.5, 2).toFixed(1)}" height="${rh - 5}" rx="2" style="--d:${(x * 12)}ms"><title>${r.a}: ${esc(q)}</title></rect>` : "").join("")).join("");
+    const marcas = l.map((r, x) => (x === 0 || x === l.length - 1 || (Math.floor(r.a / 10) !== Math.floor(l[x - 1].a / 10) && x < l.length - 3 && x > 2)) ? `<text class="jm-a" x="${(120 + x * cw + cw / 2).toFixed(1)}" y="${H - 4}"${x === l.length - 1 ? ` text-anchor="end"` : ""}>${r.a}</text>` : "").join("");
+    return `
+    <section class="caixa"><h3>Quantas notas por quesito</h3><p class="small-lead">E como elas eram contadas, nos mapas de notas do acervo.</p>
+      <ol class="jt">${per.map((p, k) => `<li style="--i:${k}" class="r-${p.r || "x"}"><span class="jt-a">${p.i === p.f ? p.i : `${p.i}–${p.f}`}</span><span class="jt-n">${"●".repeat(p.j || 0)}</span><span class="jt-r">${p.j || "?"} nota${p.j > 1 ? "s" : ""} · ${ROT_REGRA[p.r] || "regra não identificada"}</span></li>`).join("")}</ol>
+      <p class="tj-leg">Anos sem mapa de notas no acervo ficam de fora.${cid === "rj" ? " Hoje, no Rio, são 6 julgadores por quesito, mas só 4 notas entram na apuração." : ""}</p>
+    </section>
+    <section class="caixa"><h3>A escala das notas</h3>
+      <div class="jg-esc">${esc_.map((p, k) => `<div class="g-${p.g}" style="--i:${k};flex:${Math.max(p.f - p.i + 1, 9)}"><b>${p.i === p.f ? p.i : `${p.i}–${p.f}`}</b><span>${ROT_G[p.g]}</span></div>`).join("")}</div>
+      <p class="tj-leg">Com notas inteiras e poucos julgadores, as somas coincidem com mais facilidade, o que ajuda a entender por que os empates eram mais comuns.</p>
+    </section>
+    <section class="caixa"><h3>Os quesitos ao longo do tempo</h3><p class="small-lead">Cada quadradinho é um ano em que o quesito foi julgado. Em cinza, os que deixaram de existir ou se fundiram.</p>
+      <div class="tj-wrap"><svg class="jm" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Quesitos julgados em cada ano">${cel}${marcas}</svg></div>
+    </section>`;
+  };
+
+  /* --- empates --- */
+  const divididos = (tit, nome) => {
+    const por = {}; Object.entries(tit.escolas).forEach(([s, l]) => l.forEach(x => (por[x.ano] = por[x.ano] || []).push(s)));
+    return Object.entries(por).filter(([, v]) => new Set(v).size > 1).map(([a, v]) => ({ a: +a, e: [...new Set(v)].map(nome) })).sort((x, y) => x.a - y.a);
+  };
+  const dRJ = divididos(trj, nomeRJ), dSP = divididos(tsp, nomeSP);
+  const decadas = d => { const c = {}; d.forEach(x => { const k = Math.floor(x.a / 10) * 10; c[k] = (c[k] || 0) + 1; }); return c; };
+  const blocoEmp = (d, cid) => { const c = decadas(d), mx = Math.max(...Object.values(c), 1), dec = []; for (let k = 1930; k <= 2020; k += 10) dec.push(k);
+    return `<div class="je-dec" role="img" aria-label="Títulos divididos por década">${dec.map((k, i) => `<div style="--h:${((c[k] || 0) / mx * 100).toFixed(0)}%;--i:${i}"><b>${c[k] || ""}</b><i></i><span>${String(k).slice(2)}</span></div>`).join("")}</div>
+      <ul class="je-l">${d.map(x => `<li><span class="je-a">${x.a}</span><span>${x.e.map(esc).join(" · ")}${NOTA_EMP[cid + x.a] ? `<small>${NOTA_EMP[cid + x.a]}</small>` : ""}</span></li>`).join("")}</ul>`; };
+  const empates = `
+  <section class="caixa"><h3>Títulos divididos no Rio</h3><p class="small-lead">${dRJ.length} carnavais terminaram com mais de uma campeã. Quase todos antes dos anos 2000.</p>${blocoEmp(dRJ, "rj")}</section>
+  <section class="caixa"><h3>Títulos divididos em São Paulo</h3><p class="small-lead">${dSP.length} carnavais com mais de uma campeã.</p>${blocoEmp(dSP, "sp")}</section>
+  <section class="caixa jg-mini" style="--sc1:#c99a1e"><h3>Por que eram tão comuns?</h3><p>Nos mapas antigos do acervo, as notas eram inteiras até 1989 e havia poucas por quesito, todas somadas. Com menos variação possível, as somas empatavam mais. Com décimos, descarte e desempate quesito a quesito, o Rio só teve um título dividido desde 2000: o de 2017, decidido depois da apuração.</p></section>
+  ${fonte(`Fontes: lista de campeãs da Wikipédia (com base em Galeria do Samba e Sambario); 2017: <a href="https://istoedinheiro.com.br/liesa-decide-que-portela-dividira-o-titulo-de-campea-de-2017-com-a-mocidade" target="_blank" rel="noopener">IstoÉ Dinheiro, 05/04/2017</a>; escala das notas: mapas de notas do acervo.`)}`;
+
+  const corpo = { hoje, quesitos, antes: null, empates }[aba];
+  app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › Julgamento</div>
+  <h1 class="est-tit">Como as escolas são julgadas</h1>
+  <p class="lead">O que cada julgador avalia hoje, quesito por quesito, e como o julgamento mudou ao longo das décadas.</p>
+  <nav class="jg-abas" aria-label="Seções">${ABAS.map(([k, t]) => `<a href="#/julgamento/${k}" class="${k === aba ? "on" : ""}">${t}</a>`).join("")}</nav>
+  <div class="jg-corpo">${aba === "antes" ? `<nav class="jg-cid" aria-label="Cidade"><button type="button" class="on" data-c="rj">Rio de Janeiro</button><button type="button" data-c="sp">São Paulo</button></nav><div class="jg-antes">${antes("rj")}</div>
+    ${fonte(`Fonte: mapas de notas reunidos no acervo (LIESA, Galeria do Samba, Wikipédia e SASP, conforme o ano). Anos sem mapa não aparecem.`)}` : corpo}</div>`;
+  if (aba === "antes") app.querySelector(".jg-cid").addEventListener("click", ev => { const b = ev.target.closest("[data-c]"); if (!b) return;
+    app.querySelectorAll(".jg-cid button").forEach(x => x.classList.toggle("on", x === b)); app.querySelector(".jg-antes").innerHTML = antes(b.dataset.c); fimGrade(); });
+  const fimGrade = () => { const w = app.querySelector(".jg-antes .tj-wrap"); if (w) w.scrollLeft = w.scrollWidth; };
+  if (aba === "antes") fimGrade();
+  window.scrollTo(0, 0);
+}
+/* notas sobre títulos divididos específicos (só com fonte) */
+const NOTA_EMP = {
+  rj2017: "A Portela venceu na apuração por 0,1; em abril, a LIESA acatou recurso da Mocidade contra um 9,9 e dividiu o título.",
+  rj1984: "Primeiro carnaval do Sambódromo, com desfiles em duas noites e um Supercampeonato.",
+};
+
 async function renderEstatisticas(anos) {
   const [rj, sp, imgs] = await Promise.all([getJSON("data/titulos.json"), getJSON("data/titulos-sp.json"), getJSON("data/imagens.json")]);
   const hists = await Promise.all([getJSON("data/historico-rj.json").catch(() => ({})), getJSON("data/historico-sp.json").catch(() => ({}))]);
