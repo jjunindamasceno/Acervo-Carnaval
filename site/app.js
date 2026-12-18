@@ -154,6 +154,17 @@ const seloNoite = (n, temRes) => { const t = dataNoite(n); if (t == null) return
   if (d === 0) return `<span class="selo hoje">hoje</span>`;
   return temRes ? "" : `<span class="selo apur">aguardando apuração</span>`; };
 const temResultado = cl => !!cl && (Array.isArray(cl) ? cl.length > 0 : Object.keys(cl).some(k => !k.startsWith("_")));
+/* lembretes no calendário: a pessoa escolhe a cidade (arquivos gerados por tools/lembretes.py) */
+function lembretesHTML(chaves, idxs, prox) {
+  const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+  const estreia = k => { const i = idxs[chaves.indexOf(k)]; const ts = i ? i.noites.map(dataNoite).filter(t => t != null) : [];
+    if (!ts.length) return ""; const x = new Date(Math.min(...ts)); return `${SEM[x.getUTCDay()]}, ${x.getUTCDate()}/${x.getUTCMonth() + 1}`; };
+  const op = [["Rio de Janeiro", String(prox), "lembretes-rio.ics"], ["São Paulo", `sp-${prox}`, "lembretes-sp.ics"]].filter(([, k]) => estreia(k));
+  if (!op.length) return "";
+  return `<div class="cd-lembrete"><p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><b>Lembretes no calendário</b>
+    <small>Aviso aos 40, 30, 20, 10, 3, 2 e 1 dia antes da estreia, e no dia. Escolha a cidade:</small></p>
+    <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" target="_blank" rel="noopener">${n}<small>estreia ${estreia(k)}</small></a>`).join("")}</div></div>`;
+}
 /* bloco da tela inicial: conta até o primeiro desfile do próximo carnaval cadastrado (todas as divisões das duas cidades) */
 async function contagemInicio(anos) {
   const prox = Math.max(...anos.map(a => +String(a).slice(-4)));
@@ -168,7 +179,7 @@ async function contagemInicio(anos) {
     : `<span class="t"><b>Carnaval em andamento</b></span>`;
   return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="linha">${topo}</div>
     <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t); return `<li class="${d < 0 ? "passou" : d === 0 ? "hoje" : ""}">${SEM[x.getUTCDay()]}<b>${x.getUTCDate()}</b>${MES[x.getUTCMonth()]}</li>`; }).join("")}</ol>
-    ${d0 > 0 ? `<a class="cd-lembrete" href="lembretes-carnaval.ics" target="_blank" rel="noopener"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Lembretes no calendário<small>avisos até a estreia do Rio (dom, 7/2): 40, 30, 20, 10, 3, 2 e 1 dia antes, e no dia</small></a>` : ""}</section>`;
+    ${d0 > 0 ? lembretesHTML(chaves, idxs, prox) : ""}</section>`;
 }
 
 /* ---------- tela inicial ---------- */

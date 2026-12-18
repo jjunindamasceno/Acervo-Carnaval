@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Acervo Carnaval//Lembretes//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Contagem para o carnaval 2027 (São Paulo)
+BEGIN:VEVENT
+UID:carnaval-sp-2027-40@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20261227T130000Z
+DTEND:20261227T131500Z
+SUMMARY:Faltam 40 dias para o carnaval
+DESCRIPTION:Os desfiles do Grupo Especial de São Paulo começam em 5 de fevereiro. Já conhece os enredos de 2027?\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 40 dias para o carnaval
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-sp-2027-30@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20270106T130000Z
+DTEND:20270106T131500Z
+SUMMARY:Faltam 30 dias para o carnaval
+DESCRIPTION:Os desfiles do Grupo Especial de São Paulo começam em 5 de fevereiro. Que tal montar o seu palpite no bolão?\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 30 dias para o carnaval
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-sp-2027-20@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20270116T130000Z
+DTEND:20270116T131500Z
+SUMMARY:Faltam 20 dias para o carnaval
+DESCRIPTION:Os desfiles do Grupo Especial de São Paulo começam em 5 de fevereiro. Reveja as artes dos enredos de 2027.\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 20 dias para o carnaval
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-sp-2027-10@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20270126T130000Z
+DTEND:20270126T131500Z
+SUMMARY:Faltam 10 dias para o carnaval
+DESCRIPTION:Os desfiles do Grupo Especial de São Paulo começam em 5 de fevereiro. Reta final! Reveja as escolas e os sambas.\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 10 dias para o carnaval
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-sp-2027-3@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20270202T130000Z
+DTEND:20270202T131500Z
+SUMMARY:Faltam 3 dias para o carnaval
+DESCRIPTION:Os desfiles do Grupo Especial de São Paulo começam em 5 de fevereiro. Já escolheu sua campeã?\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 3 dias para o carnaval
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-sp-2027-2@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20270203T130000Z
+DTEND:20270203T131500Z
+SUMMARY:Faltam 2 dias para o carnaval
+DESCRIPTION:Os desfiles do Grupo Especial de São Paulo começam em 5 de fevereiro. Já escolheu sua campeã?\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Faltam 2 dias para o carnaval
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-sp-2027-1@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20270204T130000Z
+DTEND:20270204T131500Z
+SUMMARY:É amanhã! 🥁
+DESCRIPTION:Amanhã começa o Grupo Especial de São Paulo. Confira a ordem dos desfiles e os enredos de 2027.\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:É amanhã! 🥁
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:carnaval-sp-2027-0@acervo-carnaval
+DTSTAMP:20261218T134949Z
+DTSTART:20270205T130000Z
+DTEND:20270205T131500Z
+SUMMARY:É hoje o dia da alegria! 🎉
+DESCRIPTION:Hoje o Anhembi recebe o primeiro desfile do Grupo Especial de 2027. Bom carnaval!\nhttps://jjunindamasceno.github.io/Acervo-Carnaval/
+URL:https://jjunindamasceno.github.io/Acervo-Carnaval/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:É hoje o dia da alegria! 🎉
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR
