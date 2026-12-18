@@ -122,7 +122,7 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 
 /* samba */
 .samba-wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px}
-.lyrics .v{display:block;padding-left:1.4em;text-indent:-1.4em;margin:.12em 0}.lyrics .gap{display:block;height:1.1em}
+.lyrics .v{display:block;padding-left:0;text-indent:0;margin:.12em 0}.lyrics .gap{display:block;height:1.1em}
 .lyrics{font-family:var(--serif);font-size:1.15rem;line-height:1.6;border-left:3px solid var(--c1);padding-left:22px}
 .listen-box{border:1px solid var(--line);border-radius:var(--r);padding:18px;background:var(--paper)}
 .listen-box h3{margin:0 0 12px;font-size:.95rem;font-weight:600}
