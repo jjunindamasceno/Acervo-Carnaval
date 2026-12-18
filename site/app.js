@@ -1230,6 +1230,22 @@ async function renderJulgamento(aba = "hoje") {
     ${empate26.length ? `<ul class="jg-ex">${[...new Set(empate26.map(([, v]) => v.pontos))].map(pt => { const g = empate26.filter(([, v]) => v.pontos === pt);
       return `<li><b>${g.map(([s, v]) => `${esc(nomeRJ(s))} (${v.pos}º)`).join(" × ")}</b>: ${esc(pt)} pontos cada, desempate em <b>${esc(g[0][1].desempate)}</b>.</li>`; }).join("")}</ul><p class="tj-leg">Empates da apuração de 2026.</p>` : ""}
   </section>
+  <section class="caixa jg-cmp"><h3>E em São Paulo?</h3>
+    <p class="small-lead">Grupo Especial paulistano, regras de 2026. A estrutura é parecida, mas não é igual.</p>
+    <div class="jg-tab"><table><colgroup><col class="k"><col><col></colgroup>
+      <thead><tr><th></th><th>Rio</th><th>São Paulo</th></tr></thead>
+      <tbody>
+        <tr><th>Julgadores</th><td>54, 6 por quesito; um sorteio deixa 4 notas</td><td>45, 5 por quesito: 4 oficiais e 1 suplente</td></tr>
+        <tr><th>Valem</th><td>3 por quesito (descarta a menor)</td><td>3 por quesito (descarta a menor)</td></tr>
+        <tr><th>Máximo</th><td>270 pontos</td><td>270 pontos</td></tr>
+        <tr><th>Escala</th><td>de <b>9,0</b> a 10, em décimos</td><td>de <b>8,0</b> a 10, em décimos</td></tr>
+        <tr><th>Quesitos</th><td>os mesmos 9</td><td>os mesmos 9, em três módulos: Dança, Música e Visual</td></tr>
+        <tr><th>Samba-enredo</th><td>nota única, com subquesitos</td><td>letra (4 a 5) + melodia (4 a 5)</td></tr>
+        <tr><th>Bateria</th><td>nota pelos subquesitos</td><td>cumprir tudo vale 9,8; as bossas (convenções) somam até 0,2</td></tr>
+        <tr><th>Justificar o 10</th><td>sim</td><td>sim; sem justificativa, o jurado é excluído</td></tr>
+      </tbody></table></div>
+    <p class="tj-leg">São Paulo: Liga-SP, <a href="https://ligasp.com.br/wp-content/uploads/2026/02/MANUAL-DO-JULGADOR-CARNAVAL-2026-1.pdf" target="_blank" rel="noopener">Manual do Julgador 2026</a> e <a href="https://ligasp.com.br/wp-content/uploads/2025/05/EDITAL-DE-SELECAO-DA-COMISSAO-JULGADORA_CARNAVAL_2026-FINAL_REVISADO-JURIDICO-2.pdf" target="_blank" rel="noopener">edital da comissão julgadora 2026</a>. O descarte da menor nota não está no manual; ele confere com o mapa de notas de 2026 do acervo, em que a soma das 3 maiores notas de cada quesito bate com o total oficial.</p>
+  </section>
   ${fonte(`Fontes: LIESA, <a href="${MANUAL_2026}" target="_blank" rel="noopener">Manual do Julgador, Carnaval 2026</a> (corpo de julgadores, escala das notas e critérios); ordem de leitura e desempate: SRzd, 18/02/2026; resultado: mapa de notas oficial no acervo.`)}`;
 
   /* --- quesitos --- */
