@@ -2058,7 +2058,7 @@ function pSamba(e) {
   <div class="samba-wrap">
     <div>
       <div class="lyrics">${s.letra.length ? versosLetra(s.letra).map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>${!s.letra.length && e.web ? colabBox(e, "a letra do samba") : ""}
-      ${!s.letra.length ? "" : s.fonteLetra ? `<p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>` : `<p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.</p>`}
+      ${!s.letra.length ? "" : s.fonteLetra ? `<p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}</p>` : `<p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}</p>`}
     </div>
     <div>
       <div class="listen-box">

@@ -7,13 +7,16 @@ Nada é inventado: só se quebra onde a fonte indica.
   3. Sambario Carnaval: a página da letra tem as estrofes separadas por linhas em branco.
   4. Galeria do Samba (sem linhas em branco): o trecho repetido vem marcado com ")" no fim dos versos
      e "BIS" no meio; cada grupo de versos marcados vira uma estrofe própria.
+  6. Vagalume (sambas-enredo por escola e ano, enviados por usuários): linhas em branco entre
+     estrofes. Como o texto de lá às vezes emenda versos, só vale quando os versos do acervo casam
+     um a um com os de lá (o mesmo alinhamento das outras fontes); o texto do acervo não muda.
   5. "BIS" sozinho numa linha (texto extraído sem layout): fecha a estrofe anterior.
 
 Em todos os casos "BIS"/")" soltos saem da letra e o trecho repetido ganha " (bis)" no último verso.
 
 Uso: python3 tools/estrofes_letras.py site [--grava]
 Caches (variáveis de ambiente): PDFS (pastas com os PDFs, separadas por ':'), SASP (cache/esc da SASP),
-SAMBARIO (pasta com letras_*.json).
+SAMBARIO (pasta com letras_*.json), VAGALUME (letras.json com {url: texto, "_mapa": {"ano/escola": [urls]}}).
 """
 import json, os, re, sys, glob, html, difflib, subprocess, unicodedata, collections
 
@@ -22,6 +25,7 @@ PDFS = os.environ.get("PDFS", f"{S}/liesa/pdf:{S}/dl").split(":")
 SASP = os.environ.get("SASP", f"{S}/sasp/cache/esc")
 SAMBARIO = os.environ.get("SAMBARIO", f"{S}/sambario")
 LAY = os.environ.get("LAY", f"{S}/lay")
+VAGALUME = os.environ.get("VAGALUME", f"{S}/vagalume/letras.json")
 
 def norm(s):
     s = unicodedata.normalize("NFD", s).encode("ascii", "ignore").decode().lower()
@@ -258,6 +262,52 @@ def fonte_sambario(versos):
         if r: return r, sid
     return None, None
 
+_vg = None
+def fonte_vagalume(chave, versos):
+    """chave 'ano/escola'; devolve a letra alinhada às estrofes do Vagalume (ou None) e a url"""
+    global _vg
+    if _vg is None:
+        _vg = json.load(open(VAGALUME)) if os.path.exists(VAGALUME) else {}
+    for url in (_vg.get("_mapa") or {}).get(chave, []):
+        t = _vg.get(url) or ""
+        L = [l.strip() for l in t.split("\n")]
+        if sum(1 for l in L[1:] if not l) < 1: continue          # sem estrofes marcadas
+        r = alinha(versos, tok_fonte(L)) or alinha_texto(versos, L)
+        if r: return r, url
+    return None, None
+
+def alinha_texto(versos, linhas):
+    """Quando a fonte emenda ou divide versos de outro jeito: compara o texto corrido e só
+    põe a quebra de estrofe onde o fim de estrofe da fonte cai exatamente no fim de um verso do acervo."""
+    if any(not v for v in versos): return None
+    O, fimv = "", []
+    for v in versos: O += norm(v); fimv.append(len(O))
+    est = [[]]
+    for l in linhas[1:]:                                   # 1ª linha do Vagalume é o título
+        if not l.strip():
+            if est[-1]: est.append([])
+        else: est[-1].append(l)
+    est = [e for e in est if e]
+    if len(est) < 2: return None
+    V, fime = "", []
+    for e in est: V += norm(" ".join(e)); fime.append(len(V))
+    sm = difflib.SequenceMatcher(None, O, V, autojunk=False)
+    if sm.ratio() < 0.85: return None
+    blocos = sm.get_matching_blocks()
+    quebras = set()
+    for fv in fime[:-1]:
+        for b in blocos:
+            if b.size and b.b < fv <= b.b + b.size:
+                o = b.a + (fv - b.b)
+                if o in fimv[:-1] and fv - b.b >= 3: quebras.add(fimv.index(o))
+                break
+    if not quebras: return None
+    out = []
+    for i, v in enumerate(versos):
+        out.append(v)
+        if i in quebras: out.append("")
+    return out
+
 # ---------- principal ----------
 def main(site, grava):
     D = os.path.join(site, "data")
@@ -269,7 +319,7 @@ def main(site, grava):
         L = sb.get("letra") or []
         if len(L) < 4: continue
         versos = so_versos(L)
-        nova, via = None, None
+        nova, via, vurl = None, None, None
         if re.fullmatch(r"\d{4}", key) and int(key) >= 2007:
             fp = fonte_pdf(key)
             if fp: nova = alinha(versos, fp); via = "pdf" if nova else None
@@ -278,6 +328,8 @@ def main(site, grava):
             if fs: nova = alinha(versos, fs); via = "sasp" if nova else None
         if not nova and int(re.sub(r"\D", "", key)[-4:]) >= 2019:
             nova, sid = fonte_sambario(versos); via = "sambario" if nova else None
+        if not nova:
+            nova, vurl = fonte_vagalume(f"{key}/{os.path.basename(f)[:-5]}", versos); via = "vagalume" if nova else None
         if nova and "" not in nova and "(bis)" not in " ".join(nova): nova, via = None, None
         if not nova and "" in L and not any(re.search(r"\)\s*(bis)?\s*$", l, re.I) and l.count(")") > l.count("(") or BIS.match(l.strip()) for l in L):
             cont["já tinha estrofes"] += 1; continue
@@ -293,6 +345,7 @@ def main(site, grava):
         if len(amostra[via]) < 4: amostra[via].append(f)
         if grava:
             sb["letra"] = nova
+            if via == "vagalume": sb["estrofesFonte"] = "https://www.vagalume.com.br" + vurl
             open(f, "w").write(json.dumps(j, ensure_ascii=False, indent=1) + "\n")
     print(dict(cont))
     for k, v in amostra.items(): print(k, v[:6])
