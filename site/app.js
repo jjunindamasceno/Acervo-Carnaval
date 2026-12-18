@@ -1035,7 +1035,7 @@ function trajetoriaSVG(hl, cor) {
     <defs><pattern id="tbListra" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--soft)"/><rect width="3" height="6" fill="${cor}" opacity=".45"/></pattern></defs>
     ${decs}${barras}<path class="tb-l" d="${liso}"/><path class="tb-l tr" d="${trac}"/>${dots}${nums}</svg></div></div>
   <ul class="tj-legl">
-    <li><span class="lg-k"><span class="lg" style="background:${cor}"></span>Cor da escola</span> grupo principal</li>
+    <li><span class="lg-k"><span class="lg" style="background:${cor}"></span>Cor da escola</span> Grupo Especial</li>
     <li><span class="lg-k"><span class="lg camp"></span>Dourada</span> campeã</li>
     ${cols.some(r => r.r) ? `<li><span class="lg-k"><span class="lg reb"></span>Cinza</span> rebaixada</li>` : ""}
     ${temAc ? `<li><span class="lg-k"><span class="lg ac"></span>Listrada</span> divisão de acesso</li>` : ""}</ul>`;
