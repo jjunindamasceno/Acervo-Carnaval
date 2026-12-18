@@ -89,12 +89,25 @@ async function route() {
     app.innerHTML = `<div class="hero"><h1>Ops.</h1><p>Não foi possível carregar este conteúdo. Verifique a conexão e tente novamente.</p><p><a href="#/">Voltar ao início</a></p></div>`;
   }
   memoriaCaixas(voltando);
+  contarVisita();
   try { history.replaceState({ ...(history.state || {}), v: 1 }, ""); } catch (e) {}
   /* ao voltar (botão voltar), retoma a rolagem onde a pessoa estava */
   const y = history.state && history.state.y;
   if (y) requestAnimationFrame(() => window.scrollTo(0, y));
 }
 window.addEventListener("hashchange", route);
+/* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
+const GC_CODIGO = "";
+function contarVisita() {
+  if (!GC_CODIGO || location.hostname === "localhost") return;
+  const caminho = "/" + location.hash.replace(/^#\/?/, "").split("/").slice(0, 3).join("/");
+  const enviar = () => window.goatcounter.count({ path: caminho, title: document.title });
+  if (window.goatcounter && window.goatcounter.count) return enviar();
+  window.goatcounter = { no_onload: true };
+  const sc = document.createElement("script");
+  sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = `https://${GC_CODIGO}.goatcounter.com/count`;
+  sc.onload = enviar; document.head.appendChild(sc);
+}
 /* memória das caixinhas: entrando por um link, tudo começa fechado; ao voltar (botão voltar), as caixas ficam como a pessoa deixou */
 const MEM_CAIXAS = "aa.caixas";
 function memoriaCaixas(voltando) {
