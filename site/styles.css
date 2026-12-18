@@ -951,8 +951,6 @@ a.quadra svg{flex:none}
 .ab-nome em{font-style:normal;font-weight:600;color:var(--muted)}
 @keyframes abNome{to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.abertura{display:none}}
-/* cabo do leque: cobre o ponto onde as páginas se juntam */
-.ab-leque::after{content:"";position:absolute;left:-27px;bottom:-1px;width:54px;height:27px;border-radius:27px 27px 0 0;z-index:20;
-  background:radial-gradient(circle at 50% 100%,transparent 0 12px,#d6a419 12.5px 15px,transparent 15.5px),var(--ink);box-shadow:0 0 0 3px var(--bg);
-  transform:scale(0);transform-origin:50% 100%;animation:abCabo .4s .4s cubic-bezier(.3,1.6,.5,1) forwards}
-@keyframes abCabo{to{transform:scale(1)}}
+/* páginas afinam até a base e a do meio fica por cima, tapando o ponto onde todas se encontram */
+.ab-leque i{clip-path:polygon(0 0,100% 0,100% 62%,58% 100%,42% 100%,0 62%)}
+.ab-leque i:nth-child(6){clip-path:none;width:34px;left:-17px;border-radius:17px 17px 17px 17px / 17px 17px 22px 22px}
