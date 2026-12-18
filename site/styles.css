@@ -997,10 +997,10 @@ main{overflow-wrap:break-word}
 /* ---------- carnavalescos ---------- */
 .cv-head,.cv-lista,.cv-tit,.cv-ac{--sc1:var(--ink)}
 .cv-head .tit-id{margin-bottom:12px}
-.cv-num{display:grid;grid-template-columns:repeat(auto-fit,minmax(88px,1fr));gap:8px;margin:0 0 8px}
-.cv-num div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--paper)}
-.cv-num dt{font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
-.cv-num dd{margin:2px 0 0;font-family:var(--serif);font-weight:700;font-size:1.6rem;font-variant-numeric:tabular-nums}
+.cv-num{display:grid;grid-template-columns:repeat(auto-fit,minmax(68px,1fr));gap:8px;margin:0 0 8px}
+.cv-num div{border:1px solid var(--line);border-radius:12px;padding:9px 10px;background:var(--paper);min-width:0}
+.cv-num dt{font-size:.74rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cv-num dd{margin:2px 0 0;font-family:var(--serif);font-weight:700;font-size:1.45rem;line-height:1.15;font-variant-numeric:tabular-nums}
 .cv-ac{margin-top:14px}
 .cv-ac a{color:inherit}
 .cv-chips{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
@@ -1014,3 +1014,4 @@ main{overflow-wrap:break-word}
 .cv-todos span{font-size:.8rem;color:var(--muted)}
 .cv-todos strong{color:#9a7614}
 [data-tema=escuro] .cv-todos strong{color:#e0b93a}
+[data-tema=escuro] .est-f[data-escura]{background:#fff}

@@ -87,8 +87,8 @@ async function route() {
     else if (parts[0] === "palpite") await renderPalpite(parts[1] || "rj", parts[2] === "ver" ? parts[3] : null);
     else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
-    else if (parts[0] === "carnavalesco") await (parts[1] ? renderCarnavalesco(parts[1]) : renderCarnavalescos());
-    else if (parts[0] === "estatisticas") await renderEstatisticas(anos);
+    else if (parts[0] === "carnavalesco" || parts[0] === "presidente") await (parts[1] ? renderPessoa(parts[0], parts[1]) : renderPessoas(parts[0]));
+    else if (parts[0] === "estatisticas") await renderEstatisticas();
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
@@ -145,7 +145,8 @@ document.addEventListener("pointerdown", ev => {
   const [y, slug] = a.getAttribute("href").replace(/^#\/?/, "").split("/");
   if (y === "escola") { getJSON(cidadeDoAno().slug === "sp" ? "data/titulos-sp.json" : "data/titulos.json").catch(() => {}); return; }
   if (y === "academia") { getJSON("data/academia.json").catch(() => {}); return; }
-  if (y === "carnavalesco") { getJSON("data/carnavalescos.json").catch(() => {}); return; }
+  if (y === "estatisticas") { getJSON("data/estatisticas.json").catch(() => {}); return; }
+  if (y === "carnavalesco" || y === "presidente") { getJSON(PESSOAS[y].arq).catch(() => {}); return; }
   if (!RX_CHAVE.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
   if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
@@ -1369,34 +1370,25 @@ async function renderJurado(verParcial) {
   window.scrollTo(0, 0);
 }
 
-async function renderEstatisticas(anos) {
-  const [rj, sp, imgs] = await Promise.all([getJSON("data/titulos.json"), getJSON("data/titulos-sp.json"), getJSON("data/imagens.json")]);
-  const hists = await Promise.all([getJSON("data/historico-rj.json").catch(() => ({})), getJSON("data/historico-sp.json").catch(() => ({}))]);
+async function renderEstatisticas() {
+  /* tudo num arquivo pequeno (tools/estatisticas.py): campeãs, títulos, nome, cores e miniatura do escudo */
+  const est = await getJSON("data/estatisticas.json");
   document.title = "Estatísticas · Acervo Carnaval";
   clearSchoolColors();
-  /* nome, cores e escudo: do carnaval mais recente da escola no acervo (historico-<cidade>.json já traz nome e cores) */
-  const chavesDe = { rj: anos.filter(a => /^(ouro-)?\d{4}$/.test(a)).sort((x, y) => anoNum(y) - anoNum(x)), sp: anos.filter(a => /^sp-(a1-)?\d{4}$/.test(a)).sort((x, y) => anoNum(y) - anoNum(x)) };
-  const infoDe = (slug, cid) => {
-    const esc_ = chavesDe[cid].map(a => (imgs[a] || {})[slug] && imgs[a][slug].escudo).find(Boolean);
-    const h = (hists[cid === "sp" ? 1 : 0][slug] || {});
-    if (h.n) return { nome: h.n, cores: h.co || null, escudo: esc_ };
-    /* campeã antiga sem carnaval no acervo (ex.: brasil-de-santos): nome a partir do endereço */
-    return { nome: slug.split("-").map((w, i) => i && /^(d[aeo]s?|e)$/.test(w) ? w : w[0].toUpperCase() + w.slice(1)).join(" "), cores: null, escudo: esc_ };
-  };
-  const bloco = async (tit, cid, titulo) => {
-    const ord = Object.entries(tit.escolas).map(([s, l]) => [s, l.length]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-    const infos = await Promise.all(ord.map(([s]) => infoDe(s, cid)));
-    const mx = ord[0][1], total = ord.reduce((t, x) => t + x[1], 0);
+  /* cor muito escura (preto do Vai-Vai, do Gaviões) some no tema escuro: a barra marca data-escura e o CSS a deixa branca */
+  const escura = c => { const m = /^#?([0-9a-f]{6})$/i.exec(c || ""); if (!m) return false; const n = parseInt(m[1], 16);
+    return (0.2126 * (n >> 16 & 255) + 0.7152 * (n >> 8 & 255) + 0.0722 * (n & 255)) < 40; };
+  const bloco = (cid, titulo) => {
+    const ord = est[cid].l, mx = ord[0][4], total = ord.reduce((t, r) => t + r[4], 0);
     return `<h2 class="est-h">${titulo}</h2><p class="small-lead">${ord.length} escolas campeãs · ${total} títulos, contando os divididos</p>
-    <ol class="est-bars">${ord.map(([s, n], i) => { const f = infos[i], cor = corLinha(s, f.cores);
-      return `<li><a href="#/escola/${s}/${cid}" style="--sc1:${cor}">${f.escudo ? `<img src="${esc(f.escudo)}" alt="" loading="lazy">` : `<span class="est-sem"></span>`}<span class="est-nome">${esc(f.nome)}</span><span class="est-tr"><span class="est-f" style="width:${Math.max(n / mx * 100, 6)}%"></span><b>${n}</b></span></a></li>`; }).join("")}</ol>`;
+    <ol class="est-bars">${ord.map(([s, nome, cores, escudo, n]) => { const cor = corLinha(s, cores);
+      return `<li><a href="#/escola/${s}/${cid}" style="--sc1:${cor}">${escudo ? `<img src="${esc(escudo)}" alt="" width="32" height="32" decoding="async">` : `<span class="est-sem"></span>`}<span class="est-nome">${esc(nome)}</span><span class="est-tr"><span class="est-f"${escura(cor) ? " data-escura" : ""} style="width:${Math.max(n / mx * 100, 6)}%"></span><b>${n}</b></span></a></li>`; }).join("")}</ol>`;
   };
-  const [bRJ, bSP] = await Promise.all([bloco(rj, "rj", "Rio de Janeiro"), bloco(sp, "sp", "São Paulo")]);
   app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › Estatísticas</div>
   <h1 class="est-tit">Quem mais venceu</h1>
   <p class="lead">Títulos de cada escola na primeira divisão. Toque numa escola para ver os anos e os enredos.</p>
-  ${bRJ}${bSP}
-  <p class="fonte">Fonte: Wikipédia, listas de campeãs do carnaval do <a href="${esc(rj.fonteUrl)}" target="_blank" rel="noopener">Rio de Janeiro</a> e de <a href="${esc(sp.fonteUrl)}" target="_blank" rel="noopener">São Paulo</a>, com base em Galeria do Samba e Sambario. Títulos divididos contam para cada campeã.</p>`;
+  ${bloco("rj", "Rio de Janeiro")}${bloco("sp", "São Paulo")}
+  <p class="fonte">Fonte: Wikipédia, listas de campeãs do carnaval do <a href="${esc(est.rj.fonteUrl)}" target="_blank" rel="noopener">Rio de Janeiro</a> e de <a href="${esc(est.sp.fonteUrl)}" target="_blank" rel="noopener">São Paulo</a>, com base em Galeria do Samba e Sambario. Títulos divididos contam para cada campeã.</p>`;
   window.scrollTo(0, 0);
 }
 
@@ -1661,7 +1653,7 @@ async function renderSchool(slug, tab, item) {
           </div>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
           <dl>
             ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${linkCarnav(e.carnavalesco)}</dd></div>` : ""}
-            ${e.presidente ? `<div><dt>Presidente</dt><dd>${esc(e.presidente)}</dd></div>` : ""}
+            ${e.presidente ? `<div><dt>Presidente</dt><dd>${linkPessoa(e.presidente, "presidente")}</dd></div>` : ""}
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${esc(e.samba.interprete)}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
@@ -1694,7 +1686,7 @@ const escolaAtiva = hl => (hl || []).some(r => +anoNum(r.a) >= new Date().getFul
 const ICO_PINO = `<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>`;
 /* carnavalescos: cada nome vira um link para a página dele no acervo (#/carnavalesco/<slug>); "Comissão de Carnaval" fica como texto
    e os nomes entre parênteses ganham link. O slug é o mesmo de tools/carnavalescos.py: sem acentos, sem parênteses, sem letras dobradas */
-const slugCarnav = n => n.replace(/\(.*?\)/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+const slugCarnav = n => n.replace(/\(.*?\)/g, "").replace(/\s*-?\s*["“][^"”]*["”]/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
   .replace(/[^a-z ]/g, "").replace(/(.)\1/g, "$1").trim().split(/\s+/).join("-");
 const NAO_PESSOA = /^(comiss[ãa]o de carnaval|departamento|de carnaval$|a turma|n[ãa]o informad)/i;
 function partesCarnav(txt) {
@@ -1712,31 +1704,37 @@ function partesCarnav(txt) {
 const nomesCarnav = txt => partesCarnav(txt || "").partes.flatMap(p => { const t = p.trim();
   const com = /^Comiss[ãa]o de Carnaval\s*\((.*)\)\s*$/i.exec(t); if (com) return nomesCarnav(com[1]);
   return !t || NAO_PESSOA.test(t) ? [] : [t.replace(/\s*\(in memori(?:am|an)\)/i, "").trim()]; });
-function linkCarnav(txt) {
+const linkPessoa = (txt, tipo) => linkCarnav(txt, tipo);
+function linkCarnav(txt, tipo = "carnavalesco") {
   const { partes, seps } = partesCarnav(txt);
   const um = p => { const t = p.trim(); if (!t) return esc(p);
     const com = /^(Comiss[ãa]o de Carnaval)\s*\((.*)\)\s*$/i.exec(t);
-    if (com) return `${esc(com[1])} (${linkCarnav(com[2].trim())})`;
+    if (com) return `${esc(com[1])} (${linkCarnav(com[2].trim(), tipo)})`;
     if (NAO_PESSOA.test(t)) return esc(t);
     const s = slugCarnav(t.replace(/\(in memori(?:am|an)\)/i, ""));
-    return s ? `<a class="carnav" href="#/carnavalesco/${s}" title="Todos os carnavais de ${esc(t)}">${esc(t)}</a>` : esc(t); };
+    return s ? `<a class="carnav" href="#/${tipo}/${s}" title="Todos os carnavais de ${esc(t)}">${esc(t)}</a>` : esc(t); };
   return partes.map((p, i) => um(p) + (i < seps.length ? esc(seps[i]) : "")).join("");
 }
 
 /* ---------- carnavalescos: todos os carnavais de cada um (data/carnavalescos.json, gerado por tools/carnavalescos.py) ---------- */
 const MARCA_CARNAV = r => ({ c: r[5].includes("c"), r: r[5].includes("r"), pv: r[5].includes("v") });
-async function renderCarnavalesco(s) {
-  const d = await getJSON("data/carnavalescos.json");
+const PESSOAS = {
+  carnavalesco: { arq: "data/carnavalescos.json", um: "Carnavalesco", varios: "Carnavalescos", busca: "carnavalesco", parceria: "Dividiu a assinatura com",
+    fonte: "os créditos de carnavalesco de cada desfile no acervo" },
+  presidente: { arq: "data/presidentes.json", um: "Presidente", varios: "Presidentes", busca: "presidente escola de samba", parceria: "Dividiu a presidência com",
+    fonte: "o nome do presidente de cada escola registrado no acervo" } };
+async function renderPessoa(tipo, s) {
+  const T = PESSOAS[tipo], d = await getJSON(T.arq);
   s = slugCarnav(s.replace(/-/g, " ")) || s; /* aceita endereço digitado com acentos ou letras dobradas */
   s = d.x[s] || s;
   const v = d.p[s];
   clearSchoolColors();
   if (!v) {
     const nome = s.split("-").map(w => w[0].toUpperCase() + w.slice(1)).join(" ");
-    document.title = "Carnavalesco · Acervo Carnaval";
-    app.innerHTML = `<section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a> › <a href="#/carnavalesco">Carnavalescos</a></div>
+    document.title = `${T.um} · Acervo Carnaval`;
+    app.innerHTML = `<section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${tipo}">${T.varios}</a></div>
       <div class="tit-id"><div><h1>${esc(nome)}</h1><p class="tit-conta">Este nome ainda não aparece nos carnavais do acervo.</p></div></div></section>
-      <p><a class="pill" href="https://www.google.com/search?q=${encodeURIComponent(nome + " carnavalesco")}" target="_blank" rel="noopener">Pesquisar no Google</a></p>`;
+      <p><a class="pill" href="https://www.google.com/search?q=${encodeURIComponent(nome + " " + T.busca)}" target="_blank" rel="noopener">Pesquisar no Google</a></p>`;
     window.scrollTo(0, 0); return;
   }
   const l = v.l.map(r => ({ a: r[0], slug: r[1], escola: r[2], e: r[3], p: r[4], ...MARCA_CARNAV(r), com: r[6] }))
@@ -1751,7 +1749,7 @@ async function renderCarnavalesco(s) {
   /* parceiros: com quem dividiu a assinatura */
   const parc = {}; l.forEach(r => r.com.forEach(c => { if (d.p[c]) parc[c] = (parc[c] || 0) + 1; }));
   const parceiros = Object.entries(parc).sort((a, b) => b[1] - a[1] || d.p[a[0]].n.localeCompare(d.p[b[0]].n));
-  const nomeCom = r => r.com.filter(c => d.p[c]).map(c => `<a href="#/carnavalesco/${c}">${esc(d.p[c].n)}</a>`);
+  const nomeCom = r => r.com.filter(c => d.p[c]).map(c => `<a href="#/${tipo}/${c}">${esc(d.p[c].n)}</a>`);
   const linha = r => {
     const pos = r.pv ? `<span class="hc-pos hc-pv">em breve</span>` : r.p ? `<span class="hc-pos${r.c ? " hc-camp" : ""}${r.r ? " hc-reb" : ""}">${r.p}º</span>` : `<span class="hc-pos hc-sem">–</span>`;
     const com = nomeCom(r);
@@ -1762,17 +1760,17 @@ async function renderCarnavalesco(s) {
     </li>`; };
   const dec = {}; l.forEach(r => (dec[Math.floor(anoNum(r.a) / 10) * 10] ||= []).push(r));
   const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
-  document.title = `${v.n} · carnavalesco · Acervo Carnaval`;
+  document.title = `${v.n} · ${T.um.toLowerCase()} · Acervo Carnaval`;
   app.innerHTML = `
   <section class="tit-head cv-head">
-    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/carnavalesco">Carnavalescos</a></div>
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${tipo}">${T.varios}</a></div>
     <div class="tit-id"><div><h1>${esc(v.n)}</h1>
       <p class="tit-conta">${plural(l.length, "carnaval", "carnavais")} no acervo${feitos.length ? `, de ${ini}${fim !== ini ? ` a ${fim}` : ""}` : ""} · ${cidades.join(" e ")}</p></div></div>
     <dl class="cv-num">
       <div><dt>Carnavais</dt><dd>${l.length}</dd></div>
       <div><dt>Escolas</dt><dd>${escolas.length}</dd></div>
       <div><dt>Títulos</dt><dd>${titEsp.length}</dd></div>
-      ${titAc.length ? `<div><dt>No acesso</dt><dd>${titAc.length}</dd></div>` : ""}
+      ${titAc.length ? `<div><dt>Acesso</dt><dd>${titAc.length}</dd></div>` : ""}
     </dl>
   </section>
   ${titEsp.length ? `<h2 class="hc-tit">Títulos no Grupo Especial</h2><ol class="titulos cv-tit">${titEsp.map(r => `<li><span class="tit-trofeu">${ICO_TROFEU}</span><span class="tit-ano">${anoNum(r.a)}</span>
@@ -1780,27 +1778,27 @@ async function renderCarnavalesco(s) {
   ${titAc.length ? `<p class="small-lead cv-ac">${plural(titAc.length, "título", "títulos")} na divisão de acesso: ${titAc.map(r => `<a href="#/${r.a}/${r.slug}">${esc(r.escola)}, ${anoNum(r.a)}</a>`).join(" · ")}.</p>` : ""}
   <h2 class="hc-tit">Escolas</h2>
   <ul class="cv-chips">${escolas.map(e => `<li><a href="#/escola/${e.slug}${e.sp ? "/sp" : ""}">${esc(e.nome)}<span>${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</span></a></li>`).join("")}</ul>
-  ${parceiros.length ? `<h2 class="hc-tit">Dividiu a assinatura com</h2>
-  <ul class="cv-chips">${parceiros.map(([c, n]) => `<li><a href="#/carnavalesco/${c}">${esc(d.p[c].n)}<span>${n}</span></a></li>`).join("")}</ul>` : ""}
+  ${parceiros.length ? `<h2 class="hc-tit">${T.parceria}</h2>
+  <ul class="cv-chips">${parceiros.map(([c, n]) => `<li><a href="#/${tipo}/${c}">${esc(d.p[c].n)}<span>${n}</span></a></li>`).join("")}</ul>` : ""}
   <h2 class="hc-tit">Todos os carnavais no acervo</h2>
   <p class="small-lead">Do mais recente ao mais antigo, com a colocação quando a apuração está no acervo.</p>
   <div class="hc cv-lista">${Object.keys(dec).sort((a, b) => b - a).map((k, i) => `<details class="hc-dec"${i < 2 ? " open" : ""}><summary><span>Anos ${k}</span><span class="hc-n">${dec[k].length}</span></summary><ol class="hc-lista">${dec[k].map(linha).join("")}</ol></details>`).join("")}</div>
-  <p class="fonte">Fonte: os créditos de carnavalesco de cada desfile no acervo (Livros Abre-Alas da LIESA, LIESA Memória, Galeria do Samba e Wikipédia, conforme o ano). Grafias diferentes do mesmo nome foram unificadas; nomes iguais de pessoas diferentes podem aparecer juntos.</p>`;
+  <p class="fonte">Fonte: ${T.fonte} (Livros Abre-Alas da LIESA, LIESA Memória, Galeria do Samba e Wikipédia, conforme o ano). Grafias diferentes do mesmo nome foram unificadas; nomes iguais de pessoas diferentes podem aparecer juntos.</p>`;
   window.scrollTo(0, 0);
 }
-async function renderCarnavalescos() {
-  const d = await getJSON("data/carnavalescos.json");
+async function renderPessoas(tipo) {
+  const T = PESSOAS[tipo], d = await getJSON(T.arq);
   clearSchoolColors();
-  document.title = "Carnavalescos · Acervo Carnaval";
+  document.title = `${T.varios} · Acervo Carnaval`;
   const lista = Object.entries(d.p).map(([s, v]) => { const f = v.l.filter(r => !r[5].includes("v"));
     return { s, n: v.n, q: v.l.length, t: f.filter(r => r[5].includes("c") && !compIdx(r[0])).length,
       ini: Math.min(...v.l.map(r => +anoNum(r[0]))), fim: Math.max(...v.l.map(r => +anoNum(r[0]))) }; })
     .sort((a, b) => b.t - a.t || b.q - a.q || a.n.localeCompare(b.n));
-  const li = c => `<li data-n="${esc(fold(c.n))}"><a href="#/carnavalesco/${c.s}"><b>${esc(c.n)}</b><span>${c.q} ${c.q === 1 ? "carnaval" : "carnavais"} · ${c.ini}${c.fim !== c.ini ? `–${c.fim}` : ""}${c.t ? ` · <strong>${c.t} ${c.t === 1 ? "título" : "títulos"}</strong>` : ""}</span></a></li>`;
+  const li = c => `<li data-n="${esc(fold(c.n))}"><a href="#/${tipo}/${c.s}"><b>${esc(c.n)}</b><span>${c.q} ${c.q === 1 ? "carnaval" : "carnavais"} · ${c.ini}${c.fim !== c.ini ? `–${c.fim}` : ""}${c.t ? ` · <strong>${c.t} ${c.t === 1 ? "título" : "títulos"}</strong>` : ""}</span></a></li>`;
   app.innerHTML = `
-  <section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a> › Carnavalescos</div>
-    <div class="tit-id"><div><h1>Carnavalescos</h1><p class="tit-conta">${lista.length} nomes nos carnavais do acervo, do Rio e de São Paulo. Os campeões vêm primeiro.</p></div></div></section>
-  <div class="filterbar"><input type="search" id="cvFiltro" placeholder="Procurar carnavalesco…" autocomplete="off"><span class="muted small" id="cvConta">${lista.length}</span></div>
+  <section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a> › ${T.varios}</div>
+    <div class="tit-id"><div><h1>${T.varios}</h1></div></div></section>
+  <div class="filterbar"><input type="search" id="cvFiltro" placeholder="Procurar ${T.um.toLowerCase()}…" autocomplete="off"><span class="muted small" id="cvConta">${lista.length}</span></div>
   <ol class="cv-todos">${lista.map(li).join("")}</ol>`;
   app.oninput = ev => { if (ev.target.id !== "cvFiltro") return; const q = fold(ev.target.value.trim()); let n = 0;
     app.querySelectorAll(".cv-todos li").forEach(x => { const ok = !q || x.dataset.n.includes(q); x.hidden = !ok; n += ok; });
@@ -2306,7 +2304,8 @@ const TEMAS = {
 };
 const ORDEM_TEMAS = ["claro", "leitura", "escuro"];
 /* tema escuro: versões claras dos escudos que somem no fundo preto */
-const ESCUDO_CLARO = { "fotos/palpite/viradouro.webp": "fotos/palpite/viradouro-claro.webp", "fotos/acervo/vai-vai/escudo.webp": "fotos/acervo/vai-vai/escudo-claro.webp",
+const ESCUDO_CLARO = { "fotos/mini/rj-viradouro.webp": "fotos/mini/rj-viradouro-claro.webp", "fotos/mini/sp-vai-vai.webp": "fotos/mini/sp-vai-vai-claro.webp", "fotos/mini/rj-beija-flor.webp": "fotos/mini/rj-beija-flor-claro.webp",
+  "fotos/palpite/viradouro.webp": "fotos/palpite/viradouro-claro.webp", "fotos/acervo/vai-vai/escudo.webp": "fotos/acervo/vai-vai/escudo-claro.webp",
   /* Beija-Flor: o escudo inteiro dentro de uma bola branca */
   "fotos/palpite/beija-flor.webp": "fotos/palpite/beija-flor-bola.webp" };
 function escudosTema(raiz) {
