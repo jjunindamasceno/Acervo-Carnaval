@@ -944,14 +944,14 @@ a.quadra svg{flex:none}
 .abertura{position:fixed;inset:0;z-index:9999;background:var(--bg);cursor:pointer;transition:opacity .45s ease}
 .abertura.fim{opacity:0;pointer-events:none}
 .ab-fitas{position:absolute;left:50%;top:0;height:calc(50% - 30px);transform:translateX(-50%);display:flex;gap:10px;align-items:flex-start}
-.ab-fitas i{width:15px;height:calc(100% - var(--o));background:var(--c);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 10px),0 100%);
-  transform-origin:50% 0;transform:scaleY(0);animation:abDesce .8s cubic-bezier(.3,1.2,.5,1) var(--d) forwards}
+.ab-fitas i{width:15px;height:var(--h);background:var(--c);clip-path:polygon(0 0,100% 0,100% 100%,50% calc(100% - 10px),0 100%);
+  transform-origin:50% 0;transform:scaleY(0);animation:abDesce .75s cubic-bezier(.3,1.2,.5,1) var(--d) forwards}
 @keyframes abDesce{to{transform:scaleY(1)}}
 .ab-nome{position:absolute;left:0;right:0;top:calc(50% - 22px);text-align:center;font-family:var(--serif);font-weight:800;font-size:clamp(30px,9vw,44px);letter-spacing:-.01em;white-space:nowrap;
   opacity:0;transform:translateY(14px);animation:abSobe .55s .05s cubic-bezier(.2,.8,.2,1) forwards}
 .ab-nome .t{display:inline-block;-webkit-background-clip:text;background-clip:text;color:transparent;
   background-image:linear-gradient(100deg,transparent 42%,#fff6d6 50%,transparent 58%),linear-gradient(90deg,var(--ink) var(--x,50%),var(--muted) var(--x,50%));
-  background-size:260% 100%,100% 100%;background-repeat:no-repeat;background-position:110% 0,0 0;animation:abReflexo 1s 1.15s ease-in-out forwards}
+  background-size:260% 100%,100% 100%;background-repeat:no-repeat;background-position:110% 0,0 0;animation:abReflexo .95s .4s ease-in-out forwards}
 .ab-nome em{font-style:normal;font-weight:600;color:transparent}
 [data-tema=escuro] .ab-nome .t{background-image:linear-gradient(100deg,transparent 42%,#f2c94c 50%,transparent 58%),linear-gradient(90deg,var(--ink) var(--x,50%),var(--muted) var(--x,50%))}
 @keyframes abSobe{to{opacity:1;transform:none}}
