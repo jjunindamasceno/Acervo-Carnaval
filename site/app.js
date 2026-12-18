@@ -507,7 +507,7 @@ async function renderYear(sim) {
   /* apuração ao vivo: depois do primeiro desfile e antes do resultado oficial entrar no acervo */
   let aoVivo = null;
   if (sim && ap) aoVivo = simulacaoAoVivo(ap, idx);
-  else if (!ap && !temRes && datas.length && diasAte(Math.min(...datas)) <= 0) {
+  else if (!ap && !temRes && datas.length && diasAte(Math.min(...datas)) <= 0 && diasAte(Math.min(...datas)) > -45) {  /* só na temporada; anos antigos sem resultado no acervo não consultam o serviço */
     /* o arquivo do próprio site, se houver; senão, o serviço que recebe as notas lançadas no formulário */
     for (const url of [`data/${year}/aovivo.json?t=`, `${AV_SERVICO}?ano=${encodeURIComponent(year)}&t=`]) {
       const busca = () => fetch(url + Date.now(), { cache: "no-store" }).then(r => r.ok ? r.json() : null);
@@ -519,7 +519,7 @@ async function renderYear(sim) {
     const d0 = diasAte(Math.min(...datas)), dN = diasAte(Math.max(...datas)), iH = datas.findIndex(t => diasAte(t) === 0);
     if (d0 > 0) cdAno = `<div class="cd-ano"><b>${d0}</b><span>${d0 === 1 ? "dia" : "dias"} para o primeiro<br>desfile de ${anoNum(year)}</span></div>`;
     else if (iH >= 0) cdAno = `<div class="cd-ano"><b>Hoje</b><span>${iH + 1}ª noite<br>de desfiles</span></div>`;
-    else if (dN < 0) cdAno = `<p class="ano-nota">Desfiles encerrados. Aguardando a apuração.</p>`;
+    else if (dN < 0 && dN > -45) cdAno = `<p class="ano-nota">Desfiles encerrados. Aguardando a apuração.</p>`;
   }
   app.innerHTML = `
   <section class="year-head">
@@ -1003,16 +1003,29 @@ async function renderTitulos(slug, anos, cid) {
   const SP = cidadeDoAno().slug === "sp";
   const [tit, imgs, idx, hist] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`), getJSON(`data/historico-${SP ? "sp" : "rj"}.json`).catch(() => ({}))]);
   let info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
+  const desfilouNoAno = !!info;  /* o link "Enredo de <ano>" só aparece se a escola desfilou no ano escolhido */
   for (const a of anos.slice().reverse()) {
     if (info) break;
     if (cidadeDe(a) !== cidadeDoAno()) continue;
     const ix = await getJSON(`data/${a}/index.json`).catch(() => null);
     info = ix && ix.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
   }
+  /* campeã de antes dos anos do acervo (ex.: Brasil de Santos 1954): sem desfile reunido, mas com título; monta a página só com a lista de títulos */
+  if (!info && tit.escolas[slug]) {
+    const est = await getJSON("data/estatisticas.json").catch(() => ({}));
+    const r = ((est[SP ? "sp" : "rj"] || {}).l || []).find(x => x[0] === slug);
+    info = { nome: r ? r[1] : slug.split("-").map(w => w.length > 2 ? w[0].toUpperCase() + w.slice(1) : w).join(" "), cores: (r && r[2]) || null };
+  }
   /* escola só existe na outra cidade (ex.: vindo de São Paulo para uma escola carioca): troca de cidade */
   if (!info && !cid) return renderTitulos(slug, anos, SP ? "rj" : "sp");
   if (!info) throw new Error("escola não encontrada");
   const lista = (tit.escolas[slug] || []).slice().sort((a, b) => b.ano - a.ano);
+  /* anos de título com o desfile da escola no acervo (em 1949–1951 houve desfiles paralelos que o acervo não reúne) */
+  const desfiles = new Set((await Promise.all(lista.map(async t => {
+    const k = (SP ? "sp-" : "") + t.ano; if (!anos.includes(k)) return null;
+    const ix = await getJSON(`data/${k}/index.json`).catch(() => null);
+    return ix && ix.noites.some(n => n.escolas.some(e => e.slug === slug)) ? k : null;
+  }))).filter(Boolean));
   const c = coresDe(slug, info.cores), cor = corLinha(slug, info.cores);
   const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno()).sort((x, y) => anoNum(y) - anoNum(x)).map(a => (imgs[a][slug] || {}).escudo).find(Boolean);
   document.title = `${info.nome} · títulos · Acervo Carnaval`;
@@ -1040,7 +1053,7 @@ async function renderTitulos(slug, anos, cid) {
   <div class="vis-art" hidden><div class="artes">${artes.map(r => `<a href="#/${r.a}/${slug}"><figure>${r.c ? `<span class="art-camp">${ICO_TROFEU} campeã</span>` : ""}<img loading="lazy" src="${esc(r.img)}" alt="Arte do enredo de ${anoNum(r.a)}"><figcaption>${anoNum(r.a)}${compIdx(r.a) ? ` <em>${esc(compDe(r.a).nome)}</em>` : ""}<small>${esc(r.e || "")}</small></figcaption></figure></a>`).join("")}</div></div>
   <div class="vis-tit">
   ${lista.length ? `<ol class="titulos">${lista.map(t => {
-    const chave = (SP ? "sp-" : "") + t.ano, noAcervo = anos.includes(chave);
+    const chave = (SP ? "sp-" : "") + t.ano, noAcervo = desfiles.has(chave);
     const enredo = t.enredo ? (noAcervo ? `<a href="#/${chave}/${slug}">${esc(t.enredo)}</a>` : esc(t.enredo)) : `<span class="tit-sem">Enredo não registrado</span>`;
     return `<li style="--sc1:${cor}">
       <span class="tit-trofeu">${ICO_TROFEU}</span>
@@ -1049,7 +1062,7 @@ async function renderTitulos(slug, anos, cid) {
     </li>`; }).join("")}</ol>` : ""}
   ${historicoHTML(slug, (hist[slug] || {}).l || [], cor, anos)}
   </div>
-  <p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${anoNum(year)}</a></p>
+  ${desfilouNoAno ? `<p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${anoNum(year)}</a></p>` : ""}
   <p class="fonte">${SP ? `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p>` : `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p>`}`;
   app.onclick = ev => { const b = ev.target.closest("[data-vis]"); if (!b) return;
     app.querySelectorAll("[data-vis]").forEach(x => x.setAttribute("aria-pressed", x === b));
