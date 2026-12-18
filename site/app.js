@@ -2165,15 +2165,14 @@ const TEMAS = {
   escuro: { nome: "Noite", cor: "#121110", ico: `<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>` },
 };
 const ORDEM_TEMAS = ["claro", "leitura", "escuro"];
-/* escudos de letras pretas: no tema escuro entra a versão clara (branca) do próprio escudo */
-const ESCUDO_CLARO = { "fotos/palpite/viradouro.webp": "fotos/palpite/viradouro-claro.webp", "fotos/acervo/vai-vai/escudo.webp": "fotos/acervo/vai-vai/escudo-claro.webp" };
-/* escudos que no tema escuro ganham uma bola branca atrás, como os de fundo branco */
-const ESCUDO_BOLA = new Set(["fotos/palpite/beija-flor.webp"]);
+/* tema escuro: versões claras dos escudos que somem no fundo preto */
+const ESCUDO_CLARO = { "fotos/palpite/viradouro.webp": "fotos/palpite/viradouro-claro.webp", "fotos/acervo/vai-vai/escudo.webp": "fotos/acervo/vai-vai/escudo-claro.webp",
+  /* Beija-Flor: o escudo inteiro dentro de uma bola branca */
+  "fotos/palpite/beija-flor.webp": "fotos/palpite/beija-flor-bola.webp" };
 function escudosTema(raiz) {
   const dk = document.documentElement.dataset.tema === "escuro";
   const imgs = raiz.tagName === "IMG" ? [raiz] : raiz.querySelectorAll ? raiz.querySelectorAll("img") : [];
   imgs.forEach(i => { const o = i.dataset.orig || i.getAttribute("src");
-    if (ESCUDO_BOLA.has(o)) i.classList.add("esc-bola");
     const c = ESCUDO_CLARO[o]; if (!c || i.closest(".sub-escudos")) return; /* nas bolinhas brancas fica o escudo preto */
     i.dataset.orig = o; const n = dk ? c : o; if (i.getAttribute("src") !== n) i.setAttribute("src", n); });
 }

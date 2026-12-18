@@ -38,3 +38,21 @@ if __name__ == '__main__':
     if 'preenche' in sys.argv:
         for s, c in PREENCHE.items(): preenche(s, c)
     for s, (f, r) in CLARO.items(): clareia(f, r)
+
+def bola(arq, margem=0.03):
+    """Escudo dentro de uma bola branca, no menor círculo que contém o desenho todo (nada fica cortado)."""
+    p = os.path.join(SITE, arq); im = Image.open(p).convert('RGBA'); a = np.array(im); h, w = a.shape[:2]
+    ys, xs = np.nonzero(a[..., 3] > 30)
+    # centro: busca o ponto que minimiza a maior distância até o desenho
+    melhor = None
+    for cy in np.linspace(ys.min(), ys.max(), 41):
+        for cx in np.linspace(xs.min(), xs.max(), 41):
+            r = np.sqrt(((ys - cy) ** 2 + (xs - cx) ** 2).max())
+            if melhor is None or r < melhor[0]: melhor = (r, cy, cx)
+    r, cy, cx = melhor; R = int(np.ceil(r * (1 + margem))) + 2; S = 2 * R
+    k = 2  # desenha em dobro e reduz, para a borda da bola sair lisa
+    from PIL import ImageDraw
+    fundo = Image.new('RGBA', (S * k, S * k), (0, 0, 0, 0)); ImageDraw.Draw(fundo).ellipse((0, 0, S * k - 1, S * k - 1), fill=(255, 255, 255, 255))
+    fundo = fundo.resize((S, S), Image.LANCZOS)
+    fundo.alpha_composite(im, (int(round(R - cx)), int(round(R - cy))))
+    dst = p[:-5] + '-bola.webp'; fundo.save(dst, quality=92, method=6); print(dst, fundo.size)

@@ -966,7 +966,3 @@ a.quadra svg{flex:none}
 .tj-legl .lg{width:16px;height:4px;border-radius:2px;margin:0 8px 0 0;vertical-align:3px}
 /* tema escuro: contorno claro para os escudos de letras escuras não sumirem no fundo */
 [data-tema=escuro] :is(.school-hero .logo,.t-escudo,.tit-escudo,.tj-esc){filter:drop-shadow(0 0 .6px rgba(255,255,255,.95)) drop-shadow(0 0 .6px rgba(255,255,255,.95)) drop-shadow(0 0 6px rgba(255,255,255,.12))}
-[data-tema=escuro] img.esc-bola{background:#fff;border-radius:50%;padding:5px;box-sizing:border-box}
-[data-tema=escuro] .sub-escudos img.esc-bola{padding:2px}
-[data-tema=escuro] :is(.tit-escudo,.school-hero .logo).esc-bola{padding:14px}
-[data-tema=escuro] .tj-esc.esc-bola{padding:9px}
