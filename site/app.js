@@ -1262,7 +1262,7 @@ async function renderSchool(slug, tab, item) {
 /* caixa "colabore": pede o material que falta, com o desfile já preenchido no formulário */
 const FORM_ENVIO = "https://tally.so/r/laAY8k";
 const linkEnvio = e => `${FORM_ENVIO}?desfile=${encodeURIComponent(`${e.nome} ${anoNum(year)}${compIdx(year) ? ` (${compDe(year).nome})` : ""}`)}`;
-const colabBox = (e, oque) => `<div class="colab"><h3>Falta ${esc(oque)} deste desfile</h3><p>Se você tem, ajude a completar o acervo. Todo envio é conferido e publicado com a fonte, e o seu nome entra nos créditos se quiser.</p><a class="bt" href="${linkEnvio(e)}" target="_blank" rel="noopener">Enviar material</a></div>`;
+const colabBox = (e, oque) => `<div class="colab"><h3>Você tem ${esc(oque)} deste desfile?</h3><p>Ajude a completar o acervo. Conferimos cada envio antes de publicar e, se você quiser, damos o crédito a você.</p><a class="bt" href="${linkEnvio(e)}" target="_blank" rel="noopener">Enviar material</a></div>`;
 /* fim da página da escola: compartilhar, a escola em outros carnavais e anterior/próxima da mesma noite */
 function fimEscola(e, slug, ix, imgs) {
   const fila = ix.noites.flatMap(n => n.escolas.map(x => ({ ...x, noite: n.nome })));
