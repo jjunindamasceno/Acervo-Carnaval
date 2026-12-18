@@ -992,26 +992,45 @@ const QNORM = [[/comiss/, "Comissão de Frente"], [/bateria/, "Bateria"], [/mest
   [/harmon/, "Harmonia"], [/fantasi/, "Fantasias"], [/samba|melodia|letra/, "Samba-enredo"], [/enredo/, "Enredo"], [/evolu/, "Evolução"], [/conjunto/, "Conjunto"]];
 const normQ = q => { const n = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); const m = QNORM.find(([r]) => r.test(n)); return m ? m[1] : q; };
 function trajetoriaSVG(hl, cor) {
-  const l = hl.filter(r => r.p && !r.pv).map(r => ({ ano: +anoNum(r.a), p: r.p, ac: compIdx(r.a) === 1, c: r.c, r: r.r, e: r.e, a: r.a })).sort((x, y) => x.ano - y.ano || x.ac - y.ac);
+  const l = hl.filter(r => r.p && !r.pv).map(r => ({ ano: +anoNum(r.a), p: r.p, ac: compIdx(r.a) === 1, c: r.c, r: r.r, e: r.e, a: r.a, slug: r.slug })).sort((x, y) => x.ano - y.ano || x.ac - y.ac);
   if (l.length < 3) return "";
   /* escola que só desfilou no acesso: as posições do acesso usam a escala inteira */
   const soAc = l.every(r => r.ac); if (soAc) l.forEach(r => { r.ac = false; r.soAc = true; });
-  const a0 = l[0].ano, a1 = l[l.length - 1].ano, temAc = l.some(r => r.ac);
-  const maxP = Math.min(20, Math.max(...l.filter(r => !r.ac).map(r => r.p), 6));
-  const passo = 9, padL = 34, padR = 18, W = Math.max(Math.round(larguraUtil() - 34), padL + padR + (a1 - a0) * passo), H = 230;
-  const topo = 14, base = temAc ? H - 62 : H - 30, X = a => padL + (a - a0) * (W - padL - padR) / Math.max(1, a1 - a0);
-  const Y = r => r.ac ? base + 22 : topo + (Math.min(r.p, maxP) - 1) * (base - topo) / (maxP - 1);
-  /* linha só entre anos seguidos, na mesma divisão */
-  let d = "", ant = null;
-  l.forEach(r => { d += (ant && r.ano - ant.ano === 1 && r.ac === ant.ac ? "L" : "M") + X(r.ano).toFixed(1) + " " + Y(r).toFixed(1) + " "; ant = r; });
-  const pts = l.map(r => `<a href="#/${r.a}/${r.slug || ""}"><circle class="tj-p${r.c ? " camp" : ""}${r.r ? " reb" : ""}${r.ac ? " ac" : ""}" cx="${X(r.ano).toFixed(1)}" cy="${Y(r).toFixed(1)}" r="${r.c ? 4.6 : 3}"><title>${r.ano}${r.ac ? " · acesso" : ""}: ${r.p}º${r.c ? " · campeã" : ""}${r.r ? " · rebaixada" : ""}${r.e ? ` · ${esc(r.e)}` : ""}</title></circle></a>`).join("");
-  /* marcas de década; em trajetórias curtas, ano a ano (ou de dois em dois) */
-  const salto = a1 - a0 < 12 ? (a1 - a0 < 7 ? 1 : 2) : 10;
-  const decs = []; for (let a = salto === 10 ? Math.ceil(a0 / 10) * 10 : a0; a <= a1; a += salto) decs.push(a);
-  const eixo = decs.map(a => `<line class="tj-g" x1="${X(a)}" x2="${X(a)}" y1="${topo - 6}" y2="${base + (temAc ? 30 : 6)}"/><text class="tj-t" x="${X(a)}" y="${H - 6}">${a}</text>`).join("");
-  const ylHtml = `<div class="tj-ylab" aria-hidden="true">${[1, Math.ceil(maxP / 2), maxP].map(p => `<span style="top:${Y({ p })}px">${p}º</span>`).join("")}${temAc ? `<span style="top:${base + 22}px">Ac.</span>` : ""}</div>`;
-  return `<div class="tj-box">${ylHtml}<div class="tj-wrap"><svg class="tj" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="--sc1:${cor}" role="img" aria-label="Colocação da escola em cada carnaval">${eixo}<path class="tj-l" d="${d}" pathLength="1"/>${pts}</svg></div></div>
-  <p class="tj-leg">${soAc ? "Posições na divisão de acesso. " : ""}<span class="lg camp"></span> campeã <span class="lg reb"></span> rebaixada${temAc ? ` <span class="lg ac"></span> divisão de acesso` : ""} · toque num ponto para ver o ano</p>`;
+  /* um ano com especial e acesso (não deveria acontecer) fica só com o especial */
+  const cols = l.filter((r, i) => !(i && l[i - 1].ano === r.ano));
+  const temAc = cols.some(r => r.ac);
+  const maxP = Math.min(20, Math.max(...cols.filter(r => !r.ac).map(r => r.p), 6));
+  /* colunas: mais alta quanto melhor a colocação; anos no acesso viram colunas baixas e listradas */
+  const cw = 30, gap = 6, padL = 4, padR = 4, topo = 34, base = 214, H = 226, minH = 34, acH = 30;
+  const W = padL + padR + cols.length * (cw + gap) - gap;
+  const X = i => padL + i * (cw + gap);
+  const Yt = r => r.ac ? base - acH : topo + (Math.min(r.p, maxP) - 1) * (base - minH - topo) / (maxP - 1);
+  const n = cols.length;
+  const barras = cols.map((r, i) => {
+    const y = Yt(r), h = base - y, cls = r.c ? "camp" : r.r ? "reb" : r.ac ? "ac" : "";
+    const atraso = Math.min(n - 1 - i, 16) * 35; /* a animação começa pelos anos mais recentes, que aparecem primeiro */
+    const tit = `${r.ano}${r.ac ? " · acesso" : ""}: ${r.p}º${r.c ? " · campeã" : ""}${r.r ? " · rebaixada" : ""}${r.e ? ` · ${esc(r.e)}` : ""}`;
+    return `<a href="#/${r.a}/${r.slug || ""}" style="--d:${atraso}ms"><title>${tit}</title>
+      <rect class="tb-b ${cls}" x="${X(i)}" y="${y.toFixed(1)}" width="${cw}" height="${(h + cw).toFixed(1)}" rx="${cw / 2}"/>
+      ${r.c ? `<text class="tb-est" x="${X(i) + cw / 2}" y="${(y - (h > 44 ? 10 : 30)).toFixed(1)}">★</text>` : ""}
+      <text class="tb-a" x="${X(i) + cw / 2}" y="14">${String(r.ano).slice(-2)}</text></a>`;
+  }).join("");
+  /* linha pelo topo das colunas; tracejada onde há anos sem desfile no acervo */
+  const pts = cols.map((r, i) => [X(i) + cw / 2, Yt(r) + cw / 2]);
+  let liso = "", trac = "";
+  pts.forEach(([x, y], i) => { if (!i) { liso += `M${x} ${y}`; return; }
+    const salto = cols[i].ano - cols[i - 1].ano > 2; const seg = ` M${pts[i - 1][0]} ${pts[i - 1][1]} L${x} ${y}`;
+    if (salto) trac += seg; else liso += seg; });
+  const nums = cols.map((r, i) => { const y = Yt(r), h = base - y, cls = r.c ? "camp" : r.r ? "reb" : r.ac ? "ac" : "";
+    return h > 44 ? `<text class="tb-n ${cls}" x="${X(i) + cw / 2}" y="${(y + 36).toFixed(1)}" style="--d:${Math.min(n - 1 - i, 16) * 35}ms">${r.p}º</text>`
+      : `<text class="tb-n fora" x="${X(i) + cw / 2}" y="${(y - 6).toFixed(1)}" style="--d:${Math.min(n - 1 - i, 16) * 35}ms">${r.p}º</text>`; }).join("");
+  const dots = pts.map(([x, y], i) => `<circle class="tb-p" cx="${x}" cy="${y.toFixed(1)}" r="4" style="--d:${Math.min(n - 1 - i, 16) * 35 + 300}ms"/>`).join("");
+  /* décadas: marcador acima dos anos */
+  const decs = cols.map((r, i) => (i === 0 || Math.floor(r.ano / 10) !== Math.floor(cols[i - 1].ano / 10)) ? `<text class="tb-dec" x="${X(i)}" y="27">${Math.floor(r.ano / 10) * 10}s</text>` : "").join("");
+  return `<div class="tj-box"><div class="tj-wrap"><svg class="tj tb" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="--sc1:${cor}" role="img" aria-label="Colocação da escola em cada carnaval">
+    <defs><pattern id="tbListra" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--soft)"/><rect width="3" height="6" fill="${cor}" opacity=".45"/></pattern></defs>
+    ${decs}${barras}<path class="tb-l" d="${liso}"/><path class="tb-l tr" d="${trac}"/>${dots}${nums}</svg></div></div>
+  <p class="tj-leg">${soAc ? "Posições na divisão de acesso. " : ""}Quanto mais alta a coluna, melhor a colocação. <span class="lg camp"></span> campeã <span class="lg reb"></span> rebaixada${temAc ? ` <span class="lg ac"></span> divisão de acesso` : ""} · toque numa coluna para abrir o desfile</p>`;
 }
 async function raioXHTML(slug, SP, anos, cor) {
   const chaves = anos.filter(a => (SP ? /^sp-\d{4}$/ : /^\d{4}$/).test(a)).sort((x, y) => anoNum(y) - anoNum(x));

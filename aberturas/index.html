@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aberturas · Acervo Carnaval</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Inter:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--ink:#16140f;--mut:#6f6a60;--ouro:#d6a419;--rosa:#d6457a;--azul:#2457c5;--verde:#0e8a4f;--verm:#c8102e}
+*{box-sizing:border-box}
+body{margin:0;background:#ebe6dc;font-family:Inter,system-ui,sans-serif;color:var(--ink)}
+header{max-width:960px;margin:0 auto;padding:28px 20px 6px}
+h1{font-family:Fraunces,Georgia,serif;font-size:1.9rem;margin:0 0 6px}
+header p{margin:0;color:var(--mut);line-height:1.5}
+.grade{max-width:960px;margin:0 auto;padding:18px 20px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:22px}
+.op{display:flex;flex-direction:column;gap:10px}
+.op h2{font-family:Fraunces,Georgia,serif;font-size:1.15rem;margin:0}
+.op h2 span{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font:700 .8rem Inter,sans-serif;margin-right:6px;vertical-align:2px}
+.op p{margin:0;font-size:.85rem;color:var(--mut);line-height:1.45}
+.tela{position:relative;aspect-ratio:9/19;border-radius:30px;background:var(--bg);overflow:hidden;box-shadow:0 0 0 7px #16140f,0 14px 30px rgba(0,0,0,.25);margin:7px}
+.tela .site{position:absolute;inset:0;padding:38px 14px;opacity:0}
+.site i{display:block;height:9px;border-radius:5px;background:#e4dfd4;margin:0 0 9px}
+.site i.t{height:16px;width:70%;background:#d9d3c6;margin-bottom:16px}
+.site i.c{height:90px;border-radius:12px}
+.rep{align-self:flex-start;font:600 .85rem Inter,sans-serif;padding:7px 14px;border-radius:999px;border:1px solid #d5cec1;background:#fff;cursor:pointer}
+.logo{position:absolute;left:50%;top:44%;width:34%;transform:translate(-50%,-50%)}
+.marca{position:absolute;left:0;right:0;top:57%;text-align:center;font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(15px,2.2vw,19px);letter-spacing:-.01em;white-space:nowrap}
+.marca em{font-style:normal;font-weight:600;color:var(--mut)}
+/* o "Ac" da logo, desenhado em SVG para animar as partes */
+.ac-txt{font-family:Georgia,'Times New Roman',serif;font-weight:700;font-size:230px;letter-spacing:-8px}
+
+/* ---------- 1. Serpentinas ---------- */
+.o1 .fita{fill:none;stroke-width:14;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.o1.on .fita{animation:desenha .7s cubic-bezier(.6,.1,.3,1) forwards}
+.o1.on .fita.b{animation-delay:.12s}
+.o1 .ac{opacity:0;transform-origin:256px 250px}
+.o1.on .ac{animation:pula .5s .45s cubic-bezier(.3,1.6,.5,1) forwards}
+.o1 .pt{opacity:0;transform-box:fill-box;transform-origin:center}
+.o1.on .pt{animation:pop .35s forwards}
+.o1.on .pt:nth-of-type(1){animation-delay:.7s}.o1.on .pt:nth-of-type(2){animation-delay:.8s}.o1.on .pt:nth-of-type(3){animation-delay:.9s}
+.o1 .marca{opacity:0;transform:translateY(8px)}
+.o1.on .marca{animation:sobe .45s .85s ease forwards}
+.on .site{animation:abre .45s 1.45s ease forwards}
+.on .palco{animation:some .45s 1.45s ease forwards}
+@keyframes desenha{to{stroke-dashoffset:0}}
+@keyframes pula{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+@keyframes pop{0%{opacity:0;transform:scale(0)}70%{opacity:1;transform:scale(1.6)}100%{opacity:1;transform:scale(1)}}
+@keyframes sobe{to{opacity:1;transform:none}}
+@keyframes abre{to{opacity:1}}
+@keyframes some{to{opacity:0;transform:scale(1.06)}}
+.palco{position:absolute;inset:0}
+
+/* ---------- 2. Chuva de confete ---------- */
+.o2 .cf{position:absolute;left:50%;top:44%;width:7px;height:11px;border-radius:2px;opacity:0}
+.o2.on .cf{animation:estoura .8s cubic-bezier(.15,.7,.3,1) forwards;animation-delay:var(--d)}
+@keyframes estoura{0%{opacity:1;transform:translate(-50%,-50%) rotate(0) scale(.3)}80%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r)) scale(1)}}
+.o2 .logo{opacity:0}
+.o2.on .logo{animation:pulaLogo .55s .25s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes pulaLogo{from{opacity:0;transform:translate(-50%,-50%) scale(.4)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.o2 .marca{opacity:0;transform:translateY(8px)}
+.o2.on .marca{animation:sobe .45s .7s ease forwards}
+
+/* ---------- 3. Faixas das escolas ---------- */
+.o3 .fx{position:absolute;top:0;bottom:0;width:calc(100% / 7 + 1px);transform:translateY(-102%)}
+.o3.on .fx{animation:cai .5s cubic-bezier(.7,0,.3,1) forwards,sai .45s 1s cubic-bezier(.7,0,.3,1) forwards;animation-delay:var(--d),calc(var(--d) + .75s)}
+@keyframes cai{to{transform:none}}
+@keyframes sai{from{transform:none}to{transform:translateY(102%)}}
+.o3 .logo,.o3 .marca{opacity:0}
+.o3.on .logo{animation:pulaLogo .5s 1.05s cubic-bezier(.3,1.6,.5,1) forwards}
+.o3.on .marca{animation:sobe .4s 1.2s ease forwards}
+.o3.on .site{animation-delay:1.9s}.o3.on .palco{animation-delay:1.9s}
+
+/* ---------- 4. Livro Abre-Alas ---------- */
+.o4 .livro{position:absolute;left:50%;top:44%;width:46%;aspect-ratio:3/4;transform:translate(-50%,-50%);perspective:700px}
+.o4 .pag{position:absolute;inset:0;border-radius:4px 10px 10px 4px;transform-origin:left center}
+.o4 .capa{background:linear-gradient(135deg,#16140f,#3a342a);box-shadow:0 8px 18px rgba(0,0,0,.3);display:grid;place-items:center;color:#f7f5f0;font:800 13px Fraunces,Georgia,serif;text-align:center;line-height:1.2;z-index:5;backface-visibility:hidden}
+.o4 .capa small{display:block;font:600 8px Inter,sans-serif;letter-spacing:.12em;color:var(--ouro);margin-top:4px}
+.o4 .pag.f{background:var(--c);z-index:var(--z)}
+.o4.on .capa{animation:vira .55s .15s cubic-bezier(.6,0,.3,1) forwards}
+.o4.on .pag.f{animation:vira .45s cubic-bezier(.6,0,.3,1) forwards;animation-delay:var(--d)}
+@keyframes vira{to{transform:rotateY(-170deg);opacity:.0}}
+.o4 .dentro{position:absolute;inset:0;display:grid;place-items:center;background:#fff;border-radius:4px 10px 10px 4px;box-shadow:0 8px 18px rgba(0,0,0,.15)}
+.o4 .dentro svg{width:74%;opacity:0}
+.o4.on .dentro svg{animation:pula .45s .95s cubic-bezier(.3,1.6,.5,1) forwards}
+.o4 .marca{opacity:0;transform:translateY(8px);top:62%}
+.o4.on .marca{animation:sobe .4s 1.1s ease forwards}
+.o4.on .site{animation-delay:1.7s}.o4.on .palco{animation-delay:1.7s}
+
+@media (prefers-reduced-motion:reduce){.nota-rm{display:block!important}}
+.nota-rm{display:none;max-width:960px;margin:0 auto;padding:0 20px;color:var(--verm);font-size:.85rem}
+footer{max-width:960px;margin:0 auto;padding:0 20px 40px;color:var(--mut);font-size:.85rem;line-height:1.5}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ideias de abertura</h1>
+  <p>Toque em <b>Repetir</b> para rever cada uma. Todas duram de 1,5 a 2 segundos e terminam mostrando o site.</p>
+</header>
+<p class="nota-rm">Seu aparelho está com “reduzir movimento” ativado: no site, a abertura seria pulada.</p>
+<main class="grade">
+
+<section class="op">
+  <h2><span>1</span>Serpentinas</h2>
+  <div class="tela o1" id="t1"><div class="site"><i class="t"></i><i class="c"></i><i></i><i></i><i style="width:60%"></i></div>
+    <div class="palco">
+      <svg class="logo" viewBox="0 0 512 512" aria-hidden="true">
+        <rect width="512" height="512" rx="112" fill="#fff"/>
+        <g class="ac"><text class="ac-txt" x="256" y="318" text-anchor="middle" fill="#16140f">Ac</text></g>
+        <path class="fita" pathLength="1" d="M96 392 C 160 356, 210 420, 270 388 S 380 360, 416 392" stroke="#d6a419"/>
+        <path class="fita b" pathLength="1" d="M96 424 C 170 400, 220 450, 290 420 S 390 404, 416 424" stroke="#d6457a"/>
+        <circle class="pt" cx="130" cy="120" r="12" fill="#2457c5"/><circle class="pt" cx="388" cy="108" r="10" fill="#0e8a4f"/><circle class="pt" cx="410" cy="170" r="7" fill="#d6457a"/>
+      </svg>
+      <div class="marca">Acervo <em>Carnaval</em></div>
+    </div></div>
+  <p>As duas serpentinas da logo se desenham, o “Ac” salta e os confetes pipocam. É a mais fiel à logo e a mais discreta.</p>
+  <button class="rep" data-t="t1">↻ Repetir</button>
+</section>
+
+<section class="op">
+  <h2><span>2</span>Chuva de confete</h2>
+  <div class="tela o2" id="t2"><div class="site"><i class="t"></i><i class="c"></i><i></i><i></i><i style="width:60%"></i></div>
+    <div class="palco"><div class="cfs"></div>
+      <svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#logo"/></svg>
+      <div class="marca">Acervo <em>Carnaval</em></div>
+    </div></div>
+  <p>Um estouro de confete nas cores do site sai do centro e revela a logo. É a mais festiva, a que mais lembra a dispersão.</p>
+  <button class="rep" data-t="t2">↻ Repetir</button>
+</section>
+
+<section class="op">
+  <h2><span>3</span>Faixas das escolas</h2>
+  <div class="tela o3" id="t3"><div class="site"><i class="t"></i><i class="c"></i><i></i><i></i><i style="width:60%"></i></div>
+    <div class="palco"><div class="fxs"></div>
+      <svg class="logo" viewBox="0 0 512 512" aria-hidden="true"><use href="#logo"/></svg>
+      <div class="marca">Acervo <em>Carnaval</em></div>
+    </div></div>
+  <p>Faixas com as cores de escolas do acervo caem como cortina e se abrem para a logo, a mesma ideia das listras coloridas das páginas de cada escola.</p>
+  <button class="rep" data-t="t3">↻ Repetir</button>
+</section>
+
+<section class="op">
+  <h2><span>4</span>Livro Abre-Alas</h2>
+  <div class="tela o4" id="t4"><div class="site"><i class="t"></i><i class="c"></i><i></i><i></i><i style="width:60%"></i></div>
+    <div class="palco">
+      <div class="livro">
+        <div class="dentro"><svg viewBox="0 0 512 512" aria-hidden="true"><use href="#logo"/></svg></div>
+        <div class="pag f" style="--c:#0e8a4f;--z:1;--d:.62s"></div>
+        <div class="pag f" style="--c:#2457c5;--z:2;--d:.52s"></div>
+        <div class="pag f" style="--c:#d6457a;--z:3;--d:.42s"></div>
+        <div class="pag f" style="--c:#d6a419;--z:4;--d:.32s"></div>
+        <div class="pag capa">LIVRO<br>ABRE-ALAS<small>ACERVO</small></div>
+      </div>
+      <div class="marca">Acervo <em>Carnaval</em></div>
+    </div></div>
+  <p>Um livro se abre e as páginas coloridas passam rápido até a logo, como folhear o arquivo. É a que mais fala de “acervo”.</p>
+  <button class="rep" data-t="t4">↻ Repetir</button>
+</section>
+
+</main>
+<footer>No site, a abertura só tocaria quando ele é aberto pelo ícone da tela inicial, uma vez por abertura; quem chega por um link entra direto.</footer>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <g id="logo"><rect width="512" height="512" rx="112" fill="#fff"/><text class="ac-txt" x="256" y="318" text-anchor="middle" fill="#16140f">Ac</text>
+  <g fill="none" stroke-width="14" stroke-linecap="round"><path d="M96 392 C 160 356, 210 420, 270 388 S 380 360, 416 392" stroke="#d6a419"/><path d="M96 424 C 170 400, 220 450, 290 420 S 390 404, 416 424" stroke="#d6457a"/></g>
+  <circle cx="130" cy="120" r="12" fill="#2457c5"/><circle cx="388" cy="108" r="10" fill="#0e8a4f"/><circle cx="410" cy="170" r="7" fill="#d6457a"/></g>
+</defs></svg>
+
+<script>
+/* confetes da opção 2 */
+const CORES = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e", "#e07a1f"];
+document.querySelector(".o2 .cfs").innerHTML = Array.from({ length: 46 }, (_, i) => {
+  const a = Math.random() * Math.PI * 2, r = 60 + Math.random() * 120;
+  return `<i class="cf" style="background:${CORES[i % CORES.length]};--x:${(Math.cos(a) * r).toFixed(0)}px;--y:${(Math.sin(a) * r).toFixed(0)}px;--r:${(Math.random() * 720 - 360).toFixed(0)}deg;--d:${(Math.random() * .15).toFixed(2)}s"></i>`;
+}).join("");
+/* faixas da opção 3: pares de cores de escolas do acervo */
+const FAIXAS = ["#d6457a", "#0e8a4f", "#2457c5", "#c8102e", "#d6a419", "#16140f", "#1f56b8"];
+document.querySelector(".o3 .fxs").innerHTML = FAIXAS.map((c, i) => `<i class="fx" style="left:${(i * 100 / 7).toFixed(3)}%;background:${c};--d:${(i * .05).toFixed(2)}s"></i>`).join("");
+/* tocar e repetir */
+const toca = id => { const t = document.getElementById(id); t.classList.remove("on"); void t.offsetWidth; t.classList.add("on"); };
+document.querySelectorAll(".rep").forEach(b => b.onclick = () => toca(b.dataset.t));
+const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { toca(e.target.id); obs.unobserve(e.target); } }), { threshold: .5 });
+document.querySelectorAll(".tela").forEach(t => obs.observe(t));
+</script>
+</body>
+</html>
