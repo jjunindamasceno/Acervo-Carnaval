@@ -7,7 +7,13 @@ const esc = (s = "") => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<":
 const ICON = {"play": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\" stroke=\"none\"><path d=\"M8 5.5v13a.6.6 0 0 0 .9.5l10.2-6.5a.6.6 0 0 0 0-1L8.9 5a.6.6 0 0 0-.9.5z\"/></svg>", "pause": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"currentColor\" stroke=\"none\"><rect x=\"6.5\" y=\"5\" width=\"3.6\" height=\"14\" rx=\"1\"/><rect x=\"13.9\" y=\"5\" width=\"3.6\" height=\"14\" rx=\"1\"/></svg>", "prev": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 5v14\"/><path d=\"M18 6l-8.5 6L18 18z\"/></svg>", "next": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M18 5v14\"/><path d=\"M6 6l8.5 6L6 18z\"/></svg>", "sliders": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 7h10M18 7h2M4 17h4M12 17h8\"/><circle cx=\"16\" cy=\"7\" r=\"2\"/><circle cx=\"10\" cy=\"17\" r=\"2\"/></svg>", "close": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M6 6l12 12M18 6L6 18\"/></svg>", "search": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"11\" cy=\"11\" r=\"6.5\"/><path d=\"M20 20l-4.2-4.2\"/></svg>", "doc": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z\"/><path d=\"M14 3v5h5\"/></svg>", "head": "<svg class=\"ic\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 15v-3a8 8 0 0 1 16 0v3\"/><rect x=\"3.5\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/><rect x=\"16.5\" y=\"14\" width=\"4\" height=\"6\" rx=\"1.5\"/></svg>"};
 const app = $("#app");
 const cache = new Map();
+/* arquivos opcionais de cada ano: só pede os que existem (lista em data/opcionais.json, gerada por tools/opcionais.py) */
+const OPC = /^data\/([^/]+)\/(jurados|audio|classificacao|apuracao|aovivo)\.json/;
+let opcionais = null;
 const getJSON = async (url) => {
+  const m = OPC.exec(url);
+  if (m) { if (!opcionais) opcionais = fetch("data/opcionais.json").then(r => r.ok ? r.json() : null).catch(() => null);
+    const o = await opcionais; if (o && !(o[m[1]] || []).includes(m[2])) throw new Error("404"); }
   if (!cache.has(url)) cache.set(url, fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .catch(err => { cache.delete(url); throw err; }));
   return cache.get(url);
@@ -1878,13 +1884,13 @@ function pCasais(e) {
     : e.ficha.casais && e.ficha.casais.length ? `<div class="reading">${toPara(reflow(e.ficha.casais))}</div>${source(e, e.paginas.casais)}`
     : `<p class="empty">Não identificado.</p>`}
   <div class="sec-head"><h2>Comissão de frente</h2></div>
-  <div class="reading" data-read="comissao" data-title="Comissão de frente · ${esc(e.nome)}">${toPara(reflow(e.ficha.comissao))}</div>
-  ${source(e, e.paginas.comissao)}`;
+  ${e.ficha.comissao && e.ficha.comissao.length ? `<div class="reading" data-read="comissao" data-title="Comissão de frente · ${esc(e.nome)}">${toPara(reflow(e.ficha.comissao))}</div>
+  ${source(e, e.paginas.comissao)}` : `<p class="empty">Não identificado.</p>`}`;
 }
 function reflow(lines) {
   // junta linhas quebradas (fichas técnicas) mantendo rótulos curtos
   const out = []; let cur = "";
-  for (const l of lines) {
+  for (const l of lines || []) {
     if (!cur) cur = l; else cur += " " + l;
     if (l.length < 75 || /[.!?:]$/.test(l)) { out.push(cur); cur = ""; }
   }
@@ -2226,19 +2232,51 @@ $("#temaBtn").onclick = () => {
 };
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", e => { if (!localStorage.getItem("aa.tema")) aplicaTema(e.matches ? "escuro" : "claro"); });
 
+/* busca: escolas, anos, enredos e carnavalescos de todos os carnavais (data/busca.json), alas e alegorias do ano aberto,
+   e letras dos sambas de todos os anos (data/busca-sambas.json, carregado só quando a pessoa digita) */
+let buscaGlobal = null, buscaSambas = null;
+const rotuloChave = a => `${cidadeDe(a).competicoes[compIdx(a)].nome}${cidadeDe(a).slug === "sp" ? " de SP" : " do Rio"} · ${anoNum(a)}`;
 $("#searchBtn").onclick = async () => {
   const dlg = $("#searchDlg"); dlg.showModal(); $("#searchInput").focus();
-  if (!searchIndex || searchIndex.year !== year) { $("#searchResults").innerHTML = `<p class="muted">Carregando índice…</p>`; searchIndex = { year, items: await buildIndex() }; doSearch(); }
+  if (!buscaGlobal) buscaGlobal = getJSON("data/busca.json").catch(() => []);
+  if (!searchIndex || searchIndex.year !== year) { $("#searchResults").innerHTML = `<p class="muted">Carregando índice…</p>`;
+    const [items] = await Promise.all([buildIndex().catch(() => []), buscaGlobal]); searchIndex = { year, items }; }
+  doSearch();
 };
-function doSearch() {
+function trecho(x, q) {
+  const i = fold(x).indexOf(q); if (i < 0) return "";
+  const sn = x.slice(Math.max(0, i - 50), i + q.length + 70);
+  return esc(sn).replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), m => `<mark>${m}</mark>`);
+}
+async function doSearch() {
   const q = fold($("#searchInput").value.trim());
-  if (q.length < 2) { $("#searchResults").innerHTML = `<p class="muted small">Digite ao menos 2 letras. Ex.: “baianas”, “Exu”, “abre-alas”, “Ney Matogrosso”.</p>`; return; }
-  const res = searchIndex.items.filter(it => fold(it.x).includes(q)).slice(0, 60);
-  $("#searchResults").innerHTML = res.map(r => {
-    const fx = fold(r.x), i = fx.indexOf(q); const snip = i >= 0 ? r.x.slice(Math.max(0, i - 50), i + q.length + 70) : "";
-    const hi = esc(snip).replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), m => `<mark>${m}</mark>`);
-    return `<a href="${r.href}"><strong>${esc(r.t)}</strong><small>${esc(r.sub)}</small>${snip ? `<small>…${hi}…</small>` : ""}</a>`;
-  }).join("") || `<p class="muted">Nada encontrado.</p>`;
+  if (q.length < 2) { $("#searchResults").innerHTML = `<p class="muted small">Digite ao menos 2 letras. Ex.: “Portela”, “Exu”, “1984”, “abre-alas”, “Rosa Magalhães”.</p>`; return; }
+  const G = await buscaGlobal || [], novo = (x, y) => +anoNum(y[0]) - +anoNum(x[0]);
+  const item = (href, t, sub, sn) => `<a href="${href}"><strong>${esc(t)}</strong><small>${esc(sub)}</small>${sn ? `<small>…${sn}…</small>` : ""}</a>`;
+  const grupo = (tit, lista) => lista.length ? `<p class="busca-grupo">${tit}</p>${lista.join("")}` : "";
+  /* escolas (uma por cidade) */
+  const vistas = new Set(), escolas = [];
+  for (const [a, slug, nome] of [...G].sort(novo)) { const sp = cidadeDe(a).slug === "sp", k = slug + sp;
+    if (vistas.has(k) || !fold(nome).includes(q)) continue; vistas.add(k);
+    escolas.push(item(`#/escola/${slug}${sp ? "/sp" : ""}`, nome, `Escola · ${sp ? "São Paulo" : "Rio de Janeiro"}`)); }
+  /* anos */
+  const anos = /^\d{4}$/.test(q) ? (await getJSON("data/anos.json")).filter(a => anoNum(a) === q).map(a => item(`#/${a}`, `Carnaval ${q}`, rotuloChave(a))) : [];
+  /* enredos e carnavalescos */
+  const enredos = G.filter(([, , , en, cv]) => fold(en).includes(q) || fold(cv).includes(q)).sort(novo).slice(0, 40)
+    .map(([a, slug, nome, en, cv]) => item(`#/${a}/${slug}`, en || nome, `${nome} · ${rotuloChave(a)}${cv && fold(cv).includes(q) ? ` · ${cv}` : ""}`));
+  /* alas, alegorias e casais do ano aberto */
+  const doAno = (searchIndex ? searchIndex.items : []).filter(it => it.sub !== "Escola" && !/^Samba-enredo/.test(it.t) && fold(it.x).includes(q)).slice(0, 30)
+    .map(r => item(r.href, r.t, r.sub, trecho(r.x, q)));
+  /* sambas */
+  if (!buscaSambas && q.length >= 3) buscaSambas = getJSON("data/busca-sambas.json").catch(() => []);
+  const lim = (await Promise.race([buscaSambas || Promise.resolve(null), new Promise(r => setTimeout(r, 30))])) || null;
+  const sambas = lim ? lim.filter(([, , l]) => fold(l).includes(q)).sort(novo).slice(0, 30).map(([a, slug, l]) => {
+    const g = G.find(x => x[0] === a && x[1] === slug); return item(`#/${a}/${slug}/samba`, `Samba de ${g ? g[2] : slug}`, rotuloChave(a), trecho(l, q)); }) : [];
+  $("#searchResults").innerHTML = (grupo("Escolas", escolas.slice(0, 12)) + grupo("Carnavais", anos) + grupo("Enredos e carnavalescos", enredos)
+    + grupo(`Alas e alegorias de ${anoNum(year)}`, doAno) + grupo("Sambas-enredo", sambas))
+    || (buscaSambas && !lim ? `<p class="muted">Procurando nos sambas…</p>` : `<p class="muted">Nada encontrado.</p>`);
+  /* quando as letras chegarem, refaz a busca com elas */
+  if (buscaSambas && !lim) buscaSambas.then(() => { if (fold($("#searchInput").value.trim()) === q) doSearch(); });
 }
 $("#searchInput").addEventListener("input", () => searchIndex && doSearch());
 $("#searchResults").addEventListener("click", ev => { if (ev.target.closest("a")) $("#searchDlg").close(); });

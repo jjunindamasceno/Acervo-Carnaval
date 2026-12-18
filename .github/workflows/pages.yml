@@ -20,6 +20,8 @@ jobs:
         run: |
           pip install -q pillow
           python3 tools/paginas.py site
+          python3 tools/opcionais.py site
+          python3 tools/busca.py site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
