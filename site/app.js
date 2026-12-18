@@ -1374,13 +1374,14 @@ async function renderEstatisticas(anos) {
   const hists = await Promise.all([getJSON("data/historico-rj.json").catch(() => ({})), getJSON("data/historico-sp.json").catch(() => ({}))]);
   document.title = "Estatísticas · Acervo Carnaval";
   clearSchoolColors();
-  /* nome, cores e escudo: do carnaval mais recente da escola no acervo */
-  const infoDe = async (slug, cid) => {
-    const chaves = anos.filter(a => (cid === "sp" ? /^sp-(a1-)?\d{4}$/ : /^(ouro-)?\d{4}$/).test(a)).sort((x, y) => anoNum(y) - anoNum(x));
-    const esc_ = chaves.map(a => (imgs[a] || {})[slug] && imgs[a][slug].escudo).find(Boolean);
+  /* nome, cores e escudo: do carnaval mais recente da escola no acervo (historico-<cidade>.json já traz nome e cores) */
+  const chavesDe = { rj: anos.filter(a => /^(ouro-)?\d{4}$/.test(a)).sort((x, y) => anoNum(y) - anoNum(x)), sp: anos.filter(a => /^sp-(a1-)?\d{4}$/.test(a)).sort((x, y) => anoNum(y) - anoNum(x)) };
+  const infoDe = (slug, cid) => {
+    const esc_ = chavesDe[cid].map(a => (imgs[a] || {})[slug] && imgs[a][slug].escudo).find(Boolean);
     const h = (hists[cid === "sp" ? 1 : 0][slug] || {});
-    for (const a of chaves) { const ix = await getJSON(`data/${a}/index.json`).catch(() => null); const e = ix && ix.noites.flatMap(n => n.escolas).find(x => x.slug === slug); if (e) return { nome: e.nome, cores: e.cores, escudo: esc_ }; }
-    return { nome: h.n || slug, cores: null, escudo: esc_ };
+    if (h.n) return { nome: h.n, cores: h.co || null, escudo: esc_ };
+    /* campeã antiga sem carnaval no acervo (ex.: brasil-de-santos): nome a partir do endereço */
+    return { nome: slug.split("-").map((w, i) => i && /^(d[aeo]s?|e)$/.test(w) ? w : w[0].toUpperCase() + w.slice(1)).join(" "), cores: null, escudo: esc_ };
   };
   const bloco = async (tit, cid, titulo) => {
     const ord = Object.entries(tit.escolas).map(([s, l]) => [s, l.length]).filter(x => x[1] > 0).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));

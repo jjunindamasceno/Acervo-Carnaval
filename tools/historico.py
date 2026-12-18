@@ -19,6 +19,13 @@ for cid, pref in (("rj", lambda a: not a.startswith("sp-")), ("sp", lambda a: a.
                 if c.get("pos") == 1 or c.get("campea") or c.get("dividido"): r["c"] = 1
                 if c.get("rebaixada"): r["r"] = 1
                 if ix.get("previa"): r["pv"] = 1
-                H.setdefault(e["slug"], {"n": e["nome"], "l": []})["l"].append(r)
+                h = H.setdefault(e["slug"], {"n": e["nome"], "l": []})
+                h["l"].append(r)
+                # nome e cores do carnaval mais recente (a tela de estatísticas usa sem abrir o índice de cada ano)
+                ano = int(a.split("-")[-1])
+                if ano >= h.get("_a", 0):
+                    h["_a"] = ano; h["n"] = e["nome"]
+                    if e.get("cores"): h["co"] = e["cores"]
+    for h in H.values(): h.pop("_a", None)
     json.dump(H, open(os.path.join(D, f"historico-{cid}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     print(cid, len(H), "escolas", sum(len(v["l"]) for v in H.values()), "participações")
