@@ -6,6 +6,12 @@
    que contém todo o desenho e grava em data/escudo-k.json o fator k:
    largura da caixa da imagem / diâmetro útil do disco. Escudo redondo
    tem k perto de 1 (ocupa o disco inteiro); escudo quadrado, perto de 0,71.
+3. Classifica o jeito de mostrar no topo (campo m):
+   "l" livre: fundo transparente; o site mostra sem disco se as cores da
+       borda do desenho (campo p) contrastam com a cor do topo da escola;
+   "d" disco: fundo branco liso, o desenho vai no disco branco;
+   "c" cartão: fundo próprio colorido ou foto; vai inteiro num cartão de
+       cantos arredondados, sem recorte.
 Idempotente: rodar de novo não corta nada que já foi cortado.
 """
 import glob, json, math, os
@@ -34,7 +40,7 @@ def mascara(im):
     ref = fundo_opaco[0] if len(fundo_opaco) >= 3 else None
     def eh_desenho(c):
         if c[3] < 40: return False
-        if ref is not None and abs(c[0]-ref[0]) + abs(c[1]-ref[1]) + abs(c[2]-ref[2]) < 45: return False
+        if ref is not None and abs(c[0]-ref[0]) + abs(c[1]-ref[1]) + abs(c[2]-ref[2]) < 24: return False
         return True
     return im, [[eh_desenho(px[x, y]) for x in range(w)] for y in range(h)], ref
 
@@ -60,8 +66,34 @@ def main():
             im.save(p, "WEBP", quality=90, method=6) if p.endswith(".webp") else im.save(p)
             print("cortado", c, f"{x1-x0}x{y1-y0}")
         cx, cy = w / 2, h / 2
-        r = max((math.hypot(x + .5 - cx, y + .5 - cy) for y in range(0, h, 2) for x in range(0, w, 2) if m[y][x]), default=1)
-        ks[c] = round(min(1.0, max(w, h) / (2 * r)), 3)
+        r = max((math.hypot(x + .5 - cx, y + .5 - cy) for y in range(h) for x in range(w) if m[y][x]), default=1)
+        k = round(min(1.0, max(w, h) / (2 * r)), 3)
+        px = im.load()
+        transp = sum(px[x, y][3] < 40 for x, y in [(0, 0), (w-1, 0), (0, h-1), (w-1, h-1)]) >= 3
+        branco = ref is not None and min(ref[:3]) > 225
+        if transp:
+            modo = "l"
+            # cores da borda externa do desenho (o que encosta no fundo do topo)
+            cont = {}
+            for y in range(1, h - 1):
+                for x in range(1, w - 1):
+                    if px[x, y][3] >= 128 and min(px[x-1, y][3], px[x+1, y][3], px[x, y-1][3], px[x, y+1][3]) < 128:
+                        q = tuple(min(255, (v // 32) * 32 + 16) for v in px[x, y][:3])
+                        cont[q] = cont.get(q, 0) + 1
+            def paleta(cont):
+                tot = sum(cont.values()) or 1
+                pal = sorted(cont.items(), key=lambda kv: -kv[1])[:8]
+                return [["#%02x%02x%02x" % q, round(n / tot, 2)] for q, n in pal if n / tot >= .03]
+            # cores do desenho inteiro (massa de cor parecida com o fundo também some)
+            area = {}
+            for y in range(0, h, 2):
+                for x in range(0, w, 2):
+                    if px[x, y][3] >= 128:
+                        q = tuple(min(255, (v // 32) * 32 + 16) for v in px[x, y][:3])
+                        area[q] = area.get(q, 0) + 1
+            ks[c] = {"k": k, "m": "l", "p": paleta(cont), "a": paleta(area)}
+        else:
+            ks[c] = {"k": k, "m": "d" if branco else "c"}
     json.dump(ks, open(os.path.join(SITE, "data/escudo-k.json"), "w"), separators=(",", ":"), sort_keys=True)
     print(len(ks), "escudos medidos")
 
