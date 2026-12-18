@@ -37,7 +37,7 @@ for noite in idx["noites"]:
                 nome = f"{ANO}-{e['slug']}-{sec}.mp3"
                 out_rel, out = BASE + nome, os.path.join(OUT_DIR, nome)
                 feito = manifest.get(e["slug"], {}).get(sec, {})
-                if feito.get("voz") == VOZ and feito.get("src") == out_rel: continue
+                if feito.get("voz") == VOZ and feito.get("src"): continue  # já existe (em qualquer release)
             else:
                 out_rel = f"audio/{ANO}/{e['slug']}/{sec}.mp3"
                 out = os.path.join(SITE, out_rel)

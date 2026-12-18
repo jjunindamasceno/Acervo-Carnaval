@@ -2,6 +2,9 @@ name: Gerar narrações (áudio)
 # Gera os MP3 das sinopses e justificativas com Kokoro (voz pm_alex), um ano por job,
 # e guarda os arquivos como anexos da release "narracoes" (fora do site, que tem limite de 1 GB).
 on:
+  push:
+    branches: [main]
+    paths: [".github/narracoes.txt"]
   workflow_dispatch:
     inputs:
       anos:
@@ -9,7 +12,7 @@ on:
         default: "2025 2024 2023 2022 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007"
       tag:
         description: "Release que guarda os MP3 (cada release aceita até 1000 arquivos)"
-        default: "narracoes"
+        default: "narracoes-2"
 permissions:
   contents: write
   actions: write
@@ -17,7 +20,7 @@ concurrency:
   group: narracoes
   cancel-in-progress: false
 env:
-  TAG: ${{ inputs.tag }}
+  TAG: ${{ inputs.tag || 'narracoes-2' }}
 jobs:
   preparar:
     runs-on: ubuntu-latest
@@ -26,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - id: m
-        run: echo "anos=$(echo '${{ inputs.anos }}' | python3 -c 'import sys,json;print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"
+        run: echo "anos=$( (if [ -n '${{ inputs.anos }}' ]; then echo '${{ inputs.anos }}'; else grep -v '^#' .github/narracoes.txt; fi) | python3 -c 'import sys,json;print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"
       - name: Release que guarda os áudios
         env:
           GH_TOKEN: ${{ github.token }}
@@ -62,7 +65,7 @@ jobs:
       - name: Gerar ${{ matrix.ano }}
         env:
           AUDIO_OUT: out
-          AUDIO_BASE: https://github.com/${{ github.repository }}/releases/download/${{ inputs.tag }}/
+          AUDIO_BASE: https://github.com/${{ github.repository }}/releases/download/${{ env.TAG }}/
         run: mkdir -p out && python tools/gerar_audio.py kmodel/kokoro-v1.0.onnx kmodel/voices-v1.0.bin site ${{ matrix.ano }}
       - name: Enviar MP3 para a release
         env:

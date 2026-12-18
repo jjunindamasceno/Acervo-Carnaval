@@ -2174,6 +2174,7 @@ function wirePanel(e, tab, panel) {
   });
   const fmt = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min` : `${Math.max(1, Math.round(sec / 60))} min`;
   $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()}</span>`; b.title = "Narração com voz de IA"; } else b.remove(); });
+  const prim = $("[data-listen]", panel); if (prim) tts.prepara(e.audio[prim.dataset.listen]);
   const f = $("#cardFilter", panel);
   if (f) f.addEventListener("input", () => {
     const q = f.value.trim().toLowerCase(); let n = 0;
@@ -2191,17 +2192,29 @@ const tts = (() => {
   const supported = !!synth && "SpeechSynthesisUtterance" in window;
   let mode = "speech";
   const au = new Audio(); au.preload = "auto";
-  let aEls = [], aMarks = [], aIdx = -1;
+  let aEls = [], aMarks = [], aIdx = -1, aEntry = null, aRetry = 0;
+  // o link assinado do arquivo expira; se o áudio falhar no meio, recarrega e volta ao mesmo ponto
+  au.addEventListener("error", () => {
+    if (mode !== "audio" || !aEntry || aRetry > 2) return;
+    aRetry++; const t = au.currentTime || 0, tocar = playing;
+    au.src = aEntry.src + (aEntry.src.includes("?") ? "&" : "?") + "r=" + aRetry;
+    au.addEventListener("loadedmetadata", () => { au.currentTime = t; if (tocar) au.play().catch(() => {}); }, { once: true });
+    au.load();
+  });
+  au.addEventListener("playing", () => { aRetry = 0; });
   const mmss = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
   function playAudio(entry, block, t, k, startPara = 0) {
-    if (mode === "audio" && key === k && !isNaN(startPara) && startPara === 0 && au.src.endsWith(entry.src) && queue.length === 0) { playing ? pause() : resume(); return; }
+    if (mode === "audio" && key === k && !isNaN(startPara) && startPara === 0 && aEntry === entry && queue.length === 0) { playing ? pause() : resume(); return; }
     if (mode === "speech") stopSpeech();
     mode = "audio"; queue = []; key = k; title = t;
     aEls = $$("p", block); aMarks = entry.marks; aIdx = -1;
-    if (!au.src.endsWith(entry.src)) au.src = entry.src;
+    if (aEntry !== entry) au.src = entry.src;
     au.playbackRate = rate;
-    const go = () => { au.currentTime = aMarks[startPara] || 0; au.play().catch(() => {}); };
-    au.readyState >= 1 ? go() : au.addEventListener("loadedmetadata", go, { once: true });
+    // play() precisa ser chamado já no toque: o Safari do iPhone recusa play() feito depois, num evento.
+    const alvo = aMarks[startPara] || 0; aEntry = entry;
+    if (au.readyState >= 1) au.currentTime = alvo;
+    else if (alvo) au.addEventListener("loadedmetadata", () => { au.currentTime = alvo; }, { once: true });
+    au.play().catch((er) => { if (er && er.name === "NotAllowedError") { playing = false; paint(); } });
     player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true; $(".player-kicker").textContent = "Ouvindo";
     playing = true; paint();
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Acervo Carnaval · narração" });
@@ -2311,6 +2324,8 @@ const tts = (() => {
     else { while (i > 0 && queue[i - 1].el === curEl) i--; if (i > 0) { const prevEl = queue[i - 1].el; i--; while (i > 0 && queue[i - 1].el === prevEl) i--; } }
     pos = Math.max(0, Math.min(i, queue.length - 1)); stopSpeech(); playing = true; speakCurrent(); paint();
   }
+  // carrega só o cabeçalho do primeiro áudio da aba, para o play responder na hora
+  function prepara(entry) { if (!entry || playing || mode === "audio" || aEntry === entry) return; au.preload = "metadata"; au.src = entry.src; aEntry = entry; }
   function finish() { playing = false; paint(); $("#playerBar").style.width = "100%"; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); }
   function close() { au.pause(); mode = "speech"; stopSpeech(); playing = false; queue = []; player.hidden = true; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); paint(); }
   function paint() {
@@ -2335,7 +2350,7 @@ const tts = (() => {
     for (const [k2, fn] of Object.entries(h)) { try { navigator.mediaSession.setActionHandler(k2, fn); } catch (_) {} }
   }
   return {
-    playBlocks, playAudio, get active() { return playing || queue.length > 0 || mode === "audio"; },
+    playBlocks, playAudio, prepara, get active() { return playing || queue.length > 0 || mode === "audio"; },
     detachView() {
       if (mode === "audio") { aEls = []; return; } // áudio continua tocando ao trocar de aba
       if (queue.length && !document.contains(queue[pos]?.el)) close();
