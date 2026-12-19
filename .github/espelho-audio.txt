@@ -1,14 +1,30 @@
 endereco=https://acervo-carnaval-audio.pages.dev/
 arquivos=1452
-teste=1935-depois-eu-digo-sinopse.mp3 522 content-type: text/plain; charset=UTF-8
-quando=2026-12-19T05:33:06Z
+teste=1935-depois-eu-digo-sinopse.mp3 200 content-type: audio/mpeg
+quando=2026-12-19T05:35:06Z
 --- fim do log da publicação ---
-npm warn deprecated rollup-plugin-inject@3.0.2: This package has been deprecated and is no longer maintained. Please use @rollup/plugin-inject.
-npm warn deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
+Uploading... (813/1453)
+Uploading... (835/1453)
+Uploading... (858/1453)
+Uploading... (880/1453)
+Uploading... (904/1453)
+Uploading... (928/1453)
+Uploading... (954/1453)
+Uploading... (979/1453)
+Uploading... (1006/1453)
+Uploading... (1033/1453)
+Uploading... (1063/1453)
+Uploading... (1091/1453)
+Uploading... (1123/1453)
+Uploading... (1159/1453)
+Uploading... (1193/1453)
+Uploading... (1233/1453)
+Uploading... (1290/1453)
+Uploading... (1340/1453)
+Uploading... (1384/1453)
+Uploading... (1453/1453)
+✨ Success! Uploaded 1453 files (122.67 sec)
 
-✘ [ERROR] Error: Pages only supports files up to 25 MiB in size
-
-  2002-imperio-serrano-sinopse.mp3 is 41.1 MiB in size
-
-
-🪵  Logs were written to "/home/runner/.config/.wrangler/logs/wrangler-2026-12-19_05-32-28_561.log"
+✨ Uploading _headers
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://c4d8aa1a.acervo-carnaval-audio.pages.dev
