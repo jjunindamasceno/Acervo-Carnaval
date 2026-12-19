@@ -41,8 +41,13 @@ jobs:
       - name: Publicar no Cloudflare Pages
         if: env.OK == '1'
         run: |
-          npx -y wrangler@3 pages project create "$PROJETO" --production-branch main 2>/dev/null || true
-          npx -y wrangler@3 pages deploy pub --project-name "$PROJETO" --branch main --commit-dirty=true
+          API="https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/pages/projects"
+          H="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
+          if [ "$(curl -s -H "$H" "$API/$PROJETO" | jq -r .success)" != "true" ]; then
+            curl -s -X POST -H "$H" -H "Content-Type: application/json" "$API" -d "{\"name\":\"$PROJETO\",\"production_branch\":\"main\"}" | jq -c '{success, errors}' | tee /tmp/w.log
+          fi
+          set -o pipefail
+          npx -y wrangler@3 pages deploy pub --project-name "$PROJETO" --branch main --commit-dirty=true 2>&1 | tee -a /tmp/w.log
       - name: Conferir e anotar
         if: always() && env.OK == '1'
         run: |
@@ -52,6 +57,8 @@ jobs:
           tipo=$(curl -sI -m 30 "https://$PROJETO.pages.dev/$f" | grep -i -E '^content-type' | tr -d '\r' || true)
           cod=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "https://$PROJETO.pages.dev/$f" || true)
           printf 'endereco=https://%s.pages.dev/\narquivos=%s\nteste=%s %s %s\nquando=%s\n' "$PROJETO" "$n" "$f" "$cod" "$tipo" "$(date -u +%FT%TZ)" > .github/espelho-audio.txt
+          echo "--- fim do log da publicação ---" >> .github/espelho-audio.txt
+          tail -25 /tmp/w.log 2>/dev/null | grep -v -i -E 'token|bearer' | sed 's/\x1b\[[0-9;]*m//g' >> .github/espelho-audio.txt || true
           cat .github/espelho-audio.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
