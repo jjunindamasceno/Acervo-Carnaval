@@ -8,7 +8,7 @@ Marcos: 40, 30, 20, 10, 3, 2 e 1 dia antes, e o próprio dia ("É hoje o dia da 
                                          precisa de ONESIGNAL_APP_ID e ONESIGNAL_REST_KEY no ambiente"""
 import json, os, re, sys, datetime as dt, urllib.request
 SITE = os.path.join(os.path.dirname(__file__), '..', 'site')
-URL = 'https://jjunindamasceno.github.io/Acervo-Carnaval/'
+URL = 'https://acervo-carnaval.pages.dev/'
 MARCOS = [40, 30, 20, 10, 3, 2, 1, 0]
 CIDADES = {'rj': {'nome': 'Rio', 'chave': '{}', 'local': 'a Sapucaí', 'arq': 'lembretes-rio.ics'},
            'sp': {'nome': 'São Paulo', 'chave': 'sp-{}', 'local': 'o Anhembi', 'arq': 'lembretes-sp.ics'}}

@@ -14,7 +14,7 @@ except ImportError:
     Image = None
 
 SITE = sys.argv[1] if len(sys.argv) > 1 else "site"
-URL = os.environ.get("SITE_URL", "https://jjunindamasceno.github.io/Acervo-Carnaval/")
+URL = os.environ.get("SITE_URL", "https://acervo-carnaval.pages.dev/")
 RX = re.compile(r"^(?:ouro-|sp-a1-|sp-)?\d{4}$")
 esc = lambda s: html.escape(str(s or ""), quote=True)
 
