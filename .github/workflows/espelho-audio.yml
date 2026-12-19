@@ -3,12 +3,15 @@ name: Espelho das narrações (Cloudflare Pages)
 # como audio/mpeg (o GitHub entrega como "arquivo para baixar", e o Safari do iPhone demora ou não toca).
 # Precisa dos segredos CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID. Roda sozinho depois de cada geração de narrações.
 on:
+  push:
+    branches: [main]
+    paths: [".github/espelho.txt"]
   workflow_dispatch:
   workflow_run:
     workflows: ["Gerar narrações (áudio)"]
     types: [completed]
 permissions:
-  contents: read
+  contents: write
 jobs:
   espelhar:
     runs-on: ubuntu-latest
@@ -23,23 +26,36 @@ jobs:
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then echo "::warning::Faltam os segredos do Cloudflare; nada a fazer."; exit 0; fi
           echo "OK=1" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        if: env.OK == '1'
       - name: Baixar os MP3 das releases
         if: env.OK == '1'
         run: |
-          mkdir -p pub
+          mkdir -p pub && cd pub
           for t in $(gh release list -R "$GITHUB_REPOSITORY" --limit 50 --json tagName -q '.[].tagName' | grep '^narracoes'); do
-            gh release download "$t" -R "$GITHUB_REPOSITORY" -D pub -p '*.mp3' --skip-existing
+            gh release download "$t" -R "$GITHUB_REPOSITORY" -D . -p '*.mp3' --skip-existing
           done
-          ls pub | wc -l; du -sh pub
-          printf '/*.mp3\n  Content-Type: audio/mpeg\n  Cache-Control: public, max-age=31536000, immutable\n  Access-Control-Allow-Origin: *\n' > pub/_headers
-          echo "Narrações do Acervo Carnaval" > pub/index.html
+          ls | wc -l; du -sh .
+          printf '/*.mp3\n  Content-Type: audio/mpeg\n  Cache-Control: public, max-age=31536000, immutable\n  Access-Control-Allow-Origin: *\n' > _headers
+          echo "Narrações do Acervo Carnaval" > index.html
       - name: Publicar no Cloudflare Pages
         if: env.OK == '1'
         run: |
           npx -y wrangler@3 pages project create "$PROJETO" --production-branch main 2>/dev/null || true
           npx -y wrangler@3 pages deploy pub --project-name "$PROJETO" --branch main --commit-dirty=true
-      - name: Conferir
-        if: env.OK == '1'
+      - name: Conferir e anotar
+        if: always() && env.OK == '1'
         run: |
+          sleep 20
           f=$(ls pub/*.mp3 | head -1 | xargs basename)
-          curl -sI "https://$PROJETO.pages.dev/$f" | grep -i -E "^HTTP|content-type"
+          n=$(ls pub/*.mp3 | wc -l)
+          tipo=$(curl -sI -m 30 "https://$PROJETO.pages.dev/$f" | grep -i -E '^content-type' | tr -d '\r' || true)
+          cod=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "https://$PROJETO.pages.dev/$f" || true)
+          printf 'endereco=https://%s.pages.dev/\narquivos=%s\nteste=%s %s %s\nquando=%s\n' "$PROJETO" "$n" "$f" "$cod" "$tipo" "$(date -u +%FT%TZ)" > .github/espelho-audio.txt
+          cat .github/espelho-audio.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/espelho-audio.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Espelho das narrações: conferência"
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs -q && git push && exit 0; sleep $((i*10)); done; exit 1

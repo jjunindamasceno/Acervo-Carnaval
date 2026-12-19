@@ -4,7 +4,7 @@ name: Publicar site no Cloudflare Pages
 on:
   push:
     branches: [main]
-    paths-ignore: [".github/cf-pages.txt", "docs/**"]
+    paths-ignore: [".github/*.txt", "docs/**"]
   workflow_dispatch:
 permissions:
   contents: write
