@@ -59,9 +59,9 @@ jobs:
         if: always() && env.OK == '1'
         run: |
           sleep 20
-          home=$(curl -s -o /dev/null -w '%{http_code}' "https://$SUB/" || true)
-          dado=$(curl -s -o /dev/null -w '%{http_code}' "https://$SUB/data/anos.json" || true)
-          tipo=$(curl -sI "https://$SUB/audio/intro/$(ls site/audio/intro | head -1)" | grep -i '^content-type' | tr -d '\r' || true)
+          home=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "https://$SUB/" || true)
+          dado=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "https://$SUB/data/anos.json" || true)
+          tipo=$(curl -sI -m 30 "https://$SUB/audio/intro/$(ls site/audio/intro | head -1)" | grep -i '^content-type' | tr -d '\r' || true)
           printf 'endereco=https://%s/\ninicio=%s\ndados=%s\naudio=%s\nerro=%s\nquando=%s\n' "$SUB" "$home" "$dado" "$tipo" "${ERRO:-}" "$(date -u +%FT%TZ)" > .github/cf-pages.txt
           cat .github/cf-pages.txt
           git config user.name "github-actions[bot]"
@@ -69,4 +69,4 @@ jobs:
           git add .github/cf-pages.txt
           git diff --cached --quiet && exit 0
           git commit -m "Cloudflare Pages: endereço e conferência"
-          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push && exit 0; sleep $((i*10)); done
+          for i in 1 2 3 4 5; do git pull --rebase --autostash -X theirs -q && git push && exit 0; sleep $((i*10)); done; exit 1
