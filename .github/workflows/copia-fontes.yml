@@ -28,8 +28,16 @@ jobs:
           TODOS='["pdf-liesa","pdf-outros","audio-sp","paginas-galeria","paginas-sasp","paginas-outros"]'
           # um push que só muda .github/copia-lotes.txt refaz apenas os lotes listados nele
           if [ "${{ github.event_name }}" = "push" ] && ! git diff --name-only HEAD~1 HEAD | grep -q '^tools/fontes.json$'; then
-            echo "lotes=$(grep -v '^#' .github/copia-lotes.txt | python3 -c 'import sys,json;print(json.dumps(sys.stdin.read().split()))')" >> "$GITHUB_OUTPUT"
+            # só aceita nomes de lote conhecidos (ignora comentários e palavras soltas)
+            echo "lotes=$(grep -v '^#' .github/copia-lotes.txt | TODOS="$TODOS" python3 -c 'import sys,json,os;t=json.loads(os.environ["TODOS"]);print(json.dumps([x for x in sys.stdin.read().split() if x in t]))')" >> "$GITHUB_OUTPUT"
           else echo "lotes=$TODOS" >> "$GITHUB_OUTPUT"; fi
+      - name: Apagar rascunhos de lotes que não existem
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for t in $(gh release list --limit 100 --json tagName -q '.[].tagName' | grep '^copia-'); do
+            case "${t#copia-}" in pdf-liesa|pdf-outros|audio-sp|paginas-galeria|paginas-sasp|paginas-outros) ;; *) gh release delete "$t" -y --cleanup-tag || true ;; esac
+          done
 
   copiar:
     needs: preparar
