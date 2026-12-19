@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Laerte Toporcov",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Era Uma Vez... no País da Felicidade",
- "carnavalesco": "",
+ "carnavalesco": "Maria Aparecida Urbano",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Di Galvão/ Raimundo/ Rochinha/ Cecília"
   ],
   "autores": "Di Galvão/ Raimundo/ Rochinha/ Cecília",
-  "interprete": "",
+  "interprete": "Carlão",
   "letra": [
    "Num reino governado com sabedoria",
    "Mora a felicidade",
@@ -90,5 +90,22 @@
  },
  "noite": "1982-02-21",
  "noiteNome": "Domingo, 21/02/1982",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

@@ -39,7 +39,7 @@ GRAFIAS_PRES = {
     "Eduardo Santos Teixeira": "Eduardo dos Santos Teixeira", "Padre Rosalvino Morán Viñayo": 'Rosalvino Moran Viñayo - "Padre Rosalvino"',
 }
 # o que não é uma pessoa (o site mostra como texto, sem link)
-NAO_PESSOA = re.compile(r"^(comiss[ãa]o de carnaval|departamento|de carnaval$|a turma|n[ãa]o informad)", re.I)
+NAO_PESSOA = re.compile(r"^(comiss[ãa]o de carnaval|departamento|diretoria|de carnaval$|a turma|n[ãa]o informad)", re.I)
 
 
 def partes(t):

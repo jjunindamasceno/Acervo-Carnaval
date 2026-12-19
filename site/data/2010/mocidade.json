@@ -961,7 +961,7 @@
    "Presidente da Ala dos Compositores: Total de Componentes da"
   ],
   "autores": "J.Giovanni, Zé Glória e Hugo Reis Jéferson Alves Rodrigues",
-  "interprete": "",
+  "interprete": "David do Pandeiro e Nêgo",
   "letra": [
    "Eu voltei ao Éden,",
    "Paraíso de verdade",
@@ -1295,5 +1295,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

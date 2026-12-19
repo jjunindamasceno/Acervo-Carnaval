@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Inocêncio Tobias (Mulata)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Ideval Anselmo"
   ],
   "autores": "Ideval Anselmo",
-  "interprete": "",
+  "interprete": "Osvaldo dos Santos",
   "letra": [
    "Raiou, o astro rei",
    "Saber não sei o que será o novo dia",
@@ -79,5 +79,17 @@
  },
  "noite": "1980-02-17",
  "noiteNome": "Domingo, 17/02/1980",
- "ordem": 12
+ "ordem": 12,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

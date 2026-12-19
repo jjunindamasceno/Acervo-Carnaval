@@ -2,7 +2,7 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Carlos Lima Porfírio",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -90,5 +90,12 @@
  },
  "noite": "2009-02-22",
  "noiteNome": "Domingo, 22/02/2009",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Laerte Toporcov",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Acaiaca - A Sacerdotisa do Sol",
- "carnavalesco": "",
+ "carnavalesco": "Derly Marques",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Bardal/ Bu/ Naur/ Rubão"
   ],
   "autores": "Bardal/ Bu/ Naur/ Rubão",
-  "interprete": "",
+  "interprete": "Rubão do Ipiranga",
   "letra": [
    "Oh! soberana endeusada",
    "Acaiaca, a bela princesa",
@@ -87,5 +87,22 @@
  },
  "noite": "1981-03-01",
  "noiteNome": "Domingo, 01/03/1981",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

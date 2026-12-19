@@ -792,7 +792,7 @@
    "Presidente da Ala dos Compositores: João Carlos"
   ],
   "autores": "Márcio das Camisas, Professor Elisio, Mariano Araújo e Robson Moratelli",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Vou falar da minha terra, ô, ô, ô",
    "Minha fonte de riqueza",
@@ -1074,5 +1074,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Grande_Rio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Grande Rio\""
+  }
+ }
 }

@@ -960,7 +960,7 @@
    "Presidente da Ala dos Compositores: Jane Garrido, Valter Alverca e Arlindão Matias"
   ],
   "autores": "Jorge do Batuke, Valtinho Botafogo, Rogério Lobo, Beto Aquino, Claudinho Oliveira, José Carlos, Zé Miranda, D´Souza e Araguaci",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Axé... sou eu",
    "Mestiça, morena de Angola, sou eu",
@@ -1338,5 +1338,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "São Paulo, Pátria Mia",
- "carnavalesco": "",
+ "carnavalesco": "Wágner Antônio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -90,5 +90,12 @@
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

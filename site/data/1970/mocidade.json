@@ -44,7 +44,7 @@
    "Compositores: Arsênio e Gibi"
   ],
   "autores": "Arsênio e Gibi",
-  "interprete": "",
+  "interprete": "Tião da Roça",
   "letra": [
    "Era uma vez",
    "Frase que traz felicidade",
@@ -101,5 +101,12 @@
  },
  "noite": "1970-02-08",
  "noiteNome": "Domingo, 08/02/1970",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Carlos Alberto Caetano (Seo Carlão)",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "Moço de Prata, Vitória-régia no Carnaval",
- "carnavalesco": "",
+ "carnavalesco": "Nery Balmaceda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: COMPOSITORES: Clidinho/ Ilhão/ Paulo Casa Verde"
   ],
   "autores": "COMPOSITORES: Clidinho/ Ilhão/ Paulo Casa Verde",
-  "interprete": "",
+  "interprete": "Favela",
   "letra": [
    "O amor dos amores com a lenda da flor",
    "Quero exaltar 25 anos de esplendor.",
@@ -66,5 +66,22 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

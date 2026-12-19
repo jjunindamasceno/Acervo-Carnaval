@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Pernambuco, Leão do Norte",
- "carnavalesco": "",
+ "carnavalesco": "Édson Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Armando/ Miguelzinho da Vila/ Pilica/ Milton Filé/ Lume/ Ricardo"
   ],
   "autores": "Armando/ Miguelzinho da Vila/ Pilica/ Milton Filé/ Lume/ Ricardo",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [
    "Recordar",
    "O heróico despertar",
@@ -92,5 +92,17 @@
  },
  "noite": "1987-02-28",
  "noiteNome": "Sábado, 28/02/1987",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

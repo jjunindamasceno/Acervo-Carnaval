@@ -28,7 +28,7 @@
    "Compositores: Joel, Bigo e Francisco"
   ],
   "autores": "Joel, Bigo e Francisco",
-  "interprete": "",
+  "interprete": "Adilsinho",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -53,5 +53,12 @@
  },
  "noite": "1987-02-27",
  "noiteNome": "Sexta-feira, 27/02/1987",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Em_Cima_da_Hora_%28Rio_de_Janeiro%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Em Cima da Hora (Rio de Janeiro)\""
+  }
+ }
 }

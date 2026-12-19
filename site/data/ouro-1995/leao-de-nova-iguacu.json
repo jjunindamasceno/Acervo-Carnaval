@@ -29,7 +29,7 @@
    "Compositores: Guilherme, Menilson, Juarez e Feijão"
   ],
   "autores": "Guilherme, Menilson, Juarez e Feijão",
-  "interprete": "",
+  "interprete": "Jairo Bráulio",
   "letra": [
    "Oh, sublime luz da inspiração",
    "Vem lampejando poesia",
@@ -80,5 +80,12 @@
  },
  "noite": "1995-02-24",
  "noiteNome": "Sexta-feira, 24/02/1995",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_de_Nova_Igua%C3%A7u",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leão de Nova Iguaçu\""
+  }
+ }
 }

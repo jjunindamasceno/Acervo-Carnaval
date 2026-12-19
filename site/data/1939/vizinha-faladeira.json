@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Branca de Neve e os sete anões",
- "carnavalesco": "",
+ "carnavalesco": "Irmãos Garrido",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -50,5 +50,12 @@
  },
  "noite": "1939-02-19",
  "noiteNome": "Domingo, 19/02/1939",
- "ordem": 30
+ "ordem": 30,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vizinha_Faladeira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vizinha Faladeira\""
+  }
+ }
 }

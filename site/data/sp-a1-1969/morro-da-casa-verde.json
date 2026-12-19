@@ -2,13 +2,13 @@
  "nome": "Morro da Casa Verde",
  "slug": "morro-da-casa-verde",
  "nomeLivro": "Morro da Casa Verde",
- "presidente": "",
+ "presidente": "José Narciso Nazaré (Zezinho do Banjo)",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
  ],
  "enredo": "Ouro Branco",
- "carnavalesco": "",
+ "carnavalesco": "Talismã",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -51,5 +51,17 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

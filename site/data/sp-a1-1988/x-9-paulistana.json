@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "São Saruê",
- "carnavalesco": "",
+ "carnavalesco": "J. Muniz Júnior",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -87,5 +87,12 @@
  },
  "noite": "1988-02-14",
  "noiteNome": "Domingo, 14/02/1988",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/X-9_Paulistana",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"X-9 Paulistana\""
+  }
+ }
 }

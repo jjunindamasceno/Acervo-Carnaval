@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Walter Guaríglio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "Quem não Arrisca não Petisca",
- "carnavalesco": "",
+ "carnavalesco": "Raul Diniz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Carlinhos/ Zelão/ Ideval"
   ],
   "autores": "Carlinhos/ Zelão/ Ideval",
-  "interprete": "",
+  "interprete": "Bernadete",
   "letra": [
    "Ô batuqueiro",
    "Segure o samba que a Peruche vem mostrar",
@@ -86,5 +86,22 @@
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

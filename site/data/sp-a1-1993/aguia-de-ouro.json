@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Identidade Brasil (Resgate da Identidade Cultural)",
- "carnavalesco": "",
+ "carnavalesco": "Cuca",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -93,5 +93,12 @@
  },
  "noite": "1993-02-21",
  "noiteNome": "Domingo, 21/02/1993",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

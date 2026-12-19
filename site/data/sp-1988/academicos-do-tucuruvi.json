@@ -28,7 +28,7 @@
    "Compositores: Pixuca/ Ló do Cavaco"
   ],
   "autores": "Pixuca/ Ló do Cavaco",
-  "interprete": "",
+  "interprete": "Djalma Pires",
   "letra": [
    "Da alegria eu sou o rei",
    "Mas me cansei da mordomia",
@@ -89,5 +89,12 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tucuruvi",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tucuruvi\""
+  }
+ }
 }

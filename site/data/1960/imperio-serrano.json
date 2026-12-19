@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Medalhas e brasões",
- "carnavalesco": "",
+ "carnavalesco": "Direção de carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Silas de Oliveira e Mano Décio"
   ],
   "autores": "Silas de Oliveira e Mano Décio",
-  "interprete": "",
+  "interprete": "Abílio Martins",
   "letra": [
    "Esta brilhante página",
    "Da nossa história militar",
@@ -87,5 +87,17 @@
  },
  "noite": "1960-02-28",
  "noiteNome": "Domingo, 28/02/1960",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

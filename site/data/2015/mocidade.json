@@ -909,7 +909,7 @@
    "Presidente da Ala dos Compositores: Domenil"
   ],
   "autores": "Ricardo Mendonça, Tio Bira, Anderson Viana e Lúcio Naval",
-  "interprete": "",
+  "interprete": "Bruno Ribas",
   "letra": [
    "Você, o que faria",
    "Se o mundo fosse acabar",
@@ -1205,5 +1205,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2015/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2015/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

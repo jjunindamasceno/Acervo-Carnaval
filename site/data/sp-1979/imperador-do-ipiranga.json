@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Laerte Toporcov",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Homenagem em Forma de Samba - Sílvio Santos",
- "carnavalesco": "",
+ "carnavalesco": "Laerte Toporcov",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Criolé",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,22 @@
  },
  "noite": "1979-02-25",
  "noiteNome": "Domingo, 25/02/1979",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

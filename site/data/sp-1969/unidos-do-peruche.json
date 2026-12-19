@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Carlos Alberto Caetano (Seo Carlão)",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "História da Casa Verde",
- "carnavalesco": "",
+ "carnavalesco": "Geraldo Filme",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: COMPOSITORES: Narciso Lobo/ Geraldo Filme"
   ],
   "autores": "COMPOSITORES: Narciso Lobo/ Geraldo Filme",
-  "interprete": "",
+  "interprete": "Tunicão",
   "letra": [
    "Ao reviver a história, uma era de glória",
    "No tempo do Brasil colonial",
@@ -83,5 +83,22 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

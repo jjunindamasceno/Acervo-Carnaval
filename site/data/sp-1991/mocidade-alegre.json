@@ -8,7 +8,7 @@
   "#0b7a3b"
  ],
  "enredo": "A História se Repete",
- "carnavalesco": "",
+ "carnavalesco": "Renato Cabral",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -92,5 +92,12 @@
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Alegre",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Alegre\""
+  }
+ }
 }

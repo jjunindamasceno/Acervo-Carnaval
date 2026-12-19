@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Salamanca do Jarau",
- "carnavalesco": "",
+ "carnavalesco": "Eduardo Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Zeca da Casa Verde"
   ],
   "autores": "Zeca da Casa Verde",
-  "interprete": "",
+  "interprete": "Zeca da Casa Verde",
   "letra": [
    "Há tanto brilho nas estrelas",
    "Que a noite ficou prateada",
@@ -84,5 +84,17 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

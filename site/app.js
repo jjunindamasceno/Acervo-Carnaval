@@ -1167,6 +1167,11 @@ async function ligarDesempenho(slug, SP, anos, hl, cor, escudo) {
 /* ---------- julgamento: como as escolas são julgadas hoje e como era antes ---------- */
 /* espelho das narrações (Cloudflare Pages, workflow espelho-audio.yml); vazio = usa as releases do GitHub */
 const AUDIO_CDN = "";
+// dado preenchido a partir de outra fonte (ex.: verbete da Wikipédia): mostra de onde veio
+const fonteCampo = (e, campo) => {
+  const f = (e.fontesCampos || {})[campo];
+  return f ? ` <a class="dd-fonte" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.nome || "Fonte")}${f.nota ? " · " + esc(f.nota) : ""}">${esc(f.rotulo || "fonte")}</a>` : "";
+};
 const MANUAL_2026 = "https://liesa.org.br/downloads/carnaval/Manual-do-Julgador-Carnaval-2026.pdf";
 /* critérios do Manual do Julgador LIESA 2026 (fls. 52–66), resumidos; peso = valor máximo do subquesito (o mínimo é 90% dele) */
 const QUESITOS_HOJE = [
@@ -1741,9 +1746,9 @@ async function renderSchool(slug, tab, item) {
             <span class="pts">${e.classif.pontos ? `${esc(e.classif.pontos)} pontos` : ""}${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 && !compIdx(year) && +anoNum(year) >= 1984 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
           </div>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
           <dl>
-            ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${linkCarnav(e.carnavalesco)}</dd></div>` : ""}
-            ${e.presidente ? `<div><dt>Presidente</dt><dd>${linkPessoa(e.presidente, "presidente")}</dd></div>` : ""}
-            ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${esc(e.samba.interprete)}</dd></div>` : ""}
+            ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${linkCarnav(e.carnavalesco)}${fonteCampo(e, "carnavalesco")}</dd></div>` : ""}
+            ${e.presidente ? `<div><dt>Presidente</dt><dd>${linkPessoa(e.presidente, "presidente")}${fonteCampo(e, "presidente")}</dd></div>` : ""}
+            ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${esc(e.samba.interprete)}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>

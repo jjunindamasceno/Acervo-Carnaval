@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Meus Sonhos de Criança",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -74,5 +74,12 @@
  },
  "noite": "1957-03-03",
  "noiteNome": "Domingo, 03/03/1957",
- "ordem": 16
+ "ordem": 16,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

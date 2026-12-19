@@ -28,7 +28,7 @@
    "Compositores: Luizinho Itaquera/ Café da Leandro/ Kabelo/ Tiago Lee/ Mestre Lagrilla"
   ],
   "autores": "Luizinho Itaquera/ Café da Leandro/ Kabelo/ Tiago Lee/ Mestre Lagrilla",
-  "interprete": "",
+  "interprete": "Carlinhos de Pilares",
   "letra": [
    "Ô, ô, o criador",
    "Deu luz às trevas",
@@ -91,5 +91,12 @@
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

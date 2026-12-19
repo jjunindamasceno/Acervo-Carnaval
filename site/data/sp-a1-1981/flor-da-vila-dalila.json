@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Sonho de um Imperador",
- "carnavalesco": "",
+ "carnavalesco": "Osmar Aílton Fillipin",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -88,5 +88,12 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

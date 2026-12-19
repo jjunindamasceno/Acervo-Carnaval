@@ -28,7 +28,7 @@
    "Compositores: Enoque, Helson, Netinho e Alexandre"
   ],
   "autores": "Enoque, Helson, Netinho e Alexandre",
-  "interprete": "",
+  "interprete": "Enoque",
   "letra": [
    "Falo da raça índia brasileira",
    "Pioneira deste imenso torrão",
@@ -82,5 +82,12 @@
  },
  "noite": "1983-02-14",
  "noiteNome": "Segunda-feira, 14/02/1983",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  }
+ }
 }

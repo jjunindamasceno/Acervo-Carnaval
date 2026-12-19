@@ -727,7 +727,7 @@
    "Presidente da Ala dos Compositores: Graciene Souza da Silva"
   ],
   "autores": "Vicente Matos, Dinoel e Veloso",
-  "interprete": "",
+  "interprete": "Nêgo",
   "letra": [
    "O mar, misterioso mar",
    "Que vem do horizonte",
@@ -1032,5 +1032,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

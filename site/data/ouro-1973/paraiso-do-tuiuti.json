@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Os imortais da música brasileira",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -90,5 +90,12 @@
  },
  "noite": "1973-03-04",
  "noiteNome": "Domingo, 04/03/1973",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Império Serrano",
  "slug": "imperio-serrano",
  "nomeLivro": "Império Serrano",
- "presidente": "",
+ "presidente": "Alfredo Costa",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Rio dos vice-reis",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Bittencourt",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Mano Décio, Aidno Sá e David do Pandeiro"
   ],
   "autores": "Mano Décio, Aidno Sá e David do Pandeiro",
-  "interprete": "",
+  "interprete": "Abílio Martins",
   "letra": [
    "Rio de Janeiro",
    "Obra-prima de rara beleza",
@@ -80,5 +80,22 @@
  },
  "noite": "1962-03-04",
  "noiteNome": "Domingo, 04/03/1962",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

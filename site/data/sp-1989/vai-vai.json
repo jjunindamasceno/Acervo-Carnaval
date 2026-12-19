@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Escreveu Não Leu o Palco é Meu",
- "carnavalesco": "",
+ "carnavalesco": "Ulysses Cruz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Osvaldinho da Cuíca/ Namur/ Macalé do Cavaco"
   ],
   "autores": "Osvaldinho da Cuíca/ Namur/ Macalé do Cavaco",
-  "interprete": "",
+  "interprete": "Thobias da Vai-Vai",
   "letra": [
    "Sou eu...",
    "Na passarela a poesia",
@@ -85,5 +85,17 @@
  },
  "noite": "1989-02-04",
  "noiteNome": "Sábado, 04/02/1989",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "O circo, a grande parada",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,12 @@
  },
  "noite": "1956-02-12",
  "noiteNome": "Domingo, 12/02/1956",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

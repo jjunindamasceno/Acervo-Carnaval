@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Osvaldo Vilaça (Mala)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "A Cama de Gonçalo Pires",
- "carnavalesco": "",
+ "carnavalesco": "Álvaro Ribeiro e Carlos Queiróz Telles",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -83,5 +83,17 @@
  },
  "noite": "1970-02-08",
  "noiteNome": "Domingo, 08/02/1970",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  }
+ }
 }

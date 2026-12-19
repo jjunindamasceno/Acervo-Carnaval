@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Carlos Alberto Tobias (Tuba)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Luíz Carlos(Xuxú)/ Neff Caldas"
   ],
   "autores": "Luíz Carlos(Xuxú)/ Neff Caldas",
-  "interprete": "",
+  "interprete": "Alfredo Careca, Boca Nervosa e Osvaldo dos Santos",
   "letra": [
    "Se avenida fosse minha",
    "Eu mandava ladrilhar",
@@ -85,5 +85,17 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

@@ -1073,7 +1073,7 @@
    "Presidente da Ala dos Compositores: Total de Componentes da"
   ],
   "autores": "Heitor Costa, Bira e Porkinho Paulo Franco",
-  "interprete": "",
+  "interprete": "Luizinho Andanças",
   "letra": [
    "Sonhar o figurino do artista",
    "Acreditar nesta conquista, pra vaidade cultivar.",
@@ -1512,5 +1512,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Porto_da_Pedra",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Porto da Pedra\""
+  }
+ }
 }

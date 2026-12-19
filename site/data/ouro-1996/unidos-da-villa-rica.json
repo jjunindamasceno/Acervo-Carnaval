@@ -8,7 +8,7 @@
   "#f2c200"
  ],
  "enredo": "A Lavagem do Bonfim - Escola não desfilou",
- "carnavalesco": "",
+ "carnavalesco": "Tom Ângelo",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -82,5 +82,12 @@
  },
  "noite": "1996-02-17",
  "noiteNome": "Sábado, 17/02/1996",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Villa_Rica",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Villa Rica\""
+  }
+ }
 }

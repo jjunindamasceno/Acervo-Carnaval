@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Treze, Rei, Patuá",
- "carnavalesco": "",
+ "carnavalesco": "Alberto Alves da Silva Filho e Divino",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -54,5 +54,17 @@
  },
  "noite": "1979-02-25",
  "noiteNome": "Domingo, 25/02/1979",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

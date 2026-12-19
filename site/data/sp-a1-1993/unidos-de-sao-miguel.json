@@ -2,7 +2,7 @@
  "nome": "Unidos de São Miguel",
  "slug": "unidos-de-sao-miguel",
  "nomeLivro": "Unidos de São Miguel",
- "presidente": "",
+ "presidente": "João Bosco",
  "cores": [
   "#f2c200",
   "#ffffff",
@@ -87,5 +87,12 @@
  },
  "noite": "1993-02-21",
  "noiteNome": "Domingo, 21/02/1993",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_S%C3%A3o_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de São Miguel\""
+  }
+ }
 }

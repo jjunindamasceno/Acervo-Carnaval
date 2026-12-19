@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "De Louco, No Morro, Todo Mundo Tem um Pouco",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval (Ligeiro, Ednei e Marcos)",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -55,7 +55,7 @@
    "Compositores: Wagner Santos"
   ],
   "autores": "Wagner Santos",
-  "interprete": "",
+  "interprete": "Nelson Dalla Rosa",
   "letra": [
    "Será? a insanidade um defeito?",
    "Virtude, ousadia ou direito?",
@@ -109,5 +109,17 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

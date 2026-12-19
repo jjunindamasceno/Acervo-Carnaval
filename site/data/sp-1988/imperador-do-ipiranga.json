@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Laerte Toporcov",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Sonha Brasil",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolesi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Tião Oliveira/ Léo/ Hugo Bispo/ Mano Barbosa/ Amaro Nunes"
   ],
   "autores": "Tião Oliveira/ Léo/ Hugo Bispo/ Mano Barbosa/ Amaro Nunes",
-  "interprete": "",
+  "interprete": "Amaro Nunes",
   "letra": [
    "Eu quero a paz, eu quero amor",
    "Que todos tenham o mesmo valor",
@@ -88,5 +88,22 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

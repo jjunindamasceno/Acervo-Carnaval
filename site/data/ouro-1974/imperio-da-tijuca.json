@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Minas de prata",
- "carnavalesco": "",
+ "carnavalesco": "Luiz Tuminelli e Maria Helena Farelli",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -78,5 +78,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 13
+ "ordem": 13,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  }
+ }
 }

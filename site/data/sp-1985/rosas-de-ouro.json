@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Uma Boa Ideia",
- "carnavalesco": "",
+ "carnavalesco": "Pedrinho Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Royce do Cavaco/ Vino"
   ],
   "autores": "Royce do Cavaco/ Vino",
-  "interprete": "",
+  "interprete": "Royce do Cavaco",
   "letra": [
    "Olhe no meu olhar pra sentir",
    "O canto que vem de dentro de mim",
@@ -88,5 +88,17 @@
  },
  "noite": "1985-02-17",
  "noiteNome": "Domingo, 17/02/1985",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

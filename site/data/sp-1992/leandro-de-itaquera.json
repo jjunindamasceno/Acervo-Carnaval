@@ -28,7 +28,7 @@
    "Compositores: Tião Oliveira/ Amaro Nunes/ Valdemir/ Leo/ Hugo Bispo"
   ],
   "autores": "Tião Oliveira/ Amaro Nunes/ Valdemir/ Leo/ Hugo Bispo",
-  "interprete": "",
+  "interprete": "Eliana de Lima",
   "letra": [
    "Trazido de uma terra tão distante",
    "Pela força da chibata",
@@ -87,5 +87,12 @@
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

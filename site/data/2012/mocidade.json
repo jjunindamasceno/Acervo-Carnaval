@@ -1106,7 +1106,7 @@
    "Presidente da Ala dos Compositores: Jéferson Alves Rodrigues"
   ],
   "autores": "Diego Nicolau, Gustavo Soares e Gabriel Teixeira",
-  "interprete": "",
+  "interprete": "Luizinho Andanças",
   "letra": [
    "Eu guardei",
    "A mais linda inspiração",
@@ -1419,5 +1419,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

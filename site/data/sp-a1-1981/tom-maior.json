@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "No País do Carnaval, um Carnaval de Fantasias",
- "carnavalesco": "",
+ "carnavalesco": "Roberto Guerreiro",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -77,5 +77,12 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

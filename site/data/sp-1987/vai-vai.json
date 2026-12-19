@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "A Volta ao Mundo em 80 Minutos",
- "carnavalesco": "",
+ "carnavalesco": "Ciro Nascimento",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Nadão/ Ademir/ Mariano"
   ],
   "autores": "Nadão/ Ademir/ Mariano",
-  "interprete": "",
+  "interprete": "Thobias da Vai-Vai",
   "letra": [
    "Eu quero é mais que sedução",
    "Brotar amor no coração",
@@ -91,5 +91,17 @@
  },
  "noite": "1987-02-28",
  "noiteNome": "Sábado, 28/02/1987",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

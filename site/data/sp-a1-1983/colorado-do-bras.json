@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Percival Maricato",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Conversa de Botequim",
- "carnavalesco": "",
+ "carnavalesco": "Percival Maricato",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -81,5 +81,17 @@
  },
  "noite": "1983-02-14",
  "noiteNome": "Segunda-feira, 14/02/1983",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

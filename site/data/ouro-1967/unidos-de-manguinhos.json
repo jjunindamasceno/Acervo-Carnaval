@@ -9,7 +9,7 @@
   "#c9a227"
  ],
  "enredo": "Espumas flutuantes - Homenagem a Castro Alves",
- "carnavalesco": "",
+ "carnavalesco": "Nilton Cost",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -52,5 +52,12 @@
  },
  "noite": "1967-02-05",
  "noiteNome": "Domingo, 05/02/1967",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Manguinhos",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Manguinhos\""
+  }
+ }
 }

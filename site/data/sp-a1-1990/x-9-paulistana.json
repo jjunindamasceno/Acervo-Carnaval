@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Paulinho da Viola",
- "carnavalesco": "",
+ "carnavalesco": "Pedro Luis Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -87,5 +87,12 @@
  },
  "noite": "1990-02-25",
  "noiteNome": "Domingo, 25/02/1990",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/X-9_Paulistana",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"X-9 Paulistana\""
+  }
+ }
 }

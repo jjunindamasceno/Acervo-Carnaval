@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Inocêncio Tobias (Mulata)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Ideval/ Zelão/ Jordão"
   ],
   "autores": "Ideval/ Zelão/ Jordão",
-  "interprete": "",
+  "interprete": "Bidi",
   "letra": [
    "Mareou, maré levou",
    "Indo afora a mostrar",
@@ -82,5 +82,17 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

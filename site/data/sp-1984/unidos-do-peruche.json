@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Gregório Fidélis",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "No Reino da Carochinha",
- "carnavalesco": "",
+ "carnavalesco": "Nery Balmaceda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Favela/ Casado/ Wander"
   ],
   "autores": "Favela/ Casado/ Wander",
-  "interprete": "",
+  "interprete": "Favela",
   "letra": [
    "Hoje sou sambista criança",
    "Quero me fantasiar",
@@ -93,5 +93,22 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

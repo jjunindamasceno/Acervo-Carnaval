@@ -2,13 +2,13 @@
  "nome": "Morro da Casa Verde",
  "slug": "morro-da-casa-verde",
  "nomeLivro": "Morro da Casa Verde",
- "presidente": "",
+ "presidente": "José Narciso Nazaré (Zezinho do Banjo)",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
  ],
  "enredo": "O Guarani",
- "carnavalesco": "",
+ "carnavalesco": "Mogiani L. Moraes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Zeca da Casa Verde"
   ],
   "autores": "Zeca da Casa Verde",
-  "interprete": "",
+  "interprete": "Nelson Dalla Rosa",
   "letra": [
    "Chegou a hora, que noite linda",
    "Vamos cantar o guarani",
@@ -77,5 +77,22 @@
  },
  "noite": "1980-02-18",
  "noiteNome": "Segunda-feira, 18/02/1980",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

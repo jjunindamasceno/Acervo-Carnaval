@@ -136,7 +136,7 @@
    "Compositores: João Francisco, Djalma e Arlindo"
   ],
   "autores": "João Francisco, Djalma e Arlindo",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [
    "Bahia moderna e lendária Bahia,",
    "Do petróleo e da magia,",
@@ -184,5 +184,12 @@
  },
  "noite": "1973-03-04",
  "noiteNome": "Domingo, 04/03/1973",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

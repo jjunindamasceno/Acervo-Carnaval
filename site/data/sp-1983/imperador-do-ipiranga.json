@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Laerte Toporcov",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Ymembuy",
- "carnavalesco": "",
+ "carnavalesco": "Laerte Toporcov",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Eliana"
   ],
   "autores": "Eliana",
-  "interprete": "",
+  "interprete": "Vino Pequeno Polegar",
   "letra": [
    "Lá em ibitori",
    "A luz resplandeceu",
@@ -89,5 +89,22 @@
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

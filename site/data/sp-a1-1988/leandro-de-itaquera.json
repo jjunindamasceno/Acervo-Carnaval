@@ -28,7 +28,7 @@
    "Compositores: COMPOSITORES: Waldemar/ Léo/ Hugo Bispo/ Tião Oliveira/ Amaro/ Terra"
   ],
   "autores": "COMPOSITORES: Waldemar/ Léo/ Hugo Bispo/ Tião Oliveira/ Amaro/ Terra",
-  "interprete": "",
+  "interprete": "Amaro Nunes",
   "letra": [
    "Brilhou, brilhou, brilhou ôô",
    "No céu um lindo arco-íris",
@@ -88,5 +88,12 @@
  },
  "noite": "1988-02-14",
  "noiteNome": "Domingo, 14/02/1988",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

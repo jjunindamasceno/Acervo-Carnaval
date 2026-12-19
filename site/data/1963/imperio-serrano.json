@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Rio de ontem e de hoje ou Exaltação a Mem de Sá",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Bittencourt",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: David do Pandeiro e Ala dos Compositores"
   ],
   "autores": "David do Pandeiro e Ala dos Compositores",
-  "interprete": "",
+  "interprete": "Abílio Martins",
   "letra": [
    "Cidade do Rio de Janeiro",
    "Maravilhosa tela",
@@ -75,5 +75,17 @@
  },
  "noite": "1963-02-24",
  "noiteNome": "Domingo, 24/02/1963",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

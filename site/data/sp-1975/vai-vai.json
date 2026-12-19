@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Guarani",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -81,5 +81,12 @@
  },
  "noite": "1975-02-09",
  "noiteNome": "Domingo, 09/02/1975",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

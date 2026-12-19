@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Engenho da Rainha",
  "slug": "academicos-do-engenho-da-rainha",
  "nomeLivro": "Acadêmicos do Engenho da Rainha",
- "presidente": "",
+ "presidente": "José Calderaro",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -93,5 +93,12 @@
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  }
+ }
 }

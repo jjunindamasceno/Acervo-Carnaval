@@ -788,7 +788,7 @@
    "Presidente da Ala dos Compositores: Soneca"
   ],
   "autores": "Edson Marinho, Adilson Alves, Jorge Xavier, André Félix, JB e Salviano.",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "A pé eu vou",
    "Empunhando a lança",
@@ -1029,5 +1029,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2016/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2016/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  }
+ }
 }

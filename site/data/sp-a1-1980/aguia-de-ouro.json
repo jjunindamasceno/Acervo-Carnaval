@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Raízes da Amizade",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -79,5 +79,12 @@
  },
  "noite": "1980-02-18",
  "noiteNome": "Segunda-feira, 18/02/1980",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

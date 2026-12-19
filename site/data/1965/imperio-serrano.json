@@ -2,13 +2,13 @@
  "nome": "Império Serrano",
  "slug": "imperio-serrano",
  "nomeLivro": "Império Serrano",
- "presidente": "",
+ "presidente": "Zacarias da Silva Avelar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Cinco bailes tradicionais na história do Rio",
- "carnavalesco": "",
+ "carnavalesco": "Direção de carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Silas de Oliveira, Ivone dos Santos (D. Ivone Lara) e Bacalhau"
   ],
   "autores": "Silas de Oliveira, Ivone dos Santos (D. Ivone Lara) e Bacalhau",
-  "interprete": "",
+  "interprete": "Jorge Goulart",
   "letra": [
    "Carnaval",
    "Doce ilusão",
@@ -88,5 +88,22 @@
  },
  "noite": "1965-02-28",
  "noiteNome": "Domingo, 28/02/1965",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

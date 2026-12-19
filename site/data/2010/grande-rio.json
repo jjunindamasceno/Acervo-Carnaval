@@ -1141,7 +1141,7 @@
    "Presidente da Ala dos Compositores: Total de Componentes da"
   ],
   "autores": "Barbeirinho, Mingau, G. Martins, Arlindo Cruz, Emerson Dias, Levi Dutra, Carlos Sena, Chico da Vila, Da Lua, Isaac, Rafael Ribeiro e Juares Pantoja Ulisses Guimarães Dias Junior",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "Amor é hora, não demora",
    "A minha energia vai contagiar",
@@ -1470,5 +1470,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Grande_Rio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Grande Rio\""
+  }
+ }
 }

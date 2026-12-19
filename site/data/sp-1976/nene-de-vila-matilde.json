@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "As Carrancas do Rio São Francisco",
- "carnavalesco": "",
+ "carnavalesco": "Oswaldo Moreira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Clarim"
   ],
   "autores": "Clarim",
-  "interprete": "",
+  "interprete": "Clarim",
   "letra": [
    "Neste deslumbrante carnaval",
    "Nenê da Vila Matilde vem apresentar",
@@ -84,5 +84,17 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

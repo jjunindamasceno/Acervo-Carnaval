@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "Quem Teve um Rei Jamais Perde a Majestade - Santos",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -106,5 +106,12 @@
  },
  "noite": "2001-02-25",
  "noiteNome": "Domingo, 25/02/2001",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Casais da Era",
- "carnavalesco": "",
+ "carnavalesco": "Foguinho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -88,5 +88,12 @@
  },
  "noite": "1990-02-25",
  "noiteNome": "Domingo, 25/02/1990",
- "ordem": 12
+ "ordem": 12,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

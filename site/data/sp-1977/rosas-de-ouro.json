@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Àtaulfo Alves, \"o Poeta de Miraí\"",
- "carnavalesco": "",
+ "carnavalesco": "Edmundo Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Zeca da Casa Verde"
   ],
   "autores": "Zeca da Casa Verde",
-  "interprete": "",
+  "interprete": "Zeca da Casa Verde",
   "letra": [
    "Nada de um minuto de silêncio",
    "Vamos cantar por aí",
@@ -89,5 +89,17 @@
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

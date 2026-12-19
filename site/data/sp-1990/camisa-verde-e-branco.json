@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Carlos Alberto Tobias (Tuba)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Luis Carlos/ Grego"
   ],
   "autores": "Luis Carlos/ Grego",
-  "interprete": "",
+  "interprete": "Agnaldo Amaral",
   "letra": [
    "É proibido, proibir",
    "Lamento dizer não à Maomé",
@@ -87,5 +87,17 @@
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

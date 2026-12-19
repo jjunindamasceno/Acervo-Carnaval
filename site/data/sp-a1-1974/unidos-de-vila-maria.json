@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Lendas Marinhas",
- "carnavalesco": "",
+ "carnavalesco": "Waldemar dos Santos e Nilsa Salino",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -78,5 +78,12 @@
  },
  "noite": "1974-02-25",
  "noiteNome": "Segunda-feira, 25/02/1974",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

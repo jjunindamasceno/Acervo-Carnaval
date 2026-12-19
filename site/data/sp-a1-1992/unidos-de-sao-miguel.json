@@ -2,7 +2,7 @@
  "nome": "Unidos de São Miguel",
  "slug": "unidos-de-sao-miguel",
  "nomeLivro": "Unidos de São Miguel",
- "presidente": "",
+ "presidente": "Claudio (Cal)",
  "cores": [
   "#f2c200",
   "#ffffff",
@@ -87,5 +87,12 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_S%C3%A3o_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de São Miguel\""
+  }
+ }
 }

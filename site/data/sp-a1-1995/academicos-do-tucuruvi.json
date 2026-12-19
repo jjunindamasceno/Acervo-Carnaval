@@ -28,7 +28,7 @@
    "Compositores: Lira Brasa/ China do Atelier/ Toninho/ Ronaldinho Lp"
   ],
   "autores": "Lira Brasa/ China do Atelier/ Toninho/ Ronaldinho Lp",
-  "interprete": "",
+  "interprete": "Lira Brasa",
   "letra": [
    "Alô, alô",
    "Fazendo festa estou aqui",
@@ -87,5 +87,12 @@
  },
  "noite": "1995-02-26",
  "noiteNome": "Domingo, 26/02/1995",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tucuruvi",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tucuruvi\""
+  }
+ }
 }

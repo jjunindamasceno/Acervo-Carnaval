@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Exaltação a Caxias",
- "carnavalesco": "",
+ "carnavalesco": "Direção de carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -74,5 +74,12 @@
  },
  "noite": "1955-02-20",
  "noiteNome": "Domingo, 20/02/1955",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

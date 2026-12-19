@@ -2,7 +2,7 @@
  "nome": "Lavapés",
  "slug": "lavapes",
  "nomeLivro": "Lavapés",
- "presidente": "",
+ "presidente": "Deolinda Madre (Madrinha Eunice)",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -77,5 +77,12 @@
  },
  "noite": "1976-03-01",
  "noiteNome": "Segunda-feira, 01/03/1976",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Lavap%C3%A9s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lavapés\""
+  }
+ }
 }

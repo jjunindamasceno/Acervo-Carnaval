@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Exaltação às Raças de um Brasil Gigante",
- "carnavalesco": "",
+ "carnavalesco": "Manoel dos Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Armando da Mangueira"
   ],
   "autores": "Armando da Mangueira",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [
    "Peço licença para me orgulhar",
    "E mostrar nesta avenida",
@@ -85,5 +85,17 @@
  },
  "noite": "1975-02-09",
  "noiteNome": "Domingo, 09/02/1975",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

@@ -29,7 +29,7 @@
    "Compositores: Marquinhos e André Luiz"
   ],
   "autores": "Marquinhos e André Luiz",
-  "interprete": "",
+  "interprete": "Jorge Mirim",
   "letra": [
    "Sedução linda flor da humanidade",
    "Chama que brilha no sorriso",
@@ -82,5 +82,12 @@
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_da_Rocinha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos da Rocinha\""
+  }
+ }
 }

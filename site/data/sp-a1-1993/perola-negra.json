@@ -2,7 +2,7 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Carlos Alberto de Moraes",
  "cores": [
   "#1f4fa8",
   "#c8102e",
@@ -29,7 +29,7 @@
    "Compositores: Grego/ Carlinhos Barbosa/ Bahia"
   ],
   "autores": "Grego/ Carlinhos Barbosa/ Bahia",
-  "interprete": "",
+  "interprete": "Agnaldo Amaral",
   "letra": [
    "Olha que coisa mais linda",
    "Que emoção me passa",
@@ -82,5 +82,17 @@
  },
  "noite": "1993-02-21",
  "noiteNome": "Domingo, 21/02/1993",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  }
+ }
 }

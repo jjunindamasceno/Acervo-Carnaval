@@ -37,7 +37,7 @@
    "Compositores: Nelzinho, Tibúrcio e João Banan"
   ],
   "autores": "Nelzinho, Tibúrcio e João Banan",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [
    "O real acontecimento",
    "A história registrou",
@@ -96,5 +96,12 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

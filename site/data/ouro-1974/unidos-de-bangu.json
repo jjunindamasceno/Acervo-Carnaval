@@ -2,7 +2,7 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Arlindo Andrade",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -82,5 +82,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

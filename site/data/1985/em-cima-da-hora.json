@@ -28,7 +28,7 @@
    "Compositores: Renato, Reco e Nunes"
   ],
   "autores": "Renato, Reco e Nunes",
-  "interprete": "",
+  "interprete": "Adilsinho",
   "letra": [
    "Deixando as terras secas do Norte",
    "Saí pra buscar a sorte",
@@ -86,5 +86,12 @@
  },
  "noite": "1985-02-17",
  "noiteNome": "Domingo, 17/02/1985",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Em_Cima_da_Hora_%28Rio_de_Janeiro%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Em Cima da Hora (Rio de Janeiro)\""
+  }
+ }
 }

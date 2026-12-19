@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Engenho da Rainha",
  "slug": "academicos-do-engenho-da-rainha",
  "nomeLivro": "Acadêmicos do Engenho da Rainha",
- "presidente": "",
+ "presidente": "Duarte Sérgio Alonso",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Canta Brasil",
- "carnavalesco": "",
+ "carnavalesco": "José Carlos Guerreiro",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Vanil do Violão, Dilson e João Henrique"
   ],
   "autores": "Vanil do Violão, Dilson e João Henrique",
-  "interprete": "",
+  "interprete": "Ciganerey",
   "letra": [
    "Hoje minha voz vem entoar",
    "O coração alegre extravasar",
@@ -77,5 +77,22 @@
  },
  "noite": "1989-02-04",
  "noiteNome": "Sábado, 04/02/1989",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  }
+ }
 }

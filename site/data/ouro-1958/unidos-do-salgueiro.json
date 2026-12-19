@@ -2,13 +2,13 @@
  "nome": "Unidos do Salgueiro",
  "slug": "unidos-do-salgueiro",
  "nomeLivro": "Unidos do Salgueiro",
- "presidente": "",
+ "presidente": "Nelson de Andrade",
  "cores": [
   "#1f4fa8",
   "#e85a9b"
  ],
  "enredo": "Ouro Negro",
- "carnavalesco": "",
+ "carnavalesco": "Hildebrando Moura",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Raul Moreno (Tufic Lauar)",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -49,5 +49,22 @@
  },
  "noite": "1958-02-16",
  "noiteNome": "Domingo, 16/02/1958",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

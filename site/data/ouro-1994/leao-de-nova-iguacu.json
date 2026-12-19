@@ -2,7 +2,7 @@
  "nome": "Leão de Nova Iguaçu",
  "slug": "leao-de-nova-iguacu",
  "nomeLivro": "Leão de Nova Iguaçu",
- "presidente": "",
+ "presidente": "Mario Maia",
  "cores": [
   "#c8102e",
   "#ffffff",
@@ -79,5 +79,12 @@
  },
  "noite": "1994-02-12",
  "noiteNome": "Sábado, 12/02/1994",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Le%C3%A3o_de_Nova_Igua%C3%A7u",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leão de Nova Iguaçu\""
+  }
+ }
 }

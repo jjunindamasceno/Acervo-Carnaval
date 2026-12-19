@@ -2,7 +2,7 @@
  "nome": "Unidos da Ponte",
  "slug": "unidos-da-ponte",
  "nomeLivro": "Unidos da Ponte",
- "presidente": "",
+ "presidente": "Carmelita Brasil",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -79,5 +79,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 16
+ "ordem": 16,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  }
+ }
 }

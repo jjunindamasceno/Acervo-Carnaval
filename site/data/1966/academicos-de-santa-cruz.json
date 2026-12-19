@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Santa Cruz",
  "slug": "academicos-de-santa-cruz",
  "nomeLivro": "Acadêmicos de Santa Cruz",
- "presidente": "",
+ "presidente": "Abílio Correia de Souza",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -81,5 +81,12 @@
  },
  "noite": "1966-02-20",
  "noiteNome": "Domingo, 20/02/1966",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  }
+ }
 }

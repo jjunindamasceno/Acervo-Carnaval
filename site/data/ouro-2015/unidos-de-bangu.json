@@ -73,7 +73,7 @@
    "Compositores: Serginho Aguiar, Dudu Senna, Bruno Ferraz, Muido da Bahia, Walace Harmonia, Diego R., Leozinho Nunes e Allan Santos"
   ],
   "autores": "Serginho Aguiar, Dudu Senna, Bruno Ferraz, Muido da Bahia, Walace Harmonia, Diego R., Leozinho Nunes e Allan Santos",
-  "interprete": "",
+  "interprete": "Marcelo Rodrigues e Alex Soares",
   "letra": [
    "Divina luz da criação",
    "O poder do amor reluz no Oriente",
@@ -129,5 +129,12 @@
  },
  "noite": "2015-02-13",
  "noiteNome": "Sexta-feira, 13/02/2015",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

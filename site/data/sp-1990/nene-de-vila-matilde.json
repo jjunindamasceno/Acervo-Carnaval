@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Respeito é Bom e eu Gosto",
- "carnavalesco": "",
+ "carnavalesco": "Antônio Carlos do Salgueiro",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Ney do Cavaco/ Filé/ Ricardo/ Jowilson"
   ],
   "autores": "Ney do Cavaco/ Filé/ Ricardo/ Jowilson",
-  "interprete": "",
+  "interprete": "Armando da Mangueira e Dom Marcos",
   "letra": [
    "Viajando",
    "E abraçando a imaginação",
@@ -98,5 +98,17 @@
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

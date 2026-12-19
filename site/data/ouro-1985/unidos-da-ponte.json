@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Dez, nota dez",
- "carnavalesco": "",
+ "carnavalesco": "Geraldo Cavalcanti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -76,5 +76,12 @@
  },
  "noite": "1985-02-15",
  "noiteNome": "Sexta-feira, 15/02/1985",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  }
+ }
 }

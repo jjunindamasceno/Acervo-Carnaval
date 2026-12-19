@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Paulo Eduardo Romano (Jamelão)",
  "cores": [
   "#111111",
   "#ffffff"
@@ -102,5 +102,12 @@
  },
  "noite": "1996-02-17",
  "noiteNome": "Sábado, 17/02/1996",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Gavi%C3%B5es_da_Fiel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Gaviões da Fiel\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Calendário do Rio",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Jorge Melodia e Cajá"
   ],
   "autores": "Jorge Melodia e Cajá",
-  "interprete": "",
+  "interprete": "Adilson da Viola",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,17 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  }
+ }
 }

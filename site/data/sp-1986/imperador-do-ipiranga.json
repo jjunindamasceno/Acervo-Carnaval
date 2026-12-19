@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Laerte Toporcov",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Festa Para uma Rainha Negra",
- "carnavalesco": "",
+ "carnavalesco": "Augusto César de Oliveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Mestre Lagrilla/ Ideval"
   ],
   "autores": "Mestre Lagrilla/ Ideval",
-  "interprete": "",
+  "interprete": "Márcia Ynaiá",
   "letra": [
    "Uma época distante, senhor",
    "Lá pra os lados da Bahia",
@@ -96,5 +96,22 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

@@ -28,7 +28,7 @@
    "Compositores: Agnelo Campos (Guiné), Otacilio e Homero"
   ],
   "autores": "Agnelo Campos (Guiné), Otacilio e Homero",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,12 @@
  },
  "noite": "1966-02-20",
  "noiteNome": "Domingo, 20/02/1966",
- "ordem": 14
+ "ordem": 14,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

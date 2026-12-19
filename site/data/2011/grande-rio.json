@@ -1036,7 +1036,7 @@
    "Presidente da Ala dos Compositores: Licinho Jr."
   ],
   "autores": "Edi Spuma, Licinho Jr, Marcelinho Santos e Foca",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "Y-Jurerê Mirim...",
    "Meu paraíso... Que maravilha!",
@@ -1402,5 +1402,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Grande_Rio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Grande Rio\""
+  }
+ }
 }

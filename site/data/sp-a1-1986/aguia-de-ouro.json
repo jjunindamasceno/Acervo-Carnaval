@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Assim Falou Juca Pato",
- "carnavalesco": "",
+ "carnavalesco": "Gilson Tavares",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -82,5 +82,12 @@
  },
  "noite": "1986-02-10",
  "noiteNome": "Segunda-feira, 10/02/1986",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

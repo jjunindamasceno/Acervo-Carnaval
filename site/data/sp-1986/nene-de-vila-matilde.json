@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Rabo de Foguete",
- "carnavalesco": "",
+ "carnavalesco": "Rytwilo Rômulo",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Armando da Mangueira"
   ],
   "autores": "Armando da Mangueira",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [
    "Raiou um novo dia",
    "E o astro rei anunciou",
@@ -96,5 +96,17 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

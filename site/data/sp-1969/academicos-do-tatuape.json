@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Osvaldo Vilaça (Mala)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Império Tropical",
- "carnavalesco": "",
+ "carnavalesco": "Álvaro Ribeiro",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -113,5 +113,17 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  }
+ }
 }

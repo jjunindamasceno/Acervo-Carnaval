@@ -2,7 +2,7 @@
  "nome": "Estrela do Terceiro Milênio",
  "slug": "estrela-do-terceiro-milenio",
  "nomeLivro": "Estrela do Terceiro Milênio",
- "presidente": "",
+ "presidente": "Gilberto Rodrigues",
  "cores": [
   "#1f5aa6",
   "#c8102e"
@@ -63,5 +63,12 @@
  },
  "noite": "2020-02-23",
  "noiteNome": "Domingo, 23/02/2020",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Estrela_do_Terceiro_Mil%C3%AAnio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estrela do Terceiro Milênio\""
+  }
+ }
 }

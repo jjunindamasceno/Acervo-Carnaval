@@ -2,13 +2,13 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "José Lemos",
  "cores": [
   "#d6a419",
   "#c8102e"
  ],
  "enredo": "Um Dia na Praça",
- "carnavalesco": "",
+ "carnavalesco": "Marcos dos Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Fernando da Cuíca/ Álvaro"
   ],
   "autores": "Fernando da Cuíca/ Álvaro",
-  "interprete": "",
+  "interprete": "Arnaldo Nunes",
   "letra": [
    "Agora é alegria",
    "Com o Tom Maior de sempre",
@@ -83,5 +83,22 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

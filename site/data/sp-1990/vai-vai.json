@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "60 anos no Reino das Bananas",
- "carnavalesco": "",
+ "carnavalesco": "Fábio Brando e Luís Rossi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Ademir/ NeckS/ Showxão"
   ],
   "autores": "Ademir/ NeckS/ Showxão",
-  "interprete": "",
+  "interprete": "Thobias da Vai-Vai",
   "letra": [
    "O índio quer a tribo numa boa",
    "Cantar, sorrir à toda",
@@ -92,5 +92,17 @@
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

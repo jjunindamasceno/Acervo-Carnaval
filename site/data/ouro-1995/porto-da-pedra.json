@@ -2,7 +2,7 @@
  "nome": "Unidos do Porto da Pedra",
  "slug": "porto-da-pedra",
  "nomeLivro": "Unidos do Porto da Pedra",
- "presidente": "",
+ "presidente": "Ubervaldo Sérgio de Oliveira",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Elmo Borges, Oswaldo Barba, Zacarias e Jorge Quentinho"
   ],
   "autores": "Elmo Borges, Oswaldo Barba, Zacarias e Jorge Quentinho",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "Quanta beleza há no campo",
    "Um sonho amplo faz a gente almejar",
@@ -81,5 +81,17 @@
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Porto_da_Pedra",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Porto da Pedra\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Porto_da_Pedra",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Porto da Pedra\""
+  }
+ }
 }

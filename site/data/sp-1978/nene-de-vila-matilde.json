@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Sonho de um Rei Negro",
- "carnavalesco": "",
+ "carnavalesco": "Alberto Alves da Silva Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: João Dionísio/ Bom Cabelo"
   ],
   "autores": "João Dionísio/ Bom Cabelo",
-  "interprete": "",
+  "interprete": "Francisco Egydio",
   "letra": [
    "O rei negro dormiu",
    "O rei negro sonhou",
@@ -87,5 +87,17 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

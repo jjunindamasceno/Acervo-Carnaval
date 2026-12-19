@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "Brasil, Sua Moda, Seu Costume em Quatro Séculos",
- "carnavalesco": "",
+ "carnavalesco": "Celsinho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -80,5 +80,12 @@
  },
  "noite": "1980-02-18",
  "noiteNome": "Segunda-feira, 18/02/1980",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

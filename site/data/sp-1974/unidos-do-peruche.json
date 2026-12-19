@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Carlos Alberto Caetano (Seo Carlão)",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "Quatro Festas do Folclore Brasileiro",
- "carnavalesco": "",
+ "carnavalesco": "Júlio César e Alfredo Boulos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,17 @@
  },
  "noite": "1974",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

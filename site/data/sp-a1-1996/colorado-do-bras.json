@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Percival Maricato",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Ao Mestre com Carinho, \"Geraldo Filme\"",
- "carnavalesco": "",
+ "carnavalesco": "José Gomes e Éverson",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -89,7 +89,7 @@
    "Compositores: Giba Chalé/ Paulinho de Nagô/ Serjão da Colorado/ Zé Luiz/ Everson (Sonn)"
   ],
   "autores": "Giba Chalé/ Paulinho de Nagô/ Serjão da Colorado/ Zé Luiz/ Everson (Sonn)",
-  "interprete": "",
+  "interprete": "Serjão",
   "letra": [
    "Abram alas",
    "Peço licença no acorde do cavaquinho",
@@ -144,5 +144,22 @@
  },
  "noite": "1996-02-18",
  "noiteNome": "Domingo, 18/02/1996",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

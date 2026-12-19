@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Carlos Alberto Tobias (Tuba)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -49,7 +49,7 @@
    "Compositores: Zelão/ Adalberto/ Valmir/ Carlinhos"
   ],
   "autores": "Zelão/ Adalberto/ Valmir/ Carlinhos",
-  "interprete": "",
+  "interprete": "Portela",
   "letra": [
    "É noite agora",
    "Chora viola",
@@ -112,5 +112,17 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Percival Maricato",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "O Nosso Calendário",
- "carnavalesco": "",
+ "carnavalesco": "Gueis e Jorginho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -79,5 +79,17 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Unidos do Salgueiro",
  "slug": "unidos-do-salgueiro",
  "nomeLivro": "Unidos do Salgueiro",
- "presidente": "",
+ "presidente": "Paulino de Oliveira (Silas)",
  "cores": [
   "#1f4fa8",
   "#e85a9b"
  ],
  "enredo": "Glória aos mártires da Independência",
- "carnavalesco": "",
+ "carnavalesco": "Hildebrando Moura",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,17 @@
  },
  "noite": "1955-02-20",
  "noiteNome": "Domingo, 20/02/1955",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

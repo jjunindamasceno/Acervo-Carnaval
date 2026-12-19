@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Carlos Alberto Tobias (Tuba)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -54,7 +54,7 @@
    "Compositores: João Baptista/ Digê/ Odair"
   ],
   "autores": "João Baptista/ Digê/ Odair",
-  "interprete": "",
+  "interprete": "Osvaldo dos Santos",
   "letra": [
    "Camisa verde apresenta a natureza",
    "E mostra as maravilhas do mar",
@@ -114,5 +114,17 @@
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

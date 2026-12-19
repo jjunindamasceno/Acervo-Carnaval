@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Sete Cidades Encantadas",
- "carnavalesco": "",
+ "carnavalesco": "Hernane Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -91,5 +91,12 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Carlos Alberto de Moraes",
  "cores": [
   "#1f4fa8",
   "#c8102e",
@@ -29,7 +29,7 @@
    "Compositores: Compositores: Cabeção/ Edson Barbosa/ Eraldo Acyoli"
   ],
   "autores": "Compositores: Cabeção/ Edson Barbosa/ Eraldo Acyoli",
-  "interprete": "",
+  "interprete": "Agnaldo Amaral",
   "letra": [
    "Hoje é dia de festa",
    "Neste cenário multicor",
@@ -81,5 +81,17 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  }
+ }
 }

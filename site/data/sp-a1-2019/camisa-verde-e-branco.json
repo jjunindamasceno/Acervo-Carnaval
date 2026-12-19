@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Érica Ferro",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -91,5 +91,12 @@
  },
  "noite": "2019-03-03",
  "noiteNome": "Domingo, 03/03/2019",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

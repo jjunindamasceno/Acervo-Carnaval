@@ -851,7 +851,7 @@
    "Presidente da Ala dos Compositores: Paulo Cesar Portugal"
   ],
   "autores": "Heraldo Faria, Flavinho Machado, Edu Velocci, Raphael Richaid e Floriano do Caranguejo",
-  "interprete": "",
+  "interprete": "David do Pandeiro",
   "letra": [
    "Quando Orum se encontra com Ayê",
    "Oh! Mãe-Pátria! Salve a Sabedoria",
@@ -1100,5 +1100,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Viradouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Viradouro\""
+  }
+ }
 }

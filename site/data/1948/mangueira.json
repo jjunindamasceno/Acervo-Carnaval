@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Vale de São Francisco",
- "carnavalesco": "",
+ "carnavalesco": "Sr. Armando",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -81,5 +81,12 @@
  },
  "noite": "1948-02-08",
  "noiteNome": "Domingo, 08/02/1948",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

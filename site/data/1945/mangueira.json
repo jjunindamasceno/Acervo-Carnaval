@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "A nossa história",
- "carnavalesco": "",
+ "carnavalesco": "Sr. Armando",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -72,5 +72,12 @@
  },
  "noite": "1945-02-11",
  "noiteNome": "Domingo, 11/02/1945",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

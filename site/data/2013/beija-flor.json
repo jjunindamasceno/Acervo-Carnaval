@@ -1250,7 +1250,7 @@
    "Presidente da Ala dos Compositores: Gilson de Castro"
   ],
   "autores": "J. Velloso, Ribeirinho, Marquinho Beija-Flor, Gilberto Oliveira, Dilson Marimba, Sílvio Romai, Cláudio Russo e Miguel",
-  "interprete": "",
+  "interprete": "Neguinho da Beija-Flor",
   "letra": [
    "Eu vou cavalgar, pra encontrar",
    "A minha história desse mundo de meu Deus!",
@@ -1656,5 +1656,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Beija-Flor_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Beija-Flor (escola de samba)\""
+  }
+ }
 }

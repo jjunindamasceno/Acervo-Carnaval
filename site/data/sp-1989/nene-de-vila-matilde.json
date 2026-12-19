@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Eu Tenho Origem",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Filé/ Ney do Cavaco/ Ricardo"
   ],
   "autores": "Filé/ Ney do Cavaco/ Ricardo",
-  "interprete": "",
+  "interprete": "Chuveiro e Betão",
   "letra": [
    "Rebuscando a minha identidade",
    "Toda a minha vaidade",
@@ -96,5 +96,17 @@
  },
  "noite": "1989-02-04",
  "noiteNome": "Sábado, 04/02/1989",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

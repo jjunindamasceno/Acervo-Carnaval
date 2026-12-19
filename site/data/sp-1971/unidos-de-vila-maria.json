@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Uma Noite no Rio",
- "carnavalesco": "",
+ "carnavalesco": "Talismã",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -54,5 +54,12 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

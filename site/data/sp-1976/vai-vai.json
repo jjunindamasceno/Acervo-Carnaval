@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Solano Trindade - O Menino do Recife",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -92,5 +92,12 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

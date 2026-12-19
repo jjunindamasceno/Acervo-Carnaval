@@ -39,7 +39,7 @@
    "Compositores: Altair Cardoso e Erodilson de Oliveira"
   ],
   "autores": "Altair Cardoso e Erodilson de Oliveira",
-  "interprete": "",
+  "interprete": "Joãozinho de Lucas",
   "letra": [
    "Quando os brancos chegavam com quinquilharias",
    "As mães pretas eram levadas",
@@ -89,5 +89,12 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

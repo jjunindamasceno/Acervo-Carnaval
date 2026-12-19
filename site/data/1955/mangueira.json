@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "As quatro estações do ano ou Cânticos à natureza",
- "carnavalesco": "",
+ "carnavalesco": "Funcionários da Casa da Moeda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -86,5 +86,12 @@
  },
  "noite": "1955-02-20",
  "noiteNome": "Domingo, 20/02/1955",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

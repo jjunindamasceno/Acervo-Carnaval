@@ -947,7 +947,7 @@
    "Presidente da Ala dos Compositores: Joelson de Souza"
   ],
   "autores": "Marquinhos do Banjo, Alberto Varjão, Eduardo, Alan das Candongas e Márcio André Filho, Carlinhos Fuzil, Fabiano Fernandes, Aloisio Villar, Cadinho e Roger Linhares",
-  "interprete": "",
+  "interprete": "Ito Melodia",
   "letra": [
    "Uma história eu vou contar",
    "Tem lendas, mitos e magias",
@@ -1246,5 +1246,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_da_Ilha_do_Governador",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"União da Ilha do Governador\""
+  }
+ }
 }

@@ -1099,7 +1099,7 @@
    "Presidente da Ala dos Compositores: Rody e Bira Show"
   ],
   "autores": "Junior Fionda, Lequinho, Igor Leal e Paulinho Carvalho",
-  "interprete": "",
+  "interprete": "Luizito, Zé Paulo Sierra e Ciganerey",
   "letra": [
    "Salve a tribo de bambas!",
    "Onde um simples verso se torna canção...",
@@ -1511,5 +1511,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

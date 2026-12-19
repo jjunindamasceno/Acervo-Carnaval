@@ -8,7 +8,7 @@
   "#0b7a3b"
  ],
  "enredo": "São Paulo, Trabalho, Seresta e Samba",
- "carnavalesco": "",
+ "carnavalesco": "J. Muniz Júnior",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -86,5 +86,12 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Alegre",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Alegre\""
+  }
+ }
 }

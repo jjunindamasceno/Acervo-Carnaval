@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Catarina Mina",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos e Júlio Matos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -78,5 +78,12 @@
  },
  "noite": "1975-02-09",
  "noiteNome": "Domingo, 09/02/1975",
- "ordem": 15
+ "ordem": 15,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

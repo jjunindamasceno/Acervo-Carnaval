@@ -2,13 +2,13 @@
  "nome": "Morro da Casa Verde",
  "slug": "morro-da-casa-verde",
  "nomeLivro": "Morro da Casa Verde",
- "presidente": "",
+ "presidente": "José Narciso Nazaré (Zezinho do Banjo)",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
  ],
  "enredo": "Viva os Carnavais",
- "carnavalesco": "",
+ "carnavalesco": "José Alcântara do Nascimento",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Nelson Dalla Rosa",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -49,5 +49,22 @@
  },
  "noite": "1978-02-06",
  "noiteNome": "Segunda-feira, 06/02/1978",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "A Casa da Mina",
- "carnavalesco": "",
+ "carnavalesco": "José Roberto de Souza",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -74,5 +74,12 @@
  },
  "noite": "1980-02-18",
  "noiteNome": "Segunda-feira, 18/02/1980",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

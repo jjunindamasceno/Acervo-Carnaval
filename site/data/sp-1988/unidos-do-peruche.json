@@ -2,7 +2,7 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Walter Guaríglio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
@@ -28,7 +28,7 @@
    "Compositores: Joaquinzinho/ Benê"
   ],
   "autores": "Joaquinzinho/ Benê",
-  "interprete": "",
+  "interprete": "Jamelão e Eliana de Lima",
   "letra": [
    "Atôtô oabaluaê",
    "Atôtô oabaluaê",
@@ -92,5 +92,17 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 12
+ "ordem": 12,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

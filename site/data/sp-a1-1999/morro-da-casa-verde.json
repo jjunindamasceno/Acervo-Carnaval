@@ -67,7 +67,7 @@
    "Compositores: Nelson Dalla Rosa"
   ],
   "autores": "Nelson Dalla Rosa",
-  "interprete": "",
+  "interprete": "Nelson Dalla Rosa",
   "letra": [
    "A lua com seu manto prateado",
    "Vem do céu estrelado",
@@ -124,5 +124,12 @@
  },
  "noite": "1999-02-14",
  "noiteNome": "Domingo, 14/02/1999",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

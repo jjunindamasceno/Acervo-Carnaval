@@ -28,7 +28,7 @@
    "Compositores: Djalma Santos e Da Roça"
   ],
   "autores": "Djalma Santos e Da Roça",
-  "interprete": "",
+  "interprete": "Tião da Roça",
   "letra": [
    "Ao rever a história",
    "Que Maurício Rugendas deixou",
@@ -92,5 +92,12 @@
  },
  "noite": "1968-02-25",
  "noiteNome": "Domingo, 25/02/1968",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Engenho da Rainha",
  "slug": "academicos-do-engenho-da-rainha",
  "nomeLivro": "Acadêmicos do Engenho da Rainha",
- "presidente": "",
+ "presidente": "Hércules Corrêa Felix",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "De sete em sete, pintando o sete",
- "carnavalesco": "",
+ "carnavalesco": "Irany Rodrigues",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -82,5 +82,17 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  }
+ }
 }

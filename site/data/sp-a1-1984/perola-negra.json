@@ -2,7 +2,7 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Carlos Alberto de Moraes",
  "cores": [
   "#1f4fa8",
   "#c8102e",
@@ -52,5 +52,12 @@
  },
  "noite": "1984-03-05",
  "noiteNome": "Segunda-feira, 05/03/1984",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  }
+ }
 }

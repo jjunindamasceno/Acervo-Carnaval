@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "A glória dos quilombos ou Congoleses, sudaneses, angoleses, bantus e os ciclos da mineração, açúcar e café",
- "carnavalesco": "",
+ "carnavalesco": "Jesué Silva e Moryd Baimaceda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -53,5 +53,12 @@
  },
  "noite": "1977-02-21",
  "noiteNome": "Segunda-feira, 21/02/1977",
- "ordem": 17
+ "ordem": 17,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

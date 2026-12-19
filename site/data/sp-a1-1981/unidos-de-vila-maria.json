@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "O Eldorado e as Amazonas",
- "carnavalesco": "",
+ "carnavalesco": "Nilis Hantignieri Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -76,5 +76,12 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

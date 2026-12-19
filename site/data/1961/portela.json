@@ -2,7 +2,7 @@
  "nome": "Portela",
  "slug": "portela",
  "nomeLivro": "Portela",
- "presidente": "",
+ "presidente": "Lino Manuel dos Reis",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -75,5 +75,12 @@
  },
  "noite": "1961-02-12",
  "noiteNome": "Domingo, 12/02/1961",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Império Serrano",
  "slug": "imperio-serrano",
  "nomeLivro": "Império Serrano",
- "presidente": "",
+ "presidente": "Zacarias da Silva Avelar",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "D. João VI ou Brasil Império",
- "carnavalesco": "",
+ "carnavalesco": "Direção de carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -72,5 +72,17 @@
  },
  "noite": "1957-03-03",
  "noiteNome": "Domingo, 03/03/1957",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

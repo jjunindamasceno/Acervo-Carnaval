@@ -720,7 +720,7 @@
    "Presidente da Ala dos Compositores: Billy County"
   ],
   "autores": "Billy County, Dominguinhos, Ildo dos Santos, Juarez Rosseto, Mara e J.J. Santos",
-  "interprete": "",
+  "interprete": "Thiago Brito e Wantuir",
   "letra": [
    "Chegou o grande dia",
    "Ao despertar de um sonho especial",
@@ -990,5 +990,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Inocentes_de_Belford_Roxo",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Inocentes de Belford Roxo\""
+  }
+ }
 }

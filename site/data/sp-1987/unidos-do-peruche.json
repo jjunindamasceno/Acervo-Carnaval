@@ -2,7 +2,7 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Walter Guaríglio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
@@ -28,7 +28,7 @@
    "Compositores: Carlinhos/ Adalberto/ Valmir"
   ],
   "autores": "Carlinhos/ Adalberto/ Valmir",
-  "interprete": "",
+  "interprete": "Eliana de Lima",
   "letra": [
    "É de Judá...",
    "Não tem mandinga que vai me pegar",
@@ -91,5 +91,17 @@
  },
  "noite": "1987-02-28",
  "noiteNome": "Sábado, 28/02/1987",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

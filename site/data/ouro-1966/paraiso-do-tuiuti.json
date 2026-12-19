@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Sonho de uma Noite de Carnaval",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,12 @@
  },
  "noite": "1966-02-20",
  "noiteNome": "Domingo, 20/02/1966",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

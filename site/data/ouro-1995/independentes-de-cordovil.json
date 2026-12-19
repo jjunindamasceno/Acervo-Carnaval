@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Retratos e canções",
- "carnavalesco": "",
+ "carnavalesco": "Paulo Cavalcante",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -83,5 +83,12 @@
  },
  "noite": "1995-02-24",
  "noiteNome": "Sexta-feira, 24/02/1995",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Independentes_de_Cordovil",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Independentes de Cordovil\""
+  }
+ }
 }

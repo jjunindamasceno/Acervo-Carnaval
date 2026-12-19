@@ -1248,7 +1248,7 @@
    "Presidente da Ala dos Compositores: Paulinho Freitas (compositor desde de 1994 e preside a ala desde 2004, anos que foi campeão na"
   ],
   "autores": "Fábio Costa, David de Souza e André Felix",
-  "interprete": "",
+  "interprete": "Luizinho Andanças",
   "letra": [
    "A luz da imaginação",
    "Acende o coração e o leva a curiar",
@@ -1555,5 +1555,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Porto_da_Pedra",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Porto da Pedra\""
+  }
+ }
 }

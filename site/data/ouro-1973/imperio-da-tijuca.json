@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Mauro Affonso",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -50,5 +50,12 @@
  },
  "noite": "1973-03-04",
  "noiteNome": "Domingo, 04/03/1973",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  }
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Inocêncio Tobias (Mulata)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Ideval Anselmo"
   ],
   "autores": "Ideval Anselmo",
-  "interprete": "",
+  "interprete": "Bidi",
   "letra": [
    "Quem vem de lá - olelê - para cantar",
    "Nesta festa tão bela para o povo alegrar",
@@ -88,5 +88,17 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

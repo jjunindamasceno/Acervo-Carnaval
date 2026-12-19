@@ -2,7 +2,7 @@
  "nome": "Arrastão de Cascadura",
  "slug": "arrastao-de-cascadura",
  "nomeLivro": "Arrastão de Cascadura",
- "presidente": "",
+ "presidente": "José Cleber Vieira de Medeiros",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -81,5 +81,12 @@
  },
  "noite": "1979-02-26",
  "noiteNome": "Segunda-feira, 26/02/1979",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Arrast%C3%A3o_de_Cascadura",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Arrastão de Cascadura\""
+  }
+ }
 }

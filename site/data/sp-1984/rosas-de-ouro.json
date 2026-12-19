@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "A Velha Academia Berço de Heróis",
- "carnavalesco": "",
+ "carnavalesco": "Pedrinho Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Ideval/ Zelão"
   ],
   "autores": "Ideval/ Zelão",
-  "interprete": "",
+  "interprete": "Vino Pequeno Polegar",
   "letra": [
    "Lá no largo São Francisco",
    "Bem no centro de cidade",
@@ -91,5 +91,17 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Caprichosos de Pilares",
  "slug": "caprichosos-de-pilares",
  "nomeLivro": "Caprichosos de Pilares",
- "presidente": "",
+ "presidente": "Dalton Araújo",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -83,5 +83,12 @@
  },
  "noite": "1975-02-09",
  "noiteNome": "Domingo, 09/02/1975",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Caprichosos_de_Pilares",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Caprichosos de Pilares\""
+  }
+ }
 }

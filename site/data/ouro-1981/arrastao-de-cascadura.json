@@ -2,7 +2,7 @@
  "nome": "Arrastão de Cascadura",
  "slug": "arrastao-de-cascadura",
  "nomeLivro": "Arrastão de Cascadura",
- "presidente": "",
+ "presidente": "José Barreto Rodrigues",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -74,5 +74,12 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Arrast%C3%A3o_de_Cascadura",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Arrastão de Cascadura\""
+  }
+ }
 }

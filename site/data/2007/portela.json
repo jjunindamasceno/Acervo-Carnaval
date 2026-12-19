@@ -1154,7 +1154,7 @@
    "Presidente da Ala dos Compositores: Junior Scafura"
   ],
   "autores": "Diogo Nogueira, Ciraninho e Celsinho de Andrade",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "O mensageiro do Olimpo anunciou: é carnaval!",
    "Brasil, hoje é a terra dos deuses lindo paraíso tropical",
@@ -1390,5 +1390,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

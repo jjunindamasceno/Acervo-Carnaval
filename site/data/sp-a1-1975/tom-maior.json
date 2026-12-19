@@ -2,13 +2,13 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "Hélio Romão de Paula",
  "cores": [
   "#d6a419",
   "#c8102e"
  ],
  "enredo": "Pirulito que Bate-Bate na Cabeça de um Sonhador",
- "carnavalesco": "",
+ "carnavalesco": "Maria Elisa e Marcos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,17 @@
  },
  "noite": "1975-02-10",
  "noiteNome": "Segunda-feira, 10/02/1975",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

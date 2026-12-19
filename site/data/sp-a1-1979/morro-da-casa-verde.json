@@ -2,13 +2,13 @@
  "nome": "Morro da Casa Verde",
  "slug": "morro-da-casa-verde",
  "nomeLivro": "Morro da Casa Verde",
- "presidente": "",
+ "presidente": "José Narciso Nazaré (Zezinho do Banjo)",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
  ],
  "enredo": "Folguedos de uma Raça",
- "carnavalesco": "",
+ "carnavalesco": "Fernando Bom Cabelo Chabes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Nelson Dalla Rosa",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -49,5 +49,22 @@
  },
  "noite": "1979-02-26",
  "noiteNome": "Segunda-feira, 26/02/1979",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

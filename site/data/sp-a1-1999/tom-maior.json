@@ -47,7 +47,7 @@
    "Compositores: Ideval/ Pindaia"
   ],
   "autores": "Ideval/ Pindaia",
-  "interprete": "",
+  "interprete": "Jadyr e Maradona",
   "letra": [
    "Foi Adão",
    "Que mudou nosso destino",
@@ -104,5 +104,12 @@
  },
  "noite": "1999-02-14",
  "noiteNome": "Domingo, 14/02/1999",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

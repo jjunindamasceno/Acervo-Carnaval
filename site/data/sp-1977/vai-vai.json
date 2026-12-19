@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "José Maurício, Músico do Brasil Colonial",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Sol e Odair",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -54,5 +54,17 @@
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

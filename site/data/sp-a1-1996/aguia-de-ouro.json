@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Paulista, Eu Te Amo",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -97,5 +97,12 @@
  },
  "noite": "1996-02-18",
  "noiteNome": "Domingo, 18/02/1996",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

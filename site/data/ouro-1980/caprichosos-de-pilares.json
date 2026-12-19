@@ -2,7 +2,7 @@
  "nome": "Caprichosos de Pilares",
  "slug": "caprichosos-de-pilares",
  "nomeLivro": "Caprichosos de Pilares",
- "presidente": "",
+ "presidente": "Antonio Mair Villa-Forte",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -76,5 +76,12 @@
  },
  "noite": "1980-02-18",
  "noiteNome": "Segunda-feira, 18/02/1980",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Caprichosos_de_Pilares",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Caprichosos de Pilares\""
+  }
+ }
 }

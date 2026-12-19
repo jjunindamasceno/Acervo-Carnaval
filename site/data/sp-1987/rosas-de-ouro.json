@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "São Paulo, Seu Povo Sua Gente",
- "carnavalesco": "",
+ "carnavalesco": "Eduardo Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Royce do Cavaco/ Baianinho"
   ],
   "autores": "Royce do Cavaco/ Baianinho",
-  "interprete": "",
+  "interprete": "Royce do Cavaco",
   "letra": [
    "São Paulo",
    "Palco de culturas regionais e internacionais",
@@ -88,5 +88,17 @@
  },
  "noite": "1987-02-28",
  "noiteNome": "Sábado, 28/02/1987",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Santa Cruz",
  "slug": "academicos-de-santa-cruz",
  "nomeLivro": "Acadêmicos de Santa Cruz",
- "presidente": "",
+ "presidente": "Arthur Sabino da Costa Filho",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Noé Angelo, Renato Nobre, Almir Antunes e Barbosinha"
   ],
   "autores": "Noé Angelo, Renato Nobre, Almir Antunes e Barbosinha",
-  "interprete": "",
+  "interprete": "Quinzinho",
   "letra": [
    "O índio já não é o dono da terra",
    "Tá na boca de espera",
@@ -90,5 +90,17 @@
  },
  "noite": "1987-02-27",
  "noiteNome": "Sexta-feira, 27/02/1987",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  }
+ }
 }

@@ -622,7 +622,7 @@
    "Presidente da Ala dos Compositores: Jerônimo GG"
   ],
   "autores": "Manu da Cuíca e Luiz Carlos Máximo",
-  "interprete": "",
+  "interprete": "Marquinho Art'Samba",
   "letra": [
    "Eu sou a Estação Primeira de Nazaré",
    "Rosto negro, sangue índio, corpo de mulher",
@@ -1072,5 +1072,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2020/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2020/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

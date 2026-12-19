@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Vera Cruz, \"a Vedete dos Anos 50\"",
- "carnavalesco": "",
+ "carnavalesco": "Praxedes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Dom Marcos/ Royce do Cavaco"
   ],
   "autores": "Dom Marcos/ Royce do Cavaco",
-  "interprete": "",
+  "interprete": "Royce do Cavaco",
   "letra": [
    "Abrem-se as cortinas do passado",
    "Nesse palco iluminado",
@@ -91,5 +91,17 @@
  },
  "noite": "1989-02-04",
  "noiteNome": "Sábado, 04/02/1989",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

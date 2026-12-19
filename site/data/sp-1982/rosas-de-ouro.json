@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Ainá, no Reino de Baobá",
- "carnavalesco": "",
+ "carnavalesco": "Augusto de Oliveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Royce do Cavaco/ Serginho/ Enio Sérgio"
   ],
   "autores": "Royce do Cavaco/ Serginho/ Enio Sérgio",
-  "interprete": "",
+  "interprete": "Tonicão",
   "letra": [
    "Nesta aquarela de luzes e cores",
    "Rosas de Ouro vem apresentar",
@@ -89,5 +89,17 @@
  },
  "noite": "1982-02-21",
  "noiteNome": "Domingo, 21/02/1982",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

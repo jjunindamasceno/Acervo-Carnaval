@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Viagem encantada do tio Benjamim do vale da esperança",
- "carnavalesco": "",
+ "carnavalesco": "José Félix",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: José e Waldir"
   ],
   "autores": "José e Waldir",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,17 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

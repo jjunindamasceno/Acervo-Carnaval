@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Aroldo Melodia",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -52,5 +52,12 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_da_Ilha_do_Governador",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"União da Ilha do Governador\""
+  }
+ }
 }

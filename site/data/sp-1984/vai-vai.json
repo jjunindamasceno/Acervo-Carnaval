@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Ao Sol da Onça Caetana Miragens do Sertão",
- "carnavalesco": "",
+ "carnavalesco": "Caio, Minoru e Tina",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Tadeu da Mazzei/ Jacó/ Mario Sérgio/ Penteado/ Elisbão do Cavaco"
   ],
   "autores": "Tadeu da Mazzei/ Jacó/ Mario Sérgio/ Penteado/ Elisbão do Cavaco",
-  "interprete": "",
+  "interprete": "Chuveiro",
   "letra": [
    "Irradiante de alegria",
    "Vai vai chegou",
@@ -97,5 +97,17 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

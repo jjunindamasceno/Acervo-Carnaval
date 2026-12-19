@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Dirceu",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -49,5 +49,12 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  }
+ }
 }

@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Histórias da Carochinha",
- "carnavalesco": "",
+ "carnavalesco": "Talismã",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -52,5 +52,12 @@
  },
  "noite": "1970-02-08",
  "noiteNome": "Domingo, 08/02/1970",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

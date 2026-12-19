@@ -2,7 +2,7 @@
  "nome": "Unidos do Salgueiro",
  "slug": "unidos-do-salgueiro",
  "nomeLivro": "Unidos do Salgueiro",
- "presidente": "",
+ "presidente": "Paulino de Oliveira (Silas)",
  "cores": [
   "#1f4fa8",
   "#e85a9b"
@@ -54,5 +54,12 @@
  },
  "noite": "1953-02-15",
  "noiteNome": "Domingo, 15/02/1953",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

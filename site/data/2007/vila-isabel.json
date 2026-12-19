@@ -1039,7 +1039,7 @@
    "Presidente da Ala dos Compositores: Sidney Sã"
   ],
   "autores": "André Diniz Evandro Bocão Carlinhos Petisco Serginho 20 Professor Wladimir",
-  "interprete": "",
+  "interprete": "Tinga",
   "letra": [
    "Vai brilhar minha Vila",
    "Ainda mais linda",
@@ -1355,5 +1355,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Isabel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Isabel\""
+  }
+ }
 }

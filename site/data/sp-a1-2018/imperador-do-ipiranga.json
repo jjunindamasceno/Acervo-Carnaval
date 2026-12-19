@@ -2,7 +2,7 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Eduardo de Lukas",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -88,5 +88,12 @@
  },
  "noite": "2018-02-11",
  "noiteNome": "Domingo, 11/02/2018",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

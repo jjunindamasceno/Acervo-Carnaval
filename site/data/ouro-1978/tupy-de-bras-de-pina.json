@@ -2,7 +2,7 @@
  "nome": "Tupy de Brás de Pina",
  "slug": "tupy-de-bras-de-pina",
  "nomeLivro": "Tupy de Brás de Pina",
- "presidente": "",
+ "presidente": "Reinaldo Farias",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -79,5 +79,12 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 16
+ "ordem": 16,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Tupy_de_Br%C3%A1s_de_Pina",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tupy de Brás de Pina\""
+  }
+ }
 }

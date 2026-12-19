@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Atecílio Henrique Fernandes Filho (Bira)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Aplausos",
- "carnavalesco": "",
+ "carnavalesco": "Joãozinho da Imperador",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Toninho Black Power/ Maurinho da Mazzei/ Clarice"
   ],
   "autores": "Toninho Black Power/ Maurinho da Mazzei/ Clarice",
-  "interprete": "",
+  "interprete": "Serginho KT",
   "letra": [
    "Abrem-se as cortinas",
    "O grande show vai começar",
@@ -84,5 +84,22 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

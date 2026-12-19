@@ -2,7 +2,7 @@
  "nome": "Estácio de Sá",
  "slug": "estacio-de-sa",
  "nomeLivro": "Estácio de Sá",
- "presidente": "",
+ "presidente": "Judson da Silva Magacho",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -83,5 +83,12 @@
  },
  "noite": "1968-02-25",
  "noiteNome": "Domingo, 25/02/1968",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  }
+ }
 }

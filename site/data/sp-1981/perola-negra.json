@@ -2,7 +2,7 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Carlos Alberto de Moraes",
  "cores": [
   "#1f4fa8",
   "#c8102e",
@@ -29,7 +29,7 @@
    "Compositores: Nadão/ Murilão"
   ],
   "autores": "Nadão/ Murilão",
-  "interprete": "",
+  "interprete": "Murilão",
   "letra": [
    "Numa nuvem prateada",
    "No tempo de carnaval, carnaval",
@@ -90,5 +90,17 @@
  },
  "noite": "1981-03-01",
  "noiteNome": "Domingo, 01/03/1981",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Percival Maricato",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Adoniran Barbosa",
- "carnavalesco": "",
+ "carnavalesco": "Percival Maricato",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -80,5 +80,17 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

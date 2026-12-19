@@ -2,13 +2,13 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "José Lemos",
  "cores": [
   "#d6a419",
   "#c8102e"
  ],
  "enredo": "Cordões e Gafieiras (homenagem a Pato N'Água",
- "carnavalesco": "",
+ "carnavalesco": "Marcos dos Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Vicente Bandeira",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,22 @@
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

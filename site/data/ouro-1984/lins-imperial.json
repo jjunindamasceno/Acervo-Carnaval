@@ -28,7 +28,7 @@
    "Compositores: Antero, João Banana e Edivaldo Sargento"
   ],
   "autores": "Antero, João Banana e Edivaldo Sargento",
-  "interprete": "",
+  "interprete": "Nadinho da Ilha",
   "letra": [
    "Dinheiro, oh dinheiro",
    "A mola do mundo",
@@ -81,5 +81,12 @@
  },
  "noite": "1984-03-02",
  "noiteNome": "Sexta-feira, 02/03/1984",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

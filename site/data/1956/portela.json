@@ -2,7 +2,7 @@
  "nome": "Portela",
  "slug": "portela",
  "nomeLivro": "Portela",
- "presidente": "",
+ "presidente": "Armando Santos",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -82,5 +82,12 @@
  },
  "noite": "1956-02-12",
  "noiteNome": "Domingo, 12/02/1956",
- "ordem": 16
+ "ordem": 16,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

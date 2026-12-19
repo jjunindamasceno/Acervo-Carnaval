@@ -1149,7 +1149,7 @@
    "Presidente da Ala dos Compositores: Rodi"
   ],
   "autores": "Júnior Fionda, Lequinho, Igor Leal e Paulo Carvalho",
-  "interprete": "",
+  "interprete": "Luizito, Zé Paulo Sierra, Ciganerey e Agnaldo Amaral",
   "letra": [
    "Dai-me inspiração, oh Pai!",
    "Pois em meus versos quero declamar",
@@ -1618,5 +1618,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

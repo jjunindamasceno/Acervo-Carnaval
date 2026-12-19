@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Senta que o leão é manso",
- "carnavalesco": "",
+ "carnavalesco": "Carlinhos de Andrade e Roberto Costa",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Natanael",
   "letra": [
    "Alegria minha gente",
    "Se aumentou a inflação",
@@ -82,5 +82,17 @@
  },
  "noite": "1983-02-14",
  "noiteNome": "Segunda-feira, 14/02/1983",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

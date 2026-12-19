@@ -969,7 +969,7 @@
    "Presidente da Ala dos Compositores: Nilda Salgueiro Baptista Ferreira"
   ],
   "autores": "Marcello Mota, João Ferreira, Ge Lopes e Thiago Daniel",
-  "interprete": "",
+  "interprete": "Quinho, Leonardo Bessa e Serginho do Porto (Participação Especial: Xande de Pilares)",
   "letra": [
    "Tenho fama de fazer história por ser diferente",
    "Quem me ama é parte das páginas que escrevi",
@@ -1350,5 +1350,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

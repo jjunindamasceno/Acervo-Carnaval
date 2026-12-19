@@ -2,7 +2,7 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Sheila Mônaco",
  "cores": [
   "#1f4fa8",
   "#c8102e",
@@ -29,7 +29,7 @@
    "Compositores: Edilson Casal, Rodrigo Minuetto, Rodolfo Minuetto, Victor Sampaio, Felipe Dingo, Portuga, Gui Cruz, Luciano Rosa e Vitor Gabriel"
   ],
   "autores": "Edilson Casal, Rodrigo Minuetto, Rodolfo Minuetto, Victor Sampaio, Felipe Dingo, Portuga, Gui Cruz, Luciano Rosa e Vitor Gabriel",
-  "interprete": "",
+  "interprete": "Daniel Collête",
   "letra": [
    "Olhe pro céu, veja a lua reluzir",
    "Se achegue mais, meu amor, o trem já vai partir",
@@ -86,5 +86,17 @@
  },
  "noite": "2018-02-11",
  "noiteNome": "Domingo, 11/02/2018",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  }
+ }
 }

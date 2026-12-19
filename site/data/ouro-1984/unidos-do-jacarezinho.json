@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Ziguezagueando no Zum Zum da Fantasia",
- "carnavalesco": "",
+ "carnavalesco": "Jesué Silva e Moryd Baimaceda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -29,7 +29,7 @@
    "Compositores: Meireles, Batista e Carlinhos"
   ],
   "autores": "Meireles, Batista e Carlinhos",
-  "interprete": "",
+  "interprete": "Batista do Jacarezinho",
   "letra": [
    "Vamos formar um elo de alegria",
    "E entrar no mundo da fantasia",
@@ -81,5 +81,17 @@
  },
  "noite": "1984-03-02",
  "noiteNome": "Sexta-feira, 02/03/1984",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

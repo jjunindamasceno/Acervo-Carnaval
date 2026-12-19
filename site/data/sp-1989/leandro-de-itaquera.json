@@ -28,7 +28,7 @@
    "Compositores: Clarice/ Thiago Lee/ Grupo Relíquia/ Sandrinha"
   ],
   "autores": "Clarice/ Thiago Lee/ Grupo Relíquia/ Sandrinha",
-  "interprete": "",
+  "interprete": "Eliana de Lima",
   "letra": [
    "Ô, ô,ô",
    "Eu vim de longe, cruzei mares, quem diria",
@@ -90,5 +90,12 @@
  },
  "noite": "1989-02-04",
  "noiteNome": "Sábado, 04/02/1989",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

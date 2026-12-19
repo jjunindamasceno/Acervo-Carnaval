@@ -8,7 +8,7 @@
   "#1f4fa8"
  ],
  "enredo": "Mercado, Mercador, Mercadoria",
- "carnavalesco": "",
+ "carnavalesco": "Albeci Pereira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -97,5 +97,12 @@
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

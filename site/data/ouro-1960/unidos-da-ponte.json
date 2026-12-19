@@ -2,7 +2,7 @@
  "nome": "Unidos da Ponte",
  "slug": "unidos-da-ponte",
  "nomeLivro": "Unidos da Ponte",
- "presidente": "",
+ "presidente": "Carmelita Brasil",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -52,5 +52,12 @@
  },
  "noite": "1960-02-28",
  "noiteNome": "Domingo, 28/02/1960",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  }
+ }
 }

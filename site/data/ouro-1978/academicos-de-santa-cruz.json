@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Santa Cruz",
  "slug": "academicos-de-santa-cruz",
  "nomeLivro": "Acadêmicos de Santa Cruz",
- "presidente": "",
+ "presidente": "Rubens Fausto",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -73,5 +73,12 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  }
+ }
 }

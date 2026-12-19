@@ -2,13 +2,13 @@
  "nome": "Morro da Casa Verde",
  "slug": "morro-da-casa-verde",
  "nomeLivro": "Morro da Casa Verde",
- "presidente": "",
+ "presidente": "José Narciso Nazaré (Zezinho do Banjo)",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
  ],
  "enredo": "A Feira de Santana",
- "carnavalesco": "",
+ "carnavalesco": "Talismã",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -96,5 +96,17 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

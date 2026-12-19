@@ -2,7 +2,7 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Floriano de Mattos",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -76,5 +76,12 @@
  },
  "noite": "1983-02-14",
  "noiteNome": "Segunda-feira, 14/02/1983",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "A Coroa de Chico Rei",
- "carnavalesco": "",
+ "carnavalesco": "Waldemar dos Santos e Nilsa Salino",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -51,5 +51,12 @@
  },
  "noite": "1975-02-10",
  "noiteNome": "Segunda-feira, 10/02/1975",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

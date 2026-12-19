@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Muiraquitã, o amuleto do amor",
- "carnavalesco": "",
+ "carnavalesco": "Luiz Tuminelli e Maria Helena Farelli",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -88,5 +88,12 @@
  },
  "noite": "1975-02-09",
  "noiteNome": "Domingo, 09/02/1975",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  }
+ }
 }

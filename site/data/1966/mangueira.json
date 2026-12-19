@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Exaltação a Villa-Lobos",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -95,5 +95,12 @@
  },
  "noite": "1966-02-20",
  "noiteNome": "Domingo, 20/02/1966",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

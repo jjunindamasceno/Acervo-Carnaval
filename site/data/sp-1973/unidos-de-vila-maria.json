@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Quando Chega a Primavera",
- "carnavalesco": "",
+ "carnavalesco": "Talismã",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -52,5 +52,12 @@
  },
  "noite": "1973-03-04",
  "noiteNome": "Domingo, 04/03/1973",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

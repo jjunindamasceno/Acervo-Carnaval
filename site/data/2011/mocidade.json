@@ -1175,7 +1175,7 @@
    "Presidente da Ala dos Compositores: Jéferson Alves Rodrigues"
   ],
   "autores": "J. Giovanni - Zé Glória - Hugo Reis",
-  "interprete": "",
+  "interprete": "Nêgo e Rixxah",
   "letra": [
    "Uma luz no céu brilhou, liberdade!",
    "Meu coração venceu o medo",
@@ -1622,5 +1622,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

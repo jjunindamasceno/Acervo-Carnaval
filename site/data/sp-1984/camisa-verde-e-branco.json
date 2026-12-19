@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Carlos Alberto Tobias (Tuba)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Luiz Carlos/ Neff Caldas"
   ],
   "autores": "Luiz Carlos/ Neff Caldas",
-  "interprete": "",
+  "interprete": "Ataíde",
   "letra": [
    "Em verde branco",
    "Eu vou contar",
@@ -91,5 +91,17 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

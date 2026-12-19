@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Sagração dos Deuses",
- "carnavalesco": "",
+ "carnavalesco": "Gugu",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Armando da Mangueira"
   ],
   "autores": "Armando da Mangueira",
-  "interprete": "",
+  "interprete": "Armando da Mangueira e Jorginho",
   "letra": [
    "É Oxumaré",
    "Colorindo o céu",
@@ -94,5 +94,17 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

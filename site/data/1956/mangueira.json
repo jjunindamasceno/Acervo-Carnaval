@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Exaltação a Getúlio Vargas - Emancipação Nacional Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Funcionários da Casa da Moeda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -88,5 +88,12 @@
  },
  "noite": "1956-02-12",
  "noiteNome": "Domingo, 12/02/1956",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

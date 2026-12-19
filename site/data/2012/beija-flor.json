@@ -1270,7 +1270,7 @@
    "Presidente da Ala dos Compositores: Gilson de Castro"
   ],
   "autores": "J. Veloso, Adilson China, Carlinhos do Detran, Silvio Romai, Hugo Leal, Gilberto Oliveira, Samir Trindade, Serginho Aguiar, JR Beija-Flor, Ricardo Lucena, Thiago Alves e Rômulo Presidente",
-  "interprete": "",
+  "interprete": "Neguinho da Beija-Flor",
   "letra": [
    "Tem magia em cada palmeira que brota em seu chão",
    "O homem nativo da terra",
@@ -1671,5 +1671,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Beija-Flor_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Beija-Flor (escola de samba)\""
+  }
+ }
 }

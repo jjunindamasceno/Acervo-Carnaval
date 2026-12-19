@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -49,5 +49,12 @@
  },
  "noite": "1967-02-05",
  "noiteNome": "Domingo, 05/02/1967",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

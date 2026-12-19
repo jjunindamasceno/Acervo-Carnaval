@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Percival Maricato",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Ah!, Se eu fosse Noé",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolesi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Dom Marcos/ Preto Xixá/ Roná Gonzaguinha"
   ],
   "autores": "Dom Marcos/ Preto Xixá/ Roná Gonzaguinha",
-  "interprete": "",
+  "interprete": "Serjão",
   "letra": [
    "Vou mandar, fazer a minha arca",
    "Quem quiser pode embarcar",
@@ -80,5 +80,22 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

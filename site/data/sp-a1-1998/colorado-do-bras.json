@@ -2,13 +2,13 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Antônio Almeida Andrade",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Pirapora Pirou",
- "carnavalesco": "",
+ "carnavalesco": "Pedro Bonami",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -45,7 +45,7 @@
    "Compositores: Paulinho Nagô/ Carlinhos/ Ton Canidé/ Adriano F. Cor"
   ],
   "autores": "Paulinho Nagô/ Carlinhos/ Ton Canidé/ Adriano F. Cor",
-  "interprete": "",
+  "interprete": "Carlinhos Simpatia",
   "letra": [
    "Bom Jesus vem nos iluminar",
    "A Colorado vai passar",
@@ -101,5 +101,22 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

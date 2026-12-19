@@ -905,7 +905,7 @@
    "Presidente da Ala dos Compositores: Licinho Júnior"
   ],
   "autores": "Mingau, Junior Fragga, Deré, Mingauzinho e Arlindo Cruz Neto",
-  "interprete": "",
+  "interprete": "Emerson Dias e Nêgo",
   "letra": [
    "Vem, vem comigo cantar",
    "Hoje vou mergulhar profundo",
@@ -1162,5 +1162,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Grande_Rio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Grande Rio\""
+  }
+ }
 }

@@ -483,7 +483,7 @@
    "Compositores: Agnelo Campos (Guiné) e Zé Maria"
   ],
   "autores": "Agnelo Campos (Guiné) e Zé Maria",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [
    "Sonhei que estava na Amazônia",
    "Antártica misteriosa",
@@ -535,5 +535,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 12
+ "ordem": 12,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

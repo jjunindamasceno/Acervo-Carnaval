@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Carlos Alberto Tobias (Tuba)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -42,7 +42,7 @@
    "Compositores: Adilson Victor/ Mauro Diniz/ Neoci"
   ],
   "autores": "Adilson Victor/ Mauro Diniz/ Neoci",
-  "interprete": "",
+  "interprete": "Ataíde",
   "letra": [
    "Barra funda, era a menina que dormia",
    "Onde as águas do Rio Tietê brincou",
@@ -102,5 +102,17 @@
  },
  "noite": "1987-02-28",
  "noiteNome": "Sábado, 28/02/1987",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

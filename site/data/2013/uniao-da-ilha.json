@@ -1234,7 +1234,7 @@
    "Presidente da Ala dos Compositores: Jorge"
   ],
   "autores": "Ginho, Júnior, Vinícius do Cavaco, Eduardo Conti, Professor Hugo e Jair Turra",
-  "interprete": "",
+  "interprete": "Ito Melodia",
   "letra": [
    "Surgiu, ao som do mar, um poeta",
    "Que brincava na areia",
@@ -1569,5 +1569,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_da_Ilha_do_Governador",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"União da Ilha do Governador\""
+  }
+ }
 }

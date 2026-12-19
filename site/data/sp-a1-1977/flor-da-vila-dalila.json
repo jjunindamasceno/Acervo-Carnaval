@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Reisado Alagoano",
- "carnavalesco": "",
+ "carnavalesco": "José Roberto de Souza e Antônio Julião",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,12 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

@@ -1239,7 +1239,7 @@
    "Presidente da Ala dos Compositores: Poly, Jane Garrido, Aurelino Pacheco (Caixa D’Água) e Cirilo Reis"
   ],
   "autores": "Toninho Nascimento, Luiz Carlos Máximo, Waguinho, Edson Alves e J. Amaral",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "O canto do cais do Valongo ôôôôôô",
    "Que veio de Angola, Benin e do Congo",
@@ -1648,5 +1648,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

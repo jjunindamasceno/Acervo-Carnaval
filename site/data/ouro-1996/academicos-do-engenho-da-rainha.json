@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Engenho da Rainha",
  "slug": "academicos-do-engenho-da-rainha",
  "nomeLivro": "Acadêmicos do Engenho da Rainha",
- "presidente": "",
+ "presidente": "Luis Fernando Abreu",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -84,5 +84,12 @@
  },
  "noite": "1996-02-17",
  "noiteNome": "Sábado, 17/02/1996",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  }
+ }
 }

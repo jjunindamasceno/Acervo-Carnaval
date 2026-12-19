@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Carlos Alberto Caetano (Seo Carlão)",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "Festa da Pirapora",
- "carnavalesco": "",
+ "carnavalesco": "Geraldo Filme",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -51,5 +51,17 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

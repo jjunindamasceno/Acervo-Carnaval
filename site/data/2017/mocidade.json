@@ -819,7 +819,7 @@
    "Presidente da Ala dos Compositores: Domenil"
   ],
   "autores": "Altay Veloso, Paulo César Feital, Zé Glória, J. Giovanni, Dadinho, Zé Paulo Sierra, Gustavo, Fábio Borges, André Baiacú e Thiago Meiners",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Fui ao deserto roncar meu tambor",
    "Pra Alah conhecer meu Xangô",
@@ -1150,5 +1150,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

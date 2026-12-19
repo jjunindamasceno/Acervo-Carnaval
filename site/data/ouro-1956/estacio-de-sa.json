@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Glória aos imortais do samba",
- "carnavalesco": "",
+ "carnavalesco": "José Coelho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -51,5 +51,12 @@
  },
  "noite": "1956-02-12",
  "noiteNome": "Domingo, 12/02/1956",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  }
+ }
 }

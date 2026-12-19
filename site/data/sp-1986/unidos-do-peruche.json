@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Walter Guaríglio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "Benjamin de Oliveira, \"o Palhaço Negro\"",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Ideval/ Mestre Lagrilla/ Carlinhos"
   ],
   "autores": "Ideval/ Mestre Lagrilla/ Carlinhos",
-  "interprete": "",
+  "interprete": "Eliana de Lima",
   "letra": [
    "Olha eu ai, vendendo de novo",
    "A Tiradentes me recebe engalanada",
@@ -87,5 +87,22 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

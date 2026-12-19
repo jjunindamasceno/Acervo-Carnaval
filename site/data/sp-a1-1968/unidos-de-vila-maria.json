@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Homenagem à Villa Lobos",
- "carnavalesco": "",
+ "carnavalesco": "João Franco (Xangô)",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -51,5 +51,12 @@
  },
  "noite": "1968-02-25",
  "noiteNome": "Domingo, 25/02/1968",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

@@ -1275,7 +1275,7 @@
    "Presidente da Ala dos Compositores: Gilson de Castro"
   ],
   "autores": "Cláudio Russo, Carlinhos Detran, J. Veloso, Gilson Dr. Kid e Marquinhos",
-  "interprete": "",
+  "interprete": "Neguinho da Beija-Flor",
   "letra": [
    "É manhã",
    "Brilho de Fogo sob o sol do novo dia",
@@ -1677,5 +1677,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Beija-Flor_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Beija-Flor (escola de samba)\""
+  }
+ }
 }

@@ -28,7 +28,7 @@
    "Compositores: Toco"
   ],
   "autores": "Toco",
-  "interprete": "",
+  "interprete": "Toco",
   "letra": [
    "Canto",
    "Faço do samba minha prece",
@@ -80,5 +80,12 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

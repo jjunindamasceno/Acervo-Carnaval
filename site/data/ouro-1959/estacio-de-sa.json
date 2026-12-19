@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Marechal Rondon",
- "carnavalesco": "",
+ "carnavalesco": "José Coelho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -50,5 +50,12 @@
  },
  "noite": "1959-02-08",
  "noiteNome": "Domingo, 08/02/1959",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  }
+ }
 }

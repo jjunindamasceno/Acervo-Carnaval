@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Fatos Marcantes da História do Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Alberto Alves da Silva Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Astrogildo Silva"
   ],
   "autores": "Astrogildo Silva",
-  "interprete": "",
+  "interprete": "Elias de Lima",
   "letra": [
    "Viemos pra contar a história do Brasil",
    "Como e quem descobriu no ano de mil e quinhentos",
@@ -88,5 +88,17 @@
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

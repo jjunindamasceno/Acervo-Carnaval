@@ -2,13 +2,13 @@
  "nome": "Unidos do Cabuçu",
  "slug": "unidos-do-cabucu",
  "nomeLivro": "Unidos do Cabuçu",
- "presidente": "",
+ "presidente": "Therezinha Monte",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "A lenda do dragão dourado",
- "carnavalesco": "",
+ "carnavalesco": "Gustavo Coutinho e Ronaldo Marins",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Taú Silva , Jaco e José Carlos Rego"
   ],
   "autores": "Taú Silva , Jaco e José Carlos Rego",
-  "interprete": "",
+  "interprete": "Di Miguel e J. Leão",
   "letra": [
    "Está no céu a testemunhar",
    "O que o negro já sabia",
@@ -79,5 +79,22 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Cabu%C3%A7u",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Cabuçu\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Cabu%C3%A7u",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Cabuçu\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Cabu%C3%A7u",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Cabuçu\""
+  }
+ }
 }

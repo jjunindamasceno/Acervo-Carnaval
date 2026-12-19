@@ -9,7 +9,7 @@
   "#16140f"
  ],
  "enredo": "Uma Viagem Encantada ao Mundo Mágico de Aquarios",
- "carnavalesco": "",
+ "carnavalesco": "Anderson Soares de Matos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -90,5 +90,12 @@
  },
  "noite": "2001-02-25",
  "noiteNome": "Domingo, 25/02/2001",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Independente_Tricolor",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Independente Tricolor\""
+  }
+ }
 }

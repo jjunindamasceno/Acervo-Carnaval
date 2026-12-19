@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Todas as rosas do meu Rio",
- "carnavalesco": "",
+ "carnavalesco": "Jesué Silva e Moryd Baimaceda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -80,5 +80,12 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 13
+ "ordem": 13,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

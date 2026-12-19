@@ -28,7 +28,7 @@
    "Compositores: Geraldo Babão e Renato de Verdade"
   ],
   "autores": "Geraldo Babão e Renato de Verdade",
-  "interprete": "",
+  "interprete": "Noel Rosa de Oliveira",
   "letra": [
    "A moça branca é amiga",
    "Não há quem diga que não tem valor",
@@ -81,5 +81,12 @@
  },
  "noite": "1977-02-20",
  "noiteNome": "Domingo, 20/02/1977",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

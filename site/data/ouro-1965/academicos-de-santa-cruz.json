@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Santa Cruz",
  "slug": "academicos-de-santa-cruz",
  "nomeLivro": "Acadêmicos de Santa Cruz",
- "presidente": "",
+ "presidente": "Guilherme José de Andrade",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -92,5 +92,12 @@
  },
  "noite": "1965-02-28",
  "noiteNome": "Domingo, 28/02/1965",
- "ordem": 15
+ "ordem": 15,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  }
+ }
 }

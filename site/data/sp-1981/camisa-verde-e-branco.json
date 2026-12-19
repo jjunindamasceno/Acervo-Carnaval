@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Carlos Alberto Tobias (Tuba)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Bom Cabelo/ Dige"
   ],
   "autores": "Bom Cabelo/ Dige",
-  "interprete": "",
+  "interprete": "Zé Maria",
   "letra": [
    "Resplandeceu",
    "Quanto esplendor",
@@ -86,5 +86,17 @@
  },
  "noite": "1981-03-01",
  "noiteNome": "Domingo, 01/03/1981",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

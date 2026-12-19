@@ -28,7 +28,7 @@
    "Compositores: Compositores: Juba/ Nando do Cavaco/ Rodrigo/ Diego Miguel/ Rodolfo/ Gomes/ André Ricardo"
   ],
   "autores": "Compositores: Juba/ Nando do Cavaco/ Rodrigo/ Diego Miguel/ Rodolfo/ Gomes/ André Ricardo",
-  "interprete": "",
+  "interprete": "Betto Muniz e Juninho Branco",
   "letra": [
    "África...",
    "Meu berço, meu chão... saudade",
@@ -87,5 +87,12 @@
  },
  "noite": "2008-02-03",
  "noiteNome": "Domingo, 03/02/2008",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

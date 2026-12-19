@@ -29,7 +29,7 @@
    "Compositores: Titi do cavaco/ washington cantareira/ joãozinho do passo"
   ],
   "autores": "Titi do cavaco/ washington cantareira/ joãozinho do passo",
-  "interprete": "",
+  "interprete": "Célio Jardim",
   "letra": [
    "É raiz este meu cantar",
    "É a saga de uma raça",
@@ -87,5 +87,12 @@
  },
  "noite": "1988-02-14",
  "noiteNome": "Domingo, 14/02/1988",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Passo_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Passo de Ouro\""
+  }
+ }
 }

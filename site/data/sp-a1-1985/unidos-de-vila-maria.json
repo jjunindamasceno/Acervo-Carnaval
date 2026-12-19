@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Pindorama Aye - uma Viagem Encantada",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -50,5 +50,12 @@
  },
  "noite": "1985-02-18",
  "noiteNome": "Segunda-feira, 18/02/1985",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

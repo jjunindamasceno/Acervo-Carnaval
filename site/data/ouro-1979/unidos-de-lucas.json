@@ -28,7 +28,7 @@
    "Compositores: Altair, Erodilson e Joãozinho"
   ],
   "autores": "Altair, Erodilson e Joãozinho",
-  "interprete": "",
+  "interprete": "Joãozinho de Lucas",
   "letra": [
    "Sonhei com a beleza do meu Rio",
    "Despertei no momento de lhe exaltar",
@@ -81,5 +81,12 @@
  },
  "noite": "1979-02-26",
  "noiteNome": "Segunda-feira, 26/02/1979",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

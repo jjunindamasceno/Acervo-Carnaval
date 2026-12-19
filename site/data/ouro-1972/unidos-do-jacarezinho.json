@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Banzo Ayê",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos e Júlio Matos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -80,5 +80,12 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 14
+ "ordem": 14,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

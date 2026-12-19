@@ -9,7 +9,7 @@
   "#c9a227"
  ],
  "enredo": "Ouro Verde",
- "carnavalesco": "",
+ "carnavalesco": "Nilton Costa",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -76,5 +76,12 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Manguinhos",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Manguinhos\""
+  }
+ }
 }

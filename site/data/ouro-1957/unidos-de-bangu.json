@@ -2,7 +2,7 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Jurandir Magalhães",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -52,5 +52,12 @@
  },
  "noite": "1957-03-03",
  "noiteNome": "Domingo, 03/03/1957",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

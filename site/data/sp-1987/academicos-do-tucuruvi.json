@@ -28,7 +28,7 @@
    "Compositores: Osvaldinho da Cuíca/ Maurinho da Mazzei"
   ],
   "autores": "Osvaldinho da Cuíca/ Maurinho da Mazzei",
-  "interprete": "",
+  "interprete": "Djalma Pires",
   "letra": [
    "O samba que fica no ar",
    "Embala meu povo a cantar",
@@ -85,5 +85,12 @@
  },
  "noite": "1987-02-28",
  "noiteNome": "Sábado, 28/02/1987",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tucuruvi",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tucuruvi\""
+  }
+ }
 }

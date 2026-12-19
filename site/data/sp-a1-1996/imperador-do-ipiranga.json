@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Atecílio Henrique Fernandes Filho (Bira)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Tem Muito Cacique Sem Curso de Índio",
- "carnavalesco": "",
+ "carnavalesco": "Lia Picci",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -63,7 +63,7 @@
    "Compositores: Lula/ Amador"
   ],
   "autores": "Lula/ Amador",
-  "interprete": "",
+  "interprete": "Serginho KT",
   "letra": [
    "Madeira de lei na mata acabou",
    "Lá em Brasília ela se multiplicou",
@@ -120,5 +120,22 @@
  },
  "noite": "1996-02-18",
  "noiteNome": "Domingo, 18/02/1996",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

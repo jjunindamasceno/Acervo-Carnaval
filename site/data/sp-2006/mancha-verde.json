@@ -2,7 +2,7 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulinho Serdan",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Vaguinho",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -50,5 +50,17 @@
  },
  "noite": "2006-02-25",
  "noiteNome": "Sábado, 25/02/2006",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Mancha_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mancha Verde\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mancha_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mancha Verde\""
+  }
+ }
 }

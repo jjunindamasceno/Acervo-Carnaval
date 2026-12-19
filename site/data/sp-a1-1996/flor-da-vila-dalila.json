@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Conto, Encanto e Desencanto - A Saga do Preto Nicolau",
- "carnavalesco": "",
+ "carnavalesco": "Kátia e Fátima",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -113,5 +113,12 @@
  },
  "noite": "1996-02-18",
  "noiteNome": "Domingo, 18/02/1996",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

@@ -28,7 +28,7 @@
    "Compositores: Compositores: Cabelo/ Emerson Brasa/ Silvio do Violão/ Christhian Dimitrius/ Chanel"
   ],
   "autores": "Compositores: Cabelo/ Emerson Brasa/ Silvio do Violão/ Christhian Dimitrius/ Chanel",
-  "interprete": "",
+  "interprete": "Adeilton Almeida",
   "letra": [
    "Esse tesouro que vestiu a humanidade",
    "E tornou a vida mais feliz",
@@ -92,5 +92,12 @@
  },
  "noite": "2006-02-26",
  "noiteNome": "Domingo, 26/02/2006",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

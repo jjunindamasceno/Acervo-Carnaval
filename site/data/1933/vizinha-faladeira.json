@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Os garimpeiros",
- "carnavalesco": "",
+ "carnavalesco": "Irmãos Garrido",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -50,5 +50,12 @@
  },
  "noite": "1933-02-26",
  "noiteNome": "Domingo, 26/02/1933",
- "ordem": 29
+ "ordem": 29,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vizinha_Faladeira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vizinha Faladeira\""
+  }
+ }
 }

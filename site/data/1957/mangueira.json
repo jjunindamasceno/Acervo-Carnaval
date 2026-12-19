@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Brasil rumo ao progresso",
- "carnavalesco": "",
+ "carnavalesco": "Funcionários da Casa da Moeda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -85,5 +85,12 @@
  },
  "noite": "1957-03-03",
  "noiteNome": "Domingo, 03/03/1957",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

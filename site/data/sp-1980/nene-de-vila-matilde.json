@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Magnitude de uma Raça",
- "carnavalesco": "",
+ "carnavalesco": "Alberto Alves da Silva Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Oswaldinho Babão/ Coquinho/ Pirulito"
   ],
   "autores": "Oswaldinho Babão/ Coquinho/ Pirulito",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [
    "Acasalando as culturas africanas",
    "Na senzala humilde o samba nasceu, nasceu",
@@ -82,5 +82,17 @@
  },
  "noite": "1980-02-17",
  "noiteNome": "Domingo, 17/02/1980",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

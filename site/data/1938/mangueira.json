@@ -2,13 +2,13 @@
  "nome": "Estação Primeira de Mangueira",
  "slug": "mangueira",
  "nomeLivro": "Estação Primeira de Mangueira",
- "presidente": "",
+ "presidente": "Agenor Murilo de Castro",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
  ],
  "enredo": "Homenagem",
- "carnavalesco": "",
+ "carnavalesco": "Sr. Armando",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -54,5 +54,17 @@
  },
  "noite": "outras",
  "noiteNome": "Data não informada",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

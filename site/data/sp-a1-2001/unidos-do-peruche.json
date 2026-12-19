@@ -8,7 +8,7 @@
   "#1f4fa8"
  ],
  "enredo": "Raça Pura, Mistura Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Fábio Borges",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -94,5 +94,12 @@
  },
  "noite": "2001-02-25",
  "noiteNome": "Domingo, 25/02/2001",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

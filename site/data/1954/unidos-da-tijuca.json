@@ -9,7 +9,7 @@
   "#c9a227"
  ],
  "enredo": "400 anos de lutas e glórias - Homenagem ao 4º Centenário de São Paulo",
- "carnavalesco": "",
+ "carnavalesco": "Miguel Moura",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -71,5 +71,12 @@
  },
  "noite": "1954-02-28",
  "noiteNome": "Domingo, 28/02/1954",
- "ordem": 17
+ "ordem": 17,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Tijuca\""
+  }
+ }
 }

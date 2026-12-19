@@ -948,7 +948,7 @@
    "Presidente da Ala dos Compositores: Licinho Júnior"
   ],
   "autores": "Edispuma, Licinho Júnior, Marcelinho Santos, Foca e Mello",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "A luz que vem do céu",
    "Brilhou no meu olhar",
@@ -1311,5 +1311,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Grande_Rio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Grande Rio\""
+  }
+ }
 }

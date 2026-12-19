@@ -2,7 +2,7 @@
  "nome": "Caprichosos de Pilares",
  "slug": "caprichosos-de-pilares",
  "nomeLivro": "Caprichosos de Pilares",
- "presidente": "",
+ "presidente": "Dalton Araújo",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Edison Pereira da Silva (Edinho da Viola)"
   ],
   "autores": "Edison Pereira da Silva (Edinho da Viola)",
-  "interprete": "",
+  "interprete": "Carlinhos de Pilares",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,17 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Caprichosos_de_Pilares",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Caprichosos de Pilares\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Caprichosos_de_Pilares",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Caprichosos de Pilares\""
+  }
+ }
 }

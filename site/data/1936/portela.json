@@ -2,13 +2,13 @@
  "nome": "Portela",
  "slug": "portela",
  "nomeLivro": "Portela",
- "presidente": "",
+ "presidente": "Nicanor Lopes",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Não houve enredo",
- "carnavalesco": "",
+ "carnavalesco": "Lino Manuel dos Reis",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -80,5 +80,17 @@
  },
  "noite": "1936-02-23",
  "noiteNome": "Domingo, 23/02/1936",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

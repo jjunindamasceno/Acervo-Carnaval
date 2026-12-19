@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Do Caminho do Mar à Ilha do Tesouro",
- "carnavalesco": "",
+ "carnavalesco": "Edmundo Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Norival Reis/ Vicente Mattos/ Tonicão"
   ],
   "autores": "Norival Reis/ Vicente Mattos/ Tonicão",
-  "interprete": "",
+  "interprete": "Joel de Castro",
   "letra": [
    "Vou abraçado à folia",
    "Com Rosas de Ouro",
@@ -93,5 +93,17 @@
  },
  "noite": "1981-03-01",
  "noiteNome": "Domingo, 01/03/1981",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Engenho da Rainha",
  "slug": "academicos-do-engenho-da-rainha",
  "nomeLivro": "Acadêmicos do Engenho da Rainha",
- "presidente": "",
+ "presidente": "José Antônio",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -126,5 +126,12 @@
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  }
+ }
 }

@@ -29,7 +29,7 @@
    "Compositores: Severo Ramos"
   ],
   "autores": "Severo Ramos",
-  "interprete": "",
+  "interprete": "Cajó",
   "letra": [
    "Sou clarão da lua cheia ô",
    "Sou bela",
@@ -92,5 +92,12 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Guaianases",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Guaianases\""
+  }
+ }
 }

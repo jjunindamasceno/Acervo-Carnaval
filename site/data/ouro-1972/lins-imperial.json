@@ -36,7 +36,7 @@
    "Compositores: Zé Maria d'Angola e Estevão"
   ],
   "autores": "Zé Maria d'Angola e Estevão",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [
    "Cento e cinquenta anos em liberdade",
    "Comemora este povo varonil",
@@ -82,5 +82,12 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 16
+ "ordem": 16,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

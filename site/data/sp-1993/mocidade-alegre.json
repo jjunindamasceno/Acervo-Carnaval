@@ -8,7 +8,7 @@
   "#0b7a3b"
  ],
  "enredo": "Marabha \"a Pérola do Oriente\"",
- "carnavalesco": "",
+ "carnavalesco": "Mauricio Bichara",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -99,5 +99,12 @@
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Alegre",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Alegre\""
+  }
+ }
 }

@@ -28,7 +28,7 @@
    "Compositores: Sebastião, Adilson e F.Alves"
   ],
   "autores": "Sebastião, Adilson e F.Alves",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,12 @@
  },
  "noite": "1968-02-25",
  "noiteNome": "Domingo, 25/02/1968",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

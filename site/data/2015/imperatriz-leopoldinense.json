@@ -1015,7 +1015,7 @@
    "Presidente da Ala dos Compositores: André Bonatte (Vice-Presidente Cultural)"
   ],
   "autores": "Marquinho Lessa, Zé Katimba, Adriano Ganso, Jorge do Finge e Aldir Senna",
-  "interprete": "",
+  "interprete": "Nêgo",
   "letra": [
    "Foi um grito que ecoou, “Axé-Nkenda”!",
    "A luz dentro de você... Acenda!",
@@ -1414,5 +1414,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2015/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2015/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

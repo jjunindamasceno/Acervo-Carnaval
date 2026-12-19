@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Por Mares Nunca Dantes Navegados",
- "carnavalesco": "",
+ "carnavalesco": "Fábio Brando e Luís Rossi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Naio Denay"
   ],
   "autores": "Naio Denay",
-  "interprete": "",
+  "interprete": "Thobias da Vai-Vai",
   "letra": [
    "É no prucurundum da bateria",
    "De vento em popa, de mar em mar",
@@ -91,5 +91,17 @@
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

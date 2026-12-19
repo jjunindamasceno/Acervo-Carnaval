@@ -802,7 +802,7 @@
    "Presidente da Ala dos Compositores: Nilda Salgueiro Baptista Ferreira"
   ],
   "autores": "Demá Chagas, Marcelo Motta, Renato Galante, Fred Camacho, Leonardo Gallo, Getúlio Coelho, Vanderlei Sena, Francisco Aquino, Guinga do Salgueiro e Ricardo Neves",
-  "interprete": "",
+  "interprete": "Emerson Dias e Quinho",
   "letra": [
    "Vai trovejar!!!",
    "Abram caminhos pro grande Obá",
@@ -1296,5 +1296,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

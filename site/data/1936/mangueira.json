@@ -2,13 +2,13 @@
  "nome": "Estação Primeira de Mangueira",
  "slug": "mangueira",
  "nomeLivro": "Estação Primeira de Mangueira",
- "presidente": "",
+ "presidente": "Júlio Dias Moreira",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
  ],
  "enredo": "Só concorreu o samba",
- "carnavalesco": "",
+ "carnavalesco": "Diretoria da escola",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -77,5 +77,17 @@
  },
  "noite": "1936-02-23",
  "noiteNome": "Domingo, 23/02/1936",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

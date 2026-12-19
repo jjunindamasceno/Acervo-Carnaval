@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Olhai o Progresso de São Paulo",
- "carnavalesco": "",
+ "carnavalesco": "Francisco Lucrécio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Paulistinha"
   ],
   "autores": "Paulistinha",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [
    "Olhai o progresso desta terra",
    "São Paulo gigante",
@@ -86,5 +86,17 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

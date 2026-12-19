@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Mascaradas, Ilusões da Vida",
- "carnavalesco": "",
+ "carnavalesco": "Pedro Luís Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -100,5 +100,12 @@
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

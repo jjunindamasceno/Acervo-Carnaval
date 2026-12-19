@@ -732,7 +732,7 @@
    "Presidente da Ala dos Compositores: Alexandre Naval"
   ],
   "autores": "Edson Marinho, Jorge Xavier, Júlio Alves, Jailton Russo, Ivan Ribeiro e Dudu Miller",
-  "interprete": "",
+  "interprete": "Serginho do Porto",
   "letra": [
    "O poder que emana do alto da pedreira",
    "Tem alma justiceira e garra de leão",
@@ -996,5 +996,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2020/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2020/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  }
+ }
 }

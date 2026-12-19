@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Gregório Fidélis",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "No Reino da Mãe D'Água",
- "carnavalesco": "",
+ "carnavalesco": "Nery Balmaceda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Zelão/ Miro"
   ],
   "autores": "Zelão/ Miro",
-  "interprete": "",
+  "interprete": "Favela",
   "letra": [
    "Divino reino encantado",
    "É o palácio lá no mar",
@@ -78,5 +78,22 @@
  },
  "noite": "1982-02-21",
  "noiteNome": "Domingo, 21/02/1982",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

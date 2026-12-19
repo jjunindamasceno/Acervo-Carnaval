@@ -2,13 +2,13 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "José Lemos",
  "cores": [
   "#d6a419",
   "#c8102e"
  ],
  "enredo": "A Feira",
- "carnavalesco": "",
+ "carnavalesco": "Criação Coletiva do Grupo Tom Maior",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -73,5 +73,17 @@
  },
  "noite": "1976-03-01",
  "noiteNome": "Segunda-feira, 01/03/1976",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

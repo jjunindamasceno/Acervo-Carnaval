@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "25 de Agosto - Dia do Feirante",
- "carnavalesco": "",
+ "carnavalesco": "José Roberto de Souza",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -86,5 +86,12 @@
  },
  "noite": "1991-02-10",
  "noiteNome": "Domingo, 10/02/1991",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

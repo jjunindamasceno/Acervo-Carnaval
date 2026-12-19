@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Osvaldo Vilaça (Mala)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "O Brasil Recebe a África",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Alves",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,17 @@
  },
  "noite": "1973-03-04",
  "noiteNome": "Domingo, 04/03/1973",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  }
+ }
 }

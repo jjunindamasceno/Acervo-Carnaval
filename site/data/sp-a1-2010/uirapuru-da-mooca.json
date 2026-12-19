@@ -2,7 +2,7 @@
  "nome": "Uirapuru da Mooca",
  "slug": "uirapuru-da-mooca",
  "nomeLivro": "Uirapuru da Mooca",
- "presidente": "",
+ "presidente": "Sidnei Aguilera de Almeida (Sidão)",
  "cores": [
   "#1f4fa8",
   "#f2c200"
@@ -92,5 +92,12 @@
  },
  "noite": "2010-02-14",
  "noiteNome": "Domingo, 14/02/2010",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Uirapuru_da_Mooca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Uirapuru da Mooca\""
+  }
+ }
 }

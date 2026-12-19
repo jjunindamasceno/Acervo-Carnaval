@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Ogun, o Que Veio da África",
- "carnavalesco": "",
+ "carnavalesco": "José Roberto de Souza",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -81,5 +81,12 @@
  },
  "noite": "1978-02-06",
  "noiteNome": "Segunda-feira, 06/02/1978",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

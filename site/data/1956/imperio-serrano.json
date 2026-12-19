@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Caçador de esmeraldas ou Sonho das esmeraldas",
- "carnavalesco": "",
+ "carnavalesco": "Direção de carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -71,5 +71,12 @@
  },
  "noite": "1956-02-12",
  "noiteNome": "Domingo, 12/02/1956",
- "ordem": 18
+ "ordem": 18,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

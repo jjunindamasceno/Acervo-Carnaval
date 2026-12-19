@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Marinho da Muda",
   "letra": [
    "Da África chegou",
    "O mar imenso",
@@ -97,5 +97,12 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 12
+ "ordem": 12,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  }
+ }
 }

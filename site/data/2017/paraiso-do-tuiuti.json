@@ -1019,7 +1019,7 @@
    "Presidente da Ala dos Compositores: Aníbal"
   ],
   "autores": "Rafael Bernini, Carlinhos Chirrinha, Luís Caxias, Wellington Onirê, Fernandão e Alexandre Cabeça",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "É Tropicália, olha ai... Meu Tuiuti",
    "Um Paraíso, não existe nada igual",
@@ -1431,5 +1431,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

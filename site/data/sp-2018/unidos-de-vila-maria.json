@@ -29,7 +29,7 @@
    "Compositores: Dudu Nobre, Rafa do Cavaco, Turko, Maradona, Pepê Niterói, André Diniz, Diego Nicolau, Evandro Bocão e Marcelo Nunes"
   ],
   "autores": "Dudu Nobre, Rafa do Cavaco, Turko, Maradona, Pepê Niterói, André Diniz, Diego Nicolau, Evandro Bocão e Marcelo Nunes",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Raiou",
    "O sol do novo mundo a nos abençoar,",
@@ -94,5 +94,12 @@
  },
  "noite": "2018-02-10",
  "noiteNome": "Sábado, 10/02/2018",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

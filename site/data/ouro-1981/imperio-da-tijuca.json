@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Cataratas do Iguaçu",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -83,5 +83,12 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  }
+ }
 }

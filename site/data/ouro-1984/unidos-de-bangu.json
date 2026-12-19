@@ -2,7 +2,7 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Wanderley Portugal",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -81,5 +81,12 @@
  },
  "noite": "1984-03-02",
  "noiteNome": "Sexta-feira, 02/03/1984",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

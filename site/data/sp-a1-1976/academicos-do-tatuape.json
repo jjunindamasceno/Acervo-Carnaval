@@ -2,13 +2,13 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Osvaldo Vilaça (Mala)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Mamãe Sereia - Nos Braços de Iemanjá",
- "carnavalesco": "",
+ "carnavalesco": "Osvaldo Villaça",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -75,5 +75,17 @@
  },
  "noite": "1976-03-01",
  "noiteNome": "Segunda-feira, 01/03/1976",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tatuap%C3%A9",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tatuapé\""
+  }
+ }
 }

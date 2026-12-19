@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "A Magia de Tucumã",
- "carnavalesco": "",
+ "carnavalesco": "Pedro Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -87,5 +87,12 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

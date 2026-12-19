@@ -825,7 +825,7 @@
    "Presidente da Ala dos Compositores: Jéferson Alves Rodrigues (Jefinho)"
   ],
   "autores": "Marquinho Marino, Igor Leal e Gustavo Henrique",
-  "interprete": "",
+  "interprete": "Bruno Ribas",
   "letra": [
    "Portugal",
    "Bendito seja... abençoado pelo Criador!",
@@ -1127,5 +1127,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

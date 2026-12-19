@@ -1006,7 +1006,7 @@
    "Presidente da Ala dos Compositores: J. Velloso"
   ],
   "autores": "Claudemir, Maurição, Ronaldo Barcellos, Bruno Ribas, Fábio Alemão, Wilson Tatá, Alan Vinícius e Betinho Santos",
-  "interprete": "",
+  "interprete": "Neguinho da Beija-Flor",
   "letra": [
    "Araquém bateu no chão",
    "A aldeia toda estremeceu",
@@ -1283,5 +1283,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Beija-Flor_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Beija-Flor (escola de samba)\""
+  }
+ }
 }

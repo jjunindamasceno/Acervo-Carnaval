@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Brasil no Campo Cultural",
- "carnavalesco": "",
+ "carnavalesco": "Ari de Lima",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -53,5 +53,12 @@
  },
  "noite": "1962-03-04",
  "noiteNome": "Domingo, 04/03/1962",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

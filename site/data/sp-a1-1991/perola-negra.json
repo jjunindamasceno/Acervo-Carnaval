@@ -2,7 +2,7 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Carlos Alberto de Moraes",
  "cores": [
   "#1f4fa8",
   "#c8102e",
@@ -29,7 +29,7 @@
    "Compositores: Claudinho Cajú/ Wagner dos Santos"
   ],
   "autores": "Claudinho Cajú/ Wagner dos Santos",
-  "interprete": "",
+  "interprete": "Agnaldo Amaral",
   "letra": [
    "Vou (mas eu vou)",
    "Me aprofundar no misticismo",
@@ -89,5 +89,17 @@
  },
  "noite": "1991-02-10",
  "noiteNome": "Domingo, 10/02/1991",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/P%C3%A9rola_Negra_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Pérola Negra (escola de samba)\""
+  }
+ }
 }

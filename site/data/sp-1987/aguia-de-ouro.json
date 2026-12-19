@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Para Viver um Grande Amor (Vinícius de Moraes)",
- "carnavalesco": "",
+ "carnavalesco": "Wágner Antônio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Jangada/ Maneco"
   ],
   "autores": "Jangada/ Maneco",
-  "interprete": "",
+  "interprete": "Aureo Galloro",
   "letra": [
    "Magistral",
    "Faz da noite a irmã",
@@ -89,5 +89,17 @@
  },
  "noite": "1987-02-28",
  "noiteNome": "Sábado, 28/02/1987",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

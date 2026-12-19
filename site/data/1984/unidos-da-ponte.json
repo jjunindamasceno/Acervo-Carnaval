@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Oferendas",
- "carnavalesco": "",
+ "carnavalesco": "Geraldo Cavalcanti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -81,5 +81,12 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  }
+ }
 }

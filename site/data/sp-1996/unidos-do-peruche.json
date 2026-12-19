@@ -2,13 +2,13 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Luiz Carlos Silveira",
  "cores": [
   "#d6a419",
   "#1f4fa8"
  ],
  "enredo": "A Cor do Pecado - O Chocolate",
- "carnavalesco": "",
+ "carnavalesco": "Albeci Pereira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -106,5 +106,17 @@
  },
  "noite": "1996-02-17",
  "noiteNome": "Sábado, 17/02/1996",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

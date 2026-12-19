@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "É hoje... Um Dia de Festa",
- "carnavalesco": "",
+ "carnavalesco": "Tito Arantes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -99,5 +99,12 @@
  },
  "noite": "1993-02-20",
  "noiteNome": "Sábado, 20/02/1993",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Carnaval",
- "carnavalesco": "",
+ "carnavalesco": "Lino Manuel dos Reis",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -52,5 +52,12 @@
  },
  "noite": "1937-02-07",
  "noiteNome": "Domingo, 07/02/1937",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Rodrigo Gonzalez Tapia (Digão Vila Moraes)",
  "cores": [
   "#111111",
   "#ffffff"
@@ -91,5 +91,12 @@
  },
  "noite": "2020-02-22",
  "noiteNome": "Sábado, 22/02/2020",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Gavi%C3%B5es_da_Fiel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Gaviões da Fiel\""
+  }
+ }
 }

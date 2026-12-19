@@ -731,7 +731,7 @@
    "Presidente da Ala dos Compositores: Rody"
   ],
   "autores": "Lequinho, Júnior Fionda, Alemão do Cavaco, Gabriel Machado, Wagner Santos, Gabriel Martins e Igor Leal",
-  "interprete": "",
+  "interprete": "Ciganerey",
   "letra": [
    "Chegou a hora de mudar",
    "Erguer a bandeira do samba",
@@ -1267,5 +1267,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

@@ -48,7 +48,7 @@
    "Compositores: Ademir SINTONIA/ Levi Sintonia/ Marcos Shamilian/ Misturinha do Cavaco"
   ],
   "autores": "Ademir SINTONIA/ Levi Sintonia/ Marcos Shamilian/ Misturinha do Cavaco",
-  "interprete": "",
+  "interprete": "Bernadete e Anderson",
   "letra": [
    "Sonhei, joguei, ganhei",
    "Na milhar seca na cabeça eu acertei",
@@ -99,5 +99,12 @@
  },
  "noite": "1999-02-14",
  "noiteNome": "Domingo, 14/02/1999",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_de_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império de Casa Verde\""
+  }
+ }
 }

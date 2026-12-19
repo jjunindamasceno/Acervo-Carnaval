@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Orgulho da Saracura",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -80,5 +80,12 @@
  },
  "noite": "1980-02-17",
  "noiteNome": "Domingo, 17/02/1980",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

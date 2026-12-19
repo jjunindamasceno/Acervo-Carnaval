@@ -28,7 +28,7 @@
    "Compositores: Dodo Marujo e Zeca do Varejo"
   ],
   "autores": "Dodo Marujo e Zeca do Varejo",
-  "interprete": "",
+  "interprete": "Ney Vianna",
   "letra": [
    "Esse Rio que eu amo",
    "É o enredo que a Em cima apresenta este ano",
@@ -75,5 +75,12 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 16
+ "ordem": 16,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Em_Cima_da_Hora_%28Rio_de_Janeiro%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Em Cima da Hora (Rio de Janeiro)\""
+  }
+ }
 }

@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Revulusambando",
- "carnavalesco": "",
+ "carnavalesco": "Talismã",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -29,7 +29,7 @@
    "Compositores: Sherman/ Plínio do Cavaco"
   ],
   "autores": "Sherman/ Plínio do Cavaco",
-  "interprete": "",
+  "interprete": "Plínio Do Cavaco e Sherman",
   "letra": [
    "Baila no ar a nostalgia",
    "Da pureza que havia",
@@ -80,5 +80,17 @@
  },
  "noite": "1990-02-25",
  "noiteNome": "Domingo, 25/02/1990",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Passo_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Passo de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Passo_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Passo de Ouro\""
+  }
+ }
 }

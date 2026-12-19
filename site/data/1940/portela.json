@@ -2,7 +2,7 @@
  "nome": "Portela",
  "slug": "portela",
  "nomeLivro": "Portela",
- "presidente": "",
+ "presidente": "Sr. Antônio",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -54,5 +54,12 @@
  },
  "noite": "1940-02-04",
  "noiteNome": "Domingo, 04/02/1940",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

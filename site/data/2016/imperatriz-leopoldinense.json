@@ -1095,7 +1095,7 @@
    "Presidente da Ala dos Compositores: André Bonatte – Vice-Presidente Cultural"
   ],
   "autores": "Zé Katimba, Adriano Ganso, Jorge do Finge, Moisés Santiago e Aldir Senna",
-  "interprete": "",
+  "interprete": "Marquinho Art'Samba",
   "letra": [
    "Chora cavaco, ponteia viola",
    "Pega a sanfona, meu irmão, chegou a hora",
@@ -1536,5 +1536,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2016/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2016/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

@@ -28,7 +28,7 @@
    "Compositores: Márcio Pessi, Edson Daféh, Gilson Caffé, Magrão da Caprichosos e Hermes Sobral"
   ],
   "autores": "Márcio Pessi, Edson Daféh, Gilson Caffé, Magrão da Caprichosos e Hermes Sobral",
-  "interprete": "",
+  "interprete": "Chitão Martins",
   "letra": [
    "Meu tambor é mandingueiro",
    "Firma o canto no terreiro",
@@ -87,5 +87,12 @@
  },
  "noite": "2018-02-11",
  "noiteNome": "Domingo, 11/02/2018",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

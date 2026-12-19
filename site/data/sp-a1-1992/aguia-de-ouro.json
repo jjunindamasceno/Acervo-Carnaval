@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Felicidade",
- "carnavalesco": "",
+ "carnavalesco": "Sidnei Carrioulo Antônio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -96,5 +96,12 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

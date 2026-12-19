@@ -1080,7 +1080,7 @@
    "Presidente da Ala dos Compositores: J. Velloso"
   ],
   "autores": "Jr. Beija-Flor, Sidney de Pilares, Júnior Trindade, Adilson Brandão, Zé Carlos, Diogo Rosa, Carlinhos Careca e Samir Trindade",
-  "interprete": "",
+  "interprete": "Neguinho da Beija-Flor",
   "letra": [
    "No ar a mensagem de um beija-flor",
    "Sonhar, o sonho de um sonhador",
@@ -1591,5 +1591,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Beija-Flor_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Beija-Flor (escola de samba)\""
+  }
+ }
 }

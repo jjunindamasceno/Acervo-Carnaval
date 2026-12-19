@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "O Beijo, Bem Mais que uma História de Amor",
- "carnavalesco": "",
+ "carnavalesco": "Nelson Crecibeni Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -29,7 +29,7 @@
    "Compositores: Compositores: Ronaldinho Lp/ Lira Brasa/ Valdê Cambalhota/ Português da 8"
   ],
   "autores": "Compositores: Ronaldinho Lp/ Lira Brasa/ Valdê Cambalhota/ Português da 8",
-  "interprete": "",
+  "interprete": "Zinho da União",
   "letra": [
    "Nos tempos da antiga índia",
    "O beijo foi representado nos murais",
@@ -88,5 +88,17 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/X-9_Paulistana",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"X-9 Paulistana\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/X-9_Paulistana",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"X-9 Paulistana\""
+  }
+ }
 }

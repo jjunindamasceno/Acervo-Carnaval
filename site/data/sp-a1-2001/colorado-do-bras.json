@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Brás, Um Bairro, Um Mundo",
- "carnavalesco": "",
+ "carnavalesco": "Eduardo Caetano",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -85,5 +85,12 @@
  },
  "noite": "2001-02-25",
  "noiteNome": "Domingo, 25/02/2001",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

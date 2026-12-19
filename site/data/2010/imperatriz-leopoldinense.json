@@ -1003,7 +1003,7 @@
    "Presidente da Ala dos Compositores: Total de Componentes da"
   ],
   "autores": "Guga, Jeferson Lima, Flavinho, Gil Branco e Me Leva ―Cigano‖",
-  "interprete": "",
+  "interprete": "Dominguinhos do Estácio",
   "letra": [
    "Terra abençoada!",
    "Morada divinal",
@@ -1228,5 +1228,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

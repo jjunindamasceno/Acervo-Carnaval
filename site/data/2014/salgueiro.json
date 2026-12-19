@@ -850,7 +850,7 @@
    "Presidente da Ala dos Compositores: Nilda Salgueiro Baptista Ferreira"
   ],
   "autores": "Xande de Pilares, Dudu Botelho, Miudinho, Betinho de Pilares, Rodrigo Raposo e Jassa",
-  "interprete": "",
+  "interprete": "Quinho, Leonardo Bessa e Serginho do Porto (Participação Especial: Xande de Pilares)",
   "letra": [
    "Salgueiro, na sutileza dos teus versos",
    "Todo o encanto do universo",
@@ -1283,5 +1283,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

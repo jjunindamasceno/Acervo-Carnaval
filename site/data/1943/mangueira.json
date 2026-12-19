@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Samba no Palácio Itamarati",
- "carnavalesco": "",
+ "carnavalesco": "Sr. Armando",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -54,5 +54,12 @@
  },
  "noite": "1943-03-07",
  "noiteNome": "Domingo, 07/03/1943",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

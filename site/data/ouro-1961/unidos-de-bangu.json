@@ -2,7 +2,7 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Rude Alfaiate e Walker Jorge Leite (Kiko)",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -50,5 +50,12 @@
  },
  "noite": "1961-02-12",
  "noiteNome": "Domingo, 12/02/1961",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

@@ -28,7 +28,7 @@
    "Compositores: Cosminho Magnata, Altair Cardoso e Zebinho Barros"
   ],
   "autores": "Cosminho Magnata, Altair Cardoso e Zebinho Barros",
-  "interprete": "",
+  "interprete": "Jorginho Machado",
   "letra": [
    "Explode na idéia do artista",
    "O samba é a cultura nacional",
@@ -78,5 +78,12 @@
  },
  "noite": "1985-02-15",
  "noiteNome": "Sexta-feira, 15/02/1985",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

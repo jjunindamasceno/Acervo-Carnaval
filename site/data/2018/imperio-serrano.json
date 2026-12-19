@@ -917,7 +917,7 @@
    "Presidente da Ala dos Compositores: Jorge Lucas"
   ],
   "autores": "Tico do Gato, Chupeta, Henrique Hofman, Lucas Donato, Arlindinho, Andinho Samara, Victor Rangel, Jefferson Oliveira, Ronaldo Nunes e André do Posto 7",
-  "interprete": "",
+  "interprete": "Marquinho Art'Samba",
   "letra": [
    "“Confio” no meu verde e branco a seguir",
    "“Conceda” o caminho onde eu possa reinar",
@@ -1239,5 +1239,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

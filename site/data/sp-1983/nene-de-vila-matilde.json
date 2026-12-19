@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Gosto é Gosto e Não se Discute",
- "carnavalesco": "",
+ "carnavalesco": "Alberto Alves da Silva Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Armando da Mangueira/ Oswaldo Arouche/ Biguinho"
   ],
   "autores": "Armando da Mangueira/ Oswaldo Arouche/ Biguinho",
-  "interprete": "",
+  "interprete": "Armando da Mangueira e Jorginho",
   "letra": [
    "Vai brilhar",
    "A estrela guia do meu povo vai brilhar",
@@ -92,5 +92,17 @@
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

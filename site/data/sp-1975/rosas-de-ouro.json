@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Rosas de Ouro na Rua",
- "carnavalesco": "",
+ "carnavalesco": "Tereza Maria Azevedo, Ivone Rezende e Neide Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -95,5 +95,12 @@
  },
  "noite": "1975-02-09",
  "noiteNome": "Domingo, 09/02/1975",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Na Ilusão da Fantasia à Fantasia da Ilusão",
- "carnavalesco": "",
+ "carnavalesco": "Osvaldo Arouche",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -85,5 +85,12 @@
  },
  "noite": "1983-02-14",
  "noiteNome": "Segunda-feira, 14/02/1983",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Unidos do Salgueiro",
  "slug": "unidos-do-salgueiro",
  "nomeLivro": "Unidos do Salgueiro",
- "presidente": "",
+ "presidente": "Paulino de Oliveira (Silas)",
  "cores": [
   "#1f4fa8",
   "#e85a9b"
  ],
  "enredo": "Exaltação aos vultos militares do Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Hildebrando Moura",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,17 @@
  },
  "noite": "1954-02-28",
  "noiteNome": "Domingo, 28/02/1954",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Carvalho, Madeira de Lei (Paulo Machado de Carvalho)",
- "carnavalesco": "",
+ "carnavalesco": "Edmundo Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Valdê Cambalhota/ Giba Franja"
   ],
   "autores": "Valdê Cambalhota/ Giba Franja",
-  "interprete": "",
+  "interprete": "Royce do Cavaco",
   "letra": [
    "Entra no ar a poesia",
    "Ligue o rádio e a televisão",
@@ -86,5 +86,17 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

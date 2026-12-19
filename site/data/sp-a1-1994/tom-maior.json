@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "Trânsito... Sinal de Alerta",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolesi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -83,5 +83,12 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

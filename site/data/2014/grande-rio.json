@@ -826,7 +826,7 @@
    "Presidente da Ala dos Compositores: Licinho Jr."
   ],
   "autores": "Deré, Robson Moratelli, Rafael Ribeiro, Hugo e Toni Vietnã",
-  "interprete": "",
+  "interprete": "Emerson Dias",
   "letra": [
    "O mar quando quebra na areia",
    "Desliza na beira da praia",
@@ -1153,5 +1153,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Grande_Rio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Grande Rio\""
+  }
+ }
 }

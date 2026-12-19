@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Gabriela, cravo e canela",
- "carnavalesco": "",
+ "carnavalesco": "José Coelho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Sidney da Conceição, Velha e Geninho"
   ],
   "autores": "Sidney da Conceição, Velha e Geninho",
-  "interprete": "",
+  "interprete": "Jorge Cabo",
   "letra": [
    "Foi na Bahia",
    "Na cidade de Ilhéus",
@@ -97,5 +97,17 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  }
+ }
 }

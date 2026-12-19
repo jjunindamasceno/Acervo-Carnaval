@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Dendê",
  "slug": "academicos-do-dende",
  "nomeLivro": "Acadêmicos do Dendê",
- "presidente": "",
+ "presidente": "Antonio Carlos da Costa (Kid)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -84,5 +84,12 @@
  },
  "noite": "1997-02-08",
  "noiteNome": "Sábado, 08/02/1997",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Dend%C3%AA",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Dendê\""
+  }
+ }
 }

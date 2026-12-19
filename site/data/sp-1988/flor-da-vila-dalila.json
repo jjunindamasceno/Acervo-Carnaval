@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Me Engana Que eu Gosto",
- "carnavalesco": "",
+ "carnavalesco": "Luiz Fernando",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -82,5 +82,12 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

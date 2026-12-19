@@ -801,7 +801,7 @@
    "Presidente da Ala dos Compositores: Cigano"
   ],
   "autores": "Josimar, Di Andrade, Valtencir, Carlos Kind e Jorge Arthur",
-  "interprete": "",
+  "interprete": "Preto Jóia",
   "letra": [
    "Maria uma princesa",
    "Também sonhava",
@@ -1053,5 +1053,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

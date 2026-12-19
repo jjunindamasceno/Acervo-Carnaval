@@ -1050,7 +1050,7 @@
    "Presidente da Ala dos Compositores: Ricardo Góes"
   ],
   "autores": "Helinho 107, Ricardo Góes, Naldo, Cláudio Filé, Marcelo Santa Clara e Armandinho do Cavaco",
-  "interprete": "",
+  "interprete": "Leonardo Bessa",
   "letra": [
    "No céu brilhou",
    "O azul cintilante refletindo a nobreza",
@@ -1280,5 +1280,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Clemente_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"São Clemente (escola de samba)\""
+  }
+ }
 }

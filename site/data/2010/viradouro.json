@@ -890,7 +890,7 @@
    "Presidente da Ala dos Compositores: Total de Componentes da"
   ],
   "autores": "Carangueijo Floriano, Gustavo Marbela e Sacadura Cabral Paulo Cesar Portugal",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Brilhou o quinto sol, o povo se manifesta",
    "Sopra um ―vento mestiço‖, uma Avenida em festa",
@@ -1203,5 +1203,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Viradouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Viradouro\""
+  }
+ }
 }

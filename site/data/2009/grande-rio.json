@@ -1052,7 +1052,7 @@
    "Presidente da Ala dos Compositores: Licinho Junior"
   ],
   "autores": "Emerson Dias, Mingau, Deré e Rafael Ribeiro",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "O rei sol bordado em ouro e a corte... A brilhar",
    "Champagne, um baile pra comemorar",
@@ -1376,5 +1376,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Grande_Rio",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Grande Rio\""
+  }
+ }
 }

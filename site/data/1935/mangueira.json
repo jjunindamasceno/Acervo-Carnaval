@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "O regresso de uma colheita na primavera",
- "carnavalesco": "",
+ "carnavalesco": "Diretoria da escola",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -73,5 +73,12 @@
  },
  "noite": "1935-03-03",
  "noiteNome": "Domingo, 03/03/1935",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

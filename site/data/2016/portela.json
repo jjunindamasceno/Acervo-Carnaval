@@ -955,7 +955,7 @@
    "Presidente da Ala dos Compositores: Jane Garrido, Wanderlei Santana, Walter Alverca e Arlindão"
   ],
   "autores": "Samir Trindade, Wanderley Monteiro, Elson Ramires, Lopita 77, Dimenor e Edmar Jr.",
-  "interprete": "",
+  "interprete": "Wantuir e Gilsinho",
   "letra": [
    "Voar nas asas da poesia",
    "Rasgar o céu da mitologia",
@@ -1320,5 +1320,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2016/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2016/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

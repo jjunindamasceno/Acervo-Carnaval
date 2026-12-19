@@ -28,7 +28,7 @@
    "Compositores: Nei Melodia/ SantAnna/ Aurinho da Ilha"
   ],
   "autores": "Nei Melodia/ SantAnna/ Aurinho da Ilha",
-  "interprete": "",
+  "interprete": "Royce do Cavaco",
   "letra": [
    "Até que enfim clareou",
    "É sábado surgindo de verdade",
@@ -89,5 +89,12 @@
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Na Floresta",
- "carnavalesco": "",
+ "carnavalesco": "Diretoria da escola",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -62,5 +62,12 @@
  },
  "noite": "1932-02-07",
  "noiteNome": "Domingo, 07/02/1932",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

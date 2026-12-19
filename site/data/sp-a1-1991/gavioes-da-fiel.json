@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Luiz Antônio Achôa Mezher (Magrão)",
  "cores": [
   "#111111",
   "#ffffff"
@@ -90,5 +90,12 @@
  },
  "noite": "1991-02-10",
  "noiteNome": "Domingo, 10/02/1991",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Gavi%C3%B5es_da_Fiel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Gaviões da Fiel\""
+  }
+ }
 }

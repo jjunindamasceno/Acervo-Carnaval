@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "França, bumbá e assombrações no Maranhão",
- "carnavalesco": "",
+ "carnavalesco": "Carlinhos de Andrade e Roberto Costa",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -85,5 +85,12 @@
  },
  "noite": "1980-02-18",
  "noiteNome": "Segunda-feira, 18/02/1980",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

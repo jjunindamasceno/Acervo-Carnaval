@@ -1211,7 +1211,7 @@
    "Presidente da Ala dos Compositores: Total de Componentes da"
   ],
   "autores": "Picolé da Beija-Flor, Serginho Sumaré, Samir Trindade, Serginho Aguiar, Dílson Marimba e André do Cavaco Gilson de Castro",
-  "interprete": "",
+  "interprete": "Neguinho da Beija-Flor",
   "letra": [
    "Dádivas o Criador concedeu",
    "Fez brotar num sonho divinal o mais precioso cristal",
@@ -1615,5 +1615,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Beija-Flor_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Beija-Flor (escola de samba)\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Nuances, Maravilhas da Verde Cor, Um Universo de Esplendor",
- "carnavalesco": "",
+ "carnavalesco": "Gílson Tavares e Vírgilio Ramos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -123,5 +123,12 @@
  },
  "noite": "2003-03-02",
  "noiteNome": "Domingo, 02/03/2003",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Mancha_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mancha Verde\""
+  }
+ }
 }

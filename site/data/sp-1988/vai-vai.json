@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Amado Jorge, a História de uma Raça Brasileira",
- "carnavalesco": "",
+ "carnavalesco": "Ulysses Cruz",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Osvaldinho da Cuíca/ Namur/ Macalé do Cavaco"
   ],
   "autores": "Osvaldinho da Cuíca/ Namur/ Macalé do Cavaco",
-  "interprete": "",
+  "interprete": "Thobias da Vai-Vai",
   "letra": [
    "Bahia",
    "O seu nome principia",
@@ -90,5 +90,17 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

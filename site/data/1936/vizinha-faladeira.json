@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Ascensão do samba na alta sociedade",
- "carnavalesco": "",
+ "carnavalesco": "Irmãos Garrido",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -52,5 +52,12 @@
  },
  "noite": "1936-02-23",
  "noiteNome": "Domingo, 23/02/1936",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vizinha_Faladeira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vizinha Faladeira\""
+  }
+ }
 }

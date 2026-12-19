@@ -2,7 +2,7 @@
  "nome": "Prova de Fogo",
  "slug": "prova-de-fogo",
  "nomeLivro": "Prova de Fogo",
- "presidente": "",
+ "presidente": "Celso Lima",
  "cores": [
   "#c8102e",
   "#16140f",
@@ -87,5 +87,12 @@
  },
  "noite": "1993-02-21",
  "noiteNome": "Domingo, 21/02/1993",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Prova_de_Fogo_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Prova de Fogo (escola de samba)\""
+  }
+ }
 }

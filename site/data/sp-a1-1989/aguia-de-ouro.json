@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Astrologia, Ciência e Arte",
- "carnavalesco": "",
+ "carnavalesco": "Sidnei Carrioulo Antônio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -84,5 +84,12 @@
  },
  "noite": "1989-02-05",
  "noiteNome": "Domingo, 05/02/1989",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

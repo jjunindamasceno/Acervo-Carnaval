@@ -2,7 +2,7 @@
  "nome": "Portela",
  "slug": "portela",
  "nomeLivro": "Portela",
- "presidente": "",
+ "presidente": "João (Calça Curta)",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -74,5 +74,12 @@
  },
  "noite": "1959-02-08",
  "noiteNome": "Domingo, 08/02/1959",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

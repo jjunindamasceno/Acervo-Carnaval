@@ -1104,7 +1104,7 @@
    "Presidente da Ala dos Compositores: Jefinho Rodrigues"
   ],
   "autores": "Jefinho Rodrigues, Dudu Nobre, Marquinhos Índio, Jorginho Medeiros, Gabriel Teixeira e Diego Nicolau",
-  "interprete": "",
+  "interprete": "Bruno Ribas e Dudu Nobre",
   "letra": [
    "Eita, saudade danada",
    "Vim das estrelas com meu ziriguidum",
@@ -1350,5 +1350,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

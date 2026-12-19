@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Guarani de Carlos Gomes",
- "carnavalesco": "",
+ "carnavalesco": "Direção de carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -69,5 +69,12 @@
  },
  "noite": "1954-02-28",
  "noiteNome": "Domingo, 28/02/1954",
- "ordem": 20
+ "ordem": 20,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

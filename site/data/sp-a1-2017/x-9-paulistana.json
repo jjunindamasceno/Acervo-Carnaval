@@ -2,7 +2,7 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "André Santos",
  "cores": [
   "#c8102e",
   "#0b7a3b",
@@ -134,5 +134,12 @@
  },
  "noite": "2017-02-26",
  "noiteNome": "Domingo, 26/02/2017",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/X-9_Paulistana",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"X-9 Paulistana\""
+  }
+ }
 }

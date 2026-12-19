@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Sonhos e Realidades... São Paulo a Eterna Majestade",
- "carnavalesco": "",
+ "carnavalesco": "Ricardo Reis",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -90,5 +90,12 @@
  },
  "noite": "2001-02-25",
  "noiteNome": "Domingo, 25/02/2001",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

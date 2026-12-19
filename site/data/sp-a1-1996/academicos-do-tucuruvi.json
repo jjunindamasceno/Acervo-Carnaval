@@ -61,7 +61,7 @@
    "Compositores: Lira Brasa/ Toninho 21/ China do Atelier/ Nenê"
   ],
   "autores": "Lira Brasa/ Toninho 21/ China do Atelier/ Nenê",
-  "interprete": "",
+  "interprete": "Lira Brasa",
   "letra": [
    "Viajando...",
    "Viajando na minha ilusão",
@@ -121,5 +121,12 @@
  },
  "noite": "1996-02-18",
  "noiteNome": "Domingo, 18/02/1996",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tucuruvi",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tucuruvi\""
+  }
+ }
 }

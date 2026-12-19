@@ -799,7 +799,7 @@
    "Presidente da Ala dos Compositores: Flávio Bororó"
   ],
   "autores": "Claudio Russo, Adriano Cesário, Fabio Costa e Isaac",
-  "interprete": "",
+  "interprete": "Rogerinho",
   "letra": [
    "Esse dom que faz o artista imortal",
    "É luz do céu para pintar",
@@ -1077,5 +1077,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Renascer_de_Jacarepagu%C3%A1",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Renascer de Jacarepaguá\""
+  }
+ }
 }

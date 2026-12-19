@@ -2,7 +2,7 @@
  "nome": "Unidos do Peruche",
  "slug": "unidos-do-peruche",
  "nomeLivro": "Unidos do Peruche",
- "presidente": "",
+ "presidente": "Walter Guaríglio",
  "cores": [
   "#d6a419",
   "#1f4fa8"
@@ -28,7 +28,7 @@
    "Compositores: Vânia Zito/ Tatuzinho/ Ligeirinho"
   ],
   "autores": "Vânia Zito/ Tatuzinho/ Ligeirinho",
-  "interprete": "",
+  "interprete": "Bernadete",
   "letra": [
    "Meu coração quer te contar",
    "A hora é essa e eu não vou desperdiçar",
@@ -84,5 +84,17 @@
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Peruche",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Peruche\""
+  }
+ }
 }

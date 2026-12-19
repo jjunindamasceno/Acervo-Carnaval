@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Feliz por um dia",
- "carnavalesco": "",
+ "carnavalesco": "Poty e René Amaral",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Cícero Pereira e Rocha"
   ],
   "autores": "Cícero Pereira e Rocha",
-  "interprete": "",
+  "interprete": "Rico Medeiros",
   "letra": [
    "Oh! Melodia",
    "Minha doce inspiração",
@@ -78,5 +78,17 @@
  },
  "noite": "1985-02-15",
  "noiteNome": "Sexta-feira, 15/02/1985",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

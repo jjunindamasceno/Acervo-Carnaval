@@ -28,7 +28,7 @@
    "Compositores: Dodo Marujo e Zeca do Marujo"
   ],
   "autores": "Dodo Marujo e Zeca do Marujo",
-  "interprete": "",
+  "interprete": "Baianinho",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -55,5 +55,12 @@
  },
  "noite": "1967-02-05",
  "noiteNome": "Domingo, 05/02/1967",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Em_Cima_da_Hora_%28Rio_de_Janeiro%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Em Cima da Hora (Rio de Janeiro)\""
+  }
+ }
 }

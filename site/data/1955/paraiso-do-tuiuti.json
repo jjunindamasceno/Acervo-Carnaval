@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Apoteose a Edgar Roquete Pinto",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,12 @@
  },
  "noite": "1955-02-20",
  "noiteNome": "Domingo, 20/02/1955",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

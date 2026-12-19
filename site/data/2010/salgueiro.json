@@ -1286,7 +1286,7 @@
    "Presidente da Ala dos Compositores: Total de Componentes da"
   ],
   "autores": "Josemar Manfredini, Brasil do Quintal, Jassa, Betinho do Ponto e Fernando Magaça Liberato Romano (Líbero)",
-  "interprete": "",
+  "interprete": "Quinho",
   "letra": [
    "Sonhei... no infinito das histórias",
    "Iluminando a memória, me encantei",
@@ -1731,5 +1731,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2010/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

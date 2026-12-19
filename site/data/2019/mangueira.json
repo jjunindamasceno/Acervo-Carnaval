@@ -779,7 +779,7 @@
    "Presidente da Ala dos Compositores: Rody"
   ],
   "autores": "Deivid Domênico, Tomaz Miranda, Danilo Firmino, Márcio Bola, Silvio Moreira Filho (Mama), Ronie de Oliveira",
-  "interprete": "",
+  "interprete": "Marquinho Art'Samba",
   "letra": [
    "Brasil, meu nego deixa eu te contar",
    "A história que a história não conta",
@@ -1221,5 +1221,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

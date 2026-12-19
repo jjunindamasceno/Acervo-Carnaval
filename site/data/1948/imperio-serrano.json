@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Homenagem a Antônio Castro Alves",
- "carnavalesco": "",
+ "carnavalesco": "Sebastião Molequinho e Eulália do Nascimento",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -63,5 +63,12 @@
  },
  "noite": "1948-02-08",
  "noiteNome": "Domingo, 08/02/1948",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

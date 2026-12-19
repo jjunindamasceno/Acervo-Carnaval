@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Poema inolvidável ou Canção do Exílio",
- "carnavalesco": "",
+ "carnavalesco": "Funcionários da Casa da Moeda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -84,5 +84,12 @@
  },
  "noite": "1958-02-16",
  "noiteNome": "Domingo, 16/02/1958",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

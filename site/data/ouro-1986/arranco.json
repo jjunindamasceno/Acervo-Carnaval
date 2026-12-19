@@ -29,7 +29,7 @@
    "Compositores: Juan Espanhol, Silvio Paulo e Nilson"
   ],
   "autores": "Juan Espanhol, Silvio Paulo e Nilson",
-  "interprete": "",
+  "interprete": "Nylson Dicarlantonio",
   "letra": [
    "Desce mais uma meu senhor",
    "Que a primeira não deu pra sentir o sabor ...",
@@ -86,5 +86,12 @@
  },
  "noite": "1986-02-07",
  "noiteNome": "Sexta-feira, 07/02/1986",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Arranco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Arranco\""
+  }
+ }
 }

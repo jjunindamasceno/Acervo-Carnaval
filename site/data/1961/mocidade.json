@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Carnaval carioca",
- "carnavalesco": "",
+ "carnavalesco": "Ari de Lima",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -54,5 +54,12 @@
  },
  "noite": "1961-02-12",
  "noiteNome": "Domingo, 12/02/1961",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

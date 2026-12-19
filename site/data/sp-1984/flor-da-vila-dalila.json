@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Brasil, Maravilhosa Mistura de Raças",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolesi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -79,5 +79,12 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

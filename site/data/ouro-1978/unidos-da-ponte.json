@@ -2,13 +2,13 @@
  "nome": "Unidos da Ponte",
  "slug": "unidos-da-ponte",
  "nomeLivro": "Unidos da Ponte",
- "presidente": "",
+ "presidente": "Carmelita Brasil",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Festa de Olubajé",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -73,5 +73,17 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  }
+ }
 }

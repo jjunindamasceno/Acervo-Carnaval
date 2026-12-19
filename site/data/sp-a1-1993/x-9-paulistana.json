@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "A Saga do Melaço",
- "carnavalesco": "",
+ "carnavalesco": "Nelson Crecibeni Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -94,5 +94,12 @@
  },
  "noite": "1993-02-21",
  "noiteNome": "Domingo, 21/02/1993",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/X-9_Paulistana",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"X-9 Paulistana\""
+  }
+ }
 }

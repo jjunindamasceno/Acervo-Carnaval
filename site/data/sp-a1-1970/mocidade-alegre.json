@@ -8,7 +8,7 @@
   "#0b7a3b"
  ],
  "enredo": "Zumbi dos Palmares",
- "carnavalesco": "",
+ "carnavalesco": "Raquel Trindade",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -76,5 +76,12 @@
  },
  "noite": "1970-02-09",
  "noiteNome": "Segunda-feira, 09/02/1970",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Alegre",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Alegre\""
+  }
+ }
 }

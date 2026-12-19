@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Maravilhosa Marajó",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -81,5 +81,12 @@
  },
  "noite": "1980-02-18",
  "noiteNome": "Segunda-feira, 18/02/1980",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  }
+ }
 }

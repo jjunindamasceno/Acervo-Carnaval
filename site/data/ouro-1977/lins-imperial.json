@@ -28,7 +28,7 @@
    "Compositores: Carlinhos Melodia e Baiuca"
   ],
   "autores": "Carlinhos Melodia e Baiuca",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -52,5 +52,12 @@
  },
  "noite": "1977-02-21",
  "noiteNome": "Segunda-feira, 21/02/1977",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

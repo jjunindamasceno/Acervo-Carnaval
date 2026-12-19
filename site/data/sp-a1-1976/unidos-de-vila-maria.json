@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Cobra Grande",
- "carnavalesco": "",
+ "carnavalesco": "João Franco (Xangô)",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -80,5 +80,12 @@
  },
  "noite": "1976-03-01",
  "noiteNome": "Segunda-feira, 01/03/1976",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

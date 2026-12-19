@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "É Com Esse Que Eu Vou",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolesi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -83,5 +83,12 @@
  },
  "noite": "1989-02-05",
  "noiteNome": "Domingo, 05/02/1989",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

@@ -29,7 +29,7 @@
    "Compositores: Bené do Feitiço, Pedrinho Total, Zé Leitão, Vilmar e Marquinho Mancha"
   ],
   "autores": "Bené do Feitiço, Pedrinho Total, Zé Leitão, Vilmar e Marquinho Mancha",
-  "interprete": "",
+  "interprete": "Mauro da Bacia",
   "letra": [
    "O tempo que passou",
    "Nos traz recordações laia laia laiá",
@@ -89,5 +89,12 @@
  },
  "noite": "1986-02-07",
  "noiteNome": "Sexta-feira, 07/02/1986",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

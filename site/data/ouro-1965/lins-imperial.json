@@ -28,7 +28,7 @@
    "Compositores: Nelzinho, Tibúrcio e João Banan"
   ],
   "autores": "Nelzinho, Tibúrcio e João Banan",
-  "interprete": "",
+  "interprete": "Tibúrcio",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,12 @@
  },
  "noite": "1965-02-28",
  "noiteNome": "Domingo, 28/02/1965",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

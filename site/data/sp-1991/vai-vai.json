@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Negro em Forma de Arte",
- "carnavalesco": "",
+ "carnavalesco": "Rui Ricardo Oliveira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Mariano/ Showxão/ Afonsinho/ Sorriso"
   ],
   "autores": "Mariano/ Showxão/ Afonsinho/ Sorriso",
-  "interprete": "",
+  "interprete": "Thobias da Vai-Vai",
   "letra": [
    "Tumba lauê, tumba lauá",
    "Semeou esta semente, fez a arte germinar",
@@ -88,5 +88,17 @@
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

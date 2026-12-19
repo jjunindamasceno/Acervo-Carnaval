@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Francisco das Chagas, o Cabra",
- "carnavalesco": "",
+ "carnavalesco": "Joãozinho Mestre",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -51,5 +51,12 @@
  },
  "noite": "1978-02-06",
  "noiteNome": "Segunda-feira, 06/02/1978",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

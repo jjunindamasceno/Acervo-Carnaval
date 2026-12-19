@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Sonho de Valsa (Zequinha de Abreu)",
- "carnavalesco": "",
+ "carnavalesco": "Pedro Luis Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -89,5 +89,12 @@
  },
  "noite": "1989-02-05",
  "noiteNome": "Domingo, 05/02/1989",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/X-9_Paulistana",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"X-9 Paulistana\""
+  }
+ }
 }

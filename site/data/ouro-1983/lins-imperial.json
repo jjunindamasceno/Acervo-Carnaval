@@ -28,7 +28,7 @@
    "Compositores: Antero Marques, João Banana e Altair Marques"
   ],
   "autores": "Antero Marques, João Banana e Altair Marques",
-  "interprete": "",
+  "interprete": "Fernando da Lins",
   "letra": [
    "Glauber Rocha, aqui deixou saudade",
    "Chegou a ser maldade",
@@ -82,5 +82,12 @@
  },
  "noite": "1983-02-14",
  "noiteNome": "Segunda-feira, 14/02/1983",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Jorge Machado (Gambazinho)",
   "letra": [
    "O negro escolheu a iberdade",
    "Sem saber que a igualdade",
@@ -85,5 +85,12 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Tijuca\""
+  }
+ }
 }

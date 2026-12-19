@@ -1065,7 +1065,7 @@
    "Presidente da Ala dos Compositores: Júnior Scafura"
   ],
   "autores": "Ciraninho, Wanderley Monteiro, Diogo Nogueira, Luiz Carlos Máximo e Júnior Escafura",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Brilha Portela! Das trevas renasce o amor",
    "Doze cavaleiros se uniram",
@@ -1374,5 +1374,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

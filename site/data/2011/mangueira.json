@@ -908,7 +908,7 @@
    "Presidente da Ala dos Compositores: Rody"
   ],
   "autores": "Alemão do Cavaco, Cesinha Maluco, Xavier, Ailton Nunes, Rifái e Pê Baianinho",
-  "interprete": "",
+  "interprete": "Luizito, Zé Paulo Sierra e Ciganerey",
   "letra": [
    "Quis o Criador me abençoar...",
    "Fazer de mim um menestrel",
@@ -1349,5 +1349,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

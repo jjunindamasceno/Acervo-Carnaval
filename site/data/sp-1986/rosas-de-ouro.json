@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Cem anos depois",
- "carnavalesco": "",
+ "carnavalesco": "Carlos Alberto Colaboni",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Royce do Cavaco/ Grupo Balancê"
   ],
   "autores": "Royce do Cavaco/ Grupo Balancê",
-  "interprete": "",
+  "interprete": "Royce do Cavaco",
   "letra": [
    "Sonhei, sonhei, sonhei",
    "Feito um menino sonhei",
@@ -91,5 +91,17 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

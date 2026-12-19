@@ -2,7 +2,7 @@
  "nome": "Tupy de Brás de Pina",
  "slug": "tupy-de-bras-de-pina",
  "nomeLivro": "Tupy de Brás de Pina",
- "presidente": "",
+ "presidente": "José Foguete",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -87,5 +87,12 @@
  },
  "noite": "1988-02-13",
  "noiteNome": "Sábado, 13/02/1988",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Tupy_de_Br%C3%A1s_de_Pina",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tupy de Brás de Pina\""
+  }
+ }
 }

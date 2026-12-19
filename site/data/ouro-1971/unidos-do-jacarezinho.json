@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Bahia de ontem, de hoje e de sempre",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos e Júlio Matos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -74,5 +74,12 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 12
+ "ordem": 12,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

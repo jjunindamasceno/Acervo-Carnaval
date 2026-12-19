@@ -28,7 +28,7 @@
    "Compositores: Rogério Papa, André Ricardo, Paulinho da Leandro, Elias Aracati, Moacir Oliveira, Musa, Silvio Branco, Inanildo Velha Guarda, Mauro Lúcio Silva, Guilherme Napoleão e Luciane Albuquerque"
   ],
   "autores": "Rogério Papa, André Ricardo, Paulinho da Leandro, Elias Aracati, Moacir Oliveira, Musa, Silvio Branco, Inanildo Velha Guarda, Mauro Lúcio Silva, Guilherme Napoleão e Luciane Albuquerque",
-  "interprete": "",
+  "interprete": "Juninho Branco",
   "letra": [
    "Vem de Itaquera a voz dessa nação,",
    "O leonismo em celebração,",
@@ -92,5 +92,12 @@
  },
  "noite": "2018-02-11",
  "noiteNome": "Domingo, 11/02/2018",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Unidos do Viradouro",
  "slug": "viradouro",
  "nomeLivro": "Unidos do Viradouro",
- "presidente": "",
+ "presidente": "José Carlos Monassa Bessil",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -78,5 +78,12 @@
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Viradouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Viradouro\""
+  }
+ }
 }

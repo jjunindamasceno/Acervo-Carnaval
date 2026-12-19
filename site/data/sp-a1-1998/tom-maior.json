@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "Sem Medo Serei Feliz",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolesi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -54,7 +54,7 @@
    "Compositores: Darlan/ Bará/ Oberdan/ Mingal/ Biriba/ Cris"
   ],
   "autores": "Darlan/ Bará/ Oberdan/ Mingal/ Biriba/ Cris",
-  "interprete": "",
+  "interprete": "Jadyr e Maradona",
   "letra": [
    "Hoje sou o dono dessa festa",
    "Deixei a modéstia e vim brincar",
@@ -110,5 +110,17 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

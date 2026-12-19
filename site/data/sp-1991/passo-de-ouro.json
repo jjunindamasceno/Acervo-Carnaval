@@ -29,7 +29,7 @@
    "Compositores: Compositores: Osvaldinho da Cuíca/ Maurinho da Mazzei"
   ],
   "autores": "Compositores: Osvaldinho da Cuíca/ Maurinho da Mazzei",
-  "interprete": "",
+  "interprete": "Simonal da Cor Morena",
   "letra": [
    "Através do tempo",
    "Passo de Ouro viajando na história",
@@ -86,5 +86,12 @@
  },
  "noite": "1991-02-09",
  "noiteNome": "Sábado, 09/02/1991",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Passo_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Passo de Ouro\""
+  }
+ }
 }

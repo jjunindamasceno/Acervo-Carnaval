@@ -2,13 +2,13 @@
  "nome": "Imperador do Ipiranga",
  "slug": "imperador-do-ipiranga",
  "nomeLivro": "Imperador do Ipiranga",
- "presidente": "",
+ "presidente": "Francisco Ursulino de Alcântara",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Sete, o Enigma",
- "carnavalesco": "",
+ "carnavalesco": "Pero Luiz Pinotti",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -54,7 +54,7 @@
    "Compositores: Marrom/ Pedrinho Poeta/ Ariga Melo/ Baixinho do Banjo"
   ],
   "autores": "Marrom/ Pedrinho Poeta/ Ariga Melo/ Baixinho do Banjo",
-  "interprete": "",
+  "interprete": "Serginho KT",
   "letra": [
    "Eu vou, ora se eu vou",
    "Pintando o sete na avenida vem amor",
@@ -107,5 +107,22 @@
  },
  "noite": "desfile",
  "noiteNome": "Desfile",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imperador_do_Ipiranga",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperador do Ipiranga\""
+  }
+ }
 }

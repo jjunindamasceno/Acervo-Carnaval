@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Festa de um Povo em Sonho e Fantasia",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Almir Guineto",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -54,5 +54,17 @@
  },
  "noite": "1979-02-25",
  "noiteNome": "Domingo, 25/02/1979",
- "ordem": 12
+ "ordem": 12,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

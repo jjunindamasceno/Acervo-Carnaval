@@ -1175,7 +1175,7 @@
    "Presidente da Ala dos Compositores: Poly da Portela, Jane Garrido e Cirilo Reis"
   ],
   "autores": "Noca da Portela, Celso Lopes, Charlles André, Vinícius Ferreira e Xandy Azevedo",
-  "interprete": "",
+  "interprete": "Wantuir e Wander Pires",
   "letra": [
    "Oh, meu Rio",
    "A águia vem te abraçar e festejar",
@@ -1574,5 +1574,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2015/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2015/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

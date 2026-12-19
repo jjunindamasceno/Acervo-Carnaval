@@ -2,7 +2,7 @@
  "nome": "União da Ilha do Governador",
  "slug": "uniao-da-ilha",
  "nomeLivro": "União da Ilha do Governador",
- "presidente": "",
+ "presidente": "Maurício Taufie Gazelle",
  "cores": [
   "#c8102e",
   "#1f4fa8",
@@ -93,5 +93,12 @@
  },
  "noite": "1985-02-17",
  "noiteNome": "Domingo, 17/02/1985",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_da_Ilha_do_Governador",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"União da Ilha do Governador\""
+  }
+ }
 }

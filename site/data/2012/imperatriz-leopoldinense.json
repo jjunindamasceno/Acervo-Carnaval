@@ -972,7 +972,7 @@
    "Presidente da Ala dos Compositores: Cigano"
   ],
   "autores": "Jefferson Lima, Ribamar, Alexandre D’Mendes, Cristovão Luiz, Tuninho Professor",
-  "interprete": "",
+  "interprete": "Dominguinhos do Estácio",
   "letra": [
    "Ave, Bahia sagrada!",
    "Abençoada por Oxalá!",
@@ -1339,5 +1339,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

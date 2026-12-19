@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Homenagem ao Rei da Voz",
- "carnavalesco": "",
+ "carnavalesco": "José Roberto de Souza e B. Lobo",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,12 @@
  },
  "noite": "1979-02-26",
  "noiteNome": "Segunda-feira, 26/02/1979",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

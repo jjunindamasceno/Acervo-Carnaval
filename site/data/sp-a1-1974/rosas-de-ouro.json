@@ -8,7 +8,7 @@
   "#e85d9e"
  ],
  "enredo": "Canta e Conta os Quatro Cantos do Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Tereza Maria Azevedo, Ivone Rezende e Neide Basílio",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -112,5 +112,12 @@
  },
  "noite": "1974-02-25",
  "noiteNome": "Segunda-feira, 25/02/1974",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Rosas_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Rosas de Ouro\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Lua viajante",
- "carnavalesco": "",
+ "carnavalesco": "Carlinhos de Andrade e Roberto Costa",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -81,5 +81,12 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

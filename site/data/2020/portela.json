@@ -850,7 +850,7 @@
    "Presidente da Ala dos Compositores: Sérgio Procópio, Vanderlei Monteiro e Camarão Neto"
   ],
   "autores": "Valtinho Botafogo, Rogério Lobo, José Carlos, Zé Miranda, Beto Aquino, Pecê Ribeiro, D´Sousa e Araguaci",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Clamei aos céus",
    "A chama da maldade apagou",
@@ -1233,5 +1233,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 7,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2020/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2020/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

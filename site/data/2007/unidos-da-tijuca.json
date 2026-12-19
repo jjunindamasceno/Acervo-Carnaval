@@ -855,7 +855,7 @@
    "Presidente da Ala dos Compositores: Direção de Carnaval"
   ],
   "autores": "Ivinho do Cavaco, Totonho, Silvão e Jorge Remédio",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "Emoldurei a magia da recordação",
    "Com pincel de luz e cores",
@@ -1126,5 +1126,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Tijuca\""
+  }
+ }
 }

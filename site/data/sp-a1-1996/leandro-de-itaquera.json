@@ -28,7 +28,7 @@
    "Compositores: Dodô/ Zé Carlos/ Bel/ Rubinho"
   ],
   "autores": "Dodô/ Zé Carlos/ Bel/ Rubinho",
-  "interprete": "",
+  "interprete": "Rubinho Martins",
   "letra": [
    "Vem Zumbi desperta",
    "Derrama sobre nós o seu encanto",
@@ -90,5 +90,12 @@
  },
  "noite": "1996-02-18",
  "noiteNome": "Domingo, 18/02/1996",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

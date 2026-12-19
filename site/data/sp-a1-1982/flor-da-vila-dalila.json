@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Remotas Gerações a Caminho do Brasil",
- "carnavalesco": "",
+ "carnavalesco": "B. Lobo",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -78,5 +78,12 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

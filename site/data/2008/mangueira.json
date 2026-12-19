@@ -942,7 +942,7 @@
    "Presidente da Ala dos Compositores: JERÔNIMO Costa"
   ],
   "autores": "LEQUINHO, JR. FIONDA, FRANCISCO DO PAGODE, SILVÃO e ANÍBAL",
-  "interprete": "",
+  "interprete": "Luizito",
   "letra": [
    "Ao som de clarins",
    "Descendo a ladeira",
@@ -1270,5 +1270,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

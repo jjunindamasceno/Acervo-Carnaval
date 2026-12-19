@@ -28,7 +28,7 @@
    "Compositores: Luizinho/ Kabelo/ Beto Muniz/ J.Reis/ Moskitinho/ Turko"
   ],
   "autores": "Luizinho/ Kabelo/ Beto Muniz/ J.Reis/ Moskitinho/ Turko",
-  "interprete": "",
+  "interprete": "Amaro Nunes",
   "letra": [
    "Lá vem minha Leandro, a bateria é envolvente",
    "Ta gostoso e lá vou eu, contagiar a Tiradentes",
@@ -93,5 +93,12 @@
  },
  "noite": "1990-02-24",
  "noiteNome": "Sábado, 24/02/1990",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Leandro_de_Itaquera",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Leandro de Itaquera\""
+  }
+ }
 }

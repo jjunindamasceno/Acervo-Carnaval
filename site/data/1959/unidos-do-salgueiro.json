@@ -2,13 +2,13 @@
  "nome": "Unidos do Salgueiro",
  "slug": "unidos-do-salgueiro",
  "nomeLivro": "Unidos do Salgueiro",
- "presidente": "",
+ "presidente": "Manoel Carpinteiro",
  "cores": [
   "#1f4fa8",
   "#e85a9b"
  ],
  "enredo": "Exaltação aos Heróis de Monte Castelo",
- "carnavalesco": "",
+ "carnavalesco": "Marie Louise Nery e Dirceu Nery",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Djalma Sabiá",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -49,5 +49,22 @@
  },
  "noite": "1959-02-08",
  "noiteNome": "Domingo, 08/02/1959",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

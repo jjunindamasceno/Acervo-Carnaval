@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Axé - Sonho de Candeia",
- "carnavalesco": "",
+ "carnavalesco": "Alberto Alves da Silva Filho",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Armando da Mangueira"
   ],
   "autores": "Armando da Mangueira",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [
    "A Nenê",
    "Quando o samba incendeia",
@@ -90,5 +90,17 @@
  },
  "noite": "1981-03-01",
  "noiteNome": "Domingo, 01/03/1981",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Brasil em festa no sonho de Aladino",
- "carnavalesco": "",
+ "carnavalesco": "Sinésio Serrano",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Edson Conceição"
   ],
   "autores": "Edson Conceição",
-  "interprete": "",
+  "interprete": "Armando da Mangueira",
   "letra": [
    "Viveu nos tempos bem distantes",
    "Quando o circo era alegria, sem idade",
@@ -86,5 +86,17 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

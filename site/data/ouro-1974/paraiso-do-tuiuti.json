@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Olimpíadas, festa de um povo",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -78,5 +78,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

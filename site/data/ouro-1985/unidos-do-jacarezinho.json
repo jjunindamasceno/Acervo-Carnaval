@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Do batuque à apoteose, o samba pede passagem",
- "carnavalesco": "",
+ "carnavalesco": "Jesué Silva e Moryd Baimaceda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -29,7 +29,7 @@
    "Compositores: Barbeirinho, JB, Boró e Expedito"
   ],
   "autores": "Barbeirinho, JB, Boró e Expedito",
-  "interprete": "",
+  "interprete": "Eliezer Rodrigues",
   "letra": [
    "A chama do passado e tradição iluminou",
    "E um canto de magia e sedução ecoou",
@@ -81,5 +81,17 @@
  },
  "noite": "1985-02-15",
  "noiteNome": "Sexta-feira, 15/02/1985",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

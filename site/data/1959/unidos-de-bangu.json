@@ -2,7 +2,7 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Rude Alfaiate e Walker Jorge Leite (Kiko)",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -50,5 +50,12 @@
  },
  "noite": "1959-02-08",
  "noiteNome": "Domingo, 08/02/1959",
- "ordem": 14
+ "ordem": 14,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

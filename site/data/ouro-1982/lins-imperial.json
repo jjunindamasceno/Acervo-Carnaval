@@ -28,7 +28,7 @@
    "Compositores: Tibúrcio, Antero e João Banana"
   ],
   "autores": "Tibúrcio, Antero e João Banana",
-  "interprete": "",
+  "interprete": "Fernando da Lins",
   "letra": [
    "Vindo de solo africano",
    "Para o torrão brasileiro",
@@ -90,5 +90,12 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Lins_Imperial",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lins Imperial\""
+  }
+ }
 }

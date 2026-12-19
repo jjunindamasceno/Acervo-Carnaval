@@ -842,7 +842,7 @@
    "Presidente da Ala dos Compositores: Domenil Santos"
   ],
   "autores": "Jefinho Rodrigues, Diego Nicolau, Marquinho Índio, Jonas Marques, Richard Valença, Roni Pitstop, Orlando Ambrósio e Cabeça do Ajax",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Olha lá, menino tempo",
    "Tenho tanto pra contar",
@@ -1205,5 +1205,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 7,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

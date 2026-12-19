@@ -2,13 +2,13 @@
  "nome": "Império Serrano",
  "slug": "imperio-serrano",
  "nomeLivro": "Império Serrano",
- "presidente": "",
+ "presidente": "Elói Antero Dias (Mano Elói)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
  ],
  "enredo": "Movimentos revolucionários e Independência do Brasil - Inconfidência Mineira",
- "carnavalesco": "",
+ "carnavalesco": "Moacir Rodrigues",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Mano Décio e Aidno Sá"
   ],
   "autores": "Mano Décio e Aidno Sá",
-  "interprete": "",
+  "interprete": "Abílio Martins",
   "letra": [
    "Vila Rica 1720",
    "Nasceu a rebelião",
@@ -88,5 +88,22 @@
  },
  "noite": "1961-02-12",
  "noiteNome": "Domingo, 12/02/1961",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Serrano",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Império Serrano\""
+  }
+ }
 }

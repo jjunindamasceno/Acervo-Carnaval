@@ -28,7 +28,7 @@
    "Compositores: Mário Tomé, Sidney Marcelo, Guedes, Jorge P, Bell e Tiãozinho Cruz"
   ],
   "autores": "Mário Tomé, Sidney Marcelo, Guedes, Jorge P, Bell e Tiãozinho Cruz",
-  "interprete": "",
+  "interprete": "Bira Inspiração",
   "letra": [
    "Brilha a arte dos poetas",
    "Abençoada pelo Criador",
@@ -87,5 +87,12 @@
  },
  "noite": "1999-02-13",
  "noiteNome": "Sábado, 13/02/1999",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Ponte",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Ponte\""
+  }
+ }
 }

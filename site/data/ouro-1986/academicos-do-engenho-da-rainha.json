@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Ganga Zumba, raiz da liberdade",
- "carnavalesco": "",
+ "carnavalesco": "Elson Mendes",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -85,5 +85,12 @@
  },
  "noite": "1986-02-07",
  "noiteNome": "Sexta-feira, 07/02/1986",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Engenho_da_Rainha",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Engenho da Rainha\""
+  }
+ }
 }

@@ -28,7 +28,7 @@
    "Compositores: Joãozinho Empolgação, Pedro Paulo e Zeca Melodia"
   ],
   "autores": "Joãozinho Empolgação, Pedro Paulo e Zeca Melodia",
-  "interprete": "",
+  "interprete": "Ledi Goulart",
   "letra": [
    "Lucas, em tempo de carnaval",
    "Na imaginação",
@@ -79,5 +79,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

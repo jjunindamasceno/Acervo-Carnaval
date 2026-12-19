@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Estou falando de Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Fernando Penteado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -72,5 +72,12 @@
  },
  "noite": "1979-02-26",
  "noiteNome": "Segunda-feira, 26/02/1979",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

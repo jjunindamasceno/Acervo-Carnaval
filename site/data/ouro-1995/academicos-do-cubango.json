@@ -28,7 +28,7 @@
    "Compositores: Ismael do Nascimento, Odir Sereno e Rolian do Cavaco"
   ],
   "autores": "Ismael do Nascimento, Odir Sereno e Rolian do Cavaco",
-  "interprete": "",
+  "interprete": "Alexandre Lopes",
   "letra": [
    "Minha aldeia era um lindo paraíso",
    "De um eterno sorriso que jamais se viu igual",
@@ -94,5 +94,12 @@
  },
  "noite": "1995-02-24",
  "noiteNome": "Sexta-feira, 24/02/1995",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Cubango",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Cubango\""
+  }
+ }
 }

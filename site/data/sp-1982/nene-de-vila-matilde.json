@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Palmares, Raízes da Liberdade",
- "carnavalesco": "",
+ "carnavalesco": "Édson Machado",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Armando da Mangueira/ Jangada"
   ],
   "autores": "Armando da Mangueira/ Jangada",
-  "interprete": "",
+  "interprete": "Armando da Mangueira e Jorginho",
   "letra": [
    "Oia princesa",
    "Zumbi oia",
@@ -88,5 +88,17 @@
  },
  "noite": "1982-02-21",
  "noiteNome": "Domingo, 21/02/1982",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Nen%C3%AA_de_Vila_Matilde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Nenê de Vila Matilde\""
+  }
+ }
 }

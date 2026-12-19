@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "Titulares do Ritmo - 30 Anos de União",
- "carnavalesco": "",
+ "carnavalesco": "Cao e Lorena",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -82,5 +82,12 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

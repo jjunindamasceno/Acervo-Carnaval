@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Dorival Caymmi, \"O Cancioneiro da Bahia\"",
- "carnavalesco": "",
+ "carnavalesco": "Dengo",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -79,5 +79,12 @@
  },
  "noite": "1981-03-02",
  "noiteNome": "Segunda-feira, 02/03/1981",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

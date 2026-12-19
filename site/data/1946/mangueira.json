@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Carnaval da vitória",
- "carnavalesco": "",
+ "carnavalesco": "Sr. Armando",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -52,5 +52,12 @@
  },
  "noite": "1946-03-03",
  "noiteNome": "Domingo, 03/03/1946",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

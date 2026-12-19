@@ -2,14 +2,14 @@
  "nome": "Combinados de Sapopemba",
  "slug": "combinados-de-sapopemba",
  "nomeLivro": "Combinados de Sapopemba",
- "presidente": "",
+ "presidente": "Zilberto José da Silva (Bel Calado)",
  "cores": [
   "#c8102e",
   "#ffffff",
   "#0b7a3b"
  ],
  "enredo": "Extra! Extra! O Rei das Bancas Chegou",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -86,5 +86,17 @@
  },
  "noite": "1996-02-18",
  "noiteNome": "Domingo, 18/02/1996",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Combinados_de_Sapopemba",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Combinados de Sapopemba\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Combinados_de_Sapopemba",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Combinados de Sapopemba\""
+  }
+ }
 }

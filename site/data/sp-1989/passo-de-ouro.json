@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Trêis Vêis Salve a Esperança",
- "carnavalesco": "",
+ "carnavalesco": "Nelson Portella",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -29,7 +29,7 @@
    "Compositores: Compositores: Célio Jardim/ Edu do Cavaco"
   ],
   "autores": "Compositores: Célio Jardim/ Edu do Cavaco",
-  "interprete": "",
+  "interprete": "Célio Jardim e Edu do Cavaco",
   "letra": [
    "Sonhei com um país abençoado",
    "Onde eu encontrei, misteriosos personagens",
@@ -81,5 +81,17 @@
  },
  "noite": "1989-02-04",
  "noiteNome": "Sábado, 04/02/1989",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Passo_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Passo de Ouro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Passo_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Passo de Ouro\""
+  }
+ }
 }

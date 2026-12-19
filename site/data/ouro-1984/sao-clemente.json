@@ -28,7 +28,7 @@
    "Compositores: Rodrigo e Geraldão"
   ],
   "autores": "Rodrigo e Geraldão",
-  "interprete": "",
+  "interprete": "Geraldão",
   "letra": [
    "Neste dia de festa",
    "Eu mostro o que resta",
@@ -86,5 +86,12 @@
  },
  "noite": "1984-03-02",
  "noiteNome": "Sexta-feira, 02/03/1984",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Clemente_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"São Clemente (escola de samba)\""
+  }
+ }
 }

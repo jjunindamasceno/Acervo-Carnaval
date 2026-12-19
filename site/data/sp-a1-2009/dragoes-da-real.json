@@ -2,7 +2,7 @@
  "nome": "Dragões da Real",
  "slug": "dragoes-da-real",
  "nomeLivro": "Dragões da Real",
- "presidente": "",
+ "presidente": "Flavio Mendes Beverari",
  "cores": [
   "#e30613",
   "#ffffff",
@@ -103,5 +103,12 @@
  },
  "noite": "2009-02-22",
  "noiteNome": "Domingo, 22/02/2009",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Drag%C3%B5es_da_Real_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Dragões da Real (escola de samba)\""
+  }
+ }
 }

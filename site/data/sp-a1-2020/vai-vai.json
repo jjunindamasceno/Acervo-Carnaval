@@ -28,7 +28,7 @@
    "Compositores: Afonsinho/ Ronaldinho/ Koke/ Damatta/ Dani Almeida/ KZ"
   ],
   "autores": "Afonsinho/ Ronaldinho/ Koke/ Damatta/ Dani Almeida/ KZ",
-  "interprete": "",
+  "interprete": "Luiz Felipe e Washington",
   "letra": [
    "Vai alvorecer",
    "E no despertar da fantasia",
@@ -96,5 +96,12 @@
  },
  "noite": "2020-02-23",
  "noiteNome": "Domingo, 23/02/2020",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

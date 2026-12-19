@@ -101,7 +101,7 @@
    "Compositores: Dario Marciano, Aderbal Moreira e Nilo Mendes (Esmera)"
   ],
   "autores": "Dario Marciano, Aderbal Moreira e Nilo Mendes (Esmera)",
-  "interprete": "",
+  "interprete": "Dominguinhos do Estácio",
   "letra": [
    "No mês de Outubro",
    "Em Belém do Pará",
@@ -159,5 +159,12 @@
  },
  "noite": "1975-02-09",
  "noiteNome": "Domingo, 09/02/1975",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Est%C3%A1cio_de_S%C3%A1_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estácio de Sá (escola de samba)\""
+  }
+ }
 }

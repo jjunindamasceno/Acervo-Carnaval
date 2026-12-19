@@ -28,7 +28,7 @@
    "Compositores: Luiz e Waldir Cruz"
   ],
   "autores": "Luiz e Waldir Cruz",
-  "interprete": "",
+  "interprete": "Coro da escola",
   "letra": [
    "Aí então",
    "Vou fazer meu carnaval",
@@ -82,5 +82,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  }
+ }
 }

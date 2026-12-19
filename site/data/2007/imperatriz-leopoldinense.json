@@ -792,7 +792,7 @@
    "Presidente da Ala dos Compositores: Cigano"
   ],
   "autores": "Merrenga, Xande Sobrinho, Lula Inspiração, Bill Amizade e Aliomar",
-  "interprete": "",
+  "interprete": "Preto Jóia",
   "letra": [
    "Ó Terezinha!!!",
    "Que maravilha o Chacrinha imaginou",
@@ -1032,5 +1032,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

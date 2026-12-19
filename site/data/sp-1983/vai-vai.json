@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Se a Moda Pega",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Namur/ Macalé do Cavaquinho"
   ],
   "autores": "Namur/ Macalé do Cavaquinho",
-  "interprete": "",
+  "interprete": "Chuveiro",
   "letra": [
    "Em meu peito bate forte",
    "Um pulsar de alegria",
@@ -87,5 +87,17 @@
  },
  "noite": "1983",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

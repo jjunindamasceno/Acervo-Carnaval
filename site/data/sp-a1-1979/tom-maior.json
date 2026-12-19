@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "A Lavagem do Bonfim - a Maior Festa Baiana",
- "carnavalesco": "",
+ "carnavalesco": "Wilson Ribeiro",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -49,5 +49,12 @@
  },
  "noite": "1979-02-26",
  "noiteNome": "Segunda-feira, 26/02/1979",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

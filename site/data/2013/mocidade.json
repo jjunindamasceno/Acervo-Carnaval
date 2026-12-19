@@ -1112,7 +1112,7 @@
    "Presidente da Ala dos Compositores: Jéferson Alves Rodrigues"
   ],
   "autores": "Jefinho Rodrigues, Jorginho Medeiros, Marquinho Índio, Domingos PS, Moleque Silveira e Gustavo Henrique.",
-  "interprete": "",
+  "interprete": "Luizinho Andanças",
   "letra": [
    "Em verde e branco reluziu",
    "Um sonho de amor e liberdade",
@@ -1433,5 +1433,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2013/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

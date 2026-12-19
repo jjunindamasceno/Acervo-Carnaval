@@ -946,7 +946,7 @@
    "Presidente da Ala dos Compositores: ―Cigano‖"
   ],
   "autores": "Flavinho, Me Leva, Gil Branco, Tião Pinheiro e Drummond",
-  "interprete": "",
+  "interprete": "Dominguinhos do Estácio",
   "letra": [
    "Um ritual de magia…",
    "Oh! Mãe África",
@@ -1292,5 +1292,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

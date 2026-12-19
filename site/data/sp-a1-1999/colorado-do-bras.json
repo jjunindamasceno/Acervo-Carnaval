@@ -33,7 +33,7 @@
    "Compositores: Cagoba/ Ivan/ Benson/ André Luiz"
   ],
   "autores": "Cagoba/ Ivan/ Benson/ André Luiz",
-  "interprete": "",
+  "interprete": "Carlinhos Simpatia",
   "letra": [
    "Oh! divina inspiração",
    "Ligando a criatura ao criador",
@@ -90,5 +90,12 @@
  },
  "noite": "1999-02-14",
  "noiteNome": "Domingo, 14/02/1999",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

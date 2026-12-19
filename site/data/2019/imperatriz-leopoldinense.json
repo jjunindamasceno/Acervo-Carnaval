@@ -921,7 +921,7 @@
    "Presidente da Ala dos Compositores: Vitor Kaczmarkiewicz"
   ],
   "autores": "Elymar Santos, Maninho Do Ponto, Julinho Maestro, Dudu Miler, Marcio Pessi e Jorge Arthur",
-  "interprete": "",
+  "interprete": "Arthur Franco",
   "letra": [
    "A tentação seduziu a poesia",
    "Dá volta todo dia é oferta e demanda",
@@ -1365,5 +1365,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2019/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

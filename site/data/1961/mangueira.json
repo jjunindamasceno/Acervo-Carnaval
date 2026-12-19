@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Reminiscências do Rio Antigo",
- "carnavalesco": "",
+ "carnavalesco": "Roberto Paulino e Darque Dias Moreira",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -83,5 +83,12 @@
  },
  "noite": "1961-02-12",
  "noiteNome": "Domingo, 12/02/1961",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

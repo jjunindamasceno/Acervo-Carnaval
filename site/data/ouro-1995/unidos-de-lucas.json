@@ -28,7 +28,7 @@
    "Compositores: Ribeiro, Messias Doria, Altair Cardoso e Cosminho Magnata"
   ],
   "autores": "Ribeiro, Messias Doria, Altair Cardoso e Cosminho Magnata",
-  "interprete": "",
+  "interprete": "Gordinho",
   "letra": [
    "Me pega me leva",
    "Nesse embalo eu também vou",
@@ -77,5 +77,12 @@
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  }
+ }
 }

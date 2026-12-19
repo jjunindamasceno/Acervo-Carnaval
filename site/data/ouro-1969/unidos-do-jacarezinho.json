@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Vila Rica do Pilar",
- "carnavalesco": "",
+ "carnavalesco": "Ney Gonçalves",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -96,5 +96,12 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

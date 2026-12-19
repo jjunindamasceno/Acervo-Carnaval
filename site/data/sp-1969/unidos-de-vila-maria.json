@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Quatro Histórias de Amor",
- "carnavalesco": "",
+ "carnavalesco": "João Franco (Xangô)",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Carmélia Alves",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -54,5 +54,17 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Maria",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Maria\""
+  }
+ }
 }

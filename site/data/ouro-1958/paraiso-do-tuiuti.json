@@ -8,7 +8,7 @@
   "#c9a227"
  ],
  "enredo": "Homenagem às Forças Armadas",
- "carnavalesco": "",
+ "carnavalesco": "Júlio Mattos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -51,5 +51,12 @@
  },
  "noite": "1958-02-16",
  "noiteNome": "Domingo, 16/02/1958",
- "ordem": 13
+ "ordem": 13,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Para%C3%ADso_do_Tuiuti",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Paraíso do Tuiuti\""
+  }
+ }
 }

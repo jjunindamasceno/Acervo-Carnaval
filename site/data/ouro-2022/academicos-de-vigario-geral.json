@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Pequena África: da escravidão ao pertencimento, camadas de memórias entre o mar e o morro",
- "carnavalesco": "",
+ "carnavalesco": "Alexandre Costa, Lino Salles, Marcus do Val",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -60,5 +60,12 @@
  },
  "noite": "2022-04-21",
  "noiteNome": "Quinta-feira, 21/04/2022",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Vig%C3%A1rio_Geral",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Vigário Geral\""
+  }
+ }
 }

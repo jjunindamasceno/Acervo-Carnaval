@@ -2,7 +2,7 @@
  "nome": "União da Ilha do Governador",
  "slug": "uniao-da-ilha",
  "nomeLivro": "União da Ilha do Governador",
- "presidente": "",
+ "presidente": "Maurício Taufie Gazelle",
  "cores": [
   "#c8102e",
   "#1f4fa8",
@@ -83,5 +83,12 @@
  },
  "noite": "1984-03-03",
  "noiteNome": "Sábado, 03/03/1984",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_da_Ilha_do_Governador",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"União da Ilha do Governador\""
+  }
+ }
 }

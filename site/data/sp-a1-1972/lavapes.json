@@ -2,7 +2,7 @@
  "nome": "Lavapés",
  "slug": "lavapes",
  "nomeLivro": "Lavapés",
- "presidente": "",
+ "presidente": "Deolinda Madre (Madrinha Eunice)",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -49,5 +49,12 @@
  },
  "noite": "1972-02-14",
  "noiteNome": "Segunda-feira, 14/02/1972",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Lavap%C3%A9s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Lavapés\""
+  }
+ }
 }

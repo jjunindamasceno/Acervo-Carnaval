@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Do Jeito que a Gente Gosta",
- "carnavalesco": "",
+ "carnavalesco": "Andrés Wilches",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Walter Babú/ Alemão do Vai-Vai/ Chuveiro"
   ],
   "autores": "Walter Babú/ Alemão do Vai-Vai/ Chuveiro",
-  "interprete": "",
+  "interprete": "Thobias da Vai-Vai",
   "letra": [
    "Canta meu povo",
    "Vai-Vai de novo a desfilar",
@@ -94,5 +94,17 @@
  },
  "noite": "1986-02-09",
  "noiteNome": "Domingo, 09/02/1986",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

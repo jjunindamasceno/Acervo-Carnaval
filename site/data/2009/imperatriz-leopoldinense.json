@@ -886,7 +886,7 @@
    "Presidente da Ala dos Compositores: ―Cigano‖"
   ],
   "autores": "Carlos Kind, Di Andrade, Valtenci, Jorge Arthur e Josimar",
-  "interprete": "",
+  "interprete": "Paulinho Mocidade",
   "letra": [
    "Vem curtir bom samba, pode chegar",
    "Tem batuque de tan tan",
@@ -1169,5 +1169,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2009/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Imperatriz Leopoldinense\""
+  }
+ }
 }

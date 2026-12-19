@@ -1221,7 +1221,7 @@
    "Presidente da Ala dos Compositores: Júnior Scafura"
   ],
   "autores": "Júnior Scafura, Diogo Nogueira, Ary do Cavaco, Ciraninho e Celsinho Andrade",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Segue os passos do Criador",
    "Vai minha Águia guerreira",
@@ -1481,5 +1481,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

@@ -8,7 +8,7 @@
   "#e85a9b"
  ],
  "enredo": "Sonhos de um poeta - visões de Gonçalves Dias",
- "carnavalesco": "",
+ "carnavalesco": "Funcionários da Casa da Moeda",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -82,5 +82,12 @@
  },
  "noite": "1952-02-24",
  "noiteNome": "Domingo, 24/02/1952",
- "ordem": 15
+ "ordem": 15,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  }
+ }
 }

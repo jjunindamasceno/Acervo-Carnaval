@@ -28,7 +28,7 @@
    "Compositores: Xuxu/ Renata Carolina/ Júlio Marcos/ André Pantera/ Filé/ César Mancha/ Beto Lipe"
   ],
   "autores": "Xuxu/ Renata Carolina/ Júlio Marcos/ André Pantera/ Filé/ César Mancha/ Beto Lipe",
-  "interprete": "",
+  "interprete": "Adeilton Almeida",
   "letra": [
    "Quando olhei a terra ardendo",
    "No Nordeste do Brasil",
@@ -91,5 +91,12 @@
  },
  "noite": "2009-02-22",
  "noiteNome": "Domingo, 22/02/2009",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Morro da Casa Verde\""
+  }
+ }
 }

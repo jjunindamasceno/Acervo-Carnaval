@@ -9,7 +9,7 @@
   "#e85a9b"
  ],
  "enredo": "Duduca Lunga, a maravilhosa arte negra",
- "carnavalesco": "",
+ "carnavalesco": "Mário Barcelos e Júlio Matos",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -53,5 +53,12 @@
  },
  "noite": "1974-02-24",
  "noiteNome": "Domingo, 24/02/1974",
- "ordem": 15
+ "ordem": 15,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Jacarezinho\""
+  }
+ }
 }

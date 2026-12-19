@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Eu também sou imortal!",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval (Luiz Robles, Buiu, Paulo Rogério, Ezequiel, Luciana Radamés e Sidnei França)",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -129,5 +129,12 @@
  },
  "noite": "2023-02-19",
  "noiteNome": "Domingo, 19/02/2023",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vai-Vai",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vai-Vai\""
+  }
+ }
 }

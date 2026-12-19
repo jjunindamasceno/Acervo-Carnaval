@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Luiz Paulo dos Santos",
  "cores": [
   "#e2468f",
   "#1e7a3c"
@@ -90,5 +90,12 @@
  },
  "noite": "2010-02-14",
  "noiteNome": "Domingo, 14/02/2010",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Barroca_Zona_Sul",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Barroca Zona Sul\""
+  }
+ }
 }

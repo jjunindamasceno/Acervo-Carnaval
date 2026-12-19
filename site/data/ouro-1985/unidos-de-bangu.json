@@ -28,7 +28,7 @@
    "Compositores: Carlinhos Batuqueiro e Wilson do Cavaco"
   ],
   "autores": "Carlinhos Batuqueiro e Wilson do Cavaco",
-  "interprete": "",
+  "interprete": "Félix Bezerra",
   "letra": [
    "Reviver reviver",
    "Revivendo o passado",
@@ -76,5 +76,12 @@
  },
  "noite": "1985-02-15",
  "noiteNome": "Sexta-feira, 15/02/1985",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Bangu",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Bangu\""
+  }
+ }
 }

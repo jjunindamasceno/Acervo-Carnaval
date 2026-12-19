@@ -974,7 +974,7 @@
    "Presidente da Ala dos Compositores: Jane Garrido, Walter Alverca e Arlindão Matias"
   ],
   "autores": "Samir Trindade, Elson Ramires, Neyzinho do Cavaco, Paulo Lopita 77, Beto Rocha, Girão e J. Sales",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Vem conhecer esse amor",
    "A levar corações através dos carnavais",
@@ -1273,5 +1273,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2017/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Portela (escola de samba)\""
+  }
+ }
 }

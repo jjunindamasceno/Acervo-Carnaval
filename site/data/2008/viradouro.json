@@ -965,7 +965,7 @@
    "Presidente da Ala dos Compositores: Paulo Cesar Portugal"
   ],
   "autores": "Paulo Cesar Portugal, Evaldo, Tamiro e Lima de Andrade",
-  "interprete": "",
+  "interprete": "Nêgo",
   "letra": [
    "Amor",
    "Olha só quem vem lá",
@@ -1216,5 +1216,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 6,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2008/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Viradouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Viradouro\""
+  }
+ }
 }

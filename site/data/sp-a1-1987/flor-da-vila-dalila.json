@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Imortal dos Imortais, \"Vinícius de Moraes\"",
- "carnavalesco": "",
+ "carnavalesco": "José Palumbra e Nelson de Abreu",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -82,5 +82,12 @@
  },
  "noite": "1987-03-02",
  "noiteNome": "Segunda-feira, 02/03/1987",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Flor da Vila Dalila\""
+  }
+ }
 }

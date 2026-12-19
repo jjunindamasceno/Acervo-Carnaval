@@ -853,7 +853,7 @@
    "Presidente da Ala dos Compositores: Adelson Roberto de Menezes"
   ],
   "autores": "Arlindo Cruz, Evandro Bocão, André Diniz, Leonel e Artur das Ferragens",
-  "interprete": "",
+  "interprete": "Tinga",
   "letra": [
    "Vibra oh minha Vila",
    "A tua alma tem negra vocação",
@@ -1195,5 +1195,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 7,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2012/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_de_Vila_Isabel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos de Vila Isabel\""
+  }
+ }
 }

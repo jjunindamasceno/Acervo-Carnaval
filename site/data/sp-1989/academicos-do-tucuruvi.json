@@ -28,7 +28,7 @@
    "Compositores: Maurinho da Mazzei/ Luiz Augusto"
   ],
   "autores": "Maurinho da Mazzei/ Luiz Augusto",
-  "interprete": "",
+  "interprete": "Vino Pequeno Polegar e Maurinho da Mazzei",
   "letra": [
    "Meu senhor",
    "Me deixe ao menos sonhar",
@@ -85,5 +85,12 @@
  },
  "noite": "1989-02-04",
  "noiteNome": "Sábado, 04/02/1989",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Tucuruvi",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Tucuruvi\""
+  }
+ }
 }

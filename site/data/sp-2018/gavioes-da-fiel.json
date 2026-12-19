@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Rodrigo Fonseca (Diguinho)",
  "cores": [
   "#111111",
   "#ffffff"
@@ -91,5 +91,12 @@
  },
  "noite": "2018-02-10",
  "noiteNome": "Sábado, 10/02/2018",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Gavi%C3%B5es_da_Fiel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Gaviões da Fiel\""
+  }
+ }
 }

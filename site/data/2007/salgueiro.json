@@ -1161,7 +1161,7 @@
    "Presidente da Ala dos Compositores: Celino Dias"
   ],
   "autores": "Dudu Botelho, Marcelo Mota, Zé Paulo e Luis Pião",
-  "interprete": "",
+  "interprete": "Quinho",
   "letra": [
    "Majestosa África",
    "Berço dos meus ancestrais",
@@ -1507,5 +1507,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

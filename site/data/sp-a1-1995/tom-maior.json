@@ -8,7 +8,7 @@
   "#c8102e"
  ],
  "enredo": "Made in China - o Papel do Papel",
- "carnavalesco": "",
+ "carnavalesco": "José Maria Zolesi",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Ideval Anselmo/ Walmir/ Washington/ Carlinhos/ Marcelo Viohl"
   ],
   "autores": "Ideval Anselmo/ Walmir/ Washington/ Carlinhos/ Marcelo Viohl",
-  "interprete": "",
+  "interprete": "Jadyr e Maradona",
   "letra": [
    "Mandarim avisou",
    "Acabou a brincadeira",
@@ -90,5 +90,17 @@
  },
  "noite": "1995-02-26",
  "noiteNome": "Domingo, 26/02/1995",
- "ordem": 7
+ "ordem": 7,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Tom_Maior",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Tom Maior\""
+  }
+ }
 }

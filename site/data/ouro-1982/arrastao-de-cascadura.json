@@ -2,7 +2,7 @@
  "nome": "Arrastão de Cascadura",
  "slug": "arrastao-de-cascadura",
  "nomeLivro": "Arrastão de Cascadura",
- "presidente": "",
+ "presidente": "José Barreto Rodrigues",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Jacy Inspiração , Amauri e Netinho"
   ],
   "autores": "Jacy Inspiração , Amauri e Netinho",
-  "interprete": "",
+  "interprete": "Jacy Inspiração",
   "letra": [
    "Que lindo",
    "Emoldurar-te em poesia",
@@ -79,5 +79,17 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Arrast%C3%A3o_de_Cascadura",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Arrastão de Cascadura\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Arrast%C3%A3o_de_Cascadura",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Arrastão de Cascadura\""
+  }
+ }
 }

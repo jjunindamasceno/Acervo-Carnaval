@@ -29,7 +29,7 @@
    "Compositores: Jorge Machado"
   ],
   "autores": "Jorge Machado",
-  "interprete": "",
+  "interprete": "Jorge Machado (Gambazinho)",
   "letra": [
    "Ao dar um passo para a glória",
    "Desfolhando páginas da nossa história",
@@ -86,5 +86,12 @@
  },
  "noite": "1973-03-04",
  "noiteNome": "Domingo, 04/03/1973",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_da_Tijuca",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos da Tijuca\""
+  }
+ }
 }

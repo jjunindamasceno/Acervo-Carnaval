@@ -28,7 +28,7 @@
    "Compositores: Zé Carlão, Doda e Lavoura"
   ],
   "autores": "Zé Carlão, Doda e Lavoura",
-  "interprete": "",
+  "interprete": "Quinzinho",
   "letra": [
    "Meu Rio amanheceu cantando",
    "Sonhei, sonhei , sonhei",
@@ -72,5 +72,12 @@
  },
  "noite": "1982-02-22",
  "noiteNome": "Segunda-feira, 22/02/1982",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  }
+ }
 }

@@ -801,7 +801,7 @@
    "Presidente da Ala dos Compositores: Ricardo Góes"
   ],
   "autores": "Ricardo Góes, Serginho Machado, Grey, Anderson, FM e Flavinho Segal",
-  "interprete": "",
+  "interprete": "Igor Sorriso",
   "letra": [
    "Em busca da felicidade",
    "Trago a esperança no olhar",
@@ -1092,5 +1092,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2014/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/S%C3%A3o_Clemente_%28escola_de_samba%29",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"São Clemente (escola de samba)\""
+  }
+ }
 }

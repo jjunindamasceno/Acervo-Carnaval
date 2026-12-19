@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Afoxé Filhos de Gandhy no ritmo da fé",
- "carnavalesco": "",
+ "carnavalesco": "David Eslavick",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -118,5 +118,12 @@
  },
  "noite": "2025-02-28",
  "noiteNome": "Sexta-feira, 28/02/2025",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Colorado_do_Br%C3%A1s",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Colorado do Brás\""
+  }
+ }
 }

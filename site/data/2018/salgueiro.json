@@ -889,7 +889,7 @@
    "Presidente da Ala dos Compositores: Nilda Salgueiro Baptista Ferreira"
   ],
   "autores": "Demá Chagas, Dudu Botelho, Xande de Pilares, Renato Galante, Jassa, Leonardo Galo, Betinho de Pilares, Vanderley Sena, Ralfe Ribeiro e W. Corrêa",
-  "interprete": "",
+  "interprete": "Leonardo Bessa, Hudson Luiz, Tuninho Júnior (Participação Especial: Xande de Pilares)",
   "letra": [
    "Senhoras do ventre do mundo inteiro",
    "A luz no caminho do meu Salgueiro",
@@ -1340,5 +1340,12 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-segunda.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2018/abre-alas-segunda.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

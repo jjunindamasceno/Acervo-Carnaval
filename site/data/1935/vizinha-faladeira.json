@@ -9,7 +9,7 @@
   "#ffffff"
  ],
  "enredo": "Samba na primavera",
- "carnavalesco": "",
+ "carnavalesco": "Irmãos Garrido",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -50,5 +50,12 @@
  },
  "noite": "1935-03-03",
  "noiteNome": "Domingo, 03/03/1935",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Vizinha_Faladeira",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Vizinha Faladeira\""
+  }
+ }
 }

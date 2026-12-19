@@ -2,13 +2,13 @@
  "nome": "Unidos do Salgueiro",
  "slug": "unidos-do-salgueiro",
  "nomeLivro": "Unidos do Salgueiro",
- "presidente": "",
+ "presidente": "Nelson de Andrade",
  "cores": [
   "#1f4fa8",
   "#e85a9b"
  ],
  "enredo": "Marquesa de Santos",
- "carnavalesco": "",
+ "carnavalesco": "Hildebrando Moura",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -28,7 +28,7 @@
    "Compositores: Geraldo Babão, Nescarzinho e Pindonga"
   ],
   "autores": "Geraldo Babão, Nescarzinho e Pindonga",
-  "interprete": "",
+  "interprete": "Djalma Sabiá",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -53,5 +53,22 @@
  },
  "noite": "1957-03-03",
  "noiteNome": "Domingo, 03/03/1957",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  },
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Acadêmicos do Salgueiro\""
+  }
+ }
 }

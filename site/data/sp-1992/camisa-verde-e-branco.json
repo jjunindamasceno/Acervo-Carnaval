@@ -74,7 +74,7 @@
    "Compositores: Carica/ Soró"
   ],
   "autores": "Carica/ Soró",
-  "interprete": "",
+  "interprete": "Juscelino Alves e Birinha",
   "letra": [
    "Brilhou a luz do meu cantar",
    "E foi um raio de luar",
@@ -135,5 +135,12 @@
  },
  "noite": "1992-02-29",
  "noiteNome": "Sábado, 29/02/1992",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Camisa Verde e Branco\""
+  }
+ }
 }

@@ -849,7 +849,7 @@
    "Presidente da Ala dos Compositores: Jéferson Alves Rodrigues (Jefinho)"
   ],
   "autores": "Toco (in memorian) Rafael Paúra Marquinho Marino",
-  "interprete": "",
+  "interprete": "Bruno Ribas",
   "letra": [
    "Divina criação",
    "Do pó da terra ao sopro da vida",
@@ -1106,5 +1106,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Mocidade_Independente_de_Padre_Miguel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Mocidade Independente de Padre Miguel\""
+  }
+ }
 }

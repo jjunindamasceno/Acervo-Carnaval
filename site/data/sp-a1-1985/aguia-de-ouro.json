@@ -8,7 +8,7 @@
   "#d6a419"
  ],
  "enredo": "Vadico, \"o Parceiro Esquecido\"",
- "carnavalesco": "",
+ "carnavalesco": "Comissão de Carnaval (Gilson, Ênio e Sérgio)",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -87,5 +87,12 @@
  },
  "noite": "1985-02-18",
  "noiteNome": "Segunda-feira, 18/02/1985",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/%C3%81guia_de_Ouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Águia de Ouro\""
+  }
+ }
 }

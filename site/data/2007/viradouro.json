@@ -759,7 +759,7 @@
    "Presidente da Ala dos Compositores: Paulo César Portugal"
   ],
   "autores": "Gusttavo Clarão, Gilberto Gomes, Nando, Pablo, P.C. Portugal",
-  "interprete": "",
+  "interprete": "Dominguinhos do Estácio",
   "letra": [
    "Vamos mergulhar nessa jogada",
    "A sorte está lançada",
@@ -1040,5 +1040,12 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2007/abre-alas-domingo.pdf",
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Viradouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, verbete \"Unidos do Viradouro\""
+  }
+ }
 }
