@@ -94,6 +94,8 @@ for k in sorted(os.listdir(os.path.join(SITE, "data"))):
                      + f'<p><a href="{rota}">Ver o desfile completo no Acervo Carnaval</a></p></article>')
             pg = re.sub(r"<title>.*?</title>", "", base, count=1, flags=re.S)
             pg = re.sub(r'<meta name="description"[^>]*>', "", pg, count=1)
+            # tira canonical e og/twitter da página inicial (cada desfile tem os seus, logo abaixo)
+            pg = re.sub(r'<link rel="canonical"[^>]*>\n?|<meta (property="og:|name="twitter:)[^>]*>\n?', "", pg)
             pg = pg.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + meta, 1)
             pg = pg.replace('<main id="app" tabindex="-1"></main>', f'<main id="app" tabindex="-1">{corpo}</main>', 1)
             open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(pg)

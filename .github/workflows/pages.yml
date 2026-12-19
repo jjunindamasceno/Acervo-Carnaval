@@ -24,6 +24,12 @@ jobs:
           python3 tools/busca.py site
           python3 tools/carnavalescos.py site
           python3 tools/estatisticas.py site
+      - name: Endereço antigo fora do Google (o site oficial é acervo-carnaval.pages.dev)
+        run: |
+          # cada página do github.io pede para não ser indexada e aponta para o endereço novo; sem sitemap aqui
+          find site -name '*.html' ! -name 'google*.html' -exec sed -i 's#<meta charset="utf-8">#<meta charset="utf-8">\n<meta name="robots" content="noindex">#' {} +
+          rm -f site/sitemap.xml
+          printf 'User-agent: *\nAllow: /\n' > site/robots.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
