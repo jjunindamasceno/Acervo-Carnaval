@@ -38,7 +38,7 @@ jobs:
           ls | wc -l; du -sh .
           # o Cloudflare Pages aceita no máximo 25 MiB por arquivo: recomprime só os maiores (mesma duração, taxa menor)
           sudo apt-get install -y -qq ffmpeg >/dev/null
-          for f in $(find . -name '*.mp3' -size +23M); do
+          for f in $(find . -maxdepth 1 -name '*.mp3' -size +23M -printf '%f\n'); do
             d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); k=$(python3 -c "print(max(16, int(22*8*1024/float('$d'))))")
             ffmpeg -nostdin -loglevel error -y -i "$f" -ac 1 -b:a ${k}k "tmp.$f" && mv "tmp.$f" "$f"; echo "recomprimido $f ($k kbps): $(du -h "$f" | cut -f1)"
           done
