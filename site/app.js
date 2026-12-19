@@ -1166,7 +1166,7 @@ async function ligarDesempenho(slug, SP, anos, hl, cor, escudo) {
 /* ---------- estatísticas: títulos por escola ---------- */
 /* ---------- julgamento: como as escolas são julgadas hoje e como era antes ---------- */
 /* espelho das narrações (Cloudflare Pages, workflow espelho-audio.yml); vazio = usa as releases do GitHub */
-const AUDIO_CDN = "";
+const AUDIO_CDN = "https://acervo-carnaval-audio.pages.dev/";
 // dado preenchido a partir de outra fonte (ex.: verbete da Wikipédia): mostra de onde veio
 const fonteCampo = (e, campo) => {
   const f = (e.fontesCampos || {})[campo];
