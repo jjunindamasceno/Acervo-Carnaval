@@ -985,7 +985,7 @@
    "Presidente da Ala dos Compositores: Nilda Salgueiro Baptista Ferreira"
   ],
   "autores": "Moisés Santiago, Líbero, Serginho do Porto, Celino Dias, Aldir Senna, Orlando Ambrósio, Gilmar L. Silva e Marquinho Bombeiro",
-  "interprete": "",
+  "interprete": "Emerson Dias",
   "letra": [
    "No toque sublime de amor",
    "O profeta pintou o paraíso",
@@ -1630,5 +1630,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

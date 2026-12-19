@@ -1374,7 +1374,7 @@
    "Autores do samba: Samir Trindade, Fabrício Sena, Brian Ramos, Paulo Lopita 77, Deiny Leite, Felipe Sena e JP Figueira."
   ],
   "autores": "Samir Trindade, Fabrício Sena, Brian Ramos, Paulo Lopita 77, Deiny Leite, Felipe Sena e JP Figueira.",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Manhã",
    "",
@@ -1722,5 +1722,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

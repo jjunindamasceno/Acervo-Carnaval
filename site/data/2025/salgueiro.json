@@ -1173,7 +1173,7 @@
    "Autores do samba: Xande de Pilares, Pedrinho da Flor, Betinho de Pilares, Renato Galante, Miguel Dibo, Leonardo Gallo, Jorginho Via 13, Jefferson Oliveira, Jassa e W. Correa"
   ],
   "autores": "Xande de Pilares, Pedrinho da Flor, Betinho de Pilares, Renato Galante, Miguel Dibo, Leonardo Gallo, Jorginho Via 13, Jefferson Oliveira, Jassa e W. Correa",
-  "interprete": "",
+  "interprete": "Igor Sorriso",
   "letra": [
    "Prepara o alguidar acende a vela",
    "",
@@ -1572,5 +1572,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

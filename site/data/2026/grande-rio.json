@@ -1599,7 +1599,7 @@
    "Autores do samba: Ailson Picanço, Marquinho Paloma, Davison Wendel, Xande Pieroni, Marcelo Moraes e Guga Martins."
   ],
   "autores": "Ailson Picanço, Marquinho Paloma, Davison Wendel, Xande Pieroni, Marcelo Moraes e Guga Martins.",
-  "interprete": "",
+  "interprete": "Evandro Malandro",
   "letra": [
    "Lá vem caboclo, herdeiro de Zumbi",
    "",
@@ -1975,5 +1975,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

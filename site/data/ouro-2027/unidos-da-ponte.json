@@ -2,7 +2,7 @@
  "nome": "Unidos da Ponte",
  "slug": "unidos-da-ponte",
  "nomeLivro": "Unidos da Ponte",
- "presidente": "",
+ "presidente": "Tião Pinheiro",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -81,8 +81,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Silvio Romai, Mateus Pranto, Marquinho Beija-Flor, Cláudio Russo, Raphael Gravino, Gabriel Simões, Herval Neto, Jorginho da Flor, M. Borboleta, Juão Nyn",
+  "interprete": "Serginho do Porto",
   "letra": [
    "Sou eu, Tybyra",
    "O fogo ardente de um Brasil originário",
@@ -149,5 +149,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

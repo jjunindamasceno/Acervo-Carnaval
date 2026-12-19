@@ -1643,7 +1643,7 @@
    "Presidente da Ala dos Compositores: Licinho Junior"
   ],
   "autores": "Derê, Marcelinho Júnior, Robson Moratelli, Rafael Ribeiro, Tony Vietnã e Eduardo Queiroz",
-  "interprete": "",
+  "interprete": "Evandro Malandro",
   "letra": [
    "Trovejou, escureceu!",
    "O Velho Onça, senhor da criação",
@@ -2237,5 +2237,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-domingo-carnaval-2024.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-domingo-carnaval-2024.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "União da Ilha do Governador",
  "slug": "uniao-da-ilha",
  "nomeLivro": "União da Ilha do Governador",
- "presidente": "",
+ "presidente": "Ney Filardi",
  "cores": [
   "#c8102e",
   "#1f4fa8",
@@ -26,8 +26,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Luiz Antonio Simas, Gustavo Clarão, Felipe Mussili, Cláudio Russo, Carlinhos Fuzil, Almir da Ilha",
+  "interprete": "Tem-Tem Jr",
   "letra": [
    "Amor, firma o ponto na curimba",
    "E do samba faz mandinga",
@@ -96,5 +96,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 6
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

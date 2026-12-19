@@ -1539,7 +1539,7 @@
    "Autores do samba: LICO MONTEIRO, SAMIR TRINDADE, LEANDRO THOMAZ, MARCELO ADNET, MARCELO LEPIANE, TELMO AUGUSTO, GIGI DA ESTIVA E JUCA"
   ],
   "autores": "LICO MONTEIRO, SAMIR TRINDADE, LEANDRO THOMAZ, MARCELO ADNET, MARCELO LEPIANE, TELMO AUGUSTO, GIGI DA ESTIVA E JUCA",
-  "interprete": "",
+  "interprete": "Marquinhos Art'Samba",
   "letra": [
    "Eu sou filha dessa dor",
    "Que nasceu no interior de uma saudade",
@@ -1909,5 +1909,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

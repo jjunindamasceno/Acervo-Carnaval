@@ -2006,7 +2006,7 @@
    "Presidente da Ala dos Compositores: Licinho Junior"
   ],
   "autores": "Igor Leal, Arlindinho, Diogo Nogueira, Myngal, Mingauzinho e Gusttavo Clarão",
-  "interprete": "",
+  "interprete": "Evandro Malandro",
   "letra": [
    "“Ô, Zeca, tu tá morando ondé?”",
    "Saí com meu povo a te procurar…",
@@ -2709,5 +2709,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

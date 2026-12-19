@@ -2,7 +2,7 @@
  "nome": "X-9 Paulistana",
  "slug": "x-9-paulistana",
  "nomeLivro": "X-9 Paulistana",
- "presidente": "",
+ "presidente": "Mestre Adamastor",
  "cores": [
   "#c8102e",
   "#0b7a3b",
@@ -29,7 +29,7 @@
    "Compositores: ROYCE DO CAVACO/ Léo do Cavaco/ edson dino"
   ],
   "autores": "ROYCE DO CAVACO/ Léo do Cavaco/ edson dino",
-  "interprete": "",
+  "interprete": "Daniel Collete e Royce do Cavaco",
   "letra": [
    "Amanheceu",
    "Vai clareando um novo dia se anuncia",
@@ -92,5 +92,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

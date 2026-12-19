@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Claudio Russo, Jaci Campo Grande, Sérgio Alan, André Baiacu, Beto BR, Laio Lopes, Fabinho Rodrigues, Marcelinho do Cavaco, Reinaldo Chevett, Aurélio Brito e Fábio Bueno",
-  "interprete": "",
+  "interprete": "Antônio Carlos e Igor Pitta",
   "letra": [
    "Brilhou do grande raio um clarão",
    "E o bambuzal em profusão",
@@ -94,5 +94,8 @@
  },
  "noite": "2024-02-10",
  "noiteNome": "Sábado, 10/02/2024",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true
+ }
 }

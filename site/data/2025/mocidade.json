@@ -1209,7 +1209,7 @@
    "Autores do samba: Paulo Cesar Feital, Cláudio Russo, Alex Saraiça, Denilson Rozario, Carlinhos da Chácara, Marcelo Casanossa, Rogerinho, Nito de Souza, Dr. Castilho e Léo Peres."
   ],
   "autores": "Paulo Cesar Feital, Cláudio Russo, Alex Saraiça, Denilson Rozario, Carlinhos da Chácara, Marcelo Casanossa, Rogerinho, Nito de Souza, Dr. Castilho e Léo Peres.",
-  "interprete": "",
+  "interprete": "Zé Paulo Sierra",
   "letra": [
    "O céu vai clarear",
    "",
@@ -1489,5 +1489,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

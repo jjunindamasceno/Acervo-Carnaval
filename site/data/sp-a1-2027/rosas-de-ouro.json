@@ -2,14 +2,14 @@
  "nome": "Rosas de Ouro",
  "slug": "rosas-de-ouro",
  "nomeLivro": "Rosas de Ouro",
- "presidente": "",
+ "presidente": "Angelina Basílio",
  "cores": [
   "#1f4fa8",
   "#e85d9e"
  ],
  "enredo": "Mar de Rosas (Reedição de 2005)",
  "carnavalesco": "Yago Duarte e Bruno de Oliveira",
- "capa": null,
+ "capa": "img/sp-a1-2027/rosas-de-ouro/capa.webp",
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
@@ -28,7 +28,7 @@
    "Compositores: Osmar Costa/ Emerson de Paula/ Dema de Deus"
   ],
   "autores": "Osmar Costa/ Emerson de Paula/ Dema de Deus",
-  "interprete": "",
+  "interprete": "Carlos Junior",
   "letra": [
    "Conta a lenda",
    "Uma prova de amor, uma transformação",
@@ -89,5 +89,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

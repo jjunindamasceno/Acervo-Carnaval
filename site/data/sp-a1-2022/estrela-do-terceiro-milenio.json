@@ -2,7 +2,7 @@
  "nome": "Estrela do Terceiro Milênio",
  "slug": "estrela-do-terceiro-milenio",
  "nomeLivro": "Estrela do Terceiro Milênio",
- "presidente": "",
+ "presidente": "Gilberto Rodrigues",
  "cores": [
   "#1f5aa6",
   "#c8102e"
@@ -87,5 +87,8 @@
  },
  "noite": "2022-04-21",
  "noiteNome": "Quinta-feira, 21/04/2022",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "presidente": true
+ }
 }

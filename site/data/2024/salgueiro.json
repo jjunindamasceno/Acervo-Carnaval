@@ -884,7 +884,7 @@
    "Presidente da Ala dos Compositores: Nilda Salgueiro Baptista Ferreira"
   ],
   "autores": "Pedrinho da Flor / Marcelo Motta / Arlindinho Cruz / Renato Galante / Dudu Nobre / Leonardo Gallo / Ramon Via13 / Ralfe Ribeiro",
-  "interprete": "",
+  "interprete": "Emerson Dias",
   "letra": [
    "É Hutukara! O chão de Omama",
    "O breu e a chama, Deus da criação",
@@ -1479,5 +1479,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-domingo-carnaval-2024.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-domingo-carnaval-2024.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

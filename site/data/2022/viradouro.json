@@ -1211,7 +1211,7 @@
    "Presidente da Ala dos Compositores: Paulo César Portugal"
   ],
   "autores": "Felipe Filósofo, Fábio Borges, Ademir Ribeiro, Devid Gonçalves, Lucas Marques e Porkinho.",
-  "interprete": "",
+  "interprete": "Zé Paulo Sierra",
   "letra": [
    "Amor, escrevi esta carta sincera",
    "Virei noites à sua espera",
@@ -1977,5 +1977,8 @@
  "noite": "sexta",
  "noiteNome": "Sexta-feira",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sexta-feira-carnaval-2022.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sexta-feira-carnaval-2022.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

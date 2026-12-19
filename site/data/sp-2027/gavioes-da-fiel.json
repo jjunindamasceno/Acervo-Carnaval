@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Alexandre Domênico Pereira",
  "cores": [
   "#111111",
   "#ffffff"
@@ -109,7 +109,7 @@
    "Compositores: Grandão/ José Rifai/ Luciano Costa/ Sukata/ Dentinho do Morro/ Fadico/ Marcelo Paschoal/ Jb/ Gabriel Lima/ Alex Biro/ Morganti/ Oliveira/ Neck/ Andrezinho/ Cláudio Russo/ Luiz Antônio Simas/ Chico Poeta"
   ],
   "autores": "Grandão/ José Rifai/ Luciano Costa/ Sukata/ Dentinho do Morro/ Fadico/ Marcelo Paschoal/ Jb/ Gabriel Lima/ Alex Biro/ Morganti/ Oliveira/ Neck/ Andrezinho/ Cláudio Russo/ Luiz Antônio Simas/ Chico Poeta",
-  "interprete": "",
+  "interprete": "Ernesto Teixeira",
   "letra": [
    "Abre o terreiro, põe marafo na porteira",
    "Defuma a casa inteira, que é noite de xirê",
@@ -180,5 +180,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -1362,7 +1362,7 @@
    "Autores do samba: Lequinho, Júnior Fionda, Gabriel Machado, Júlio Alves, Guilherme Sá e Paulinho Bandolim"
   ],
   "autores": "Lequinho, Júnior Fionda, Gabriel Machado, Júlio Alves, Guilherme Sá e Paulinho Bandolim",
-  "interprete": "",
+  "interprete": "Dowglas Diniz e Marquinhos Art'Samba",
   "letra": [
    "Sou Luanda e Benguela",
    "",
@@ -1619,5 +1619,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 4,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

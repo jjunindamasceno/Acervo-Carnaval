@@ -2,7 +2,7 @@
  "nome": "Unidos de Vila Maria",
  "slug": "unidos-de-vila-maria",
  "nomeLivro": "Unidos de Vila Maria",
- "presidente": "",
+ "presidente": "Adilson José de Souza",
  "cores": [
   "#1f4fa8",
   "#0b7a3b",
@@ -29,7 +29,7 @@
    "Compositores: Paulo Magia/ Vitor Santos/ Makumba/ Paulinho Chiclete/ Toninho 44"
   ],
   "autores": "Paulo Magia/ Vitor Santos/ Makumba/ Paulinho Chiclete/ Toninho 44",
-  "interprete": "",
+  "interprete": "Clayton Reis",
   "letra": [
    "É pura emoção",
    "Faz meu coração... sonhar",
@@ -93,5 +93,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

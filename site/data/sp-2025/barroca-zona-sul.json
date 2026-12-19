@@ -28,7 +28,7 @@
    "Compositores: Thiago Meiners/ Sukata/ Claudinho/ Cacá Camargo/ Fernando Negão/ Morganti/ Jairo Roizen/ Léo do Cavaco/ André Valencio/ Mineiro/ Júlio Alves/ Marco Moreno"
   ],
   "autores": "Thiago Meiners/ Sukata/ Claudinho/ Cacá Camargo/ Fernando Negão/ Morganti/ Jairo Roizen/ Léo do Cavaco/ André Valencio/ Mineiro/ Júlio Alves/ Marco Moreno",
-  "interprete": "",
+  "interprete": "Cris Santos e Dodô Ananias",
   "letra": [
    "Akoro mina dewá aê, akoro mina dewá",
    "Epahey Oyá! Oyá, Oyá!",
@@ -95,5 +95,8 @@
  },
  "noite": "2025-02-28",
  "noiteNome": "Sexta-feira, 28/02/2025",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true
+ }
 }

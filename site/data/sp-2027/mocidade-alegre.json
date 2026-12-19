@@ -2,7 +2,7 @@
  "nome": "Mocidade Alegre",
  "slug": "mocidade-alegre",
  "nomeLivro": "Mocidade Alegre",
- "presidente": "",
+ "presidente": "Solange Cruz",
  "cores": [
   "#7a1f2b",
   "#0b7a3b"
@@ -135,7 +135,7 @@
    "Compositores: Gui Cruz/ Nikimba/ Imperial/ Rodrigo Minuetto/ Rodolfo Minuetto/ Portuga/ Ratinho/ Darlan/ Reinaldo/ Luciano/ Rapha Moreira/ Ayr Júnior/ Mala/ Fal/ Rafa Cria/ Jorge Diego/ Mario Presida/ Marçal/ Thiaguinho/ Willian Tadeu/ Vitor Gabriel"
   ],
   "autores": "Gui Cruz/ Nikimba/ Imperial/ Rodrigo Minuetto/ Rodolfo Minuetto/ Portuga/ Ratinho/ Darlan/ Reinaldo/ Luciano/ Rapha Moreira/ Ayr Júnior/ Mala/ Fal/ Rafa Cria/ Jorge Diego/ Mario Presida/ Marçal/ Thiaguinho/ Willian Tadeu/ Vitor Gabriel",
-  "interprete": "",
+  "interprete": "Igor Sorriso",
   "letra": [
    "Se acomode que agora eu vou contar",
    "Uma história de bravura pelo mar",
@@ -199,5 +199,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -52,44 +52,16 @@
   "autores": "Moacyr Luz, Rafael Gigante, Wanderley Monteiro, Babby do Cavaco, Vinícius Ferreira, Marcelinho Moreira, Jefferson Oliveira, Hélio Porto e W.Correa",
   "interprete": "Zé Paulo Sierra",
   "letra": [
-   "Desperta pra sonhar, menino",
-   "Na janela do Divino já raiou sua missão",
-   "Quando o Império é desatino",
-   "Utopia no destino cai na indignação",
-   "Do sacrário verde, fez morada sob o céu",
-   "Um quase originário, Kaapor e Kadiwéu",
-   "Atrevido pensamento",
-   "Contra o aprisionamento",
-   "No exílio opressor",
-   "Sua arma foi o livro",
-   "Permanece ainda vivo",
-   "Livre em cada educador",
-   "Ergue a Zambi um monumento",
-   "Nessa praça um fazimento",
-   "Coroando Rei Zumbi (Rei Zumbi)",
-   "Ao cortejo quilombola",
-   "Onde o samba faz escola",
-   "Avenida de Darcy",
-   "Boêmio, sedutor, é luz na cegueira",
-   "Um brinde aos amigos de luta e trincheira",
-   "Se é perfeita a forma mais concreta",
-   "Integral, nada discreta, a esperança nos mantém",
-   "Vida, universidade, pra afastar toda",
-   "Maldade de moer gente de bem!",
-   "Pra gente ser feliz, reforma o tal",
-   "Progresso",
-   "Fracasso é um sucesso quando fala o",
-   "Coração",
-   "Tantas peles eu vesti...",
-   "Pra que todo favelado vá sonhar como",
-   "Darcy",
-   "Meu país é Maricá, utopia mãe gentil",
-   "Nunca pare de lutar pra mudar esse Brasil",
-   "A vitória popular nessa pátria tão hostil",
-   "É educar um filho da mãe solo que pariu!"
+   "Meu país é Maricá, utopia mãe gentil\nNunca pare de lutar pra mudar esse Brasil\nA vitória popular, nessa pátria tão hostil\nÉ educar um filho da mãe solo que pariu!",
+   "Desperta pra sonhar, menino\nNa janela do divino, já raiou sua missão\nQuando o império é desatino\nUtopia no destino cai na indignação\nDo sacrário verde, fez morada sob o céu\nUm quase originário, Kaapor e Kadiwéu\nAtrevido pensamento\nContra o aprisionamento\nNo exílio opressor\nSua arma foi o livro\nPermanece ainda vivo\nLivre em cada educador",
+   "Ergue a Zambi um monumento\nNessa praça, um fazimento\nCoroando Rei Zumbi (rei Zumbi)\nAo cortejo quilombola\nOnde o samba faz escola\nAvenida de Darcy",
+   "Boêmio, sedutor, é luz na cegueira\nUm brinde aos amigos de luta e trincheira!\nSe é perfeita, a forma mais concreta\nIntegral, nada discreta, a esperança nos mantém\nVida, universidade, pra afastar toda maldade de moer gente de bem!\nPra gente ser feliz, reforma o tal progresso\nFracasso é um sucesso quando fala o coração",
+   "Tantas peles eu vesti\nPra que todo favelado vá sonhar como Darcy?",
+   "Utopia\nUtopia Brasil!"
   ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "estrofesNota": "Versos e divisão em estrofes conforme a letra enviada ao acervo por colaborador (dezembro de 2026)."
  },
  "ficha": {
   "profissionais": [
@@ -130,5 +102,8 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true
+ }
 }

@@ -1248,7 +1248,7 @@
    "Autores do samba: Mestre Damasceno, Ailson Picanço, Davison Jaime, Tay Coelho e Marcelo Moraes."
   ],
   "autores": "Mestre Damasceno, Ailson Picanço, Davison Jaime, Tay Coelho e Marcelo Moraes.",
-  "interprete": "",
+  "interprete": "Evandro Malandro",
   "letra": [
    "A mina é cocoriô",
    "",
@@ -1558,5 +1558,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Colorado do Brás",
  "slug": "colorado-do-bras",
  "nomeLivro": "Colorado do Brás",
- "presidente": "",
+ "presidente": "Antonio Carlos dos Santos Borges",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -59,7 +59,7 @@
    "Compositores: Henrique do HC/ Abraão Santos/ André Mattos/ Marcus Lopes/ Hyder Oliveira/ Leo Augusto/ Anderson Monks/ Roberto Holanda"
   ],
   "autores": "Henrique do HC/ Abraão Santos/ André Mattos/ Marcus Lopes/ Hyder Oliveira/ Leo Augusto/ Anderson Monks/ Roberto Holanda",
-  "interprete": "",
+  "interprete": "Léo do Cavaco",
   "letra": [
    "Vem ponteando a viola",
    "\"Homi\" fagueiro, malandragem de cordel",
@@ -122,5 +122,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 6
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

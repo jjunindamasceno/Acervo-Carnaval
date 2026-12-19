@@ -2,7 +2,7 @@
  "nome": "Dragões da Real",
  "slug": "dragoes-da-real",
  "nomeLivro": "Dragões da Real",
- "presidente": "",
+ "presidente": "Renato Remondini Rodrigues",
  "cores": [
   "#e30613",
   "#ffffff",
@@ -29,7 +29,7 @@
    "Compositores: Pedroca/ chanel/ aílson picanço/ daniel/ santos"
   ],
   "autores": "Pedroca/ chanel/ aílson picanço/ daniel/ santos",
-  "interprete": "",
+  "interprete": "Emerson Dias",
   "letra": [
    "Axé, odoyá",
    "Lave toda avenida",
@@ -99,5 +99,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

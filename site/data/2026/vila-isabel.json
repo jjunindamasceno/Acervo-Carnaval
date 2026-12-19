@@ -1702,7 +1702,7 @@
    "Autores do samba: André Diniz, Evandro Bocão e Arlindinho Cruz"
   ],
   "autores": "André Diniz, Evandro Bocão e Arlindinho Cruz",
-  "interprete": "",
+  "interprete": "Tinga",
   "letra": [
    "Sonhei Macumbembê, sonho Samborembá",
    "",
@@ -2039,5 +2039,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

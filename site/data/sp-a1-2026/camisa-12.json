@@ -2,7 +2,7 @@
  "nome": "Camisa 12",
  "slug": "camisa-12",
  "nomeLivro": "Camisa 12",
- "presidente": "",
+ "presidente": "Roberto Bezerra Alves",
  "cores": [
   "#16140f",
   "#ffffff"
@@ -98,5 +98,8 @@
  },
  "noite": "2026-02-15",
  "noiteNome": "Domingo, 15/02/2026",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "presidente": true
+ }
 }

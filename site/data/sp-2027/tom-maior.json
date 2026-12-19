@@ -2,7 +2,7 @@
  "nome": "Tom Maior",
  "slug": "tom-maior",
  "nomeLivro": "Tom Maior",
- "presidente": "",
+ "presidente": "Carlos Alberto Dias Alves",
  "cores": [
   "#d6a419",
   "#c8102e"
@@ -47,7 +47,7 @@
    "Compositores: Turko/ Rafa do Cavaco/ Silas Augusto/ Zé Paulo Sierra/ Fábio Souza/ Cláudio Russo"
   ],
   "autores": "Turko/ Rafa do Cavaco/ Silas Augusto/ Zé Paulo Sierra/ Fábio Souza/ Cláudio Russo",
-  "interprete": "",
+  "interprete": "Leozinho Nunes",
   "letra": [
    "À mesa repartindo a união",
    "Se falta pão transborda a fome",
@@ -113,5 +113,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

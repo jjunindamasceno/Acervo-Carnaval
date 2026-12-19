@@ -2,7 +2,7 @@
  "nome": "Camisa Verde e Branco",
  "slug": "camisa-verde-e-branco",
  "nomeLivro": "Camisa Verde e Branco",
- "presidente": "",
+ "presidente": "Erica Ferro",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Claudio Russo/ Turko/ Rafa do Cavaco/ Silas Augusto/ Zé Paulo Sierra/ Fabio Souza/ Luis Jorge/ Dr. Elio/ Bruno Giannelli"
   ],
   "autores": "Claudio Russo/ Turko/ Rafa do Cavaco/ Silas Augusto/ Zé Paulo Sierra/ Fabio Souza/ Luis Jorge/ Dr. Elio/ Bruno Giannelli",
-  "interprete": "",
+  "interprete": "Tuninho Júnior e Grazzi Brasil",
   "letra": [
    "Auê tupindorama",
    "Ganhou fama pelos mares",
@@ -92,5 +92,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

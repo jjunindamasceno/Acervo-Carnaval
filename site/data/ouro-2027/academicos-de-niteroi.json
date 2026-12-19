@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Niterói",
  "slug": "academicos-de-niteroi",
  "nomeLivro": "Acadêmicos de Niterói",
- "presidente": "",
+ "presidente": "Hugo Júnior",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -55,8 +55,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Thiago Bárbosa, Rodrigo Medeiros, Rafael Ferreira, Marcelinho Santos, James Bernardes, Guto Listo, Geraldo M. Felicio, Caio Sett, Dr. Marcelo, Leon Azevedo, Gilsinho da Vila, Dona Madalena, Eliz Oliveira",
+  "interprete": "Carlos Junior",
   "letra": [
    "A luz, acende aquele ventre pela graça",
    "É emoção de mãe que filho abraça",
@@ -122,5 +122,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,13 +2,13 @@
  "nome": "Estácio de Sá",
  "slug": "estacio-de-sa",
  "nomeLivro": "Estácio de Sá",
- "presidente": "",
+ "presidente": "Edson Marinho",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Centenário do Berço do Samba: Onde o Samba Virou Escola e o Brasil se Fez Carnaval",
- "carnavalesco": "",
+ "carnavalesco": "Marcus Paulo",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -104,8 +104,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Samir Trindade, Deco, Victor Rangel, Ricardo Castanheira, Jp Figueira, Jeiffer, Deiny, Gabriel Aganett",
+  "interprete": "Vitor Cunha e Guto",
   "letra": [
    "Samba hoje teu pai é enredo",
    "Mostra onde foi o teu berço",
@@ -180,5 +180,10 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true,
+  "presidente": true,
+  "carnavalesco": true
+ }
 }

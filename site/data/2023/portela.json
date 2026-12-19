@@ -1363,7 +1363,7 @@
    "Presidente da Ala dos Compositores: Serginho Procópio e Camarão Neto"
   ],
   "autores": "Vinicius Ferreira, Rafael Gigante, Edmar Jr, Bira, Marcelão e André do Posto 7",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Prazer novamente encontrar vocês",
    "Ali pelas bandas de Oswaldo Cruz",
@@ -1973,5 +1973,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-segunda-carnaval-2023.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-segunda-carnaval-2023.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

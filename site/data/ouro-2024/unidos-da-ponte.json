@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Júnior Fionda, Tem-Tem Jr, Carlos Kind, Léo Freire, Vitor Hugo, Léo Berê, Marcelinho Santos, Jefferson Oliveira, Alexandre Araújo e Valtinho Botafogo",
-  "interprete": "",
+  "interprete": "Kleber Simpatia",
   "letra": [
    "Epô pupá!",
    "Derrama no candeal",
@@ -103,5 +103,8 @@
  },
  "noite": "2024-02-09",
  "noiteNome": "Sexta-feira, 09/02/2024",
- "ordem": 8
+ "ordem": 8,
+ "_manual": {
+  "samba": true
+ }
 }

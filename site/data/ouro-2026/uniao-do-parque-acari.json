@@ -2,7 +2,7 @@
  "nome": "União do Parque Acari",
  "slug": "uniao-do-parque-acari",
  "nomeLivro": "União do Parque Acari",
- "presidente": "",
+ "presidente": "Carlos Eduardo Farias",
  "cores": [
   "#f2c200",
   "#ffffff",
@@ -10,7 +10,7 @@
  ],
  "enredo": "Brasiliana",
  "carnavalesco": "Guilherme Estevão",
- "capa": null,
+ "capa": "img/ouro-2026/uniao-do-parque-acari/capa.webp",
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Moacyr Luz, Fred Camacho e Gustavo Clarão",
-  "interprete": "",
+  "interprete": "Leozinho Nunes e Tainara Martins",
   "letra": [
    "Sou eu, Brasil",
    "Da retinta matriz africana",
@@ -85,5 +85,9 @@
  },
  "noite": "2026-02-13",
  "noiteNome": "Sexta-feira, 13/02/2026",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

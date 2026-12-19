@@ -2,7 +2,7 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Leandro Augusto",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -50,8 +50,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "André Renato, Rafael Ferreira, Marquinho Nunes, Jonas Marques, James Bernardes, Arlindinho, Laura Roméro, Ph da Mocidade",
+  "interprete": "Fredy Vianna (voz principal) e Pipa Brasey",
   "letra": [
    "Obatalá, Xeu Êpa Babá",
    "Obatalá, Xeu Êpa Babá",
@@ -117,5 +117,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 8
+ "ordem": 8,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Raiz afro mãe, meu Brasil bantu",
- "carnavalesco": "",
+ "carnavalesco": "Bambu, China, Deko, Evandro, Jefferson Silvano e Raposa",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -93,5 +93,8 @@
  },
  "noite": "2024-02-11",
  "noiteNome": "Domingo, 11/02/2024",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "carnavalesco": true
+ }
 }

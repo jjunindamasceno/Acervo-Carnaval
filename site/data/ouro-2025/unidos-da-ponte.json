@@ -123,5 +123,9 @@
  },
  "noite": "2025-02-28",
  "noiteNome": "Sexta-feira, 28/02/2025",
- "ordem": 4
+ "ordem": 4,
+ "horsConcours": true,
+ "_manual": {
+  "colocação": true
+ }
 }

@@ -2,14 +2,14 @@
  "nome": "Em Cima da Hora",
  "slug": "em-cima-da-hora",
  "nomeLivro": "Em Cima da Hora",
- "presidente": "",
+ "presidente": "Heitor Fernandes",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Salve Todas as Marias – Laroyê, Pombagiras!",
  "carnavalesco": "Rodrigo Almeida",
- "capa": null,
+ "capa": "img/ouro-2026/em-cima-da-hora/capa.webp",
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Caio Ribeiro, Gabrielzinho, Orlando Ambrósio, Marcota de Cavalcante, Serginho Aguiar, Gabriel Simões, Alexandre Reis, Márcio de Deus, Sílvio Romai, Raphael Gravino, Camila Lúcio, Gigi da Estiva, Jorginho da Flor e Mateus Pranto",
-  "interprete": "",
+  "interprete": "Igor Pitta e Carlos Júnior",
   "letra": [
    "Acorda Exu, Laroyê!",
    "Tem pimenta e dendê",
@@ -83,5 +83,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,14 +2,14 @@
  "nome": "Unidos de Bangu",
  "slug": "unidos-de-bangu",
  "nomeLivro": "Unidos de Bangu",
- "presidente": "",
+ "presidente": "Leandro Augusto",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "As Coisas que Mamãe me Ensinou",
  "carnavalesco": "Alexandre Costa, Lino Salles e Marcus do Val",
- "capa": null,
+ "capa": "img/ouro-2026/unidos-de-bangu/capa.webp",
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Dudu Nobre, Junior Fionda, Grupo Vou pro Sereno, Marcelinho Santos, Binho Teixeira, Laura Roméro, Júnior Falcão, André Baiacu, Geraldo M. Felicio, Valtinho Botafogo, Gilsinho da Vila, Fábio Bueno, JV Albuquerque, Jonas Marques e Juca",
-  "interprete": "",
+  "interprete": "Fredy Vianna e Pipa Brasey",
   "letra": [
    "Porteira aberta ao chão de Madureira",
    "A bênção que nos deu Papai do Céu",
@@ -90,5 +90,9 @@
  },
  "noite": "2026-02-13",
  "noiteNome": "Sexta-feira, 13/02/2026",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

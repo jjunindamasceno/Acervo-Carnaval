@@ -2,7 +2,7 @@
  "nome": "Arranco",
  "slug": "arranco",
  "nomeLivro": "Arranco",
- "presidente": "",
+ "presidente": "Tatiana Santos",
  "cores": [
   "#1f4fa8",
   "#ffffff",
@@ -142,8 +142,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Lequinho, Fadico, Charles Silva, Cabeça do Ajax, Miguel Dibo, Marcelo Dibo",
+  "interprete": "Pâmela Falcão e Rodrigo Tinoco",
   "letra": [
    "Lá vem o povo de Olodumarê",
    "Sangue de dendê, cor dessa nação",
@@ -215,5 +215,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

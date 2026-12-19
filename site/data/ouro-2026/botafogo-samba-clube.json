@@ -2,7 +2,7 @@
  "nome": "Botafogo Samba Clube",
  "slug": "botafogo-samba-clube",
  "nomeLivro": "Botafogo Samba Clube",
- "presidente": "",
+ "presidente": "Sandro Lima",
  "cores": [
   "#16140f",
   "#ffffff"
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Diego Nicolau, Samir Trindade, Marcelo Adnet, Fabrício Senna, Binho Simões, Mauricio da Pizzaria, Gabriel Machado, Gilsinho da Vila, Rodrigo Escócia, Cláudio Emiliano, Edu Botafogo, Liane Harmonia, Denis Moraes, Tange Botafogo, Juca, Laura Romero, Piter Fogoró, Pinóquio do Cavaco e Jefferson Oliveira",
-  "interprete": "",
+  "interprete": "Nêgo",
   "letra": [
    "Tão natural quanto o tom da natureza",
    "Relicário de beleza",
@@ -85,5 +85,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

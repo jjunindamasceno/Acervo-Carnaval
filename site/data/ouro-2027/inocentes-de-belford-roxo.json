@@ -2,7 +2,7 @@
  "nome": "Inocentes de Belford Roxo",
  "slug": "inocentes-de-belford-roxo",
  "nomeLivro": "Inocentes de Belford Roxo",
- "presidente": "",
+ "presidente": "Reginaldo Gomes",
  "cores": [
   "#c8102e",
   "#1f4fa8",
@@ -26,8 +26,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Gustavo Clarão, Cláudio Russo, André Russo, Washington Paz",
+  "interprete": "Charles Silva",
   "letra": [
    "Eu me arrumei de mala e cuia",
    "Mandei tudo pra cucuia",
@@ -92,5 +92,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

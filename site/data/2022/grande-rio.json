@@ -1663,7 +1663,7 @@
    "Presidente da Ala dos Compositores: Licinho Junior"
   ],
   "autores": "Gustavo Clarão, Arlindinho Cruz, Jr. Fragga, Claudio Mattos, Thiago Meiners e Igor Leal",
-  "interprete": "",
+  "interprete": "Evandro Malandro",
   "letra": [
    "Boa noite, moça; boa noite moço...",
    "Aqui na Terra é o nosso templo de fé,",
@@ -2368,5 +2368,8 @@
  "noite": "sabado",
  "noiteNome": "Sábado",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sabado-carnaval-2022.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sabado-carnaval-2022.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Águia de Ouro",
  "slug": "aguia-de-ouro",
  "nomeLivro": "Águia de Ouro",
- "presidente": "",
+ "presidente": "Sidnei Carriuolo Antônio",
  "cores": [
   "#1f4fa8",
   "#d6a419"
@@ -28,7 +28,7 @@
    "Compositores: Aquiles da Vila/ Fabiano Sorriso/ Lucas Donato/ Marcos Vinicius/ Chico Maia/ Gui Cruz/ Fabio Gonçalves/ Salgado Luz/ Leandro Flecha/ Wagner Forte/ Cabide"
   ],
   "autores": "Aquiles da Vila/ Fabiano Sorriso/ Lucas Donato/ Marcos Vinicius/ Chico Maia/ Gui Cruz/ Fabio Gonçalves/ Salgado Luz/ Leandro Flecha/ Wagner Forte/ Cabide",
-  "interprete": "",
+  "interprete": "Douglinhas Aguiar e Serginho do Porto",
   "letra": [
    "Oxente",
    "É sol que arde, é terra seca",
@@ -93,5 +93,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

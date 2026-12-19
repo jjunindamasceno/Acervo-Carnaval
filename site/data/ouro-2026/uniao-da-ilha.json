@@ -2,7 +2,7 @@
  "nome": "União da Ilha do Governador",
  "slug": "uniao-da-ilha",
  "nomeLivro": "União da Ilha do Governador",
- "presidente": "",
+ "presidente": "Ney Filardi",
  "cores": [
   "#c8102e",
   "#1f4fa8",
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Wagnão, Rony Sena, João Vidal, Vinícius Moro, Renan Diniz, Paulo Beckham, Jotapé e Gigi da Estiva",
-  "interprete": "",
+  "interprete": "Tem-Tem Jr",
   "letra": [
    "Hoje mirando o horizonte",
    "Eu vi uma \"terra\" Pra lá de estranha",
@@ -82,5 +82,9 @@
  },
  "noite": "2026-02-13",
  "noiteNome": "Sexta-feira, 13/02/2026",
- "ordem": 6
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

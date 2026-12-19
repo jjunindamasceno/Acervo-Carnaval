@@ -1114,7 +1114,7 @@
    "Autores do samba: Thiago Vaz, W. Corrêa, Richard Valença, Diego Nicolau, Orlando Ambrósio, Renan Diniz, Miguel Dibo, Cabeça Do Ajax, Chacal do Sax, Julio Alves, Igor Federal, Caio Alves, Camila Myngal, Marquinhos, Faustino Maykon e Claudio Russo."
   ],
   "autores": "Thiago Vaz, W. Corrêa, Richard Valença, Diego Nicolau, Orlando Ambrósio, Renan Diniz, Miguel Dibo, Cabeça Do Ajax, Chacal do Sax, Julio Alves, Igor Federal, Caio Alves, Camila Myngal, Marquinhos, Faustino Maykon e Claudio Russo.",
-  "interprete": "",
+  "interprete": "Bruno Ribas",
   "letra": [
    "Eiêô! kaô kabecilê babá obá!",
    "",
@@ -1466,5 +1466,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

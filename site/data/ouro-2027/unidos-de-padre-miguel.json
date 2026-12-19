@@ -2,7 +2,7 @@
  "nome": "Unidos de Padre Miguel",
  "slug": "unidos-de-padre-miguel",
  "nomeLivro": "Unidos de Padre Miguel",
- "presidente": "",
+ "presidente": "Rafaelle Rodrigues",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -54,8 +54,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "W. Correa, Julio, Thiago Vaz, Richard Valença, Renan Diniz, Rafael Faustino, Orlando Ambrosio, Cabeça do Ajax, Rodrigo Feiju, Gabriel Simões, Chacal do Sax, Matheus Pranto, Igor Federal, Miguel Dibo, Rafael Gravino",
+  "interprete": "Juan Briggs e Lissandra Oliveira",
   "letra": [
    "Yabá Odê Irexê, Odô Iemanjá",
    "Consagra o meu Ylê pra Unidos desfilar",
@@ -121,5 +121,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "União do Parque Acari",
  "slug": "uniao-do-parque-acari",
  "nomeLivro": "União do Parque Acari",
- "presidente": "",
+ "presidente": "Carlos Eduardo Farias",
  "cores": [
   "#f2c200",
   "#ffffff",
@@ -26,8 +26,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Moacyr Luz, Fred Camacho, Gustavo Clarão",
+  "interprete": "Tainara Martins e Thiago Acácio",
   "letra": [
    "Nasceu",
    "Menino Zé Pernambucano",
@@ -101,5 +101,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 9
+ "ordem": 9,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

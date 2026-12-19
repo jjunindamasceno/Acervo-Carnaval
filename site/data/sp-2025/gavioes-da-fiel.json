@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Alexandre Domênico Pereira",
  "cores": [
   "#111111",
   "#ffffff"
@@ -164,5 +164,8 @@
  },
  "noite": "2025-03-01",
  "noiteNome": "Sábado, 01/03/2025",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "presidente": true
+ }
 }

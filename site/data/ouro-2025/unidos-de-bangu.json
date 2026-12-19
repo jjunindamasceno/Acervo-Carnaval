@@ -96,5 +96,9 @@
  },
  "noite": "2025-03-01",
  "noiteNome": "Sábado, 01/03/2025",
- "ordem": 4
+ "ordem": 4,
+ "horsConcours": true,
+ "_manual": {
+  "colocação": true
+ }
 }

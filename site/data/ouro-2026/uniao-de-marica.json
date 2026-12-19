@@ -2,7 +2,7 @@
  "nome": "União de Maricá",
  "slug": "uniao-de-marica",
  "nomeLivro": "União de Maricá",
- "presidente": "",
+ "presidente": "Matheus Santos",
  "cores": [
   "#c8102e",
   "#ffffff",
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Babby do Cavaco, Rafael Gigante, Marcelo Adnet, Hélio Porto, Jefferson Oliveira e André do Posto 7",
-  "interprete": "",
+  "interprete": "Zé Paulo Sierra",
   "letra": [
    "Nêga da Ladeira do Pelô",
    "Tens o som de Salvador",
@@ -86,5 +86,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 6
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

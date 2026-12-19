@@ -844,7 +844,7 @@
    "Autores do samba: ME LEVA, THIAGO MEINERS, MIGUEL DA IMPERATRIZ, JORGE ARTHUR, DANIEL PAIXÃO E WILSON MINEIRO"
   ],
   "autores": "ME LEVA, THIAGO MEINERS, MIGUEL DA IMPERATRIZ, JORGE ARTHUR, DANIEL PAIXÃO E WILSON MINEIRO",
-  "interprete": "",
+  "interprete": "Pitty de Menezes",
   "letra": [
    "Vai começar o itan de Oxalá",
    "",
@@ -1060,5 +1060,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

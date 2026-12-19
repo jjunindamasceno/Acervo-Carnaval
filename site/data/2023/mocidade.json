@@ -933,7 +933,7 @@
    "Presidente da Ala dos Compositores: Domenil Santos."
   ],
   "autores": "Diego Nicolau, Richard Valença, Orlando Ambrósio, JJ Santos, Nattan Lopes, Gigi da Estiva, W. Corrêa, Cabeça do Ajax.",
-  "interprete": "",
+  "interprete": "Nino do Milênio",
   "letra": [
    "Senhor, que fez da arte mundaréu",
    "Em suas mãos Padre Miguel",
@@ -1505,5 +1505,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

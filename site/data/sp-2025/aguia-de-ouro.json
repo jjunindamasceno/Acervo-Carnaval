@@ -124,7 +124,7 @@
    "Compositores: Rapha Sp/ Marcus Boldrini/ Marcelo Nunes"
   ],
   "autores": "Rapha Sp/ Marcus Boldrini/ Marcelo Nunes",
-  "interprete": "",
+  "interprete": "Douglinhas Aguiar e Serginho do Porto",
   "letra": [
    "Retalhos de cetim",
    "Dão vida e cor a inspiração",
@@ -191,5 +191,8 @@
  },
  "noite": "2025-03-01",
  "noiteNome": "Sábado, 01/03/2025",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true
+ }
 }

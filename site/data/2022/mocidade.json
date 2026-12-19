@@ -1256,7 +1256,7 @@
    "Presidente da Ala dos Compositores: Domenil"
   ],
   "autores": "Carlinhos Brown, Diego Nicolau, Richard Valença, Orlando Ambrosio, Gigi da Estiva, Nattan Lopes, J.J. Santos e Cabeça do Ajax",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Okê arô ofá da mira certeira",
    "Dono da mata, okê okê, mutalambô",
@@ -1617,5 +1617,8 @@
  "noite": "sabado",
  "noiteNome": "Sábado",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sabado-carnaval-2022.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sabado-carnaval-2022.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

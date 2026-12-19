@@ -1058,7 +1058,7 @@
    "Presidente da Ala dos Compositores: Carlos Sena"
   ],
   "autores": "Sombrinha, Aluísio Machado, Carlos Senna, Carlitos Beto Br, Rubens Gordinho e Ambrósio Aurélio",
-  "interprete": "",
+  "interprete": "Ito Melodia",
   "letra": [
    "Acorde partideiro sem igual, nascia então, um samba do seu jeito",
    "Reluz feito Candeia, imortal, o compositor, sambista perfeito",
@@ -1439,5 +1439,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2023/abre-alas-domingo-carnaval-2023.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

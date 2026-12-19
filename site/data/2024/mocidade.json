@@ -1311,7 +1311,7 @@
    "Presidente da Ala dos Compositores: Domenil Santos."
   ],
   "autores": "Paulinho Mocidade, Diego Nicolau, Cláudio Russo, Richard Valença, Marcelo Adnet, Orlando Ambrósio, Gigi da Estiva, Lico Monteiro e Cabeça do Ajax.",
-  "interprete": "",
+  "interprete": "Zé Paulo Sierra",
   "letra": [
    "Eu quero um lote",
    "Saboroso e carnudo",
@@ -2030,5 +2030,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-segunda-carnaval-2024.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-segunda-carnaval-2024.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

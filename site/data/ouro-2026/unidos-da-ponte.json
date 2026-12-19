@@ -2,14 +2,14 @@
  "nome": "Unidos da Ponte",
  "slug": "unidos-da-ponte",
  "nomeLivro": "Unidos da Ponte",
- "presidente": "",
+ "presidente": "Tião Pinheiro",
  "cores": [
   "#1f4fa8",
   "#ffffff"
  ],
  "enredo": "Tamborzão – O Rio é Baile! O Poder é Black!",
  "carnavalesco": "Nicolas Gonçalves",
- "capa": null,
+ "capa": "img/ouro-2026/unidos-da-ponte/capa.webp",
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Serginho Aguiar, Naval, Alexandre Reis, Renne Barbosa, Leozinho Nunes, Jhonatan Tenório, Léo Freire, Gigi da Estiva, Chacal Do Sax, Gustavinho Oliveira, Marquinhos Beija-flor, Gabriel Simões, Raphael Gravino, Brayan Sá, Valtinho Botafogo e Mateus Pranto",
-  "interprete": "",
+  "interprete": "Thiago Brito e Matheus Gaúcho",
   "letra": [
    "Nascido e criado nos berços da África",
    "Venci as mazelas, trilhei o caminho",
@@ -79,5 +79,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 8
+ "ordem": 8,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Império de Casa Verde",
  "slug": "imperio-de-casa-verde",
  "nomeLivro": "Império de Casa Verde",
- "presidente": "",
+ "presidente": "Fábio Leite de Sousa",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -50,7 +50,7 @@
    "Compositores: Andre Diniz/ Arlindinho/ Evandro Bocão/ Darlan/ Fabiano Sorriso"
   ],
   "autores": "Andre Diniz/ Arlindinho/ Evandro Bocão/ Darlan/ Fabiano Sorriso",
-  "interprete": "",
+  "interprete": "Tinga",
   "letra": [
    "Conta o rio que nas águas cintilantes",
    "Há história de uma gente",
@@ -123,5 +123,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Império Serrano",
  "slug": "imperio-serrano",
  "nomeLivro": "Império Serrano",
- "presidente": "",
+ "presidente": "Paula Maria",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Hamilton Fofão, Dudu Senna, Leandro Maninho, Cláudio Russo, Lico Monteiro, Jorginho da Flor, Silvio Romai, Marco Aurélio, Victor Mendes, Mateus Pranto e Gabriel Simões",
-  "interprete": "",
+  "interprete": "Vitor Cunha",
   "letra": [
    "Sou eu, a Flor do Mulungu",
    "Brilham os olhos d’Água!",
@@ -92,5 +92,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

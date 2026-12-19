@@ -956,7 +956,7 @@
    "Autores do samba: Claudio Mattos, Renan Gêmeo, Rodrigo Gêmeo, Lucas Neves, Rodrigo Rolla, Ronaldo Maiatto, Bertolo, Silvio Mesquita, Marcelo Adnet, Thiago Meiners e Alessandro de Malta."
   ],
   "autores": "Claudio Mattos, Renan Gêmeo, Rodrigo Gêmeo, Lucas Neves, Rodrigo Rolla, Ronaldo Maiatto, Bertolo, Silvio Mesquita, Marcelo Adnet, Thiago Meiners e Alessandro de Malta.",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Eu vi... a vida pulsar como fosse canção",
    "",
@@ -1242,5 +1242,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

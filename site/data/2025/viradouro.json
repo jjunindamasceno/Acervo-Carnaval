@@ -1051,7 +1051,7 @@
    "Autores do samba: Paulo César Feital, Inácio Rios, Marcio André Filho, Igor Federal, Vaguinho, Vitor Lajas e Chanel."
   ],
   "autores": "Paulo César Feital, Inácio Rios, Marcio André Filho, Igor Federal, Vaguinho, Vitor Lajas e Chanel.",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Acenda tudo que for de acender",
    "",
@@ -1361,5 +1361,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

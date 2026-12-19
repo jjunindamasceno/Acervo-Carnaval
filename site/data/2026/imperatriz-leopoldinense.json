@@ -882,7 +882,7 @@
    "Autores do samba: Hélio Porto, Aldir Senna, Orlando Ambrósio, Miguel Dibo, Marcelo Vianna, Wilson Mineiro, Gabriel Coelho, Alexandre"
   ],
   "autores": "Hélio Porto, Aldir Senna, Orlando Ambrósio, Miguel Dibo, Marcelo Vianna, Wilson Mineiro, Gabriel Coelho, Alexandre",
-  "interprete": "",
+  "interprete": "Pitty de Menezes",
   "letra": [
    "Sou meio homem, meio bicho",
    "",
@@ -1135,5 +1135,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/carnaval/domingo2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/domingo2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

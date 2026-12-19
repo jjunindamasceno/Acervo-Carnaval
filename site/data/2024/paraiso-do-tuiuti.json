@@ -1077,7 +1077,7 @@
    "Presidente da Ala dos Compositores: Aníbal Marenga"
   ],
   "autores": "Claudio Russo, Moacyr Luz, Gustavo Clarão, Júlio Alves, Alessandro Falcão, Pier Ubertini e W. Correia",
-  "interprete": "",
+  "interprete": "Pixulé",
   "letra": [
    "Liberdade no coração",
    "O dragão de João e Aldir",
@@ -1753,5 +1753,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 5,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-segunda-carnaval-2024.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-segunda-carnaval-2024.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

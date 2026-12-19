@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Torto Arado: Sobre a terra há de viver sempre o mais forte",
- "carnavalesco": "",
+ "carnavalesco": "Leonardo Bora e Gabriel Haddad",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -83,7 +83,7 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
+  "autores": "Martinho da Vila, André Diniz, Evandro Bocão",
   "interprete": "TINGA",
   "letra": [
    "Sou a voz da encantaria\ndas memórias e magias\ntortuosa travessia que o destino reservou\ne a poeira anuviou\na cobiça inebriante lapidava diamantes\nnum terreno traiçoeiro\nmuito rico e feiticeiro\nera tanta terra pra plantar\nquando a pedra parou de cantar\nnão é doce o mel da cana, sinhá (laiá)\num adeus pra Caxangá\nágua negra: sol abrasador, casa de barro\ne uma gente de valor",
@@ -137,5 +137,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "carnavalesco": true
+ }
 }

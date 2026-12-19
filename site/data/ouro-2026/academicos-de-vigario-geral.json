@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Vigário Geral",
  "slug": "academicos-de-vigario-geral",
  "nomeLivro": "Acadêmicos de Vigário Geral",
- "presidente": "",
+ "presidente": "Elizabeth da Cunha",
  "cores": [
   "#c8102e",
   "#1f4fa8",
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Verônica dos Tambores, Junior Fionda, Marcelinho Santos, Junior Falcão, Flavinho Avelar, Geraldo M. Felício, Camila Lúcio, Gilsinho da Vila, Rogério Máximo, Rafael Gonçalves, Soares do Cavaco, Antônio Neto e Davison Jaime",
-  "interprete": "",
+  "interprete": "Danilo Cezar",
   "letra": [
    "Se a canoa não virar, olê olá",
    "Meu recado vira samba e carnaval",
@@ -87,5 +87,9 @@
  },
  "noite": "2026-02-13",
  "noiteNome": "Sexta-feira, 13/02/2026",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

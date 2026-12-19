@@ -1080,7 +1080,7 @@
    "Autores do samba: Sidney De Pilares / Marquinhos Beija-Flor / Chacal do Sax / Claudio Gladiador / Marcelo Lepiane / João Conga / Salgado Luz / Julio Assis / Diego Oliveira / Diogo Rosa / Manolo / Julio Alves / Leo do Piso / Cláudio Russo."
   ],
   "autores": "Sidney De Pilares / Marquinhos Beija-Flor / Chacal do Sax / Claudio Gladiador / Marcelo Lepiane / João Conga / Salgado Luz / Julio Assis / Diego Oliveira / Diogo Rosa / Manolo / Julio Alves / Leo do Piso / Cláudio Russo.",
-  "interprete": "",
+  "interprete": "Ninno e Jéssica Martin",
   "letra": [
    "Não me peça pra calar minha verdade",
    "",
@@ -1383,5 +1383,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

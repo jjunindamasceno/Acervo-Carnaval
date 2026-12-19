@@ -2,7 +2,7 @@
  "nome": "Em Cima da Hora",
  "slug": "em-cima-da-hora",
  "nomeLivro": "Em Cima da Hora",
- "presidente": "",
+ "presidente": "Heitor Fernandes",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -116,8 +116,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Manolo, Mateus Pranto, Diego Nicolau, Cláudio Russo, Raphael Gravino, Gabriel Simões, Gui Karraz, Brian Santos, Marcota de Cavalcanti",
+  "interprete": "Igor Vianna e Igor Pitta",
   "letra": [
    "A minha Angola é suor de escravizado",
    "Ancestral divinizado",
@@ -190,5 +190,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Botafogo Samba Clube",
  "slug": "botafogo-samba-clube",
  "nomeLivro": "Botafogo Samba Clube",
- "presidente": "",
+ "presidente": "Sandro Lima",
  "cores": [
   "#16140f",
   "#ffffff"
@@ -50,8 +50,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Rafael Ferreira, Marcelinho Santos, Junior Falcão, Juca, Jonas Marques, Clebão, Valtinho Botafogo, Laura Roméro, Gilsinho da Vila, Soares do Cavaco, James Bernades, Dona Madalena, Geraldo Felicio",
+  "interprete": "Nêgo",
   "letra": [
    "Eu sou, um grito que ecoa por justiça",
    "Guerreira insubmissa em pé de guerra",
@@ -115,5 +115,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 8
+ "ordem": 8,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

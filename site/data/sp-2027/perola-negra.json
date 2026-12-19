@@ -2,7 +2,7 @@
  "nome": "Pérola Negra",
  "slug": "perola-negra",
  "nomeLivro": "Pérola Negra",
- "presidente": "",
+ "presidente": "Sheila Monaco",
  "cores": [
   "#1f4fa8",
   "#c8102e",
@@ -29,7 +29,7 @@
    "Compositores: Lucas Donato/ Aquiles da Vila/ Fabiano Sorriso/ Marcos Vinícius/ Mateus Pranto/ Salgado Luz/ Fábio Gonçalves/ Leandro Flecha/ Cabide/ Wagner Forte/ Chico Maia"
   ],
   "autores": "Lucas Donato/ Aquiles da Vila/ Fabiano Sorriso/ Marcos Vinícius/ Mateus Pranto/ Salgado Luz/ Fábio Gonçalves/ Leandro Flecha/ Cabide/ Wagner Forte/ Chico Maia",
-  "interprete": "",
+  "interprete": "Lucas Donato e Juan Briggs",
   "letra": [
    "Ô, partideiro",
    "Hoje vou improvisar",
@@ -100,5 +100,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

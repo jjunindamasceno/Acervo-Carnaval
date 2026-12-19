@@ -2,7 +2,7 @@
  "nome": "Gaviões da Fiel",
  "slug": "gavioes-da-fiel",
  "nomeLivro": "Gaviões da Fiel",
- "presidente": "",
+ "presidente": "Amilton Alves de Brito",
  "cores": [
   "#111111",
   "#ffffff"
@@ -111,5 +111,8 @@
  },
  "noite": "2022-04-23",
  "noiteNome": "Sábado, 23/04/2022",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "presidente": true
+ }
 }

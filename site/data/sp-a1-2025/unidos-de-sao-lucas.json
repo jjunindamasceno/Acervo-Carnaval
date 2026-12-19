@@ -29,7 +29,7 @@
    "Compositores: Bruno Leite/ Ricardinho Olaria"
   ],
   "autores": "Bruno Leite/ Ricardinho Olaria",
-  "interprete": "",
+  "interprete": "Tuca Maia",
   "letra": [
    "Saravá, saravá… oraieieô",
    "Saravá, salve o povo iorubá",
@@ -89,5 +89,8 @@
  },
  "noite": "2025-03-02",
  "noiteNome": "Domingo, 02/03/2025",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true
+ }
 }

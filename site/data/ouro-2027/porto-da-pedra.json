@@ -2,7 +2,7 @@
  "nome": "Unidos do Porto da Pedra",
  "slug": "porto-da-pedra",
  "nomeLivro": "Unidos do Porto da Pedra",
- "presidente": "",
+ "presidente": "Fabrício Montibelo",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -70,8 +70,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Vinicius Ferreira, Rafael Raçudo, Rafael Gigante, Oscar Bessa, Miguelzinho, Márcio Rangel, Jarrão, Eric Costa, Bira",
+  "interprete": "Wantuir Oliveira",
   "letra": [
    "Invoca quem te deu a luz",
    "Carregou a sua cruz",
@@ -137,5 +137,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

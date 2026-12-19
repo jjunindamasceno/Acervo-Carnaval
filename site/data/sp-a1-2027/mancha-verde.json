@@ -2,7 +2,7 @@
  "nome": "Mancha Verde",
  "slug": "mancha-verde",
  "nomeLivro": "Mancha Verde",
- "presidente": "",
+ "presidente": "Paulo Serdan",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Pedroca/ Aquiles da Vila/ Gui Cruz/ Fabiano Sorriso/ Lucas Donato/ Marcos Vinicius/ Fabio Gonçalves/ Cabide/ Chico Maia"
   ],
   "autores": "Pedroca/ Aquiles da Vila/ Gui Cruz/ Fabiano Sorriso/ Lucas Donato/ Marcos Vinicius/ Fabio Gonçalves/ Cabide/ Chico Maia",
-  "interprete": "",
+  "interprete": "Fredy Viana",
   "letra": [
    "O tempo lembrou de sonhar",
    "Deixa a magia reinar",
@@ -87,5 +87,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 6
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

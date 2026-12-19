@@ -2,7 +2,7 @@
  "nome": "Independente Tricolor",
  "slug": "independente-tricolor",
  "nomeLivro": "Independente Tricolor",
- "presidente": "",
+ "presidente": "Alessandro Oliveira Santana",
  "cores": [
   "#e30613",
   "#ffffff",
@@ -29,7 +29,7 @@
    "Compositores: Marcio André/ Thiago Meiners/ Myngauzinho/ André Valencio/ Rafael Aranha/ Sergião da Vila/ Daniel Rizzo/ Fabricio SP/ Nederson Iglas/ Tubino"
   ],
   "autores": "Marcio André/ Thiago Meiners/ Myngauzinho/ André Valencio/ Rafael Aranha/ Sergião da Vila/ Daniel Rizzo/ Fabricio SP/ Nederson Iglas/ Tubino",
-  "interprete": "",
+  "interprete": "Chitão Martins",
   "letra": [
    "Respeite os filhos do dendê",
    "Ê laroyê, pro senhor do amanhã",
@@ -91,5 +91,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 8
+ "ordem": 8,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

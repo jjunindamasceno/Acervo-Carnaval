@@ -2,7 +2,7 @@
  "nome": "Estrela do Terceiro Milênio",
  "slug": "estrela-do-terceiro-milenio",
  "nomeLivro": "Estrela do Terceiro Milênio",
- "presidente": "",
+ "presidente": "Gilberto Vieira Rodrigues",
  "cores": [
   "#1f5aa6",
   "#c8102e"
@@ -67,7 +67,7 @@
    "Compositores: Jorge Diego/ Rafa Cria/ Ayr Júnior/ Rapha Moreira/ Willian Tadeu/ Mário Presidente/ André Ricardo/ Rubens Gordinho/ Rodolfo Minuetto/ Rodrigo Minuetto"
   ],
   "autores": "Jorge Diego/ Rafa Cria/ Ayr Júnior/ Rapha Moreira/ Willian Tadeu/ Mário Presidente/ André Ricardo/ Rubens Gordinho/ Rodolfo Minuetto/ Rodrigo Minuetto",
-  "interprete": "",
+  "interprete": "Darlan Alves",
   "letra": [
    "Minha coruja em teus olhos posso ver",
    "O impossível se torna real",
@@ -130,5 +130,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "União do Parque Acari",
  "slug": "uniao-do-parque-acari",
  "nomeLivro": "União do Parque Acari",
- "presidente": "",
+ "presidente": "Carlos Eduardo da Silva Farias",
  "cores": [
   "#f2c200",
   "#ffffff",
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Jorginho Moreira, Alexandre Reis, Márcio de Deus, Professor Laranjo, Gigi da Estiva, Binho Araújo, Jr. Professor, Madalena, Odmar do Banjo, Raphael Krek e Telmo Augusto",
-  "interprete": "",
+  "interprete": "Leozinho Nunes e Tainara Martins",
   "letra": [
    "O brilho do luar africano",
    "Ilumina a brancura da paz",
@@ -83,5 +83,9 @@
  },
  "noite": "2024-02-09",
  "noiteNome": "Sexta-feira, 09/02/2024",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

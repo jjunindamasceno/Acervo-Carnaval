@@ -2,7 +2,7 @@
  "nome": "Dom Bosco",
  "slug": "dom-bosco-de-itaquera",
  "nomeLivro": "Dom Bosco",
- "presidente": "",
+ "presidente": "Rosalvino Morán Vinãyo",
  "cores": [
   "#1f4fa8",
   "#f2c200",
@@ -29,7 +29,7 @@
    "Compositores: Gui Cruz/ Douglas Chocolate/ Darlan Alves/ Portuga/ Imperial/ Luciano Rosa/ Vitor Gabriel/ Reinaldo Marques/ Cacá Mascarenhas/ Willian Tadeu"
   ],
   "autores": "Gui Cruz/ Douglas Chocolate/ Darlan Alves/ Portuga/ Imperial/ Luciano Rosa/ Vitor Gabriel/ Reinaldo Marques/ Cacá Mascarenhas/ Willian Tadeu",
-  "interprete": "",
+  "interprete": "Rodrigo Atração",
   "letra": [
    "Vaqueirada me chamou, vou bater caixa de guerra",
    "Vaqueirada me chamou, vou bater caixa de guerra",
@@ -96,5 +96,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

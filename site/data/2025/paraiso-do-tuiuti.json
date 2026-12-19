@@ -927,7 +927,7 @@
    "Autores do samba: Cláudio Russo e Gustavo Clarão"
   ],
   "autores": "Cláudio Russo e Gustavo Clarão",
-  "interprete": "",
+  "interprete": "Pixulé",
   "letra": [
    "Só não venha me julgar Ô Ô",
    "",
@@ -1267,5 +1267,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

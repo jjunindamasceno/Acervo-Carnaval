@@ -941,7 +941,7 @@
    "Presidente da Ala dos Compositores: Serginho Procópio e Camarão Neto"
   ],
   "autores": "Wanderley Monteiro, Vinicius Ferreira, Rafael Gigante, Bira, Edmar Jr, Paulo Borges & André do Posto 7.",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "Prepara o terreiro,",
    "Separa a mucua",
@@ -1393,5 +1393,8 @@
  "noite": "sabado",
  "noiteNome": "Sábado",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sabado-carnaval-2022.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sabado-carnaval-2022.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

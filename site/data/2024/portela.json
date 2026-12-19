@@ -715,7 +715,7 @@
    "Presidente da Ala dos Compositores: Serginho Procópio e Camarão Neto"
   ],
   "autores": "Rafael Gigante, Vinicius Ferreira, Wanderley Monteiro, Bira, Jefferson Oliveira, Hélio Porto & André do Posto 7",
-  "interprete": "",
+  "interprete": "Gilsinho",
   "letra": [
    "O samba genuinamente preto",
    "Fina flor, jardim do gueto",
@@ -1152,5 +1152,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-segunda-carnaval-2024.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-segunda-carnaval-2024.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

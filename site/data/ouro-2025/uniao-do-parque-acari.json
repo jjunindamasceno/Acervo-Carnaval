@@ -2,7 +2,7 @@
  "nome": "União do Parque Acari",
  "slug": "uniao-do-parque-acari",
  "nomeLivro": "União do Parque Acari",
- "presidente": "",
+ "presidente": "Carlos Eduardo da Silva Farias",
  "cores": [
   "#f2c200",
   "#ffffff",
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Moacyr Luz e Fred Camacho",
-  "interprete": "",
+  "interprete": "Leozinho Nunes e Tainara Martins",
   "letra": [
    "Aconteceu",
    "Jacarandás e pinhos ressoaram",
@@ -84,5 +84,9 @@
  },
  "noite": "2025-03-01",
  "noiteNome": "Sábado, 01/03/2025",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Vigário Geral",
  "slug": "academicos-de-vigario-geral",
  "nomeLivro": "Acadêmicos de Vigário Geral",
- "presidente": "",
+ "presidente": "Elizabeth da Cunha (Betinha)",
  "cores": [
   "#c8102e",
   "#1f4fa8",
@@ -64,8 +64,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Luciano Gomes, Rafael Ferreira, Marcelinho Santos, Jonas Marques, James Bernardes, Fred Lima, Silvana Aleixo, Geraldo M. Felicio, Queiroga, Flavinho Avellar, Gilsinho da Vila, Douglas Guaracimir, Dona Madalena",
+  "interprete": "Danilo Cezar",
   "letra": [
    "Partiu o motorneiro imortal Vigário Geral",
    "Ao destino promissor",
@@ -136,5 +136,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

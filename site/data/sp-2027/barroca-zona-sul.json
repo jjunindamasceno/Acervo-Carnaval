@@ -2,7 +2,7 @@
  "nome": "Barroca Zona Sul",
  "slug": "barroca-zona-sul",
  "nomeLivro": "Barroca Zona Sul",
- "presidente": "",
+ "presidente": "Ewerton Rodrigo Ramos Sampaio",
  "cores": [
   "#e2468f",
   "#1e7a3c"
@@ -28,7 +28,7 @@
    "Compositores: Thiago Meiners/ Claudio Mattos/ Sukata/ Morganti/ Fernando Negão/ Daniel/ Leonardo/ Daniel Paixão/ Jonathan Tenório/ André Braga/ Wilson Mineiro/ Herval Neto/ Daniel Rizzo/ Tubino Valencio"
   ],
   "autores": "Thiago Meiners/ Claudio Mattos/ Sukata/ Morganti/ Fernando Negão/ Daniel/ Leonardo/ Daniel Paixão/ Jonathan Tenório/ André Braga/ Wilson Mineiro/ Herval Neto/ Daniel Rizzo/ Tubino Valencio",
-  "interprete": "",
+  "interprete": "Dodô Ananias e Rafael Tinguinha",
   "letra": [
    "Traz folha de palmeira, vem cantar pra mãe obá",
    "Traz folha de palmeira, vem cantar pra mãe obá",
@@ -97,5 +97,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

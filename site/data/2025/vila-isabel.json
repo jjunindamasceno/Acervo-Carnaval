@@ -979,7 +979,7 @@
    "Autores do samba: Raoni Ventapane, Ricardo Mendonça, Dedé Aguiar, Guilherme Karraz, Miguel Dibo e Gigi da Estiva"
   ],
   "autores": "Raoni Ventapane, Ricardo Mendonça, Dedé Aguiar, Guilherme Karraz, Miguel Dibo e Gigi da Estiva",
-  "interprete": "",
+  "interprete": "Tinga",
   "letra": [
    "Embarque nesse trem da ilusão",
    "",
@@ -1210,5 +1210,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

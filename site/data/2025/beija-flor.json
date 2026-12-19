@@ -902,7 +902,7 @@
    "Autores do samba: Romulo Massacesi, Junior Trindade, Serginho Aguiar Centeno, Ailson Picanço, Gladiador e Felipe Sena"
   ],
   "autores": "Romulo Massacesi, Junior Trindade, Serginho Aguiar Centeno, Ailson Picanço, Gladiador e Felipe Sena",
-  "interprete": "",
+  "interprete": "Neguinho da Beija-Flor",
   "letra": [
    "Kaô, meu velho!",
    "",
@@ -1180,5 +1180,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

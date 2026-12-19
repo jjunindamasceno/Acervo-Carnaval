@@ -714,7 +714,7 @@
    "Presidente da Ala dos Compositores: Conselho de Carnaval"
   ],
   "autores": "Moacyr Luz, Pedro Terra, Bruno Souza e Leandro Almeida",
-  "interprete": "",
+  "interprete": "Marquinho Art'Samba",
   "letra": [
    "Mangueira... teu cenário é poesia",
    "Liberdade e autonomia",
@@ -1126,5 +1126,8 @@
  "noite": "sexta",
  "noiteNome": "Sexta-feira",
  "ordem": 2,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sexta-feira-carnaval-2022.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sexta-feira-carnaval-2022.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

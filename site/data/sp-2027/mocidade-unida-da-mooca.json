@@ -2,7 +2,7 @@
  "nome": "Mocidade Unida da Mooca",
  "slug": "mocidade-unida-da-mooca",
  "nomeLivro": "Mocidade Unida da Mooca",
- "presidente": "",
+ "presidente": "Rafael Falanga",
  "cores": [
   "#d7262e",
   "#0b8a2e"
@@ -28,7 +28,7 @@
    "Compositores: Santaninha/ Rubens Gordinho/ Gui Cruz/ Lucas Donato/ Aquiles da Vila/ Fabiano Sorriso/ Vitor Gabriel/ Mateus Pranto/ Willian Tadeu/ Biel"
   ],
   "autores": "Santaninha/ Rubens Gordinho/ Gui Cruz/ Lucas Donato/ Aquiles da Vila/ Fabiano Sorriso/ Vitor Gabriel/ Mateus Pranto/ Willian Tadeu/ Biel",
-  "interprete": "",
+  "interprete": "Pixulé e Gui Cruz",
   "letra": [
    "Do Orun, a herança africana",
    "Quilombola paulistana",
@@ -104,5 +104,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 6
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

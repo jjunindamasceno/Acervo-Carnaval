@@ -963,7 +963,7 @@
    "Autores do samba: Jeffinho Rodrigues Diego Nicolau Xande de Pilares Marquinho Índio Richard Valença Orlando Ambrósio Renan Diniz Lauro Silva Cleiton Roberto Cabeça do Ajax"
   ],
   "autores": "Jeffinho Rodrigues Diego Nicolau Xande de Pilares Marquinho Índio Richard Valença Orlando Ambrósio Renan Diniz Lauro Silva Cleiton Roberto Cabeça do Ajax",
-  "interprete": "",
+  "interprete": "Igor Vianna",
   "letra": [
    "Um belo dia resolvi mudar",
    "Cansei dessa gente careta",
@@ -1224,5 +1224,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/segunda2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

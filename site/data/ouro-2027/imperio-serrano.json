@@ -2,7 +2,7 @@
  "nome": "Império Serrano",
  "slug": "imperio-serrano",
  "nomeLivro": "Império Serrano",
- "presidente": "",
+ "presidente": "Paula Maria",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -101,8 +101,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Chico César, Carlos Senna, Fred Camacho, Aluísio Machado, Tinga, Lucas Marques, Lico Monteiro, Hamilton Fofão, Br, Arlindinho, Thiago Bahiano, Nilson Rangel, Fabian Juarez, Jorginho da Flor, Pc Feital, Tomás Miranda",
+  "interprete": "Daniel Silva",
   "letra": [
    "Chama que o povo vem pra rua",
    "Põe abaixo a ditadura",
@@ -174,5 +174,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 6
+ "ordem": 6,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

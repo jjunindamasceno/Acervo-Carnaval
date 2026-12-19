@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Eduardo Katata, JC Couto, Henrique Badá, Ferreti da Ponte, Sérgio Gil, Gilsinho Oliveira, Gabriel Machado Charuto e Gabriel Cascardo Gavião",
-  "interprete": "",
+  "interprete": "Daniel Silva",
   "letra": [
    "Salve as iabás, ora ie ie ô",
    "Saluba nana, odociabá",
@@ -101,5 +101,8 @@
  },
  "noite": "2024-02-09",
  "noiteNome": "Sexta-feira, 09/02/2024",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true
+ }
 }

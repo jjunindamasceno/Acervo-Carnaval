@@ -1711,7 +1711,7 @@
    "Autores do samba: Anitta, Estevão Ciavatta, Feyjão, Miguel PG, Fred Camacho, Diego Nicolau e Luiz Antônio Simas."
   ],
   "autores": "Anitta, Estevão Ciavatta, Feyjão, Miguel PG, Fred Camacho, Diego Nicolau e Luiz Antônio Simas.",
-  "interprete": "",
+  "interprete": "Ito Melodia",
   "letra": [
    "Reflete o espelho... Orisun",
    "",
@@ -2006,5 +2006,8 @@
  "noite": "segunda",
  "noiteNome": "Segunda-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html"
+ "pdf": "https://liesa.org.br/carnaval/livro-abre-alas.html",
+ "_manual": {
+  "samba": true
+ }
 }

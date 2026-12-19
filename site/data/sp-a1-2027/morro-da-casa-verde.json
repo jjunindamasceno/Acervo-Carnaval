@@ -2,7 +2,7 @@
  "nome": "Morro da Casa Verde",
  "slug": "morro-da-casa-verde",
  "nomeLivro": "Morro da Casa Verde",
- "presidente": "",
+ "presidente": "Diego de Campos",
  "cores": [
   "#0b7a3b",
   "#e85a9b"
@@ -28,7 +28,7 @@
    "Compositores: Celsinho Mody/ Rubens Gordinho/ Thiago de Souza/ Douglas Chocolate/ André Ricardo/ Márcia Macedo/ Juninho FPA"
   ],
   "autores": "Celsinho Mody/ Rubens Gordinho/ Thiago de Souza/ Douglas Chocolate/ André Ricardo/ Márcia Macedo/ Juninho FPA",
-  "interprete": "",
+  "interprete": "Wantuir de Oliveira",
   "letra": [
    "A lua brilha feito candeia",
    "Ilumina a aldeia sob o encanto do pajé",
@@ -103,5 +103,9 @@
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

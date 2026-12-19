@@ -2,7 +2,7 @@
  "nome": "Vai-Vai",
  "slug": "vai-vai",
  "nomeLivro": "Vai-Vai",
- "presidente": "",
+ "presidente": "Paulo Mello",
  "cores": [
   "#111111",
   "#ffffff"
@@ -87,7 +87,7 @@
    "Compositores: Naio Denay/ Francis Gabriel/ Anderson Neguinho/ Danilo Alves"
   ],
   "autores": "Naio Denay/ Francis Gabriel/ Anderson Neguinho/ Danilo Alves",
-  "interprete": "",
+  "interprete": "Luiz Felipe",
   "letra": [
    "Alafiou... realezas nas águas do tempo",
    "O mar de dendê guardou",
@@ -148,5 +148,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

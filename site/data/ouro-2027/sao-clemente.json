@@ -2,7 +2,7 @@
  "nome": "São Clemente",
  "slug": "sao-clemente",
  "nomeLivro": "São Clemente",
- "presidente": "",
+ "presidente": "Thiago Almeida",
  "cores": [
   "#f2c200",
   "#16140f"
@@ -70,7 +70,7 @@
  "samba": {
   "ficha": [],
   "autores": "Nelson Amatuzzi, Cesar Ouro, Leozinho Nunes, James Bernardes, Eugênio Leal, Armandinho do Cavaco, Andre Russo, Edmar Jr, Vando Cardoso, Victor Mendes, Hugo Bruno, Claudio Russo, Helinho 107, Claudio Filé, Henrique Figueira, Edu Cuíca, Julio Pagé, Luciano Fogaça, Robson Trindade, Julinho Azevedo e Cesar Ricardo.",
-  "interprete": "",
+  "interprete": "Chicão",
   "letra": [
    "Laroyê, guardião da encruzilhada",
    "Ê, Mojubá, abre todos os caminhos",
@@ -143,5 +143,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

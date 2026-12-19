@@ -1156,7 +1156,7 @@
    "Presidente da Ala dos Compositores: Fernando Nogueira Domingos (Fernando Macaco)"
   ],
   "autores": "Guga Martins, Gustavo Clarão, Passos Júnior, Cristiano Teles, Ailson Picanço, Leandro Gaúcho, Abílio Jr., Marquinho Paloma, Orlando Ambrósio, Lucas Macedo, Gigi da Estiva e Clairton Fonseca",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "Olhe pro céu onde a lua vagueia",
    "As estrelas brilham no chão",
@@ -1658,5 +1658,8 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-domingo-carnaval-2024.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2024/abre-alas-domingo-carnaval-2024.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

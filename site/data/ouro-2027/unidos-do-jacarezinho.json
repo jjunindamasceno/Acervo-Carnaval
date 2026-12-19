@@ -2,7 +2,7 @@
  "nome": "Unidos do Jacarezinho",
  "slug": "unidos-do-jacarezinho",
  "nomeLivro": "Unidos do Jacarezinho",
- "presidente": "",
+ "presidente": "Valdir By Toko",
  "cores": [
   "#0b7a3b",
   "#ffffff",
@@ -47,8 +47,8 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
-  "interprete": "",
+  "autores": "Wilson Pontes, Neguinho da Beira, Marquinhos Beija-Flor, Marcos Feijão, Cláudio Russo, Binho Alves, Araguaci, Matheus Pranto, Laura Roméro, André Professor, Dona Madalena",
+  "interprete": "Ailton Santos e Matheus Gaúcho",
   "letra": [
    "É magia, sopra o pó de Ierossun",
    "Na escrita dos Odus",
@@ -118,5 +118,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 2
+ "ordem": 2,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

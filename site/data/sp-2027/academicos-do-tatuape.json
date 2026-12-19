@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Tatuapé",
  "slug": "academicos-do-tatuape",
  "nomeLivro": "Acadêmicos do Tatuapé",
- "presidente": "",
+ "presidente": "Erivelto Gonçalves Coelho, Antônio de Castro Ghiraldini, Eduardo de Paula Rodrigues e Eduardo dos Santos",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -142,7 +142,7 @@
    "Compositores: Márcio André/ Thiago Morganti/ Thiago Meiners/ Claudio Mattos/ Shumacker/ Wilson Mineiro/ Herval Neto/ André Valencio/ Vitor Roblanco/ Aranha Wilpz/ JP Orlow/ Tubino"
   ],
   "autores": "Márcio André/ Thiago Morganti/ Thiago Meiners/ Claudio Mattos/ Shumacker/ Wilson Mineiro/ Herval Neto/ André Valencio/ Vitor Roblanco/ Aranha Wilpz/ JP Orlow/ Tubino",
-  "interprete": "",
+  "interprete": "Celsinho Mody",
   "letra": [
    "Antes do dia nascer, Zambi estava por lá",
    "No ventre da terra, o baobá",
@@ -208,5 +208,9 @@
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

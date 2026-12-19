@@ -978,7 +978,7 @@
    "Autores do samba: Cláudio Russo, Gustavo Clarão e Luiz Antônio Simas"
   ],
   "autores": "Cláudio Russo, Gustavo Clarão e Luiz Antônio Simas",
-  "interprete": "",
+  "interprete": "Pixulé",
   "letra": [
    "Meu padrinho me falou",
    "",
@@ -1377,5 +1377,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

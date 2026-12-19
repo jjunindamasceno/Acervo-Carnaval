@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Gegê Fernandes, Negô Vinny, Robson Ramos, Niu Souza, Bello e Dilson Marimba",
-  "interprete": "",
+  "interprete": "Pâmela Falcão e Thiago Acácio",
   "letra": [
    "Me julgas por quê?",
    "Se tenho o poder de sonhar",
@@ -91,5 +91,8 @@
  },
  "noite": "2024-02-10",
  "noiteNome": "Sábado, 10/02/2024",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true
+ }
 }

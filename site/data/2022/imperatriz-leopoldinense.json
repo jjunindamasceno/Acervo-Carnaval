@@ -1022,7 +1022,7 @@
    "Presidente da Ala dos Compositores: André Bonatte (Dep. Cultural)"
   ],
   "autores": "Gabriel Mello",
-  "interprete": "",
+  "interprete": "Arthur Franco e Bruno Ribas",
   "letra": [
    "Eu ainda era menino",
    "À luz de um nobre destino",
@@ -1529,5 +1529,8 @@
  "noite": "sexta",
  "noiteNome": "Sexta-feira",
  "ordem": 1,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sexta-feira-carnaval-2022.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2022/abre-alas-sexta-feira-carnaval-2022.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

@@ -65,7 +65,7 @@
    "Compositores: Dudu Nobre/ Zé Paulo Sierra/ Diego Nicolau"
   ],
   "autores": "Dudu Nobre/ Zé Paulo Sierra/ Diego Nicolau",
-  "interprete": "",
+  "interprete": "Wander Pires",
   "letra": [
    "Anjos de canduras vão descer",
    "Pra felicidade ressurgir",
@@ -130,5 +130,8 @@
  },
  "noite": "2022-04-22",
  "noiteNome": "Sexta-feira, 22/04/2022",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true
+ }
 }

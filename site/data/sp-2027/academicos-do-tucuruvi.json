@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Tucuruvi",
  "slug": "academicos-do-tucuruvi",
  "nomeLivro": "Acadêmicos do Tucuruvi",
- "presidente": "",
+ "presidente": "Rodrigo Delduque",
  "cores": [
   "#c8102e",
   "#1f4fa8"
@@ -170,7 +170,7 @@
    "Compositores: Thiago Meiners/ Thiago Morganti/ Cláudio Mattos/ Sukata/ Wilson Mineiro/ André Valencio/ André Aranha/ Serjão Português/ Thiago Piccirillo/ Ítalo Pires/ Daniel/ Rafael Tubino"
   ],
   "autores": "Thiago Meiners/ Thiago Morganti/ Cláudio Mattos/ Sukata/ Wilson Mineiro/ André Valencio/ André Aranha/ Serjão Português/ Thiago Piccirillo/ Ítalo Pires/ Daniel/ Rafael Tubino",
-  "interprete": "",
+  "interprete": "Hudson Luiz",
   "letra": [
    "Vai começar o oriki",
    "Ori o apere o... ori yeye o",
@@ -237,5 +237,9 @@
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

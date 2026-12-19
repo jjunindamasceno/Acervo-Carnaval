@@ -2,7 +2,7 @@
  "nome": "Estácio de Sá",
  "slug": "estacio-de-sa",
  "nomeLivro": "Estácio de Sá",
- "presidente": "",
+ "presidente": "Edson Marinho",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Luiz Antônio Simas, Júlio Alves, Thiago Daniel, Magrão do Estácio, Tinga, Marquinhos BF, Diego Nicolau, Adolfo Konder, Totonho, Dilson Marimba, HB, Juninho do Estácio e Cláudio Russo",
-  "interprete": "",
+  "interprete": "Tiganá e Serginho do Porto",
   "letra": [
    "Macumba é macumba, canjerê, mojubá",
    "Macumba é macumba, firma ponto no gongá (bis)",
@@ -83,5 +83,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

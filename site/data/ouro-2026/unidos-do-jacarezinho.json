@@ -2,7 +2,7 @@
  "nome": "Unidos do Jacarezinho",
  "slug": "unidos-do-jacarezinho",
  "nomeLivro": "Unidos do Jacarezinho",
- "presidente": "",
+ "presidente": "Valdir By Toko",
  "cores": [
   "#0b7a3b",
   "#ffffff",
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Paulinho Bandolim, Wallace Tchoá, Bruno Dallari, Jacopetti, Tomate Show, Guto Melcher, Rafa Cria, Godoi e Dodô Ananias",
-  "interprete": "",
+  "interprete": "Aílton Santos e Thiago Acácio",
   "letra": [
    "O vento que soprou no Turano anuncia",
    "Desse morro nasceu nosso cria",
@@ -86,5 +86,9 @@
  },
  "noite": "2026-02-13",
  "noiteNome": "Sexta-feira, 13/02/2026",
- "ordem": 1
+ "ordem": 1,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

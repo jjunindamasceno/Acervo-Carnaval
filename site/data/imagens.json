@@ -3781,7 +3781,9 @@
    "capaM": "img/sp-2025/academicos-do-tatuape/capa.m.webp"
   },
   "rosas-de-ouro": {
-   "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp"
+   "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
+   "capa": "img/sp-2025/rosas-de-ouro/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "camisa-verde-e-branco": {
    "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
@@ -3918,7 +3920,9 @@
    "capaM": "img/sp-2026/gavioes-da-fiel/capa.m.webp"
   },
   "estrela-do-terceiro-milenio": {
-   "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp"
+   "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp",
+   "capa": "img/sp-2026/estrela-do-terceiro-milenio/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "tom-maior": {
    "escudo": "fotos/acervo/tom-maior/escudo.webp",
@@ -8876,7 +8880,9 @@
    "capaLink": "https://carnavalesco.com.br/academicos-do-tucuruvi-divulga-sinopse-do-enredo-para-o-carnaval-2026/"
   },
   "mancha-verde": {
-   "escudo": "fotos/acervo/mancha-verde/escudo.webp"
+   "escudo": "fotos/acervo/mancha-verde/escudo.webp",
+   "capa": "img/sp-a1-2026/mancha-verde/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "nene-de-vila-matilde": {
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp",
@@ -8923,7 +8929,9 @@
    "capaM": "img/sp-a1-2027/dom-bosco-de-itaquera/capa.m.webp"
   },
   "rosas-de-ouro": {
-   "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp"
+   "escudo": "fotos/acervo/rosas-de-ouro/escudo.webp",
+   "capa": "img/sp-a1-2027/rosas-de-ouro/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo.webp",
@@ -12238,7 +12246,9 @@
    "capaM": "img/ouro-2025/botafogo-samba-clube/capa-enredo.m.webp"
   },
   "sao-clemente": {
-   "escudo": "fotos/acervo/sao-clemente/escudo-sf.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo-sf.webp",
+   "capa": "img/ouro-2025/sao-clemente/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "tradicao": {
    "capa": "img/ouro-2025/tradicao/capa-enredo.webp",
@@ -12287,7 +12297,9 @@
    "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "em-cima-da-hora": {
-   "escudo": "fotos/acervo/em-cima-da-hora/escudo-sf.webp"
+   "escudo": "fotos/acervo/em-cima-da-hora/escudo-sf.webp",
+   "capa": "img/ouro-2026/em-cima-da-hora/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "estacio-de-sa": {
    "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
@@ -12296,10 +12308,14 @@
    "capaM": "img/ouro-2026/estacio-de-sa/capa.m.webp"
   },
   "porto-da-pedra": {
-   "escudo": "fotos/acervo/porto-da-pedra/escudo-sf.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo-sf.webp",
+   "capa": "img/ouro-2026/porto-da-pedra/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "uniao-do-parque-acari": {
-   "escudo": "fotos/acervo/uniao-do-parque-acari/escudo-sf.webp"
+   "escudo": "fotos/acervo/uniao-do-parque-acari/escudo-sf.webp",
+   "capa": "img/ouro-2026/uniao-do-parque-acari/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "botafogo-samba-clube": {
    "escudo": "fotos/acervo/botafogo-samba-clube/escudo.webp",
@@ -12312,10 +12328,14 @@
    "capaFonte": "Divulgação da escola; enviada ao acervo por colaborador"
   },
   "unidos-da-ponte": {
-   "escudo": "fotos/acervo/unidos-da-ponte/escudo-sf.webp"
+   "escudo": "fotos/acervo/unidos-da-ponte/escudo-sf.webp",
+   "capa": "img/ouro-2026/unidos-da-ponte/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "unidos-de-bangu": {
-   "escudo": "fotos/acervo/unidos-de-bangu/escudo-sf.webp"
+   "escudo": "fotos/acervo/unidos-de-bangu/escudo-sf.webp",
+   "capa": "img/ouro-2026/unidos-de-bangu/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "arranco": {
    "escudo": "fotos/acervo/arranco/escudo-sf.webp",
@@ -12323,7 +12343,9 @@
    "capaFonte": "Divulgação da escola (redes sociais)"
   },
   "inocentes-de-belford-roxo": {
-   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp"
+   "escudo": "fotos/acervo/inocentes-de-belford-roxo/escudo.webp",
+   "capa": "img/ouro-2026/inocentes-de-belford-roxo/capa.webp",
+   "capaFonte": "Divulgação da escola"
   },
   "unidos-do-jacarezinho": {
    "escudo": "fotos/acervo/unidos-do-jacarezinho/escudo-sf.webp",

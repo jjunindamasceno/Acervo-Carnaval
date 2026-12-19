@@ -1559,7 +1559,7 @@
    "Autores do samba: Rafa Hecht, Samir Trindade, Thiago Daniel, Clairton Fonseca, Fabrício Sena, Deiny Leite, Felipe Sena, Ricardo Castanheira, JP Figueira, Deco, Marcelo Motta, Dudu Nobre, Julio Alves, Manolo, Daniel Paixão, Jonathan Tenório, Kadu Gomes, Zé Moraes, Jorge Arthur e Fadico"
   ],
   "autores": "Rafa Hecht, Samir Trindade, Thiago Daniel, Clairton Fonseca, Fabrício Sena, Deiny Leite, Felipe Sena, Ricardo Castanheira, JP Figueira, Deco, Marcelo Motta, Dudu Nobre, Julio Alves, Manolo, Daniel Paixão, Jonathan Tenório, Kadu Gomes, Zé Moraes, Jorge Arthur e Fadico",
-  "interprete": "",
+  "interprete": "Igor Sorriso",
   "letra": [
    "Eu viajei nos rococós da ilusão",
    "",
@@ -2041,5 +2041,8 @@
  "noite": "terca",
  "noiteNome": "Terça-feira",
  "ordem": 4,
- "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf"
+ "pdf": "https://liesa.org.br/downloads/carnaval/terca2026.pdf",
+ "_manual": {
+  "samba": true
+ }
 }

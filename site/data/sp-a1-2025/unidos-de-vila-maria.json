@@ -29,7 +29,7 @@
    "Compositores: Panda (in memoriam)/ Edmilson Silva/ Sandro Neves/ Rick Ramos/ Wilsinho Medieval/ Ferreira de Matos/ Renato William"
   ],
   "autores": "Panda (in memoriam)/ Edmilson Silva/ Sandro Neves/ Rick Ramos/ Wilsinho Medieval/ Ferreira de Matos/ Renato William",
-  "interprete": "",
+  "interprete": "Clayton Reis",
   "letra": [
    "É hora de usar a consciência",
    "Porque tanta resistência",
@@ -90,5 +90,8 @@
  },
  "noite": "2025-03-02",
  "noiteNome": "Domingo, 02/03/2025",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "samba": true
+ }
 }

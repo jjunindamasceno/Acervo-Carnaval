@@ -2,7 +2,7 @@
  "nome": "Arranco",
  "slug": "arranco",
  "nomeLivro": "Arranco",
- "presidente": "",
+ "presidente": "Diná Costa",
  "cores": [
   "#1f4fa8",
   "#ffffff",
@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "Gaia da Cuíca, Marcelo Vieira, Ricardo Ferreira, Sampaio Imóveis, Victor Gimenes e Yuri Branco",
-  "interprete": "",
+  "interprete": "Pâmela Falcão e Rodrigo Tinoco",
   "letra": [
    "A alegria tomou conta de mim",
    "Rufem tambores pra anunciar",
@@ -86,5 +86,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 3
+ "ordem": 3,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

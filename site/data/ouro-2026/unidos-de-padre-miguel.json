@@ -2,7 +2,7 @@
  "nome": "Unidos de Padre Miguel",
  "slug": "unidos-de-padre-miguel",
  "nomeLivro": "Unidos de Padre Miguel",
- "presidente": "",
+ "presidente": "Lara Mara",
  "cores": [
   "#c8102e",
   "#ffffff"
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Thiago Vaz, Jefinho Rodrigues, W.Correa, Miguel Dibo, Cabeça do Ajax, Jorginho Via Treze, Richard Valença e Orlando Ambrósio",
-  "interprete": "",
+  "interprete": "Bruno Ribas",
   "letra": [
    "Quem vem lá é a Unidos de Padre Miguel",
    "A chama da ira terrena que evoca o sagrado do céu",
@@ -84,5 +84,9 @@
  },
  "noite": "2026-02-13",
  "noiteNome": "Sexta-feira, 13/02/2026",
- "ordem": 5
+ "ordem": 5,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }

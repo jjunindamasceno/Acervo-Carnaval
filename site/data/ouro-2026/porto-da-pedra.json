@@ -2,14 +2,14 @@
  "nome": "Unidos do Porto da Pedra",
  "slug": "porto-da-pedra",
  "nomeLivro": "Unidos do Porto da Pedra",
- "presidente": "",
+ "presidente": "Fabrício Montibelo",
  "cores": [
   "#c8102e",
   "#ffffff"
  ],
  "enredo": "Das Mais Antigas da Vida, o Doce e Amargo Beijo da Noite",
  "carnavalesco": "Mauro Quintaes",
- "capa": null,
+ "capa": "img/ouro-2026/porto-da-pedra/capa.webp",
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "Bira, Rafael Raçudo, Oscar Bessa, Márcio Rangel, Eric Costa, Fernando Macaco, Miguelzinho, Jarrão, Rafael Gigante, Vinicius Ferreira e Pierre Porto",
-  "interprete": "",
+  "interprete": "Wantuir",
   "letra": [
    "Dama do luar e cabaré",
    "Quem ousa enfrentar a força da mulher?",
@@ -80,5 +80,9 @@
  },
  "noite": "2026-02-14",
  "noiteNome": "Sábado, 14/02/2026",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "samba": true,
+  "presidente": true
+ }
 }
