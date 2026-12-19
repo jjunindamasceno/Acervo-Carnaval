@@ -36,6 +36,12 @@ jobs:
             gh release download "$t" -R "$GITHUB_REPOSITORY" -D . -p '*.mp3' --skip-existing
           done
           ls | wc -l; du -sh .
+          # o Cloudflare Pages aceita no máximo 25 MiB por arquivo: recomprime só os maiores (mesma duração, taxa menor)
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          for f in $(find . -name '*.mp3' -size +23M); do
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"); k=$(python3 -c "print(max(16, int(22*8*1024/float('$d'))))")
+            ffmpeg -nostdin -loglevel error -y -i "$f" -ac 1 -b:a ${k}k "tmp.$f" && mv "tmp.$f" "$f"; echo "recomprimido $f ($k kbps): $(du -h "$f" | cut -f1)"
+          done
           printf '/*.mp3\n  Content-Type: audio/mpeg\n  Cache-Control: public, max-age=31536000, immutable\n  Access-Control-Allow-Origin: *\n' > _headers
           echo "Narrações do Acervo Carnaval" > index.html
       - name: Publicar no Cloudflare Pages
