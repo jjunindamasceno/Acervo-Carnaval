@@ -503,14 +503,12 @@ async function desenhaMinha(f) {
   /* anos de título (até 6) */
   if (f.campeas.length) { y += 70; x.fillStyle = f.sobre; x.font = `600 32px ${SAN}`; x.globalAlpha = .92;
     x.fillText(`★ Campeã em ${f.campeas.join(" · ")}${f.titulos > f.campeas.length ? " …" : ""}`, CX, y); x.globalAlpha = 1; }
-  /* rodapé: marca do site num selo claro */
-  const fy = H - 170; x.font = `700 44px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 44px ${SER}`; const wC = x.measureText("Carnaval").width;
-  const wM = 64 + 16 + wA + wC, mx = CX - wM / 2;
-  x.fillStyle = "rgba(255,255,255,.95)"; x.beginPath(); x.roundRect(mx - 34, fy - 22, wM + 68, 108, 54); x.fill();
-  if (logo) x.drawImage(logo, mx, fy, 64, 64);
-  x.textAlign = "left"; x.fillStyle = "#16140f"; x.font = `700 44px ${SER}`; x.fillText("Acervo", mx + 80, fy + 48);
-  x.fillStyle = "#6f6a60"; x.font = `500 44px ${SER}`; x.fillText("Carnaval", mx + 80 + wA, fy + 48);
-  x.textAlign = "center"; x.fillStyle = f.sobre; x.globalAlpha = .85; x.font = `500 28px ${SAN}`; x.fillText("Monte a página da sua escola no Acervo Carnaval", CX, H - 30 - 0); x.globalAlpha = 1;
+  /* rodapé: só a marca do site, solta sobre o fundo */
+  const fy = H - 150; x.font = `700 46px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 46px ${SER}`; const wC = x.measureText("Carnaval").width;
+  const wM = 66 + 18 + wA + wC, mx = CX - wM / 2;
+  if (logo) { x.save(); x.beginPath(); x.roundRect(mx, fy, 66, 66, 14); x.clip(); x.drawImage(logo, mx, fy, 66, 66); x.restore(); }
+  x.textAlign = "left"; x.fillStyle = f.sobre; x.font = `700 46px ${SER}`; x.fillText("Acervo", mx + 84, fy + 49);
+  x.globalAlpha = .8; x.font = `500 46px ${SER}`; x.fillText("Carnaval", mx + 84 + wA, fy + 49); x.globalAlpha = 1; x.textAlign = "center";
   return new Promise(ok => cv.toBlob(ok, "image/png"));
 }
 const corEscura = f => [f.fundo, ...f.cores].find(c => lum(c) < .45) || "#16140f";
