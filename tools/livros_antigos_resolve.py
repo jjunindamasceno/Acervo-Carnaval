@@ -3,6 +3,7 @@ sys.path.insert(0,'/home/user/abre-alas/tools')
 from livros_antigos_aplica import parecidos, limpa_nome
 D='/tmp/claude-0/s/434453404736/scratchpad/drive'; S='/home/user/abre-alas/site/data'
 APLICA='--aplica' in sys.argv
+ANOS=[a for a in sys.argv[1:] if a.isdigit()]  # só estes anos (vazio: todos)
 SKIP={('1995','viradouro'):'*',('1999','grande-rio'):'Autor do enredo',('2006','viradouro'):'Direção de harmonia',
       ('2004','porto-da-pedra'):'carnavalesco',('2005','caprichosos-de-pilares'):'carnavalesco'}
 OVR={('2000','viradouro','Direção de harmonia'):'Equipe de Harmonia e Evolução (sem diretor de harmonia)',
@@ -33,6 +34,7 @@ for f in glob.glob(f'{D}/x*.json'):
 log=[]
 for rf in sorted(glob.glob('/home/user/abre-alas/tools/revisao/livros-*.txt')):
     ano=rf[-8:-4]
+    if ANOS and ano not in ANOS: continue
     for l in open(rf):
         m=re.match(r'([a-z0-9-]+): (.+?) — acervo «(.*)», livro «(.*)»',l.strip())
         if not m: continue
