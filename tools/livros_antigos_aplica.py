@@ -39,6 +39,20 @@ def limpa_nome(v):
     return v
 
 
+PART = {"de", "da", "do", "das", "dos", "e", "anos", "a", "o", "em", "na", "no", "com", "por", "para"}
+RX_ROTULO = re.compile(r"^(diretor|diretora|outros|outras|total|respons|core[oó]graf|[0-9]+.{0,3}(mestre|porta|casal)|mestre|porta|componentes|n[uú]mero|idade|nome|ala |quantidade|informa)", re.I)
+
+
+def caixa(l):
+    """linha toda em maiúsculas: rótulo ou frase vira frase; nome próprio vira Nome Próprio (partículas minúsculas)"""
+    if RX_ROTULO.search(l) or len(l.split()) >= 9 or re.search(r"[.;:]\s+\w", l):
+        return l[:1] + l[1:].lower()
+    out = []
+    for i, w in enumerate(l.lower().split(" ")):
+        out.append(w if (w in PART and i) else re.sub(r"(^|[(\-'’])(\w)", lambda m: m.group(1) + m.group(2).upper(), w))
+    return " ".join(out)
+
+
 def bonita(ls):
     """rótulos em maiúsculas viram frase ("DIRETOR GERAL DE BATERIA" -> "Diretor geral de bateria"); tira o rodapé vazio"""
     out = []
@@ -48,7 +62,7 @@ def bonita(ls):
         ws = norm(l).split()
         # a tabela de instrumentos sai embaralhada no OCR: linhas só com nomes de instrumentos e números ficam de fora
         if ws and (sum(w in INSTR for w in ws) >= 2 and all(w in INSTR or len(w) <= 3 or w.isdigit() for w in ws) or all(w.isdigit() for w in ws)): continue
-        if l.isupper() and len(l) > 6: l = l[:1] + l[1:].lower()
+        if l.isupper() and len(l) > 6: l = caixa(l)
         out.append(l)
     while out and norm(out[-1]).startswith("outras informacoes"): out.pop()
     return out
