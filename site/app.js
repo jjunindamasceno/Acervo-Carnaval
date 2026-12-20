@@ -118,7 +118,9 @@ async function route() {
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
-    else if (parts[0] && anos.includes(parts[0])) await renderYear();
+    else if (parts[0] && anos.includes(parts[0])) { await renderYear();
+      /* vindo da colocação no topo de um desfile: desce direto até a tabela do ano */
+      if (sessionStorage.getItem("aa.irRes")) { sessionStorage.removeItem("aa.irRes"); const r = app.querySelector(".resultado"); if (r) requestAnimationFrame(() => r.scrollIntoView({ block: "start" })); } }
     else await renderLanding(anos);
   } catch (err) {
     console.error(err);
@@ -159,6 +161,17 @@ function memoriaCaixas(voltando) {
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 let rolT = 0, roteando = false;
 window.addEventListener("scroll", () => { clearTimeout(rolT); if (roteando) return; rolT = setTimeout(() => { try { history.replaceState({ ...(history.state || {}), y: scrollY }, ""); } catch (e) {} }, 150); }, { passive: true });
+/* trocar de aba dentro do mesmo desfile substitui o endereço em vez de empilhar: o botão voltar sai do desfile
+   e leva à página de antes, sem passar de aba em aba */
+document.addEventListener("click", ev => {
+  if (ev.defaultPrevented || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+  const a = ev.target.closest && ev.target.closest('a[href^="#/"]'); if (!a || a.target) return;
+  const desf = h => { const p = h.replace(/^#\/?/, "").split("/"); return RX_CHAVE.test(p[0] || "") && p[1] && !["jurado", "ao-vivo"].includes(p[1]) ? p[0] + "/" + p[1] : null; };
+  const atual = desf(location.hash), novo = desf(a.getAttribute("href"));
+  if (!atual || atual !== novo || a.getAttribute("href") === location.hash) return;
+  ev.preventDefault(); location.replace(a.getAttribute("href"));
+});
+document.addEventListener("click", ev => { if (ev.target.closest && ev.target.closest("[data-ir-res]")) sessionStorage.setItem("aa.irRes", "1"); });
 /* megafone: abre o formulário já com a página atual e o navegador preenchidos */
 document.addEventListener("click", ev => {
   const a = ev.target.closest && ev.target.closest("#relatoBtn"); if (!a) return;
@@ -326,11 +339,14 @@ async function renderLanding(anos) {
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
     ${CIDADES.map(c => `
-    <a class="cidade-row" href="#/${c.slug}" style="--cc:${c.cor}">
-      <span class="cid-txt"><span class="cid-nome">${esc(c.nome)}</span>
-        <span class="cid-comps">${c.competicoes.map(k => `<span class="cid-comp${k.ok ? "" : " breve"}"><i></i>${esc(k.nome)}${k.ok ? "" : ` <small>em breve</small>`}</span>`).join("")}</span></span>
+    <div class="cidade-row cid-blk" style="--cc:${c.cor}">
+      <span class="cid-txt"><a class="cid-nome cid-lk" href="#/${c.slug}">${esc(c.nome)}</a>
+        <span class="cid-comps">${c.competicoes.map(k => {
+          /* atalho direto para o carnaval mais novo de cada divisão (ex.: Grupo Especial 2027) */
+          const rx = new RegExp(`^${k.prefixo}\\d{4}$`), ult = anos.filter(a => rx.test(a)).sort((x, y) => anoNum(x) - anoNum(y)).pop();
+          return k.ok && ult ? `<a class="cid-comp cid-atalho" href="#/${ult}"><i></i>${esc(k.nome)} <b>${anoNum(ult)}</b></a>` : `<span class="cid-comp${k.ok ? "" : " breve"}"><i></i>${esc(k.nome)}${k.ok ? "" : ` <small>em breve</small>`}</span>`; }).join("")}</span></span>
       <span class="arrow" aria-hidden="true">→</span>
-    </a>`).join("")}
+    </div>`).join("")}
   </section>
   <h2 class="label inicio-sec acad-sec">Pesquisa</h2>
   <section class="cidades academia-entrada">
@@ -1754,10 +1770,10 @@ async function renderSchool(slug, tab, item) {
           <div class="crumbs"><a href="#/${year}">${anoNum(year)}</a></div>
           <h1>${esc(e.nome)}</h1>
           ${e.enredo ? `<p class="enredo">“${esc(e.enredo)}”</p>` : e.web && e.web.previa ? `<p class="enredo enredo-breve">Enredo ainda não reunido no acervo</p>` : ""}
-          ${e.horsConcours ? `<div class="placing"><span class="pos">Hors-concours</span><span class="pts">desfilou sem julgamento: sem disputa de título e sem rebaixamento</span></div>` : e.classif ? `<div class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}">
+          ${e.horsConcours ? `<div class="placing"><span class="pos">Hors-concours</span><span class="pts">desfilou sem julgamento: sem disputa de título e sem rebaixamento</span></div>` : e.classif ? `<a class="placing${e.classif.pos === 1 || e.classif.campea ? " champ" : ""}" href="#/${year}" data-ir-res title="Ver a classificação completa de ${anoNum(year)}">
             <span class="pos">${e.classif.pos === 1 || e.classif.campea ? "Campeã" : `${e.classif.pos}º lugar`}</span>
-            <span class="pts">${e.classif.pontos ? `${esc(e.classif.pontos)} pontos` : ""}${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 && !compIdx(year) && +anoNum(year) >= 1984 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}</span>
-          </div>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
+            <span class="pts">${e.classif.pontos ? `${esc(e.classif.pontos)} pontos` : ""}${e.classif.campea ? ` · ${e.classif.pos}º na apuração, título dividido` : e.classif.dividido ? " · título dividido" : ""}${e.classif.desempate ? ` · desempate em ${esc(e.classif.desempate)}` : ""}${e.classif.pos <= 6 && !compIdx(year) && +anoNum(year) >= 1984 ? " · Desfile das Campeãs" : ""}${e.classif.rebaixada ? (+year >= 2026 ? " · rebaixada para a Série Ouro" : " · rebaixada") : ""}<span class="pl-ver">Ver a classificação completa →</span></span>
+          </a>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
           <dl>
             ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${linkCarnav(e.carnavalesco)}${fonteCampo(e, "carnavalesco")}</dd></div>` : ""}
             ${e.presidente ? `<div><dt>Presidente</dt><dd>${linkPessoa(e.presidente, "presidente")}${fonteCampo(e, "presidente")}</dd></div>` : ""}

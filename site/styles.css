@@ -255,6 +255,7 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .placing .pos{font-family:var(--serif);font-weight:700;font-size:1.05rem;padding:3px 12px;border-radius:999px;border:1px solid currentColor}
 .placing.champ .pos{background:var(--on-c1);color:var(--c1);border-color:var(--on-c1)}
 .placing .pts{font-size:.85rem;opacity:.85}
+a.placing{color:inherit;text-decoration:none}a.placing .pl-ver{display:block;font-size:.78rem;opacity:.9;text-decoration:underline;text-underline-offset:2px;margin-top:3px}a.placing:hover .pos{filter:brightness(1.08)}
 
 .small-lead{font-size:.95rem;margin-bottom:22px}
 .quesitos{display:grid;gap:26px}
@@ -444,6 +445,7 @@ a,button,summary,[role=button]{touch-action:manipulation;-webkit-tap-highlight-c
 .cid-comp i{width:9px;height:9px;border-radius:50%;background:var(--cc);flex:none}
 @media (hover:hover) and (pointer:fine){.cidade-row:hover .arrow{transform:translateX(4px)}.cidade-row:hover .cid-nome{color:var(--cc)}}
 @media (hover:none){.cidade-row:active{background:var(--soft)}}
+.cid-blk{position:relative}.cid-lk{color:inherit;text-decoration:none}.cid-lk::after{content:"";position:absolute;inset:0}.cid-blk .cid-comps{flex-direction:row;flex-wrap:wrap;gap:8px}.cid-atalho{position:relative;z-index:1;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:var(--card,#fff);border-radius:999px;padding:7px 14px 7px 12px;font-weight:500;transition:border-color .2s}.cid-atalho b{color:var(--cc);font-weight:700}.cid-atalho:hover{border-color:var(--cc)}
 .cidade-head h1{color:var(--cc)}
 [data-tema=escuro] .cidade-head h1{color:color-mix(in srgb,var(--cc) 55%,#fff);color:oklch(from var(--cc) max(l,.54) calc(c*1.15) h)}
 .cid-barra{height:4px;width:64px;background:var(--cc);border-radius:4px;margin:12px 0 0}
