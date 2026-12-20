@@ -32,7 +32,7 @@ const PAVILHAO = {
   "unidos-da-tijuca": ["#c99400", "#0a5c8a"], /* amarelo-ouro como cor principal, para distinguir das escolas azuis */
   "paraiso-do-tuiuti": ["#1f4fa8", "#f2c200"],
   "vila-isabel": ["#1e7fd6", "#ffffff"],
-  "grande-rio": ["#8c1c2b", "#0a7a3b", "#ffffff"], /* grená como cor principal, para distinguir das escolas verdes */
+  "grande-rio": ["#d0102b", "#0a7a3b", "#ffffff"], /* vermelho como cor principal, para distinguir das escolas verdes */
   "salgueiro": ["#c8102e", "#ffffff"],
   /* São Paulo */
   "barroca-zona-sul": ["#e2468f", "#1e7a3c"], /* verde e rosa; rosa como cor principal */
@@ -43,7 +43,7 @@ const PAVILHAO = {
   "independente-tricolor": ["#e30613", "#ffffff", "#16140f"], /* vermelho, branco e preto */
   /* cores oficiais conferidas na ficha de cada escola na Wikipédia (dez. 2026): as que têm três ou quatro cores */
   "perola-negra": ["#1f4fa8", "#c8102e", "#16140f", "#ffffff"],      /* azul, vermelho, preto e branco */
-  "mocidade-alegre": ["#7a1f2b", "#0b7a3b", "#ffffff"],               /* vermelho, verde e branco */
+  "mocidade-alegre": ["#d0102b", "#0b7a3b", "#ffffff"],               /* vermelho, verde e branco */
   "tom-maior": ["#d6a419", "#c8102e", "#ffffff"],                     /* amarelo, vermelho e branco */
   "academicos-do-tucuruvi": ["#1f4fa8", "#f2c200", "#c8102e", "#ffffff"], /* azul, amarelo, vermelho e branco */
   "aguia-de-ouro": ["#1f4fa8", "#ffffff", "#d6a419"],                 /* azul, branco e dourado */
