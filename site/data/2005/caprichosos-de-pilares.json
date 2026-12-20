@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 59,
-  "sinopse": 59,
   "justificativa": 61,
   "roteiro": 62,
   "pesquisa": 56,
@@ -484,7 +483,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2005 – Caprichosos de Pilares",
   "fonteLetra": "da página da escola no Galeria do Samba (2005)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2005 – Caprichosos de Pilares"
+  }
  },
  "noite": "2005-02-07",
  "noiteNome": "Segunda-feira, 07/02/2005",

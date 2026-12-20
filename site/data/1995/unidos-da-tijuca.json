@@ -16,7 +16,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 37,
-  "sinopse": 37,
   "justificativa": 39,
   "roteiro": 40,
   "pesquisa": 36,
@@ -711,7 +710,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 1995 – Unidos da Tijuca",
   "fonteLetra": "da página da escola no Galeria do Samba (1995)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 1995 – Unidos da Tijuca"
+  }
  },
  "noite": "1995-02-26",
  "noiteNome": "Domingo, 26/02/1995",

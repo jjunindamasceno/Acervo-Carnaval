@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 275,
-  "sinopse": 275,
   "justificativa": 298,
   "roteiro": 300,
   "pesquisa": 268,
@@ -816,7 +815,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2005 – Beija-Flor de Nilópolis",
   "fonteLetra": "da página da escola no Galeria do Samba (2005)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2005 – Beija-Flor de Nilópolis"
+  }
  },
  "noite": "2005-02-07",
  "noiteNome": "Segunda-feira, 07/02/2005",

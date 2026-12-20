@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 227,
-  "sinopse": 227,
   "justificativa": 240,
   "roteiro": 242,
   "pesquisa": 226,
@@ -647,7 +646,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2004 – Portela",
   "fonteLetra": "da página da escola no Galeria do Samba (2004)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2004 – Portela"
+  }
  },
  "noite": "2004-02-22",
  "noiteNome": "Domingo, 22/02/2004",

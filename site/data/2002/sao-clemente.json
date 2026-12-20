@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 10,
-  "sinopse": 10,
   "justificativa": 14,
   "roteiro": 15,
   "pesquisa": 8,
@@ -486,7 +485,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2002 – São Clemente",
   "fonteLetra": "da página da escola no Galeria do Samba (2002)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2002 – São Clemente"
+  }
  },
  "noite": "2002-02-10",
  "noiteNome": "Domingo, 10/02/2002",

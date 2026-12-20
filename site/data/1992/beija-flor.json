@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 165,
-  "sinopse": 165,
   "roteiro": 169,
   "bateria": 181
  },
@@ -442,7 +441,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 1992 – Beija-Flor de Nilópolis",
   "fonteLetra": "da página da escola no Galeria do Samba (1992)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 1992 – Beija-Flor de Nilópolis"
+  }
  },
  "noite": "1992-03-01",
  "noiteNome": "Domingo, 01/03/1992",

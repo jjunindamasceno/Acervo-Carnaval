@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 268,
-  "sinopse": 268,
   "justificativa": 270,
   "pesquisa": 267,
   "bateria": 293
@@ -441,7 +440,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 1997 – Acadêmicos do Salgueiro",
   "fonteLetra": "da página da escola no Galeria do Samba (1997)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 1997 – Acadêmicos do Salgueiro"
+  }
  },
  "noite": "1997-02-09",
  "noiteNome": "Domingo, 09/02/1997",

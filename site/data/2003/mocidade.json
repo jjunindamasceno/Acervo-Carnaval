@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 236,
-  "sinopse": 236,
   "justificativa": 243,
   "roteiro": 244,
   "pesquisa": 230,
@@ -462,7 +461,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2003 – Mocidade Independente de Padre Miguel",
   "fonteLetra": "da página da escola no Galeria do Samba (2003)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2003 – Mocidade Independente de Padre Miguel"
+  }
  },
  "noite": "2003-03-03",
  "noiteNome": "Segunda-feira, 03/03/2003",

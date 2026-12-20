@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 180,
-  "sinopse": 180,
   "justificativa": 198,
   "roteiro": 199,
   "pesquisa": 179,
@@ -639,7 +638,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 1999 – Beija-Flor de Nilópolis",
   "fonteLetra": "da página da escola no Galeria do Samba (1999)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 1999 – Beija-Flor de Nilópolis"
+  }
  },
  "noite": "1999-02-15",
  "noiteNome": "Segunda-feira, 15/02/1999",

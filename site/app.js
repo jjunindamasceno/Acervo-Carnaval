@@ -2739,6 +2739,13 @@ function pBreve(e, tab) {
   return `<div class="sec-head"><h2>${esc(nome)}</h2></div><p class="empty">Em breve. ${quando}</p>`;
 }
 function pSinopse(e) {
+  /* livro antigo como fonte principal: se a sinopse veio da web e o livro tem o texto do enredo, o livro vem primeiro */
+  if (e.livro && e.historico.length && e.sinopse.length && e.web && e.web.fontes && e.web.fontes.sinopse) return `
+  <div class="sec-head"><h2>Texto do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir texto")}</div></div>
+  <div class="reading" data-read="historico" data-title="Texto do enredo · ${esc(e.nome)}">${toPara(e.historico, "clickable")}</div>
+  ${source(e, e.paginas.historico)}
+  <div class="sec-head"><h2>Sinopse (outra fonte)</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
+  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${toPara(e.sinopse, "clickable")}</div>${source(e, null, "sinopse")}`;
   const sin = e.sinopse.length ? e.sinopse : e.historico;
   const hist = e.sinopse.length ? e.historico : [];
   return `

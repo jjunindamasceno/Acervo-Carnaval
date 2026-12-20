@@ -15,7 +15,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 115,
-  "sinopse": 115,
   "justificativa": 119,
   "roteiro": 120,
   "bateria": 137
@@ -474,7 +473,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2004 – Império Serrano",
   "fonteLetra": "da página da escola no Galeria do Samba (2004)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2004 – Império Serrano"
+  }
  },
  "noite": "2004-02-23",
  "noiteNome": "Segunda-feira, 23/02/2004",

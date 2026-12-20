@@ -16,7 +16,6 @@
  "paginaFinal": null,
  "paginas": {
   "historico": 41,
-  "sinopse": 41,
   "justificativa": 43,
   "roteiro": 44,
   "pesquisa": 40,
@@ -311,7 +310,10 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2001 – Tradição",
   "fonteLetra": "da página da escola no Galeria do Samba (2001)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2001 – Tradição"
+  }
  },
  "noite": "2001-02-25",
  "noiteNome": "Domingo, 25/02/2001",
