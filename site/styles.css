@@ -1011,6 +1011,9 @@ main{overflow-wrap:break-word}
 .cv-ac a{color:inherit}
 .cv-chips{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .cv-chips a{display:inline-flex;align-items:baseline;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 13px;color:var(--ink);text-decoration:none;font-size:.9rem}
+.cv-chips .cv-sel a{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.cv-chips .cv-sel span{color:inherit;opacity:.8}
+.cv-na{display:block;font-size:.55em;color:var(--muted);font-weight:400;margin-top:4px}
 .cv-chips span{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
 @media (hover:hover){.cv-chips a:hover{border-color:var(--ink)}}
 .hc-meta .cv-esc,.hc-meta a{color:inherit;text-decoration-thickness:1px;text-underline-offset:2px}

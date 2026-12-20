@@ -112,7 +112,7 @@ async function route() {
     else if (parts[0] === "palpite") await renderPalpite(parts[1] || "rj", parts[2] === "ver" ? parts[3] : null);
     else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
-    else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1]) : renderPessoas(parts[0]));
+    else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1], parts[2], parts[3] === "sp") : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
@@ -1852,7 +1852,7 @@ const PESSOAS = {
     fonte: "o nome do presidente de cada escola registrado no acervo" },
   interprete: { arq: "data/interpretes.json", um: "Intérprete", varios: "Intérpretes", busca: "intérprete samba-enredo", parceria: "Dividiu o microfone com",
     fonte: "o intérprete do samba-enredo de cada desfile registrado no acervo" } };
-async function renderPessoa(tipo, s) {
+async function renderPessoa(tipo, s, fEsc, fSp) {
   const T = PESSOAS[tipo], d = await getJSON(T.arq);
   s = slugCarnav(s.replace(/-/g, " ")) || s; /* aceita endereço digitado com acentos ou letras dobradas */
   s = d.x[s] || s;
@@ -1866,14 +1866,18 @@ async function renderPessoa(tipo, s) {
       <p><a class="pill" href="https://www.google.com/search?q=${encodeURIComponent(nome + " " + T.busca)}" target="_blank" rel="noopener">Pesquisar no Google</a></p>`;
     window.scrollTo(0, 0); return;
   }
-  const l = v.l.map(r => ({ a: r[0], slug: r[1], escola: r[2], e: r[3], p: r[4], ...MARCA_CARNAV(r), com: r[6] }))
+  const todos = v.l.map(r => ({ a: r[0], slug: r[1], escola: r[2], e: r[3], p: r[4], ...MARCA_CARNAV(r), com: r[6] }))
     .sort((x, y) => anoNum(y.a) - anoNum(x.a) || cidadeDe(x.a).slug.localeCompare(cidadeDe(y.a).slug) || compIdx(x.a) - compIdx(y.a));
+  /* página da pessoa numa escola só: #/<tipo>/<pessoa>/<escola>[/sp] */
+  const naEsc = r => r.slug === fEsc && !!SPde(r.a) === !!fSp;
+  const l = fEsc && todos.some(naEsc) ? todos.filter(naEsc) : todos, filtro = l !== todos;
+  const nomeEsc = filtro ? l[0].escola : "";
   const feitos = l.filter(r => !r.pv);
   const titEsp = feitos.filter(r => r.c && !compIdx(r.a)), titAc = feitos.filter(r => r.c && compIdx(r.a));
   const anosN = feitos.map(r => +anoNum(r.a)), ini = Math.min(...anosN), fim = Math.max(...anosN);
   const cidades = [...new Set(l.map(r => cidadeDe(r.a).nome))];
   /* escolas, da mais frequente para a menos */
-  const esc_ = {}; l.forEach(r => { const k = r.slug + (SPde(r.a) ? "/sp" : ""); (esc_[k] ||= { nome: r.escola, slug: r.slug, sp: SPde(r.a), n: 0, t: 0 }).n++; if (r.c && !r.pv) esc_[k].t++; });
+  const esc_ = {}; todos.forEach(r => { const k = r.slug + (SPde(r.a) ? "/sp" : ""); (esc_[k] ||= { nome: r.escola, slug: r.slug, sp: SPde(r.a), n: 0, t: 0 }).n++; if (r.c && !r.pv) esc_[k].t++; });
   const escolas = Object.values(esc_).sort((a, b) => b.n - a.n || b.t - a.t || a.nome.localeCompare(b.nome));
   /* parceiros: com quem dividiu a assinatura */
   const parc = {}; l.forEach(r => r.com.forEach(c => { if (d.p[c]) parc[c] = (parc[c] || 0) + 1; }));
@@ -1889,15 +1893,16 @@ async function renderPessoa(tipo, s) {
     </li>`; };
   const dec = {}; l.forEach(r => (dec[Math.floor(anoNum(r.a) / 10) * 10] ||= []).push(r));
   const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
-  document.title = `${v.n} · ${T.um.toLowerCase()} · Acervo Carnaval`;
+  const linkEsc = e => `#/${tipo}/${s}/${e.slug}${e.sp ? "/sp" : ""}`;
+  document.title = filtro ? `${v.n} na ${nomeEsc} · Acervo Carnaval` : `${v.n} · ${T.um.toLowerCase()} · Acervo Carnaval`;
   app.innerHTML = `
   <section class="tit-head cv-head">
-    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${tipo}">${T.varios}</a></div>
-    <div class="tit-id"><div><h1>${esc(v.n)}</h1>
-      <p class="tit-conta">${plural(l.length, "carnaval", "carnavais")} no acervo${feitos.length ? `, de ${ini}${fim !== ini ? ` a ${fim}` : ""}` : ""} · ${cidades.join(" e ")}</p></div></div>
+    <div class="crumbs"><a href="#/">Acervo</a> › <a href="#/${tipo}">${T.varios}</a>${filtro ? ` › <a href="#/${tipo}/${s}">${esc(v.n)}</a>` : ""}</div>
+    <div class="tit-id"><div><h1>${esc(v.n)}${filtro ? ` <span class="cv-na">na ${esc(nomeEsc)}</span>` : ""}</h1>
+      <p class="tit-conta">${plural(l.length, "carnaval", "carnavais")} ${filtro ? `na ${esc(nomeEsc)}` : "no acervo"}${feitos.length ? `, de ${ini}${fim !== ini ? ` a ${fim}` : ""}` : ""} · ${cidades.join(" e ")}</p></div></div>
     <dl class="cv-num">
       <div><dt>Carnavais</dt><dd>${l.length}</dd></div>
-      <div><dt>Escolas</dt><dd>${escolas.length}</dd></div>
+      ${filtro ? "" : `<div><dt>Escolas</dt><dd>${escolas.length}</dd></div>`}
       <div><dt>Títulos</dt><dd>${titEsp.length}</dd></div>
       ${titAc.length ? `<div><dt>Acesso</dt><dd>${titAc.length}</dd></div>` : ""}
     </dl>
@@ -1905,11 +1910,13 @@ async function renderPessoa(tipo, s) {
   ${titEsp.length ? `<h2 class="hc-tit">Títulos no Grupo Especial</h2><ol class="titulos cv-tit">${titEsp.map(r => `<li><span class="tit-trofeu">${ICO_TROFEU}</span><span class="tit-ano">${anoNum(r.a)}</span>
     <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${r.slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(r.escola)}${cidades.length > 1 ? ` · ${cidadeDe(r.a).nome}` : ""}${nomeCom(r).length ? ` · com ${nomeCom(r).join(", ").replace(/, ([^,]*)$/, " e $1")}` : ""}</span></span></li>`).join("")}</ol>` : ""}
   ${titAc.length ? `<p class="small-lead cv-ac">${plural(titAc.length, "título", "títulos")} na divisão de acesso: ${titAc.map(r => `<a href="#/${r.a}/${r.slug}">${esc(r.escola)}, ${anoNum(r.a)}</a>`).join(" · ")}.</p>` : ""}
-  <h2 class="hc-tit">Escolas</h2>
-  <ul class="cv-chips">${escolas.map(e => `<li><a href="#/escola/${e.slug}${e.sp ? "/sp" : ""}">${esc(e.nome)}<span>${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</span></a></li>`).join("")}</ul>
+  ${filtro ? `<p class="small-lead cv-volta"><a href="#/${tipo}/${s}">← Todos os carnavais de ${esc(v.n)}</a> · <a href="#/escola/${l[0].slug}${SPde(l[0].a) ? "/sp" : ""}">Página da ${esc(nomeEsc)}</a></p>` : ""}
+  <h2 class="hc-tit">${filtro ? "Outras escolas" : "Escolas"}</h2>
+  ${!filtro && escolas.length > 1 ? `<p class="small-lead">Toque numa escola para ver só os carnavais de ${esc(v.n)} nela.</p>` : ""}
+  <ul class="cv-chips">${escolas.map(e => `<li${filtro && e.slug === fEsc && !!e.sp === !!fSp ? ` class="cv-sel"` : ""}><a href="${linkEsc(e)}">${esc(e.nome)}<span>${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</span></a></li>`).join("")}</ul>
   ${parceiros.length ? `<h2 class="hc-tit">${T.parceria}</h2>
   <ul class="cv-chips">${parceiros.map(([c, n]) => `<li><a href="#/${tipo}/${c}">${esc(d.p[c].n)}<span>${n}</span></a></li>`).join("")}</ul>` : ""}
-  <h2 class="hc-tit">Todos os carnavais no acervo</h2>
+  <h2 class="hc-tit">${filtro ? `Carnavais na ${esc(nomeEsc)}` : "Todos os carnavais no acervo"}</h2>
   <p class="small-lead">Do mais recente ao mais antigo, com a colocação quando a apuração está no acervo.</p>
   <div class="hc cv-lista">${Object.keys(dec).sort((a, b) => b - a).map((k, i) => `<details class="hc-dec"${i < 2 ? " open" : ""}><summary><span>Anos ${k}</span><span class="hc-n">${dec[k].length}</span></summary><ol class="hc-lista">${dec[k].map(linha).join("")}</ol></details>`).join("")}</div>
   <p class="fonte">Fonte: ${T.fonte} (Livros Abre-Alas da LIESA, LIESA Memória, Galeria do Samba e Wikipédia, conforme o ano). Grafias diferentes do mesmo nome foram unificadas; nomes iguais de pessoas diferentes podem aparecer juntos.</p>`;
