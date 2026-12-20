@@ -2347,7 +2347,7 @@ const TABS = [
    disco  = desenho com partes soltas (letreiro, estrelas, ramos): disco branco de aro fino;
    cartão = fundo próprio colorido ou foto: cartão de cantos arredondados, sem recorte. */
 function escudoTopo(src, nome, info, c1) {
-  const img = `<img class="logo" src="${esc(src)}" alt="${esc(nome)}">`;
+  const img = `<img class="logo" src="${esc(src)}" alt="${esc(nome)}" data-zoom data-cap="${esc(nome)}">`;
   if (!info) return `<span class="logo-disco">${img}</span>`;
   if (info.m === "c") return `<span class="logo-cartao">${img}</span>`;
   if (info.m === "l") {
@@ -2415,7 +2415,7 @@ async function renderSchool(slug, tab, item) {
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Vi este desfile" : "Já vi este desfile?"}</span></button>`; })() : ""}</div>
         </div>
-        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}">${e.fotos.capaLivro && e.livro ? `<figcaption>Arte: <a href="${livroUrl(e, e.fotos.capaLivro.pagina)}" target="_blank" rel="noopener">Livro Abre-Alas ${anoNum(year)}, p. ${e.fotos.capaLivro.pagina}</a></figcaption>` : ""}</figure>` : e.fotos.pavilhao ? `<figure class="capa pav"><img src="${esc(e.fotos.pavilhaoM || e.fotos.pavilhao)}" data-full="${esc(e.fotos.pavilhao)}" alt="Pavilhão da ${esc(e.nome)} em ${anoNum(year)}" data-zoom data-cap="Pavilhão da ${esc(e.nome)}, Carnaval ${anoNum(year)}">${e.fotos.pavilhaoLivro && e.livro ? `<figcaption>Pavilhão: <a href="${livroUrl(e, e.fotos.pavilhaoLivro.pagina)}" target="_blank" rel="noopener">Livro Abre-Alas ${anoNum(year)}, p. ${e.fotos.pavilhaoLivro.pagina}</a></figcaption>` : ""}</figure>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
+        ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}">${e.fotos.capaLivro && e.livro ? `<figcaption>Arte: <a href="${livroUrl(e, e.fotos.capaLivro.pagina)}" target="_blank" rel="noopener">Livro Abre-Alas ${anoNum(year)}, p. ${e.fotos.capaLivro.pagina}</a></figcaption>` : ""}</figure>` : e.fotos.pavilhao ? `<span class="logo-disco"><img class="logo bandeira" src="${esc(e.fotos.pavilhaoM || e.fotos.pavilhao)}" data-full="${esc(e.fotos.pavilhao)}" alt="Pavilhão da ${esc(e.nome)} em ${anoNum(year)}" data-zoom data-cap="Pavilhão da ${esc(e.nome)}, Carnaval ${anoNum(year)}"></span>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
       </div>${stripe(cores)}</section>
       <nav class="tabs" id="tabs"></nav>
       <section class="panel" id="panel"></section>
@@ -3250,7 +3250,9 @@ async function doSearch() {
 }
 $("#searchInput").addEventListener("input", () => searchIndex && doSearch());
 $("#searchResults").addEventListener("click", ev => { if (ev.target.closest("a")) $("#searchDlg").close(); });
-app.addEventListener("click", ev => { const t = ev.target; if (t.matches(".school-hero [data-zoom]")) { const lb = $("#lightbox"); $("img", lb).src = t.dataset.full || t.src; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal(); } });
+app.addEventListener("click", ev => { const t = ev.target; if (t.matches(".school-hero [data-zoom]")) { const lb = $("#lightbox"), li = $("img", lb); li.src = t.dataset.full || t.src;
+  /* escudo: amplia até o dobro do tamanho real, para não ficar borrado */
+  li.style.minWidth = t.matches(".logo:not(.bandeira)") ? "0" : ""; li.style.width = t.matches(".logo:not(.bandeira)") ? Math.min(t.naturalWidth * 2, innerWidth * .8) + "px" : ""; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal(); } });
 $("#lightbox").addEventListener("click", ev => { if (ev.target.id === "lightbox" || ev.target.tagName === "IMG") $("#lightbox").close(); });
 
 /* ---------- PWA ---------- */
@@ -3270,3 +3272,4 @@ if ("serviceWorker" in navigator && location.protocol !== "file:") {
 
 route();
 })();
+$("#lightbox").addEventListener("close", () => { const li = $("#lightbox img"); li.style.minWidth = li.style.width = ""; });

@@ -1209,3 +1209,10 @@ main{overflow-wrap:break-word}
 .dp-lista button:disabled{opacity:.35;cursor:default}
 @media (hover:hover){.dp-lista button:not(:disabled):hover{background:var(--soft)}}
 .duelo-vazio{text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:18px;padding:40px 16px;margin:6px 0 0}
+/* escudo e bandeira do topo ampliam ao clicar, como a arte do enredo */
+.school-hero .logo[data-zoom]{cursor:zoom-in}
+.lightbox[open]{animation:lbAbre .28s cubic-bezier(.2,.8,.2,1)}
+.lightbox[open]::backdrop{animation:lbFundo .28s ease}
+@keyframes lbAbre{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes lbFundo{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.lightbox[open],.lightbox[open]::backdrop{animation:none}}
