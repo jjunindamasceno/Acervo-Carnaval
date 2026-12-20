@@ -2021,8 +2021,8 @@ async function desenhaDuelo(D) {
   x.fillStyle = clareia(va, .7); x.textAlign = "right"; x.fillText(String(D.pa), CX - 90, y);
   x.fillStyle = clareia(vb, .7); x.textAlign = "left"; x.fillText(String(D.pb), CX + 90, y);
   x.textAlign = "center"; x.save(); x.shadowColor = "rgba(246,214,107,.8)"; x.shadowBlur = 24; x.fillStyle = OURO; x.font = `800 64px ${SAN}`; x.fillText("VS", CX, y - 32); x.restore();
-  const frase = D.pa === D.pb ? "Empate técnico. E você, de que lado está?" : `${(D.pa > D.pb ? D.a : D.b).curto} leva o duelo. E você, de que lado está?`;
-  x.fillStyle = "#fff"; x.font = `600 ${cabe(frase, z => `600 ${z}px ${SAN}`, 33, W - 120, 22)}px ${SAN}`; x.fillText(frase, CX, y + 62);
+  /* frase só no empate */
+  if (D.pa === D.pb) { x.fillStyle = "#fff"; x.font = `600 34px ${SAN}`; x.fillText("Empate técnico", CX, y + 62); }
   /* rodapé */
   const fy = H - 132; x.font = `800 44px ${SER}`; const wT = x.measureText("Acervo Carnaval").width, wM = 72 + 20 + wT, mx = CX - wM / 2;
   if (logo) { x.save(); x.beginPath(); x.roundRect(mx, fy, 72, 72, 16); x.clip(); x.fillStyle = "#fff"; x.fillRect(mx, fy, 72, 72); x.drawImage(logo, mx, fy, 72, 72); x.restore(); }
