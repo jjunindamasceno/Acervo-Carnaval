@@ -138,6 +138,18 @@ async function route() {
   if (yVolta) requestAnimationFrame(() => window.scrollTo(0, yVolta));
   setTimeout(() => { roteando = false; document.documentElement.style.scrollBehavior = ""; }, 400);
 }
+document.addEventListener("click", async ev => {  /* selos: marcar pelo próprio selo ou pelo álbum da Minha escola */
+  const b = ev.target.closest(".minha-selos [data-vi-sel], .minha-album [data-vi]"); if (!b) return;
+  if (b.dataset.viSel) { const [sl, a] = b.dataset.viSel.split("|"); b.setAttribute("aria-pressed", viMarca(sl, a)); }
+  await avisaSelos(); if (window.__pintaSelos) window.__pintaSelos();
+});
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("[data-vi-des]"); if (!b) return;
+  const parts = location.hash.replace(/^#\/?/, "").split("/"), a = parts[0], slug = parts[1];
+  const tem = viMarca(slug, a);
+  b.setAttribute("aria-pressed", tem); b.querySelector("span").textContent = tem ? "Vi este desfile" : "Já vi este desfile?";
+  if (tem) avisaSelos();
+});
 window.addEventListener("hashchange", route);
 ligaMeusDados();
 /* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
@@ -335,6 +347,7 @@ async function renderLanding(anos) {
   </section>
   ${cd}
   <button type="button" class="busca-ini" onclick="document.getElementById('searchBtn').click()">${ICO_LUPA}<span>Busque escola, enredo, ano ou samba…</span></button>
+  <section class="hoje" hidden></section>
   ${cartaoInstalar()}
   ${ult}
   <h2 class="label inicio-sec">Explore</h2>
@@ -374,10 +387,123 @@ async function renderLanding(anos) {
     </a>
   </section>`;
   window.scrollTo(0, 0);
+  hojeNaHistoria().catch(() => {});
 }
 
 /* ---------- Minha escola: a página do torcedor (a escolha fica guardada só neste aparelho) ---------- */
 const MINHA = "aa.minha";
+const ANO_ATUAL = new Date().getFullYear();
+const ICO_OLHO = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>`;
+/* álbum: aa.vi.<escola>[/sp] guarda as chaves dos carnavais marcados como vistos (ex.: "1995", "ouro-2003", "sp-2019") */
+const viChave = (slug, a) => `aa.vi.${slug}${String(a).startsWith("sp") ? "/sp" : ""}`;
+const viDe = (slug, a) => { try { return new Set(JSON.parse(localStorage.getItem(viChave(slug, a)) || "[]")); } catch (e) { return new Set(); } };
+function viMarca(slug, a) { const v = viDe(slug, a); v.has(a) ? v.delete(a) : v.add(a); localStorage.setItem(viChave(slug, a), JSON.stringify([...v])); guardaFirme(); return v.has(a); }
+const temResultadoAno = a => /^\d|^(sp|ouro)-/.test(a);
+/* todos os desfiles marcados, de todas as escolas: [{slug, a}] */
+function todosVistos() {
+  const out = [];
+  Object.keys(localStorage).filter(k => k.startsWith("aa.vi.")).forEach(k => {
+    const slug = k.slice(6).replace(/\/sp$/, "");
+    try { JSON.parse(localStorage.getItem(k)).forEach(a => out.push({ slug, a })); } catch (e) {}
+  });
+  return out;
+}
+/* ---------- selos do álbum ---------- */
+async function calculaSelos() {
+  const [tit, titSp] = await Promise.all([getJSON("data/titulos.json"), getJSON("data/titulos-sp.json").catch(() => ({ escolas: {} }))]);
+  const vistos = todosVistos(), tem = (slug, a) => vistos.some(v => v.slug === slug && v.a === a);
+  const campeas = (T, pre) => Object.entries(T.escolas || {}).flatMap(([slug, l]) => l.map(t => ({ slug, a: `${pre}${t.ano}`, ano: +t.ano })));
+  const cRJ = campeas(tit, ""), cSP = campeas(titSp, "sp-");
+  const S = [];
+  const add = (id, nome, desc, itens, meta, cor) => { const n = itens.filter(i => tem(i.slug, i.a)).length; S.push({ id, nome, desc, itens, meta: meta || itens.length, n: Math.min(n, meta || itens.length), cor }); };
+  /* da sua escola */
+  const m = minhaEscola();
+  if (m && m.s) {
+    const H = (await getJSON(`data/historico-${m.sp ? "sp" : "rj"}.json`).catch(() => ({})))[m.s];
+    const feitos = H ? H.l.filter(r => !r.pv && /^(sp-)?(a1-|ouro-)?\d{4}$/.test(r.a)) : [];
+    const itens = feitos.map(r => ({ slug: m.s, a: r.a, ano: +anoNum(r.a) }));
+    const nome = esc(m.n || "sua escola");
+    add("primeiro", "Primeiro passo", `Marque 1 desfile da ${nome}`, itens, 1, "#c8102e");
+    add("fiel", "Arquibancada fiel", `10 carnavais da ${nome}`, itens, Math.min(10, itens.length), "#2457c5");
+    if (itens.length > 25) add("carteirinha", "Torcedor de carteirinha", `25 carnavais da ${nome}`, itens, 25, "#7b3fa0");
+    const tits = (m.sp ? cSP : cRJ).filter(c => c.slug === m.s);
+    if (tits.length) add("estrelas", "Todas as estrelas", `Todos os títulos da ${nome}`, tits, 0, "#d6a419");
+    const samb = itens.filter(i => i.ano >= 1984 && !compIdx(i.a));
+    if (samb.length > 3) add("sambodromo", "Era Sambódromo", `Todos os desfiles da ${nome} no Grupo Especial desde 1984`, samb, 0, "#0e8a4f");
+    add("historia", "História completa", `Todos os ${itens.length} carnavais da ${nome} no acervo`, itens, 0, "#16140f");
+  }
+  /* campeãs de cada década (Rio, Grupo Especial) */
+  [1980, 1990, 2000, 2010, 2020].forEach((d, i) => {
+    const itens = cRJ.filter(c => c.ano >= d && c.ano < d + 10 && c.ano <= ANO_ATUAL);
+    if (itens.length) add(`rj${d}`, `Campeãs dos anos ${String(d).slice(2)}`, `Todas as campeãs do Rio de ${d} a ${Math.min(d + 9, ANO_ATUAL)}`, itens, 0, ["#e05a9a", "#2457c5", "#0e8a4f", "#d6a419", "#c8102e"][i]);
+  });
+  const spRec = cSP.filter(c => c.ano >= 2010 && c.ano <= ANO_ATUAL);
+  if (spRec.length) add("sp2010", "Campeãs de São Paulo", "Todas as campeãs de SP desde 2010", spRec, 0, "#1f6f5c");
+  /* explorador */
+  const escolas = new Set(vistos.map(v => v.slug));
+  S.push({ id: "explorador", nome: "Explorador", desc: "Desfiles de 10 escolas diferentes", itens: [], meta: 10, n: Math.min(escolas.size, 10), cor: "#6b4fa0" });
+  S.push({ id: "maratona", nome: "Maratonista", desc: "50 desfiles marcados", itens: [], meta: 50, n: Math.min(vistos.length, 50), cor: "#b5541c" });
+  const cid = new Set(vistos.map(v => v.a.startsWith("sp") ? "sp" : "rj"));
+  S.push({ id: "pontes", nome: "Rio–São Paulo", desc: "Desfiles nas duas cidades", itens: [], meta: 2, n: cid.size, cor: "#0b5394" });
+  return S;
+}
+const ICO_SELO = (cor, ok) => `<svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><path d="M32 3l6.5 6.2 8.9-1.2 2.6 8.6 8 4.1-2.2 8.7 4.2 7.9-6.9 5.6-.8 9-9 .7-5.3 7.3L32 60l-8-4.1-5.3-7.3-9-.7-.8-9L2 33.3l4.2-7.9L4 16.7l8-4.1 2.6-8.6 8.9 1.2z" fill="${ok ? cor : "#cfc9bd"}"/><circle cx="32" cy="32" r="17" fill="none" stroke="#fff" stroke-width="2.5" opacity=".85"/>${ok ? `<path d="M24 32.5l5.5 5.5L41 26.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M27 30v-3a5 5 0 0110 0v3m-12 0h14v10H25z" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>`}</svg>`;
+async function selosHTML() {
+  const S = await calculaSelos(), feitos = S.filter(x => x.n >= x.meta).length;
+  const nomes = await getJSON("data/hoje.json").then(h => h.n).catch(() => ({}));
+  return `<h2 class="hc-tit">Meus selos <small>${feitos} de ${S.length}</small></h2>
+  <div class="selos">${S.map(x => { const ok = x.n >= x.meta;
+    const falta = x.itens.length && !ok && x.itens.length <= 40 ? x.itens.slice().sort((p, q) => q.ano - p.ano) : [];
+    return `<details class="selo${ok ? " ok" : ""}" style="--sc:${x.cor}"><summary>${ICO_SELO(x.cor, ok)}<b>${x.nome}</b><span>${x.desc}</span>
+      <i class="selo-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${x.n} de ${x.meta}</small></summary>
+      ${falta.length ? `<div class="selo-itens">${falta.map(i => { const v = viDe(i.slug, i.a).has(i.a);
+        return `<button type="button" data-vi-sel="${esc(i.slug)}|${esc(i.a)}" aria-pressed="${v}">${esc(nomes[i.slug + (i.a.startsWith("sp") ? "|sp" : "")] || i.slug)} <small>${anoNum(i.a)}</small></button>`; }).join("")}</div><p class="selo-dica">Toque para marcar o que você já viu.</p>` : ""}</details>`; }).join("")}</div>`;
+}
+let selosAntes = null;
+async function avisaSelos() {
+  const S = await calculaSelos(), ok = new Set(S.filter(x => x.n >= x.meta).map(x => x.id));
+  if (selosAntes) { const novo = S.find(x => ok.has(x.id) && !selosAntes.has(x.id)); if (novo) toastSelo(novo); }
+  selosAntes = ok;
+}
+function toastSelo(x) {
+  const t = document.createElement("div"); t.className = "selo-toast"; t.setAttribute("role", "status");
+  t.innerHTML = `${ICO_SELO(x.cor, true)}<div><small>Selo conquistado!</small><b>${x.nome}</b></div>`;
+  document.body.append(t); requestAnimationFrame(() => t.classList.add("on"));
+  setTimeout(() => { t.classList.remove("on"); setTimeout(() => t.remove(), 500); }, 3600);
+}
+calculaSelos().then(S => { selosAntes = new Set(S.filter(x => x.n >= x.meta).map(x => x.id)); }).catch(() => {});
+/* ---------- hoje na história do carnaval ---------- */
+async function hojeNaHistoria() {
+  const box = document.querySelector(".hoje"); if (!box) return;
+  const h = await getJSON("data/hoje.json").catch(() => null); if (!h) return;
+  const agora = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+  const md = d => `${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  const m = minhaEscola(), minha = m && m.s ? m.s + (m.sp ? "|sp" : "") : null;
+  const nome = (slug, a) => h.n[slug + (String(a).startsWith("sp") ? "|sp" : "")] || slug;
+  const ev = dia => {
+    const k = md(dia), out = [];
+    (h.f[k] || []).forEach(([s, ano, tit]) => { const anos = agora.getFullYear() - ano; if (anos > 0) out.push({ p: (s === minha ? 100 : 30) + (anos % 25 === 0 ? 15 : anos % 10 === 0 ? 8 : 0), anos, dia,
+      html: `${s === minha ? "A sua " : "A "}<a href="#/escola/${s.replace("|", "/")}">${esc(tit)}</a> era fundada`, tipo: "Fundação" }); });
+    (h.d[k] || []).forEach(([a, s, pos, enr, ano]) => {
+      const sua = (s + (a.startsWith("sp") ? "|sp" : "")) === minha, anos = agora.getFullYear() - ano;
+      if (anos <= 0 || !(pos === 1 || sua)) return;
+      const div = /^sp-a1-/.test(a) ? " (Acesso, SP)" : /^ouro-/.test(a) ? " (acesso)" : a.startsWith("sp") ? " (SP)" : "";
+      out.push({ p: (sua ? 90 : 0) + (pos === 1 ? (compIdx(a) ? 10 : 25) : 0) + (anos % 25 === 0 ? 15 : anos % 10 === 0 ? 8 : 0), anos, dia,
+        html: `${sua ? "A sua " : "A "}<a href="#/${a}/${s}">${esc(nome(s, a))}</a> desfilava${enr ? ` “${esc(enr)}”` : ""}${pos === 1 ? ` e seria campeã${div}` : pos ? ` e terminaria em ${pos}º lugar${div}` : div}`, tipo: pos === 1 ? "Campeã" : "Sua escola" });
+    });
+    return out;
+  };
+  let lista = ev(agora), titulo = "Hoje na história do carnaval";
+  if (!lista.length) { /* dia sem nada: olha a semana (3 dias antes e depois) */
+    for (let i = 1; i <= 3; i++) [i, -i].forEach(d => { const x = new Date(agora); x.setDate(x.getDate() + d); lista.push(...ev(x)); });
+    titulo = "Nesta semana na história do carnaval";
+  }
+  if (!lista.length) return;
+  lista = lista.sort((x, y) => y.p - x.p).slice(0, 3);
+  const dt = d => d.toLocaleDateString("pt-BR", { day: "numeric", month: "long" });
+  box.innerHTML = `<p class="hoje-k">${titulo}</p><ul>${lista.map(x => `<li><span class="hoje-a">Há ${x.anos} ano${x.anos === 1 ? "" : "s"}${titulo.startsWith("Nesta") ? `<small>${dt(x.dia)}</small>` : ""}</span><span class="hoje-t"><em>${x.tipo}</em>${x.html}</span></li>`).join("")}</ul>`;
+  box.hidden = false;
+}
 /* dados da pessoa (escola, álbum, notas de jurado, palpites) ficam no localStorage deste aparelho;
    ao gravar, pede ao navegador que não os apague sozinho para liberar espaço */
 let firmePedido = false;
@@ -514,9 +640,13 @@ async function renderMinha(acao) {
   <h2 class="hc-tit">Meu álbum</h2>
   <p class="small-lead minha-vi-conta">Marque os desfiles que você viu, na avenida ou pela TV. <b>${vi.size}</b> de ${feitos.length}.</p>
   <div class="minha-album">${Object.keys(dec).sort((a, b) => b - a).map(k => `<div class="ma-dec"><span>${k}</span><div>${dec[k].slice().reverse().map(r => `<button type="button" data-vi="${r.a}" aria-pressed="${vi.has(r.a)}" title="${esc(r.e || "")}">${anoNum(r.a)}${compIdx(r.a) ? "<small>A</small>" : ""}${r.c ? `<i aria-label="campeã">★</i>` : ""}</button>`).join("")}</div></div>`).join("")}</div>
-  </div>`;
+  </div>
+  <div class="minha-selos"></div>`;
   const svg = app.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = app.querySelector(".tj-wrap"); if (w) w.scrollLeft = w.scrollWidth; }
   const info = { n: H.n, cores: c, fundo, sobre, escudo, SP, titulos: titulos.length, ultTit: titulos[0] && titulos[0].ano, carnavais: feitos.length, prox, campeas: titulos.slice(0, 6).map(t => t.ano) };
+  const pintaSelos = async () => { const el = app.querySelector(".minha-selos"); if (!el) return; const abertos = [...el.querySelectorAll("details[open]")].map(d => d.style.cssText);
+    el.innerHTML = await selosHTML(); el.querySelectorAll("details").forEach(d => { if (abertos.includes(d.style.cssText)) d.open = true; }); };
+  pintaSelos(); window.__pintaSelos = pintaSelos;
   app.onclick = async ev => {
     const sh = ev.target.closest("[data-minha-share]");
     if (sh) { const rot = sh.innerHTML; sh.disabled = true; sh.textContent = "Gerando o post…";
@@ -2043,7 +2173,7 @@ async function renderSchool(slug, tab, item) {
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
-          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
+          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Vi este desfile" : "Já vi este desfile?"}</span></button>`; })() : ""}</div>
         </div>
         ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}">${e.fotos.capaLivro && e.livro ? `<figcaption>Arte: <a href="${livroUrl(e, e.fotos.capaLivro.pagina)}" target="_blank" rel="noopener">Livro Abre-Alas ${anoNum(year)}, p. ${e.fotos.capaLivro.pagina}</a></figcaption>` : ""}</figure>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
       </div>${stripe(cores)}</section>
