@@ -152,6 +152,12 @@ document.addEventListener("click", ev => {
   b.setAttribute("aria-pressed", tem); b.querySelector("span").textContent = tem ? "Vi este desfile" : "Já vi este desfile?";
   if (tem) avisaSelos();
 });
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("[data-desfilei]"); if (!b) return;
+  const parts = location.hash.replace(/^#\/?/, "").split("/"), tem = desfileiMarca(parts[1], parts[0]);
+  b.setAttribute("aria-pressed", tem); b.querySelector("span").textContent = tem ? "Desfilei neste" : "Eu desfilei";
+  if (tem) avisaSelos();
+});
 window.addEventListener("hashchange", route);
 ligaMeusDados();
 /* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
@@ -397,11 +403,15 @@ async function renderLanding(anos) {
 /* ---------- Minha escola: a página do torcedor (a escolha fica guardada só neste aparelho) ---------- */
 const MINHA = "aa.minha";
 const ANO_ATUAL = new Date().getFullYear();
+const ICO_DESFILEI = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7l-2-4M12 7l0-4.5M12 7l2-4"/><circle cx="12" cy="9" r="1.8"/><path d="M12 11v5M12 12.5l-4-2.5M12 12.5l4-2.5M12 16l-3 5M12 16l3 5"/></svg>`;
 const ICO_OLHO = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>`;
 /* álbum: aa.vi.<escola>[/sp] guarda as chaves dos carnavais marcados como vistos (ex.: "1995", "ouro-2003", "sp-2019") */
 const viChave = (slug, a) => `aa.vi.${slug}${String(a).startsWith("sp") ? "/sp" : ""}`;
 const viDe = (slug, a) => { try { return new Set(JSON.parse(localStorage.getItem(viChave(slug, a)) || "[]")); } catch (e) { return new Set(); } };
 function viMarca(slug, a) { const v = viDe(slug, a); v.has(a) ? v.delete(a) : v.add(a); localStorage.setItem(viChave(slug, a), JSON.stringify([...v])); guardaFirme(); return v.has(a); }
+/* "eu desfilei": aa.desfilei guarda "carnaval|escola" dos desfiles em que a pessoa saiu na avenida */
+const desfileiDe = () => { try { return new Set(JSON.parse(localStorage.getItem("aa.desfilei") || "[]")); } catch (e) { return new Set(); } };
+function desfileiMarca(slug, a) { const v = desfileiDe(), k = `${a}|${slug}`; v.has(k) ? v.delete(k) : v.add(k); localStorage.setItem("aa.desfilei", JSON.stringify([...v])); guardaFirme(); return v.has(k); }
 const temResultadoAno = a => /^\d|^(sp|ouro)-/.test(a);
 /* todos os desfiles marcados, de todas as escolas: [{slug, a}] */
 function todosVistos() {
@@ -449,11 +459,11 @@ async function calculaSelos() {
   S.push({ id: "explorador", nome: "Folião", desc: "Desfiles de 10 escolas diferentes", itens: [], meta: 10, n: Math.min(escolas.size, 10), cor: "#6b4fa0", ico: "foliao" });
   S.push({ id: "maratona", nome: "Puxador", desc: "50 desfiles marcados: fôlego de quem canta a avenida inteira", itens: [], meta: 50, n: Math.min(vistos.length, 50), cor: "#b5541c", ico: "microfone" });
   const cid = new Set(vistos.map(v => v.a.startsWith("sp") ? "sp" : "rj"));
-  /* da bolha: quem vive carnaval o ano todo conhece o acesso e os desfiles antigos (um selo para cada estado) */
-  const bolhaRJ = vistos.filter(v => /^ouro-/.test(v.a) || /^\d{4}$/.test(v.a) && +v.a < 1970).length;
-  const bolhaSP = vistos.filter(v => /^sp-a1-/.test(v.a) || /^sp-\d{4}$/.test(v.a) && +anoNum(v.a) < 1991).length;
-  S.push({ id: "bolha", nome: "Bolha Carioca", desc: "Coisa de quem vive o carnaval do Rio o ano todo: 10 desfiles da Série Ouro ou de antes de 1970", itens: [], meta: 10, n: Math.min(bolhaRJ, 10), cor: "#0f8fa3", ico: "bolha" });
-  S.push({ id: "bolha-sp", nome: "Bolha Paulista", desc: "Coisa de quem vive o carnaval de São Paulo o ano todo: 10 desfiles do Acesso ou de antes do Anhembi (1991)", itens: [], meta: 10, n: Math.min(bolhaSP, 10), cor: "#b0306a", ico: "bolha" });
+  /* da bolha: quem é da bolha já saiu na avenida (um selo para cada estado, marcado com "Eu desfilei" no desfile do Grupo Especial) */
+  const desf = [...desfileiDe()].map(k => k.split("|")[0]);
+  const bolhaRJ = desf.filter(a => /^\d{4}$/.test(a)).length, bolhaSP = desf.filter(a => /^sp-\d{4}$/.test(a)).length;
+  S.push({ id: "bolha", nome: "Bolha Carioca", desc: "Já desfilou numa escola do Grupo Especial do Rio. Marque “Eu desfilei” na página do desfile", itens: [], meta: 1, n: Math.min(bolhaRJ, 1), cor: "#0f8fa3", ico: "bolha" });
+  S.push({ id: "bolha-sp", nome: "Bolha Paulista", desc: "Já desfilou numa escola do Grupo Especial de São Paulo. Marque “Eu desfilei” na página do desfile", itens: [], meta: 1, n: Math.min(bolhaSP, 1), cor: "#b0306a", ico: "bolha" });
   S.push({ id: "pontes", nome: "Ponte Aérea", desc: "Desfiles no Rio e em São Paulo", itens: [], meta: 2, n: cid.size, cor: "#0b5394", ico: "ponte" });
   return S;
 }
@@ -616,7 +626,7 @@ async function renderNoticias(filtro) {
    ao gravar, pede ao navegador que não os apague sozinho para liberar espaço */
 let firmePedido = false;
 function guardaFirme() { if (firmePedido) return; firmePedido = true; try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
-const ehDadoMeu = k => /^aa\.(minha|vi\.|jurado\.|palpite|tema|rate|voice)/.test(k);
+const ehDadoMeu = k => /^aa\.(minha|vi\.|desfilei|jurado\.|palpite|tema|rate|voice)/.test(k);
 /* caixinha "Meus dados" do rodapé: o que está guardado neste aparelho e a cópia de segurança */
 function meusDadosHTML() {
   const chaves = Object.keys(localStorage).filter(ehDadoMeu);
@@ -2483,7 +2493,7 @@ async function renderSchool(slug, tab, item) {
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
-          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Vi este desfile" : "Já vi este desfile?"}</span></button>`; })() : ""}</div>
+          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Vi este desfile" : "Já vi este desfile?"}</span></button>${compIdx(year) ? "" : (() => { const d = desfileiDe().has(`${year}|${slug}`); return `<button type="button" class="pill vi-des" data-desfilei aria-pressed="${d}">${ICO_DESFILEI}<span>${d ? "Desfilei neste" : "Eu desfilei"}</span></button>`; })()}`; })() : ""}</div>
         </div>
         ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}">${e.fotos.capaLivro && e.livro ? `<figcaption>Arte: <a href="${livroUrl(e, e.fotos.capaLivro.pagina)}" target="_blank" rel="noopener">Livro Abre-Alas ${anoNum(year)}, p. ${e.fotos.capaLivro.pagina}</a></figcaption>` : ""}</figure>` : e.fotos.pavilhao ? `<span class="logo-disco"><img class="logo bandeira" src="${esc(e.fotos.pavilhaoM || e.fotos.pavilhao)}" data-full="${esc(e.fotos.pavilhao)}" alt="Pavilhão da ${esc(e.nome)} em ${anoNum(year)}" data-zoom data-cap="Pavilhão da ${esc(e.nome)}, Carnaval ${anoNum(year)}"></span>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
       </div>${stripe(cores)}</section>
