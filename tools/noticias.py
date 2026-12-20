@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Notícias da semana sobre carnaval e escolas de samba -> site/data/noticias.json
+
+Lê feeds RSS públicos (feitos para serem republicados como manchete + link) e guarda
+apenas título, fonte, data, um resumo curto do próprio feed e o link para a notícia
+original. Nada do texto completo é copiado. Liga cada notícia à escola citada, quando
+o nome aparece no título ou no resumo.
+
+Uso: python3 tools/noticias.py [site]
+Roda no GitHub Actions (noticias.yml) duas vezes por dia.
+"""
+import email.utils, html, json, os, re, sys, unicodedata, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+
+SITE = sys.argv[1] if len(sys.argv) > 1 else "site"
+D = os.path.join(SITE, "data")
+UA = "AcervoCarnavalBot/1.0 (projeto academico sem fins lucrativos)"
+DIAS = 7
+MAX = 80
+
+Q = '("escola de samba" OR "escolas de samba" OR Sapucaí OR Anhembi OR Liesa OR "Série Ouro" OR "samba-enredo" OR "Grupo Especial" carnaval) when:7d'
+FEEDS = [
+    # (url, nome da fonte quando o feed não diz, agregador?)
+    ("https://g1.globo.com/rss/g1/carnaval/", "g1", False),
+    ("https://carnavalesco.com.br/feed/", "Carnavalesco", False),
+    ("https://www.srzd.com/feed/", "SRZD", False),
+    ("https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": Q, "hl": "pt-BR", "gl": "BR", "ceid": "BR:pt-419"}), "", True),
+]
+
+# notícia precisa falar de carnaval (alguns feeds são gerais)
+TEMA = re.compile(r"carnava|escolas? de samba|samba-enredo|sapuca|anhembi|liesa|ligasp|s[ée]rie ouro|grupo especial|desfile|enredo|bateria|passista|porta-bandeira|mestre-sala|rainha de bateria|apura[çc][ãa]o|quadra|ensaio t[ée]cnico|carnavalesc|intérprete|int[ée]rprete|sambódromo|samb[óo]dromo|folia|bloco", re.I)
+
+def sem_acento(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn").lower()
+
+def busca(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.read()
+
+def limpa(t):
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t or ""))
+    return re.sub(r"\s+", " ", t).strip()
+
+def resumo(t, titulo):
+    t = limpa(t)
+    if not t or sem_acento(t).startswith(sem_acento(titulo)[:40]):
+        return ""
+    t = re.sub(r"\s*(The post|O post|Leia mais|Continue lendo|\[…\]|\[\.\.\.\]).*$", "", t)
+    if len(t) > 220:
+        t = t[:220].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return t
+
+def data(it):
+    for tag in ("pubDate", "{http://purl.org/dc/elements/1.1/}date"):
+        v = it.findtext(tag)
+        if v:
+            try:
+                d = email.utils.parsedate_to_datetime(v)
+            except Exception:
+                try:
+                    d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+                except Exception:
+                    continue
+            return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    return None
+
+# ---------- escolas: nome completo + apelidos sem ambiguidade ----------
+APELIDOS = {
+    "beija-flor": ["Beija-Flor"], "mangueira": ["Mangueira"], "salgueiro": ["Salgueiro"], "portela": ["Portela"],
+    "viradouro": ["Viradouro"], "grande-rio": ["Grande Rio"], "imperatriz-leopoldinense": ["Imperatriz Leopoldinense", "Imperatriz"],
+    "mocidade": ["Mocidade Independente"], "vila-isabel": ["Vila Isabel"], "unidos-da-tijuca": ["Unidos da Tijuca"],
+    "paraiso-do-tuiuti": ["Tuiuti"], "sao-clemente": ["São Clemente"], "uniao-da-ilha": ["União da Ilha"],
+    "imperio-serrano": ["Império Serrano"], "academicos-de-niteroi": ["Acadêmicos de Niterói"],
+    "gavioes-da-fiel|sp": ["Gaviões da Fiel"], "vai-vai|sp": ["Vai-Vai"], "mancha-verde|sp": ["Mancha Verde"],
+    "rosas-de-ouro|sp": ["Rosas de Ouro"], "mocidade-alegre|sp": ["Mocidade Alegre"], "imperio-de-casa-verde|sp": ["Império de Casa Verde"],
+    "aguia-de-ouro|sp": ["Águia de Ouro"], "dragoes-da-real|sp": ["Dragões da Real"], "x-9-paulistana|sp": ["X-9 Paulistana"],
+    "tom-maior|sp": ["Tom Maior"], "academicos-do-tatuape|sp": ["Acadêmicos do Tatuapé", "Tatuapé"],
+}
+
+def escolas():
+    anos = json.load(open(os.path.join(D, "anos.json")))
+    imgs = json.load(open(os.path.join(D, "imagens.json")))
+    ult = {}
+    for a in anos:
+        pref = re.sub(r"\d{4}$", "", a)
+        if pref in ("", "ouro-", "sp-", "sp-a1-"):
+            ult[pref] = a
+    out = {}
+    for pref, a in ult.items():
+        # usa o ano mais recente que já tem desfiles
+        cand = sorted([x for x in anos if re.sub(r"\d{4}$", "", x) == pref], key=lambda x: x[-4:], reverse=True)
+        for x in cand:
+            f = os.path.join(D, x, "index.json")
+            if not os.path.exists(f):
+                continue
+            idx = json.load(open(f))
+            es = [e for n in idx.get("noites", []) for e in n.get("escolas", [])]
+            if not es:
+                continue
+            sp = pref.startswith("sp")
+            for e in es:
+                k = e["slug"] + ("|sp" if sp else "")
+                if k in out:
+                    continue
+                escudo = ""
+                for y in sorted(imgs, key=lambda y: y[-4:] if y[-4:].isdigit() else "0", reverse=True):
+                    if y.startswith("sp") == sp and (imgs[y].get(e["slug"]) or {}).get("escudo"):
+                        escudo = imgs[y][e["slug"]]["escudo"]; break
+                out[k] = {"nome": e["nome"], "ano": x, "escudo": escudo,
+                          "rx": re.compile(r"(?<![\w-])(" + "|".join(re.escape(sem_acento(n)) for n in {e["nome"], *APELIDOS.get(k, [])}) + r")(?![\w-])")}
+            break
+    return out
+
+def main():
+    ESC = escolas()
+    limite = datetime.now(timezone.utc) - timedelta(days=DIAS)
+    itens, vistos, erros = [], set(), []
+    for url, nome, agreg in FEEDS:
+        try:
+            raiz = ET.fromstring(busca(url))
+        except Exception as ex:
+            erros.append(f"{nome or 'Google Notícias'}: {ex}")
+            continue
+        for it in raiz.iter("item"):
+            tit, link = limpa(it.findtext("title")), (it.findtext("link") or "").strip()
+            fonte = nome
+            if agreg:
+                s = it.find("source")
+                fonte = limpa(s.text) if s is not None and s.text else ""
+                if fonte and tit.endswith(" - " + fonte):
+                    tit = tit[: -len(fonte) - 3].strip()
+            if not tit or not link.startswith("http"):
+                continue
+            d = data(it)
+            if not d or d < limite:
+                continue
+            res = "" if agreg else resumo(it.findtext("description"), tit)
+            if not TEMA.search(tit + " " + res):
+                continue
+            chave = re.sub(r"\W+", "", sem_acento(tit))[:70]
+            if chave in vistos:
+                continue
+            vistos.add(chave)
+            txt = sem_acento(tit + " " + res)
+            esc = [k for k, v in ESC.items() if v["rx"].search(txt)]
+            # SP: só marca escola paulista se o texto fala de São Paulo (evita "Mocidade" etc.)
+            esc = [k for k in esc if not k.endswith("|sp") or re.search(r"sao paulo|anhembi|paulist|liga ?sp|sp\b", txt) or len(sem_acento(ESC[k]["nome"])) > 12]
+            itens.append({"t": tit, "u": link, "f": fonte or "—", "d": d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+                          "r": res, "e": esc[:3]})
+    itens.sort(key=lambda x: x["d"], reverse=True)
+    itens = itens[:MAX]
+    usadas = {k for i in itens for k in i["e"]}
+    saida = {"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+             "fontes": sorted({i["f"] for i in itens}),
+             "escolas": {k: {"n": ESC[k]["nome"], "a": ESC[k]["ano"], "i": ESC[k]["escudo"]} for k in sorted(usadas)},
+             "itens": itens}
+    if not itens:
+        print("nenhuma notícia; mantendo o arquivo anterior", erros)
+        return
+    json.dump(saida, open(os.path.join(D, "noticias.json"), "w"), ensure_ascii=False, separators=(",", ":"))
+    print(f"{len(itens)} notícias de {len(saida['fontes'])} fontes; {len(usadas)} escolas citadas")
+    for e in erros:
+        print("aviso:", e)
+
+if __name__ == "__main__":
+    main()

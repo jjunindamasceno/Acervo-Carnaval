@@ -1,0 +1,34 @@
+name: Notícias da semana
+# Duas vezes por dia junta as manchetes de carnaval (feeds RSS públicos: título, fonte, data e link
+# para a notícia original) em site/data/noticias.json e republica o site.
+on:
+  schedule:
+    - cron: "47 11 * * *"   # 8h47 em Brasília
+    - cron: "47 20 * * *"   # 17h47 em Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: noticias
+  cancel-in-progress: true
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Coletar manchetes
+        run: python3 tools/noticias.py site | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Gravar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/noticias.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Notícias da semana ($(date -u +%Y-%m-%d))"
+          git pull --rebase -q && git push -q
+          gh workflow run cf-pages.yml
+          gh workflow run pages.yml

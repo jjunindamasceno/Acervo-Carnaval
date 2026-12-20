@@ -121,6 +121,7 @@ async function route() {
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
     else if (parts[0] === "meus-dados") { await renderLanding(anos); const b = document.querySelector(".foot-dados"); if (b) { b.open = true; b.scrollIntoView(); } }
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
+    else if (parts[0] === "noticias") await renderNoticias(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
     else if (parts.length >= 2) await renderSchool(parts[1], parts[2] || "sinopse", parts[3]);
@@ -349,6 +350,7 @@ async function renderLanding(anos) {
   ${cd}
   <button type="button" class="busca-ini" onclick="document.getElementById('searchBtn').click()">${ICO_LUPA}<span>Busque escola, enredo, ano ou samba…</span></button>
   <section class="hoje" hidden></section>
+  <section class="noticias-ini" hidden></section>
   ${cartaoInstalar()}
   ${ult}
   <h2 class="label inicio-sec">Explore</h2>
@@ -390,6 +392,7 @@ async function renderLanding(anos) {
   </section>`;
   window.scrollTo(0, 0);
   hojeNaHistoria().catch(() => {});
+  noticiasInicio().catch(() => {});
 }
 
 /* ---------- Minha escola: a página do torcedor (a escolha fica guardada só neste aparelho) ---------- */
@@ -541,6 +544,59 @@ async function hojeNaHistoria() {
   const dt = d => d.toLocaleDateString("pt-BR", { day: "numeric", month: "long" });
   box.innerHTML = `<p class="hoje-k">${titulo}</p><ul>${lista.map(x => `<li><span class="hoje-a">Há ${x.anos} ano${x.anos === 1 ? "" : "s"}${titulo.startsWith("Nesta") ? `<small>${dt(x.dia)}</small>` : ""}</span><span class="hoje-t"><em>${x.tipo}</em>${x.html}</span></li>`).join("")}</ul>`;
   box.hidden = false;
+}
+/* ---------- notícias da semana (manchetes de feeds públicos, com link para o site original) ---------- */
+const NOT_CIDADE = (n, i) => i.e.some(k => k.endsWith("|sp")) ? "sp" : i.e.length ? "rj"
+  : /anhembi|s[ãa]o paulo|paulist|liga ?sp/i.test(i.t + " " + i.r) ? "sp" : /sapuca[íi]|liesa|rio de janeiro|s[ée]rie ouro|\brio\b/i.test(i.t + " " + i.r) ? "rj" : "";
+const notData = d => new Date(d.replace("Z", ":00Z"));
+const notHora = d => notData(d).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" });
+function notDia(d) {
+  const f = x => x.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" }), hoje = new Date(), ontem = new Date(Date.now() - 864e5);
+  const x = notData(d);
+  return f(x) === f(hoje) ? "Hoje" : f(x) === f(ontem) ? "Ontem" : x.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long", timeZone: "America/Sao_Paulo" });
+}
+function notMinha() { const m = minhaEscola(); return m && m.s ? m.s + (m.sp ? "|sp" : "") : null; }
+const notLinkExt = (i, txt) => `<a href="${esc(i.u)}" target="_blank" rel="noopener noreferrer">${txt}</a>`;
+async function noticiasInicio() {
+  const box = document.querySelector(".noticias-ini"); if (!box) return;
+  const N = await getJSON("data/noticias.json").catch(() => null); if (!N || !N.itens || !N.itens.length) return;
+  const minha = notMinha();
+  const top = [...N.itens.filter(i => minha && i.e.includes(minha)).slice(0, 1), ...N.itens].filter((x, k, a) => a.indexOf(x) === k).slice(0, 3);
+  box.innerHTML = `<p class="hoje-k">Notícias da semana</p>
+    <ul>${top.map(i => `<li><span class="not-q">${esc(notDia(i.d))}<small>${esc(i.f)}</small></span><span class="not-t">${minha && i.e.includes(minha) ? `<em>Sua escola</em>` : ""}${notLinkExt(i, esc(i.t) + ` <span class="not-ext" aria-label="(abre o site da notícia)">↗</span>`)}</span></li>`).join("")}</ul>
+    <a class="not-mais" href="#/noticias">Ver todas as ${N.itens.length} notícias da semana <span aria-hidden="true">→</span></a>`;
+  box.hidden = false;
+}
+async function renderNoticias(filtro) {
+  document.title = "Notícias da semana · Acervo Carnaval";
+  clearSchoolColors();
+  const N = await getJSON("data/noticias.json").catch(() => null);
+  if (!N || !N.itens || !N.itens.length) { app.innerHTML = `<section class="welcome"><h1>Notícias da semana</h1><p class="muted">Ainda não há notícias coletadas. Volte mais tarde.</p><p><a href="#/">← Início</a></p></section>`; return; }
+  const minha = notMinha();
+  const F = [["", "Todas"], ["rj", "Rio de Janeiro"], ["sp", "São Paulo"]];
+  if (minha && N.itens.some(i => i.e.includes(minha))) F.push(["minha", "Sua escola"]);
+  const f = F.some(([k]) => k === (filtro || "")) ? (filtro || "") : "";
+  const ls = N.itens.filter(i => !f || (f === "minha" ? i.e.includes(minha) : NOT_CIDADE(N, i) === f));
+  const dias = []; ls.forEach(i => { const d = notDia(i.d); let g = dias.find(x => x.d === d); if (!g) dias.push(g = { d, ls: [] }); g.ls.push(i); });
+  const escChip = k => { const e = N.escolas[k]; if (!e) return ""; return `<a class="not-esc" href="#/escola/${k.replace("|", "/")}">${e.i ? `<img src="${esc(e.i)}" alt="" loading="lazy">` : ""}${esc(e.n)} no Acervo</a>`; };
+  const at = notData(N.atualizado);
+  app.innerHTML = `
+  <section class="welcome not-cab">
+    <p class="label"><a href="#/">Início</a></p>
+    <h1>Notícias da semana</h1>
+    <p class="muted">As manchetes sobre carnaval e escolas de samba publicadas nos últimos 7 dias. Toque no título para ler a notícia completa no site que a publicou. Quando a notícia cita uma escola, o atalho leva à página dela aqui no Acervo.</p>
+  </section>
+  <nav class="not-filtros" aria-label="Filtrar notícias">${F.map(([k, l]) => `<a href="#/noticias${k ? "/" + k : ""}" class="pill${k === f ? " on" : ""}">${l}</a>`).join("")}</nav>
+  ${dias.length ? dias.map(g => `<h2 class="not-dia">${esc(g.d)}</h2>
+  <ul class="not-lista">${g.ls.map(i => `<li class="not-item${minha && i.e.includes(minha) ? " not-sua" : ""}">
+    ${i.e[0] && N.escolas[i.e[0]] && N.escolas[i.e[0]].i ? `<img class="not-escudo" src="${esc(N.escolas[i.e[0]].i)}" alt="" loading="lazy">` : `<span class="not-escudo not-sem" aria-hidden="true"></span>`}
+    <div><p class="not-meta"><b>${esc(i.f)}</b> · ${notHora(i.d)}</p>
+      <h3>${notLinkExt(i, esc(i.t))}</h3>
+      ${i.r ? `<p class="not-res">${esc(i.r)}</p>` : ""}
+      <p class="not-acoes">${notLinkExt(i, `Ler a notícia completa${i.f === "—" ? "" : " em " + esc(i.f)} <span aria-hidden="true">↗</span>`)}${i.e.map(escChip).join("")}</p></div></li>`).join("")}</ul>`).join("")
+    : `<p class="muted">Nenhuma notícia neste filtro nesta semana.</p>`}
+  <p class="not-rodape muted">Manchetes reunidas automaticamente, duas vezes por dia, de ${esc(N.fontes.filter(x => x !== "—").join(", "))}. Os textos e os direitos pertencem a cada veículo; o Acervo mostra só o título, um resumo curto do próprio feed e o link. Atualizado em ${at.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}, às ${notHora(N.atualizado)}.</p>`;
+  window.scrollTo(0, 0);
 }
 /* dados da pessoa (escola, álbum, notas de jurado, palpites) ficam no localStorage deste aparelho;
    ao gravar, pede ao navegador que não os apague sozinho para liberar espaço */
