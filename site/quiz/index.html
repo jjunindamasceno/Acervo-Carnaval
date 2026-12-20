@@ -137,6 +137,14 @@ summary{cursor:pointer;font-weight:600}
 .warn{color:var(--gold);font-weight:700}
 a{color:inherit}
 .aviso{background:var(--soft);border-radius:12px;padding:10px 14px;margin:10px 0;font-size:.92rem}
+.pa{display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:end;gap:8px}
+.pa .c{display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.pa .nm{font-weight:700;margin-top:4px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pa .pt{font-size:.82rem;color:var(--mut);margin-bottom:6px}
+.pa .bl{width:100%;border-radius:12px 12px 0 0;display:grid;place-items:start center;padding-top:8px;font:800 1.6rem var(--serif);color:#fff}
+.pa .c1 .bl{height:118px;background:linear-gradient(#e0b340,#b8860b)}.pa .c2 .bl{height:86px;background:linear-gradient(#c9c9c9,#8f8f8f)}.pa .c3 .bl{height:62px;background:linear-gradient(#d49a6a,#a0643a)}
+.pa .vazio .bl{opacity:.25}.pa .c1 .av{outline:3px solid #e0b340;border-radius:50%;outline-offset:2px}
+.chao{height:6px;background:var(--line);border-radius:0 0 6px 6px;margin-bottom:8px}
+.ls{list-style:none;padding:0;margin:0}.ls li{display:flex;align-items:center;gap:10px;padding:8px 4px;border-bottom:1px solid var(--line)}.ls li:last-child{border-bottom:0}.ls li b{width:1.8em;color:var(--mut);font-family:var(--serif)}.ls li span{flex:1;font-weight:600}.ls li em{font-style:normal;font-variant-numeric:tabular-nums}.ls li.me{background:var(--soft);border-radius:10px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -569,12 +577,11 @@ function rankHTML(n, barra) { return `<ol class="rank">${ranking().slice(0, n).m
 function voltarSala() { const up = {fase: 'lobby', idx: 0, ordem: null, respostas: null, prontos: null, vencedor: null, encerrada: null, pausa: false, comeca: null, inicio: null}; for (const p of players()) { up[`jogadores/${p.id}/pontos`] = 0; up[`jogadores/${p.id}/ganho`] = 0; } revealed = -1; botPlan = {}; animado = -1; db.update(room(), up); }
 function viewFim() {
   const r = ranking(), [a, b, c] = r, resto = r.slice(3);
-  const pod = (p, cl, pos) => p ? `<div class="${cl}">${avatarSVG(p.av, pos === 1 ? 72 : 54)}<div class="degrau"><strong>${pos}º</strong><span>${esc(p.nome)}</span><small>${p.pontos || 0} pts</small></div></div>` : '<div style="visibility:hidden"></div>';
+  const col = (p, pos, cl) => `<div class="c ${cl} ${p ? '' : 'vazio'}">${p ? `${avatarSVG(p.av, pos === 1 ? 76 : 58)}<div class="nm">${esc(p.nome)}</div><div class="pt">${p.pontos || 0} pts</div>` : ''}<div class="bl">${pos}º</div></div>`;
   $('#app').innerHTML = `<h1 class="center">Pódio</h1>
   ${a && (a.pontos || 0) >= meta() ? `<p class="center lead">${esc(a.nome)} chegou primeiro a ${meta()} pontos!</p>` : R.encerrada ? `<p class="center lead">Partida finalizada pelo anfitrião.</p>` : `<p class="center lead">As perguntas acabaram antes de alguém chegar a ${meta()} pontos.</p>`}
-  <div class="podium">${pod(b, 'p2', 2)}${pod(a, 'p1', 1)}${pod(c, 'p3', 3)}</div>
-  <ol class="podlist">${[a, b, c].filter(Boolean).map((p, i) => `<li><b>${i + 1}º</b> – ${esc(p.nome)} <span>${p.pontos || 0} pts</span></li>`).join('')}</ol>
-  ${resto.length ? `<div class="resto"><p>Demais jogadores</p><ol start="4">${resto.map((p, i) => `<li><em>${i + 4}º</em>${avatarSVG(p.av, 22)}<span>${esc(p.nome)}</span><b>${p.pontos || 0} pts</b></li>`).join('')}</ol></div>` : ''}
+  <div class="card"><div class="pa">${col(b, 2, 'c2')}${col(a, 1, 'c1')}${col(c, 3, 'c3')}</div><div class="chao"></div>
+  ${resto.length ? `<ul class="ls">${resto.map((p, i) => `<li class="${p.id === pid ? 'me' : ''}"><b>${i + 4}º</b>${avatarSVG(p.av, 30)}<span>${esc(p.nome)}</span><em>${p.pontos || 0} pts</em></li>`).join('')}</ul>` : ''}</div>
   <p class="row">${isHost() ? '<button id="nova" type="button">Nova partida</button>' : ''}<button class="sec" id="sair" type="button">Sair</button></p>`;
   const nv = $('#nova'); if (nv) nv.onclick = voltarSala;
   $('#sair').onclick = sair;
