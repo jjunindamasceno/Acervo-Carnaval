@@ -1,6 +1,6 @@
 """Lembretes da contagem regressiva para o carnaval, à escolha da pessoa: Rio (primeiro desfile do Grupo Especial
 na Sapucaí) ou São Paulo (primeiro desfile do Grupo Especial no Anhembi).
-Marcos: 40, 30, 20, 10, 3, 2 e 1 dia antes, e o próprio dia ("É hoje o dia da alegria", samba da União da Ilha de 1982).
+Marcos: 50, 40, 30, 20, 10, 5 e 1 dia antes, e o próprio dia ("É hoje o dia da alegria", samba da União da Ilha de 1982).
 
   python3 tools/lembretes.py ics     -> grava site/lembretes-rio.ics e site/lembretes-sp.ics (alerta em cada marco)
   python3 tools/lembretes.py enviar  -> se hoje (horário de Brasília) for um marco, manda a notificação pelo OneSignal
@@ -9,7 +9,7 @@ Marcos: 40, 30, 20, 10, 3, 2 e 1 dia antes, e o próprio dia ("É hoje o dia da 
 import json, os, re, sys, datetime as dt, urllib.request
 SITE = os.path.join(os.path.dirname(__file__), '..', 'site')
 URL = 'https://acervo-carnaval.pages.dev/'
-MARCOS = [40, 30, 20, 10, 3, 2, 1, 0]
+MARCOS = [50, 40, 30, 20, 10, 5, 1, 0]
 CIDADES = {'rj': {'nome': 'Rio', 'chave': '{}', 'local': 'a Sapucaí', 'arq': 'lembretes-rio.ics'},
            'sp': {'nome': 'São Paulo', 'chave': 'sp-{}', 'local': 'o Anhembi', 'arq': 'lembretes-sp.ics'}}
 MES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
@@ -26,9 +26,8 @@ def mensagem(cid, d, ano, dia):
     c = CIDADES[cid]; data = f'{dia.day} de {MES[dia.month - 1]}'
     if d == 0: return ('É hoje o dia da alegria! 🎉', f'Hoje {c["local"]} recebe o primeiro desfile do Grupo Especial de {ano}. Bom carnaval!')
     if d == 1: return ('É amanhã! 🥁', f'Amanhã começa o Grupo Especial de {c["nome"]}. Confira a ordem dos desfiles e os enredos de {ano}.')
-    if d <= 3: return (f'Faltam {d} dias para o carnaval', f'Os desfiles do Grupo Especial de {c["nome"]} começam em {data}. Já escolheu sua campeã?')
-    extra = {40: f'Já conhece os enredos de {ano}?', 30: 'Que tal montar o seu palpite no bolão?',
-             20: f'Reveja as artes dos enredos de {ano}.', 10: 'Reta final! Reveja as escolas e os sambas.'}[d]
+    extra = {50: f'Os enredos de {ano} já estão no acervo.', 40: f'Já conhece os enredos de {ano}?', 30: 'Que tal montar o seu palpite no bolão?',
+             20: f'Reveja as artes dos enredos de {ano}.', 10: 'Reta final! Reveja as escolas e os sambas.', 5: 'Já escolheu sua campeã?'}[d]
     return (f'Faltam {d} dias para o carnaval', f'Os desfiles do Grupo Especial de {c["nome"]} começam em {data}. {extra}')
 
 def ics():

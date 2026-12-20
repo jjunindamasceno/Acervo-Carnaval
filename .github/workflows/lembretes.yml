@@ -1,5 +1,5 @@
 name: Lembretes da contagem para o carnaval
-# Todo dia às 9h07 (Brasília): se faltarem 40, 30, 20, 10, 3, 2, 1 ou 0 dias para o primeiro desfile
+# Todo dia às 9h07 (Brasília): se faltarem 50, 40, 30, 20, 10, 5, 1 ou 0 dias para o primeiro desfile
 # do Grupo Especial do Rio, manda a notificação para quem ativou os lembretes no app (OneSignal).
 on:
   schedule:

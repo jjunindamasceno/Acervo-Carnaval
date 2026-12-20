@@ -236,7 +236,7 @@ async function contagemInicio(anos) {
   const noiteDe = t => { for (const k of ordem) { const i = idxs[chaves.indexOf(k)]; const n = i && i.noites.find(n => dataNoite(n) === t); if (n) return [k, n]; } return []; };
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
   const topo = d0 > 0 ? `<span class="n">${d0}</span><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
-    : iHoje >= 0 ? `<span class="n">Hoje</span><span class="t"><b>${iHoje + 1}º dia de carnaval</b></span>`
+    : iHoje >= 0 ? `<span class="n">Hoje</span><span class="t">${iHoje === 0 ? "<b>É hoje o dia da alegria!</b> 1º dia de carnaval" : `<b>${iHoje + 1}º dia de carnaval</b>`}</span>`
     : `<span class="t"><b>Carnaval em andamento</b></span>`;
   return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="linha">${topo}</div>
     <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t), [k, n] = noiteDe(t);
