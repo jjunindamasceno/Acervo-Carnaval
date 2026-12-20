@@ -216,10 +216,21 @@ def samba_de(lines):
             "notas": paragrafos(notas), "justificativa": []}
 
 def interprete_de(harmonia):
-    for i, l in enumerate(harmonia):
-        if norm(l).startswith("interprete") and i + 1 < len(harmonia):
-            v = l.split(":", 1)[1].strip() if ":" in l else harmonia[i + 1]
-            return re.sub(r"^\(?\s*(s|es)\)?\s*", "", v).strip()
+    """intérprete oficial: na seção "Puxador(es) do Samba-Enredo" (linha "Intérprete oficial – Fulano" ou a primeira
+    linha da seção); fora dela, só uma linha curta "Intérprete: Fulano". O texto corrido que cita intérpretes não serve."""
+    i = next((k for k, l in enumerate(harmonia) if norm(l).startswith("puxador")), None)
+    if i is not None:
+        bloco = []
+        for l in harmonia[i + 1:i + 8]:
+            if re.match(r"(instrumentista|outras informa|diretor)", norm(l)): break
+            bloco.append(l)
+        for l in bloco:
+            m = re.match(r"^\s*int[ée]rpretes?(\s+oficia(l|is)|\s+principal)?\s*[–\-:]\s*(.+)$", l, re.I)
+            if m and len(m.group(3)) < 80: return re.sub(r"\s*\((int[ée]rprete|cantor|puxador)[^)]*\)", "", m.group(3), flags=re.I).strip(" .;")
+        if bloco and len(bloco[0]) < 80 and bloco[0][:1].isupper() and not re.search(r"[–:]", bloco[0]): return bloco[0].strip(" .;,")
+    for l in harmonia:
+        m = re.match(r"^\s*int[ée]rpretes?(\s+oficia(l|is))?\s*[–:]\s*(.+)$", l, re.I)
+        if m and len(m.group(3)) < 60 and m.group(3)[:1].isupper(): return m.group(3).strip(" .;")
     return ""
 
 def imagens_da_pagina(pdf, pnum, destino, rel, minimo=120):

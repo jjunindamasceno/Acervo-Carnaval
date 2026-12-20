@@ -1,4 +1,4 @@
-"""Gera data/carnavalescos.json e data/presidentes.json: todos os carnavais de cada carnavalesco e de cada
+"""Gera data/carnavalescos.json, data/presidentes.json e data/interpretes.json: todos os carnavais de cada carnavalesco e de cada
 presidente de escola no acervo, lidos de data/<chave>/index.json, data/<chave>/<escola>.json (presidente) e
 classificacao.json. Rodado na publicação (pages.yml).
   p: { slug: { n: nome, l: [[chave, escola, nome da escola, enredo, colocação ou 0, marcas, [parceiros]]] } }
@@ -38,8 +38,13 @@ GRAFIAS_PRES = {
     "Sidnei Carriuolo Antônio": "Sidnei Carrioulo Antonio", "Rivadávia Maya": "Rivadávia Maia", "José Lima Galvão": "José de Lima Galvão",
     "Eduardo Santos Teixeira": "Eduardo dos Santos Teixeira", "Padre Rosalvino Morán Viñayo": 'Rosalvino Moran Viñayo - "Padre Rosalvino"',
 }
+# intérpretes: grafias do mesmo nome nos livros (variante -> forma usada no acervo)
+GRAFIAS_INT = {"Nego": "Nêgo", "Zé Paulo": "Zé Paulo Sierra", "José Paulo Sierra": "Zé Paulo Sierra", "Ciganerei": "Ciganerey", "Cigareney": "Ciganerey",
+               "Marquinho Art'Samba": "Marquinhos Art'Samba", "Marquinhos Art’Samba": "Marquinhos Art'Samba", "Pixuléh": "Pixulé",
+               "Igor Viana": "Igor Vianna", "Ninno": "Nino do Milênio", "Nino": "Nino do Milênio", "Rhychahs": "Rixxah", "Rychahs": "Rixxah",
+               "Celsinho Moddy": "Celsinho Mody", "Davi do Pandeiro": "David do Pandeiro", "Thiago Britto": "Thiago Brito"}
 # o que não é uma pessoa (o site mostra como texto, sem link)
-NAO_PESSOA = re.compile(r"^(comiss[ãa]o de carnaval|departamento|diretoria|de carnaval$|a turma|n[ãa]o informad)", re.I)
+NAO_PESSOA = re.compile(r"^(comiss[ãa]o de carnaval|departamento|diretoria|de carnaval$|a turma|n[ãa]o informad|pastoras|coro\b|ala musical|equipe|diversos|v[áa]rios)", re.I)
 
 
 def partes(t):
@@ -115,9 +120,11 @@ def gerar(campo, grafias_, saida):
         for n in ix["noites"]:
             for e in n["escolas"]:
                 txt = e.get(campo)
-                if campo == "presidente":
+                if campo in ("presidente", "interprete"):
                     f = os.path.join(D, a, e["slug"] + ".json")
-                    txt = json.load(open(f)).get("presidente") if os.path.exists(f) else None
+                    dd = json.load(open(f)) if os.path.exists(f) else {}
+                    txt = dd.get("presidente") if campo == "presidente" else (dd.get("samba") or {}).get("interprete")
+                    if txt: txt = re.sub(r"\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)", "", txt, flags=re.I)
                 ns = nomes(txt)
                 if not ns: continue
                 c = cl.get(e["slug"]) or {}
@@ -132,7 +139,7 @@ def gerar(campo, grafias_, saida):
                     sl.append(s)
                 for s in dict.fromkeys(sl):
                     P[s].append([a, e["slug"], e["nome"], e.get("enredo") or "", c.get("pos") or 0, marcas, [x for x in dict.fromkeys(sl) if x != s]])
-    if campo == "presidente": juntar_apelidos(P, grafias, alias)
+    if campo in ("presidente", "interprete"): juntar_apelidos(P, grafias, alias)
     # nome exibido: a grafia mais usada; no empate, a com mais acentos
     nome = {s: max(g.items(), key=lambda kv: (kv[1], sum(ch != unicodedata.normalize("NFD", ch)[0] for ch in kv[0])))[0] for s, g in grafias.items()}
     nome = {s: re.sub(r'\s+-\s+[\"“]([^\"”]+)[\"”]', r" (\1)", n) for s, n in nome.items()}  # Fulano - "Apelido" vira Fulano (Apelido)
@@ -144,3 +151,4 @@ def gerar(campo, grafias_, saida):
 anos = json.load(open(os.path.join(D, "anos.json")))
 gerar("carnavalesco", GRAFIAS, "carnavalescos.json")
 gerar("presidente", GRAFIAS_PRES, "presidentes.json")
+gerar("interprete", GRAFIAS_INT, "interpretes.json")

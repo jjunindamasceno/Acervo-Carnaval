@@ -112,7 +112,7 @@ async function route() {
     else if (parts[0] === "palpite") await renderPalpite(parts[1] || "rj", parts[2] === "ver" ? parts[3] : null);
     else if (parts[0] === "academia") await (parts[1] ? renderFicha(parts[1]) : renderAcademia());
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
-    else if (parts[0] === "carnavalesco" || parts[0] === "presidente") await (parts[1] ? renderPessoa(parts[0], parts[1]) : renderPessoas(parts[0]));
+    else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1]) : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
@@ -184,7 +184,7 @@ document.addEventListener("pointerdown", ev => {
   if (y === "escola") { getJSON(cidadeDoAno().slug === "sp" ? "data/titulos-sp.json" : "data/titulos.json").catch(() => {}); return; }
   if (y === "academia") { getJSON("data/academia.json").catch(() => {}); return; }
   if (y === "estatisticas") { getJSON("data/estatisticas.json").catch(() => {}); return; }
-  if (y === "carnavalesco" || y === "presidente") { getJSON(PESSOAS[y].arq).catch(() => {}); return; }
+  if (y === "carnavalesco" || y === "presidente" || y === "interprete") { getJSON(PESSOAS[y].arq).catch(() => {}); return; }
   if (!RX_CHAVE.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
   if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
@@ -335,6 +335,7 @@ async function renderLanding(anos) {
     <a href="#/palpite/rj"><b>Bolão 2027</b><span>Faça seus palpites</span></a>
     <a href="#/julgamento"><b>Julgamento</b><span>Quesitos e notas</span></a>
     <a href="#/carnavalesco"><b>Carnavalescos</b><span>Enredos e títulos</span></a>
+    <a href="#/interprete"><b>Intérpretes</b><span>As vozes de cada escola</span></a>
   </nav>
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
@@ -345,9 +346,8 @@ async function renderLanding(anos) {
         ${(() => {
           /* caixinha do carnaval mais novo: atalho direto para cada divisão (ex.: Carnaval 2027 · Grupo Especial, Série Ouro) */
           const ult = k => anos.filter(a => new RegExp(`^${k.prefixo}\\d{4}$`).test(a)).sort((x, y) => anoNum(x) - anoNum(y)).pop();
-          const ls = c.competicoes.filter(k => k.ok && ult(k)).map(k => [k, ult(k)]); if (!ls.length) return "";
-          const ano = Math.max(...ls.map(([, a]) => +anoNum(a)));
-          return `<span class="cid-ano"><span class="cid-ano-t">Carnaval ${ano}</span>${ls.filter(([, a]) => +anoNum(a) === ano).map(([k, a]) => `<a href="#/${a}">${esc(k.nome)} <span aria-hidden="true">→</span></a>`).join("")}</span>`; })()}</span>
+          const a = ult(c.competicoes[0]); if (!a) return "";
+          return `<a class="cid-ano" href="#/${a}"><span class="cid-ano-t">Carnaval ${anoNum(a)}</span><span aria-hidden="true">→</span></a>`; })()}</span>
       <span class="arrow" aria-hidden="true">→</span>
     </div>`).join("")}
   </section>
@@ -1780,7 +1780,7 @@ async function renderSchool(slug, tab, item) {
           <dl>
             ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${linkCarnav(e.carnavalesco)}${fonteCampo(e, "carnavalesco")}</dd></div>` : ""}
             ${e.presidente ? `<div><dt>Presidente</dt><dd>${linkPessoa(e.presidente, "presidente")}${fonteCampo(e, "presidente")}</dd></div>` : ""}
-            ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${esc(e.samba.interprete)}${fonteCampo(e, "interprete")}</dd></div>` : ""}
+            ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
           <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}</div>
@@ -1814,7 +1814,7 @@ const ICO_PINO = `<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="t
    e os nomes entre parênteses ganham link. O slug é o mesmo de tools/carnavalescos.py: sem acentos, sem parênteses, sem letras dobradas */
 const slugCarnav = n => n.replace(/\(.*?\)/g, "").replace(/\s*-?\s*["“][^"”]*["”]/g, "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
   .replace(/[^a-z ]/g, "").replace(/(.)\1/g, "$1").trim().split(/\s+/).join("-");
-const NAO_PESSOA = /^(comiss[ãa]o de carnaval|departamento|de carnaval$|a turma|n[ãa]o informad)/i;
+const NAO_PESSOA = /^(comiss[ãa]o de carnaval|departamento|diretoria|de carnaval$|a turma|n[ãa]o informad|pastoras|coro\b|ala musical|equipe|diversos|v[áa]rios)/i;
 function partesCarnav(txt) {
   const partes = [], seps = [];
   let prof = 0, ini = 0;
@@ -1848,7 +1848,9 @@ const PESSOAS = {
   carnavalesco: { arq: "data/carnavalescos.json", um: "Carnavalesco", varios: "Carnavalescos", busca: "carnavalesco", parceria: "Dividiu a assinatura com",
     fonte: "os créditos de carnavalesco de cada desfile no acervo" },
   presidente: { arq: "data/presidentes.json", um: "Presidente", varios: "Presidentes", busca: "presidente escola de samba", parceria: "Dividiu a presidência com",
-    fonte: "o nome do presidente de cada escola registrado no acervo" } };
+    fonte: "o nome do presidente de cada escola registrado no acervo" },
+  interprete: { arq: "data/interpretes.json", um: "Intérprete", varios: "Intérpretes", busca: "intérprete samba-enredo", parceria: "Dividiu o microfone com",
+    fonte: "o intérprete do samba-enredo de cada desfile registrado no acervo" } };
 async function renderPessoa(tipo, s) {
   const T = PESSOAS[tipo], d = await getJSON(T.arq);
   s = slugCarnav(s.replace(/-/g, " ")) || s; /* aceita endereço digitado com acentos ou letras dobradas */
