@@ -1011,8 +1011,10 @@ main{overflow-wrap:break-word}
 .cv-ac a{color:inherit}
 .cv-chips{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
 .cv-chips a{display:inline-flex;align-items:baseline;gap:8px;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:7px 13px;color:var(--ink);text-decoration:none;font-size:.9rem}
-.cv-chips .cv-sel a{border-color:var(--ink);background:var(--ink);color:var(--paper)}
-.cv-chips .cv-sel span{color:inherit;opacity:.8}
+.cv-dupla li{display:inline-flex;align-items:stretch;border:1px solid var(--line);background:var(--paper);border-radius:999px;overflow:hidden}
+.cv-dupla li a{border:0;border-radius:0;background:none}
+.cv-dupla a.cv-n{border-left:1px solid var(--line);background:var(--soft);font-size:.75rem;color:var(--ink);font-variant-numeric:tabular-nums;align-items:center;padding:7px 12px}
+@media (hover:hover){.cv-dupla a:hover{background:var(--soft)}.cv-dupla a.cv-n:hover{background:var(--ink);color:var(--paper)}}
 .cv-na{display:block;font-size:.55em;color:var(--muted);font-weight:400;margin-top:4px}
 .cv-chips span{font-size:.75rem;color:var(--muted);font-variant-numeric:tabular-nums}
 @media (hover:hover){.cv-chips a:hover{border-color:var(--ink)}}

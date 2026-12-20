@@ -1910,14 +1910,12 @@ async function renderPessoa(tipo, s, fEsc, fSp) {
   ${titEsp.length ? `<h2 class="hc-tit">Títulos no Grupo Especial</h2><ol class="titulos cv-tit">${titEsp.map(r => `<li><span class="tit-trofeu">${ICO_TROFEU}</span><span class="tit-ano">${anoNum(r.a)}</span>
     <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${r.slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(r.escola)}${cidades.length > 1 ? ` · ${cidadeDe(r.a).nome}` : ""}${nomeCom(r).length ? ` · com ${nomeCom(r).join(", ").replace(/, ([^,]*)$/, " e $1")}` : ""}</span></span></li>`).join("")}</ol>` : ""}
   ${titAc.length ? `<p class="small-lead cv-ac">${plural(titAc.length, "título", "títulos")} na divisão de acesso: ${titAc.map(r => `<a href="#/${r.a}/${r.slug}">${esc(r.escola)}, ${anoNum(r.a)}</a>`).join(" · ")}.</p>` : ""}
-  ${filtro ? `<p class="small-lead cv-volta"><a href="#/${tipo}/${s}">← Todos os carnavais de ${esc(v.n)}</a> · <a href="#/escola/${l[0].slug}${SPde(l[0].a) ? "/sp" : ""}">Página da ${esc(nomeEsc)}</a></p>` : ""}
-  <h2 class="hc-tit">${filtro ? "Outras escolas" : "Escolas"}</h2>
-  ${!filtro && escolas.length > 1 ? `<p class="small-lead">Toque numa escola para ver só os carnavais de ${esc(v.n)} nela.</p>` : ""}
-  <ul class="cv-chips">${escolas.map(e => `<li${filtro && e.slug === fEsc && !!e.sp === !!fSp ? ` class="cv-sel"` : ""}><a href="${linkEsc(e)}">${esc(e.nome)}<span>${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</span></a></li>`).join("")}</ul>
+  ${filtro ? "" : `<h2 class="hc-tit">Escolas</h2>
+  <ul class="cv-chips cv-dupla">${escolas.map(e => `<li><a href="#/escola/${e.slug}${e.sp ? "/sp" : ""}">${esc(e.nome)}</a><a class="cv-n" href="${linkEsc(e)}" aria-label="${e.n} ${e.n === 1 ? "carnaval" : "carnavais"} de ${esc(v.n)} na ${esc(e.nome)}">${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</a></li>`).join("")}</ul>`}
   ${parceiros.length ? `<h2 class="hc-tit">${T.parceria}</h2>
   <ul class="cv-chips">${parceiros.map(([c, n]) => `<li><a href="#/${tipo}/${c}">${esc(d.p[c].n)}<span>${n}</span></a></li>`).join("")}</ul>` : ""}
-  <h2 class="hc-tit">${filtro ? `Carnavais na ${esc(nomeEsc)}` : "Todos os carnavais no acervo"}</h2>
-  <p class="small-lead">Do mais recente ao mais antigo, com a colocação quando a apuração está no acervo.</p>
+  <h2 class="hc-tit">${filtro ? `Carnavais na <a href="#/escola/${l[0].slug}${SPde(l[0].a) ? "/sp" : ""}">${esc(nomeEsc)}</a>` : "Todos os carnavais no acervo"}</h2>
+  ${filtro ? "" : `<p class="small-lead">Do mais recente ao mais antigo, com a colocação quando a apuração está no acervo.</p>`}
   <div class="hc cv-lista">${Object.keys(dec).sort((a, b) => b - a).map((k, i) => `<details class="hc-dec"${i < 2 ? " open" : ""}><summary><span>Anos ${k}</span><span class="hc-n">${dec[k].length}</span></summary><ol class="hc-lista">${dec[k].map(linha).join("")}</ol></details>`).join("")}</div>
   <p class="fonte">Fonte: ${T.fonte} (Livros Abre-Alas da LIESA, LIESA Memória, Galeria do Samba e Wikipédia, conforme o ano). Grafias diferentes do mesmo nome foram unificadas; nomes iguais de pessoas diferentes podem aparecer juntos.</p>`;
   window.scrollTo(0, 0);
