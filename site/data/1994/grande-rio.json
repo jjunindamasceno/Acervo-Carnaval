@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Grande Rio",
  "slug": "grande-rio",
  "nomeLivro": "Acadêmicos do Grande Rio",
- "presidente": "Hélio Ribeiro de Oliveira",
+ "presidente": "Jaider Soares",
  "cores": [
   "#0b7a3b",
   "#c8102e",
@@ -688,5 +688,15 @@
   "paginaInicial": 92,
   "paginaFinal": 129,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://drive.google.com/file/d/1AKyGuWC90OSLXEKTcCtvoega-Gnvr8Qz/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 1994, capa da escola (p. 92 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "presidente": true
  }
 }

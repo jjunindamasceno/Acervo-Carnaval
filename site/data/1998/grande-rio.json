@@ -2,7 +2,7 @@
  "nome": "Acadêmicos do Grande Rio",
  "slug": "grande-rio",
  "nomeLivro": "Acadêmicos do Grande Rio",
- "presidente": "Milton Abreu do Nascimento (Milton Perácio)",
+ "presidente": "Hélio Ribeiro de Oliveira",
  "cores": [
   "#0b7a3b",
   "#c8102e",
@@ -404,5 +404,15 @@
   "paginaInicial": 117,
   "paginaFinal": 148,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://drive.google.com/file/d/1-ZnWkblyCM0ZypDvnB_Jv7F1dE96Q7sM/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 1998, capa da escola (p. 117 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "presidente": true
  }
 }

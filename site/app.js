@@ -118,6 +118,7 @@ async function route() {
     else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1], parts[2], parts[3] === "sp") : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
+    else if (parts[0] === "meus-dados") await renderMeusDados();
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
@@ -375,6 +376,55 @@ async function renderLanding(anos) {
 
 /* ---------- Minha escola: a página do torcedor (a escolha fica guardada só neste aparelho) ---------- */
 const MINHA = "aa.minha";
+/* dados da pessoa (escola, álbum, notas de jurado, palpites) ficam no localStorage deste aparelho;
+   ao gravar, pede ao navegador que não os apague sozinho para liberar espaço */
+let firmePedido = false;
+function guardaFirme() { if (firmePedido) return; firmePedido = true; try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
+const ehDadoMeu = k => /^aa\.(minha|vi\.|jurado\.|palpite|tema|rate|voice)/.test(k);
+async function renderMeusDados() {
+  document.title = "Meus dados · Acervo Carnaval"; clearSchoolColors();
+  const chaves = Object.keys(localStorage).filter(ehDadoMeu).sort();
+  let m = null; try { m = JSON.parse(localStorage.getItem(MINHA)); } catch (e) {}
+  const album = chaves.filter(k => k.startsWith("aa.vi.")).reduce((t, k) => { try { return t + JSON.parse(localStorage.getItem(k)).length; } catch (e) { return t; } }, 0);
+  const jur = chaves.filter(k => k.startsWith("aa.jurado.")).map(k => anoNum(k.slice(10)));
+  const palp = chaves.some(k => k.startsWith("aa.palpite"));
+  let firme = null; try { firme = navigator.storage && navigator.storage.persisted ? await navigator.storage.persisted() : null; } catch (e) {}
+  const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  app.innerHTML = `<div class="hero"><p class="crumb"><a href="#/">Início</a></p><h1>Meus dados</h1>
+    <p class="lead">O Acervo não tem cadastro nem senha. O que você escolhe aqui fica guardado <strong>só neste aparelho, neste navegador</strong>: não vai para nenhum servidor e não aparece em outro celular ou computador.</p></div>
+    <section class="md"><h2>O que está guardado aqui</h2><ul class="md-lista">
+      <li><b>Minha escola:</b> ${m && m.n ? esc(m.n) : "nenhuma escolhida"}</li>
+      <li><b>Meu álbum:</b> ${album} desfile${album === 1 ? "" : "s"} marcado${album === 1 ? "" : "s"} como vistos</li>
+      <li><b>Notas de jurado:</b> ${jur.length ? jur.join(", ") : "nenhuma"}</li>
+      <li><b>Palpites:</b> ${palp ? "salvos" : "nenhum"}</li></ul>
+    <p class="md-nota">${firme ? "O navegador confirmou que não vai apagar estes dados sozinho." : "Alguns navegadores apagam dados de sites pouco usados. No iPhone, o Safari pode apagar depois de 7 dias sem abrir o site."} ${instalado ? "" : "Instalar o Acervo na tela inicial (Compartilhar → Adicionar à Tela de Início) deixa os dados mais seguros."} Apagar o histórico ou os dados do navegador também apaga tudo.</p>
+    <h2>Cópia de segurança</h2>
+    <p>Guarde um arquivo com tudo e abra-o em outro aparelho para levar seus dados.</p>
+    <div class="md-acoes"><button type="button" class="pill" data-md-sai ${chaves.length ? "" : "disabled"}>Salvar cópia (arquivo)</button>
+      <label class="pill md-entra">Abrir cópia<input type="file" accept=".json,application/json" data-md-entra hidden></label></div>
+    <p class="md-msg" role="status"></p></section>`;
+  const msg = t => { app.querySelector(".md-msg").textContent = t; };
+  app.onclick = ev => {
+    if (!ev.target.closest("[data-md-sai]")) return;
+    const dados = {}; Object.keys(localStorage).filter(ehDadoMeu).forEach(k => { dados[k] = localStorage.getItem(k); });
+    const blob = new Blob([JSON.stringify({ acervoCarnaval: 1, salvo: new Date().toISOString(), dados }, null, 1)], { type: "application/json" });
+    const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `acervo-carnaval-meus-dados-${new Date().toISOString().slice(0, 10)}.json`;
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    msg("Cópia salva. Guarde o arquivo em um lugar seguro.");
+  };
+  app.querySelector("[data-md-entra]").onchange = async ev => {
+    const f = ev.target.files[0]; if (!f) return;
+    try {
+      const j = JSON.parse(await f.text());
+      if (!j || j.acervoCarnaval !== 1 || typeof j.dados !== "object") throw 0;
+      const ks = Object.keys(j.dados).filter(ehDadoMeu);
+      if (!ks.length) throw 0;
+      if (!confirm(`Trazer ${ks.length} item(ns) desta cópia? O que estiver neste aparelho com o mesmo nome será trocado.`)) return;
+      ks.forEach(k => localStorage.setItem(k, String(j.dados[k]))); guardaFirme();
+      await renderMeusDados(); msg("Pronto: seus dados foram trazidos para este aparelho.");
+    } catch (e) { msg("Este arquivo não é uma cópia do Acervo Carnaval."); }
+  };
+}
 const minhaEscola = () => { try { return JSON.parse(localStorage.getItem(MINHA)); } catch (e) { return null; } };
 async function renderMinha(acao) {
   clearSchoolColors();
@@ -451,7 +501,7 @@ async function renderMinha(acao) {
       sh.disabled = false; sh.innerHTML = rot; return; }
     const b = ev.target.closest("[data-vi]"); if (!b) return;
     const a = b.dataset.vi; vi.has(a) ? vi.delete(a) : vi.add(a); b.setAttribute("aria-pressed", vi.has(a));
-    localStorage.setItem(chaveVi, JSON.stringify([...vi])); app.querySelector(".minha-vi-conta b").textContent = vi.size; };
+    localStorage.setItem(chaveVi, JSON.stringify([...vi])); guardaFirme(); app.querySelector(".minha-vi-conta b").textContent = vi.size; };
   window.scrollTo(0, 0);
 }
 const ICO_CORACAO = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 4.4 2.5h1.6c.8-1.3 2.3-2.5 4.4-2.5 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>`;
@@ -539,7 +589,7 @@ function minhaEscolher(rj, sp, escudoDe) {
     res.innerHTML = q ? `<div class="minha-esc">${todas.filter(e => norm(e.n).includes(q)).slice(0, 40).map(e => bt({ ...e, n: e.n + (e.sp ? " (SP)" : "") })).join("") || `<p class="empty">Nenhuma escola com esse nome no acervo.</p>`}</div>` : ""; };
   app.onclick = ev => { const b = ev.target.closest("[data-esc]"); if (!b || b.classList.contains("brilha")) return;
     const e = todas.find(x => x.s === b.dataset.esc && x.sp === !!b.dataset.sp);
-    localStorage.setItem(MINHA, JSON.stringify({ s: e.s, sp: e.sp, n: e.n }));
+    localStorage.setItem(MINHA, JSON.stringify({ s: e.s, sp: e.sp, n: e.n })); guardaFirme();
     b.classList.add("brilha"); /* um instante de brilho dourado antes de abrir a página */
     setTimeout(() => { if (location.hash === "#/minha-escola") route(); else location.hash = "#/minha-escola"; }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650); };
   window.scrollTo(0, 0);
@@ -784,7 +834,7 @@ const SEMFUNDO = new Set(["uniao-de-marica", "beija-flor", "paraiso-do-tuiuti", 
 const escudoP = (slug, fotos) => SEMFUNDO.has(slug) ? `fotos/palpite/${slug}.webp` : (fotos[slug] || {}).escudo || "";
 const PKEY = "aa.palpite2027";
 const pLoad = () => { try { return JSON.parse(localStorage.getItem(PKEY)) || {}; } catch (e) { return {}; } };
-const pSave = p => localStorage.setItem(PKEY, JSON.stringify(p));
+const pSave = p => { localStorage.setItem(PKEY, JSON.stringify(p)); guardaFirme(); };
 const ordinal = i => `${i + 1}º`;
 /* código curto do palpite para o link: posição de cada escola na lista alfabética de slugs, em base 36 */
 const pCodigo = (st, slugs) => st.top.map(s => slugs.indexOf(s).toString(36)).join("") + "-" + st.cai.map(s => slugs.indexOf(s).toString(36)).join("");
@@ -1542,7 +1592,7 @@ const NOTAS_J = [10, 9.9, 9.8, 9.7, 9.6, 9.5, 9.4, 9.3, 9.2, 9.1, 9];
 const fmtN = v => v.toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const jKey = a => `aa.jurado.${a}`;
 const jLoad = a => { try { return JSON.parse(localStorage.getItem(jKey(a))) || {}; } catch (e) { return {}; } };
-const jSave = (a, d) => localStorage.setItem(jKey(a), JSON.stringify(d));
+const jSave = (a, d) => { localStorage.setItem(jKey(a), JSON.stringify(d)); guardaFirme(); };
 async function renderJurado(verParcial) {
   const [idx, imgs, apu, cl] = await Promise.all([getJSON(`data/${year}/index.json`), getJSON("data/imagens.json"),
     getJSON(`data/${year}/apuracao.json`).catch(() => null), getJSON(`data/${year}/classificacao.json`).catch(() => null)]);

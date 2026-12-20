@@ -1141,3 +1141,6 @@ main{overflow-wrap:break-word}
 .em-esc img{width:78%;height:78%;object-fit:contain}
 .exp-minha-on:has(.em-esc)>span:last-child{padding-right:42px}
 @media (prefers-reduced-motion:reduce){.em-conf i{animation:none;top:auto;bottom:6px}}
+
+/* meus dados */
+.md{max-width:720px;padding:0 0 32px}.md h2{font-size:1.15rem;margin:26px 0 8px}.md-lista{padding-left:1.1em;line-height:1.8}.md-nota{font-size:.88rem;color:var(--muted)}.md-acoes{display:flex;gap:10px;flex-wrap:wrap}.md-entra{cursor:pointer}.md-msg{min-height:1.4em;font-weight:600}

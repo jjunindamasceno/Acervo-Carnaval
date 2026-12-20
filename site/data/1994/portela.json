@@ -2,7 +2,7 @@
  "nome": "Portela",
  "slug": "portela",
  "nomeLivro": "Portela",
- "presidente": "Paulo Miranda",
+ "presidente": "Carlos Teixeira Martins",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -452,5 +452,15 @@
   "paginaInicial": 230,
   "paginaFinal": 262,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://drive.google.com/file/d/1AKyGuWC90OSLXEKTcCtvoega-Gnvr8Qz/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 1994, capa da escola (p. 230 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "presidente": true
  }
 }

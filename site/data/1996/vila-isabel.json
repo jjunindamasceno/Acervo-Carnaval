@@ -2,7 +2,7 @@
  "nome": "Unidos de Vila Isabel",
  "slug": "vila-isabel",
  "nomeLivro": "Unidos de Vila Isabel",
- "presidente": "Olício Alves dos Santos",
+ "presidente": "Valter Lopes de Carvalho",
  "cores": [
   "#ffffff",
   "#1f4fa8"
@@ -306,5 +306,15 @@
   "paginaInicial": 124,
   "paginaFinal": 145,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://drive.google.com/file/d/182br6o2o6Teyli0eGqeOyhvYasINuewR/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 1996, capa da escola (p. 124 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "presidente": true
  }
 }
