@@ -1892,36 +1892,37 @@ async function renderJurado(verParcial) {
 }
 
 /* ---------- Duelo de escolas: duas escolas da mesma cidade, cinco quesitos e uma arte para os stories ---------- */
-const DUELO_PADRAO = { rj: ["portela", "mangueira"], sp: ["vai-vai", "mocidade-alegre"] };
 const ehElite = a => !compIdx(a); /* chave sem prefixo de acesso: grupo principal do ano */
-function dueloDados(A, B, hist, tit, imgs, SP) {
-  const lado = s => {
-    const H = hist[s], l = H.l.filter(r => !r.pv), c = coresDe(s, H.co);
-    const ts = (tit.escolas[s] || []).map(t => t.ano).sort((x, y) => y - x);
+/* D = { rj: {hist, tit}, sp: {hist, tit} }; A e B = "rj:slug" ou "sp:slug" */
+function dueloDados(A, B, D0, imgs) {
+  const lado = k => {
+    const [cid, s] = k.split(":"), SP = cid === "sp", H = D0[cid].hist[s], l = H.l.filter(r => !r.pv), c = coresDe(s, H.co);
+    const ts = (D0[cid].tit.escolas[s] || []).map(t => t.ano).sort((x, y) => y - x);
     const fundo = lum(c[0]) > .6 ? (c.find(x => lum(x) < .6) || "#16140f") : c[0];
     const escudo = Object.keys(imgs).filter(a => RX_CHAVE.test(a) && SPde(a) === SP && (imgs[a][s] || {}).escudo)
       .sort((x, y) => anoNum(y) - anoNum(x)).map(a => imgs[a][s].escudo)[0] || null;
-    return { s, n: H.n, curto: NOME_CURTO[s] || CURTO[s] || H.n, cores: c, fundo, escudo, l,
+    return { k, s, cid, SP, n: H.n, curto: NOME_CURTO[s] || CURTO[s] || H.n, cores: c, fundo, escudo, l,
       titulos: ts.length, ultTit: ts[0] || null,
       podio: l.filter(r => ehElite(r.a) && r.p && r.p <= 3).length,
       elite: l.filter(r => ehElite(r.a)).length };
   };
-  const a = lado(A), b = lado(B);
-  const mb = {}; b.l.forEach(r => { if (r.p) mb[r.a] = r; });
-  const juntos = a.l.filter(r => r.p && mb[r.a] && (mb[r.a].g || "") === (r.g || "")).map(r => [r, mb[r.a]]);
+  const a = lado(A), b = lado(B), mesma = a.cid === b.cid;
+  let juntos = [];
+  if (mesma) { const mb = {}; b.l.forEach(r => { if (r.p) mb[r.a] = r; });
+    juntos = a.l.filter(r => r.p && mb[r.a] && (mb[r.a].g || "") === (r.g || "")).map(r => [r, mb[r.a]]); }
   const fa = juntos.filter(([x, y]) => x.p < y.p).length, fb = juntos.filter(([x, y]) => y.p < x.p).length;
   const ult = juntos.slice().sort((x, y) => anoNum(y[0].a) - anoNum(x[0].a) || compIdx(x[0].a) - compIdx(y[0].a)).slice(0, 5).reverse()
     .map(([x, y]) => ({ a: x.a, pa: x.p, pb: y.p }));
   const linhas = [
-    { r: "Títulos", s: SP ? "no Grupo Especial de São Paulo" : "no Grupo Especial do Rio", va: a.titulos, vb: b.titulos },
-    { r: "Frente a frente", s: "quem ficou à frente no mesmo desfile", va: fa, vb: fb, barra: true },
+    { r: "Títulos", s: mesma ? (a.SP ? "no Grupo Especial de São Paulo" : "no Grupo Especial do Rio") : "no Grupo Especial de cada cidade", va: a.titulos, vb: b.titulos },
+    ...(mesma ? [{ r: "Frente a frente", s: "quem ficou à frente no mesmo desfile", va: fa, vb: fb, barra: true }] : []),
     { r: "Vezes no pódio", s: "entre os 3 primeiros do grupo principal", va: a.podio, vb: b.podio },
     { r: "Carnavais na elite", s: "desfiles no grupo principal", va: a.elite, vb: b.elite },
     { r: "Último título", s: "", va: a.ultTit, vb: b.ultTit, ano: true },
   ];
   let pa = 0, pb = 0;
   linhas.forEach(L => { const x = L.va || 0, y = L.vb || 0; L.win = x > y ? "a" : y > x ? "b" : ""; if (L.win === "a") pa++; else if (L.win === "b") pb++; });
-  return { a, b, linhas, ult, pa, pb, SP };
+  return { a, b, linhas, ult, pa, pb, mesma };
 }
 const clareia = (h, k) => { const n = parseInt(h.slice(1), 16), m = v => Math.round(v + (255 - v) * k); return `rgb(${m(n >> 16)},${m((n >> 8) & 255)},${m(n & 255)})`; };
 /* cor que aparece bem sobre o painel escuro: a mais viva da escola, clareada */
@@ -1954,7 +1955,8 @@ async function desenhaDuelo(D) {
   x.save(); x.translate(CX, 380); x.globalAlpha = .07; x.fillStyle = "#fff";
   for (let k = 0; k < 30; k++) { x.rotate(Math.PI / 15); x.beginPath(); x.moveTo(0, 0); x.lineTo(-45, -1700); x.lineTo(45, -1700); x.closePath(); x.fill(); }
   x.restore();
-  x.fillStyle = OURO; x.fillRect(CX - 3, 0, 6, H);
+  /* fio dourado do meio só onde não há texto: entre o título e o VS e entre o VS e o painel */
+  x.fillStyle = OURO; x.fillRect(CX - 3, 230, 6, 80); x.fillRect(CX - 3, 450, 6, 200);
   x.textAlign = "center";
   /* título */
   x.fillStyle = OURO; espaco("10px"); x.font = `800 30px ${SAN}`; x.fillText("DUELO DE ESCOLAS", CX, 100); espaco("0px");
@@ -2004,7 +2006,7 @@ async function desenhaDuelo(D) {
   /* últimos encontros */
   let y = py + ph + 62;
   if (D.ult.length) {
-    x.fillStyle = OURO; espaco("8px"); x.font = `700 26px ${SAN}`; x.fillText(D.ult.length > 1 ? `ÚLTIMOS ${D.ult.length} ENCONTROS` : "ÚLTIMO ENCONTRO", CX, y); espaco("0px");
+    x.fillStyle = OURO; espaco("8px"); x.font = `700 26px ${SAN}`; x.fillText(D.ult.length > 1 ? `ÚLTIMOS ${D.ult.length} DESFILES` : "ÚLTIMO DESFILE", CX, y); espaco("0px");
     const n = D.ult.length, gap = 16, bw = (W - 128 - gap * 4) / 5, tot = n * bw + (n - 1) * gap; let bx = CX - tot / 2; y += 24;
     D.ult.forEach(u => {
       x.fillStyle = "rgba(8,14,40,.62)"; x.beginPath(); x.roundRect(bx, y, bw, 124, 26); x.fill(); x.strokeStyle = "rgba(255,255,255,.15)"; x.stroke();
@@ -2014,7 +2016,7 @@ async function desenhaDuelo(D) {
       x.fillStyle = OURO; if (u.pa < u.pb) x.fillRect(s, y + 102, wa, 5); else if (u.pb < u.pa) x.fillRect(s + wa + g2, y + 102, wb, 5);
       x.textAlign = "center"; bx += bw + gap; });
     y += 124 + 70;
-  } else y += 20;
+  } else y = Math.round((py + ph + H - 230) / 2) - 70; /* sem desfiles em comum: placar no meio do espaço livre */
   /* placar */
   x.fillStyle = OURO; espaco("8px"); x.font = `700 26px ${SAN}`; x.fillText("PLACAR DO DUELO", CX, y); espaco("0px");
   y += 128; x.font = `800 130px ${SER}`;
@@ -2032,43 +2034,64 @@ async function desenhaDuelo(D) {
 }
 async function renderDuelo(p1, p2, p3) {
   clearSchoolColors();
-  const SP = p3 === "sp" || (p1 === "sp" && !p2), cid = SP ? "sp" : "rj";
-  const [hist, tit, imgs] = await Promise.all([getJSON(`data/historico-${cid}.json`), getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json")]);
-  /* só escolas que já desfilaram no grupo principal */
-  const opcoes = Object.entries(hist).filter(([, h]) => h.l.some(r => !r.pv && ehElite(r.a))).map(([s, h]) => [s, h.n]).sort((a, b) => a[1].localeCompare(b[1]));
-  const ok = s => s && hist[s] && opcoes.some(o => o[0] === s);
-  let A = p1 !== "sp" && ok(p1) ? p1 : null, B = ok(p2) ? p2 : null;
-  if (!A) { const m = minhaEscola(); A = m && !!m.sp === SP && ok(m.s) ? m.s : DUELO_PADRAO[cid][0]; }
-  if (!B || B === A) B = DUELO_PADRAO[cid].find(s => s !== A);
-  const D = dueloDados(A, B, hist, tit, imgs, SP), sfx = SP ? "/sp" : "";
-  document.title = `${D.a.curto} x ${D.b.curto} · Duelo de escolas · Acervo Carnaval`;
-  const sel = (nome, v) => `<select data-duelo="${nome}" aria-label="${nome === "a" ? "Primeira escola" : "Segunda escola"}">${opcoes.map(([s, n]) => `<option value="${s}"${s === v ? " selected" : ""}>${esc(n)}</option>`).join("")}</select>`;
-  const resumo = `${D.a.n} ${D.pa} × ${D.pb} ${D.b.n}. ` + D.linhas.map(L => `${L.r}: ${L.va ?? "nenhum"} a ${L.vb ?? "nenhum"}`).join("; ") + ".";
+  const [hrj, hsp, trj, tsp, imgs] = await Promise.all([getJSON("data/historico-rj.json"), getJSON("data/historico-sp.json"),
+    getJSON("data/titulos.json"), getJSON("data/titulos-sp.json"), getJSON("data/imagens.json")]);
+  const D0 = { rj: { hist: hrj, tit: trj }, sp: { hist: hsp, tit: tsp } };
+  /* só escolas que já desfilaram no grupo principal; Rio primeiro, cada estado em ordem alfabética */
+  const opcoes = ["rj", "sp"].flatMap(cid => Object.entries(D0[cid].hist).filter(([, h]) => h.l.some(r => !r.pv && ehElite(r.a)))
+    .map(([s, h]) => ({ k: `${cid}:${s}`, cid, n: h.n })).sort((a, b) => a.n.localeCompare(b.n, "pt")));
+  const ok = k => opcoes.some(o => o.k === k);
+  /* endereço antigo (#/duelo/a/b[/sp]) ainda funciona */
+  let A = p1, B = p2;
+  if (A && !A.includes(":") && A !== "-") { const c = p3 === "sp" ? "sp" : "rj"; A = `${c}:${A}`; B = B && `${c}:${B}`; }
+  A = ok(A) ? A : null; B = ok(B) && B !== A ? B : null;
+  const uf = cid => `<span class="uf uf-${cid}">${cid.toUpperCase()}</span>`;
+  const rot = k => { const o = opcoes.find(x => x.k === k); return o ? `${uf(o.cid)}<span>${esc(o.n)}</span>` : `<span class="dp-vazio">Escolher escola</span>`; };
+  const lista = lado => `<div class="dp-lista" data-lista="${lado}" hidden><input type="search" placeholder="Buscar escola" aria-label="Buscar escola" data-dp-busca>
+    ${["rj", "sp"].map(cid => `<p class="dp-grupo">${cid === "rj" ? "Rio de Janeiro" : "São Paulo"}</p>${opcoes.filter(o => o.cid === cid).map(o =>
+      `<button type="button" data-dp="${lado}|${o.k}" data-nome="${esc(o.n.toLowerCase())}"${o.k === (lado === "a" ? B : A) ? " disabled" : ""}${o.k === (lado === "a" ? A : B) ? ' aria-current="true"' : ""}>${uf(cid)}<span>${esc(o.n)}</span></button>`).join("")}`).join("")}</div>`;
+  const D = A && B ? dueloDados(A, B, D0, imgs) : null;
+  document.title = D ? `${D.a.curto} x ${D.b.curto} · Duelo de escolas · Acervo Carnaval` : "Duelo de escolas · Acervo Carnaval";
+  const resumo = D ? `${D.a.n} ${D.pa} × ${D.pb} ${D.b.n}. ` + D.linhas.map(L => `${L.r}: ${L.va ?? "nenhum"} a ${L.vb ?? "nenhum"}`).join("; ") + "." : "";
   app.innerHTML = `
   <section class="duelo">
     <p class="label">Duelo de escolas</p>
     <h1 class="duelo-h">Qual é a maior?</h1>
-    <p class="small-lead">Escolha duas escolas ${SP ? "de São Paulo" : "do Rio"} e compare cinco quesitos. Quem vence mais quesitos leva o duelo.</p>
-    <div class="duelo-cid"><a href="#/duelo" aria-current="${!SP}">Rio de Janeiro</a><a href="#/duelo/sp" aria-current="${SP}">São Paulo</a></div>
-    <div class="duelo-sel">${sel("a", A)}<b>VS</b>${sel("b", B)}</div>
-    <figure class="duelo-arte"><div class="duelo-carrega">Montando a arte…</div><img alt="${esc(resumo)}" hidden></figure>
+    <p class="small-lead">Escolha duas escolas, do Rio ou de São Paulo, e compare os quesitos. Quem vence mais quesitos leva o duelo.</p>
+    <div class="duelo-sel">
+      <div class="dp"><button type="button" class="dp-bt" data-dp-abre="a" aria-expanded="false">${rot(A)}</button></div>
+      <b>VS</b>
+      <div class="dp"><button type="button" class="dp-bt" data-dp-abre="b" aria-expanded="false">${rot(B)}</button></div>
+    </div>
+    ${lista("a")}${lista("b")}
+    ${D ? `<figure class="duelo-arte"><div class="duelo-carrega">Montando a arte…</div><img alt="${esc(resumo)}" hidden></figure>
     <p class="duelo-acoes"><button type="button" class="minha-share" data-duelo-share disabled>${ICO_CORACAO} Compartilhar nos stories</button></p>
-    <p class="small-lead duelo-nota">Contas feitas com os resultados do acervo. "Frente a frente" compara as colocações quando as duas desfilaram no mesmo grupo e no mesmo ano. Títulos, pódio e carnavais na elite contam só o grupo principal.</p>
+    <p class="small-lead duelo-nota">Contas feitas com os resultados do acervo. ${D.mesma ? `"Frente a frente" compara as colocações quando as duas desfilaram no mesmo grupo e no mesmo ano. ` : "Escolas de cidades diferentes nunca disputaram o mesmo desfile, então o duelo fica sem o frente a frente. "}Títulos, pódio e carnavais na elite contam só o grupo principal de cada cidade.</p>`
+    : `<p class="duelo-vazio">Escolha as duas escolas para montar o duelo.</p>`}
   </section>`;
-  const blob = await desenhaDuelo(D).catch(er => { console.error(er); return null; });
+  const vai = (a, b) => { location.hash = `#/duelo/${a || "-"}${b ? "/" + b : ""}`; };
+  app.oninput = ev => { const q = ev.target.closest("[data-dp-busca]"); if (!q) return; const t = q.value.trim().toLowerCase();
+    q.parentElement.querySelectorAll("[data-dp]").forEach(b => { b.hidden = t && !b.dataset.nome.includes(t); }); };
+  let blob = null;
+  app.onclick = async ev => {
+    const ab = ev.target.closest("[data-dp-abre]");
+    if (ab) { const l = app.querySelector(`[data-lista="${ab.dataset.dpAbre}"]`), abrir = l.hidden;
+      app.querySelectorAll(".dp-lista").forEach(x => { x.hidden = true; }); app.querySelectorAll("[data-dp-abre]").forEach(x => x.setAttribute("aria-expanded", "false"));
+      if (abrir) { l.hidden = false; ab.setAttribute("aria-expanded", "true"); const q = l.querySelector("input"); q.value = ""; l.querySelectorAll("[data-dp]").forEach(b => { b.hidden = false; }); }
+      return; }
+    const es = ev.target.closest("[data-dp]");
+    if (es) { const [lado, k] = es.dataset.dp.split("|"); lado === "a" ? vai(k, B) : vai(A, k); return; }
+    const sh = ev.target.closest("[data-duelo-share]"); if (!sh || !blob) return;
+    const nome = `duelo-${D.a.s}-x-${D.b.s}.png`, file = new File([blob], nome, { type: "image/png" });
+    const txt = `${D.a.curto} x ${D.b.curto}: qual é a maior? Monte o seu duelo: ${location.origin}${location.pathname}#/duelo/${A}/${B}`;
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text: txt, title: "Duelo de escolas" }); } catch (er) {} }
+    else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); } };
+  if (!D) return;
+  blob = await desenhaDuelo(D).catch(er => { console.error(er); return null; });
   const img = app.querySelector(".duelo-arte img"), car = app.querySelector(".duelo-carrega");
   if (!img) return;
   if (blob) { img.src = URL.createObjectURL(blob); img.hidden = false; car.remove(); app.querySelector("[data-duelo-share]").disabled = false; }
   else car.textContent = "Não foi possível montar a arte neste aparelho.";
-  app.onchange = ev => { const s = ev.target.closest("[data-duelo]"); if (!s) return;
-    let a = app.querySelector('[data-duelo="a"]').value, b = app.querySelector('[data-duelo="b"]').value;
-    if (a === b) { if (s.dataset.duelo === "a") b = B; else a = A; }
-    location.hash = `#/duelo/${a}/${b}${sfx}`; };
-  app.onclick = async ev => { const sh = ev.target.closest("[data-duelo-share]"); if (!sh || !blob) return;
-    const nome = `duelo-${A}-x-${B}.png`, file = new File([blob], nome, { type: "image/png" });
-    const txt = `${D.a.curto} x ${D.b.curto}: qual é a maior? Monte o seu duelo: ${location.origin}${location.pathname}#/duelo/${A}/${B}${sfx}`;
-    if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text: txt, title: "Duelo de escolas" }); } catch (er) {} }
-    else { const a = document.createElement("a"); a.href = img.src; a.download = nome; document.body.appendChild(a); a.click(); a.remove(); } };
 }
 async function renderEstatisticas() {
   /* tudo num arquivo pequeno (tools/estatisticas.py): campeãs, títulos, nome, cores e miniatura do escudo */
@@ -2523,7 +2546,7 @@ async function renderPessoa(tipo, s, fEsc, fSp) {
     <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${r.slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(r.escola)}${cidades.length > 1 ? ` · ${cidadeDe(r.a).nome}` : ""}${nomeCom(r).length ? ` · com ${nomeCom(r).join(", ").replace(/, ([^,]*)$/, " e $1")}` : ""}</span></span></li>`).join("")}</ol>` : ""}
   ${titAc.length ? `<p class="small-lead cv-ac">${plural(titAc.length, "título", "títulos")} na divisão de acesso: ${titAc.map(r => `<a href="#/${r.a}/${r.slug}">${esc(r.escola)}, ${anoNum(r.a)}</a>`).join(" · ")}.</p>` : ""}
   ${filtro ? "" : `<h2 class="hc-tit">Escolas</h2>
-  <ul class="cv-chips cv-dupla">${escolas.map(e => `<li><a href="#/escola/${e.slug}${e.sp ? "/sp" : ""}">${esc(e.nome)}</a><a class="cv-n" href="${linkEsc(e)}" aria-label="${e.n} ${e.n === 1 ? "carnaval" : "carnavais"} de ${esc(v.n)} na ${esc(e.nome)}">${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</a></li>`).join("")}</ul>`}
+  <ul class="cv-chips cv-dupla">${escolas.map(e => `<li><a href="${linkEsc(e)}" aria-label="${e.n} ${e.n === 1 ? "carnaval" : "carnavais"} de ${esc(v.n)} na ${esc(e.nome)}">${esc(e.nome)}<span class="cv-n">${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</span></a></li>`).join("")}</ul>`}
   ${parceiros.length ? `<h2 class="hc-tit">${T.parceria}</h2>
   <ul class="cv-chips">${parceiros.map(([c, n]) => `<li><a href="#/${tipo}/${c}">${esc(d.p[c].n)}<span>${n}</span></a></li>`).join("")}</ul>` : ""}
   <h2 class="hc-tit">${filtro ? `Carnavais na <a href="#/escola/${l[0].slug}${SPde(l[0].a) ? "/sp" : ""}">${esc(nomeEsc)}</a>` : "Todos os carnavais no acervo"}</h2>
