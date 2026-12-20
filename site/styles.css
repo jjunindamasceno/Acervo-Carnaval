@@ -1244,3 +1244,6 @@ main{overflow-wrap:break-word}
 .not-esc{display:inline-flex;align-items:center;gap:5px}.not-esc img{width:18px;height:18px;object-fit:contain}
 .not-rodape{margin-top:24px;font-size:.8rem}
 .not-outros{margin:6px 0 0;font-size:.8rem;color:var(--muted)}
+.not-estado{font-family:var(--serif);font-size:1.45rem;margin:28px 0 10px;display:flex;align-items:baseline;gap:10px}.not-estado small{font-family:var(--sans);font-size:.8rem;font-weight:500;color:var(--muted)}
+.not-filtros .pill small{opacity:.6;font-size:.78em;margin-left:2px}
+.not-uf{display:inline-block;margin-left:4px;font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--ink,inherit)}

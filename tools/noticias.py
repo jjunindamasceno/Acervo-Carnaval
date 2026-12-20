@@ -113,6 +113,59 @@ def escolas():
             break
     return out
 
+
+# ---------- estado de cada notícia ----------
+# palavras do título/resumo/veículo que indicam o estado (sem acento, minúsculas)
+UF_PISTAS = [
+    ("RJ", r"sapucai|liesa|riotur|rio carnaval|rio de janeiro|\brio\b|carioca|niteroi|intendente magalhaes|copacabana|marica|campos dos goytacazes|\bcampos\b|serie ouro|liga-?rj|cavaliere|baixada fluminense|fluminense|nilopolis|duque de caxias|sao goncalo|petropolis|cabo frio|ururau|abih-rj|\brj\b"),
+    ("SP", r"anhembi|sao paulo|paulist|liga-?sp|ligasp|uesp|\bsp\b|santos|guaruja|campinas|sorocaba|ribeirao preto|sao jose do rio preto|guaratingueta|jundiai|sasp|adesp|camisa verde"),
+    ("SC", r"santa catarina|\bsc\b|florianopolis|joinville|joacaba|laguna|balneario camboriu|criciuma|itajai|notisul|visor noticias|clicsc"),
+    ("RS", r"rio grande do sul|porto alegre|uruguaiana|alegrete|pelotas|\brs\b|porto seco"),
+    ("ES", r"espirito santo|carnaval de vitoria|folha vitoria|sambao do povo|vila velha|\(es\)"),
+    ("MG", r"minas gerais|belo horizonte|tres coracoes|tricordiana|juiz de fora|uberlandia|ouro preto|\bmg\b"),
+    ("AM", r"amazonas|manaus|maues|parintins"),
+    ("PA", r"estado do para|belem|quem sao eles|\(pa\)"),
+    ("PI", r"piaui|teresina"),
+    ("MS", r"mato grosso do sul|campo grande|corumba|lienca"),
+    ("MT", r"mato grosso|cuiaba|cuiabana|estadao mt"),
+    ("RO", r"rondonia|porto velho"),
+    ("BA", r"bahia|salvador|baiano|baiana"),
+    ("PE", r"pernambuco|recife|olinda"),
+    ("DF", r"distrito federal|brasilia"),
+    ("GO", r"goias|goiania"),
+    ("PR", r"\bparana\b|curitiba|paranagua"),
+    ("TO", r"tocantins"),
+    ("CE", r"\bceara\b|fortaleza \(ce\)"),
+    ("MA", r"maranhao|sao luis"),
+    ("PB", r"paraiba|joao pessoa"),
+    ("RN", r"rio grande do norte|\(rn\)"),
+    ("AL", r"alagoas|maceio"),
+    ("SE", r"sergipe|aracaju"),
+    ("AP", r"amapa|macapa"),
+    ("RR", r"roraima"),
+    ("AC", r"\bacre\b|rio branco"),
+    ("EX", r"portugal|lisboa|coimbra|mealhada|ovar|torres vedras|estarreja|japao|toquio|uruguai|montevideu|argentina|europa"),
+]
+UF_RX = [(u, re.compile(r)) for u, r in UF_PISTAS]
+
+def estado(tit, res, fonte, esc):
+    if any(k.endswith("|sp") for k in esc): return "SP"
+    if esc: return "RJ"
+    txt = sem_acento(tit + " " + res)
+    # o lugar citado no texto vale mais que o nome do veículo; outros estados antes de RJ/SP
+    # (ex.: "Da Sapucaí a Salvador" é notícia da Bahia), exceto quando só o veículo dá a pista
+    achados = [u for u, rx in UF_RX if rx.search(txt)]
+    fora = [u for u in achados if u not in ("RJ", "SP")]
+    if fora and not (len(achados) > 1 and "EX" in fora and len(fora) == 1 and ("RJ" in achados or "SP" in achados)):
+        return fora[-1] if len(fora) > 1 and fora[0] == "EX" else fora[0]
+    if achados: return achados[0]
+    f = sem_acento(fonte)
+    if f in ("o dia", "o globo", "extra", "diario do rio", "o fluminense", "diario carioca", "meia hora"): return "RJ"
+    if f in ("folha de s.paulo", "agora sao paulo", "veja sao paulo", "estadao"): return "SP"
+    for u, rx in UF_RX:
+        if rx.search(f): return u
+    return ""
+
 def main():
     ESC = escolas()
     limite = datetime.now(timezone.utc) - timedelta(days=DIAS)
@@ -133,7 +186,7 @@ def main():
                     tit = tit[: -len(fonte) - 3].strip()
                 fonte = re.sub(r"[\s|·–-]+$", "", fonte)
                 fonte = {"srzd": "SRZD", "g1": "g1", "o globo": "O Globo"}.get(fonte.lower(), fonte)
-            if not tit or not link.startswith("http"):
+            if not tit or not link.startswith("http") or urllib.parse.urlparse(link).path.strip("/") == "":
                 continue
             d = data(it)
             if not d or d < limite:
@@ -150,7 +203,7 @@ def main():
             # SP: só marca escola paulista se o texto fala de São Paulo (evita "Mocidade" etc.)
             esc = [k for k in esc if not k.endswith("|sp") or re.search(r"sao paulo|anhembi|paulist|liga ?sp|sp\b", txt) or len(sem_acento(ESC[k]["nome"])) > 12]
             itens.append({"t": tit, "u": link, "f": fonte or "—", "d": d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
-                          "r": res, "e": esc[:3]})
+                          "r": res, "e": esc[:3], "uf": estado(tit, res, fonte, esc)})
     itens.sort(key=lambda x: (x["f"] in ("Carnavalesco", "SRZD", "g1"), x["d"]), reverse=True)  # fontes diretas primeiro na fusão
     # mesma notícia em vários veículos: fica uma, com os outros em "também em"
     pal = lambda t: {w for w in re.findall(r"\w{4,}", sem_acento(t))}

@@ -546,8 +546,11 @@ async function hojeNaHistoria() {
   box.hidden = false;
 }
 /* ---------- notícias da semana (manchetes de feeds públicos, com link para o site original) ---------- */
-const NOT_CIDADE = (n, i) => i.e.some(k => k.endsWith("|sp")) ? "sp" : i.e.length ? "rj"
-  : /anhembi|s[ãa]o paulo|paulist|liga ?sp/i.test(i.t + " " + i.r) ? "sp" : /sapuca[íi]|liesa|rio de janeiro|s[ée]rie ouro|\brio\b/i.test(i.t + " " + i.r) ? "rj" : "";
+const UF_NOME = { RJ: "Rio de Janeiro", SP: "São Paulo", AC: "Acre", AL: "Alagoas", AP: "Amapá", AM: "Amazonas", BA: "Bahia", CE: "Ceará", DF: "Distrito Federal", ES: "Espírito Santo", GO: "Goiás", MA: "Maranhão", MT: "Mato Grosso", MS: "Mato Grosso do Sul", MG: "Minas Gerais", PA: "Pará", PB: "Paraíba", PR: "Paraná", PE: "Pernambuco", PI: "Piauí", RN: "Rio Grande do Norte", RS: "Rio Grande do Sul", RO: "Rondônia", RR: "Roraima", SC: "Santa Catarina", SE: "Sergipe", TO: "Tocantins", EX: "Exterior" };
+/* grupo de cada notícia: rj, sp, outros (demais estados e exterior) ou geral (sem lugar definido) */
+const notUF = i => i.uf != null ? i.uf : i.e.some(k => k.endsWith("|sp")) ? "SP" : i.e.length ? "RJ" : "";
+const notGrupo = i => { const u = notUF(i); return u === "RJ" ? "rj" : u === "SP" ? "sp" : u ? "outros" : "geral"; };
+const NOT_GRUPOS = [["rj", "Rio de Janeiro"], ["sp", "São Paulo"], ["outros", "Outros estados"], ["geral", "Carnaval em geral"]];
 const notData = d => new Date(d.replace("Z", ":00Z"));
 const notHora = d => notData(d).toLocaleTimeString("pt-BR", { hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" });
 function notDia(d) {
@@ -563,7 +566,7 @@ async function noticiasInicio() {
   const minha = notMinha();
   const top = [...N.itens.filter(i => minha && i.e.includes(minha)).slice(0, 1), ...N.itens].filter((x, k, a) => a.indexOf(x) === k).slice(0, 3);
   box.innerHTML = `<p class="hoje-k">Notícias da semana</p>
-    <ul>${top.map(i => `<li><span class="not-q">${esc(notDia(i.d))}<small>${esc(i.f)}</small></span><span class="not-t">${minha && i.e.includes(minha) ? `<em>Sua escola</em>` : ""}${notLinkExt(i, esc(i.t) + ` <span class="not-ext" aria-label="(abre o site da notícia)">↗</span>`)}</span></li>`).join("")}</ul>
+    <ul>${top.map(i => `<li><span class="not-q">${esc(notDia(i.d))}<small>${esc(i.f)}${notUF(i) ? ` · ${notUF(i) === "EX" ? "Exterior" : notUF(i)}` : ""}</small></span><span class="not-t">${minha && i.e.includes(minha) ? `<em>Sua escola</em>` : ""}${notLinkExt(i, esc(i.t) + ` <span class="not-ext" aria-label="(abre o site da notícia)">↗</span>`)}</span></li>`).join("")}</ul>
     <a class="not-mais" href="#/noticias">Ver todas as ${N.itens.length} notícias da semana <span aria-hidden="true">→</span></a>`;
   box.hidden = false;
 }
@@ -573,11 +576,15 @@ async function renderNoticias(filtro) {
   const N = await getJSON("data/noticias.json").catch(() => null);
   if (!N || !N.itens || !N.itens.length) { app.innerHTML = `<section class="welcome"><h1>Notícias da semana</h1><p class="muted">Ainda não há notícias coletadas. Volte mais tarde.</p><p><a href="#/">← Início</a></p></section>`; return; }
   const minha = notMinha();
-  const F = [["", "Todas"], ["rj", "Rio de Janeiro"], ["sp", "São Paulo"]];
+  const cont = g => N.itens.filter(i => notGrupo(i) === g).length;
+  const F = [["", "Todas"], ...NOT_GRUPOS.filter(([k]) => cont(k))];
   if (minha && N.itens.some(i => i.e.includes(minha))) F.push(["minha", "Sua escola"]);
   const f = F.some(([k]) => k === (filtro || "")) ? (filtro || "") : "";
-  const ls = N.itens.filter(i => !f || (f === "minha" ? i.e.includes(minha) : NOT_CIDADE(N, i) === f));
-  const dias = []; ls.forEach(i => { const d = notDia(i.d); let g = dias.find(x => x.d === d); if (!g) dias.push(g = { d, ls: [] }); g.ls.push(i); });
+  /* "Todas": uma seção por estado; filtro de um estado (ou sua escola): separado por dia */
+  const blocos = [];
+  const porDia = (ls, tituloEstado) => { const out = []; ls.forEach(i => { const d = notDia(i.d); let g = out.find(x => x.d === d); if (!g) out.push(g = { d, ls: [] }); g.ls.push(i); }); return out; };
+  if (!f) NOT_GRUPOS.forEach(([k, l]) => { const ls = N.itens.filter(i => notGrupo(i) === k); if (ls.length) blocos.push({ estado: l, k, ls }); });
+  else { const ls = N.itens.filter(i => f === "minha" ? i.e.includes(minha) : notGrupo(i) === f); porDia(ls).forEach(g => blocos.push({ dia: g.d, ls: g.ls })); }
   const escChip = k => { const e = N.escolas[k]; if (!e) return ""; return `<a class="not-esc" href="#/escola/${k.replace("|", "/")}">${e.i ? `<img src="${esc(e.i)}" alt="" loading="lazy">` : ""}${esc(e.n)} no Acervo</a>`; };
   const at = notData(N.atualizado);
   app.innerHTML = `
@@ -586,16 +593,16 @@ async function renderNoticias(filtro) {
     <h1>Notícias da semana</h1>
     <p class="muted">As manchetes sobre carnaval e escolas de samba publicadas nos últimos 7 dias. Toque no título para ler a notícia completa no site que a publicou. Quando a notícia cita uma escola, o atalho leva à página dela aqui no Acervo.</p>
   </section>
-  <nav class="not-filtros" aria-label="Filtrar notícias">${F.map(([k, l]) => `<a href="#/noticias${k ? "/" + k : ""}" class="pill${k === f ? " on" : ""}">${l}</a>`).join("")}</nav>
-  ${dias.length ? dias.map(g => `<h2 class="not-dia">${esc(g.d)}</h2>
+  <nav class="not-filtros" aria-label="Notícias por estado">${F.map(([k, l]) => `<a href="#/noticias${k ? "/" + k : ""}" class="pill${k === f ? " on" : ""}">${l}${k && k !== "minha" ? ` <small>${cont(k)}</small>` : ""}</a>`).join("")}</nav>
+  ${blocos.length ? blocos.map(g => `${g.estado ? `<h2 class="not-estado">${esc(g.estado)} <small>${g.ls.length} notícia${g.ls.length === 1 ? "" : "s"}</small></h2>` : `<h2 class="not-dia">${esc(g.dia)}</h2>`}
   <ul class="not-lista">${g.ls.map(i => `<li class="not-item${minha && i.e.includes(minha) ? " not-sua" : ""}">
     ${i.e[0] && N.escolas[i.e[0]] && N.escolas[i.e[0]].i ? `<img class="not-escudo" src="${esc(N.escolas[i.e[0]].i)}" alt="" loading="lazy">` : `<span class="not-escudo not-sem" aria-hidden="true"></span>`}
-    <div><p class="not-meta"><b>${esc(i.f)}</b> · ${notHora(i.d)}</p>
+    <div><p class="not-meta"><b>${esc(i.f)}</b> · ${f ? "" : esc(notDia(i.d)) + ", "}${notHora(i.d)}${notGrupo(i) === "outros" ? ` <span class="not-uf">${esc(UF_NOME[notUF(i)] || notUF(i))}</span>` : ""}</p>
       <h3>${notLinkExt(i, esc(i.t))}</h3>
       ${i.r ? `<p class="not-res">${esc(i.r)}</p>` : ""}
       <p class="not-acoes">${notLinkExt(i, `Ler a notícia completa${i.f === "—" ? "" : " em " + esc(i.f)} <span aria-hidden="true">↗</span>`)}${i.e.map(escChip).join("")}</p>
       ${i.o && i.o.length ? `<p class="not-outros">Também em: ${i.o.map(o => `<a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.f)}</a>`).join(", ")}</p>` : ""}</div></li>`).join("")}</ul>`).join("")
-    : `<p class="muted">Nenhuma notícia neste filtro nesta semana.</p>`}
+    : `<p class="muted">Nenhuma notícia aqui nesta semana.</p>`}
   <p class="not-rodape muted">Manchetes reunidas automaticamente toda segunda, quarta e sábado, de ${esc((N.origens || N.fontes).join(", "))}${N.origens ? ` (${N.fontes.length} veículos nesta semana)` : ""}. Os links do Google Notícias passam pelo Google antes de abrir o site do veículo. Os textos e os direitos pertencem a cada veículo; o Acervo mostra só o título, um resumo curto do próprio feed e o link. Atualizado em ${at.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}, às ${notHora(N.atualizado)}.</p>`;
   window.scrollTo(0, 0);
 }
