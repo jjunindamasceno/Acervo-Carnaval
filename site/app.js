@@ -620,7 +620,7 @@ async function renderNoticias(filtro) {
       <p class="not-acoes">${notLinkExt(i, `Ler a notícia completa${i.f === "—" ? "" : " em " + esc(i.f)} <span aria-hidden="true">↗</span>`)}</p>
       ${i.o && i.o.length ? `<p class="not-outros">Também em: ${i.o.map(o => `<a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.f)}</a>`).join(", ")}</p>` : ""}</div></li>`).join("")}</ul>`).join("")
     : `<p class="muted">Nenhuma notícia aqui nesta semana.</p>`}
-  <p class="not-rodape muted">Manchetes reunidas automaticamente toda segunda, quarta e sábado, de ${esc((N.origens || N.fontes).join(", "))}${N.origens ? ` (${N.fontes.length} veículos nesta semana)` : ""}. Os links do Google Notícias passam pelo Google antes de abrir o site do veículo. Os textos e os direitos pertencem a cada veículo; o Acervo mostra só o título, um resumo curto do próprio feed e o link. Atualizado em ${at.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}, às ${notHora(N.atualizado)}.</p>`;
+  <p class="not-rodape muted">Manchetes reunidas automaticamente todos os dias, de ${esc((N.origens || N.fontes).join(", "))}${N.origens ? ` (${N.fontes.length} veículos nesta semana)` : ""}. Os links do Google Notícias passam pelo Google antes de abrir o site do veículo. Os textos e os direitos pertencem a cada veículo; o Acervo mostra só o título, um resumo curto do próprio feed e o link. Atualizado em ${at.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}, às ${notHora(N.atualizado)}.</p>`;
   window.scrollTo(0, 0);
 }
 /* dados da pessoa (escola, álbum, notas de jurado, palpites) ficam no localStorage deste aparelho;

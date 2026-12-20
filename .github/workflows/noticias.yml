@@ -3,7 +3,7 @@ name: Notícias da semana
 # para a notícia original) em site/data/noticias.json e republica o site.
 on:
   schedule:
-    - cron: "47 11 * * 1,3,6"   # segunda, quarta e sábado, 8h47 em Brasília
+    - cron: "47 11 * * *"   # todos os dias, 8h47 em Brasília
   workflow_dispatch:
 permissions:
   contents: write

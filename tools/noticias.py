@@ -7,7 +7,7 @@ original. Nada do texto completo é copiado. Liga cada notícia à escola citada
 o nome aparece no título ou no resumo.
 
 Uso: python3 tools/noticias.py [site]
-Roda no GitHub Actions (noticias.yml) segunda, quarta e sábado.
+Roda no GitHub Actions (noticias.yml) todos os dias.
 """
 import email.utils, html, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
