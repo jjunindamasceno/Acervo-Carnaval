@@ -114,6 +114,7 @@ async function route() {
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
     else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1], parts[2], parts[3] === "sp") : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
+    else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
@@ -272,7 +273,7 @@ const RX_CHAVE = /^(sp-(a1-)?|ouro-)?\d{4}$/;
 const trilhaAno = (a, link = true) => `<a href="#/">Acervo</a> › <a href="#/${cidadeDe(a).slug}">${cidadeDe(a).nome}</a> › ${compIdx(a) ? `${esc(compDe(a).nome)} › ` : ""}${link ? `<a href="#/${a}">${anoNum(a)}</a>` : anoNum(a)}`;
 
 /* serpentinas em movimento contínuo + confetes caindo */
-function festa() {
+function festa(cs) {
   const ondas = [["#d6a419", 70, 9, 300, 26], ["#d6457a", 86, 8, 300, 34], ["#2457c5", 48, 10, 300, 30], ["#0e8a4f", 100, 7, 300, 40]];
   const onda = ([cor, base, amp, per, dur], k) => {
     let d = "";
@@ -282,7 +283,8 @@ function festa() {
     }
     return `<g class="onda" style="--per:-${per}px;animation-duration:${dur}s;${k % 2 ? "animation-direction:reverse;" : ""}"><path d="${d}" stroke="${cor}"/></g>`;
   };
-  const cores = ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e"];
+  const cores = cs || ["#d6a419", "#d6457a", "#2457c5", "#0e8a4f", "#c8102e"];
+  if (cs) ondas.forEach((o, i) => { o[0] = cs[i % cs.length]; });
   let conf = "";
   for (let i = 0; i < 24; i++) {
     const r = (n) => Math.random() * n;
@@ -331,6 +333,7 @@ async function renderLanding(anos) {
   ${ult}
   <h2 class="label inicio-sec">Explore</h2>
   <nav class="explore">
+    <a href="#/minha-escola" class="exp-minha"><b>Minha escola</b><span>${(() => { const m = minhaEscola(); return m && m.n ? esc(m.n) : "A página da sua escola do coração"; })()}</span></a>
     <a href="#/estatisticas"><b>Estatísticas</b><span>Quem mais venceu</span></a>
     <a href="#/palpite/rj"><b>Bolão 2027</b><span>Faça seus palpites</span></a>
     <a href="#/julgamento"><b>Julgamento</b><span>Quesitos e notas</span></a>
@@ -360,6 +363,98 @@ async function renderLanding(anos) {
       <span class="arrow" aria-hidden="true">→</span>
     </a>
   </section>`;
+  window.scrollTo(0, 0);
+}
+
+/* ---------- Minha escola: a página do torcedor (a escolha fica guardada só neste aparelho) ---------- */
+const MINHA = "aa.minha";
+const minhaEscola = () => { try { return JSON.parse(localStorage.getItem(MINHA)); } catch (e) { return null; } };
+async function renderMinha(acao) {
+  clearSchoolColors();
+  const [rj, sp, imgs] = await Promise.all([getJSON("data/historico-rj.json"), getJSON("data/historico-sp.json"), getJSON("data/imagens.json")]);
+  const escudoDe = (slug, SP) => Object.keys(imgs).filter(a => RX_CHAVE.test(a) && SPde(a) === SP && (imgs[a][slug] || {}).escudo)
+    .sort((x, y) => anoNum(y) - anoNum(x)).map(a => imgs[a][slug].escudo)[0] || null;
+  let m = acao === "trocar" ? null : minhaEscola();
+  const H = m && (m.sp ? sp : rj)[m.s];
+  if (!H) return minhaEscolher(rj, sp, escudoDe);
+  const SP = !!m.sp, slug = m.s, sfx = SP ? "/sp" : "";
+  const tit = await getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json");
+  const l = H.l.slice().sort((x, y) => anoNum(x.a) - anoNum(y.a) || compIdx(x.a) - compIdx(y.a));
+  const feitos = l.filter(r => !r.pv), prox = l.filter(r => r.pv).pop();
+  const titulos = (tit.escolas[slug] || []).slice().sort((a, b) => b.ano - a.ano);
+  const ultCol = feitos.filter(r => r.p).pop();
+  const c = coresDe(slug, H.co), cor = corLinha(slug, H.co);
+  const fundo = lum(c[0]) > .8 ? (c.find(x => lum(x) < .6) || cor) : c[0];
+  const sobre = lum(fundo) > .35 ? "#16140f" : "#ffffff";
+  const conf = [...new Set([...c, "#ffffff", fundo])].filter(x => x.toLowerCase() !== fundo.toLowerCase()).slice(0, 4);
+  const escudo = escudoDe(slug, SP);
+  const chaveVi = `aa.vi.${slug}${sfx}`;
+  const vi = new Set(JSON.parse(localStorage.getItem(chaveVi) || "[]"));
+  /* gente da escola: quem mais assinou carnavais, cantou e presidiu nela */
+  const gente = await Promise.all(["carnavalesco", "interprete", "presidente"].map(async tipo => {
+    const d = await getJSON(PESSOAS[tipo].arq).catch(() => ({ p: {} }));
+    const top = Object.entries(d.p).map(([k, v]) => [k, v.n, v.l.filter(r => r[1] === slug && SPde(r[0]) === SP)])
+      .filter(x => x[2].length).sort((a, b) => b[2].length - a[2].length || a[1].localeCompare(b[1])).slice(0, 6);
+    return { tipo, top };
+  }));
+  const artes = feitos.concat(prox ? [prox] : []).filter(r => (imgs[r.a] || {})[slug] && imgs[r.a][slug].capa).reverse();
+  const dec = {}; feitos.forEach(r => (dec[Math.floor(anoNum(r.a) / 10) * 10] ||= []).push(r));
+  const tj = trajetoriaSVG(feitos.map(r => ({ ...r, slug })), cor);
+  document.title = `${H.n} · Minha escola · Acervo Carnaval`;
+  app.innerHTML = `
+  <div class="minha" style="--mc0:${cor};--mf:${fundo};--mo:${sobre}">
+  <section class="minha-hero">
+    ${festa(conf)}
+    <div class="minha-id">
+      ${escudo ? `<span class="minha-disco"><img src="${esc(escudo)}" alt=""></span>` : ""}
+      <p class="minha-sob">Minha escola · ${SP ? "São Paulo" : "Rio de Janeiro"}</p>
+      <h1>${esc(H.n)}</h1>
+      <p class="minha-acoes"><a href="#/escola/${slug}${sfx}">Página da escola</a><a href="#/minha-escola/trocar">Trocar de escola</a></p>
+    </div>
+    ${stripe(c)}
+  </section>
+  <dl class="cv-num minha-num">
+    <div><dt>Carnavais</dt><dd>${feitos.length}</dd></div>
+    <div><dt>Títulos</dt><dd>${titulos.length}</dd></div>
+    ${titulos.length ? `<div><dt>Último título</dt><dd>${titulos[0].ano}</dd></div>` : ""}
+    ${ultCol ? `<div><dt>Em ${anoNum(ultCol.a)}</dt><dd>${ultCol.p}º</dd></div>` : ""}
+  </dl>
+  ${prox ? `<a class="minha-prox" href="#/${prox.a}/${slug}"><span>Carnaval ${anoNum(prox.a)} · ${esc(compDe(prox.a).nome)}</span><b>${esc(prox.e || "Enredo a anunciar")}</b></a>` : ""}
+  ${tj ? `<section class="caixa tj-caixa"><h3>Trajetória</h3>${tj}</section>` : ""}
+  ${titulos.length ? `<h2 class="hc-tit">Títulos</h2><ul class="minha-tit">${titulos.map(t => `<li><a href="#/${SP ? "sp-" : ""}${t.ano}/${slug}">${ICO_TROFEU}${t.ano}</a></li>`).join("")}</ul>` : ""}
+  ${gente.some(g => g.top.length) ? `<h2 class="hc-tit">Gente da escola</h2><div class="minha-gente">${gente.filter(g => g.top.length).map(g => `<section><h3>${PESSOAS[g.tipo].varios}</h3><ol>${g.top.map(([k, n, ls]) => `<li><a href="#/${g.tipo}/${k}/${slug}${sfx}">${esc(n)}</a><span>${ls.length}</span></li>`).join("")}</ol></section>`).join("")}</div>` : ""}
+  ${artes.length ? `<h2 class="hc-tit">Artes dos enredos</h2><div class="artes minha-artes">${artes.map(r => `<a href="#/${r.a}/${slug}"><figure><img loading="lazy" src="${esc(imgs[r.a][slug].capaM || imgs[r.a][slug].capa)}" alt="Arte do enredo de ${anoNum(r.a)}"><figcaption>${anoNum(r.a)}</figcaption></figure></a>`).join("")}</div>` : ""}
+  <h2 class="hc-tit">Meu álbum</h2>
+  <p class="small-lead minha-vi-conta">Marque os desfiles que você viu, na avenida ou pela TV. <b>${vi.size}</b> de ${feitos.length}.</p>
+  <div class="minha-album">${Object.keys(dec).sort((a, b) => b - a).map(k => `<div class="ma-dec"><span>${k}</span><div>${dec[k].slice().reverse().map(r => `<button type="button" data-vi="${r.a}" aria-pressed="${vi.has(r.a)}" title="${esc(r.e || "")}">${anoNum(r.a)}${compIdx(r.a) ? "<small>A</small>" : ""}${r.c ? `<i aria-label="campeã">★</i>` : ""}</button>`).join("")}</div></div>`).join("")}</div>
+  <p class="fonte">A escola escolhida e o álbum ficam salvos só neste aparelho. <small>A = divisão de acesso · ★ = campeã.</small></p>
+  </div>`;
+  const svg = app.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = app.querySelector(".tj-wrap"); if (w) w.scrollLeft = w.scrollWidth; }
+  app.onclick = ev => { const b = ev.target.closest("[data-vi]"); if (!b) return;
+    const a = b.dataset.vi; vi.has(a) ? vi.delete(a) : vi.add(a); b.setAttribute("aria-pressed", vi.has(a));
+    localStorage.setItem(chaveVi, JSON.stringify([...vi])); app.querySelector(".minha-vi-conta b").textContent = vi.size; };
+  window.scrollTo(0, 0);
+}
+function minhaEscolher(rj, sp, escudoDe) {
+  document.title = "Minha escola · Acervo Carnaval";
+  const lista = (H, SP) => Object.entries(H).map(([s, h]) => ({ s, sp: SP, n: h.n, ativa: escolaAtiva(h.l), esp: h.l.some(r => !compIdx(r.a) && +anoNum(r.a) >= new Date().getFullYear() - 2) }));
+  const todas = [...lista(rj, false), ...lista(sp, true)].sort((a, b) => a.n.localeCompare(b.n));
+  const bt = e => `<button type="button" data-esc="${e.s}" data-sp="${e.sp ? 1 : ""}" data-nome="${esc(e.n)}">${(() => { const i = escudoDe(e.s, e.sp); return i ? `<img loading="lazy" src="${esc(i)}" alt="">` : `<span class="me-sem"></span>`; })()}<span>${esc(e.n)}</span></button>`;
+  const bloco = (SP, tit) => { const es = todas.filter(e => e.sp === SP && e.esp); return `<h2 class="hc-tit">${tit}</h2><div class="minha-esc">${es.map(bt).join("")}</div>`; };
+  app.innerHTML = `
+  <section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a> › Minha escola</div>
+    <div class="tit-id"><div><h1>Qual é a sua escola?</h1><p class="tit-conta">Escolha a escola do coração para ter uma página só dela, com as cores, a trajetória, a gente que fez história e o seu álbum de desfiles.</p></div></div></section>
+  <input class="minha-busca" type="search" placeholder="Procurar outra escola…" aria-label="Procurar escola">
+  <div class="minha-res" hidden></div>
+  <div class="minha-blocos">${bloco(false, "Rio de Janeiro · Grupo Especial")}${bloco(true, "São Paulo · Grupo Especial")}</div>`;
+  const norm = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  app.oninput = ev => { if (!ev.target.matches(".minha-busca")) return; const q = norm(ev.target.value.trim()), res = app.querySelector(".minha-res");
+    res.hidden = !q; app.querySelector(".minha-blocos").hidden = !!q;
+    res.innerHTML = q ? `<div class="minha-esc">${todas.filter(e => norm(e.n).includes(q)).slice(0, 40).map(e => bt({ ...e, n: e.n + (e.sp ? " (SP)" : "") })).join("") || `<p class="empty">Nenhuma escola com esse nome no acervo.</p>`}</div>` : ""; };
+  app.onclick = ev => { const b = ev.target.closest("[data-esc]"); if (!b) return;
+    const e = todas.find(x => x.s === b.dataset.esc && x.sp === !!b.dataset.sp);
+    localStorage.setItem(MINHA, JSON.stringify({ s: e.s, sp: e.sp, n: e.n }));
+    if (location.hash === "#/minha-escola") route(); else location.hash = "#/minha-escola"; };
   window.scrollTo(0, 0);
 }
 
