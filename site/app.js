@@ -556,14 +556,19 @@ function notDia(d) {
   return f(x) === f(hoje) ? "Hoje" : f(x) === f(ontem) ? "Ontem" : x.toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long", timeZone: "America/Sao_Paulo" });
 }
 function notMinha() { const m = minhaEscola(); return m && m.s ? m.s + (m.sp ? "|sp" : "") : null; }
+const NOT_PAL = [["#d6457a", "#f6d3e0"], ["#2457c5", "#d6e1fa"], ["#0e8a4f", "#cfeedd"], ["#d6a419", "#f8ecc4"], ["#7b4fc4", "#e5dbf7"], ["#e0662a", "#fbe0d2"]];
+function notCor(N, i, k) {
+  const e = i.e[0] && N.escolas[i.e[0]], c = e && e.c && e.c.find(x => x && !/^#(f{3}|f{6}|fefefe|fafafa)$/i.test(x));
+  return c ? [c, c + "22"] : NOT_PAL[k % NOT_PAL.length];
+}
 const notLinkExt = (i, txt) => `<a href="${esc(i.u)}" target="_blank" rel="noopener noreferrer">${txt}</a>`;
 async function noticiasInicio() {
   const box = document.querySelector(".noticias-ini"); if (!box) return;
   const N = await getJSON("data/noticias.json").catch(() => null); if (!N || !N.itens || !N.itens.length) return;
   const minha = notMinha();
   const top = [...N.itens.filter(i => minha && i.e.includes(minha)).slice(0, 1), ...N.itens].filter((x, k, a) => a.indexOf(x) === k).slice(0, 3);
-  box.innerHTML = `<p class="hoje-k">Notícias da semana</p>
-    <ul>${top.map(i => `<li><span class="not-q">${esc(notDia(i.d))}<small>${esc(i.f)}</small></span><span class="not-t">${minha && i.e.includes(minha) ? `<em>Sua escola</em>` : ""}${notLinkExt(i, esc(i.t) + ` <span class="not-ext" aria-label="(abre o site da notícia)">↗</span>`)}</span></li>`).join("")}</ul>
+  box.innerHTML = `<p class="hoje-k not-k"><span class="not-pisca" aria-hidden="true"></span>Notícias da semana</p>
+    <ul>${top.map((i, k) => `<li style="--nc:${notCor(N, i, k)[0]}"><span class="not-q">${esc(notDia(i.d))}<small>${esc(i.f)}</small></span><span class="not-t">${minha && i.e.includes(minha) ? `<em>Sua escola</em>` : ""}${notLinkExt(i, esc(i.t) + ` <span class="not-ext" aria-label="(abre o site da notícia)">↗</span>`)}</span></li>`).join("")}</ul>
     <a class="not-mais" href="#/noticias">Ver todas as ${N.itens.length} notícias da semana <span aria-hidden="true">→</span></a>`;
   box.hidden = false;
 }
@@ -581,21 +586,26 @@ async function renderNoticias(filtro) {
   const escChip = k => { const e = N.escolas[k]; if (!e) return ""; return `<a class="not-esc" href="#/escola/${k.replace("|", "/")}">${e.i ? `<img src="${esc(e.i)}" alt="" loading="lazy">` : ""}${esc(e.n)} no Acervo</a>`; };
   const at = notData(N.atualizado);
   app.innerHTML = `
-  <section class="welcome not-cab">
+  <section class="not-banner">
+    <span class="not-confete" aria-hidden="true">${Array.from({ length: 18 }, (_, k) => `<i style="left:${(k * 41) % 100}%;top:${(k * 23) % 100}%;background:${NOT_PAL[k % 6][0]};animation-delay:-${(k * .6) % 4}s"></i>`).join("")}</span>
     <p class="label"><a href="#/">Início</a></p>
     <h1>Notícias da semana</h1>
+    <p>${N.itens.length} manchetes · atualizadas segunda, quarta e sábado</p>
+  </section>
+  <section class="welcome not-cab">
     <p class="muted">As manchetes sobre carnaval e escolas de samba publicadas nos últimos 7 dias. Toque no título para ler a notícia completa no site que a publicou. Quando a notícia cita uma escola, o atalho leva à página dela aqui no Acervo.</p>
   </section>
-  <nav class="not-filtros" aria-label="Filtrar notícias">${F.map(([k, l]) => `<a href="#/noticias${k ? "/" + k : ""}" class="pill${k === f ? " on" : ""}">${l}</a>`).join("")}</nav>
-  ${dias.length ? dias.map(g => `<h2 class="not-dia">${esc(g.d)}</h2>
-  <ul class="not-lista">${g.ls.map(i => `<li class="not-item${minha && i.e.includes(minha) ? " not-sua" : ""}">
-    ${i.e[0] && N.escolas[i.e[0]] && N.escolas[i.e[0]].i ? `<img class="not-escudo" src="${esc(N.escolas[i.e[0]].i)}" alt="" loading="lazy">` : `<span class="not-escudo not-sem" aria-hidden="true"></span>`}
-    <div><p class="not-meta"><b>${esc(i.f)}</b> · ${notHora(i.d)}</p>
+  <nav class="not-filtros" aria-label="Filtrar notícias">${F.map(([k, l]) => `<a href="#/noticias${k ? "/" + k : ""}" class="pill not-f-${k || "todas"}${k === f ? " on" : ""}">${l}</a>`).join("")}</nav>
+  ${dias.length ? dias.map((g, gi) => `<h2 class="not-dia" style="--nc:${NOT_PAL[gi % 6][0]}"><span>${esc(g.d)}</span><small>${g.ls.length} notícia${g.ls.length === 1 ? "" : "s"}</small></h2>
+  <ul class="not-lista">${g.ls.map(i => { const [c1, c2] = notCor(N, i, N.itens.indexOf(i)); return `<li class="not-item${minha && i.e.includes(minha) ? " not-sua" : ""}" style="--nc:${c1};--nc2:${c2}">
+    ${i.e[0] && N.escolas[i.e[0]] && N.escolas[i.e[0]].i ? `<img class="not-escudo" src="${esc(N.escolas[i.e[0]].i)}" alt="" loading="lazy">` : `<span class="not-escudo not-sem" aria-hidden="true">${esc((i.f || "?")[0].toUpperCase())}</span>`}
+    <div><p class="not-meta"><b class="not-fonte">${esc(i.f)}</b> ${notHora(i.d)}${NOT_CIDADE(N, i) ? `<span class="not-cid not-cid-${NOT_CIDADE(N, i)}">${NOT_CIDADE(N, i) === "sp" ? "São Paulo" : "Rio"}</span>` : ""}</p>
       <h3>${notLinkExt(i, esc(i.t))}</h3>
       ${i.r ? `<p class="not-res">${esc(i.r)}</p>` : ""}
-      <p class="not-acoes">${notLinkExt(i, `Ler a notícia completa${i.f === "—" ? "" : " em " + esc(i.f)} <span aria-hidden="true">↗</span>`)}${i.e.map(escChip).join("")}</p></div></li>`).join("")}</ul>`).join("")
+      <p class="not-acoes">${notLinkExt(i, `Ler a notícia completa${i.f === "—" ? "" : " em " + esc(i.f)} <span aria-hidden="true">↗</span>`)}${i.e.map(escChip).join("")}</p>
+      ${i.o && i.o.length ? `<p class="not-outros">Também em: ${i.o.map(o => `<a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.f)}</a>`).join(", ")}</p>` : ""}</div></li>`; }).join("")}</ul>`).join("")
     : `<p class="muted">Nenhuma notícia neste filtro nesta semana.</p>`}
-  <p class="not-rodape muted">Manchetes reunidas automaticamente, duas vezes por dia, de ${esc(N.fontes.filter(x => x !== "—").join(", "))}. Os textos e os direitos pertencem a cada veículo; o Acervo mostra só o título, um resumo curto do próprio feed e o link. Atualizado em ${at.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}, às ${notHora(N.atualizado)}.</p>`;
+  <p class="not-rodape muted">Manchetes reunidas automaticamente, toda segunda, quarta e sábado, de ${esc((N.origens || N.fontes).join(", "))}${N.origens ? ` (${N.fontes.length} veículos nesta semana)` : ""}. Os links do Google Notícias passam pelo Google antes de abrir o site do veículo. Os textos e os direitos pertencem a cada veículo; o Acervo mostra só o título, um resumo curto do próprio feed e o link. Atualizado em ${at.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}, às ${notHora(N.atualizado)}.</p>`;
   window.scrollTo(0, 0);
 }
 /* dados da pessoa (escola, álbum, notas de jurado, palpites) ficam no localStorage deste aparelho;

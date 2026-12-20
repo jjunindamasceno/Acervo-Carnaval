@@ -7,7 +7,7 @@ original. Nada do texto completo é copiado. Liga cada notícia à escola citada
 o nome aparece no título ou no resumo.
 
 Uso: python3 tools/noticias.py [site]
-Roda no GitHub Actions (noticias.yml) duas vezes por dia.
+Roda no GitHub Actions (noticias.yml) segunda, quarta e sábado.
 """
 import email.utils, html, json, os, re, sys, unicodedata, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
@@ -108,7 +108,7 @@ def escolas():
                 for y in sorted(imgs, key=lambda y: y[-4:] if y[-4:].isdigit() else "0", reverse=True):
                     if y.startswith("sp") == sp and (imgs[y].get(e["slug"]) or {}).get("escudo"):
                         escudo = imgs[y][e["slug"]]["escudo"]; break
-                out[k] = {"nome": e["nome"], "ano": x, "escudo": escudo,
+                out[k] = {"nome": e["nome"], "ano": x, "escudo": escudo, "cores": (e.get("cores") or [])[:2],
                           "rx": re.compile(r"(?<![\w-])(" + "|".join(re.escape(sem_acento(n)) for n in {e["nome"], *APELIDOS.get(k, [])}) + r")(?![\w-])")}
             break
     return out
@@ -131,6 +131,8 @@ def main():
                 fonte = limpa(s.text) if s is not None and s.text else ""
                 if fonte and tit.endswith(" - " + fonte):
                     tit = tit[: -len(fonte) - 3].strip()
+                fonte = re.sub(r"[\s|·–-]+$", "", fonte)
+                fonte = {"srzd": "SRZD", "g1": "g1", "o globo": "O Globo"}.get(fonte.lower(), fonte)
             if not tit or not link.startswith("http"):
                 continue
             d = data(it)
@@ -149,12 +151,26 @@ def main():
             esc = [k for k in esc if not k.endswith("|sp") or re.search(r"sao paulo|anhembi|paulist|liga ?sp|sp\b", txt) or len(sem_acento(ESC[k]["nome"])) > 12]
             itens.append({"t": tit, "u": link, "f": fonte or "—", "d": d.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                           "r": res, "e": esc[:3]})
-    itens.sort(key=lambda x: x["d"], reverse=True)
-    itens = itens[:MAX]
+    itens.sort(key=lambda x: (x["f"] in ("Carnavalesco", "SRZD", "g1"), x["d"]), reverse=True)  # fontes diretas primeiro na fusão
+    # mesma notícia em vários veículos: fica uma, com os outros em "também em"
+    pal = lambda t: {w for w in re.findall(r"\w{4,}", sem_acento(t))}
+    unic = []
+    for i in itens:
+        for u in unic:
+            a, b = pal(i["t"]), pal(u["t"])
+            if a and b and len(a & b) / len(a | b) >= 0.4 and abs((datetime.fromisoformat(i["d"][:-1]) - datetime.fromisoformat(u["d"][:-1])).days) <= 2:
+                if i["f"] != u["f"] and len(u.setdefault("o", [])) < 4:
+                    u["o"].append({"f": i["f"], "u": i["u"]})
+                u["e"] = u["e"] or i["e"]; u["r"] = u["r"] or i["r"]
+                break
+        else:
+            unic.append(i)
+    itens = sorted(unic, key=lambda x: x["d"], reverse=True)[:MAX]
     usadas = {k for i in itens for k in i["e"]}
     saida = {"atualizado": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
-             "fontes": sorted({i["f"] for i in itens}),
-             "escolas": {k: {"n": ESC[k]["nome"], "a": ESC[k]["ano"], "i": ESC[k]["escudo"]} for k in sorted(usadas)},
+             "fontes": sorted({i["f"] for i in itens} | {o["f"] for i in itens for o in i.get("o", [])}),
+             "origens": [n or "Google Notícias" for u, n, a in FEEDS],
+             "escolas": {k: {"n": ESC[k]["nome"], "a": ESC[k]["ano"], "i": ESC[k]["escudo"], "c": ESC[k]["cores"]} for k in sorted(usadas)},
              "itens": itens}
     if not itens:
         print("nenhuma notícia; mantendo o arquivo anterior", erros)
