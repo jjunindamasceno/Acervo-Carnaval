@@ -127,11 +127,17 @@ def escolhe(cat, cands, y):
         antes = [c for c in cands if c[2] < y]
         if antes:
             return max(antes, key=lambda c: c[2])[0]
-        return None  # troca no próprio ano, sem como saber: deixa em branco
-    # intérprete/carnavalesco: a linha mais específica (período mais curto)
+        # troca no próprio ano: quem saiu e quem entrou naquele ano, os dois
+        return junta(nomes)
+    # intérprete/carnavalesco: a linha mais específica (período mais curto);
+    # empate = dividiram o carnaval, entram todos
     m = min(c[3] - c[2] for c in cands)
     esp = list(dict.fromkeys(c[0] for c in cands if c[3] - c[2] == m))
-    return esp[0] if len(esp) == 1 else None
+    return junta(esp) if len(esp) <= 3 else None
+
+
+def junta(n):
+    return n[0] if len(n) == 1 else ", ".join(n[:-1]) + " e " + n[-1]
 
 
 def main():
