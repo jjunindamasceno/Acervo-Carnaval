@@ -6277,46 +6277,144 @@
  },
  "1993": {
   "salgueiro": {
-   "escudo": "fotos/palpite/salgueiro.webp"
+   "escudo": "fotos/palpite/salgueiro.webp",
+   "capa": "img/1993/salgueiro/capa.webp",
+   "capaM": "img/1993/salgueiro/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 60 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993A",
+    "pagina": 60
+   }
   },
   "imperatriz-leopoldinense": {
-   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp"
+   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp",
+   "capa": "img/1993/imperatriz-leopoldinense/capa.webp",
+   "capaM": "img/1993/imperatriz-leopoldinense/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 172 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993",
+    "pagina": 172
+   }
   },
   "beija-flor": {
-   "escudo": "fotos/palpite/beija-flor.webp"
+   "escudo": "fotos/palpite/beija-flor.webp",
+   "capa": "img/1993/beija-flor/capa.webp",
+   "capaM": "img/1993/beija-flor/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 144 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993A",
+    "pagina": 144
+   }
   },
   "mocidade": {
-   "escudo": "fotos/palpite/mocidade.webp"
+   "escudo": "fotos/palpite/mocidade.webp",
+   "capa": "img/1993/mocidade/capa.webp",
+   "capaM": "img/1993/mocidade/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 106 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993",
+    "pagina": 106
+   }
   },
   "mangueira": {
-   "escudo": "fotos/palpite/mangueira.webp"
+   "escudo": "fotos/palpite/mangueira.webp",
+   "capa": "img/1993/mangueira/capa.webp",
+   "capaM": "img/1993/mangueira/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 174 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993A",
+    "pagina": 174
+   }
   },
   "estacio-de-sa": {
-   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp"
+   "escudo": "fotos/acervo/estacio-de-sa/escudo.webp",
+   "capa": "img/1993/estacio-de-sa/capa.webp",
+   "capaM": "img/1993/estacio-de-sa/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 108 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993A",
+    "pagina": 108
+   }
   },
   "viradouro": {
-   "escudo": "fotos/palpite/viradouro.webp"
+   "escudo": "fotos/palpite/viradouro.webp",
+   "capa": "img/1993/viradouro/capa.webp",
+   "capaM": "img/1993/viradouro/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 76 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993",
+    "pagina": 76
+   }
   },
   "vila-isabel": {
-   "escudo": "fotos/palpite/vila-isabel.webp"
+   "escudo": "fotos/palpite/vila-isabel.webp",
+   "capa": "img/1993/vila-isabel/capa.webp",
+   "capaM": "img/1993/vila-isabel/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 32 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993",
+    "pagina": 32
+   }
   },
   "grande-rio": {
-   "escudo": "fotos/palpite/grande-rio.webp"
+   "escudo": "fotos/palpite/grande-rio.webp",
+   "capa": "img/1993/grande-rio/capa.webp",
+   "capaM": "img/1993/grande-rio/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 10 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993A",
+    "pagina": 10
+   }
   },
   "portela": {
-   "escudo": "fotos/palpite/portela.webp"
+   "escudo": "fotos/palpite/portela.webp",
+   "capa": "img/1993/portela/capa.webp",
+   "capaM": "img/1993/portela/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 140 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993",
+    "pagina": 140
+   }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "capa": "img/1993/uniao-da-ilha/capa.webp",
+   "capaM": "img/1993/uniao-da-ilha/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 54 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993",
+    "pagina": 54
+   }
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/palpite/unidos-da-tijuca.webp"
+   "escudo": "fotos/palpite/unidos-da-tijuca.webp",
+   "capa": "img/1993/unidos-da-tijuca/capa.webp",
+   "capaM": "img/1993/unidos-da-tijuca/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 90 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993A",
+    "pagina": 90
+   }
   },
   "caprichosos-de-pilares": {
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp",
+   "capa": "img/1993/caprichosos-de-pilares/capa.webp",
+   "capaM": "img/1993/caprichosos-de-pilares/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 32 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993A",
+    "pagina": 32
+   }
   },
   "unidos-da-ponte": {
-   "escudo": "fotos/acervo/unidos-da-ponte/escudo-sf.webp"
+   "escudo": "fotos/acervo/unidos-da-ponte/escudo-sf.webp",
+   "capa": "img/1993/unidos-da-ponte/capa.webp",
+   "capaM": "img/1993/unidos-da-ponte/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1993, p. 10 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1993",
+    "pagina": 10
+   }
   }
  },
  "1994": {
