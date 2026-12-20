@@ -1248,4 +1248,4 @@ main{overflow-wrap:break-word}
 .not-filtros .pill small{opacity:.6;font-size:.78em;margin-left:2px}
 .not-uf{display:inline-block;margin-left:4px;font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--ink,inherit)}
 :root[data-tema=escuro] .not-sem{opacity:.85;background:linear-gradient(135deg,#f0c341,#ef6b9a,#5b8bf0,#2fc07a)}
-.explore .exp-not{grid-column:1/-1}
+.explore .exp-ext{font-family:var(--sans);font-size:.8rem;color:var(--muted);font-weight:400}
