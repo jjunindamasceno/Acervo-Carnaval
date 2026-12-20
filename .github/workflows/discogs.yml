@@ -1,0 +1,30 @@
+name: Discogs (créditos dos discos de sambas-enredo)
+# Busca os LPs oficiais de sambas-enredo no Discogs e grava os créditos em tools/revisao/discogs/.
+# Usa o segredo DISCOGS_TOKEN. Só coleta; aplicar ao site é outro passo, revisado.
+on:
+  workflow_dispatch:
+    inputs:
+      ano0: { description: "Primeiro ano", default: "1968" }
+      ano1: { description: "Último ano", default: "2000" }
+permissions:
+  contents: write
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Coletar
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+          ANO0: ${{ inputs.ano0 }}
+          ANO1: ${{ inputs.ano1 }}
+        run: python3 tools/discogs.py
+      - name: Gravar
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/revisao/discogs
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Discogs: créditos dos discos de sambas-enredo (${{ inputs.ano0 }}–${{ inputs.ano1 }})"
+          git pull --rebase -q && git push -q
