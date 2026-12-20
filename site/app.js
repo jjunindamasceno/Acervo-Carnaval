@@ -417,7 +417,7 @@ async function calculaSelos() {
   const campeas = (T, pre) => Object.entries(T.escolas || {}).flatMap(([slug, l]) => l.map(t => ({ slug, a: `${pre}${t.ano}`, ano: +t.ano })));
   const cRJ = campeas(tit, ""), cSP = campeas(titSp, "sp-");
   const S = [];
-  const add = (id, nome, desc, itens, meta, cor) => { const n = itens.filter(i => tem(i.slug, i.a)).length; S.push({ id, nome, desc, itens, meta: meta || itens.length, n: Math.min(n, meta || itens.length), cor }); };
+  const add = (id, nome, desc, itens, meta, cor, ico) => { const n = itens.filter(i => tem(i.slug, i.a)).length; S.push({ id, nome, desc, itens, meta: meta || itens.length, n: Math.min(n, meta || itens.length), cor, ico }); };
   /* da sua escola */
   const m = minhaEscola();
   if (m && m.s) {
@@ -425,38 +425,74 @@ async function calculaSelos() {
     const feitos = H ? H.l.filter(r => !r.pv && /^(sp-)?(a1-|ouro-)?\d{4}$/.test(r.a)) : [];
     const itens = feitos.map(r => ({ slug: m.s, a: r.a, ano: +anoNum(r.a) }));
     const nome = esc(m.n || "sua escola");
-    add("primeiro", "Primeiro passo", `Marque 1 desfile da ${nome}`, itens, 1, "#c8102e");
-    add("fiel", "Arquibancada fiel", `10 carnavais da ${nome}`, itens, Math.min(10, itens.length), "#2457c5");
-    if (itens.length > 25) add("carteirinha", "Torcedor de carteirinha", `25 carnavais da ${nome}`, itens, 25, "#7b3fa0");
+    add("primeiro", "Passista", `O primeiro passo: marque 1 desfile da ${nome}`, itens, 1, "#c8102e", "passista");
+    add("fiel", "Ritmista", `10 carnavais da ${nome}`, itens, Math.min(10, itens.length), "#2457c5", "surdo");
+    if (itens.length > 25) add("carteirinha", "Velha Guarda", `25 carnavais da ${nome}`, itens, 25, "#7b3fa0", "velha");
     const tits = (m.sp ? cSP : cRJ).filter(c => c.slug === m.s);
-    if (tits.length) add("estrelas", "Todas as estrelas", `Todos os títulos da ${nome}`, tits, 0, "#d6a419");
-    const samb = itens.filter(i => i.ano >= 1984 && !compIdx(i.a));
-    if (samb.length > 3) add("sambodromo", "Era Sambódromo", `Todos os desfiles da ${nome} no Grupo Especial desde 1984`, samb, 0, "#0e8a4f");
-    add("historia", "História completa", `Todos os ${itens.length} carnavais da ${nome} no acervo`, itens, 0, "#16140f");
+    if (tits.length) add("estrelas", "Casal de Bandeira", `Mestre-sala e porta-bandeira: todos os títulos da ${nome}`, tits, 0, "#d6a419", "casal");
+    const ano0 = m.sp ? 1991 : 1984, samb = itens.filter(i => i.ano >= ano0 && !compIdx(i.a));
+    if (samb.length > 3) add("sambodromo", m.sp ? "Arco do Anhembi" : "Arcos da Sapucaí", `Todos os desfiles da ${nome} no Grupo Especial ${m.sp ? "no Anhembi, desde 1991" : "no Sambódromo, desde 1984"}`, samb, 0, "#0e8a4f", m.sp ? "anhembi" : "sapucai");
+    add("historia", "Griô", `Guardião da memória: todos os ${itens.length} carnavais da ${nome} no acervo`, itens, 0, "#16140f", "grio");
   }
   /* campeãs de cada década (Rio, Grupo Especial) */
   [1980, 1990, 2000, 2010, 2020].forEach((d, i) => {
     const itens = cRJ.filter(c => c.ano >= d && c.ano < d + 10 && c.ano <= ANO_ATUAL);
-    if (itens.length) add(`rj${d}`, `Campeãs dos anos ${String(d).slice(2)}`, `Todas as campeãs do Rio de ${d} a ${Math.min(d + 9, ANO_ATUAL)}`, itens, 0, ["#e05a9a", "#2457c5", "#0e8a4f", "#d6a419", "#c8102e"][i]);
+    const [nm, ic] = [["Ala das Baianas", "baiana"], ["Tamborim de Ouro", "tamborim"], ["Cuíca", "cuica"], ["Destaque", "destaque"], ["Mestre de Bateria", "apito"]][i];
+    if (itens.length) add(`rj${d}`, nm, `Campeãs dos anos ${String(d).slice(2)}: todas as do Rio de ${d} a ${Math.min(d + 9, ANO_ATUAL)}`, itens, 0, ["#e05a9a", "#2457c5", "#0e8a4f", "#d6a419", "#c8102e"][i], ic);
   });
   const spRec = cSP.filter(c => c.ano >= 2010 && c.ano <= ANO_ATUAL);
-  if (spRec.length) add("sp2010", "Campeãs de São Paulo", "Todas as campeãs de SP desde 2010", spRec, 0, "#1f6f5c");
+  if (spRec.length) add("sp2010", "Estandarte Paulista", "Todas as campeãs de São Paulo desde 2010", spRec, 0, "#1f6f5c", "estandarte");
   /* explorador */
   const escolas = new Set(vistos.map(v => v.slug));
-  S.push({ id: "explorador", nome: "Explorador", desc: "Desfiles de 10 escolas diferentes", itens: [], meta: 10, n: Math.min(escolas.size, 10), cor: "#6b4fa0" });
-  S.push({ id: "maratona", nome: "Maratonista", desc: "50 desfiles marcados", itens: [], meta: 50, n: Math.min(vistos.length, 50), cor: "#b5541c" });
+  S.push({ id: "explorador", nome: "Folião", desc: "Desfiles de 10 escolas diferentes", itens: [], meta: 10, n: Math.min(escolas.size, 10), cor: "#6b4fa0", ico: "foliao" });
+  S.push({ id: "maratona", nome: "Puxador", desc: "50 desfiles marcados: fôlego de quem canta a avenida inteira", itens: [], meta: 50, n: Math.min(vistos.length, 50), cor: "#b5541c", ico: "microfone" });
   const cid = new Set(vistos.map(v => v.a.startsWith("sp") ? "sp" : "rj"));
-  S.push({ id: "pontes", nome: "Rio–São Paulo", desc: "Desfiles nas duas cidades", itens: [], meta: 2, n: cid.size, cor: "#0b5394" });
+  S.push({ id: "pontes", nome: "Ponte Aérea", desc: "Desfiles no Rio e em São Paulo", itens: [], meta: 2, n: cid.size, cor: "#0b5394", ico: "ponte" });
   return S;
 }
-const ICO_SELO = (cor, ok) => `<svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><path d="M32 3l6.5 6.2 8.9-1.2 2.6 8.6 8 4.1-2.2 8.7 4.2 7.9-6.9 5.6-.8 9-9 .7-5.3 7.3L32 60l-8-4.1-5.3-7.3-9-.7-.8-9L2 33.3l4.2-7.9L4 16.7l8-4.1 2.6-8.6 8.9 1.2z" fill="${ok ? cor : "#cfc9bd"}"/><circle cx="32" cy="32" r="17" fill="none" stroke="#fff" stroke-width="2.5" opacity=".85"/>${ok ? `<path d="M24 32.5l5.5 5.5L41 26.5" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>` : `<path d="M27 30v-3a5 5 0 0110 0v3m-12 0h14v10H25z" fill="none" stroke="#fff" stroke-width="2.6" stroke-linejoin="round"/>`}</svg>`;
+/* desenhos dos selos (traço branco, caixa 64×64, centro em 32,32) */
+const SELO_DESENHO = {
+  /* passista: cocar de plumas, braços para cima, uma perna dobrada */
+  passista: `<path d="M32 19l-5-7M32 19l-2-8M32 19l1-8.5M32 19l4-7.5M32 19l6.5-5.5"/><circle cx="32" cy="21.5" r="2.6" fill="#fff"/><path d="M32 24.5l-.6 9M31.6 26.5l-6-5M31.6 26.5l6.5-3.5M26.5 33.5h10l-1.5 2.6h-7zM30 36l-3.4 9M33.4 36l3.6 4.2-1 5"/>`,
+  /* ritmista: surdo com duas baquetas */
+  surdo: `<ellipse cx="32" cy="27" rx="10" ry="3.4"/><path d="M22 27v12c0 1.9 4.5 3.4 10 3.4s10-1.5 10-3.4V27M22 30l5 9 5-9 5 9 5-9"/><path d="M19 15l9 9M45 15l-9 9"/><circle cx="18.5" cy="14.5" r="2" fill="#fff"/><circle cx="45.5" cy="14.5" r="2" fill="#fff"/>`,
+  /* velha guarda: chapéu e bengala */
+  velha: `<path d="M18 31.5c3 2.2 25 2.2 28 0M24 31.3c0-6 1.5-9.3 8-9.3s8 3.3 8 9.3"/><path d="M24.4 27.6c4 1.1 11.2 1.1 15.2 0" stroke-width="3"/><path d="M24 36.5c0 3 1.5 5 8 5s8-2 8-5" opacity=".6"/><path d="M43 48V38.5c0-3.2 4.6-3.2 4.6 0"/>`,
+  /* casal de mestre-sala e porta-bandeira: ela com a saia rodada e o pavilhão, ele cortejando */
+  casal: `<path d="M25.5 27L29 12"/><path d="M29 12.5c4-1.5 7 1.5 11.5 0l-1.6 6.4c-4.4 1.5-7.4-1.5-11.4 0z" fill="#fff" fill-opacity=".35"/><circle cx="22.5" cy="24" r="2.3" fill="#fff"/><path d="M22.5 26.5v4M22.6 28l3-1M22.5 30c-3 4-6 8-7.5 13.5h15c-1.5-5.5-4.5-9.5-7.5-13.5z"/><circle cx="42" cy="27" r="2.2" fill="#fff"/><path d="M42 29.5l-.8 7.5M41.6 31.5l-6 .8M41.2 37l-3.4 7.5M41.2 37l3.8 7M39 24.5h6M40 24.5l.6-2.5h2.8l.6 2.5"/>`,
+  /* arcos da Sapucaí: o M da Apoteose sobre a pista */
+  sapucai: `<path d="M15 45c0-14 4-21 8.5-21S32 31 32 40c0-9 4-16 8.5-16S49 31 49 45"/><path d="M19.5 45c0-10 2-15 4-15s4.5 5 5 12M44.5 45c0-10-2-15-4-15s-4.5 5-5 12" opacity=".65"/><path d="M11 45.5h42M14 49h36" opacity=".8"/>`,
+  /* Anhembi: o grande arco sobre a avenida */
+  anhembi: `<path d="M13 45c2-17 10.5-25 19-25s17 8 19 25"/><path d="M19 45c1.8-11 7-17 13-17s11.2 6 13 17" opacity=".65"/><path d="M22.5 25.5l3.2 5M32 20v8M41.5 25.5l-3.2 5" opacity=".8"/><path d="M10 45.5h44M14 49h36" opacity=".8"/>`,
+  /* griô: o livro aberto da memória, com o samba saindo das páginas */
+  grio: `<path d="M16 42c5-2.5 11-2.5 16 0 5-2.5 11-2.5 16 0V28c-5-2.5-11-2.5-16 0-5-2.5-11-2.5-16 0zM32 28v14"/><path d="M20 32c3-1 6-1 8 0M20 36c3-1 6-1 8 0M36 32c2-1 5-1 8 0" opacity=".7"/><path d="M38.5 21V12.5l5 1.5"/><ellipse cx="36.7" cy="21.4" rx="2.2" ry="1.7" fill="#fff"/>`,
+  /* baiana: torço, braços na cintura e a saia rodada com renda */
+  baiana: `<path d="M28.3 17.5c0-3 7.4-3 7.4 0" stroke-width="3"/><circle cx="32" cy="20" r="2.6" fill="#fff"/><path d="M32 23v6M32 25l-4 2.5 3 2M32 25l4 2.5-3 2"/><path d="M29 29.5c-5 3-9 8-11 14h28c-2-6-6-11-11-14z"/><path d="M18 43.5q2.3 2.4 4.7 0 2.3 2.4 4.7 0 2.3 2.4 4.6 0 2.3 2.4 4.7 0 2.3 2.4 4.7 0 2.3 2.4 4.6 0"/>`,
+  /* tamborim e baqueta */
+  tamborim: `<circle cx="29" cy="35" r="10"/><circle cx="29" cy="35" r="7" opacity=".55"/><path d="M33 13.5l11 18"/><path d="M34.5 12.5l-3 1.8 1 1.6 3-1.8z" fill="#fff"/><path d="M45 25c1.5 1 2.5 2.5 3 4.5M47.5 21.5c2.3 1.6 3.6 4 4 6.8" opacity=".7"/>`,
+  /* cuíca, com o som saindo */
+  cuica: `<ellipse cx="22" cy="32" rx="3.4" ry="10"/><path d="M22 22h17M22 42h17M39 22c2 0 3.4 4.5 3.4 10S41 42 39 42"/><path d="M22 32h12" opacity=".7"/><path d="M46 27c1.6 1.4 2.4 3 2.4 5s-.8 3.6-2.4 5M50 23.5c2.7 2.3 4 5.2 4 8.5s-1.3 6.2-4 8.5" opacity=".75"/>`,
+  /* destaque: o grande resplendor de plumas */
+  destaque: `<path d="M32 36C25 31 18 28 13 30M32 36c-5-6-9-12-9.5-18M32 36c-1.8-7-1.8-14 0-21M32 36c1.8-7 5-13 9.5-18M32 36c5-5 12-8 19-6"/><circle cx="32" cy="37.5" r="2.6" fill="#fff"/><path d="M32 40.5v5M29 43.5l3-1.6 3 1.6M28.5 49l3.5-3.5 3.5 3.5"/>`,
+  /* mestre de bateria: o apito com cordão */
+  apito: `<circle cx="37" cy="35" r="7"/><path d="M31 29.6L17 26.5v6.4l13.4 2.8" /><path d="M33.5 30.5c1-1.4 2.2-2 3.5-2" opacity=".7"/><path d="M44 35c4 0 6-3 5.5-8s-5-9-11-9" stroke-dasharray="2 2.4"/><path d="M13 20.5l3 3M11 26h3.5M13 31.5l2.6-2" opacity=".75"/>`,
+  /* estandarte com o emblema e as franjas */
+  estandarte: `<path d="M19 13h26M32 10v3"/><path d="M21 13h22v20l-11 9-11-9z"/><circle cx="32" cy="24" r="4.5" fill="#fff" fill-opacity=".35"/><path d="M32 21.2l.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z" fill="#fff"/><path d="M24 35.5v4M28 38.8v4M36 38.8v4M40 35.5v4" opacity=".8"/>`,
+  /* folião: máscara, confete e serpentina */
+  foliao: `<path d="M16 26c5-3 11-3 16 0 5-3 11-3 16 0-.5 7-4 11-9 11-3 0-5-1.5-7-4-2 2.5-4 4-7 4-5 0-8.5-4-9-11z"/><ellipse cx="25" cy="29.5" rx="3.4" ry="2.2" fill="#fff" fill-opacity=".85"/><ellipse cx="39" cy="29.5" rx="3.4" ry="2.2" fill="#fff" fill-opacity=".85"/><path d="M48 26c3-3 1-7 4-9" /><path d="M14 43c3 0 3 4 6 4s3-4 6-4 3 4 6 4" opacity=".8"/><circle cx="44" cy="44" r="1.3" fill="#fff"/><circle cx="20" cy="16" r="1.3" fill="#fff"/><circle cx="48" cy="38" r="1.1" fill="#fff"/>`,
+  /* puxador: o microfone do samba-enredo */
+  microfone: `<rect x="27" y="13" width="10" height="16" rx="5"/><path d="M27 21h10M27 25h10" opacity=".6"/><path d="M23 24c0 5.5 4 9 9 9s9-3.5 9-9M32 33v7M26 44h12"/><path d="M44 16c1.5 1.4 2.3 3 2.3 5M48 13c2.6 2.4 3.6 5 3.6 8M20 16c-1.5 1.4-2.3 3-2.3 5M16 13c-2.6 2.4-3.6 5-3.6 8" opacity=".75"/>`,
+  /* ponte aérea: o avião entre o arco do Rio e o do Anhembi */
+  ponte: `<path d="M11 46c0-9 2.6-13 5.5-13s5.5 4 5.5 13M42 46c1.2-8 3.6-12 5.5-12s4.3 4 5.5 12"/><path d="M9 46h46" opacity=".8"/><path d="M20 26l9-3 4-7 2.4-.5-1.6 6.3 7.7-2.6 2-2.7 1.6.2-.8 3.8-11 6.2-1.3 6.5-2.2.5.1-5.6z" fill="#fff"/><path d="M18 31c4 3 8 4 13 3" stroke-dasharray="2 2.4" opacity=".75"/>`,
+};
+const ICO_SELO = (cor, ok, ico) => `<svg viewBox="0 0 64 64" width="68" height="68" aria-hidden="true"><path d="M32 3l6.5 6.2 8.9-1.2 2.6 8.6 8 4.1-2.2 8.7 4.2 7.9-6.9 5.6-.8 9-9 .7-5.3 7.3L32 60l-8-4.1-5.3-7.3-9-.7-.8-9L2 33.3l4.2-7.9L4 16.7l8-4.1 2.6-8.6 8.9 1.2z" fill="${ok ? cor : "#cfc9bd"}"/><circle cx="32" cy="31.5" r="23.5" fill="none" stroke="#fff" stroke-width="1.2" opacity=".55" stroke-dasharray="1.5 2.5"/><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="${ok ? 1 : .8}">${SELO_DESENHO[ico] || SELO_DESENHO.foliao}</g>${ok ? "" : `<g transform="translate(44 44)"><circle r="8.5" fill="#8f897d" stroke="#fff" stroke-width="1.5"/><path d="M-3 -1v-2a3 3 0 016 0v2m-4.8 0h9.6v6h-9.6z" transform="translate(-1.8 0)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></g>`}</svg>`;
 async function selosHTML() {
   const S = await calculaSelos(), feitos = S.filter(x => x.n >= x.meta).length;
   const nomes = await getJSON("data/hoje.json").then(h => h.n).catch(() => ({}));
   return `<h2 class="hc-tit">Meus selos <small>${feitos} de ${S.length}</small></h2>
   <div class="selos">${S.map(x => { const ok = x.n >= x.meta;
     const falta = x.itens.length && !ok && x.itens.length <= 40 ? x.itens.slice().sort((p, q) => q.ano - p.ano) : [];
-    return `<details class="selo${ok ? " ok" : ""}" style="--sc:${x.cor}"><summary>${ICO_SELO(x.cor, ok)}<b>${x.nome}</b><span>${x.desc}</span>
+    return `<details class="selo${ok ? " ok" : ""}" style="--sc:${x.cor}"><summary>${ICO_SELO(x.cor, ok, x.ico)}<b>${x.nome}</b><span>${x.desc}</span>
       <i class="selo-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${x.n} de ${x.meta}</small></summary>
       ${falta.length ? `<div class="selo-itens">${falta.map(i => { const v = viDe(i.slug, i.a).has(i.a);
         return `<button type="button" data-vi-sel="${esc(i.slug)}|${esc(i.a)}" aria-pressed="${v}">${esc(nomes[i.slug + (i.a.startsWith("sp") ? "|sp" : "")] || i.slug)} <small>${anoNum(i.a)}</small></button>`; }).join("")}</div><p class="selo-dica">Toque para marcar o que você já viu.</p>` : ""}</details>`; }).join("")}</div>`;
@@ -469,7 +505,7 @@ async function avisaSelos() {
 }
 function toastSelo(x) {
   const t = document.createElement("div"); t.className = "selo-toast"; t.setAttribute("role", "status");
-  t.innerHTML = `${ICO_SELO(x.cor, true)}<div><small>Selo conquistado!</small><b>${x.nome}</b></div>`;
+  t.innerHTML = `${ICO_SELO(x.cor, true, x.ico)}<div><small>Selo conquistado!</small><b>${x.nome}</b></div>`;
   document.body.append(t); requestAnimationFrame(() => t.classList.add("on"));
   setTimeout(() => { t.classList.remove("on"); setTimeout(() => t.remove(), 500); }, 3600);
 }
