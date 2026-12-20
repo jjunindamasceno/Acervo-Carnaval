@@ -372,7 +372,7 @@ async function renderLanding(anos) {
     <a href="#/carnavalesco"><b>Carnavalescos</b><span>Enredos e títulos</span></a>
     <a href="#/interprete"><b>Intérpretes</b><span>As vozes de cada escola</span></a>
     <a href="#/noticias"><b>Notícias</b><span>A semana do carnaval</span></a>
-    <a href="quiz/"><b>Quiz</b><span>Chame seus amigos e mostre seus conhecimentos carnavalescos</span></a>
+    <a href="quiz/"><b>Quiz</b><span>Jogue com amigos</span></a>
   </nav>
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
