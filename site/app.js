@@ -996,6 +996,8 @@ function resultadoHTML(ap0, idx, fotos) {
 }
 
 /* ---------- títulos de uma escola ---------- */
+/* fotos do pavilhão enviadas para escolas sem bandeira no acervo */
+const PAVILHAO_IMG = { "brasil-de-santos": "fotos/acervo/brasil-de-santos/pavilhao.webp", "primeira-do-itaim-paulista": "fotos/acervo/primeira-do-itaim-paulista/pavilhao.webp" };
 async function renderTitulos(slug, anos, cid) {
   /* #/escola/<slug>/sp ou /rj escolhe a cidade; sem isso, vale a do último ano visitado */
   if (cid === "sp" && !SPde(year)) year = anos.filter(a => /^sp-\d{4}$/.test(a)).filter(a => +anoNum(a) <= new Date().getFullYear()).pop();
@@ -1014,7 +1016,7 @@ async function renderTitulos(slug, anos, cid) {
   if (!info && tit.escolas[slug]) {
     const est = await getJSON("data/estatisticas.json").catch(() => ({}));
     const r = ((est[SP ? "sp" : "rj"] || {}).l || []).find(x => x[0] === slug);
-    info = { nome: r ? r[1] : slug.split("-").map(w => w.length > 2 ? w[0].toUpperCase() + w.slice(1) : w).join(" "), cores: (r && r[2]) || null };
+    info = { nome: r ? r[1] : slug.split("-").map(w => w.length > 2 ? w[0].toUpperCase() + w.slice(1) : w).join(" "), cores: (r && r[2]) || null, escudo: r && r[3] ? `fotos/acervo/${slug}/escudo.webp` : null };
   }
   /* escola só existe na outra cidade (ex.: vindo de São Paulo para uma escola carioca): troca de cidade */
   if (!info && !cid) return renderTitulos(slug, anos, SP ? "rj" : "sp");
@@ -1027,7 +1029,7 @@ async function renderTitulos(slug, anos, cid) {
     return ix && ix.noites.some(n => n.escolas.some(e => e.slug === slug)) ? k : null;
   }))).filter(Boolean));
   const c = coresDe(slug, info.cores), cor = corLinha(slug, info.cores);
-  const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno()).sort((x, y) => anoNum(y) - anoNum(x)).map(a => (imgs[a][slug] || {}).escudo).find(Boolean);
+  const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno()).sort((x, y) => anoNum(y) - anoNum(x)).map(a => (imgs[a][slug] || {}).escudo).find(Boolean) || info.escudo;
   document.title = `${info.nome} · títulos · Acervo Carnaval`;
   clearSchoolColors();
   const nAnos = new Set(lista.map(t => t.ano)).size;
@@ -1046,6 +1048,7 @@ async function renderTitulos(slug, anos, cid) {
       <p class="tit-conta">${lista.length ? `${lista.length} ${lista.length === 1 ? "título" : "títulos"} ${SP ? "no carnaval paulistano" : "no carnaval carioca"}` : `Ainda sem títulos na primeira divisão do carnaval ${SP ? "paulistano" : "carioca"}`}</p>
       ${escolaAtiva(hl) ? `<a class="quadra pill" href="${linkQuadra(info.nome, SP ? "São Paulo" : "Rio de Janeiro")}" target="_blank" rel="noopener">${ICO_PINO} Quadra no mapa</a>` : ""}</div>
     </div>
+    ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" alt="Pavilhão da ${esc(info.nome)}"><figcaption>Pavilhão</figcaption></figure>` : ""}
     ${stripe(c)}
   </section>
   ${artes.length ? `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="art">Artes</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>` : `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>`}
