@@ -280,6 +280,17 @@ let BANK = [], BYID = {};
 function montaBanco() {
   BANK = (window.PERGUNTAS || []).filter(q => q && q.id && ESTADOS[q.estado] && Array.isArray(q.opcoes)).map(q => ({...q, nivel: q.nivel === 'extremo' ? 'dificil' : PONTOS[q.nivel] ? q.nivel : 'medio', tipo: q.tipo || 'texto', correta: q.correta || 0}));
   BYID = Object.fromEntries(BANK.map(q => [q.id, q]));
+  FATO = {}; IRMAS = {};
+  for (const q of BANK) { const k = fatoDe(q); FATO[q.id] = k; (IRMAS[k] ||= []).push(q.id); }
+}
+/* Perguntas "irmãs": geradas de fontes diferentes mas sobre o mesmo fato (mesmo estado, ano e resposta,
+   ou o mesmo texto com a mesma resposta). Ver uma conta como ver todas, e só uma delas entra por partida. */
+let FATO = {}, IRMAS = {};
+const normT = t => String(t ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+function fatoDe(q) {
+  if (q.tipo === 'foto') return 'id|' + q.id;
+  const resp = normT(q.opcoes[q.correta]);
+  return q.ano ? `${q.estado}|${q.ano}|${resp}` : `t|${normT(q.pergunta)}|${resp}`;
 }
 montaBanco();
 /* As 7 mil perguntas (4,5 MB) carregam depois que a tela aparece, para o quiz abrir sem espera. */
@@ -294,10 +305,10 @@ const pool = (estado, modo, nivel = 'todos') => BANK.filter(q => (estado === 'MI
 const poolR = r => pool(r.estado, r.modo, NIVEIS[r.nivel] ? r.nivel : 'todos');
 
 /* ---------- Memória de perguntas já vistas ----------
-   Cada aparelho guarda as últimas perguntas que apareceram para ele; ao entrar numa sala manda as 600 mais recentes.
+   Cada aparelho guarda as últimas perguntas que apareceram para ele; ao entrar numa sala manda as 1500 mais recentes.
    A sala também guarda as que já saíram nela. Ao começar uma partida, o sorteio usa primeiro as que ninguém viu;
    só se faltarem perguntas novas é que entram as vistas há mais tempo. */
-const VISTAS_MAX = 4000, VISTAS_ENVIO = 600;
+const VISTAS_MAX = 4000, VISTAS_ENVIO = 1500;
 let vistas = (() => { try { return (localStorage.getItem('qc-vistas') || '').split(',').filter(Boolean); } catch { return []; } })();
 function marcaVista(id) {
   if (!id || vistas[vistas.length - 1] === id) return;
@@ -715,15 +726,17 @@ const CONTA_MS = 10000;
 function comecar() {
   const nv = NIVEIS[R.nivel] ? R.nivel : 'todos', todas = poolR(R);
   /* "idade" de cada pergunta: quanto mais recente para alguém da sala, mais para o fim da fila */
-  const idade = {}, marca = (id, peso) => { idade[id] = Math.max(idade[id] || 0, peso); };
+  const idade = {}, marca = (id, peso) => { for (const x of IRMAS[FATO[id]] || [id]) idade[x] = Math.max(idade[x] || 0, peso); };
   Object.entries(R.usadas || {}).forEach(([id, t]) => marca(id, 2e13 + (+t || 0)));
   for (const p of players()) { const l = String(p.vistas || '').split(','); l.forEach((id, i) => id && marca(id, 1e13 + i / l.length * 1e12)); }
   vistas.forEach((id, i) => marca(id, 1e13 + i / vistas.length * 1e12));
-  const novas = todas.filter(q => !idade[q.id]);
+  const umaPorFato = l => { const v = new Set(); return l.filter(q => !v.has(FATO[q.id]) && v.add(FATO[q.id])); };
+  const novas = umaPorFato(shuffle(todas.filter(q => !idade[q.id])));
   const QTD = meta() > 500 ? 320 : 150;
   let qs = selecionar(novas, QTD, nv);
   if (qs.length < QTD) {
-    const velhas = todas.filter(q => idade[q.id]).sort((a, b) => idade[a.id] - idade[b.id]);
+    const ja = new Set(qs.map(q => FATO[q.id]));
+    const velhas = umaPorFato(todas.filter(q => idade[q.id] && !ja.has(FATO[q.id])).sort((a, b) => idade[a.id] - idade[b.id]));
     qs = qs.concat(selecionar(velhas.slice(0, Math.max(40, QTD - qs.length)), QTD - qs.length, nv));
   }
   if (!qs.length) return;
