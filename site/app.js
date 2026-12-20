@@ -350,7 +350,6 @@ async function renderLanding(anos) {
   ${cd}
   <button type="button" class="busca-ini" onclick="document.getElementById('searchBtn').click()">${ICO_LUPA}<span>Busque escola, enredo, ano ou samba…</span></button>
   <section class="hoje" hidden></section>
-  <section class="noticias-ini" hidden></section>
   ${cartaoInstalar()}
   ${ult}
   <h2 class="label inicio-sec">Explore</h2>
@@ -366,6 +365,7 @@ async function renderLanding(anos) {
     <a href="#/julgamento"><b>Julgamento</b><span>Quesitos e notas</span></a>
     <a href="#/carnavalesco"><b>Carnavalescos</b><span>Enredos e títulos</span></a>
     <a href="#/interprete"><b>Intérpretes</b><span>As vozes de cada escola</span></a>
+    <a href="#/noticias" class="exp-not"><b>Notícias</b><span>A semana do carnaval</span></a>
   </nav>
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
@@ -392,7 +392,6 @@ async function renderLanding(anos) {
   </section>`;
   window.scrollTo(0, 0);
   hojeNaHistoria().catch(() => {});
-  noticiasInicio().catch(() => {});
 }
 
 /* ---------- Minha escola: a página do torcedor (a escolha fica guardada só neste aparelho) ---------- */
@@ -591,7 +590,7 @@ async function renderNoticias(filtro) {
   <section class="welcome not-cab">
     <p class="label"><a href="#/">Início</a></p>
     <h1>Notícias da semana</h1>
-    <p class="muted">As manchetes sobre carnaval e escolas de samba publicadas nos últimos 7 dias. Toque no título para ler a notícia completa no site que a publicou. Quando a notícia cita uma escola, o atalho leva à página dela aqui no Acervo.</p>
+    <p class="muted">As manchetes sobre carnaval e escolas de samba publicadas nos últimos 7 dias. Toque no título para ler a notícia completa no site que a publicou.</p>
   </section>
   <nav class="not-filtros" aria-label="Notícias por estado">${F.map(([k, l]) => `<a href="#/noticias${k ? "/" + k : ""}" class="pill${k === f ? " on" : ""}">${l}${k && k !== "minha" ? ` <small>${cont(k)}</small>` : ""}</a>`).join("")}</nav>
   ${blocos.length ? blocos.map(g => `${g.estado ? `<h2 class="not-estado">${esc(g.estado)} <small>${g.ls.length} notícia${g.ls.length === 1 ? "" : "s"}</small></h2>` : `<h2 class="not-dia">${esc(g.dia)}</h2>`}
@@ -600,7 +599,7 @@ async function renderNoticias(filtro) {
     <div><p class="not-meta"><b>${esc(i.f)}</b> · ${f ? "" : esc(notDia(i.d)) + ", "}${notHora(i.d)}${notGrupo(i) === "outros" ? ` <span class="not-uf">${esc(UF_NOME[notUF(i)] || notUF(i))}</span>` : ""}</p>
       <h3>${notLinkExt(i, esc(i.t))}</h3>
       ${i.r ? `<p class="not-res">${esc(i.r)}</p>` : ""}
-      <p class="not-acoes">${notLinkExt(i, `Ler a notícia completa${i.f === "—" ? "" : " em " + esc(i.f)} <span aria-hidden="true">↗</span>`)}${i.e.map(escChip).join("")}</p>
+      <p class="not-acoes">${notLinkExt(i, `Ler a notícia completa${i.f === "—" ? "" : " em " + esc(i.f)} <span aria-hidden="true">↗</span>`)}</p>
       ${i.o && i.o.length ? `<p class="not-outros">Também em: ${i.o.map(o => `<a href="${esc(o.u)}" target="_blank" rel="noopener noreferrer">${esc(o.f)}</a>`).join(", ")}</p>` : ""}</div></li>`).join("")}</ul>`).join("")
     : `<p class="muted">Nenhuma notícia aqui nesta semana.</p>`}
   <p class="not-rodape muted">Manchetes reunidas automaticamente toda segunda, quarta e sábado, de ${esc((N.origens || N.fontes).join(", "))}${N.origens ? ` (${N.fontes.length} veículos nesta semana)` : ""}. Os links do Google Notícias passam pelo Google antes de abrir o site do veículo. Os textos e os direitos pertencem a cada veículo; o Acervo mostra só o título, um resumo curto do próprio feed e o link. Atualizado em ${at.toLocaleDateString("pt-BR", { timeZone: "America/Sao_Paulo" })}, às ${notHora(N.atualizado)}.</p>`;
