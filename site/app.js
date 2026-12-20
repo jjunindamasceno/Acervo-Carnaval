@@ -449,11 +449,16 @@ async function calculaSelos() {
   S.push({ id: "explorador", nome: "Folião", desc: "Desfiles de 10 escolas diferentes", itens: [], meta: 10, n: Math.min(escolas.size, 10), cor: "#6b4fa0", ico: "foliao" });
   S.push({ id: "maratona", nome: "Puxador", desc: "50 desfiles marcados: fôlego de quem canta a avenida inteira", itens: [], meta: 50, n: Math.min(vistos.length, 50), cor: "#b5541c", ico: "microfone" });
   const cid = new Set(vistos.map(v => v.a.startsWith("sp") ? "sp" : "rj"));
+  /* da bolha: quem vive carnaval o ano todo conhece o acesso e os desfiles antigos */
+  const bolha = vistos.filter(v => /^(ouro-|sp-a1-)/.test(v.a) || +anoNum(v.a) < 1970).length;
+  S.push({ id: "bolha", nome: "Da Bolha", desc: "Coisa de quem vive carnaval o ano todo: 10 desfiles da Série Ouro, do Acesso de SP ou de antes de 1970", itens: [], meta: 10, n: Math.min(bolha, 10), cor: "#0f8fa3", ico: "bolha" });
   S.push({ id: "pontes", nome: "Ponte Aérea", desc: "Desfiles no Rio e em São Paulo", itens: [], meta: 2, n: cid.size, cor: "#0b5394", ico: "ponte" });
   return S;
 }
 /* desenhos dos selos (traço branco, caixa 64×64, centro em 32,32) */
 const SELO_DESENHO = {
+  /* da bolha: uma bolha com brilho, um samba dentro e bolhinhas em volta */
+  bolha: `<circle cx="31" cy="33" r="14"/><path d="M22.5 28a10 10 0 015.5-5.5" opacity=".85"/><path d="M33.5 40V28.5l5.5 1.6"/><ellipse cx="31.6" cy="40.4" rx="2.3" ry="1.8" fill="#fff"/><circle cx="47" cy="17" r="3.6"/><circle cx="51" cy="26" r="1.8" fill="#fff"/><circle cx="15.5" cy="47.5" r="2.4"/>`,
   /* passista: cocar de plumas, braços para cima, uma perna dobrada */
   passista: `<path d="M32 19l-5-7M32 19l-2-8M32 19l1-8.5M32 19l4-7.5M32 19l6.5-5.5"/><circle cx="32" cy="21.5" r="2.6" fill="#fff"/><path d="M32 24.5l-.6 9M31.6 26.5l-6-5M31.6 26.5l6.5-3.5M26.5 33.5h10l-1.5 2.6h-7zM30 36l-3.4 9M33.4 36l3.6 4.2-1 5"/>`,
   /* ritmista: surdo com duas baquetas */
