@@ -465,7 +465,7 @@ async function desenhaMinha(f) {
   x.save(); x.translate(CX, 700); x.globalAlpha = .08; x.fillStyle = f.sobre;
   for (let k = 0; k < 24; k++) { x.rotate(Math.PI / 12); x.beginPath(); x.moveTo(0, 0); x.lineTo(-60, -1500); x.lineTo(60, -1500); x.closePath(); x.fill(); }
   x.restore();
-  /* serpentinas e confete nas cores da escola, com dourado */
+  /* serpentinas nas cores da escola, com dourado */
   const outras = [...new Set([...f.cores, "#ffffff", "#e9c45a"])].filter(c => c.toLowerCase() !== f.fundo.toLowerCase());
   let sem = 7; const rnd = () => (sem = (sem * 9301 + 49297) % 233280) / 233280;
   [[300, 34, 0], [1560, 40, 2]].forEach(([y0, amp, k0], j) => outras.slice(0, 3).forEach((c, i) => {
@@ -473,12 +473,9 @@ async function desenhaMinha(f) {
     for (let px = -20; px <= W + 20; px += 10) { const yy = y0 + i * 34 + amp * Math.sin(px / 120 + i * 1.3 + k0); px < -10 ? x.moveTo(px, yy) : x.lineTo(px, yy); }
     x.stroke(); }));
   x.globalAlpha = 1;
-  for (let i = 0; i < 140; i++) { const px = rnd() * W, py = rnd() * H; if ((Math.abs(px - CX) < 330 && py > 330 && py < 1000) || (py > 90 && py < 240) || (py > 960 && py < 1480) || py > 1700) continue;
-    x.save(); x.translate(px, py); x.rotate(rnd() * Math.PI); x.fillStyle = outras[i % outras.length];
-    if (i % 3) x.fillRect(-7, -14, 14, 28); else { x.beginPath(); x.arc(0, 0, 9, 0, 7); x.fill(); } x.restore(); }
   /* brilhos dourados */
   const estrela = (px, py, r) => { x.beginPath(); for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, rr = k % 2 ? r * .28 : r; x.lineTo(px + rr * Math.cos(a), py + rr * Math.sin(a)); } x.closePath(); x.fill(); };
-  x.fillStyle = "#ffe08a"; [[200, 520, 30], [880, 470, 38], [150, 990, 22], [930, 1040, 26], [260, 1360, 18], [820, 1330, 24]].forEach(s => estrela(...s));
+  x.fillStyle = "#ffe08a"; [[200, 520, 30], [880, 470, 38], [150, 990, 22], [930, 1040, 26]].forEach(s => estrela(...s));
   x.textAlign = "center";
   /* topo */
   x.fillStyle = f.sobre; espaco("8px"); x.font = `700 34px ${SAN}`; x.fillText("MINHA ESCOLA DO CORAÇÃO", CX, 150); espaco("0px");
@@ -491,10 +488,6 @@ async function desenhaMinha(f) {
   x.beginPath(); x.arc(CX, cy, R, 0, 7); x.fillStyle = "#fff"; x.fill();
   if (escudo) { const k = Math.min(R * 1.45 / escudo.width, R * 1.45 / escudo.height); x.drawImage(escudo, CX - escudo.width * k / 2, cy - escudo.height * k / 2, escudo.width * k, escudo.height * k); }
   else { x.fillStyle = f.fundo; x.font = `800 200px ${SER}`; x.fillText(f.n[0], CX, cy + 70); }
-  /* coração */
-  x.save(); x.translate(CX + R * .74, cy + R * .7); x.scale(4.2, 4.2); x.translate(-12, -12);
-  x.fillStyle = "#e0245e"; x.strokeStyle = "#fff"; x.lineWidth = 1.6; const ph = new Path2D("M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 4.4 2.5h1.6c.8-1.3 2.3-2.5 4.4-2.5 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z");
-  x.fill(ph); x.stroke(ph); x.restore();
   /* nome */
   let y = cy + R + 140; x.fillStyle = f.sobre;
   let zN = cabe(f.n, z => `800 ${z}px ${SER}`, 104, W - 140, 60), lsN = [f.n];
