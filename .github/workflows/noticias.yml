@@ -1,4 +1,4 @@
-name: Notícias da semana
+name: Notícias do dia
 # Segunda, quarta e sábado de manhã junta as manchetes de carnaval (feeds RSS públicos: título, fonte, data e link
 # para a notícia original) em site/data/noticias.json e republica o site.
 on:
