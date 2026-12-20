@@ -494,7 +494,7 @@ async function desenhaMinha(f) {
   if (zN < 76 && f.n.includes(" ")) { x.font = `800 86px ${SER}`; lsN = quebra(f.n, W - 140).slice(0, 2); zN = Math.min(...lsN.map(l => cabe(l, z => `800 ${z}px ${SER}`, 86, W - 140, 56))); }
   x.font = `800 ${zN}px ${SER}`; lsN.forEach((l, k) => x.fillText(l, CX, y + k * zN * 1.08)); y += (lsN.length - 1) * zN * 1.08 + 40;
   /* números em cápsulas */
-  const nums = [[f.titulos, f.titulos === 1 ? "título" : "títulos"], [f.carnavais, "carnavais"]].concat(f.ultTit ? [[f.ultTit, "último título"]] : []);
+  const nums = [[f.titulos, f.titulos === 1 ? "título" : "títulos"], [f.carnavais, "carnavais"]];
   const cw = 270, gap = 24, tot = nums.length * cw + (nums.length - 1) * gap; let bx = CX - tot / 2; y += 30;
   nums.forEach(([v, r]) => { x.fillStyle = "rgba(255,255,255,.94)"; x.beginPath(); x.roundRect(bx, y, cw, 170, 28); x.fill();
     x.fillStyle = f.fundo === "#ffffff" ? "#16140f" : corEscura(f); x.font = `800 76px ${SER}`; x.fillText(String(v), bx + cw / 2, y + 92);
