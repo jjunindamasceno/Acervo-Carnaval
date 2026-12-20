@@ -320,8 +320,8 @@ async function renderLanding(anos) {
   <nav class="explore">
     <a href="#/estatisticas"><b>Estatísticas</b><span>Quem mais venceu</span></a>
     <a href="#/palpite/rj"><b>Bolão 2027</b><span>Faça seus palpites</span></a>
-    <a href="#/julgamento"><b>Julgamento</b><span>Como as notas são dadas</span></a>
-    <a href="#/carnavalesco"><b>Carnavalescos</b><span>Enredos e títulos de cada um</span></a>
+    <a href="#/julgamento"><b>Julgamento</b><span>Quesitos e notas</span></a>
+    <a href="#/carnavalesco"><b>Carnavalescos</b><span>Enredos e títulos</span></a>
   </nav>
   <h2 class="label inicio-sec">Carnavais</h2>
   <section class="cidades">
@@ -528,7 +528,7 @@ async function renderYear(sim) {
     ${compIdx(year) && !/^Segunda divisão/.test(idx.nota || "") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
     ${cdAno && /^Em breve\.?$/.test(idx.nota || "") ? cdAno : idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : cdAno}
   </section>
-  <div class="cta-par">${!temRes ? `<a class="palp-cta jr-cta" href="#/${year}/jurado"><span class="k">Seja jurado</span><strong>Dê as suas notas durante os desfiles</strong><span>Nota e justificativa em cada quesito, e a sua parcial das escolas →</span></a>` : ""}
+  <div class="cta-par">${!temRes ? `<a class="palp-cta jr-cta" href="#/${year}/jurado"><span class="k">Seja jurado</span><strong>Dê a sua nota a cada quesito e justifique, como os julgadores oficiais</strong><span>E compartilhe seu ranking final →</span></a>` : ""}
   ${year === "2027" || year === "sp-2027" ? `<a class="palp-cta" href="#/palpite/${year === "2027" ? "rj" : "sp"}"><span class="k">Bolão 2027</span><strong>Quem vai ser campeã?</strong><span>Monte o seu ${year === "2027" ? "G6" : "G5"}, aposte ${year === "2027" ? "na rebaixada" : "nas rebaixadas"} e compartilhe entre os amigos →</span></a>` : ""}</div>
   <section class="bloco">
     <h2 class="bloco-tit">Desfiles</h2>
@@ -1358,7 +1358,7 @@ async function renderJurado(verParcial) {
   const escudo = s => (fotos[s] || {}).escudo || "";
   const head = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/${year}">${anoNum(year)}</a> › Seja jurado</div>
     <h1 class="est-tit">Seja jurado</h1>
-    <p class="lead">${esc(nomeAno)}. Dê a sua nota a cada quesito e justifique, como os julgadores oficiais. Fica salvo só neste aparelho.</p>`;
+    <p class="lead">${esc(nomeAno)}. Dê a sua nota a cada quesito e justifique, como os julgadores oficiais. E compartilhe seu ranking final. Fica salvo só neste aparelho.</p>`;
 
   if (verParcial) {
     const linhas = escolas.map(e => { const ns = quesitos.map(q => d[e.slug] && d[e.slug][q] && d[e.slug][q].n).filter(v => v != null);
@@ -1368,11 +1368,11 @@ async function renderJurado(verParcial) {
     linhas.sort((a, b) => (!a.n - !b.n) || a.perd - b.perd || b.n - a.n);
     let pos = 0; linhas.forEach((r, i) => { r.pos = !r.n ? null : i && r.perd === linhas[i - 1].perd && r.n === linhas[i - 1].n ? linhas[i - 1].pos : (pos = i + 1); });
     const max = quesitos.length * 10;
-    const txt = `Minha parcial (${anoNum(year)}, jurado no Acervo Carnaval):\n` + linhas.filter(r => r.n).map(r => `${r.pos}º ${curto(r.e)}: ${fmtN(r.tot)}${r.n < quesitos.length ? ` (${r.n}/${quesitos.length} quesitos)` : ""}`).join("\n");
+    const txt = `Minha classificação · Carnaval ${anoNum(year)} – ${cidadeDoAno().nome} (jurado no Acervo Carnaval):\n` + linhas.filter(r => r.n).map(r => `${r.pos}º ${curto(r.e)}: ${fmtN(r.tot)}${r.n < quesitos.length ? ` (${r.n}/${quesitos.length} quesitos)` : ""}`).join("\n");
     app.innerHTML = `${head}
     <nav class="jg-abas"><a href="#/${year}/jurado">Dar notas</a><a class="on" href="#/${year}/jurado/parcial">Minha parcial</a></nav>
     ${comNota ? `<section class="caixa jr-parc"><h3>Sua classificação</h3>
-      <p class="small-lead">Pelas suas notas, não as oficiais. Ordenada pelos pontos perdidos, para funcionar mesmo no meio dos desfiles.</p>
+      <p class="small-lead">Ranking ordenado pelas suas notas.</p>
       <ol class="jr-rank">${linhas.map((r, i) => { const c = corLinha(r.e.slug, r.e.cores), o = oficial && oficial[r.e.slug];
         return `<li style="--sc1:${c};--i:${i}"><details><summary>
           <span class="jr-pos">${r.pos ? `${r.pos}º` : "–"}</span>${escudo(r.e.slug) ? `<img src="${esc(escudo(r.e.slug))}" alt="" loading="lazy">` : `<span class="jr-sem"></span>`}
@@ -1382,11 +1382,21 @@ async function renderJurado(verParcial) {
           ${r.n < quesitos.length ? `<p class="jr-ir"><a href="#/${year}/jurado" data-ir="${r.e.slug}">${r.n ? "Completar as notas" : "Dar as notas"} desta escola →</a></p>` : ""}
         </details></li>`; }).join("")}</ol>
       <p class="tj-leg">Total máximo: ${max} pontos (${quesitos.length} quesitos × 10, uma nota sua por quesito). Toque numa escola para rever suas notas e justificativas.</p>
-      <p class="palp-acoes"><button type="button" class="pill solid" data-copia-txt>Copiar minha parcial</button></p></section>`
+      <p class="palp-acoes"><button type="button" class="pill solid" data-parc-arte>Compartilhar imagem</button><button type="button" class="pill" data-parc-txt>Compartilhar texto</button></p></section>`
       : `<section class="caixa"><p>Você ainda não deu nenhuma nota. <a href="#/${year}/jurado">Comece pela primeira escola →</a></p></section>`}`;
     app.onclick = ev => { const ir = ev.target.closest("[data-ir]"); if (ir) { sessionStorage.setItem("aa.jurado.ir", ir.dataset.ir); return; }
-      const b = ev.target.closest("[data-copia-txt]"); if (!b) return;
-      (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(() => { b.textContent = "Parcial copiada"; setTimeout(() => b.textContent = "Copiar minha parcial", 1800); }).catch(() => prompt("Copie:", txt)); };
+      const bt = ev.target.closest("[data-parc-txt]");
+      if (bt) { const url = `${location.origin}${location.pathname}#/${year}/jurado`;
+        if (navigator.share) navigator.share({ title: "Minha classificação", text: txt + "\n", url }).catch(() => {});
+        else (navigator.clipboard ? navigator.clipboard.writeText(txt + "\n" + url) : Promise.reject()).then(() => { bt.textContent = "Texto copiado"; setTimeout(() => bt.textContent = "Compartilhar texto", 1800); }).catch(() => prompt("Copie:", txt));
+        return; }
+      const ba = ev.target.closest("[data-parc-arte]"); if (!ba) return;
+      const rot = ba.textContent; ba.disabled = true; ba.textContent = "Gerando…";
+      desenhaParcial(linhas.filter(r => r.n), year, escudo, quesitos.length).then(async blob => {
+        const nome = `minha-classificacao-${year}.png`, file = new File([blob], nome, { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: "Minha classificação" }); } catch (er) { /* cancelado */ } }
+        else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+      }).catch(er => console.error(er)).finally(() => { ba.disabled = false; ba.textContent = rot; }); };
     window.scrollTo(0, 0); return;
   }
 
@@ -1934,6 +1944,44 @@ function fimEscola(e, slug, ix, imgs) {
 app.addEventListener("click", ev => { const b = ev.target.closest("[data-copia]"); if (!b) return;
   const u = b.dataset.copia || location.href; (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { b.textContent = "Link copiado"; setTimeout(() => b.textContent = "Copiar link", 1800); }).catch(() => prompt("Copie o link:", u)); });
 
+/* arte da classificação do jurado (1080×1920): título, lista das escolas com escudo, nome e total, e a marca embaixo */
+async function desenhaParcial(linhas, chave, escudoDe, nq) {
+  const W = 1080, H = 1920, CX = W / 2, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const x = cv.getContext("2d"), SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(["800 80px Fraunces", '800 80px "J reto"', "500 40px Fraunces", "700 30px Inter", "500 30px Inter"].map(f => document.fonts.load(f, "J Aa").catch(() => {})));
+  const carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  const ls = linhas.slice(0, 14);
+  const [logo, ...escs] = await Promise.all([carrega("icon.svg"), ...ls.map(r => carrega(escudoDe(r.e.slug)))]);
+  const INK = "#16140f", MUT = "#6f6a60", LINE = "#e4dfd4";
+  x.fillStyle = "#f7f5f0"; x.fillRect(0, 0, W, H);
+  const cab = (t, f, z, max, min = 24) => { do { x.font = f(z); if (x.measureText(t).width <= max) break; z -= 2; } while (z > min); return z; };
+  x.textAlign = "center"; x.fillStyle = MUT;
+  const sub = `Carnaval ${anoNum(chave)} – ${cidadeDe(chave).nome}${compIdx(chave) ? ` · ${compDe(chave).nome}` : ""}`;
+  cab(sub, z => `700 ${z}px ${SAN}`, 34, W - 160); x.fillText(sub, CX, 150);
+  x.fillStyle = INK; x.font = `800 84px ${SER}`; x.fillText("Minha classificação", CX, 250);
+  x.fillStyle = MUT; x.font = `500 30px ${SAN}`; x.fillText(`Pelas minhas notas de jurado · ${nq} quesitos`, CX, 305);
+  const topo = 370, base = H - 230, lh = Math.min(100, (base - topo) / Math.max(ls.length, 1));
+  ls.forEach((r, k) => {
+    const y = topo + k * lh, cy = y + lh / 2, c = corLinha(r.e.slug, r.e.cores);
+    if (k) { x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(90, y); x.lineTo(W - 90, y); x.stroke(); }
+    x.fillStyle = c; x.fillRect(90, y + lh * 0.2, 8, lh * 0.6);
+    x.textAlign = "left"; x.fillStyle = r.pos === 1 ? "#c99a1e" : INK; x.font = `800 ${Math.round(lh * 0.42)}px ${SER}`; x.fillText(`${r.pos}º`, 118, cy + lh * 0.15);
+    const im = escs[k], es = lh * 0.66;
+    if (im) { const q = Math.min(es / im.width, es / im.height); x.drawImage(im, 230 + (es - im.width * q) / 2, cy - im.height * q / 2, im.width * q, im.height * q); }
+    const nm = curto(r.e); x.fillStyle = INK; cab(nm, z => `700 ${z}px ${SAN}`, Math.round(lh * 0.34), W - 230 - es - 30 - 260, 20); x.fillText(nm, 230 + es + 28, cy + lh * 0.12);
+    x.textAlign = "right"; x.fillStyle = INK; x.font = `800 ${Math.round(lh * 0.36)}px ${SER}`; x.fillText(fmtN(r.tot), W - 90, cy + lh * 0.1);
+    if (r.n < nq) { x.fillStyle = MUT; x.font = `500 ${Math.round(lh * 0.2)}px ${SAN}`; x.fillText(`${r.n}/${nq} quesitos`, W - 90, cy + lh * 0.36); }
+  });
+  x.textAlign = "center";
+  if (linhas.length > ls.length) { x.fillStyle = MUT; x.font = `500 28px ${SAN}`; x.fillText(`e mais ${linhas.length - ls.length}`, CX, base + 20); }
+  x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(140, H - 200); x.lineTo(W - 140, H - 200); x.stroke();
+  x.font = `700 44px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 44px ${SER}`; const wC = x.measureText("Carnaval").width;
+  const mx = CX - (80 + wA + wC) / 2;
+  if (logo) x.drawImage(logo, mx, H - 150, 64, 64);
+  x.textAlign = "left"; x.fillStyle = INK; x.font = `700 44px ${SER}`; x.fillText("Acervo", mx + 80, H - 102);
+  x.fillStyle = MUT; x.font = `500 44px ${SER}`; x.fillText("Carnaval", mx + 80 + wA, H - 102);
+  return new Promise(ok => cv.toBlob(ok, "image/png"));
+}
 /* imagem do desfile no formato Stories (1080×1920): tudo num eixo central — marca, arte, escudo, escola, enredo e colocação */
 async function desenhaStory(e, slug, chave) {
   const W = 1080, H = 1920, CX = W / 2, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
@@ -1952,17 +2000,11 @@ async function desenhaStory(e, slug, chave) {
   const quebra = (t, max) => { const ps = t.split(/\s+/), ls = []; let l = ""; ps.forEach(w => { const n = l ? l + " " + w : w; if (x.measureText(n).width > max && l) { ls.push(l); l = w; } else l = n; }); if (l) ls.push(l); return ls; };
   const caixa = (im, bw, bh) => { const r = Math.min(bw / im.width, bh / im.height); return [im.width * r, im.height * r]; };
   x.textAlign = "center"; x.textBaseline = "alphabetic";
-  /* marca, centralizada */
-  x.font = `700 44px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 44px ${SER}`; const wC = x.measureText("Carnaval").width;
-  const wM = 64 + 16 + wA + wC, mx = CX - wM / 2;
-  if (logo) x.drawImage(logo, mx, 92, 64, 64);
-  x.textAlign = "left"; x.fillStyle = INK; x.font = `700 44px ${SER}`; x.fillText("Acervo", mx + 80, 140);
-  x.fillStyle = MUT; x.font = `500 44px ${SER}`; x.fillText("Carnaval", mx + 80 + wA, 140); x.textAlign = "center";
-  espaco("4px"); x.fillStyle = MUT;
-  const sub = `CARNAVAL ${anoNum(chave)} · ${cidadeDe(chave).nome.toUpperCase()}${compIdx(chave) ? ` · ${compDe(chave).nome.toUpperCase()}` : ""}`;
-  cabe(sub, z => `700 ${z}px ${SAN}`, 26, W - 180, 18); x.fillText(sub, CX, 214); espaco("0px");
+  /* topo: só o carnaval e a cidade (e a divisão, fora do Grupo Especial) */
+  const sub = `Carnaval ${anoNum(chave)} – ${cidadeDe(chave).nome}${compIdx(chave) ? ` · ${compDe(chave).nome}` : ""}`;
+  x.fillStyle = INK; cabe(sub, z => `700 ${z}px ${SER}`, 50, W - 160, 28); x.fillText(sub, CX, 150);
   /* mede o bloco central para centralizá-lo na vertical entre o cabeçalho e o rodapé */
-  const topoLivre = 270, baseLivre = H - 250, larg = W - 200;
+  const topoLivre = 220, baseLivre = H - 240, larg = W - 200;
   const temCapa = !!capa; let [cw, ch] = temCapa ? caixa(capa, W - 220, 860) : escudo ? caixa(escudo, 520, 520) : [0, 0];
   const escH = temCapa && escudo ? 120 : 0;
   let zN = cabe(e.nome, z => `800 ${z}px ${SER}`, 76, larg, 46), lsN = [e.nome];
@@ -2006,8 +2048,12 @@ async function desenhaStory(e, slug, chave) {
   }
   /* rodapé */
   x.strokeStyle = LINE; x.lineWidth = 2; x.beginPath(); x.moveTo(140, H - 200); x.lineTo(W - 140, H - 200); x.stroke();
-  x.fillStyle = MUT; x.font = `500 28px ${SAN}`; x.fillText("Sinopse, samba, alas e alegorias no", CX, H - 140);
-  x.fillStyle = INK; x.font = `700 34px ${SER}`; x.fillText("Acervo Carnaval", CX, H - 92);
+  /* rodapé: só a marca do site, centralizada */
+  x.font = `700 44px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 44px ${SER}`; const wC = x.measureText("Carnaval").width;
+  const wM = 64 + 16 + wA + wC, mx = CX - wM / 2;
+  if (logo) x.drawImage(logo, mx, H - 150, 64, 64);
+  x.textAlign = "left"; x.fillStyle = INK; x.font = `700 44px ${SER}`; x.fillText("Acervo", mx + 80, H - 102);
+  x.fillStyle = MUT; x.font = `500 44px ${SER}`; x.fillText("Carnaval", mx + 80 + wA, H - 102); x.textAlign = "center";
   return new Promise(ok => cv.toBlob(ok, "image/png"));
 }
 let storyAtual = null;
