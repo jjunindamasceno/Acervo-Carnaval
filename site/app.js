@@ -3250,9 +3250,34 @@ async function doSearch() {
 }
 $("#searchInput").addEventListener("input", () => searchIndex && doSearch());
 $("#searchResults").addEventListener("click", ev => { if (ev.target.closest("a")) $("#searchDlg").close(); });
-app.addEventListener("click", ev => { const t = ev.target; if (t.matches(".school-hero [data-zoom]")) { const lb = $("#lightbox"), li = $("img", lb); li.src = t.dataset.full || t.src;
+/* escudo ou bandeira da escola, em qualquer lugar do site: clicar em cima da imagem amplia (mesmo dentro de um link).
+   As imagens são reconhecidas pelo endereço, a partir de imagens.json; botões de escolha (jurado, duelo) ficam de fora. */
+let escudosZoom = null;
+Promise.all([getJSON("data/imagens.json"), getJSON("data/historico-rj.json").catch(() => ({})), getJSON("data/historico-sp.json").catch(() => ({}))])
+  .then(([d, rj, sp]) => { const m = new Map();
+    for (const [a, ano] of Object.entries(d)) { if (!ano || typeof ano !== "object" || !RX_CHAVE.test(a)) continue;
+      for (const [slug, f] of Object.entries(ano)) { if (!f || typeof f !== "object") continue;
+        const nome = ((SPde(a) ? sp : rj)[slug] || {}).n || "";
+        if (f.escudo && !m.has(f.escudo)) m.set(f.escudo, { cap: nome });
+        const mini = `fotos/mini/${SPde(a) ? "sp" : "rj"}-${slug}.webp`, ult = m.get(mini);
+        if (f.escudo && (!ult || ult.ano < anoNum(a))) m.set(mini, { full: f.escudo, cap: nome, ano: anoNum(a), esc: true });
+        for (const k of ["pavilhao", "pavilhaoM"]) if (f[k]) m.set(f[k], { full: f.pavilhao, cap: nome ? `Pavilhão da ${nome}, Carnaval ${anoNum(a)}` : "" }); } }
+    escudosZoom = m; }).catch(() => {});
+function abreZoom(t, full, cap) {
+  const lb = $("#lightbox"), li = $("img", lb);
   /* escudo: amplia até o dobro do tamanho real, para não ficar borrado */
-  li.style.minWidth = t.matches(".logo:not(.bandeira)") ? "0" : ""; li.style.width = t.matches(".logo:not(.bandeira)") ? Math.min(t.naturalWidth * 2, innerWidth * .8) + "px" : ""; $(".lb-cap", lb).textContent = t.dataset.cap || ""; lb.showModal(); } });
+  const esc = t.matches(".logo:not(.bandeira)") || (escudosZoom && escudosZoom.has(t.getAttribute("src")) && (!escudosZoom.get(t.getAttribute("src")).full || escudosZoom.get(t.getAttribute("src")).esc));
+  li.style.minWidth = esc ? "0" : ""; li.style.width = "";
+  li.onload = esc ? () => { li.style.width = Math.min(li.naturalWidth * 2, innerWidth * .8) + "px"; } : null;
+  li.src = full || t.src; if (esc && li.complete && li.naturalWidth) li.onload();
+  $(".lb-cap", lb).textContent = cap || ""; lb.showModal();
+}
+document.addEventListener("click", ev => { const t = ev.target;
+  if (t.tagName !== "IMG" || t.closest("button,label,dialog")) return;
+  const info = escudosZoom && escudosZoom.get(t.getAttribute("src"));
+  if (!info && !t.matches(".school-hero [data-zoom]")) return;
+  ev.preventDefault(); ev.stopPropagation();
+  abreZoom(t, t.dataset.full || (info && info.full), t.dataset.cap || (info && info.cap)); }, true);
 $("#lightbox").addEventListener("click", ev => { if (ev.target.id === "lightbox" || ev.target.tagName === "IMG") $("#lightbox").close(); });
 
 /* ---------- PWA ---------- */
@@ -3270,6 +3295,9 @@ if ("serviceWorker" in navigator && location.protocol !== "file:") {
   }).catch(() => {});
 }
 
+$("#lightbox").addEventListener("close", () => { const li = $("#lightbox img"); li.onload = null; li.style.minWidth = li.style.width = ""; });
+document.addEventListener("pointerover", ev => { const t = ev.target;
+  if (t.tagName === "IMG" && escudosZoom && escudosZoom.has(t.getAttribute("src")) && !t.closest("button,label,dialog")) t.style.cursor = "zoom-in"; });
+
 route();
 })();
-$("#lightbox").addEventListener("close", () => { const li = $("#lightbox img"); li.style.minWidth = li.style.width = ""; });
