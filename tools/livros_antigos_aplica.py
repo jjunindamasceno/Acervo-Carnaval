@@ -83,6 +83,8 @@ def main():
         sec = r["secoes"]
         if not e.get("historico") and len(r["historico"]) >= 2:
             e["historico"] = r["historico"]; e["paginas"]["historico"] = e["paginas"]["sinopse"] = sec.get("historico"); mud.append("histórico")
+        if not e.get("justificativa") and len(r.get("justificativa") or []) >= 2:
+            e["justificativa"] = r["justificativa"]; e["paginas"]["justificativa"] = sec.get("justificativa"); mud.append("justificativa")
         if not e.get("roteiroTexto") and not e.get("roteiro") and len(r["roteiro"]) >= 5:
             e["roteiroTexto"] = r["roteiro"]; e["paginas"]["roteiro"] = sec.get("roteiro"); mud.append("roteiro")
         if not e.get("pesquisa") and len(r["pesquisa"]) >= 2:

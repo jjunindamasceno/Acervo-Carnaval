@@ -50,6 +50,8 @@ def tipo_pagina(ls):
     topo = [norm(l) for l in ls if l.strip()][:9]
     t = " ".join(topo[:7])
     if any(x.startswith("mapa de horario") for x in topo): return ("fora", None)
+    if not re.search(r"ficha\s*t\w*cnica", t) and any(x.split()[:1] == ["ficha"] for x in topo[:3]) and "agremia" in " ".join(topo[:6]):
+        topo = [("ficha tecnica" if x.split()[:1] == ["ficha"] else x) for x in topo]; t = " ".join(topo[:7])
     if re.search(r"ficha\s*t\w*cnica", t):
         # o quesito vem logo abaixo do título, às vezes com ruído do OCR em volta
         i = next(k for k, x in enumerate(topo) if re.search(r"ficha\s*t\w*cnica", x))
@@ -58,7 +60,8 @@ def tipo_pagina(ls):
         for q, rx in QUESITOS:
             if re.search(rx, janela): return ("ficha", q)
         return ("ficha", None)
-    if any(x.startswith("historico do enredo") for x in topo[:3]): return ("historico", None)
+    if any(x.startswith(("historico", "sinopse")) and len(x) < 40 for x in topo[:3]): return ("historico", None)
+    if any(x.startswith("justificativa") and len(x) < 40 for x in topo[:3]): return ("justificativa", None)
     if any(x.startswith("roteiro do desfile") for x in topo[:3]): return ("roteiro", None)
     curtas = [l for l in ls if boa(l)]
     if any(norm(l) == "presidente" for l in curtas[:8]) and len(curtas) <= 12: return ("capa", None)
@@ -84,6 +87,11 @@ def blocos(pags, escolas):
         fim = inicios[i + 1] if i + 1 < len(inicios) else max(pags) + 1
         ps = [p for p in range(s, fim) if p in pags]
         cont = {}
+        cab = [l for l in pags[s] if boa(l)]
+        k = next((i for i, l in enumerate(cab) if norm(l).startswith("presidente") or norm(l).startswith("presidente")), len(cab))
+        topo = norm(" ".join(cab[:k]))
+        for e in escolas:
+            if any(c in topo for c in chaves(e)): cont[e["slug"]] = cont.get(e["slug"], 0) + 50 + len(max(chaves(e), key=len))
         for p in ps:
             sl = escola_do_texto(pags[p], escolas)
             if sl: cont[sl] = cont.get(sl, 0) + 1
@@ -185,7 +193,7 @@ def fantasias_texto(ls):
 
 
 def escola(slug, ps, tipos, pags):
-    sec = {k: [] for k in ("historico", "roteiro")}
+    sec = {k: [] for k in ("historico", "roteiro", "justificativa")}
     fichas = {q: [] for q, _ in QUESITOS}
     paginas = {}
     cur = None
@@ -193,7 +201,7 @@ def escola(slug, ps, tipos, pags):
     for p in ps[1:]:
         t, q = tipos[p]
         if t == "ficha": cur = ("ficha", q or (cur[1] if cur and cur[0] == "ficha" else None))
-        elif t in ("historico", "roteiro"): cur = (t, None)
+        elif t in ("historico", "roteiro", "justificativa"): cur = (t, None)
         elif t == "capa" or t == "fora": cur = None
         if not cur: continue
         ls = pags[p]
@@ -206,7 +214,7 @@ def escola(slug, ps, tipos, pags):
         else:
             corpo = ls
             if t == cur[0]:  # tira o título da seção
-                k = next((i for i, l in enumerate(ls) if norm(l).startswith(("historico do enredo", "roteiro do desfile"))), -1)
+                k = next((i for i, l in enumerate(ls) if norm(l).startswith(("historico", "sinopse", "justificativa", "roteiro do desfile")) and len(l) < 40), -1)
                 corpo = ls[k + 1:]
             sec[cur[0]] += corpo; paginas.setdefault(cur[0], p)
     campos = {}
@@ -216,6 +224,7 @@ def escola(slug, ps, tipos, pags):
     return {"slug": slug, "paginas": [ps[0], ps[-1]], "secoes": paginas, "enredo": enredo, "presidente": presidente,
             "campos": campos, "pesquisa": bibliografia(fichas["enredo"]), "historico": hist,
             "roteiro": roteiro_cards(sec["roteiro"]), "fantasias": fant,
+            "justificativa": paragrafos([l for l in sec["justificativa"] if boa(l) or not l.strip()]),
             "fichas": {q: [l.strip() for l in v if boa(l)] for q, v in fichas.items() if q not in ("enredo", "fantasias")}}
 
 
