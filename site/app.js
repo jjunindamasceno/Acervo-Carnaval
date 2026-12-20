@@ -346,8 +346,9 @@ async function renderLanding(anos) {
         ${(() => {
           /* caixinha do carnaval mais novo: atalho direto para cada divisão (ex.: Carnaval 2027 · Grupo Especial, Série Ouro) */
           const ult = k => anos.filter(a => new RegExp(`^${k.prefixo}\\d{4}$`).test(a)).sort((x, y) => anoNum(x) - anoNum(y)).pop();
-          const a = ult(c.competicoes[0]); if (!a) return "";
-          return `<a class="cid-ano" href="#/${a}"><span class="cid-ano-t">Carnaval ${anoNum(a)}</span><span aria-hidden="true">→</span></a>`; })()}</span>
+          const ls = c.competicoes.filter(k => k.ok && ult(k)).map(k => [k, ult(k)]); if (!ls.length) return "";
+          const ano = Math.max(...ls.map(([, a]) => +anoNum(a)));
+          return `<span class="cid-ano"><span class="cid-ano-t">Carnaval ${ano}</span>${ls.filter(([, a]) => +anoNum(a) === ano).map(([k, a]) => `<a href="#/${a}">${esc(k.nome)} <span aria-hidden="true">→</span></a>`).join("")}</span>`; })()}</span>
       <span class="arrow" aria-hidden="true">→</span>
     </div>`).join("")}
   </section>
