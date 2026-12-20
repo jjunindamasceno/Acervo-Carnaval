@@ -13,8 +13,16 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 24
+ },
+ "historico": [
+  "SINOPSE DO ENREDO:",
+  "O tema desenvolvido para o carnaval da Caprichosos de Pilares apresentará uma síntese histórica do cinema no Brasil, através dos filmed, astros e personagens mais marcantes de cada gênero cinematográfico em nosso país.",
+  "Astros e estrelas brasileiras sambarão ao lado dos grandes mitos do Star Sistem do cinema internacional, contagiando a platéia num carnaval didático, satírico e alegre.",
+  "Exibindo numa abordagem carnavalesca os segredos da sétima arte nos set's de filmagem, as equipes e seus equipamentos, reunindo personagens de várias cinematografias, que jamais encontraram-se juntos em nenhuma super produção do mundo.",
+  "Buscando apresentar um carnaval cintilante e imaginoso, bem como a arte e a cultura no cinema, são as forças preponderantes para o sucesso entraremos na Avenida desfilando uma grande produção."
+ ],
  "sinopse": [],
  "justificativa": [],
  "pesquisa": [],
@@ -89,5 +97,17 @@
  },
  "noite": "1988-02-15",
  "noiteNome": "Segunda-feira, 15/02/1988",
- "ordem": 2
+ "ordem": 2,
+ "livro": {
+  "arquivo": "1988_02",
+  "url": "https://drive.google.com/file/d/1YBk1A-ryQWXViadtcmtEKE_agCe9e4BD/view",
+  "drive": "https://drive.google.com/file/d/1YBk1A-ryQWXViadtcmtEKE_agCe9e4BD/view",
+  "paginaInicial": 24,
+  "paginaFinal": 25,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Renato Lage e Lilian Rabello (carnavalescos)",
+  "pagina": 23
+ }
 }

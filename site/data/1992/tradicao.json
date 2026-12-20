@@ -392,5 +392,9 @@
   "paginaFinal": 29,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
  },
- "_livroVence": true
+ "_livroVence": true,
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Jorge Luiz Vilela e Luzia Lacerda",
+  "pagina": 10
+ }
 }

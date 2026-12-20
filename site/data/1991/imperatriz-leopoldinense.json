@@ -12,10 +12,21 @@
  "carnavalesco": "Viriato Ferreira",
  "capa": null,
  "logo": null,
- "paginaInicial": null,
+ "paginaInicial": 70,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 80,
+  "sinopse": 80
+ },
+ "historico": [
+  "ENREDO O QUE É QUE A BANANA TEM?",
+  "Ela é originária do sul da Ásia e das Ilhas Canárias, foi trazida por colonizadores espanhóis, adaptada de imediato pelas populações indígenas. Foi difundida por toda a América do Sul, chegando assim ao Brasil.",
+  "Se é verdade que \"Banana engorda e faz crescer\" e que a CHIQUITA BACANA se vestia com casca de banana nanica, é verdade também que a banana está presente em todos os momentos da vida brasileira. O movimento musical chamado Tropicalista tinha na banana o seu símbolo e Carmem Miranda nunca dispensou uma banana... E Josephine Baker?",
+  "Ela é muito versátil, podendo ser banana prata, banana ouro, banana d'água, banana São Tomé, banana da terra e haja banana. Não há dúvida de que é a nossa fruta nacional. Do Norte a Sul o Brasil tem banana para dar e vender e o brasileiro desde criança se habitua com a banana. Também pode ser transformada em diversos produtôs e é exportável em grande quantidade para diversos países.",
+  "Ela pode ser também um gesto, de raiva, agressão e até de virilidade; apesar de tudo isso, ela é uma fruta cujo nome não pode ser mais poético: “Musa Sapientium” ou, inspiradora dos sábios.",
+  "A IMPERATRIZ vai cantar neste carnaval as propriedades e a presença da BANANA na vida brasileira. O QUE É QUE A BANANA TEM? Tudo, podemos afirmar, porque a sua ligação com a vida de cada um de nós é direta e diária. Do valor nutritivo, ao valor decorativo, a BANANA está aqui entre nós desde as mais priscas eras,e sua origem é asiática. É conhecida como musa da sabedoria e musa paradisíaca. No folclore brasileiro é grande e rica a presença da banana. Das festas juninas às festas de colheitas no campo, a banana participa ativamente de vários momentos da vida brasileira.",
+  "Por isto tudo e muito mais, pergunta-se O QUE É QUE A BANANA TEM?"
+ ],
  "sinopse": [
   "Se é verdade que \"banana engorda e faz crescer\" e que Chiquita Bacana se vestia com casca de banana nanica, afirmações já tão cantadas, não se pode negar que esta fruta está presente em todos os momentos da vida brasileira. O Tropicalismo fez da banana o seu símbolo e Carmem Miranda, bem muito antes, já a levava em seus turbantes.",
   "Banana de todos os tipos - prata, ouro, d'água, São Tomé, da terra... E haja banana. Esta é verdadeiramente a nossa fruta nacional.",
@@ -87,7 +98,11 @@
    "Responsável pela comissão de frente: Braz",
    "Autor do enredo: Viriato Ferreira",
    "Desfile: 4ª escola a desfilar | 10/02/91 | Passarela do Samba",
-   "Resultado: 3ª colocada no Grupo Especial (LIESA) com 293 pontos"
+   "Resultado: 3ª colocada no Grupo Especial (LIESA) com 293 pontos",
+   "Diretor de carnaval: Wagner Tavares Araujo",
+   "Autor da sinopse: Viriato Ferreira",
+   "Roteiro do desfile: Wagner Tavares Araujo",
+   "Figurinista: Viriato Ferreira"
   ]
  },
  "links": {},
@@ -102,5 +117,17 @@
  },
  "noite": "1991-02-10",
  "noiteNome": "Domingo, 10/02/1991",
- "ordem": 4
+ "ordem": 4,
+ "livro": {
+  "arquivo": "1991_01",
+  "url": "https://drive.google.com/file/d/1IBsy36TTevqARBPct0sfXxtkBgyqJman/view",
+  "drive": "https://drive.google.com/file/d/1IBsy36TTevqARBPct0sfXxtkBgyqJman/view",
+  "paginaInicial": 70,
+  "paginaFinal": 83,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Viriato Ferreira",
+  "pagina": 74
+ }
 }

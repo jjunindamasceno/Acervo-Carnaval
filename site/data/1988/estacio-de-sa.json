@@ -13,8 +13,17 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 81
+ },
+ "historico": [
+  "Entôodo Existem bois e bois; custuma-se às vezes, até dar nome aos bois.",
+  "Alguns saíram do anonimato e ficaram famosos o boi Apis, no Egito, o Minotauro, na Grécia e o boi de presépio, que apesar de não ter um nome especial é muito conhecido.",
+  "Mas existe uma história, que aconteceu com um boi, que poucos sabem:",
+  "Durante a ocupação holandesa em Pernambuco, Maurício de Nassau, preocupado com o desenvolvimento da região, resolveu construir uma ponte, em Recife. Com que dinheiro? Maurício de Nassau, não dispondo de nenhum recurso para construí-la, decidiu fazê-la com seu próprio dinheiro. O povo se riu dele, imagine, era mais fácil um boi voar. E para espanto de todos, a ponte foi construída e o boi vôou. Maurício mandou fazer um boi de brinquedo, que conduzido por uma corda, passou lépido e fagueiro pela cabeça dos que estavam lá, tal qual um passarinhão.",
+  "Já tivemos boi voador, boi-bumbá, boi mamão, boi da cara preta que pega menino que tem medo de careta, tem boi magro, gordo, boi na entressafra, boi de cabresto, boi com abóbora, boicote ao boi.",
+  "E, às vezes, quando não acreditamos, dizemos, é mais fácil um boi voar! mas às vezes, o BOI DA BODE... e ainda por cima quando morre. .. vira vaca."
+ ],
  "sinopse": [
   "Existem bois e bois, costuma-se às vezes, até dar nome aos bois.",
   "Alguns saíram do anonimato e ficaram famosos 0 o boi Apis, no Egito, o Minotaura, na Grécia, e o boi de presépio, que apesar de não ter um nome especial, é muito conhecido.",
@@ -101,9 +110,20 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 1988 – Estácio de Sá",
   "fonteLetra": "da página da escola no Galeria do Samba (1988)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 1988 – Estácio de Sá"
+  }
  },
  "noite": "1988-02-14",
  "noiteNome": "Domingo, 14/02/1988",
- "ordem": 6
+ "ordem": 6,
+ "livro": {
+  "arquivo": "1988_01",
+  "url": "https://drive.google.com/file/d/1qR0_fcJkHa09xVSYQ5P1psU8mN9_m4cw/view",
+  "drive": "https://drive.google.com/file/d/1qR0_fcJkHa09xVSYQ5P1psU8mN9_m4cw/view",
+  "paginaInicial": 81,
+  "paginaFinal": 81,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ }
 }

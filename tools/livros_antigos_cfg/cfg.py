@@ -1,0 +1,32 @@
+# texto do enredo (apresentação/sinopse) por escola nos livros 1988–1991: volume, páginas, recorte e autoria declarada no livro
+CFG = {
+"1988": {
+ "unidos-da-tijuca": dict(vol="1988_01", pp=(4, 8), autoria="Concepção: Silvio Cunha (Silvinho). Texto: Braz Pelosi e Marcos Alexandre", fonteAut=3),
+ "mocidade": dict(vol="1988_01", pp=(21, 22), de=r"^BEIJIM BEIJIM BYE BYE BRASIL -", ate=r"^RARA"),
+ "uniao-da-ilha": dict(vol="1988_01", pp=(35, 39), de=r"^TEMA"),
+ "imperatriz-leopoldinense": dict(vol="1988_01", pp=(43, 46), de=r"PARTE - INTRODU", tira=r"^º? ?IMPERATRIZ -88$|^N?T?A OUTRA, QUE ESSA", autoria="Luiz Fernando (nome no cabeçalho das páginas do texto)"),
+ "sao-clemente": dict(vol="1988_01", pp=(55, 57), de=r"^JUSTIFICATIVA", autoria="Autores e carnavalescos: Carlos d'Andrade e Roberto Costa", fonteAut=55),
+ "estacio-de-sa": dict(vol="1988_01", pp=(81, 81)),
+ "salgueiro": dict(vol="1988_01", pp=(98, 103), autoria="Enredo e alegorias: Mario Monteiro. Figurinos: Chico Spinosa", fonteAut=97),
+ "portela": dict(vol="1988_01", pp=(133, 136), de=r"ENREDO:", ate=r"^Os sambas da escola|^S[ée]de Pr[óo]pria"),
+ "tradicao": dict(vol="1988_02", pp=(6, 6), de=r"O POR QUE DO NOSSO TEMA"),
+ "caprichosos-de-pilares": dict(vol="1988_02", pp=(24, 25), de=r"SINOPSE DO ENREDO", ate=r"^USARIA|^enredo carnaval", autoria="Renato Lage e Lilian Rabello (carnavalescos)", fonteAut=23),
+ "beija-flor": dict(vol="1988_02", pp=(32, 37), de=r"^Em 1888", ate=r"^DESENVOLVIMENTO DO ENREDO", autoria="João Jorge Trinta (João Trinta, carnavalesco)", fonteAut=32),
+ "unidos-do-cabucu": dict(vol="1988_02", pp=(53, 56), autoria="Texto assinado por Alexandre Louzada (carnavalesco)", de=r"INTRODU", ate=r"^CARNAVALESCO$", tira=r"^RENATO CORR[ÊE]A E CLAUDIO RABELLO$"),
+ "unidos-da-ponte": dict(vol="1988_02", pp=(66, 67), de=r"Carioca por acidente", ate=r"O SAMBA ENREDO"),
+ "vila-isabel": dict(vol="1988_02", pp=(83, 84), de=r"Enredo: KIZOMBA", ate=r"^COMISS[ÃA]O DE FRENTE", autoria="Autor do enredo: Martinho da Vila", fonteAut=83),
+ "mangueira": dict(vol="1988_02", pp=(90, 90), de=r"^CEM ANOS", ate=r"^GR[ÊE]MIO RECREATIVO", autoria="Enredo de Julio Matos", fonteAut=90),
+},
+"1989": {
+ "arranco": dict(vol="1989_01", pp=(3, 5), de=r"Chegou o Carnaval", ate=r"Setor - COMISS", autoria="Carnavalescos (no cabeçalho do texto): Milton Siqueira e Sérgio Faria", fonteAut=3),
+ "tradicao": dict(vol="1989_01", pp=(68, 69), de=r"Rio, SAMBA, AMOR E TRADI..O, . PRECISO", ate=r"SAMBA-ENREDO|ESTRADA INTENDENTE|RECONHECIDA DE UTILIDADE", autoria="Carnavalesco (no cabeçalho do texto): João Rosendo", fonteAut=68),
+ "uniao-da-ilha": dict(vol="1989_01", pp=(85, 87), de=r"Carnaval Festa Profana", ate=r"ROTEIRO DO DESFILE"),
+ "salgueiro": dict(vol="1989_01", pp=(113, 113), de=r"Descri", ate=r"^1 - Comiss"),
+ "mangueira": dict(vol="1989_01", pp=(122, 122), de=r"^L[áa] do alto"),
+ "imperatriz-leopoldinense": dict(vol="1989_02", sem_texto="páginas com as margens cortadas no escaneamento", autoria="Carnavalesco: Max Lopes. Pesquisa e redação: Marco Beja", fonteAut=26),
+ "sao-clemente": dict(vol="1989_02", pp=(64, 64), de=r"INI?TI?RODU", autoria="Desenvolvido pelo carnavalesco Carlos d'Andrade (segundo o texto)", fonteAut=64),
+ "portela": dict(vol="1989_02", pp=(100, 104), de=r"ACHADO N[ÃA]O [ÉE] ROUBADO\.", autoria="Carnavalesco (no cabeçalho do texto): Silvio Cunha", fonteAut=100),
+ "beija-flor": dict(vol="1989_02", pp=(113, 113), de=r"O desfile das Escolas", ate=r"J.?[ÃA]O JORGE TRINTA", autoria="Autor: Joãozinho Trinta", fonteAut=113),
+ "imperio-serrano": dict(vol="1989_02", pp=(123, 126), de=r"JORGE AMADO\. AXE", ate=r"TRIP[ÉE]"),
+},
+}

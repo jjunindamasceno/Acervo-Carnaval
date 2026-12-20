@@ -13,8 +13,13 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 64
+ },
+ "historico": [
+  "INITIRODUÇÃO O GREMIO RECREATIVO ESCOLA DE SAMBA SÃO CLEMENTE, ESCOLHEU PARA O CARNAVAL DE 1989, 0 TEMA ENREDO MADE IN BRAZIL !!! YES, NOS TEMOS BANANA, DESEN- VOLVIDO PELO CARNAVALESCO CARLOS D'ANDRADE O ENREDO SERÁ EM SUA ESSÊNCIA, UMA ALEGORIA A UTOPIA BRASILEIRA DA EXPORTAÇÃO/ IMPORTAÇÃO DE PRODUTOS DE VÁRIAS ESPÉCIES E QUALIDADES, ASSUNTO DISCUTIDO NO DIA-A-DIA DO POVO BRASILEIRO DE NORTE A SUL DO PaÍs,",
+  "É TAMBÉM UMA MENSAGEM DE OTIMISMO, POIS NÃO DEVEMOS ESQUECER NUNCA QUE UM DIA TEREMOS UM GOVERNO ESTÁVEL, AS CONTRADIÇÕES DA ATUAL SITUAÇÃO SERÃO RESOLVIDAS, O QUE SOBRARÁ, ENTÃO, SERÁ UM PAÍS PRONTO PARA O DESEN- VOLVIMENTO ACELERADO, [ENHAMOS, PORTANTO, ESPERANCÇAI A ESPERANÇA DESSE POVO SER FELIZ”"
+ ],
  "sinopse": [],
  "justificativa": [],
  "pesquisa": [],
@@ -89,5 +94,17 @@
  },
  "noite": "1989-02-06",
  "noiteNome": "Segunda-feira, 06/02/1989",
- "ordem": 4
+ "ordem": 4,
+ "livro": {
+  "arquivo": "1989_02",
+  "url": "https://web.archive.org/web/2id_/https://drive.usercontent.google.com/download?id=1fh1j23W7Fd8wUojfEjJWOtAkmzFvY0t0&export=download&confirm=t",
+  "drive": "https://drive.google.com/file/d/1fh1j23W7Fd8wUojfEjJWOtAkmzFvY0t0/view",
+  "paginaInicial": 64,
+  "paginaFinal": 64,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Desenvolvido pelo carnavalesco Carlos d'Andrade (segundo o texto)",
+  "pagina": 64
+ }
 }

@@ -11,10 +11,31 @@
  "carnavalesco": "Mário Monteiro",
  "capa": null,
  "logo": null,
- "paginaInicial": null,
+ "paginaInicial": 136,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 145,
+  "sinopse": 145
+ },
+ "historico": [
+  "ENREDO",
+  "Basicamente nosso enredo falará sobre o consumo — “'a nova religião” — consumo a nível cultural, com a importação de modas e costumes de outros países e o consumo material ou perfil do consumidor, o que cada classe social consome.",
+  "Também falaremos sobre a exportação glamourizada e artificial da nossa cultura, provocando uma visão alienada do nosso país.",
+  "Sendo o consumo a nova religião, a sua igreja é a televisão, também representada pelos seus profetas-comunicadores.",
+  "O enredo encerra questionando sobre a cultura brasileira, alertando para a perda de nossa identidade cultural. O destino ignorado de Escritores, Artistas, Compositores, Intelectuais e Instituições Culturais. A nossa memória lançada no arquivo morto do esquecimento.",
+  "O MEU FALSO-VERDADEIRO\"",
+  "(Casimiro Xavier de Mendonça)",
+  "Para um país crescer a gente tem que acreditar nas coisas que ele tem gostar da gente como ela é.",
+  "só é boa a imagem da revista, só é bonita a cara do artista.",
+  "Você leva a namorada no cinema mas gosta mesmo da mulher que está na tela.",
+  "Se o bate-bola na esquina pode mostrar para o futuro os craques do futebol, o que aparece no vídeo o nosso herói esportivo luta box, joga tênis ou vai pilotar nas pistas e tentar o estrangeiro.",
+  "E o gosto brasileiro?",
+  "assim é hoje no Brasil, o nosso falso-verdadeiro; é mais difícil olhar pela janela que gostar pela Tevê.",
+  "KITSCH",
+  "Palavra de origem alemã, sem tradução para o português.",
+  "Diz-se de material artístico, literário, etc., considerado de má qualidade, em geral de cunho sentimentalista, imediatista e produzido com o especial propósito de apelar para o gosto popular.",
+  "Cópia ou reprodução alterada de um determinado original (o falso-verdadeiro)."
+ ],
  "sinopse": [
   "Um painel do Brasil contemporâneo. A sociedade de consumo, a cultura e a estética dos grandes centros urbanos. A escola também falará sobre alienação cultural, mostrando modas e modismos importados de outros países e a exportação artificial de nossa cultura. Tudo começa com O Circo Brasil.",
   "Na verdade um circo decadente, mas ainda mágico. Um desfile de palhaços, mágicos, equilibristas, trapezistas, bailarinos, domadores, feras, mestres de cerimônias e empresários. Depois, vem a pergunta: Que País é Este?",
@@ -88,7 +109,12 @@
    "Responsável pela comissão de frente: José Carlos (Macumba)",
    "Autor do enredo: Mário Monteiro",
    "Desfile: 7ª escola a desfilar | 10/02/91 | Passarela do Samba",
-   "Resultado: 5ª colocada no Grupo Especial (LIESA) com 290 pontos"
+   "Resultado: 5ª colocada no Grupo Especial (LIESA) com 290 pontos",
+   "Diretor de carnaval: Lourival Pereira",
+   "Autor da sinopse: Mario Monteiro",
+   "Roteiro do desfile: Mario Monteiro",
+   "Figurinista: Chico Spinosa",
+   "Criador das alegorias: Mario Monteiro"
   ]
  },
  "links": {},
@@ -103,5 +129,17 @@
  },
  "noite": "1991-02-10",
  "noiteNome": "Domingo, 10/02/1991",
- "ordem": 7
+ "ordem": 7,
+ "livro": {
+  "arquivo": "1991_01",
+  "url": "https://drive.google.com/file/d/1IBsy36TTevqARBPct0sfXxtkBgyqJman/view",
+  "drive": "https://drive.google.com/file/d/1IBsy36TTevqARBPct0sfXxtkBgyqJman/view",
+  "paginaInicial": 136,
+  "paginaFinal": 157,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Mario Monteiro",
+  "pagina": 140
+ }
 }

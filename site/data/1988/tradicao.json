@@ -14,8 +14,16 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 6
+ },
+ "historico": [
+  "O POR QUE DO NOSSO TEMA",
+  "O Enredo da Tradição para o cainaval de 1988, exalta nossa gente brasileira, na história, usos, costumes e Tradições. Um Enredo que tem como finalidade mostrar que nosso povo reune em si o melhor de cada uma das etnias foramadoras da Nação Brasileira.",
+  "A forma de mostrá-lo se desenvolverá como pintura de uma belíssima aquarela, onde as três cores maiores são misturadas.",
+  "Ro) ÍNDIO, dono da terra, O NEGRO, a força da vitalidade, O BRANCO, conquistador, nobre, colonizador, provando finalmente que sem os três pigmentos não existiria a singular “RAÇA BRASILEIRA”. A mistura das três raças representa a TRADIÇÃO da cor brasileira que se destaca das outras pela força e peculiaridade que a tornou conhecida em todo o mundo. Através de quadros distintos serão mostrados as cores que compõem a nossa viagem rumo ao início da formação de nossa gente.",
+  "Miscigenar, é o verbo. Povo dourado, abençoado por Deus. Desta maravilhosa mistura de culturas e de etnias, nasceu nossa gente - “O MELHOR DA RAÇA”. Povo que canta e dança, espanta os males, e através de uma Grande Festa exteorisa seus hábitos, costumes, suas crendices, necessidades e ambições, e nestes dias, o mundo inteiro volta-se para o ''maior espetáculo audio-visual do mundo”, conforme dizia o saudoso Amaury Jório. Então tem início o desfile, quando é apresentado “O melhor do Carnava Para contar esta história nosso carnavalesco, João Rosendo, reuniu em um só momento, “O Melhor da Raça, O Melhor do Carnaval”."
+ ],
  "sinopse": [],
  "justificativa": [],
  "pesquisa": [],
@@ -91,5 +99,13 @@
  },
  "noite": "1988-02-15",
  "noiteNome": "Segunda-feira, 15/02/1988",
- "ordem": 1
+ "ordem": 1,
+ "livro": {
+  "arquivo": "1988_02",
+  "url": "https://drive.google.com/file/d/1YBk1A-ryQWXViadtcmtEKE_agCe9e4BD/view",
+  "drive": "https://drive.google.com/file/d/1YBk1A-ryQWXViadtcmtEKE_agCe9e4BD/view",
+  "paginaInicial": 6,
+  "paginaFinal": 6,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ }
 }

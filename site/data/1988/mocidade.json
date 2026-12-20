@@ -13,8 +13,21 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 21
+ },
+ "historico": [
+  "BEIJIM BEIJIM BYE BYE BRASIL - pôs-aquarela do Brasil, sonho fantástico acalentado pelo povo brasileiro, povo visionário, com um pé no milagre e outro na tecnologia, jogando alto no seu fu turo: com vudu e ficção cientifica, lançando a sua nova constituin te. Off Planalto. Sem essa de Constituinte Oficial. Quem salva o Brasil do pesadelo é uma produção independente: A CONSTITUINTE INDEPENDENTE DE PADRE MIGUEL. Que em comunhão com os ideais pro gressistas do povo dã adeus a meu Brasil-brasileiro, tchau tchau cruzado, alô alô cruzeiro, bye bye dengue, bye bye hiena-leão, adeus violência-corrupção-marajãs, tchau inflação.",
+  "A Mocidade diz: é no new Brasil de 7 brasis, a Novêsima República Brasileira dividida em 7 Brasiléias quase independentes onde o lema é Progresso e Prosperidade, Saúde e Felicidade. A vida melhorou e hoje nem saudade daquele Brasil devedor. É o esplendor e a magia da cultura tupiniquim encontrando seu lugar de peso na balança internacional. Um Brasil póôs-brasileiro. Malandro. Do jei to que a gente gosta (e eles também ...). Clean. Inzoneiro. - Yuppie pero mucho loco new Brasil. São 7 as Brasileéias:",
+  "BRASILÉIA AMAZÔNICA - O pulmão do mundo respira fundo e inicia a era nuclear brasileira com a Usina Hidroelétrica Rio- Mar: POROROCA II. E tem guerra de guerrilha prã conservar o equi librio ecológico: é a fauna se rebelando para sobreviver.",
+  "BRASILÉIA PRAIEIRA - Toda a riqueza do mar para saborear \"Trip gastronômica\" na orla nordestina: a PESQUEIRA NORDESTE S.A. - a grande indústria de pesca do Nordeste falando para o mundo, Iracema, Itapoã, Itamaracã, doce de caju, bate-bate de maracu-",
+  "G.R.E.S. MOCIDADE INDEPENDENTE DE PADRE MIGUEL.",
+  "BRASILÉIA SERTANEJA - O sertão hoje verde verdeja irrigado, florido e feliz, alimentando seus rebanhos vivos de cavalomarinho e bumba-meu-boi. Sua fonte de divisas, a USINA PAULO AFON SO III é abençoada: foi Padim Ciçgo quem fez. E o ouro negro a jorrar: é o petróleo, Petrolina, Petrolandia que reluz.",
+  "BRASILÉIA MARAVILHA - O antigo eixo do Poder. Antes Minas/Rio/S.Paulo. Hoje a nossa Brasiléia Maravilha brilha sob o sig no da \"MINAS GERAIS S.A.\", a maior indústria de pedras preciosas do mundo. Sintese perfeita progresso/tradição: pedras preciosas, mulatas exportação, futebol gay e o samba de raiz que o povo sempre quis (com o gosto acinzentado dos embalos de Cubatão).",
+  "BRASILÉIA PAMPA - O Sul dos pôs-machos e neo-prendas , tchê. Do chimarrão empacotado, do vinho enlatado, do churrasco con gelado, do gado revoltado.",
+  "BRASILÉIA CENTRAL - O ouro, Oo ouro, o ouro. Multiplicado: NOVA SERRA PELADA LTDA. E o Partido Índio gritando nas calçadas: Vitória: O Pantanal foi tombado!",
+  "BRASILÉIA FEDERAL - Brasilia da visão encantada de Dk Bosco, onde jã nasceu o Cristo da Era de Aquarius. Porta do Apocalipse. As trombetas são guitarras e sintetizadores, os anjos são roqueiros. População terrena, extra e intra. Pássaro alado de dis cos voadores, todas as raças, todos os credos, todas as cores. (0) Salvador Messias Flor que, afinal, fez nosso céu mais anil: BEIJIM BEIJIM BYE BYE BRASIL: Mas tudo isso é carnaval!!"
+ ],
  "sinopse": [],
  "justificativa": [],
  "pesquisa": [],
@@ -87,5 +100,13 @@
  },
  "noite": "1988-02-14",
  "noiteNome": "Domingo, 14/02/1988",
- "ordem": 2
+ "ordem": 2,
+ "livro": {
+  "arquivo": "1988_01",
+  "url": "https://drive.google.com/file/d/1qR0_fcJkHa09xVSYQ5P1psU8mN9_m4cw/view",
+  "drive": "https://drive.google.com/file/d/1qR0_fcJkHa09xVSYQ5P1psU8mN9_m4cw/view",
+  "paginaInicial": 21,
+  "paginaFinal": 22,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ }
 }

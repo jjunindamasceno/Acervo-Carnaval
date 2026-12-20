@@ -11,10 +11,56 @@
  "carnavalesco": "Max Lopes e Mauro Quintaes",
  "capa": null,
  "logo": null,
- "paginaInicial": null,
+ "paginaInicial": 4,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 13,
+  "sinopse": 13
+ },
+ "historico": [
+  "JUSTIFICATIVA DO TÍTULO:",
+  "Bravíssimo, significa a maior expressão de aplauso, dada em teatro ou a qualquer manifestação de arte representativa.",
+  "JUSTIFICATIVA DO TEMA:",
+  "O tema é uma homenagem a essa grande atriz, Dercy Gonçalvez, às vezes irreverente, mas O maior acontecimento de arte popular do nosso país. A maior expressão de luta e glória na arte de tão bem representar e com sua representação fazer esse povo sofrido e pressionado sorrir, extraindo de nossa gente sua característica alegre e caricata.",
+  "Dercy, pelo que fez e faz, ao longo de seus sessenta e cinco anos de carreira, pela nossa cultura popular, já merecia há muito essa homenagem.",
+  "A homenagem não se resume a Dercy, mas ao Teatro Brasileiro, ainda uma de nossas maiores fontes de cultura.",
+  "Muito nos honra, a Unidos do Viradouro, cantar e dançar louvando e aplaudindo quem tanto nos emociona, sempre insinuando que a luta honesta, persistente e popular é a mais indicada para a vitória.",
+  "Vale a pena sermos avaliados pelo nosso povo em geral, pelas autoridades e pelo corpo de jurados, desfilando a energia forte e positiva dessa mulher fantástica, que aos oitenta e quatro anos de idade, ainda é... ARTE PURA!",
+  "JUSTIFICATIVA DO CARNAVAL:",
+  "A Unidos do Viradouro, tendo como base o grande palco da Sapucaí e seus três mil e oitocentos artistas, procurará exibir sua “Ópera popular”, cantando, dançando e cenografando exatamente o Teatro Brasileiro.",
+  "Nossa proposta é sempre um tema concreto e palpável se desenvolvendo em atos e fatos, como uma autêntica peça teatral.",
+  "Sua definição se mostra com fatos divididos cromaticamente em acordo com os mesmos, A saber: Nosso samba, totalmente sincronizado com o tema, define bem o desenvolvimento do enredo.",
+  "Ah! Obrigado Dercy, “mercy Dercy”...",
+  "Exprime não só o agradecimento da Viradouro, mas do nosso povo a essa grande atriz, até por ser seu retrato.",
+  "Mercy” nos mostra a bela-época em que nascia Dercy, em meio ao luxo da moda que vinha de Paris, dominando as elites. Época essa em que era chique se dizer “mercy”' em qualquer lugar do país.",
+  "Abriu-se a cortina pro seu show, são cinco letras a sorrir de Madalena pra Sapucaí... Acortinaseabrirá para um show, autêntica revista musicada na Sapucaí, para a justa homenagem.",
+  "Uma pomposa abertura com cisnes que representam o lirismo de sua arte, já que antes seria um patinho feio, escurraçado de “Madalena”, transformando-se no grande cisne dos nossos palcos.",
+  "A coroa a seguir, símbolo da realeza da mesma e da homenageada. Seu estilo “art Nouveau” determina sua época de nascida.",
+  "Um dia, lá no trem da esperança... O trem que fugiu de Madalena, cidade serrana, para o palco e para o sucesso. E daí, O show vai começar...",
+  "Na casa de caboclo, a menina deslumbrou, e no seu primeiro ato o sucesso abriu seus braços pra você.",
+  "Simples e tosca como o nome, a “Casa de Caboclo” seria sua primeira moradia para representar e cantar. Um dos primeiros cabarés da Lapa, dava início à sua carreira.",
+  "Troncos e cordas ilustrarão essa casa.",
+  "Brilhante no teatro de revista...",
+  "Foi a grande estrela do teatro musical, Walter Pinto que o diga!",
+  "E que pernas!!",
+  "No cassino e no cinema...",
+  "Como nos teatros, os cassinos com suas fantásticas mesas de jogo, também aplaudiam de pé aquela atriz que tanto brilhava; até mais que as jóias e peles.",
+  "A menina de Madalena, superava com sua arte, tanto luxo e tanta pompa!",
+  "No cinema, apesar do preto e branco, e do trabalho alternativo, passou seu talento dos palcos para a tela.",
+  "No sangue o dom de criar... E viajou...",
+  "A situação política fez com que Dercy se afastasse de nós.",
+  "Mas quem pensou que a luz se apagou...",
+  "Ela voltou para as luzes e o colorido dos palcos, “graças a Deus”.",
+  "Cada vez mais sapeca, quem diria...",
+  "Gravou um dos maiores sucessos da época, a Perereca da vizinha, presa na gaiola, A televisão também a consagrou com vários papéis, há pouco vimo-la como rainha mãe em novela de grande sucesso e repercussão.",
+  "Avilan se fará representar! O grande sonho! Vou entrar no circo e com você sonhar...",
+  "Um grande circo encerra nosso desfile, onde palhaços, bichos e mágicos fazem parte de uma grande família!",
+  "O Bravíssimo!",
+  "Bravíssimo a Dercy, bravíssimo à Viradouro, bravíssimo à Liga das Escolas de Samba e ao Carnaval Carioca, que homenageia tão bem a quem tanto merece!",
+  "Bravíssimo a Dercy! Bravíssimo povo brasileiro, por tê-la como seu fiel retrato.",
+  "Os autores:",
+  "Max Lopes Mauro Quintaes"
+ ],
  "sinopse": [
   "Inicio do século. Auge da Bela Época, quando nos grandes centros as elites ostentavam a elegância e o luxo vindos de Paris. E no dia 23 de junho de 1907, na pequena Santa Maria Madalena, interior do Rio de Janeiro, nascia Dolores Gonçalves Costa. Filha de Manoel Gonçalves Costa, alfaiate, e Margarida Gonçalves Costa, lavadeira. Uma menina que gostava de cantar (chegou a fazer parte do coro da igreja de Madalena), de se divertir, uma mulher que sonhava com um mundo diferente daquele em que vivia. E que não foi compreendida, sendo discriminada pelas outras na tacanha cidade.",
   "Até que um dia, apareceu por lá uma companhia de teatro. E daí em diante, a vida de Dolores mudou. Ela fugiu de Madalena. E foi ser atriz. Antes, trabalhou mais como cantora, até que ficou tuberculosa e perdeu a voz. Mas, já estava na Casa de Caboclo. E foi lá que se tornou comediante, numa cena com Jararaca e Ratinho.",
@@ -93,7 +139,13 @@
    "Responsável pela comissão de frente: Lima",
    "Autor do enredo: Max Lopes e Mauro Quintaes",
    "Desfile: 1ª escola a desfilar | 11/02/91 | Passarela do Samba",
-   "Resultado: 7ª colocada no Grupo Especial (LIESA) com 290 pontos"
+   "Resultado: 7ª colocada no Grupo Especial (LIESA) com 290 pontos",
+   "Diretor de carnaval: Jorginho Harmonia",
+   "Autor da sinopse: Max Lopes e Mauro Quintães",
+   "Roteiro do desfile: Max Lopes e Mauro Quintães",
+   "Figurinista: Max Lopes e Mauro Quintães",
+   "Criador das alegorias: Max Lopes e Mauro Quintães",
+   "Direção de harmonia: Dirceu"
   ]
  },
  "links": {},
@@ -108,5 +160,17 @@
  },
  "noite": "1991-02-11",
  "noiteNome": "Segunda-feira, 11/02/1991",
- "ordem": 1
+ "ordem": 1,
+ "livro": {
+  "arquivo": "1991_02",
+  "url": "https://drive.google.com/file/d/1pjYjg0eIKwPWGQ02V9xgewQOh44iaBel/view",
+  "drive": "https://drive.google.com/file/d/1pjYjg0eIKwPWGQ02V9xgewQOh44iaBel/view",
+  "paginaInicial": 4,
+  "paginaFinal": 21,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Max Lopes e Mauro Quintães",
+  "pagina": 8
+ }
 }

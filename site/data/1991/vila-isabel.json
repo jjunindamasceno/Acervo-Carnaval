@@ -11,10 +11,30 @@
  "carnavalesco": "Ilvamar Magalhães",
  "capa": null,
  "logo": null,
- "paginaInicial": null,
+ "paginaInicial": 134,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 143,
+  "sinopse": 143
+ },
+ "historico": [
+  "ENREDO LUIZ PEIXOTO E TOME POLCA!",
+  "Muito nos orgulha poder mostrar para o povo brasileiro a arte de um homem que em seus bons vividos anós de vida, nos ofereceu seu talento nas mais variadas e diversificadas formas artísticas. Embora não conhecido por muitos, aqueles que o conheceram ou quem os conhece através de tudo que nos deixou, não exitaria em aplaudir antecipadamente por essa homenagem que nós, da Vila Isabel, prestamos a esse grande homem e artista que muito contribuiu para o engrandecimento do nosso cenário artístico.",
+  "Somos gratos por essa oportunidade de fazé-lo.",
+  "VILA ISABEL/91",
+  "Luiz Peixoto nasceu em Niterói, RJ, no dia dois de fevereiro de mil oitocentos e oitenta e nove.",
+  "Em 1904, publicava seus primeiros desenhos ironizando aspectos da vida do Rio de Janeiro, logo tornava-se um dos grandes caricaturistas desta cidade com publicações em revistas O Malho, O Papagaio, A Avenida, Tan-tan e Fon-fon (1907).",
+  "Estreou no teatro em 1911, e no ano seguinte despontava o seu primeiro grande sucesso com a montagem no Teatro São João, da burleta de costumes cariocas Forrobodó (1.500 apresentações). Prosseguia assim suas atividades no Teatro e na Imprensa. Atuou de 1906 a 1919 como desenhista redator no Jornal do Brasil, co-fundador do vespertino Última Hora, ainda esse ano apresentou trabalhos de escultura no Salão dos Humorísticos no Rio; ano seguinte fundou em São Paulo o vespertino Sete Horas e a revista de caricaturas Hora H.",
+  "Em 1918 criou a revista de caricatura Zum-zum enfim, tantos eram os feitos que muitas palavras seriam poucas para descrever sua trajetória jornalística.",
+  "Em 1940 foi encarregado de ornamentar a cidade para o carnaval e outras vezes se seguiram e lá estava o nosso Luiz como decorador e projetista.",
+  "Quando de sua estada na Europa criou na França um modelo especial de automóvel esporte fabricado em exemplar único na fábrica de motocicleta Bellot.-No início da década de 20 trabalhou como cenógrafo em Paris, chegando a montar peças nessa cidade, e de volta ao Brasil idéias e novas técnicas que revolucionaram o Teatro de Revista no Rio de Janeiro.",
+  "Firmou-se como autor nesse gênero bem carioca de Revista musicada, sendo um dos autores mais importantes no teatro de revista, com mais de 300 peças encenadas.",
+  "Além de autor desenvolveu outras atividades no teatro, sendo diretor artístico, figurinista e cenógrafo.",
+  "Foi co-fundador da SBAT, seu conselheiro e várias vezes Diretor.",
+  "A partir de 1953, dirigiu a Escola de Teatro Martins Penna e também Diretor do Instituto Brasileiro de Teatro e da Academia Brasileira de Artes de 1962 a 1963.",
+  "Em sua multi-arte também estava presente a música, sendo parceiro de grandes compositores como Ari Barroso, Henrique Vogeler, Hekel Tavares, José Maria de Abreu, Vicente Paiva, Custôdio Mesquita, Alcir Pires Vermelho e outros.",
+  "Sua importância também se destaca junto a nomes de artistas consagrados. Carmem Miranda não foi a Única descoberta de Luiz (1930), também revelou Araci Cortes numa das mais belas canções até hoje conhecida, Ai Yo Yo. A cantora Marlene também está entre suas grandes descobertas e estreou no palco do Teatro República com a revista Alvorada do Brasil."
+ ],
  "sinopse": [
   "Luiz Peixoto foi um artista mais do que completo. Perfeito. Músico, poeta, caricaturista, cenógrafo, teatrólogo, pioneiro do teatro de revista, enfim, um verdadeiro gênio, homem simples, bem-humorado e brincalhão que viveu um bom tempo de sua vida no bairro de Vila Isabel.",
   "E o que a escola levará para o desfile da Marquês de Sapucaí é uma homenagem a este homem, através de um retrato de seu tempo e de sua obra. Além das referências a outros artistas, seus contemporâneos e aos seus parceiros, como Ary Barroso, Chiquinha Gonzaga, Henrique Vogeler, Vicente Paiva, José Maria de Abreu e tantos outros. E não poderiam ficar de fora as suas intérpretes verdadeiras estrelas de revistas escritas e dirigidas por ele como a nossa grande Aracy Côrtes. E tendo que citar ainda Carmem Miranda, Marlene e vários dos seus companheiros, como Calixto, J. Carlos, Raul Pederneiras, Olegário Mariano.",
@@ -87,9 +107,17 @@
    "1º casal de mestre-sala e porta-bandeira: Mariazinha e Carlinhos Brilhante",
    "2º casal de mestre-sala e porta-bandeira: Tuca e Bira",
    "Responsável pela comissão de frente: Éder Jô",
-   "Autor do enredo: Ilvamar Magalhães",
+   "Autor do enredo: Sonia Regina e Ney Lopes",
+   "Autor do enredo (outra fonte): Ilvamar Magalhães",
    "Desfile: 7ª escola a desfilar | 11/02/91 | Passarela do Samba",
-   "Resultado: 11ª colocada no Grupo Especial (LIESA) com 274 pontos"
+   "Resultado: 11ª colocada no Grupo Especial (LIESA) com 274 pontos",
+   "Diretor de carnaval: Paulo Francisco",
+   "Autor da sinopse: Sonia Regina e Ney Lopes",
+   "Roteiro do desfile: Ilvamar Magalhães",
+   "Figurinista: Ilvamar Magalhães",
+   "Criador das alegorias: Ilvamar Magalhães",
+   "Diretor do barracão: Bolão",
+   "Presidente da ala de compositores: Irany “olho Verde”"
   ]
  },
  "links": {},
@@ -104,5 +132,17 @@
  },
  "noite": "1991-02-11",
  "noiteNome": "Segunda-feira, 11/02/1991",
- "ordem": 7
+ "ordem": 7,
+ "livro": {
+  "arquivo": "1991_02",
+  "url": "https://drive.google.com/file/d/1pjYjg0eIKwPWGQ02V9xgewQOh44iaBel/view",
+  "drive": "https://drive.google.com/file/d/1pjYjg0eIKwPWGQ02V9xgewQOh44iaBel/view",
+  "paginaInicial": 134,
+  "paginaFinal": 147,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Sonia Regina e Ney Lopes",
+  "pagina": 138
+ }
 }

@@ -1216,3 +1216,6 @@ main{overflow-wrap:break-word}
 @keyframes lbAbre{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:none}}
 @keyframes lbFundo{from{opacity:0}to{opacity:1}}
 @media (prefers-reduced-motion:reduce){.lightbox[open],.lightbox[open]::backdrop{animation:none}}
+
+.autoria-texto{margin:.6rem 0 .2rem;font-style:italic;font-size:.92rem}
+.autoria-texto .muted{font-style:normal;opacity:.7}

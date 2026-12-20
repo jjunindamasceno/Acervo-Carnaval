@@ -13,8 +13,18 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 122
+ },
+ "historico": [
+  "Lá do alto do Morro da Comunidade Manguceirense, a nação Verde e Rosa anuncia o enredo: TRINCA DE REIS.",
+  "A cidade de São Sebastião do Rio de Janeiro é conhecida mundialmente pelos seus encantos e belezas naturais, porém a noite carioca, com suas casas noturnas, pagodes e sambas complementam o fascínio de brasileiros e estrangeiros por este canto de terra que se espreme entre o mar e a montanha. A noite carioca [> (o) turismo muito devem a estes três homens que a Mangucira ( Rainha do Carnaval) vai mostrar na Passarela do Samba, formando a TRINCA",
+  "DE REIS.",
+  "O primeiro da TRINCA € Walter Pinto. Elec, a partir da década de quarenta, com sua companhia de peças teatrais, desenvol veu no Rio o Teatro de Revistas. Ficou famoso pelas petas (como Walter chamava suas revistas): Muié Macho Sim Sinhô, Canta Brasil, os Quindins de Ia Iã, Rumo a Berlim, Eu quero é sassaricar, É fogo na jaca, Pô de mico, Trem da Central e Montanha Russa. Sempre com beleza e graça incentivou artistas e valorizou suas vedetes , sobretudo no Teatro Recreio.",
+  "O segundo da TRINCA & Carlos Machado, que trabalhava no Cassino da Urca. Após a proibição do jogo, passou a desenvolver seus \"shows\", entre os quais cumpre mencionar: Brasil-New York , Carrosel, Banzo-Aié, Teu cabelo não nega, Rio...de Janeiro a Janeiro, Bela Época etc. Este gaúcho, carioca de coração, também foi figura central da noite carioca, brilhando na boite \"night and Day\".",
+  "O terceiro Rei da TRINCA é o cidadão carioca ( medalha Pedro Ernesto), que, originário da Espanha, chegou ao Brasil com 27 anos. Com muito amor e trabalho, construiu um reino de casas noturnas. De garçon a Rei da Noite, seu trabalho foi árduo e gran dioso. Recarey é promotor de bailes de carnaval, valorizou a Lapa dos velhos tempos da boemia (Asa Branca), promove musicais e criou o Scala, onde são reeditados os espetáculos e \"shows\" artis ticos com o mesmo nivel de qualidade que caracterizavam os trabalhos de Walter Pinto e Carlos Machado.",
+  "Mangueira, que é espetáculo e é a rainha das noites no Palácio do Samba, \"lã do alto anuncia: TRINCA DE REIS\".Estes três homens que, guardando suas diferenças de estilo e epoca, tem em comum o fato de atuarem no glamouroso meio do \"show business\"."
+ ],
  "sinopse": [
   "Nos dias de hoje, para um carioca medianamente bem informado, não soa estranho o nome do empresário Francisco (ou simplesmente Chico) Recarey, freqüentador assíduo das colunas sociais na qualidade de amigo pessoal de celebridade nacionais e internacionais, inclusive algumas cabeças coroadas da Europa.",
   "Da mesma notoriedade gozaram, nos anos 40 e 50 outros dois nomes: Walter Pinto e Carlos Machado.",
@@ -111,9 +121,20 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 1989 – Estação Primeira de Mangueira",
   "fonteLetra": "da página da escola no Galeria do Samba (1989)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 1989 – Estação Primeira de Mangueira"
+  }
  },
  "noite": "1989-02-05",
  "noiteNome": "Domingo, 05/02/1989",
- "ordem": 9
+ "ordem": 9,
+ "livro": {
+  "arquivo": "1989_01",
+  "url": "https://drive.google.com/file/d/1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g/view",
+  "drive": "https://drive.google.com/file/d/1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g/view",
+  "paginaInicial": 122,
+  "paginaFinal": 122,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ }
 }

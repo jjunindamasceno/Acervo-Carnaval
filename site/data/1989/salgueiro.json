@@ -13,8 +13,15 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 113
+ },
+ "historico": [
+  "Descrição do Enrêdo Nem melhor, nem pior, apenas uma escola diferente\", essa frase define muito bem o Salgueiro, sempre arrojado e marcante, original e atrevido, verdadeiramente uma escola forte, livre e sol ta, comprometida com seu tempo e nele pioneira, sempre surpreenden te e inovadora, e é assim que a desejamos no carnaval de 1989, livre e soberana em seu estilo, transmitindo liberdade e resistência.",
+  "Quando todos lembraram do negro em 1988, nos do Salgueiro so o faremos em 1989, não apenas por sermos diferente, também porque nos parece que o movimento negro, a luta negra não se finda em 88, ela é maior que o centenário dessa dita liberdade, dessa falsa abolição. É importante que essa chama não se apague e que no 101º, 102º, 103º ano da libertação dos escravos ainda se proclame igualdade entre negros, mulatos e brancos. Por isso dizemos que o Salgueiro é atrevido, arrojado e diferente, pois quando essa chama de luta começar a arrefecer nôs a avivaremos, a reacenderemos com nosso evoluir, cantar e dançar em:",
+  "SALGUEIRO - TEMPLO NEGRO EM TEMPO DE CONSCIÊNCIA NEGRA",
+  "II.l - 1º Quadro: SALGUEIRO - TEMPLO NEGRO Na primeira parte do desenvolvimento mostraremos o SALGUEI RO TEMPLO NEGRO, numa homenagem aos nove enrêdos Afros jã cantados pelo Acadêmicos do Salgueiro..."
+ ],
  "sinopse": [
   "Descrição do Enredo",
   "I – Introdução:",
@@ -178,9 +185,20 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 1989 – Acadêmicos do Salgueiro",
   "fonteLetra": "da página da escola no Galeria do Samba (1989)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 1989 – Acadêmicos do Salgueiro"
+  }
  },
  "noite": "1989-02-05",
  "noiteNome": "Domingo, 05/02/1989",
- "ordem": 8
+ "ordem": 8,
+ "livro": {
+  "arquivo": "1989_01",
+  "url": "https://drive.google.com/file/d/1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g/view",
+  "drive": "https://drive.google.com/file/d/1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g/view",
+  "paginaInicial": 113,
+  "paginaFinal": 113,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ }
 }

@@ -2738,22 +2738,24 @@ function pBreve(e, tab) {
   const quando = cidadeDoAno().slug === "rj" && tab !== "jurados" ? `O Livro Abre-Alas ${anoNum(year)} da LIESA é publicado na semana do carnaval; ${nome.toLowerCase()} entra${tab === "casais" ? "m" : ""} no acervo assim que sair.` : `As justificativas dos jurados entram no acervo depois da apuração.`;
   return `<div class="sec-head"><h2>${esc(nome)}</h2></div><p class="empty">Em breve. ${quando}</p>`;
 }
+/* quem assina o texto do enredo, segundo o próprio livro (1988–1992) */
+const autoriaHTML = e => e.autoriaTexto ? `<p class="autoria-texto">${esc(e.autoriaTexto.texto)} <span class="muted">(Livro Abre-Alas, p. ${e.autoriaTexto.pagina})</span></p>` : "";
 function pSinopse(e) {
   /* livro antigo como fonte principal: se a sinopse veio da web e o livro tem o texto do enredo, o livro vem primeiro */
   if (e.livro && e.historico.length && e.sinopse.length && e.web && e.web.fontes && e.web.fontes.sinopse) return `
   <div class="sec-head"><h2>Texto do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir texto")}</div></div>
   <div class="reading" data-read="historico" data-title="Texto do enredo · ${esc(e.nome)}">${toPara(e.historico, "clickable")}</div>
-  ${source(e, e.paginas.historico)}
+  ${autoriaHTML(e)}${source(e, e.paginas.historico)}
   <div class="sec-head"><h2>Sinopse (outra fonte)</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${toPara(e.sinopse, "clickable")}</div>${source(e, null, "sinopse")}`;
   const sin = e.sinopse.length ? e.sinopse : e.historico;
   const hist = e.sinopse.length ? e.historico : [];
   return `
-  <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
+  <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto do enredo" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : (e.web ? colabBox(e, "a sinopse") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`)}</div>
-  ${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}
+  ${sin === e.historico ? autoriaHTML(e) : ""}${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
-    <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${source(e, e.paginas.historico)}` : ""}`;
+    <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${autoriaHTML(e)}${source(e, e.paginas.historico)}` : ""}`;
 }
 function pJust(e) {
   return `
