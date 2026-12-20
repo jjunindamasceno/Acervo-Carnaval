@@ -102,7 +102,7 @@ async function route() {
   document.documentElement.style.scrollBehavior = "auto";  /* troca de página salta direto ao topo; a rolagem suave do CSS animava a página inteira e podia parar no meio */
   const yVolta = voltando ? history.state.y : 0;
   tts.detachView();
-  app.onclick = null; app.oninput = null;
+  app.onclick = null; app.oninput = null; app.onchange = null;
   const parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean).map(decodeURIComponent);
   const anos = await getJSON("data/anos.json");
   if (!year || !anos.includes(year)) year = anos.filter(a => /^\d/.test(a)).pop();
@@ -117,6 +117,7 @@ async function route() {
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
     else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1], parts[2], parts[3] === "sp") : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
+    else if (parts[0] === "duelo") await renderDuelo(parts[1], parts[2], parts[3]);
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
     else if (parts[0] === "meus-dados") { await renderLanding(anos); const b = document.querySelector(".foot-dados"); if (b) { b.open = true; b.scrollIntoView(); } }
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
@@ -358,6 +359,7 @@ async function renderLanding(anos) {
       const cf = Array.from({ length: 14 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${(m.cs || [])[i % ((m.cs || []).length || 1)] || "#fff"};animation-delay:-${(i * .7) % 5}s;animation-duration:${4 + (i % 4)}s"></i>`).join("");
       return `<a href="#/minha-escola" class="exp-minha exp-minha-on" style="--mf:${m.f};--mo:${m.o}"><span class="em-conf" aria-hidden="true">${cf}</span>${m.e ? `<span class="em-esc"><img src="${esc(m.e)}" alt=""></span>` : ""}<b>Minha escola</b><span>${esc(m.n)}</span></a>`; })()}
     <a href="#/estatisticas"><b>Estatísticas</b><span>Quem mais venceu</span></a>
+    <a href="#/duelo"><b>Duelo de escolas</b><span>Qual é a maior?</span></a>
     <a href="#/palpite/rj"><b>Bolão 2027</b><span>Faça seus palpites</span></a>
     <a href="#/julgamento"><b>Julgamento</b><span>Quesitos e notas</span></a>
     <a href="#/carnavalesco"><b>Carnavalescos</b><span>Enredos e títulos</span></a>
@@ -1853,6 +1855,185 @@ async function renderJurado(verParcial) {
   window.scrollTo(0, 0);
 }
 
+/* ---------- Duelo de escolas: duas escolas da mesma cidade, cinco quesitos e uma arte para os stories ---------- */
+const DUELO_PADRAO = { rj: ["portela", "mangueira"], sp: ["vai-vai", "mocidade-alegre"] };
+const ehElite = a => !compIdx(a); /* chave sem prefixo de acesso: grupo principal do ano */
+function dueloDados(A, B, hist, tit, imgs, SP) {
+  const lado = s => {
+    const H = hist[s], l = H.l.filter(r => !r.pv), c = coresDe(s, H.co);
+    const ts = (tit.escolas[s] || []).map(t => t.ano).sort((x, y) => y - x);
+    const fundo = lum(c[0]) > .6 ? (c.find(x => lum(x) < .6) || "#16140f") : c[0];
+    const escudo = Object.keys(imgs).filter(a => RX_CHAVE.test(a) && SPde(a) === SP && (imgs[a][s] || {}).escudo)
+      .sort((x, y) => anoNum(y) - anoNum(x)).map(a => imgs[a][s].escudo)[0] || null;
+    return { s, n: H.n, curto: NOME_CURTO[s] || CURTO[s] || H.n, cores: c, fundo, escudo, l,
+      titulos: ts.length, ultTit: ts[0] || null,
+      podio: l.filter(r => ehElite(r.a) && r.p && r.p <= 3).length,
+      elite: l.filter(r => ehElite(r.a)).length };
+  };
+  const a = lado(A), b = lado(B);
+  const mb = {}; b.l.forEach(r => { if (r.p) mb[r.a] = r; });
+  const juntos = a.l.filter(r => r.p && mb[r.a] && (mb[r.a].g || "") === (r.g || "")).map(r => [r, mb[r.a]]);
+  const fa = juntos.filter(([x, y]) => x.p < y.p).length, fb = juntos.filter(([x, y]) => y.p < x.p).length;
+  const ult = juntos.slice().sort((x, y) => anoNum(y[0].a) - anoNum(x[0].a) || compIdx(x[0].a) - compIdx(y[0].a)).slice(0, 5).reverse()
+    .map(([x, y]) => ({ a: x.a, pa: x.p, pb: y.p }));
+  const linhas = [
+    { r: "Títulos", s: SP ? "no Grupo Especial de São Paulo" : "no Grupo Especial do Rio", va: a.titulos, vb: b.titulos },
+    { r: "Frente a frente", s: "quem ficou à frente no mesmo desfile", va: fa, vb: fb, barra: true },
+    { r: "Vezes no pódio", s: "entre os 3 primeiros do grupo principal", va: a.podio, vb: b.podio },
+    { r: "Carnavais na elite", s: "desfiles no grupo principal", va: a.elite, vb: b.elite },
+    { r: "Último título", s: "", va: a.ultTit, vb: b.ultTit, ano: true },
+  ];
+  let pa = 0, pb = 0;
+  linhas.forEach(L => { const x = L.va || 0, y = L.vb || 0; L.win = x > y ? "a" : y > x ? "b" : ""; if (L.win === "a") pa++; else if (L.win === "b") pb++; });
+  return { a, b, linhas, ult, pa, pb, SP };
+}
+const clareia = (h, k) => { const n = parseInt(h.slice(1), 16), m = v => Math.round(v + (255 - v) * k); return `rgb(${m(n >> 16)},${m((n >> 8) & 255)},${m(n & 255)})`; };
+/* cor que aparece bem sobre o painel escuro: a mais viva da escola, clareada */
+const corViva = c => { const v = c.filter(x => lum(x) < .8 && lum(x) > .02); return v[0] || "#e9c45a"; };
+async function desenhaDuelo(D) {
+  const W = 1080, H = 1920, CX = W / 2, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const x = cv.getContext("2d");
+  const SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif", OURO = "#f6d66b";
+  await Promise.all(["800 80px Fraunces", '800 80px "J reto"', "700 30px Inter", "800 30px Inter", "500 30px Inter"].map(z => document.fonts.load(z, "J Aa").catch(() => {}))); await document.fonts.ready;
+  const carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  const [logo, ea, eb] = await Promise.all([carrega("icon.svg"), carrega(D.a.escudo), carrega(D.b.escudo)]);
+  const espaco = v => { try { x.letterSpacing = v; } catch (er) {} };
+  const cabe = (t, fonte, tam, max, min = 24) => { let z = tam; do { x.font = fonte(z); if (x.measureText(t).width <= max) break; z -= 2; } while (z > min); return z; };
+  const quebra = (t, max) => { const ps = t.split(/\s+/), ls = []; let l = ""; ps.forEach(w => { const n = l ? l + " " + w : w; if (x.measureText(n).width > max && l) { ls.push(l); l = w; } else l = n; }); if (l) ls.push(l); return ls; };
+  /* metades nas cores principais de cada escola */
+  [[D.a, 0], [D.b, CX]].forEach(([e, x0], k) => {
+    x.save(); x.beginPath(); x.rect(x0, 0, CX, H); x.clip();
+    x.fillStyle = e.fundo; x.fillRect(x0, 0, CX, H);
+    /* faixas diagonais com TODAS as cores do pavilhão, nos cantos de fora (em cima e embaixo) */
+    const cs = e.cores.filter(c => c.toLowerCase() !== e.fundo.toLowerCase()), fx = cs.length ? cs : e.cores;
+    const faixas = [...fx, e.fundo, ...fx], bw = 34, sx = k ? 1 : -1, bx = k ? W : 0;
+    [[0, 1], [H, -1]].forEach(([y0, sy]) => faixas.forEach((c, i) => {
+      const d = 70 + i * bw; x.fillStyle = c; x.globalAlpha = c === e.fundo ? 0 : .92;
+      x.beginPath(); x.moveTo(bx - sx * d, y0); x.lineTo(bx - sx * (d + bw), y0); x.lineTo(bx, y0 + sy * (d + bw)); x.lineTo(bx, y0 + sy * d); x.closePath(); x.fill(); }));
+    x.globalAlpha = 1; x.restore();
+  });
+  const g = x.createRadialGradient(CX, 380, 60, CX, 380, 1200); g.addColorStop(0, "rgba(255,255,255,.22)"); g.addColorStop(1, "rgba(0,0,0,.2)");
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  const gb = x.createLinearGradient(0, 700, 0, H); gb.addColorStop(0, "rgba(0,0,0,0)"); gb.addColorStop(1, "rgba(0,0,0,.42)"); x.fillStyle = gb; x.fillRect(0, 0, W, H);
+  x.save(); x.translate(CX, 380); x.globalAlpha = .07; x.fillStyle = "#fff";
+  for (let k = 0; k < 30; k++) { x.rotate(Math.PI / 15); x.beginPath(); x.moveTo(0, 0); x.lineTo(-45, -1700); x.lineTo(45, -1700); x.closePath(); x.fill(); }
+  x.restore();
+  x.fillStyle = OURO; x.fillRect(CX - 3, 0, 6, H);
+  x.textAlign = "center";
+  /* título */
+  x.fillStyle = OURO; espaco("10px"); x.font = `800 30px ${SAN}`; x.fillText("DUELO DE ESCOLAS", CX, 100); espaco("0px");
+  x.fillStyle = "#fff"; x.save(); x.shadowColor = "rgba(0,0,0,.35)"; x.shadowBlur = 20; x.shadowOffsetY = 6;
+  x.font = `800 88px ${SER}`; x.fillText("Qual é a maior?", CX, 196); x.restore();
+  /* escudos: anel com as cores da escola, em partes iguais, e fio dourado */
+  const R = 112, cy = 380, cxs = [270, W - 270];
+  [[D.a, ea], [D.b, eb]].forEach(([e, im], k) => { const cx = cxs[k];
+    x.save(); x.shadowColor = "rgba(0,0,0,.4)"; x.shadowBlur = 44; x.shadowOffsetY = 16; x.beginPath(); x.arc(cx, cy, R + 24, 0, 7); x.fillStyle = OURO; x.fill(); x.restore();
+    const n = e.cores.length; e.cores.forEach((c, i) => { x.beginPath(); x.moveTo(cx, cy); x.arc(cx, cy, R + 20, -Math.PI / 2 + i * 2 * Math.PI / n, -Math.PI / 2 + (i + 1) * 2 * Math.PI / n); x.closePath(); x.fillStyle = c; x.fill(); });
+    x.beginPath(); x.arc(cx, cy, R + 20, 0, 7); x.strokeStyle = OURO; x.lineWidth = 4; x.stroke();
+    x.beginPath(); x.arc(cx, cy, R + 2, 0, 7); x.strokeStyle = OURO; x.lineWidth = 3; x.stroke();
+    x.beginPath(); x.arc(cx, cy, R, 0, 7); x.fillStyle = "#fff"; x.fill();
+    if (im) { const z = Math.min(R * 1.5 / im.width, R * 1.5 / im.height); x.drawImage(im, cx - im.width * z / 2, cy - im.height * z / 2, im.width * z, im.height * z); }
+    else { x.fillStyle = e.fundo; x.font = `800 110px ${SER}`; x.fillText(e.curto[0], cx, cy + 40); }
+    /* nome (até duas linhas) e a barrinha com todas as cores */
+    x.fillStyle = "#fff"; let z = cabe(e.curto, t => `800 ${t}px ${SER}`, 58, 420, 34), ls = [e.curto];
+    if (z < 44 && e.curto.includes(" ")) { x.font = `800 46px ${SER}`; ls = quebra(e.curto, 420).slice(0, 2); z = Math.min(...ls.map(l => cabe(l, t => `800 ${t}px ${SER}`, 46, 420, 30))); }
+    x.font = `800 ${z}px ${SER}`; x.save(); x.shadowColor = "rgba(0,0,0,.35)"; x.shadowBlur = 14;
+    ls.forEach((l, i) => x.fillText(l, cx, 580 - (ls.length - 1) * z * .55 + i * z * 1.08)); x.restore();
+    const sw = 180, sh = 12, s0 = cx - sw / 2; e.cores.forEach((c, i) => { x.fillStyle = c; x.fillRect(s0 + i * sw / n, 624, sw / n, sh); });
+    x.strokeStyle = "rgba(255,255,255,.6)"; x.lineWidth = 2; x.strokeRect(s0, 624, sw, sh);
+  });
+  /* VS */
+  x.save(); x.shadowColor = "rgba(246,214,107,.85)"; x.shadowBlur = 34; x.fillStyle = OURO; x.font = `800 86px ${SAN}`; espaco("-2px"); x.fillText("VS", CX, cy + 30); espaco("0px"); x.restore();
+  /* painel dos quesitos */
+  const py = 676, rh = 118, ph = D.linhas.length * rh + 24, px = 64, pw = W - 128;
+  x.fillStyle = "rgba(8,14,40,.62)"; x.beginPath(); x.roundRect(px, py, pw, ph, 44); x.fill();
+  x.strokeStyle = "rgba(255,255,255,.18)"; x.lineWidth = 2; x.stroke();
+  const va = corViva(D.a.cores), vb = corViva(D.b.cores);
+  D.linhas.forEach((L, i) => {
+    const y = py + 12 + i * rh, my = y + rh / 2;
+    if (i) { x.strokeStyle = "rgba(255,255,255,.12)"; x.beginPath(); x.moveTo(px + 40, y); x.lineTo(px + pw - 40, y); x.stroke(); }
+    const fmt = v => v == null ? "—" : String(v), zN = L.ano ? 64 : 70;
+    x.font = `800 ${zN}px ${SER}`;
+    x.textAlign = "left"; x.fillStyle = L.win === "a" ? OURO : "#fff"; x.fillText(fmt(L.va), px + 40, my + zN * .36);
+    x.textAlign = "right"; x.fillStyle = L.win === "b" ? OURO : "#fff"; x.fillText(fmt(L.vb), px + pw - 40, my + zN * .36);
+    x.textAlign = "center"; x.fillStyle = "#fff"; espaco("3px"); x.font = `700 27px ${SAN}`;
+    const ty = L.barra ? my - 26 : L.s ? my - 6 : my + 10; x.fillText(L.r.toUpperCase(), CX, ty); espaco("0px");
+    if (L.s) { x.globalAlpha = .75; x.font = `500 21px ${SAN}`; x.fillText(L.s, CX, ty + 32); x.globalAlpha = 1; }
+    if (L.barra) { const bw = 400, b0 = CX - bw / 2, by = ty + 50, t = (L.va || 0) + (L.vb || 0), wa = t ? bw * L.va / t : bw / 2;
+      x.save(); x.beginPath(); x.roundRect(b0, by, bw, 14, 7); x.clip();
+      /* cada lado da barra listrado com as cores da sua escola */
+      [[D.a, b0, wa], [D.b, b0 + wa, bw - wa]].forEach(([e, x0, w]) => { const n = e.cores.length; for (let k = 0; k * 18 < w; k++) { x.fillStyle = e.cores[k % n]; x.fillRect(x0 + k * 18, by, Math.min(18, w - k * 18), 14); } });
+      x.restore(); x.fillStyle = OURO; x.fillRect(b0 + wa - 2, by - 4, 4, 22); }
+  });
+  /* últimos encontros */
+  let y = py + ph + 62;
+  if (D.ult.length) {
+    x.fillStyle = OURO; espaco("8px"); x.font = `700 26px ${SAN}`; x.fillText(D.ult.length > 1 ? `ÚLTIMOS ${D.ult.length} ENCONTROS` : "ÚLTIMO ENCONTRO", CX, y); espaco("0px");
+    const n = D.ult.length, gap = 16, bw = (W - 128 - gap * 4) / 5, tot = n * bw + (n - 1) * gap; let bx = CX - tot / 2; y += 24;
+    D.ult.forEach(u => {
+      x.fillStyle = "rgba(8,14,40,.62)"; x.beginPath(); x.roundRect(bx, y, bw, 124, 26); x.fill(); x.strokeStyle = "rgba(255,255,255,.15)"; x.stroke();
+      x.fillStyle = "rgba(255,255,255,.82)"; x.font = `600 23px ${SAN}`; x.fillText(anoNum(u.a) + (compIdx(u.a) ? " · acesso" : ""), bx + bw / 2, y + 40);
+      x.font = `800 38px ${SER}`; const ta = `${u.pa}º`, tb = `${u.pb}º`, wa = x.measureText(ta).width, wb = x.measureText(tb).width, g2 = 14, s = bx + bw / 2 - (wa + wb + g2) / 2;
+      x.textAlign = "left"; x.fillStyle = clareia(va, .55); x.fillText(ta, s, y + 92); x.fillStyle = clareia(vb, .55); x.fillText(tb, s + wa + g2, y + 92);
+      x.fillStyle = OURO; if (u.pa < u.pb) x.fillRect(s, y + 102, wa, 5); else if (u.pb < u.pa) x.fillRect(s + wa + g2, y + 102, wb, 5);
+      x.textAlign = "center"; bx += bw + gap; });
+    y += 124 + 70;
+  } else y += 20;
+  /* placar */
+  x.fillStyle = OURO; espaco("8px"); x.font = `700 26px ${SAN}`; x.fillText("PLACAR DO DUELO", CX, y); espaco("0px");
+  y += 128; x.font = `800 130px ${SER}`;
+  x.fillStyle = clareia(va, .7); x.textAlign = "right"; x.fillText(String(D.pa), CX - 90, y);
+  x.fillStyle = clareia(vb, .7); x.textAlign = "left"; x.fillText(String(D.pb), CX + 90, y);
+  x.textAlign = "center"; x.save(); x.shadowColor = "rgba(246,214,107,.8)"; x.shadowBlur = 24; x.fillStyle = OURO; x.font = `800 64px ${SAN}`; x.fillText("VS", CX, y - 32); x.restore();
+  const frase = D.pa === D.pb ? "Empate técnico. E você, de que lado está?" : `${(D.pa > D.pb ? D.a : D.b).curto} leva o duelo. E você, de que lado está?`;
+  x.fillStyle = "#fff"; x.font = `600 ${cabe(frase, z => `600 ${z}px ${SAN}`, 33, W - 120, 22)}px ${SAN}`; x.fillText(frase, CX, y + 62);
+  /* rodapé */
+  const fy = H - 132; x.font = `800 44px ${SER}`; const wT = x.measureText("Acervo Carnaval").width, wM = 72 + 20 + wT, mx = CX - wM / 2;
+  if (logo) { x.save(); x.beginPath(); x.roundRect(mx, fy, 72, 72, 16); x.clip(); x.fillStyle = "#fff"; x.fillRect(mx, fy, 72, 72); x.drawImage(logo, mx, fy, 72, 72); x.restore(); }
+  x.textAlign = "left"; x.fillStyle = "#fff"; x.fillText("Acervo Carnaval", mx + 92, fy + 38);
+  x.globalAlpha = .8; x.font = `500 23px ${SAN}`; x.fillText("Monte o seu duelo no site", mx + 92, fy + 68); x.globalAlpha = 1;
+  return new Promise(ok => cv.toBlob(ok, "image/png"));
+}
+async function renderDuelo(p1, p2, p3) {
+  clearSchoolColors();
+  const SP = p3 === "sp" || (p1 === "sp" && !p2), cid = SP ? "sp" : "rj";
+  const [hist, tit, imgs] = await Promise.all([getJSON(`data/historico-${cid}.json`), getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json")]);
+  /* só escolas que já desfilaram no grupo principal */
+  const opcoes = Object.entries(hist).filter(([, h]) => h.l.some(r => !r.pv && ehElite(r.a))).map(([s, h]) => [s, h.n]).sort((a, b) => a[1].localeCompare(b[1]));
+  const ok = s => s && hist[s] && opcoes.some(o => o[0] === s);
+  let A = p1 !== "sp" && ok(p1) ? p1 : null, B = ok(p2) ? p2 : null;
+  if (!A) { const m = minhaEscola(); A = m && !!m.sp === SP && ok(m.s) ? m.s : DUELO_PADRAO[cid][0]; }
+  if (!B || B === A) B = DUELO_PADRAO[cid].find(s => s !== A);
+  const D = dueloDados(A, B, hist, tit, imgs, SP), sfx = SP ? "/sp" : "";
+  document.title = `${D.a.curto} x ${D.b.curto} · Duelo de escolas · Acervo Carnaval`;
+  const sel = (nome, v) => `<select data-duelo="${nome}" aria-label="${nome === "a" ? "Primeira escola" : "Segunda escola"}">${opcoes.map(([s, n]) => `<option value="${s}"${s === v ? " selected" : ""}>${esc(n)}</option>`).join("")}</select>`;
+  const resumo = `${D.a.n} ${D.pa} × ${D.pb} ${D.b.n}. ` + D.linhas.map(L => `${L.r}: ${L.va ?? "nenhum"} a ${L.vb ?? "nenhum"}`).join("; ") + ".";
+  app.innerHTML = `
+  <section class="duelo">
+    <p class="label">Duelo de escolas</p>
+    <h1 class="duelo-h">Qual é a maior?</h1>
+    <p class="small-lead">Escolha duas escolas ${SP ? "de São Paulo" : "do Rio"} e compare cinco quesitos. Quem vence mais quesitos leva o duelo.</p>
+    <div class="duelo-cid"><a href="#/duelo" aria-current="${!SP}">Rio de Janeiro</a><a href="#/duelo/sp" aria-current="${SP}">São Paulo</a></div>
+    <div class="duelo-sel">${sel("a", A)}<b>VS</b>${sel("b", B)}</div>
+    <figure class="duelo-arte"><div class="duelo-carrega">Montando a arte…</div><img alt="${esc(resumo)}" hidden></figure>
+    <p class="duelo-acoes"><button type="button" class="minha-share" data-duelo-share disabled>${ICO_CORACAO} Compartilhar nos stories</button></p>
+    <p class="small-lead duelo-nota">Contas feitas com os resultados do acervo. "Frente a frente" compara as colocações quando as duas desfilaram no mesmo grupo e no mesmo ano. Títulos, pódio e carnavais na elite contam só o grupo principal.</p>
+  </section>`;
+  const blob = await desenhaDuelo(D).catch(er => { console.error(er); return null; });
+  const img = app.querySelector(".duelo-arte img"), car = app.querySelector(".duelo-carrega");
+  if (!img) return;
+  if (blob) { img.src = URL.createObjectURL(blob); img.hidden = false; car.remove(); app.querySelector("[data-duelo-share]").disabled = false; }
+  else car.textContent = "Não foi possível montar a arte neste aparelho.";
+  app.onchange = ev => { const s = ev.target.closest("[data-duelo]"); if (!s) return;
+    let a = app.querySelector('[data-duelo="a"]').value, b = app.querySelector('[data-duelo="b"]').value;
+    if (a === b) { if (s.dataset.duelo === "a") b = B; else a = A; }
+    location.hash = `#/duelo/${a}/${b}${sfx}`; };
+  app.onclick = async ev => { const sh = ev.target.closest("[data-duelo-share]"); if (!sh || !blob) return;
+    const nome = `duelo-${A}-x-${B}.png`, file = new File([blob], nome, { type: "image/png" });
+    const txt = `${D.a.curto} x ${D.b.curto}: qual é a maior? Monte o seu duelo: ${location.origin}${location.pathname}#/duelo/${A}/${B}${sfx}`;
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text: txt, title: "Duelo de escolas" }); } catch (er) {} }
+    else { const a = document.createElement("a"); a.href = img.src; a.download = nome; document.body.appendChild(a); a.click(); a.remove(); } };
+}
 async function renderEstatisticas() {
   /* tudo num arquivo pequeno (tools/estatisticas.py): campeãs, títulos, nome, cores e miniatura do escudo */
   const est = await getJSON("data/estatisticas.json");
