@@ -3273,9 +3273,9 @@ function abreZoom(t, full, cap) {
   $(".lb-cap", lb).textContent = cap || ""; lb.showModal();
 }
 document.addEventListener("click", ev => { const t = ev.target;
-  if (t.tagName !== "IMG" || t.closest("button,label,dialog")) return;
+  /* só na página da escola: topo do desfile e escudo da página de títulos/desempenho */
+  if (t.tagName !== "IMG" || !t.matches(".school-hero [data-zoom], .tit-escudo, .tj-esc")) return;
   const info = escudosZoom && escudosZoom.get(t.getAttribute("src"));
-  if (!info && !t.matches(".school-hero [data-zoom]")) return;
   ev.preventDefault(); ev.stopPropagation();
   abreZoom(t, t.dataset.full || (info && info.full), t.dataset.cap || (info && info.cap)); }, true);
 $("#lightbox").addEventListener("click", ev => { if (ev.target.id === "lightbox" || ev.target.tagName === "IMG") $("#lightbox").close(); });
@@ -3297,7 +3297,7 @@ if ("serviceWorker" in navigator && location.protocol !== "file:") {
 
 $("#lightbox").addEventListener("close", () => { const li = $("#lightbox img"); li.onload = null; li.style.minWidth = li.style.width = ""; });
 document.addEventListener("pointerover", ev => { const t = ev.target;
-  if (t.tagName === "IMG" && escudosZoom && escudosZoom.has(t.getAttribute("src")) && !t.closest("button,label,dialog")) t.style.cursor = "zoom-in"; });
+  if (t.tagName === "IMG" && t.matches(".tit-escudo, .tj-esc")) t.style.cursor = "zoom-in"; });
 
 route();
 })();
