@@ -8,7 +8,7 @@ for fn in ['rj2.json','rj3.json']:
         for k,v in json.load(open(D+fn)).items(): r[k]['fotos']+=v['fotos']
     except FileNotFoundError: pass
 excl=set()
-s=open('/home/user/quiz-carnaval/curadoria.html').read()
+s=open('tools/revisao/quiz/curadoria-rj-1.html').read()
 C=json.loads(re.search(r'const D = (\{.*?\});\n',s,re.S).group(1)); excl|={f[0] for f in C['fotos']}
 excl|=set(re.findall(r'"id": "RJfoto(\d+)"',open('./site/quiz/perguntas-fotos.js').read()))
 ESC=[('beija-flor','Beija-Flor',r'beija.?flor'),('mangueira','Mangueira',r'mangueira'),('portela','Portela',r'portela'),('salgueiro','Salgueiro',r'salgueiro'),('imperatriz','Imperatriz',r'imperatriz'),('mocidade','Mocidade',r'mocidade'),('vila-isabel','Vila Isabel',r'vila isabel'),('imperio-tijuca','Império da Tijuca',r'imperio da tijuca'),('tijuca','Unidos da Tijuca',r'unidos da tijuca|\btijuca\b'),('viradouro','Viradouro',r'viradouro'),('grande-rio','Grande Rio',r'grande rio'),('tuiuti','Paraíso do Tuiuti',r'tuiuti'),('imperio-serrano','Império Serrano',r'imperio serrano'),('uniao-da-ilha','União da Ilha',r'uniao da ilha'),('sao-clemente','São Clemente',r'sao clemente'),('upm','Unidos de Padre Miguel',r'padre miguel')]
@@ -31,7 +31,7 @@ for k,v in r.items():
         gr.setdefault(('RJ',-a,g),[]).append(dict(id='RJ'+f['id'],e=e[0],ano=a,n=f['n'],c=f['c'],cred=cred,link=f"https://www.flickr.com/photos/{v['owner']}/{f['id']}/",fonte=f"Flickr {'Riotur' if v['owner']=='riotur' else 'Rio Carnaval (Liesa)'} – álbum “{v['titulo']}”",campe=campe))
 # ---------- SP
 sp=json.load(open('./tools/revisao/quiz/sp.json'))
-s=open('/home/user/quiz-carnaval/curadoria-sp.html').read()
+s=open('tools/revisao/quiz/curadoria-sp-1.html').read()
 C=json.loads(re.search(r'const D = (\{.*?\});\n',s,re.S).group(1))
 exsp={f[0] for f in C['fotos']}|set(re.findall(r'"link": "([^"]+)"',open('./site/quiz/perguntas-fotos-sp.js').read()))
 norm=lambda u: re.sub(r'%28','(',re.sub(r'%29',')',u or ''))
