@@ -1130,3 +1130,14 @@ main{overflow-wrap:break-word}
 .minha-share .ic{color:#e0245e}
 .minha-share:disabled{opacity:.7}
 .rt-txt .rt-item{font-weight:650;margin:1.1em 0 .35em;padding-left:10px;border-left:3px solid var(--c1,var(--ink))}
+.exp-minha-on{position:relative;overflow:hidden;isolation:isolate;background:var(--mf)!important;border-color:var(--mf)!important;color:var(--mo)!important}
+.exp-minha-on b,.exp-minha-on span{color:inherit!important;position:relative}
+.exp-minha-on>span:not(.em-conf):not(.em-esc){opacity:.9}
+.em-conf{position:absolute!important;inset:0;z-index:-1;pointer-events:none}
+.em-conf i{position:absolute;top:-12px;width:6px;height:10px;border-radius:1px;opacity:.85;animation:emCai 5s linear infinite}
+.em-conf i:nth-child(3n){width:7px;height:7px;border-radius:50%}
+@keyframes emCai{0%{transform:translateY(0) rotate(0)}100%{transform:translateY(180px) rotate(540deg)}}
+.em-esc{position:absolute!important;right:10px;bottom:10px;width:38px;height:38px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 3px 10px rgba(0,0,0,.25)}
+.em-esc img{width:78%;height:78%;object-fit:contain}
+.exp-minha-on:has(.em-esc)>span:last-child{padding-right:42px}
+@media (prefers-reduced-motion:reduce){.em-conf i{animation:none;top:auto;bottom:6px}}

@@ -336,7 +336,11 @@ async function renderLanding(anos) {
   ${ult}
   <h2 class="label inicio-sec">Explore</h2>
   <nav class="explore">
-    <a href="#/minha-escola" class="exp-minha"><b>Minha escola</b><span>${(() => { const m = minhaEscola(); return m && m.n ? esc(m.n) : "A página da sua escola do coração"; })()}</span></a>
+    ${(() => { const m = minhaEscola();
+      if (!m || !m.f) return `<a href="#/minha-escola" class="exp-minha"><b>Minha escola</b><span>${m && m.n ? esc(m.n) : "A página da sua escola do coração"}</span></a>`;
+      /* depois da escolha, o cartão fica nas cores da escola, com confete */
+      const cf = Array.from({ length: 14 }, (_, i) => `<i style="left:${(i * 37) % 100}%;background:${(m.cs || [])[i % ((m.cs || []).length || 1)] || "#fff"};animation-delay:-${(i * .7) % 5}s;animation-duration:${4 + (i % 4)}s"></i>`).join("");
+      return `<a href="#/minha-escola" class="exp-minha exp-minha-on" style="--mf:${m.f};--mo:${m.o}"><span class="em-conf" aria-hidden="true">${cf}</span>${m.e ? `<span class="em-esc"><img src="${esc(m.e)}" alt=""></span>` : ""}<b>Minha escola</b><span>${esc(m.n)}</span></a>`; })()}
     <a href="#/estatisticas"><b>Estatísticas</b><span>Quem mais venceu</span></a>
     <a href="#/palpite/rj"><b>Bolão 2027</b><span>Faça seus palpites</span></a>
     <a href="#/julgamento"><b>Julgamento</b><span>Quesitos e notas</span></a>
@@ -404,6 +408,8 @@ async function renderMinha(acao) {
   const dec = {}; feitos.forEach(r => (dec[Math.floor(anoNum(r.a) / 10) * 10] ||= []).push(r));
   const tj = trajetoriaSVG(feitos.map(r => ({ ...r, slug })), cor);
   document.title = `${H.n} · Minha escola · Acervo Carnaval`;
+  /* guarda cores e escudo para o cartão da página inicial */
+  localStorage.setItem(MINHA, JSON.stringify({ ...m, n: H.n, f: fundo, o: sobre, cs: [...new Set([...conf, "#e9c45a", "#ffffff"])], e: escudo }));
   app.innerHTML = `
   <div class="minha" style="--mc0:${cor};--mf:${fundo};--mo:${sobre}">
   <section class="minha-hero">
