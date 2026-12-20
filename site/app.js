@@ -341,10 +341,13 @@ async function renderLanding(anos) {
     ${CIDADES.map(c => `
     <div class="cidade-row cid-blk" style="--cc:${c.cor}">
       <span class="cid-txt"><a class="cid-nome cid-lk" href="#/${c.slug}">${esc(c.nome)}</a>
-        <span class="cid-comps">${c.competicoes.map(k => {
-          /* atalho direto para o carnaval mais novo de cada divisão (ex.: Grupo Especial 2027) */
-          const rx = new RegExp(`^${k.prefixo}\\d{4}$`), ult = anos.filter(a => rx.test(a)).sort((x, y) => anoNum(x) - anoNum(y)).pop();
-          return k.ok && ult ? `<a class="cid-comp cid-atalho" href="#/${ult}"><i></i>${esc(k.nome)} <b>${anoNum(ult)}</b></a>` : `<span class="cid-comp${k.ok ? "" : " breve"}"><i></i>${esc(k.nome)}${k.ok ? "" : ` <small>em breve</small>`}</span>`; }).join("")}</span></span>
+        <span class="cid-comps">${c.competicoes.map(k => `<span class="cid-comp${k.ok ? "" : " breve"}"><i></i>${esc(k.nome)}${k.ok ? "" : ` <small>em breve</small>`}</span>`).join("")}</span>
+        ${(() => {
+          /* caixinha do carnaval mais novo: atalho direto para cada divisão (ex.: Carnaval 2027 · Grupo Especial, Série Ouro) */
+          const ult = k => anos.filter(a => new RegExp(`^${k.prefixo}\\d{4}$`).test(a)).sort((x, y) => anoNum(x) - anoNum(y)).pop();
+          const ls = c.competicoes.filter(k => k.ok && ult(k)).map(k => [k, ult(k)]); if (!ls.length) return "";
+          const ano = Math.max(...ls.map(([, a]) => +anoNum(a)));
+          return `<span class="cid-ano"><span class="cid-ano-t">Carnaval ${ano}</span>${ls.filter(([, a]) => +anoNum(a) === ano).map(([k, a]) => `<a href="#/${a}">${esc(k.nome)} <span aria-hidden="true">→</span></a>`).join("")}</span>`; })()}</span>
       <span class="arrow" aria-hidden="true">→</span>
     </div>`).join("")}
   </section>
