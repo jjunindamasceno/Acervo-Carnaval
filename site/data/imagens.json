@@ -6577,144 +6577,438 @@
  },
  "1998": {
   "beija-flor": {
-   "escudo": "fotos/palpite/beija-flor.webp"
+   "escudo": "fotos/palpite/beija-flor.webp",
+   "pavilhao": "img/1998/beija-flor/pavilhao.webp",
+   "pavilhaoM": "img/1998/beija-flor/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 165 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 165
+   }
   },
   "mangueira": {
-   "escudo": "fotos/palpite/mangueira.webp"
+   "escudo": "fotos/palpite/mangueira.webp",
+   "pavilhao": "img/1998/mangueira/pavilhao.webp",
+   "pavilhaoM": "img/1998/mangueira/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 43 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 43
+   }
   },
   "imperatriz-leopoldinense": {
    "capa": "img/1998/imperatriz-leopoldinense/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1998 · acervo Galeria do Samba",
-   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp"
+   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp",
+   "pavilhao": "img/1998/imperatriz-leopoldinense/pavilhao.webp",
+   "pavilhaoM": "img/1998/imperatriz-leopoldinense/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 89 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 89
+   }
   },
   "portela": {
-   "escudo": "fotos/palpite/portela.webp"
+   "escudo": "fotos/palpite/portela.webp",
+   "pavilhao": "img/1998/portela/pavilhao.webp",
+   "pavilhaoM": "img/1998/portela/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 219 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 219
+   }
   },
   "viradouro": {
-   "escudo": "fotos/palpite/viradouro.webp"
+   "escudo": "fotos/palpite/viradouro.webp",
+   "pavilhao": "img/1998/viradouro/pavilhao.webp",
+   "pavilhaoM": "img/1998/viradouro/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 111 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 111
+   }
   },
   "mocidade": {
-   "escudo": "fotos/palpite/mocidade.webp"
+   "escudo": "fotos/palpite/mocidade.webp",
+   "pavilhao": "img/1998/mocidade/pavilhao.webp",
+   "pavilhaoM": "img/1998/mocidade/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 189 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 189
+   }
   },
   "salgueiro": {
-   "escudo": "fotos/palpite/salgueiro.webp"
+   "escudo": "fotos/palpite/salgueiro.webp",
+   "pavilhao": "img/1998/salgueiro/pavilhao.webp",
+   "pavilhaoM": "img/1998/salgueiro/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 51 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 51
+   }
   },
   "grande-rio": {
-   "escudo": "fotos/palpite/grande-rio.webp"
+   "escudo": "fotos/palpite/grande-rio.webp",
+   "pavilhao": "img/1998/grande-rio/pavilhao.webp",
+   "pavilhaoM": "img/1998/grande-rio/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 119 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 119
+   }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "pavilhao": "img/1998/uniao-da-ilha/pavilhao.webp",
+   "pavilhaoM": "img/1998/uniao-da-ilha/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 261 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 261
+   }
   },
   "caprichosos-de-pilares": {
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp",
+   "pavilhao": "img/1998/caprichosos-de-pilares/pavilhao.webp",
+   "pavilhaoM": "img/1998/caprichosos-de-pilares/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 9 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 9
+   }
   },
   "tradicao": {
-   "escudo": "fotos/acervo/tradicao/escudo-sf.webp"
+   "escudo": "fotos/acervo/tradicao/escudo-sf.webp",
+   "pavilhao": "img/1998/tradicao/pavilhao.webp",
+   "pavilhaoM": "img/1998/tradicao/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 9 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 9
+   }
   },
   "vila-isabel": {
-   "escudo": "fotos/palpite/vila-isabel.webp"
+   "escudo": "fotos/palpite/vila-isabel.webp",
+   "pavilhao": "img/1998/vila-isabel/pavilhao.webp",
+   "pavilhaoM": "img/1998/vila-isabel/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 81 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 81
+   }
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/palpite/unidos-da-tijuca.webp"
+   "escudo": "fotos/palpite/unidos-da-tijuca.webp",
+   "pavilhao": "img/1998/unidos-da-tijuca/pavilhao.webp",
+   "pavilhaoM": "img/1998/unidos-da-tijuca/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 223 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 223
+   }
   },
   "porto-da-pedra": {
-   "escudo": "fotos/acervo/porto-da-pedra/escudo-sf.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo-sf.webp",
+   "pavilhao": "img/1998/porto-da-pedra/pavilhao.webp",
+   "pavilhaoM": "img/1998/porto-da-pedra/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 151 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 151
+   }
   }
  },
  "1999": {
   "imperatriz-leopoldinense": {
    "capa": "img/1999/imperatriz-leopoldinense/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1999 · acervo Galeria do Samba",
-   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp"
+   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp",
+   "pavilhao": "img/1999/imperatriz-leopoldinense/pavilhao.webp",
+   "pavilhaoM": "img/1999/imperatriz-leopoldinense/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 233 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 233
+   }
   },
   "beija-flor": {
-   "escudo": "fotos/palpite/beija-flor.webp"
+   "escudo": "fotos/palpite/beija-flor.webp",
+   "pavilhao": "img/1999/beija-flor/pavilhao.webp",
+   "pavilhaoM": "img/1999/beija-flor/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 177 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 177
+   }
   },
   "viradouro": {
-   "escudo": "fotos/palpite/viradouro.webp"
+   "escudo": "fotos/palpite/viradouro.webp",
+   "pavilhao": "img/1999/viradouro/pavilhao.webp",
+   "pavilhaoM": "img/1999/viradouro/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 210 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 210
+   }
   },
   "mocidade": {
-   "escudo": "fotos/palpite/mocidade.webp"
+   "escudo": "fotos/palpite/mocidade.webp",
+   "pavilhao": "img/1999/mocidade/pavilhao.webp",
+   "pavilhaoM": "img/1999/mocidade/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 137 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 137
+   }
   },
   "salgueiro": {
    "capa": "img/1999/salgueiro/capa-enredo.webp",
    "capaFonte": "Arte do enredo 1999 · acervo Galeria do Samba",
-   "escudo": "fotos/palpite/salgueiro.webp"
+   "escudo": "fotos/palpite/salgueiro.webp",
+   "pavilhao": "img/1999/salgueiro/pavilhao.webp",
+   "pavilhaoM": "img/1999/salgueiro/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 122 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 122
+   }
   },
   "grande-rio": {
-   "escudo": "fotos/palpite/grande-rio.webp"
+   "escudo": "fotos/palpite/grande-rio.webp",
+   "pavilhao": "img/1999/grande-rio/pavilhao.webp",
+   "pavilhaoM": "img/1999/grande-rio/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 49 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 49
+   }
   },
   "mangueira": {
-   "escudo": "fotos/palpite/mangueira.webp"
+   "escudo": "fotos/palpite/mangueira.webp",
+   "pavilhao": "img/1999/mangueira/pavilhao.webp",
+   "pavilhaoM": "img/1999/mangueira/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 107 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 107
+   }
   },
   "portela": {
-   "escudo": "fotos/palpite/portela.webp"
+   "escudo": "fotos/palpite/portela.webp",
+   "pavilhao": "img/1999/portela/pavilhao.webp",
+   "pavilhaoM": "img/1999/portela/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 92 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 92
+   }
   },
   "caprichosos-de-pilares": {
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp",
+   "pavilhao": "img/1999/caprichosos-de-pilares/pavilhao.webp",
+   "pavilhaoM": "img/1999/caprichosos-de-pilares/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 77 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 77
+   }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "pavilhao": "img/1999/uniao-da-ilha/pavilhao.webp",
+   "pavilhaoM": "img/1999/uniao-da-ilha/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 56 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 56
+   }
   },
   "vila-isabel": {
-   "escudo": "fotos/palpite/vila-isabel.webp"
+   "escudo": "fotos/palpite/vila-isabel.webp",
+   "pavilhao": "img/1999/vila-isabel/pavilhao.webp",
+   "pavilhaoM": "img/1999/vila-isabel/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 150 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 150
+   }
   },
   "tradicao": {
-   "escudo": "fotos/acervo/tradicao/escudo-sf.webp"
+   "escudo": "fotos/acervo/tradicao/escudo-sf.webp",
+   "pavilhao": "img/1999/tradicao/pavilhao.webp",
+   "pavilhaoM": "img/1999/tradicao/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 7 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 7
+   }
   },
   "imperio-serrano": {
-   "escudo": "fotos/acervo/imperio-serrano/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo-sf.webp",
+   "pavilhao": "img/1999/imperio-serrano/pavilhao.webp",
+   "pavilhaoM": "img/1999/imperio-serrano/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 186 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 186
+   }
   },
   "sao-clemente": {
-   "escudo": "fotos/acervo/sao-clemente/escudo-sf.webp"
+   "escudo": "fotos/acervo/sao-clemente/escudo-sf.webp",
+   "pavilhao": "img/1999/sao-clemente/pavilhao.webp",
+   "pavilhaoM": "img/1999/sao-clemente/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 6 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 6
+   }
   }
  },
  "2000": {
   "imperatriz-leopoldinense": {
    "capa": "img/2000/imperatriz-leopoldinense/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2000 · acervo Galeria do Samba",
-   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp"
+   "escudo": "fotos/palpite/imperatriz-leopoldinense.webp",
+   "pavilhao": "img/2000/imperatriz-leopoldinense/pavilhao.webp",
+   "pavilhaoM": "img/2000/imperatriz-leopoldinense/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 103 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 103
+   }
   },
   "beija-flor": {
-   "escudo": "fotos/palpite/beija-flor.webp"
+   "escudo": "fotos/palpite/beija-flor.webp",
+   "pavilhao": "img/2000/beija-flor/pavilhao.webp",
+   "pavilhaoM": "img/2000/beija-flor/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 161 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 161
+   }
   },
   "viradouro": {
-   "escudo": "fotos/palpite/viradouro.webp"
+   "escudo": "fotos/palpite/viradouro.webp",
+   "pavilhao": "img/2000/viradouro/pavilhao.webp",
+   "pavilhaoM": "img/2000/viradouro/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 253 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 253
+   }
   },
   "mocidade": {
-   "escudo": "fotos/palpite/mocidade.webp"
+   "escudo": "fotos/palpite/mocidade.webp",
+   "pavilhao": "img/2000/mocidade/pavilhao.webp",
+   "pavilhaoM": "img/2000/mocidade/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 206 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 206
+   }
   },
   "unidos-da-tijuca": {
-   "escudo": "fotos/palpite/unidos-da-tijuca.webp"
+   "escudo": "fotos/palpite/unidos-da-tijuca.webp",
+   "pavilhao": "img/2000/unidos-da-tijuca/pavilhao.webp",
+   "pavilhaoM": "img/2000/unidos-da-tijuca/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 7 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 7
+   }
   },
   "salgueiro": {
-   "escudo": "fotos/palpite/salgueiro.webp"
+   "escudo": "fotos/palpite/salgueiro.webp",
+   "pavilhao": "img/2000/salgueiro/pavilhao.webp",
+   "pavilhaoM": "img/2000/salgueiro/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 75 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 75
+   }
   },
   "mangueira": {
-   "escudo": "fotos/palpite/mangueira.webp"
+   "escudo": "fotos/palpite/mangueira.webp",
+   "pavilhao": "img/2000/mangueira/pavilhao.webp",
+   "pavilhaoM": "img/2000/mangueira/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 49 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 49
+   }
   },
   "uniao-da-ilha": {
-   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
+   "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp",
+   "pavilhao": "img/2000/uniao-da-ilha/pavilhao.webp",
+   "pavilhaoM": "img/2000/uniao-da-ilha/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 127 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 127
+   }
   },
   "grande-rio": {
    "capa": "img/2000/grande-rio/capa-enredo.webp",
    "capaFonte": "Arte do enredo 2000 · acervo Galeria do Samba",
-   "escudo": "fotos/palpite/grande-rio.webp"
+   "escudo": "fotos/palpite/grande-rio.webp",
+   "pavilhao": "img/2000/grande-rio/pavilhao.webp",
+   "pavilhaoM": "img/2000/grande-rio/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 64 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 64
+   }
   },
   "portela": {
-   "escudo": "fotos/palpite/portela.webp"
+   "escudo": "fotos/palpite/portela.webp",
+   "pavilhao": "img/2000/portela/pavilhao.webp",
+   "pavilhaoM": "img/2000/portela/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 238 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 238
+   }
   },
   "caprichosos-de-pilares": {
-   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp"
+   "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp",
+   "pavilhao": "img/2000/caprichosos-de-pilares/pavilhao.webp",
+   "pavilhaoM": "img/2000/caprichosos-de-pilares/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 142 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 142
+   }
   },
   "tradicao": {
-   "escudo": "fotos/acervo/tradicao/escudo-sf.webp"
+   "escudo": "fotos/acervo/tradicao/escudo-sf.webp",
+   "pavilhao": "img/2000/tradicao/pavilhao.webp",
+   "pavilhaoM": "img/2000/tradicao/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 172 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 172
+   }
   },
   "vila-isabel": {
-   "escudo": "fotos/palpite/vila-isabel.webp"
+   "escudo": "fotos/palpite/vila-isabel.webp",
+   "pavilhao": "img/2000/vila-isabel/pavilhao.webp",
+   "pavilhaoM": "img/2000/vila-isabel/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 100 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 100
+   }
   },
   "porto-da-pedra": {
-   "escudo": "fotos/acervo/porto-da-pedra/escudo-sf.webp"
+   "escudo": "fotos/acervo/porto-da-pedra/escudo-sf.webp",
+   "pavilhao": "img/2000/porto-da-pedra/pavilhao.webp",
+   "pavilhaoM": "img/2000/porto-da-pedra/pavilhao.m.webp",
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 6 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 6
+   }
   }
  },
  "2001": {
