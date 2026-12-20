@@ -246,7 +246,7 @@
    "Intérprete: Jamelão e Clóvis Pê"
   ],
   "autores": "Marcelo D'Aguiã, Bizuca, Gilson Bernini e Clóvis Pê",
-  "interprete": "Jamelão e Clóvis Pê",
+  "interprete": "Jamelão",
   "letra": [
    "Nos mares da poesia, naveguei",
    "Cruzando as fronteiras do tempo",
@@ -295,9 +295,9 @@
    "Direção de bateria: Russo",
    "Ritmistas: 320",
    "Rainha de bateria: Tânia Bisteka",
-   "1º casal de mestre-sala e porta-bandeira: Geovana e Marquinhos",
+   "1º casal de mestre-sala e porta-bandeira: Geovana Justos e Marcos Antônio Rodrigues (Marquinhos)",
    "2º casal de mestre-sala e porta-bandeira: Elaine e Birinha",
-   "Responsável pela comissão de frente: Carlinhos de Jesus",
+   "Responsável pela comissão de frente: Avelino Ramos Pacheco",
    "Autor do enredo: Max Lopes",
    "Desfile: 5ª escola a desfilar | 26/02/01 | Passarela do Samba",
    "Resultado: 3ª colocada no Grupo Especial (LIESA) com 298 pontos",
@@ -310,7 +310,8 @@
    "Barracão: Av. RODRIGUES ALVES Nº 733 FUNDOS",
    "Presidente da ala de compositores: Anésio dos Santos (Comprido)",
    "Direção de evolução: Olivério Ferreira (Xangô)",
-   "Coreografia da comissão de frente: Carlinhos de Jesus"
+   "Coreografia da comissão de frente: Carlinhos de Jesus",
+   "Carro de som (Livro Abre-Alas): 1º Intérprete: José Bispo (Jamelão) - Auxiliares: Luizito e Clôvis Pê"
   ],
   "bateria": [
    "Diretor Geral de Bateria",
@@ -421,5 +422,16 @@
   "paginaInicial": 154,
   "paginaFinal": 185,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1pMP99aCXdOV1XREFrYXeiv_ZF-TXcoZD/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2001, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

@@ -163,7 +163,7 @@
    "Intérprete: Aroldo Melodia e Ito Melodia"
   ],
   "autores": "Alberto Varjão e Vicentinho",
-  "interprete": "Aroldo Melodia e Ito Melodia",
+  "interprete": "Ito Melodia",
   "letra": [
    "Lendas que cruzaram além mar",
    "No Olimpo, a pintada foi buscar",
@@ -202,7 +202,7 @@
    "Contingente: 4000 componentes em 33 alas",
    "Direção de bateria: Paulo Cezar Teixeira (Paulão)",
    "Ritmistas: 300",
-   "Responsável pela comissão de frente: Dill Costa",
+   "Responsável pela comissão de frente: Márcio",
    "Autor do enredo: Chiquinho Spinoza",
    "Desfile: 5ª escola a desfilar | 18/02/96 | Passarela do Samba",
    "Resultado: 12ª colocada no Grupo Especial (LIESA) com 286 pontos",
@@ -214,7 +214,8 @@
    "Direção de harmonia: Euclides Lopes",
    "Direção de evolução: Euclides Lopes",
    "Coreografia da comissão de frente: Dill Costa",
-   "1ª porta-bandeira: Marcinha"
+   "1ª porta-bandeira: Marcinha",
+   "Carro de som (Livro Abre-Alas): Ito Melodia - Cleber Forde - Maurício 100 - Bujão"
   ],
   "bateria": [
    "Diretor Geral de Bateria :",
@@ -327,5 +328,16 @@
   "paginaInicial": 137,
   "paginaFinal": 160,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1mV07zMYGvO-Fb8jJKV4eNVInxxfnpn4a/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 1996, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

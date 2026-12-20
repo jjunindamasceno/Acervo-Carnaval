@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Povo conta a sua história: saco vazio não para em pé, a mão que faz a guerra, faz a paz",
- "carnavalesco": "Comissão de Carnaval",
+ "carnavalesco": "Cid Carvalho, Shangai e Laíla",
  "capa": null,
  "logo": null,
  "paginaInicial": 68,
@@ -654,7 +654,9 @@
    "Diretor do barracão: Luiz Fernando (Laíla)",
    "Presidente da ala de compositores: Gilson de Castro",
    "Direção de evolução: Luiz Fernando (Laíla)",
-   "Coreografia da comissão de frente: Ghislaine Cavalcanti"
+   "Coreografia da comissão de frente: Ghislaine Cavalcanti",
+   "Carnavalesco: Cid Carvalho, Shangai e Laíla",
+   "Carro de som (Livro Abre-Alas): Neguinho da Beija-Flor, Gilson Bakana, Bira e Jorginho"
   ],
   "bateria": [
    "Abre-Alas — Beija-Flor de Nilópolis — Carnaval 2003",
@@ -823,5 +825,16 @@
   "paginaInicial": 68,
   "paginaFinal": 153,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
- }
+ },
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://drive.google.com/file/d/15mOW9SZDKpAnWCWKQetfs1rZF5MudVUK/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2003, capa da escola (p. 68 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "carnavalesco": true
+ },
+ "_livroVence": true
 }

@@ -195,13 +195,14 @@
   "profissionais": [
    "Presidente: Édson Tessier",
    "Contingente: 3500 componentes em 33 alas",
-   "Direção de bateria: Penha da Ponte",
+   "Direção de bateria: Mestre Ricardo",
    "Ritmistas: 300",
    "Responsável pela comissão de frente: Machine",
    "Autor do enredo: Washington Luiz",
    "Desfile: 9ª escola a desfilar | 18/02/96 | Passarela do Samba",
    "Resultado: 18ª colocada no Grupo Especial (LIESA) com 251 pontos",
-   "Barracão: AV. VENEZUELA, Nº 206 - CENTRO"
+   "Barracão: AV. VENEZUELA, Nº 206 - CENTRO",
+   "Carro de som (Livro Abre-Alas): Serginho do Porto (interprete Oficial), Bira Inspiração, Dinorah da Bahia e Fernando (dodo)"
   ],
   "bateria": [
    "Diretor Geral de Bateria",
@@ -351,5 +352,6 @@
   "paginaInicial": 307,
   "paginaFinal": 336,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
- }
+ },
+ "_livroVence": true
 }

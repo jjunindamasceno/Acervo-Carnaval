@@ -235,7 +235,7 @@
    "Intérprete: Ronaldo Ilê"
   ],
   "autores": "Jeferson, Veneza, Carlos de Olaria, Me Leva e Guga",
-  "interprete": "Ronaldo Ilê",
+  "interprete": "David do Pandeiro",
   "letra": [
    "Vermelho é vida",
    "É sangue, é coração",
@@ -281,7 +281,7 @@
    "Direção de carnaval: Wagner Araújo",
    "Direção de harmonia: Chico Branco",
    "Direção de bateria: Alberto Guimarães (Beto)",
-   "1º casal de mestre-sala e porta-bandeira: Maria Helena e Chiquinho",
+   "1º casal de mestre-sala e porta-bandeira: Maria Helena Rodrigues e José Francisco O. Netto",
    "2º casal de mestre-sala e porta-bandeira: Elizângela e Marcílio",
    "Responsável pela comissão de frente: Fábio de Mello",
    "Autor do enredo: Rosa Magalhães",
@@ -441,5 +441,16 @@
   "paginaInicial": 84,
   "paginaFinal": 109,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1JRPvmBmlbXerLFRGw3Nx-BiK1cseu_ML/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2004, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

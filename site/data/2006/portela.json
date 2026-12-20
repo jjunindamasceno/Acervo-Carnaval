@@ -270,7 +270,7 @@
    "Intérprete: Gilsinho e Pixulé"
   ],
   "autores": "Mauro Diniz, Ary do Chapéu, Junior Escafura, Marquinhos de Oswaldo Cruz e Naldo",
-  "interprete": "Gilsinho e Pixulé",
+  "interprete": "Gilson (Gilsinho)",
   "letra": [
    "O brasileiro é nosso maior tesouro",
    "A Portela vem mostrar",
@@ -313,7 +313,7 @@
   "profissionais": [
    "Presidente: Nilo Figueiredo",
    "Direção de carnaval: Paulinho do Ouro",
-   "Direção de harmonia: Rômulo Araújo",
+   "Direção de harmonia: Comissão de Harmonia",
    "Contingente: 4500 componentes em 36 alas",
    "Direção de bateria: Nilo Sérgio",
    "Ritmistas: 320",
@@ -321,7 +321,7 @@
    "1º casal de mestre-sala e porta-bandeira: Diego e Andréa Machado",
    "2º casal de mestre-sala e porta-bandeira: Alessandra e Roberto",
    "Responsável pela comissão de frente: Jeronimo da Portela",
-   "Autor do enredo: Amarildo de Melo e Ilvamar Magalhães",
+   "Autor do enredo: Comissão de Carnaval",
    "Desfile: 7ª escola a desfilar | 27/02/06 | Passarela do Samba",
    "Resultado: 7ª colocada no Grupo Especial (LIESA) com 393 pontos",
    "Vice-presidente de carnaval: Comissão de Carnaval",
@@ -334,7 +334,8 @@
    "Diretor do barracão: Paulinho do Ouro",
    "Presidente da ala de compositores: Júnior Scafura",
    "Direção de evolução: Geronimo",
-   "Coreografia da comissão de frente: Gerônimo"
+   "Coreografia da comissão de frente: Gerônimo",
+   "Carro de som (Livro Abre-Alas): Gilson — Primeiro Intérprete"
   ],
   "bateria": [
    "Abre-Alas — G.R.E.S. Portela - Carnaval/2006",
@@ -478,5 +479,16 @@
   "paginaInicial": 296,
   "paginaFinal": 341,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1qvBou0FxNgJ12X8TJVxBOnAg4AGflOjx/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2006, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

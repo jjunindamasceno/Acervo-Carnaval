@@ -280,7 +280,7 @@
   "profissionais": [
    "Presidente: Antônio Jaider Soares",
    "Direção de carnaval: Laíla",
-   "Direção de harmonia: Vlaudemir Gomes de Souza (Candimba)",
+   "Direção de harmonia: Laíla (supervisão)",
    "Contingente: 4000 componentes em 51 alas",
    "Direção de bateria: Maurício",
    "Ritmistas: 300",
@@ -298,7 +298,8 @@
    "Criador das alegorias: Alexandre Louzada",
    "Presidente da ala de compositores: Sr. Walter do Gramacho",
    "Direção de evolução: Supervisão - Laíla",
-   "Coreografia da comissão de frente: Jussara Pádua"
+   "Coreografia da comissão de frente: Jussara Pádua",
+   "Carro de som (Livro Abre-Alas): Nêgo, Estênio, Feitiço e Dinorah"
   ],
   "bateria": [
    "Diretor geral de bateria",
@@ -405,5 +406,6 @@
   "paginaInicial": 10,
   "paginaFinal": 31,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
- }
+ },
+ "_livroVence": true
 }

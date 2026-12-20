@@ -273,7 +273,7 @@
   "profissionais": [
    "Presidente: Luis Henrique Monassa Bessil",
    "Direção de carnaval: Guilherme Nóbrega",
-   "Direção de harmonia: Guilherme Nóbrega",
+   "Direção de harmonia: Equipe de Harmonia e Evolução (sem diretor de harmonia)",
    "Contingente: 3800 componentes",
    "Direção de bateria: Ciça",
    "Ritmistas: 300",
@@ -513,5 +513,6 @@
   "paginaInicial": 251,
   "paginaFinal": 291,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
- }
+ },
+ "_livroVence": true
 }

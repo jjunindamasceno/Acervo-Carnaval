@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O vento corta as terras dos Pampas. Em nome do Pai, do Filho e do Espírito Guarani, sete povos na fé e na dor... Sete missões de amor",
- "carnavalesco": "Comissão de Carnaval",
+ "carnavalesco": "Laíla, Cid Carvalho, Fran-Sérgio, Shangai e Ubiratan Silva",
  "capa": null,
  "logo": null,
  "paginaInicial": 264,
@@ -587,7 +587,7 @@
    "1º casal de mestre-sala e porta-bandeira: Selmynha SorrisoZ e Claudinho",
    "2º casal de mestre-sala e porta-bandeira: Janailce e Carlos Augusto",
    "Responsável pela comissão de frente: Ghislaine Cavalcanti",
-   "Autor do enredo: Comissão de Carnaval",
+   "Autor do enredo: Laíla, Cid Carvalho, Fran-Sérgio, Shangai e Ubiratan Silva",
    "Desfile: 7ª escola a desfilar | 07/02/05 | Passarela do Samba",
    "Resultado: Campeã do Grupo Especial (LIESA) com 399 pontos",
    "Vice-presidente de carnaval: Nelsinho David",
@@ -599,7 +599,9 @@
    "Barracão: Av. Rodrigues Alves, s/nº - Praça Mauá — Rio de Janeiro — RJ — CEP: 20.220-000",
    "Presidente da ala de compositores: Gilson de Castro",
    "Direção de evolução: Luiz Fernando (Laíla)",
-   "Coreografia da comissão de frente: Ghislaine Cavalcanti"
+   "Coreografia da comissão de frente: Ghislaine Cavalcanti",
+   "Carnavalesco: Laíla, Cid Carvalho, Fran-Sérgio, Shangai e Ubiratan Silva",
+   "Carro de som (Livro Abre-Alas): Neguinho da Beija-Flor, Gilson Bakana, Bira, Jorginho e Ciganerey"
   ],
   "bateria": [
    "Abre-Alas — G.R.E.S. Beija-Flor de Nilópolis - Carnaval 2005",
@@ -826,5 +828,16 @@
   "paginaInicial": 264,
   "paginaFinal": 358,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://drive.google.com/file/d/1Xo2VcUBYLhAX_ynSrUxCj9RVNWsXUk1O/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2005, capa da escola (p. 264 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "carnavalesco": true
  }
 }

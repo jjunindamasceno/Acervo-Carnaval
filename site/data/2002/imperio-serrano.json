@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Aclamação e coroação do Imperador da Pedra do Reino: Ariano Suassuna",
- "carnavalesco": "Comissão de Carnaval",
+ "carnavalesco": "Ernesto Nascimento",
  "capa": null,
  "logo": null,
  "paginaInicial": 83,
@@ -580,7 +580,9 @@
    "Diretor do barracão: José da Silva Martins",
    "Presidente da ala de compositores: Chupeta",
    "Direção de evolução: Roberto dos Santos Maciel",
-   "Coreografia da comissão de frente: Paulo Manzoni, Daniela Cavanellas"
+   "Coreografia da comissão de frente: Paulo Manzoni, Daniela Cavanellas",
+   "Carnavalesco: Ernesto Nascimento",
+   "Carro de som (Livro Abre-Alas): Carlinhos da Paz, Quinzinho, Jovacir, Daniel e Jorginho da Flor"
   ],
   "bateria": [
    "Abre-Alas — Império Serrano — Carnaval 2002",
@@ -729,5 +731,16 @@
   "paginaInicial": 83,
   "paginaFinal": 110,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
- }
+ },
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://drive.google.com/file/d/1roe-3pH-uCsMfsLR6f0V0OyxmGhKOzqg/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2002, capa da escola (p. 83 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "carnavalesco": true
+ },
+ "_livroVence": true
 }

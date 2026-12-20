@@ -253,7 +253,7 @@
    "Intérprete: Quinho, Serginho do Porto, Leonardo Bessa e Xande de Pilares"
   ],
   "autores": "Silas de Oliveira",
-  "interprete": "Quinho, Serginho do Porto, Leonardo Bessa e Xande de Pilares",
+  "interprete": "Nêgo",
   "letra": [
    "Vejam",
    "Essa maravilha de cenário",
@@ -302,7 +302,7 @@
    "Presidente: Neide Coimbra",
    "Direção de carnaval: Pedro Mazzoni",
    "Direção de harmonia: André Marins",
-   "Direção de bateria: Vanderlei",
+   "Direção de bateria: Mestre Átila",
    "1º casal de mestre-sala e porta-bandeira: Fabiana e Claudinho",
    "2º casal de mestre-sala e porta-bandeira: Patrícia e Charles",
    "Responsável pela comissão de frente: Jussara Padua",
@@ -486,5 +486,16 @@
   "paginaInicial": 110,
   "paginaFinal": 143,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1JRPvmBmlbXerLFRGw3Nx-BiK1cseu_ML/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2004, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

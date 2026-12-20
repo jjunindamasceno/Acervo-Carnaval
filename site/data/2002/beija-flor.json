@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "O Brasil dá o ar da sua graça. De Ícaro a Rubem Berta, o ímpeto de voar",
- "carnavalesco": "Comissão de Carnaval",
+ "carnavalesco": "Cid Carvalho, Fran-Sérgio, Nelson Ricardo, Shangai, Ubiratan Silva e Victor Santos",
  "capa": null,
  "logo": null,
  "paginaInicial": 235,
@@ -698,7 +698,7 @@
    "1º casal de mestre-sala e porta-bandeira: Selminha Sorriso e Claudinho",
    "2º casal de mestre-sala e porta-bandeira: Janailce e Eduardo Belo",
    "Responsável pela comissão de frente: Ghislaine Cavalcanti",
-   "Autor do enredo: Comissão de Carnaval",
+   "Autor do enredo: Cid Carvalho, Fran-Sérgio, Nelson Ricardo, Shangai, Ubiratan Silva e Victor Santos",
    "Desfile: 7ª escola a desfilar | 10/02/02 | Passarela do Samba",
    "Resultado: 2ª colocada no Grupo Especial (LIESA) com 399 pontos",
    "Vice-presidente de carnaval: Nelsinho David",
@@ -711,7 +711,9 @@
    "Diretor do barracão: Luiz Fernando (Laíla)",
    "Presidente da ala de compositores: Gilsonde Castro",
    "Direção de evolução: Luiz Fernando (Laíla)",
-   "Coreografia da comissão de frente: Ghislaine Cavalcanti"
+   "Coreografia da comissão de frente: Ghislaine Cavalcanti",
+   "Carnavalesco: Cid Carvalho, Fran-Sérgio, Nelson Ricardo, Shangai, Ubiratan Silva e Victor Santos",
+   "Carro de som (Livro Abre-Alas): Neguinho da Beija-Flor, Gilson Bakana, Bira, Jorginho"
   ],
   "bateria": [
    "Abre-Alas — Beija-Flor de Nilópolis — Carnava! 102",
@@ -900,5 +902,16 @@
   "paginaInicial": 235,
   "paginaFinal": 313,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://drive.google.com/file/d/1A2m-76ZfkGWFu4o-ahTfiswfv7GWH4O0/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2002, capa da escola (p. 235 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "carnavalesco": true
  }
 }

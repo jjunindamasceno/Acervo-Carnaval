@@ -135,7 +135,7 @@
    "Intérprete: Quinho, Serginho do Porto, Leonardo Bessa e Xande de Pilares"
   ],
   "autores": "Marcão, Marcelo Ramos e João Bôsco",
-  "interprete": "Quinho, Serginho do Porto, Leonardo Bessa e Xande de Pilares",
+  "interprete": "Nêgo",
   "letra": [
    "Meu grito ecoa pelo ar",
    "Faço um alerta ao mundo",
@@ -187,7 +187,7 @@
    "Ritmistas: 280",
    "1º casal de mestre-sala e porta-bandeira: Fabiana Cid e Claudinho",
    "2º casal de mestre-sala e porta-bandeira: Patrícia e Marcos Vinícius",
-   "Responsável pela comissão de frente: Jussara Padua",
+   "Responsável pela comissão de frente: Pedro Mazzoni",
    "Autor do enredo: Ilvamar Magalhães e Leila Ostrovski",
    "Desfile: 2ª escola a desfilar | 06/02/05 | Passarela do Samba",
    "Resultado: 12ª colocada no Grupo Especial (LIESA) com 384 pontos",
@@ -336,5 +336,16 @@
   "paginaInicial": 46,
   "paginaFinal": 77,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1_IIvxX1-TelotBsVcZ9VMI-_ynA3JCLZ/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2005, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

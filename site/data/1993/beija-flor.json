@@ -319,7 +319,7 @@
   "profissionais": [
    "Presidente: Luiz Carlos Duarte Baptista",
    "Direção de carnaval: Laíla",
-   "Direção de harmonia: Laíla",
+   "Direção de harmonia: Cesar Roberto Neves",
    "Contingente: 4000 componentes",
    "Direção de bateria: Odilon",
    "Rainha de bateria: Soninha Capeta",
@@ -337,7 +337,8 @@
    "Barracão: Av. Rodrigues Alves com Barão de Teffé",
    "Diretor do barracão: Paulo Tenente e Toti",
    "Presidente da ala de compositores: Ivancuê",
-   "Direção de evolução: Cesar Roberto"
+   "Direção de evolução: Cesar Roberto",
+   "Carro de som (Livro Abre-Alas): Neguinho da Beija-Flor, Gilson Bacana, Jackson Martins e Bira"
   ],
   "bateria": [
    "G.R.E.sS. Beija-Flor",
@@ -457,5 +458,6 @@
   "paginaInicial": 144,
   "paginaFinal": 173,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
- }
+ },
+ "_livroVence": true
 }

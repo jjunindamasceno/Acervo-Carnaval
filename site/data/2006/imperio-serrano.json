@@ -258,7 +258,7 @@
    "Intérprete: Quinho, Serginho do Porto, Leonardo Bessa e Xande de Pilares"
   ],
   "autores": "Arlindo Cruz, Maurição, Carlos Sena, Aluízio Machado e Elmo Caetano",
-  "interprete": "Quinho, Serginho do Porto, Leonardo Bessa e Xande de Pilares",
+  "interprete": "Nêgo",
   "letra": [
    "Cantando em forma de Oração",
    "Serrinha pede paz, felicidade",
@@ -310,7 +310,7 @@
    "Ritmistas: 300",
    "1º casal de mestre-sala e porta-bandeira: Robson e Ana Paula",
    "2º casal de mestre-sala e porta-bandeira: Patrícia e Charles",
-   "Responsável pela comissão de frente: Nino Giovanetti",
+   "Responsável pela comissão de frente: Wanderley",
    "Autor do enredo: Paulo Menezes",
    "Desfile: 6ª escola a desfilar | 27/02/06 | Passarela do Samba",
    "Resultado: 8ª colocada no Grupo Especial (LIESA) com 391 pontos",
@@ -323,7 +323,7 @@
    "Diretor do barracão: Pedro Mazzone",
    "Presidente da ala de compositores: Jorge Antônio (Chupeta)",
    "Direção de evolução: Sérgio Jamelão",
-   "Coreografia da comissão de frente: Nino Giovanetti & seus Assistentes: Carlos Silveira & Eduardo Neves"
+   "Coreografia da comissão de frente: Nino Giovanetti e seus Assistentes: Carlos Silveira e Eduardo Neves"
   ],
   "bateria": [
    "Abre-Alas — G.R.E.S. Império Serrano — Carnaval/2006",
@@ -516,5 +516,16 @@
   "paginaInicial": 252,
   "paginaFinal": 295,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1qvBou0FxNgJ12X8TJVxBOnAg4AGflOjx/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2006, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

@@ -575,12 +575,12 @@
  },
  "ficha": {
   "profissionais": [
-   "Presidente: Hélio Ribeiro de Oliveira",
+   "Presidente: Jaider Soares",
    "Direção de harmonia: Vlaudemir Gomes de Souza (Candimba)",
    "Contingente: 3800 componentes em 38 alas",
    "Direção de bateria: Maurício",
-   "1º casal de mestre-sala e porta-bandeira: Ivone e Ronaldinho",
-   "Responsável pela comissão de frente: Renato",
+   "1º casal de mestre-sala e porta-bandeira: Ivone Francisco Prezidio e Reinaldo Alves Teixeira",
+   "Responsável pela comissão de frente: Dir. Dicson",
    "Autor do enredo: Lucas Pinto",
    "Desfile: 4ª escola a desfilar | 14/02/94 | Passarela do Samba",
    "Resultado: 12ª colocada no Grupo Especial (LIESA) com 274 pontos",
@@ -698,5 +698,6 @@
  },
  "_manual": {
   "presidente": true
- }
+ },
+ "_livroVence": true
 }

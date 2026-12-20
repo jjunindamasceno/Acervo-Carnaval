@@ -336,7 +336,7 @@
    "Intérprete: Rixxa e Carlinhos de Pilares"
   ],
   "autores": "Noca da Portela, Colombo e Gelson",
-  "interprete": "Rixxa e Carlinhos de Pilares",
+  "interprete": "Rixxa",
   "letra": [
    "É carnaval",
    "O Rio abre as portas pra folia",
@@ -391,7 +391,8 @@
    "Figurinista: José Felix",
    "Criador das alegorias: José Felix",
    "Barracão: Av. Rodrigues Alves, nº 779 - Fundos",
-   "Coreografia da comissão de frente: JERÔNIMO DA SILVA PATROCÍNIO Ass.stente: CARLOS ALBERTO ROSA (BETO)"
+   "Coreografia da comissão de frente: JERÔNIMO DA SILVA PATROCÍNIO Ass.stente: CARLOS ALBERTO ROSA (BETO)",
+   "Carro de som (Livro Abre-Alas): Intérprete: Rixa (participação especial de Carlinhos de Pilares, Dedé da Portela e Celino Dias)"
   ],
   "bateria": [
    "G. R. E. S. Portela",
@@ -565,5 +566,15 @@
   "paginaInicial": 225,
   "paginaFinal": 264,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://drive.google.com/file/d/1vhEUiHMonwQdQ_6aosMFKubgV5AWmSWZ/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 1995, \"Puxador(es) do Samba-Enredo\""
+  }
+ },
+ "_manual": {
+  "interprete": true
  }
 }

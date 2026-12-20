@@ -772,7 +772,7 @@
   "profissionais": [
    "Presidente: Jorge Taufie Gazele (Peixinho)",
    "Direção de carnaval: Euclides Lopes",
-   "Direção de harmonia: Ari da Silva Filh",
+   "Direção de harmonia: Ari da Silva Filho (Arizinho)",
    "Contingente: 3200 componentes em 38 alas",
    "Direção de bateria: Paulo Cezar Teixeira (Paulão)",
    "Ritmistas: 280",
@@ -788,7 +788,8 @@
    "Criador das alegorias: Milton Cunha",
    "Diretor do barracão: Alex Gazelle",
    "Presidente da ala de compositores: Alberto Varjão",
-   "Direção de evolução: Arizinho"
+   "Direção de evolução: Arizinho",
+   "Carro de som (Livro Abre-Alas): Rixa - Segunda Voz: Mauricio 100 e Dudu"
   ],
   "bateria": [
    "Diretor Geral de Bateria",
@@ -1040,5 +1041,6 @@
   "paginaInicial": 259,
   "paginaFinal": 315,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
- }
+ },
+ "_livroVence": true
 }

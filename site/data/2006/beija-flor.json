@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Poços de Caldas: Derrama sobre a terra suas águas milagrosas - Do caos inicial à explosão da vida",
- "carnavalesco": "Comissão de Carnaval",
+ "carnavalesco": "Laíla, Cid Carvalho, Fran-Sérgio, Shangai e Ubiratan Silva",
  "capa": "img/2006/beija-flor/capa-enredo.webp",
  "logo": null,
  "paginaInicial": 260,
@@ -449,7 +449,7 @@
    "1º casal de mestre-sala e porta-bandeira: Selminha Sorriso e Claudinho",
    "2º casal de mestre-sala e porta-bandeira: Janailce e Carlos Augusto",
    "Responsável pela comissão de frente: Ghislaine Cavalcanti",
-   "Autor do enredo: Comissão de Carnaval",
+   "Autor do enredo: Laíla, Cid Carvalho, Fran-Sérgio, Shangai e Ubiratan Silva",
    "Desfile: 7ª escola a desfilar | 26/02/06 | Passarela do Samba",
    "Resultado: 5ª colocada no Grupo Especial (LIESA) com 397 pontos",
    "Vice-presidente de carnaval: Nelsinho David",
@@ -461,7 +461,9 @@
    "Diretor do barracão: Rogério Teixeira Suad & Luiz Fernando (Laila)",
    "Presidente da ala de compositores: Gilson de Castro",
    "Direção de evolução: Luiz Fernando (Laíla)",
-   "Coreografia da comissão de frente: Ghislaine Cavalcanti"
+   "Coreografia da comissão de frente: Ghislaine Cavalcanti",
+   "Carnavalesco: Laíla, Cid Carvalho, Fran-Sérgio, Shangai e Ubiratan Silva",
+   "Carro de som (Livro Abre-Alas): Neguinho da Beija-Flor, Gilson Bakana, Ubirajara Soares (Bira) e Jorginho"
   ],
   "bateria": [
    "Abre-Alas — G.R.E.S. Beija-Flor de Nilópolis — Carnaval/2006",
@@ -701,5 +703,16 @@
   "paginaInicial": 260,
   "paginaFinal": 326,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "_livroVence": true,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://drive.google.com/file/d/1dRUszmHjlxOR6UyQzI-0ieNUiMh0Odz0/view",
+   "rotulo": "Livro Abre-Alas",
+   "nome": "LIESA, Livro Abre-Alas 2006, capa da escola (p. 260 do volume escaneado)"
+  }
+ },
+ "_manual": {
+  "carnavalesco": true
  }
 }
