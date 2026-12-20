@@ -1129,3 +1129,4 @@ main{overflow-wrap:break-word}
   background:linear-gradient(135deg,#d9ad3c,#fff0b3 50%,#d4a536);box-shadow:0 6px 16px -6px rgba(0,0,0,.45)}
 .minha-share .ic{color:#e0245e}
 .minha-share:disabled{opacity:.7}
+.rt-txt .rt-item{font-weight:650;margin:1.1em 0 .35em;padding-left:10px;border-left:3px solid var(--c1,var(--ink))}

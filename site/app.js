@@ -82,9 +82,12 @@ const toPara = (arr, cls = "") => arr.map((p, i) => { const v = verbetes(p);
   return `<p data-i="${i}" class="${v ? "verbetes " : isSub(p) ? "sub " : ""}${cls}">${v || esc(p)}</p>`; }).join("");
 /* rótulo do link de origem conforme o site */
 const rotuloFonte = (u, fb) => /wikipedia\.org/.test(u || "") ? "Página na Wikipédia" : /ligasp\.com\.br/.test(u || "") ? "Página na Liga-SP" : /galeriadosamba/.test(u || "") ? "Página no Galeria do Samba" : /liesa\.org\.br/.test(u || "") ? "Página na LIESA" : fb;
-const pdfLink = (esc_, page, label = "PDF original") => esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${rotuloFonte(esc_.web.atual || esc_.web.escola, esc_.web.rotulo || "Página na LIESA")}</a>` :
+/* livro antigo escaneado (1993–2006): a seção tirada dele tem página; o resto continua vindo da fonte web */
+const livroUrl = (e, page) => e.livro.url && /web\.archive\.org/.test(e.livro.url) ? `${e.livro.url}#page=${page}` : (e.livro.url || e.livro.drive);
+const pdfLink = (esc_, page, label = "PDF original") => esc_.livro && page && (esc_.livro.url || esc_.livro.drive) ? `<a class="pill" href="${livroUrl(esc_, page)}" target="_blank" rel="noopener">${ICON.doc} Livro original · p. ${page}</a>` : esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${rotuloFonte(esc_.web.atual || esc_.web.escola, esc_.web.rotulo || "Página na LIESA")}</a>` :
   `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
-const source = (e, page, sec) => e.web && sec && e.web.fontes && e.web.fontes[sec] ?
+const source = (e, page, sec) => e.livro && page && !(e.web && sec && e.web.fontes && e.web.fontes[sec]) ?
+  `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em>, ${esc(e.nome)}, p. ${page} do volume escaneado. ${esc(e.livro.nota || "")}${e.livro.url || e.livro.drive ? ` <a href="${livroUrl(e, page)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p>` : e.web && sec && e.web.fontes && e.web.fontes[sec] ?
   `<p class="source">Fonte: ${esc(e.web.fontes[sec])}.</p>` : e.web ?
   `<p class="source">Fonte: ${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
   `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a> · <a href="${copiaIA(e.pdf)}#page=${page || e.paginaInicial}" target="_blank" rel="noopener" title="Se o site da LIESA estiver fora do ar">cópia no Internet Archive</a>.</p>`;
@@ -1883,7 +1886,7 @@ function simulacaoAoVivo(apu, idx) {
 /* ---------- escola ---------- */
 const TABS = [
   ["sinopse", "Sinopse"], ["justificativa", "Justificativa"], ["alas", "Alas"], ["alegorias", "Alegorias"],
-  ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
+  ["roteiro", "Roteiro"], ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
 ];
 /* Escudo no topo do desfile (dados de tools/escudos_disco.py):
    livre  = desenho com contorno fechado (redondo ou de escudo): recortado, sem disco; se a borda ou o
@@ -1969,10 +1972,10 @@ async function renderSchool(slug, tab, item) {
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
   const breve = (e.web && e.web.breve) || [];
-  $("#tabs").innerHTML = TABS.filter(([k]) => !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
+  $("#tabs").innerHTML = TABS.filter(([k]) => k === "roteiro" ? !!(e.roteiroTexto && e.roteiroTexto.length && !e.fantasias.length) : !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
   const on = $("#tabs .on"), tb = $("#tabs"); if (on) tb.scrollLeft = on.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;  /* só rola a barra de lado; scrollIntoView descia a página até as abas */
   const panel = $("#panel");
-  const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: pRoteiro, ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
+  const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: x => x.roteiro && x.roteiro.length ? pRoteiro(x) : pRoteiroTexto(x), ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
   panel.innerHTML = breve.includes(tab) ? pBreve(e, tab) : R(e, tab);
   wirePanel(e, tab, panel);
   if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
@@ -2372,6 +2375,20 @@ function pSamba(e) {
   ${s.notas.length ? `<div class="sec-head"><h2>Notas e glossário</h2></div><div class="reading">${toPara(s.notas)}</div>` : ""}
   ${source(e, e.paginas.justSamba || e.paginas.samba)}`;
 }
+/* roteiro em texto (livros antigos, por OCR): itens do desfile (comissão, carros, alas, casais) em destaque */
+const RX_ITEM_ROT = /^(\d{1,2}\s*[ºª°o]?\s*[-–.]?\s*(carro|alegoria|ala|casal|trip[ée])|ala\s*(n[ºo°.]*\s*)?\d|carro|alegoria|trip[ée]|comiss[ãa]o de frente|abre.?alas|bateria|baianas|velha.?guarda|(primeiro|segundo|terceiro|1º|2º|3º)\s+casal|mestre.?sala)/i;
+function pRoteiroTexto(e) {
+  const ls = e.roteiroTexto, out = []; let par = "";
+  const fecha = () => { if (par) out.push(`<p>${esc(par)}</p>`); par = ""; };
+  ls.forEach(l => { const t = l.trim(); if (!t) return fecha();
+    if (RX_ITEM_ROT.test(t) && t.length < 140) { fecha(); out.push(`<p class="rt-item">${esc(t)}</p>`); }
+    else { par = par ? (par.endsWith("-") ? par.slice(0, -1) : par + " ") + t : t; if (/[.!?:]$/.test(t)) fecha(); } });
+  fecha();
+  return `
+  <div class="sec-head"><h2>Roteiro do desfile</h2>${pdfLink(e, e.paginas.roteiro)}</div>
+  <div class="prose rt-txt">${out.join("")}</div>
+  ${source(e, e.paginas.roteiro)}`;
+}
 function pRoteiro(e) {
   return `
   <div class="sec-head"><h2>Roteiro do desfile</h2>${pdfLink(e, e.paginas.roteiro)}</div>
@@ -2384,7 +2401,7 @@ function pFicha(e) {
   const box = (t, lines) => lines && lines.length ? `<div class="ficha"><h3>${t}</h3><pre>${esc(lines.join("\n"))}</pre></div>` : "";
   return `
   <div class="sec-head"><h2>Ficha técnica</h2>${pdfLink(e, e.paginas.bateria)}</div>
-  <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Conjunto", f.conjunto)}${box("Informações complementares", f.complementares)}${box("Profissionais da escola", f.profissionais)}</div>
+  <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Conjunto", f.conjunto)}${box("Comissão de frente", f.comissao)}${box("Mestre-sala e porta-bandeira", f.casais)}${box("Informações complementares", f.complementares)}${box("Profissionais da escola", f.profissionais)}</div>
   ${source(e, e.paginas.bateria)}`;
 }
 function pJurados(e) {
