@@ -1249,3 +1249,22 @@ main{overflow-wrap:break-word}
 .not-uf{display:inline-block;margin-left:4px;font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--ink,inherit)}
 :root[data-tema=escuro] .not-sem{opacity:.85;background:linear-gradient(135deg,#f0c341,#ef6b9a,#5b8bf0,#2fc07a)}
 .explore .exp-ext{font-family:var(--sans);font-size:.8rem;color:var(--muted);font-weight:400}
+/* a área principal recebe foco ao trocar de página (leitores de tela); sem contorno visível */
+main:focus,main:focus-visible,#app:focus,#app:focus-visible{outline:none}
+/* rodapé: linha colorida de ponta a ponta; texto alinhado com o conteúdo */
+.site-foot{max-width:none;padding-left:max(clamp(18px,4vw,36px),calc((100% - var(--maxw))/2 + clamp(18px,4vw,36px)));padding-right:max(clamp(18px,4vw,36px),calc((100% - var(--maxw))/2 + clamp(18px,4vw,36px)))}
+.site-foot::before{left:0;right:0;border-radius:0;height:3px}
+/* p.sub do texto lido herdava a linha de .sub (das listas) e saía torta */
+.reading p.sub{border-top:0}
+/* fileiras que rolam de lado: esmaece a borda direita para mostrar que continua */
+.esc-outros{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 48px),transparent);padding-right:40px}
+@media(min-width:900px){
+  .tabs{flex-wrap:wrap;overflow-x:visible}
+}
+/* no computador o topo acompanha a coluna do conteúdo */
+@media(min-width:900px){.topbar{padding-left:max(clamp(16px,4vw,32px),calc((100% - var(--maxw))/2 + clamp(18px,4vw,36px)));padding-right:max(clamp(16px,4vw,32px),calc((100% - var(--maxw))/2 + clamp(18px,4vw,36px)))}}
+/* serpentinas da capa ocupam a largura toda da tela (antes eram cortadas nas bordas da coluna) */
+html,body{overflow-x:clip}
+.festa{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
+.minha-hero .festa{width:auto;margin:0}
+.cdg::before{left:calc(50% - 50vw);right:calc(50% - 50vw);border-radius:0;height:3px}
