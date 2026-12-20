@@ -65,6 +65,8 @@ def tipo_pagina(ls):
     if any(x.startswith("roteiro do desfile") for x in topo[:3]): return ("roteiro", None)
     curtas = [l for l in ls if boa(l)]
     if any(norm(l) == "presidente" for l in curtas[:8]) and len(curtas) <= 12: return ("capa", None)
+    # capa sem o rótulo PRESIDENTE: "G.R.E.S. NOME / “ENREDO” / NOME DO PRESIDENTE", poucas linhas
+    if curtas and re.match(r"^\W*g\s?r\s?e\s?s\b", norm(curtas[0])) and len(curtas) <= 8 and any("“" in l or '"' in l for l in curtas[:6]): return ("capa", None)
     return ("corpo", None)
 
 
@@ -96,7 +98,18 @@ def blocos(pags, escolas):
             sl = escola_do_texto(pags[p], escolas)
             if sl: cont[sl] = cont.get(sl, 0) + 1
         slug = max(cont, key=cont.get) if cont else None
-        out.append((slug, ps, tipos))
+        # capa não reconhecida no meio do bloco: outra escola aparece em 3+ páginas "G.R.E.S." seguidas -> divide
+        seq = [(p, escola_do_texto(pags[p], escolas)) for p in ps]
+        corte = None
+        for j, (p, sl) in enumerate(seq):
+            if sl and sl != slug and sum(1 for _, x in seq[j:j + 8] if x == sl) >= 3:
+                antes = [q for q, x in seq[:j] if x == slug]
+                corte = (antes[-1] + 1) if antes else p; novo = sl; break
+        if corte and corte > ps[0]:
+            out.append((slug, [p for p in ps if p < corte], tipos))
+            out.append((novo, [p for p in ps if p >= corte], tipos))
+        else:
+            out.append((slug, ps, tipos))
     return out
 
 
@@ -136,7 +149,8 @@ CAMPOS = [  # rótulo na ficha -> chave
     ("mestre_sala", r"^1\W*\w*\s*mestre\W*sala"), ("porta_bandeira", r"^1\W*\w*\s*porta\W*bandeira"),
     ("diretor_carnaval", r"^diretor\W*(geral )?de carnaval"), ("vice_carnaval", r"^vice\W*presidente de carnaval"),
 ]
-NAO_VALOR = re.compile(r"^(idade|nome|n[ºo°]|agremia|ficha|outras inform|livro|autor|editora|ano|p[aá]ginas|g\.?r\.?e\.?s)", re.I)
+NAO_VALOR = re.compile(r"^(idade|nome|n[ºo°]|agremia|ficha|outras inform|livro|autor|editora|ano|p[aá]ginas|g\.?r\.?e\.?s|outr[oa]s|total|n[uú]mero|principa|instrumentista|diretor|respons|local|criador|presidente|vice|1[ºª°]|2[ºª°])", re.I)
+SEM_VALOR = re.compile(r"^(n[ãa]o (existe|h[áa]|tem|consta)|nenhum|inexistente|-+)$", re.I)
 
 
 def campos_ficha(ls):
@@ -152,6 +166,7 @@ def campos_ficha(ls):
                     if any(re.search(r2, norm(nx)) for _, r2 in CAMPOS) or NAO_VALOR.match(nx.strip()): break
                     if re.fullmatch(r"[A-ZÀ-Ý0-9\s()/º]+", nx.strip()) and len(nx.strip()) > 14: break  # outro rótulo em maiúsculas
                     if boa(nx) and len(nx.strip()) < 90: v = nx.strip(); break
+            if v and (NAO_VALOR.match(v) or SEM_VALOR.match(v.strip(" .")) or any(re.search(r2, norm(v)) for _, r2 in CAMPOS)): v = ""
             if v and not v.isupper() or (v and len(v) < 50):
                 out[k] = re.sub(r"\s+", " ", v).strip(" |")
     return out

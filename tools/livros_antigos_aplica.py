@@ -104,6 +104,7 @@ def main():
             v = c.get(k)
             if not v or len(v) < 3 or v.isupper() and len(v) > 25: continue
             v = limpa_nome(v)
+            if v.isupper(): v = " ".join(w.lower() if w.lower() in ("de", "da", "do", "das", "dos", "e") else w.capitalize() for w in v.split())
             chaves = [norm(rot)] + MESMO.get(k, [])
             linha = next((p for p in prof if any(norm(p.split(":")[0]).startswith(x) or x in norm(p.split(":")[0]) for x in chaves)), None)
             if linha:
