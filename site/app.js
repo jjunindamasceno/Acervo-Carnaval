@@ -409,6 +409,7 @@ async function renderMinha(acao) {
       ${escudo ? `<span class="minha-disco"><img src="${esc(escudo)}" alt=""></span>` : ""}
       <p class="minha-sob">Minha escola · ${SP ? "São Paulo" : "Rio de Janeiro"}</p>
       <h1>${esc(H.n)}</h1>
+      <p class="minha-acoes"><button type="button" class="minha-share" data-minha-share>${ICO_CORACAO} Compartilhar minha escola</button></p>
       <p class="minha-acoes"><a href="#/escola/${slug}${sfx}">Página da escola</a><a href="#/minha-escola/trocar">Trocar de escola</a></p>
     </div>
     ${stripe(c)}
@@ -427,14 +428,99 @@ async function renderMinha(acao) {
   <h2 class="hc-tit">Meu álbum</h2>
   <p class="small-lead minha-vi-conta">Marque os desfiles que você viu, na avenida ou pela TV. <b>${vi.size}</b> de ${feitos.length}.</p>
   <div class="minha-album">${Object.keys(dec).sort((a, b) => b - a).map(k => `<div class="ma-dec"><span>${k}</span><div>${dec[k].slice().reverse().map(r => `<button type="button" data-vi="${r.a}" aria-pressed="${vi.has(r.a)}" title="${esc(r.e || "")}">${anoNum(r.a)}${compIdx(r.a) ? "<small>A</small>" : ""}${r.c ? `<i aria-label="campeã">★</i>` : ""}</button>`).join("")}</div></div>`).join("")}</div>
-  <p class="fonte">A escola escolhida e o álbum ficam salvos só neste aparelho. <small>A = divisão de acesso · ★ = campeã.</small></p>
   </div>`;
   const svg = app.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = app.querySelector(".tj-wrap"); if (w) w.scrollLeft = w.scrollWidth; }
-  app.onclick = ev => { const b = ev.target.closest("[data-vi]"); if (!b) return;
+  const info = { n: H.n, cores: c, fundo, sobre, escudo, SP, titulos: titulos.length, ultTit: titulos[0] && titulos[0].ano, carnavais: feitos.length, prox, campeas: titulos.slice(0, 6).map(t => t.ano) };
+  app.onclick = async ev => {
+    const sh = ev.target.closest("[data-minha-share]");
+    if (sh) { const rot = sh.innerHTML; sh.disabled = true; sh.textContent = "Gerando o post…";
+      try { const blob = await desenhaMinha(info), nome = `minha-escola-${slug}.png`, file = new File([blob], nome, { type: "image/png" });
+        const txt = `Minha escola do coração é a ${H.n} ♥ Monte a página da sua: ${location.origin}${location.pathname}#/minha-escola`;
+        if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text: txt, title: `Minha escola: ${H.n}` }); } catch (er) {} }
+        else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+      } catch (er) { console.error(er); }
+      sh.disabled = false; sh.innerHTML = rot; return; }
+    const b = ev.target.closest("[data-vi]"); if (!b) return;
     const a = b.dataset.vi; vi.has(a) ? vi.delete(a) : vi.add(a); b.setAttribute("aria-pressed", vi.has(a));
     localStorage.setItem(chaveVi, JSON.stringify([...vi])); app.querySelector(".minha-vi-conta b").textContent = vi.size; };
   window.scrollTo(0, 0);
 }
+const ICO_CORACAO = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 4.4 2.5h1.6c.8-1.3 2.3-2.5 4.4-2.5 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>`;
+/* post da escola do coração (1080×1920): fundo na cor da escola, confete, escudo num disco branco e os números da escola */
+async function desenhaMinha(f) {
+  const W = 1080, H = 1920, CX = W / 2, cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const x = cv.getContext("2d");
+  const SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(["800 80px Fraunces", '800 80px "J reto"', "italic 500 50px Fraunces", "700 30px Inter", "500 30px Inter"].map(z => document.fonts.load(z, "J Aa").catch(() => {})));
+  const carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  const [logo, escudo] = await Promise.all([carrega("icon.svg"), carrega(f.escudo)]);
+  const espaco = v => { try { x.letterSpacing = v; } catch (er) {} };
+  const cabe = (t, fonte, tam, max, min = 24) => { let z = tam; do { x.font = fonte(z); if (x.measureText(t).width <= max) break; z -= 2; } while (z > min); return z; };
+  const quebra = (t, max) => { const ps = t.split(/\s+/), ls = []; let l = ""; ps.forEach(w => { const n = l ? l + " " + w : w; if (x.measureText(n).width > max && l) { ls.push(l); l = w; } else l = n; }); if (l) ls.push(l); return ls; };
+  /* fundo: cor da escola com brilho radial no centro */
+  x.fillStyle = f.fundo; x.fillRect(0, 0, W, H);
+  const g = x.createRadialGradient(CX, 700, 60, CX, 700, 1100); g.addColorStop(0, "rgba(255,255,255,.28)"); g.addColorStop(1, "rgba(0,0,0,.18)");
+  x.fillStyle = g; x.fillRect(0, 0, W, H);
+  /* raios saindo do escudo */
+  x.save(); x.translate(CX, 700); x.globalAlpha = .08; x.fillStyle = f.sobre;
+  for (let k = 0; k < 24; k++) { x.rotate(Math.PI / 12); x.beginPath(); x.moveTo(0, 0); x.lineTo(-60, -1500); x.lineTo(60, -1500); x.closePath(); x.fill(); }
+  x.restore();
+  /* serpentinas e confete nas cores da escola, com dourado */
+  const outras = [...new Set([...f.cores, "#ffffff", "#e9c45a"])].filter(c => c.toLowerCase() !== f.fundo.toLowerCase());
+  let sem = 7; const rnd = () => (sem = (sem * 9301 + 49297) % 233280) / 233280;
+  [[300, 34, 0], [1560, 40, 2]].forEach(([y0, amp, k0], j) => outras.slice(0, 3).forEach((c, i) => {
+    x.strokeStyle = c; x.lineWidth = 9; x.lineCap = "round"; x.globalAlpha = .85; x.beginPath();
+    for (let px = -20; px <= W + 20; px += 10) { const yy = y0 + i * 34 + amp * Math.sin(px / 120 + i * 1.3 + k0); px < -10 ? x.moveTo(px, yy) : x.lineTo(px, yy); }
+    x.stroke(); }));
+  x.globalAlpha = 1;
+  for (let i = 0; i < 140; i++) { const px = rnd() * W, py = rnd() * H; if ((Math.abs(px - CX) < 330 && py > 330 && py < 1000) || (py > 90 && py < 240) || (py > 960 && py < 1480) || py > 1700) continue;
+    x.save(); x.translate(px, py); x.rotate(rnd() * Math.PI); x.fillStyle = outras[i % outras.length];
+    if (i % 3) x.fillRect(-7, -14, 14, 28); else { x.beginPath(); x.arc(0, 0, 9, 0, 7); x.fill(); } x.restore(); }
+  /* brilhos dourados */
+  const estrela = (px, py, r) => { x.beginPath(); for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4, rr = k % 2 ? r * .28 : r; x.lineTo(px + rr * Math.cos(a), py + rr * Math.sin(a)); } x.closePath(); x.fill(); };
+  x.fillStyle = "#ffe08a"; [[200, 520, 30], [880, 470, 38], [150, 990, 22], [930, 1040, 26], [260, 1360, 18], [820, 1330, 24]].forEach(s => estrela(...s));
+  x.textAlign = "center";
+  /* topo */
+  x.fillStyle = f.sobre; espaco("8px"); x.font = `700 34px ${SAN}`; x.fillText("MINHA ESCOLA DO CORAÇÃO", CX, 150); espaco("0px");
+  x.font = `500 32px ${SAN}`; x.globalAlpha = .85; x.fillText(f.SP ? "Carnaval de São Paulo" : "Carnaval do Rio de Janeiro", CX, 200); x.globalAlpha = 1;
+  /* escudo num disco branco com anel dourado */
+  const R = 270, cy = 700;
+  x.save(); x.shadowColor = "rgba(0,0,0,.35)"; x.shadowBlur = 60; x.shadowOffsetY = 20; x.beginPath(); x.arc(CX, cy, R + 22, 0, 7); x.fillStyle = "#e9c45a"; x.fill(); x.restore();
+  const ouro = x.createLinearGradient(CX - R, cy - R, CX + R, cy + R); ouro.addColorStop(0, "#fff3c4"); ouro.addColorStop(.5, "#d4a536"); ouro.addColorStop(1, "#fff0b8");
+  x.beginPath(); x.arc(CX, cy, R + 22, 0, 7); x.fillStyle = ouro; x.fill();
+  x.beginPath(); x.arc(CX, cy, R, 0, 7); x.fillStyle = "#fff"; x.fill();
+  if (escudo) { const k = Math.min(R * 1.45 / escudo.width, R * 1.45 / escudo.height); x.drawImage(escudo, CX - escudo.width * k / 2, cy - escudo.height * k / 2, escudo.width * k, escudo.height * k); }
+  else { x.fillStyle = f.fundo; x.font = `800 200px ${SER}`; x.fillText(f.n[0], CX, cy + 70); }
+  /* coração */
+  x.save(); x.translate(CX + R * .74, cy + R * .7); x.scale(4.2, 4.2); x.translate(-12, -12);
+  x.fillStyle = "#e0245e"; x.strokeStyle = "#fff"; x.lineWidth = 1.6; const ph = new Path2D("M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 4.4 2.5h1.6c.8-1.3 2.3-2.5 4.4-2.5 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z");
+  x.fill(ph); x.stroke(ph); x.restore();
+  /* nome */
+  let y = cy + R + 140; x.fillStyle = f.sobre;
+  let zN = cabe(f.n, z => `800 ${z}px ${SER}`, 104, W - 140, 60), lsN = [f.n];
+  if (zN < 76 && f.n.includes(" ")) { x.font = `800 86px ${SER}`; lsN = quebra(f.n, W - 140).slice(0, 2); zN = Math.min(...lsN.map(l => cabe(l, z => `800 ${z}px ${SER}`, 86, W - 140, 56))); }
+  x.font = `800 ${zN}px ${SER}`; lsN.forEach((l, k) => x.fillText(l, CX, y + k * zN * 1.08)); y += (lsN.length - 1) * zN * 1.08 + 40;
+  /* números em cápsulas */
+  const nums = [[f.titulos, f.titulos === 1 ? "título" : "títulos"], [f.carnavais, "carnavais"]].concat(f.ultTit ? [[f.ultTit, "último título"]] : []);
+  const cw = 270, gap = 24, tot = nums.length * cw + (nums.length - 1) * gap; let bx = CX - tot / 2; y += 30;
+  nums.forEach(([v, r]) => { x.fillStyle = "rgba(255,255,255,.94)"; x.beginPath(); x.roundRect(bx, y, cw, 170, 28); x.fill();
+    x.fillStyle = f.fundo === "#ffffff" ? "#16140f" : corEscura(f); x.font = `800 76px ${SER}`; x.fillText(String(v), bx + cw / 2, y + 92);
+    x.fillStyle = "#6f6a60"; x.font = `600 28px ${SAN}`; x.fillText(r, bx + cw / 2, y + 138); bx += cw + gap; });
+  y += 170;
+  /* anos de título (até 6) */
+  if (f.campeas.length) { y += 70; x.fillStyle = f.sobre; x.font = `600 32px ${SAN}`; x.globalAlpha = .92;
+    x.fillText(`★ Campeã em ${f.campeas.join(" · ")}${f.titulos > f.campeas.length ? " …" : ""}`, CX, y); x.globalAlpha = 1; }
+  /* rodapé: marca do site num selo claro */
+  const fy = H - 170; x.font = `700 44px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 44px ${SER}`; const wC = x.measureText("Carnaval").width;
+  const wM = 64 + 16 + wA + wC, mx = CX - wM / 2;
+  x.fillStyle = "rgba(255,255,255,.95)"; x.beginPath(); x.roundRect(mx - 34, fy - 22, wM + 68, 108, 54); x.fill();
+  if (logo) x.drawImage(logo, mx, fy, 64, 64);
+  x.textAlign = "left"; x.fillStyle = "#16140f"; x.font = `700 44px ${SER}`; x.fillText("Acervo", mx + 80, fy + 48);
+  x.fillStyle = "#6f6a60"; x.font = `500 44px ${SER}`; x.fillText("Carnaval", mx + 80 + wA, fy + 48);
+  x.textAlign = "center"; x.fillStyle = f.sobre; x.globalAlpha = .85; x.font = `500 28px ${SAN}`; x.fillText("Monte a página da sua escola no Acervo Carnaval", CX, H - 30 - 0); x.globalAlpha = 1;
+  return new Promise(ok => cv.toBlob(ok, "image/png"));
+}
+const corEscura = f => [f.fundo, ...f.cores].find(c => lum(c) < .45) || "#16140f";
 function minhaEscolher(rj, sp, escudoDe) {
   document.title = "Minha escola · Acervo Carnaval";
   const lista = (H, SP) => Object.entries(H).map(([s, h]) => ({ s, sp: SP, n: h.n, ativa: escolaAtiva(h.l), esp: h.l.some(r => !compIdx(r.a) && +anoNum(r.a) >= new Date().getFullYear() - 2) }));
@@ -451,10 +537,11 @@ function minhaEscolher(rj, sp, escudoDe) {
   app.oninput = ev => { if (!ev.target.matches(".minha-busca")) return; const q = norm(ev.target.value.trim()), res = app.querySelector(".minha-res");
     res.hidden = !q; app.querySelector(".minha-blocos").hidden = !!q;
     res.innerHTML = q ? `<div class="minha-esc">${todas.filter(e => norm(e.n).includes(q)).slice(0, 40).map(e => bt({ ...e, n: e.n + (e.sp ? " (SP)" : "") })).join("") || `<p class="empty">Nenhuma escola com esse nome no acervo.</p>`}</div>` : ""; };
-  app.onclick = ev => { const b = ev.target.closest("[data-esc]"); if (!b) return;
+  app.onclick = ev => { const b = ev.target.closest("[data-esc]"); if (!b || b.classList.contains("brilha")) return;
     const e = todas.find(x => x.s === b.dataset.esc && x.sp === !!b.dataset.sp);
     localStorage.setItem(MINHA, JSON.stringify({ s: e.s, sp: e.sp, n: e.n }));
-    if (location.hash === "#/minha-escola") route(); else location.hash = "#/minha-escola"; };
+    b.classList.add("brilha"); /* um instante de brilho dourado antes de abrir a página */
+    setTimeout(() => { if (location.hash === "#/minha-escola") route(); else location.hash = "#/minha-escola"; }, matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : 650); };
   window.scrollTo(0, 0);
 }
 

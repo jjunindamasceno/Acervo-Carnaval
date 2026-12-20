@@ -1103,8 +1103,29 @@ main{overflow-wrap:break-word}
 .minha-esc button:hover{border-color:var(--ink)}
 .minha-esc img,.me-sem{width:34px;height:34px;object-fit:contain;flex:none;border-radius:50%;background:#fff}
 .me-sem{background:var(--soft)}
-.exp-minha b::before{content:"♥ ";color:#d6457a}
 @media (prefers-reduced-motion:reduce){.minha-disco{animation:none}}
 .minha-num{grid-template-columns:repeat(2,1fr)}
 @media (min-width:640px){.minha-num{grid-template-columns:repeat(4,1fr)}}
 .minha-num dt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+/* escolher a escola: caixinha dourada com glitter ao passar o cursor ou tocar */
+.minha-esc button{position:relative;overflow:hidden;isolation:isolate;transition:transform .2s,box-shadow .2s,border-color .2s,color .2s}
+.minha-esc button::before{content:"";position:absolute;inset:0;z-index:-1;opacity:0;transition:opacity .25s;
+  background:
+    radial-gradient(circle at 12% 30%,#fff 0 1.2px,transparent 2px),radial-gradient(circle at 78% 22%,#fff 0 1.6px,transparent 2.4px),
+    radial-gradient(circle at 42% 80%,#fff8d6 0 1.3px,transparent 2px),radial-gradient(circle at 90% 70%,#fff 0 1.1px,transparent 1.8px),
+    radial-gradient(circle at 60% 45%,#fff 0 .9px,transparent 1.6px),radial-gradient(circle at 25% 65%,#fffbe6 0 1px,transparent 1.7px),
+    linear-gradient(135deg,#8a6512,#d9ad3c 28%,#fff0b3 48%,#d4a536 62%,#9c7418);
+  background-size:38px 34px,46px 40px,30px 36px,52px 44px,26px 28px,34px 30px,100% 100%}
+.minha-esc button::after{content:"";position:absolute;inset:-40% -60%;z-index:-1;opacity:0;background:linear-gradient(105deg,transparent 40%,rgba(255,255,255,.75) 50%,transparent 60%);transform:translateX(-60%)}
+.minha-esc button:is(:hover,:focus-visible,:active,.brilha){border-color:#b98b22;color:#2b1f05;box-shadow:0 6px 18px -6px rgba(185,139,34,.7);transform:translateY(-2px)}
+.minha-esc button:is(:hover,:focus-visible,:active,.brilha)::before{opacity:1;animation:glitter 1.6s steps(6) infinite}
+.minha-esc button:is(:hover,:focus-visible,:active,.brilha)::after{opacity:1;animation:brilhoPassa 1.4s ease-in-out infinite}
+.minha-esc button.brilha{transform:scale(1.04)}
+.minha-esc button:is(:hover,.brilha) img{box-shadow:0 0 0 2px #fff3c4}
+@keyframes glitter{to{background-position:38px 17px,-46px 20px,15px -36px,-52px 22px,26px 14px,-17px 30px,0 0}}
+@keyframes brilhoPassa{to{transform:translateX(60%)}}
+@media (prefers-reduced-motion:reduce){.minha-esc button::before,.minha-esc button::after{animation:none!important}}
+.minha-share{display:inline-flex;align-items:center;gap:8px;font:inherit;font-weight:700;font-size:.95rem;border:0;border-radius:999px;padding:10px 18px;cursor:pointer;margin-bottom:8px;color:#2b1f05;
+  background:linear-gradient(135deg,#d9ad3c,#fff0b3 50%,#d4a536);box-shadow:0 6px 16px -6px rgba(0,0,0,.45)}
+.minha-share .ic{color:#e0245e}
+.minha-share:disabled{opacity:.7}
