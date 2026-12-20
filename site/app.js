@@ -449,9 +449,11 @@ async function calculaSelos() {
   S.push({ id: "explorador", nome: "Folião", desc: "Desfiles de 10 escolas diferentes", itens: [], meta: 10, n: Math.min(escolas.size, 10), cor: "#6b4fa0", ico: "foliao" });
   S.push({ id: "maratona", nome: "Puxador", desc: "50 desfiles marcados: fôlego de quem canta a avenida inteira", itens: [], meta: 50, n: Math.min(vistos.length, 50), cor: "#b5541c", ico: "microfone" });
   const cid = new Set(vistos.map(v => v.a.startsWith("sp") ? "sp" : "rj"));
-  /* da bolha: quem vive carnaval o ano todo conhece o acesso e os desfiles antigos */
-  const bolha = vistos.filter(v => /^(ouro-|sp-a1-)/.test(v.a) || +anoNum(v.a) < 1970).length;
-  S.push({ id: "bolha", nome: "Da Bolha", desc: "Coisa de quem vive carnaval o ano todo: 10 desfiles da Série Ouro, do Acesso de SP ou de antes de 1970", itens: [], meta: 10, n: Math.min(bolha, 10), cor: "#0f8fa3", ico: "bolha" });
+  /* da bolha: quem vive carnaval o ano todo conhece o acesso e os desfiles antigos (um selo para cada estado) */
+  const bolhaRJ = vistos.filter(v => /^ouro-/.test(v.a) || /^\d{4}$/.test(v.a) && +v.a < 1970).length;
+  const bolhaSP = vistos.filter(v => /^sp-a1-/.test(v.a) || /^sp-\d{4}$/.test(v.a) && +anoNum(v.a) < 1991).length;
+  S.push({ id: "bolha", nome: "Bolha Carioca", desc: "Coisa de quem vive o carnaval do Rio o ano todo: 10 desfiles da Série Ouro ou de antes de 1970", itens: [], meta: 10, n: Math.min(bolhaRJ, 10), cor: "#0f8fa3", ico: "bolha" });
+  S.push({ id: "bolha-sp", nome: "Bolha Paulista", desc: "Coisa de quem vive o carnaval de São Paulo o ano todo: 10 desfiles do Acesso ou de antes do Anhembi (1991)", itens: [], meta: 10, n: Math.min(bolhaSP, 10), cor: "#b0306a", ico: "bolha" });
   S.push({ id: "pontes", nome: "Ponte Aérea", desc: "Desfiles no Rio e em São Paulo", itens: [], meta: 2, n: cid.size, cor: "#0b5394", ico: "ponte" });
   return S;
 }
