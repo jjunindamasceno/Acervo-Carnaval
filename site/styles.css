@@ -1142,5 +1142,13 @@ main{overflow-wrap:break-word}
 .exp-minha-on:has(.em-esc)>span:last-child{padding-right:42px}
 @media (prefers-reduced-motion:reduce){.em-conf i{animation:none;top:auto;bottom:6px}}
 
-/* meus dados */
-.md{max-width:720px;padding:0 0 32px}.md h2{font-size:1.15rem;margin:26px 0 8px}.md-lista{padding-left:1.1em;line-height:1.8}.md-nota{font-size:.88rem;color:var(--muted)}.md-acoes{display:flex;gap:10px;flex-wrap:wrap}.md-entra{cursor:pointer}.md-msg{min-height:1.4em;font-weight:600}
+
+/* meus dados (rodapé) */
+.foot-dados .md-lista{padding-left:1.1em;margin:6px 0;line-height:1.7}.md-acoes{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}.md-entra{cursor:pointer}.md-msg{min-height:1.2em;font-weight:600;margin:6px 0 0}
+/* convite para instalar */
+.instalar{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:start;margin:14px 0 4px;padding:14px 14px 14px 16px;border-radius:16px;background:linear-gradient(135deg,color-mix(in oklch,#d6a419 16%,var(--paper)),color-mix(in oklch,#2457c5 10%,var(--paper)));border:1px solid color-mix(in oklch,#d6a419 40%,transparent);box-shadow:0 6px 20px -12px rgba(0,0,0,.35)}
+.instalar img{border-radius:11px;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.instalar strong{display:block;font-size:1rem;margin-bottom:2px}.instalar span{display:block;font-size:.86rem;line-height:1.4}.instalar .ins-como{margin-top:6px;opacity:.85}
+.ins-acoes{display:flex;flex-direction:column;align-items:flex-end;gap:6px}.ins-x{background:none;border:0;font-size:1.4rem;line-height:1;color:inherit;opacity:.55;cursor:pointer;padding:0 4px}.ins-x:hover{opacity:1}
+.instalar .ins-ico{display:inline;font-size:.9em}
+.dd-multi summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:4px}.dd-multi summary::-webkit-details-marker{display:none}.dd-multi summary::after{content:"";width:.42em;height:.42em;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}.dd-multi[open] summary::after{transform:translateY(1px) rotate(225deg)}.dd-multi ul{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:4px;font-weight:inherit}

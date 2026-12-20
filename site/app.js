@@ -118,7 +118,7 @@ async function route() {
     else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1], parts[2], parts[3] === "sp") : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
-    else if (parts[0] === "meus-dados") await renderMeusDados();
+    else if (parts[0] === "meus-dados") { await renderLanding(anos); const b = document.querySelector(".foot-dados"); if (b) { b.open = true; b.scrollIntoView(); } }
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
@@ -139,6 +139,7 @@ async function route() {
   setTimeout(() => { roteando = false; document.documentElement.style.scrollBehavior = ""; }, 400);
 }
 window.addEventListener("hashchange", route);
+ligaMeusDados();
 /* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
 const GC_CODIGO = "jjunindamasceno";
 function contarVisita() {
@@ -334,6 +335,7 @@ async function renderLanding(anos) {
   </section>
   ${cd}
   <button type="button" class="busca-ini" onclick="document.getElementById('searchBtn').click()">${ICO_LUPA}<span>Busque escola, enredo, ano ou samba…</span></button>
+  ${cartaoInstalar()}
   ${ult}
   <h2 class="label inicio-sec">Explore</h2>
   <nav class="explore">
@@ -381,50 +383,75 @@ const MINHA = "aa.minha";
 let firmePedido = false;
 function guardaFirme() { if (firmePedido) return; firmePedido = true; try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
 const ehDadoMeu = k => /^aa\.(minha|vi\.|jurado\.|palpite|tema|rate|voice)/.test(k);
-async function renderMeusDados() {
-  document.title = "Meus dados · Acervo Carnaval"; clearSchoolColors();
-  const chaves = Object.keys(localStorage).filter(ehDadoMeu).sort();
+/* caixinha "Meus dados" do rodapé: o que está guardado neste aparelho e a cópia de segurança */
+function meusDadosHTML() {
+  const chaves = Object.keys(localStorage).filter(ehDadoMeu);
   let m = null; try { m = JSON.parse(localStorage.getItem(MINHA)); } catch (e) {}
   const album = chaves.filter(k => k.startsWith("aa.vi.")).reduce((t, k) => { try { return t + JSON.parse(localStorage.getItem(k)).length; } catch (e) { return t; } }, 0);
-  const jur = chaves.filter(k => k.startsWith("aa.jurado.")).map(k => anoNum(k.slice(10)));
+  /* simulação de jurado: uma chave por carnaval (ex.: aa.jurado.2027, aa.jurado.sp-2027) */
+  const jur = chaves.filter(k => k.startsWith("aa.jurado.")).map(k => { const a = k.slice(10); let n = 0;
+    try { Object.values(JSON.parse(localStorage.getItem(k)) || {}).forEach(qs => Object.values(qs || {}).forEach(v => { if (v && v.nota != null && v.nota !== "") n++; })); } catch (e) {}
+    return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
   const palp = chaves.some(k => k.startsWith("aa.palpite"));
-  let firme = null; try { firme = navigator.storage && navigator.storage.persisted ? await navigator.storage.persisted() : null; } catch (e) {}
   const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  app.innerHTML = `<div class="hero"><p class="crumb"><a href="#/">Início</a></p><h1>Meus dados</h1>
-    <p class="lead">O Acervo não tem cadastro nem senha. O que você escolhe aqui fica guardado <strong>só neste aparelho, neste navegador</strong>: não vai para nenhum servidor e não aparece em outro celular ou computador.</p></div>
-    <section class="md"><h2>O que está guardado aqui</h2><ul class="md-lista">
-      <li><b>Minha escola:</b> ${m && m.n ? esc(m.n) : "nenhuma escolhida"}</li>
-      <li><b>Meu álbum:</b> ${album} desfile${album === 1 ? "" : "s"} marcado${album === 1 ? "" : "s"} como vistos</li>
-      <li><b>Notas de jurado:</b> ${jur.length ? jur.join(", ") : "nenhuma"}</li>
-      <li><b>Palpites:</b> ${palp ? "salvos" : "nenhum"}</li></ul>
-    <p class="md-nota">${firme ? "O navegador confirmou que não vai apagar estes dados sozinho." : "Alguns navegadores apagam dados de sites pouco usados. No iPhone, o Safari pode apagar depois de 7 dias sem abrir o site."} ${instalado ? "" : "Instalar o Acervo na tela inicial (Compartilhar → Adicionar à Tela de Início) deixa os dados mais seguros."} Apagar o histórico ou os dados do navegador também apaga tudo.</p>
-    <h2>Cópia de segurança</h2>
-    <p>Guarde um arquivo com tudo e abra-o em outro aparelho para levar seus dados.</p>
-    <div class="md-acoes"><button type="button" class="pill" data-md-sai ${chaves.length ? "" : "disabled"}>Salvar cópia (arquivo)</button>
+  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor.</p>
+    <ul class="md-lista">
+      <li>Minha escola: <b>${m && m.n ? esc(m.n) : "nenhuma"}</b></li>
+      <li>Meu álbum: <b>${album}</b> desfile${album === 1 ? "" : "s"} visto${album === 1 ? "" : "s"}</li>
+      <li>Simulação de jurado: <b>${jur.length ? jur.join(" · ") : "nenhuma nota"}</b></li>
+      <li>Bolão: <b>${palp ? "palpites salvos" : "nenhum palpite"}</b></li></ul>
+    <p>${instalado ? "" : "Instalado na tela inicial, o Acervo guarda seus dados com mais segurança (o Safari do iPhone apaga dados de sites abertos só no navegador após 7 dias sem uso). "}Para trocar de aparelho, salve uma cópia e abra-a no outro.</p>
+    <div class="md-acoes"><button type="button" class="pill" data-md-sai ${chaves.length ? "" : "disabled"}>Salvar cópia</button>
       <label class="pill md-entra">Abrir cópia<input type="file" accept=".json,application/json" data-md-entra hidden></label></div>
-    <p class="md-msg" role="status"></p></section>`;
-  const msg = t => { app.querySelector(".md-msg").textContent = t; };
-  app.onclick = ev => {
+    <p class="md-msg" role="status"></p>`;
+}
+function ligaMeusDados() {
+  const box = document.querySelector(".foot-dados"); if (!box) return;
+  const corpo = box.querySelector(".md-corpo"), pinta = () => { corpo.innerHTML = meusDadosHTML(); };
+  box.addEventListener("toggle", () => { if (box.open) pinta(); });
+  const msg = t => { const el = corpo.querySelector(".md-msg"); if (el) el.textContent = t; };
+  corpo.addEventListener("click", ev => {
     if (!ev.target.closest("[data-md-sai]")) return;
     const dados = {}; Object.keys(localStorage).filter(ehDadoMeu).forEach(k => { dados[k] = localStorage.getItem(k); });
     const blob = new Blob([JSON.stringify({ acervoCarnaval: 1, salvo: new Date().toISOString(), dados }, null, 1)], { type: "application/json" });
     const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `acervo-carnaval-meus-dados-${new Date().toISOString().slice(0, 10)}.json`;
     document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     msg("Cópia salva. Guarde o arquivo em um lugar seguro.");
-  };
-  app.querySelector("[data-md-entra]").onchange = async ev => {
+  });
+  corpo.addEventListener("change", async ev => {
+    if (!ev.target.matches("[data-md-entra]")) return;
     const f = ev.target.files[0]; if (!f) return;
     try {
       const j = JSON.parse(await f.text());
       if (!j || j.acervoCarnaval !== 1 || typeof j.dados !== "object") throw 0;
-      const ks = Object.keys(j.dados).filter(ehDadoMeu);
-      if (!ks.length) throw 0;
+      const ks = Object.keys(j.dados).filter(ehDadoMeu); if (!ks.length) throw 0;
       if (!confirm(`Trazer ${ks.length} item(ns) desta cópia? O que estiver neste aparelho com o mesmo nome será trocado.`)) return;
       ks.forEach(k => localStorage.setItem(k, String(j.dados[k]))); guardaFirme();
-      await renderMeusDados(); msg("Pronto: seus dados foram trazidos para este aparelho.");
+      pinta(); msg("Pronto: seus dados foram trazidos para este aparelho.");
     } catch (e) { msg("Este arquivo não é uma cópia do Acervo Carnaval."); }
-  };
+  });
 }
+/* convite para instalar na tela inicial (vira app: tela cheia, abre mais rápido, funciona sem internet) */
+let pedidoInstalar = null;
+window.addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); pedidoInstalar = ev; document.querySelectorAll("[data-instalar]").forEach(b => { b.hidden = false; }); });
+window.addEventListener("appinstalled", () => { document.querySelectorAll(".instalar").forEach(x => x.remove()); });
+function cartaoInstalar() {
+  if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) return "";
+  if (localStorage.getItem("aa.instalaFechou")) return "";
+  const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const como = ios ? `No Safari, toque em <b>Compartilhar</b> <span class="ins-ico" aria-hidden="true">⬆︎</span> e depois em <b>Adicionar à Tela de Início</b>.`
+    : `No menu do navegador (⋮), escolha <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.`;
+  return `<section class="instalar" aria-label="Instalar o Acervo">
+    <img src="icon.svg" alt="" width="44" height="44">
+    <div><strong>Tenha o Acervo como aplicativo</strong><span>Abre em tela cheia, mais rápido, funciona sem internet e guarda seus dados com mais segurança.</span>
+      <span class="ins-como">${como}</span></div>
+    <div class="ins-acoes"><button type="button" class="pill solid" data-instalar ${pedidoInstalar ? "" : "hidden"}>Instalar</button>
+      <button type="button" class="ins-x" data-instalar-fecha aria-label="Agora não">×</button></div></section>`;
+}
+document.addEventListener("click", async ev => {
+  if (ev.target.closest("[data-instalar]") && pedidoInstalar) { pedidoInstalar.prompt(); const r = await pedidoInstalar.userChoice.catch(() => ({})); pedidoInstalar = null; if (r && r.outcome === "accepted") document.querySelectorAll(".instalar").forEach(x => x.remove()); }
+  else if (ev.target.closest("[data-instalar-fecha]")) { localStorage.setItem("aa.instalaFechou", "1"); ev.target.closest(".instalar").remove(); }
+});
 const minhaEscola = () => { try { return JSON.parse(localStorage.getItem(MINHA)); } catch (e) { return null; } };
 async function renderMinha(acao) {
   clearSchoolColors();
@@ -1986,7 +2013,7 @@ async function renderSchool(slug, tab, item) {
   const hist = await getJSON(`data/historico-${cidadeDoAno().slug}.json`).catch(() => ({}));
   e.audio = audio[slug] || {};
   /* narrações guardadas nas releases do GitHub: se houver espelho com tipo audio/mpeg (melhor no iPhone), usa ele */
-  if (AUDIO_CDN) for (const k in e.audio) { const a = e.audio[k]; if (/\/releases\/download\//.test(a.src)) e.audio[k] = { ...a, src: AUDIO_CDN + a.src.split("/").pop() }; }
+  if (AUDIO_CDN) for (const k in e.audio) { const a = e.audio[k]; if (/\/releases\/download\//.test(a.src)) e.audio[k] = { ...a, src: AUDIO_CDN + a.src.split("/").pop(), orig: a.src }; }
   e.links = Object.assign({}, e.links, (links[year] || {})[slug]);
   e.fotos = (imgs[year] || {})[slug] || {};
   e.jurados = jurados;
@@ -2012,7 +2039,7 @@ async function renderSchool(slug, tab, item) {
           </a>` : e.web && e.web.previa ? `<div class="placing breve"><span class="pos">Resultado em breve</span><span class="pts">Desfile: ${esc(e.noiteNome.toLowerCase())}</span></div>` : ""}
           <dl>
             ${e.carnavalesco ? `<div><dt>Carnavalesco(s)</dt><dd>${linkCarnav(e.carnavalesco)}${fonteCampo(e, "carnavalesco")}</dd></div>` : ""}
-            ${e.presidente ? `<div><dt>Presidente</dt><dd>${linkPessoa(e.presidente, "presidente")}${fonteCampo(e, "presidente")}</dd></div>` : ""}
+            ${e.presidente ? `<div><dt>Presidente</dt><dd>${presidencia(e.presidente)}${fonteCampo(e, "presidente")}</dd></div>` : ""}
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
@@ -2064,6 +2091,12 @@ const nomesCarnav = txt => partesCarnav(txt || "").partes.flatMap(p => { const t
   const com = /^Comiss[ãa]o de Carnaval\s*\((.*)\)\s*$/i.exec(t); if (com) return nomesCarnav(com[1]);
   return !t || NAO_PESSOA.test(t) ? [] : [t.replace(/\s*\(in memori(?:am|an)\)/i, "").trim()]; });
 const linkPessoa = (txt, tipo) => linkCarnav(txt, tipo);
+/* presidência dividida entre várias pessoas: só "Presidência compartilhada ▾"; um toque abre a lista logo abaixo */
+function presidencia(txt) {
+  const ps = partesCarnav(txt).partes.map(p => p.trim()).filter(Boolean);
+  if (ps.length < 2) return linkPessoa(txt, "presidente");
+  return `<details class="dd-multi"><summary>Presidência compartilhada</summary><ul>${ps.map(p => `<li>${linkPessoa(p, "presidente")}</li>`).join("")}</ul></details>`;
+}
 function linkCarnav(txt, tipo = "carnavalesco") {
   const { partes, seps } = partesCarnav(txt);
   const um = p => { const t = p.trim(); if (!t) return esc(p);
@@ -2514,13 +2547,15 @@ function wirePanel(e, tab, panel) {
       const id = t.closest("[data-listen]").dataset.listen;
       const block = panel.querySelector(`[data-read="${id}"]`);
       if (block && e.audio[id]) tts.playAudio(e.audio[id], block, block.dataset.title, id);
+      else if (block) tts.playBlocks([block], block.dataset.title, id);  /* ainda sem narração gravada: voz do aparelho */
     } else if (t.matches(".reading p.clickable") && tts.active) {
       const block = t.closest("[data-read]"), id = block.dataset.read;
       if (e.audio[id]) tts.playAudio(e.audio[id], block, block.dataset.title, id, +t.dataset.i);
+      else tts.playBlocks([block], block.dataset.title, id, +t.dataset.i);
     }
   });
   const fmt = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min` : `${Math.max(1, Math.round(sec / 60))} min`;
-  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()}</span>`; b.title = "Narração com voz de IA"; } else b.remove(); });
+  $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()}</span>`; b.title = "Narração com voz de IA"; } else if (!("speechSynthesis" in window)) b.remove(); else b.title = "Leitura com a voz do aparelho"; });
   const prim = $("[data-listen]", panel); if (prim) tts.prepara(e.audio[prim.dataset.listen]);
   const f = $("#cardFilter", panel);
   if (f) f.addEventListener("input", () => {
@@ -2557,7 +2592,12 @@ const tts = (() => {
   auIntro.addEventListener("timeupdate", () => { if (au === auIntro && aEntry && auIntro.currentTime >= aEntry.introDur - 0.3) trocaParaCompleto(); });
   // o link assinado do arquivo expira; se o áudio falhar no meio, recarrega e volta ao mesmo ponto
   auFull.addEventListener("error", () => {
-    if (mode !== "audio" || !aEntry || aRetry > 2) return;
+    if (mode !== "audio" || !aEntry) return;
+    if (aRetry > 2) {
+      if (aEntry.orig && !aEntry.usandoOrig) { aEntry.usandoOrig = true; aEntry.src = aEntry.orig; aRetry = 0; }  /* espelho fora: tenta o arquivo original */
+      else { const bl = aEls.length && aEls[0].closest("[data-read]"); const k0 = key; ELS.forEach(el => el.pause()); player.classList.remove("carregando");
+        if (bl && supported) playBlocks([bl], title, k0, Math.max(0, aIdx)); return; }  /* sem áudio nenhum: lê com a voz do aparelho */
+    }
     aRetry++; const t = auFull.currentTime || 0;
     auFull.src = aEntry.src + (aEntry.src.includes("?") ? "&" : "?") + "r=" + aRetry;
     auFull.addEventListener("loadedmetadata", () => { auFull.currentTime = au === auFull ? t : 0; if (playing) auFull.play().catch(() => {}); }, { once: true });
