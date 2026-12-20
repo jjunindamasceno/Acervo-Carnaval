@@ -1247,3 +1247,4 @@ main{overflow-wrap:break-word}
 .not-estado{font-family:var(--serif);font-size:1.45rem;margin:28px 0 10px;display:flex;align-items:baseline;gap:10px}.not-estado small{font-family:var(--sans);font-size:.8rem;font-weight:500;color:var(--muted)}
 .not-filtros .pill small{opacity:.6;font-size:.78em;margin-left:2px}
 .not-uf{display:inline-block;margin-left:4px;font-size:.7rem;font-weight:700;letter-spacing:.04em;padding:1px 8px;border-radius:999px;border:1px solid var(--line);color:var(--ink,inherit)}
+:root[data-tema=escuro] .not-sem{opacity:.85;background:linear-gradient(135deg,#f0c341,#ef6b9a,#5b8bf0,#2fc07a)}

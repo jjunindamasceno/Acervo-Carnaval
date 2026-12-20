@@ -186,6 +186,9 @@ def main():
                     tit = tit[: -len(fonte) - 3].strip()
                 fonte = re.sub(r"[\s|·–-]+$", "", fonte)
                 fonte = {"srzd": "SRZD", "g1": "g1", "o globo": "O Globo"}.get(fonte.lower(), fonte)
+            # página de capa de um site (não é notícia): título que é só uma lista de assuntos
+            if re.fullmatch(r"[^.!?:;]{0,120}(, [^,]{2,40}){3,}", tit) and not re.search(r"\d", tit):
+                continue
             if not tit or not link.startswith("http") or urllib.parse.urlparse(link).path.strip("/") == "":
                 continue
             d = data(it)
