@@ -149,7 +149,7 @@ document.addEventListener("click", ev => {
   const b = ev.target.closest("[data-vi-des]"); if (!b) return;
   const parts = location.hash.replace(/^#\/?/, "").split("/"), a = parts[0], slug = parts[1];
   const tem = viMarca(slug, a);
-  b.setAttribute("aria-pressed", tem); b.querySelector("span").textContent = tem ? "Vi este desfile" : "Já vi este desfile?";
+  b.setAttribute("aria-pressed", tem); b.querySelector("span").textContent = tem ? "Visto" : "Já vi?";
   if (tem) avisaSelos();
 });
 window.addEventListener("hashchange", route);
@@ -2485,7 +2485,7 @@ async function renderSchool(slug, tab, item) {
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
-          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Vi este desfile" : "Já vi este desfile?"}</span></button>`; })() : ""}${assistirHTML(e, year)}</div>
+          <div class="actions acoes-topo">${pdfLink(e, e.paginaInicial, "Livro")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Visto" : "Já vi?"}</span></button>`; })() : ""}${assistirHTML(e, year)}</div>
         </div>
         ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.pavilhao ? `<span class="logo-disco"><img class="logo bandeira" src="${esc(e.fotos.pavilhaoM || e.fotos.pavilhao)}" data-full="${esc(e.fotos.pavilhao)}" alt="Pavilhão da ${esc(e.nome)} em ${anoNum(year)}" data-zoom data-cap="Pavilhão da ${esc(e.nome)}, Carnaval ${anoNum(year)}"></span>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
       </div>${stripe(cores)}</section>
@@ -2832,7 +2832,7 @@ function citarHTML(e, page, sec, tipo) {
     txt = `${autor}. ${obra}. In: LIGA INDEPENDENTE DAS ESCOLAS DE SAMBA DO RIO DE JANEIRO (LIESA). ${tit}. Rio de Janeiro: LIESA, ${ano}.${page ? ` p. ${page}.` : ""} Disponível em: ${url}. Acesso em: ${acesso}.`;
     html = esc(txt).replace(esc(tit), `<strong>${esc(tit)}</strong>`);
   } else return "";
-  return `<details class="citar"><summary>Como citar (ABNT)</summary><div class="abnt"><p>${html}</p><button class="pill abnt-copia" type="button" data-cita="${esc(txt)}">${ICO_COPIA} <span>Copiar</span></button></div></details>`;
+  return `<div class="citar"><button type="button" class="citar-abre" aria-expanded="false">Como citar (ABNT)</button><div class="abnt" hidden><p>${html}</p><button class="pill abnt-copia" type="button" data-cita="${esc(txt)}">${ICO_COPIA} <span>Copiar</span></button></div></div>`;
 }
 function pSinopse(e) {
   /* livro antigo como fonte principal: se a sinopse veio da web e o livro tem o texto do enredo, o livro vem primeiro */
@@ -2911,7 +2911,7 @@ function assistirHTML(e, ano) {
   const gp = ((GLOBOPLAY || {})[ano] || {})[e.slug];
   const liga = /^sp/.test(ano) ? "São Paulo" : /^ouro/.test(ano) ? "Série Ouro" : "Rio";
   const q = encodeURIComponent(`desfile completo ${e.nome} ${anoNum(ano)} carnaval ${liga === "Rio" ? "" : liga}`.trim());
-  return `${gp ? `<a class="pill" href="${esc(gp)}" target="_blank" rel="noopener" title="Desfile completo no Globoplay (grátis com cadastro)">${LOGO_GP} Globoplay</a>` : ""}<a class="pill" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener" title="Procura o desfile completo no YouTube">${LOGO_YT} Desfile no YouTube</a>`;
+  return `${gp ? `<a class="pill" href="${esc(gp)}" target="_blank" rel="noopener" title="Desfile completo no Globoplay (grátis com cadastro)">${LOGO_GP} Globoplay</a>` : ""}<a class="pill" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener" title="Procura o desfile completo no YouTube">${LOGO_YT} YouTube</a>`;
 }
 let GLOBOPLAY = null;
 /* logos dos serviços (só para identificar o link; marcas dos respectivos donos) */
@@ -3024,6 +3024,8 @@ function pPesquisa(e) {
 function wirePanel(e, tab, panel) {
   panel.addEventListener("click", ev => {
     const t = ev.target;
+    const ca = t.closest(".citar-abre");
+    if (ca) { const box = ca.nextElementSibling, abre = box.hidden; box.hidden = !abre; ca.setAttribute("aria-expanded", abre); return; }
     const cb = t.closest("[data-cita]");
     if (cb) {
       const sp = cb.querySelector("span");
