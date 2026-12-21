@@ -7,7 +7,7 @@
   "#c8102e",
   "#ffffff"
  ],
- "enredo": "Meu tempo é agora!",
+ "enredo": "O Caçador que Traz Alegrias",
  "carnavalesco": "Annik Salmon",
  "capa": null,
  "logo": null,
@@ -25,13 +25,51 @@
  "casais": [],
  "samba": {
   "ficha": [
+   "Autores: Obá Adriano Abiodun, Guga Martins, Passos Júnior, Abílio Jr., Nando Tavares, Wagner Rodrigues, Clairton Fonseca, Leandro Gaúcho e Ailson Picanço",
    "Intérprete: Pitty de Menezes"
   ],
-  "autores": "",
+  "autores": "Obá Adriano Abiodun, Guga Martins, Passos Júnior, Abílio Jr., Nando Tavares, Wagner Rodrigues, Clairton Fonseca, Leandro Gaúcho e Ailson Picanço",
   "interprete": "Pitty de Menezes",
-  "letra": [],
+  "letra": [
+   "HOJE VAI TER FESTA NO ORUM",
+   "MATA VIRGEM DEIXA SERENAR",
+   "BRILHA UMA ESTRELA",
+   "ASSENTA O ORIXÁ",
+   "É O CAÇADOR SEU ELEDÁ",
+   "",
+   "OKÊ ARÔ! OKÊ OKÊ ARÔ!",
+   "MENINA VAGUEIA AO SOM DO TAMBOR!",
+   "OKÊ ARÔ! OKÊ OKÊ ARÔ!",
+   "PISA NA AREIA E BATE O TAMBOR!",
+   "",
+   "CHEFE DA CASA ESCOLHEU YAÔ (Ê KAÔ)",
+   "QUEM VESTE BRANCO ABENÇOA IYÁ (EPA BABÁ)",
+   "PROTEGE A SENHORA DO OURO",
+   "A LEI É O GRANDE TESOURO",
+   "SEIS PRA DEFENDER",
+   "SEIS PARA JULGAR",
+   "",
+   "O SANTO DANÇA... CÉU RELAMPEJOU!",
+   "NÃO TEM DEMANDA! NÃO TEM CATIVEIRO (bis)",
+   "MEU FILHO, ANTES DE NOS DAREM COR",
+   "JÁ ESCUTAVA A VOZ DOS TERREIROS",
+   "",
+   "TEM FITA VERMELHA E BRANCA",
+   "ALMA NA PONTA DA LANÇA",
+   "ENSINA NOSSAS CRIANÇAS, DESTINO É LUTAR",
+   "MEMÓRIAS O VENTO NÃO PODE LEVAR",
+   "ESCRITAS À LUZ DO LUAR",
+   "RODA YABÁ... É GINGA!",
+   "CANTA PRA FIRMAR... CURIMBA!",
+   "",
+   "NO TOQUE DO AGUERÊ CHAMEI O POVO",
+   "AGOGÔ MI RO LESE, MÃE STELLA MOTUMBÁ! (bis)",
+   "FLECHA CERTEIRA DE ODÉ, EU QUERO VER SEGURAR",
+   "CABEÇA FEITA QUANDO O TIGRE PASSAR"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -60,5 +98,18 @@
  },
  "noite": "2022-04-20",
  "noiteNome": "Quarta-feira, 20/04/2022",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=porto2022",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  },
+  "enredo": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Porto_da_Pedra",
+   "nome": "Wikipédia",
+   "rotulo": "fonte",
+   "nota": "Wikipédia, Carnavalesco e Sambario: homenagem a Mãe Stella de Oxóssi. \"Meu tempo é agora!\" (título na Galeria do Samba) é o nome de um livro dela."
+  }
+ }
 }

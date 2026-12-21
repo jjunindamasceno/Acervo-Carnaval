@@ -24,8 +24,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Vaguinho, Douglinhas e Jaú"
+  ],
+  "autores": "Vaguinho, Douglinhas e Jaú",
   "interprete": "Vaguinho",
   "letra": [],
   "notas": [],
@@ -61,6 +63,11 @@
    "url": "https://pt.wikipedia.org/wiki/Mancha_Verde",
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Mancha Verde\""
+  },
+  "compositores": {
+   "url": "https://pt.wikipedia.org/wiki/Mancha_Verde",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
   }
  }
 }

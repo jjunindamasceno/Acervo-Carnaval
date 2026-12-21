@@ -25,13 +25,46 @@
  "casais": [],
  "samba": {
   "ficha": [
+   "Autores: Chacal do Sax, Sidney Myngal, Jota IlhaBela, Felipe Mussili, Alexandre Rivero, Júnior Diniz e Gabriel Simões",
    "Intérprete: Diego Nicolau"
   ],
-  "autores": "",
+  "autores": "Chacal do Sax, Sidney Myngal, Jota IlhaBela, Felipe Mussili, Alexandre Rivero, Júnior Diniz e Gabriel Simões",
   "interprete": "Diego Nicolau",
-  "letra": [],
+  "letra": [
+   "Tempo, misterioso tempo",
+   "Vazio, silêncio, na escuridão",
+   "Tempo, voz, ensinamento",
+   "Iggi Olorum, raiz da criação",
+   "Tronco que preserva a vida inteira",
+   "Ninho para Oxorongá",
+   "Guardião do axé, a gameleira",
+   "Iroko é quem tira, Iroko é quem dá",
+   "",
+   "Ae, ae, orixá, ero",
+   "Da vamunha senhor, orixá, ero (bis)",
+   "O vento sopra, a folha vira",
+   "O ramo sagrado, a seiva da vida",
+   "",
+   "Poderoso dono dos caminhos",
+   "Galho protetor do sassayin",
+   "Feito palha cobre o mal com sua rama",
+   "De saluba se faz sombra",
+   "E aos seus pés o axexê decreta o fim...",
+   "Brilha o arco-íris que lhe abraçou",
+   "Floresce então ao pôr do sol o verdadeiro amor...",
+   "Ó, tempo, ouça meu clamor",
+   "Conceda aos seus filhos o perdão",
+   "E ao reluzir o opaxorô...",
+   "Seu povo pede salvação!",
+   "",
+   "Bato cabeça, sou filho de fé",
+   "Iroko axé! Iroko kisselé! (bis)",
+   "No ilê Padre Miguel, aprendi fazer o bem",
+   "É tempo de xirê no terreiro da Vintém!"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -58,5 +91,12 @@
  },
  "noite": "2022-04-21",
  "noiteNome": "Quinta-feira, 21/04/2022",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=miguel2021",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ }
 }

@@ -26,13 +26,58 @@
  "casais": [],
  "samba": {
   "ficha": [
-   "Intérprete: Pixulé e Tem Tem Sampaio"
+   "Autores: Claudio Russo, Temtem Jr, Júnior Fionda, Lequinho, Fadico, Marcelinho Santos, Temtem Sampaio e Altamiro",
+   "Intérprete: Pixulé e Tem Tem Sampaio",
+   "Observação: O site Carnavalesco credita só Cláudio Russo, Tem Tem Jr., Júnior Fionda e Lequinho; Sambario e Wikipédia trazem os oito nomes."
   ],
-  "autores": "",
+  "autores": "Claudio Russo, Temtem Jr, Júnior Fionda, Lequinho, Fadico, Marcelinho Santos, Temtem Sampaio e Altamiro",
   "interprete": "Pixulé e Tem Tem Sampaio",
-  "letra": [],
+  "letra": [
+   "Deu meia-noite no pátio do terço",
+   "O velho endereço de novos tambores",
+   "À meia-noite, vestido nas cores da grande nação",
+   "No baque virado, remanso das dores",
+   "Ecoam clamores por libertação",
+   "A escuridão...",
+   "Acorda o silêncio, acende a paz",
+   "É o vento de Oyá que evoca Egum",
+   "São meus ancestrais sob o axé de Olorum",
+   "",
+   "Ê Luanda, Luandê",
+   "O Ilê da minha raça",
+   "Sem corrente, nem mordaça",
+   "Que prenderam o passado",
+   "Ê Luanda, Luandê",
+   "Frente à Igreja do Rosário",
+   "Não há culto proibido",
+   "Nem há Deus escravizado",
+   "",
+   "Chama Dona Santa, o espelho de Badia",
+   "Pra ver maracatu estremecer a sacristia",
+   "",
+   "Ora iê iê, ora iê iê (bis)",
+   "Como é bonito minha mãe seu abebe",
+   "",
+   "O baque estanca no terço",
+   "O chão parece um altar",
+   "Clareia, clareia...",
+   "É loa de povo preto",
+   "É lua pra vadiar",
+   "Vadeia, deixa vadiar...",
+   "Onde a nossa voz é estandarte",
+   "Eu forjei a minha arte",
+   "Na justiça de Xangô",
+   "Fé reprimida, vidas perdidas",
+   "A noite infinda no axé nagô",
+   "",
+   "Oyá igbalé Oyá",
+   "Sou eu a voz dos Inocentes (bis)",
+   "Oyá eparrei Oyá",
+   "A alma preta se faz presente"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -57,5 +102,12 @@
  },
  "noite": "2022-04-21",
  "noiteNome": "Quinta-feira, 21/04/2022",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=inocentes2021",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ }
 }

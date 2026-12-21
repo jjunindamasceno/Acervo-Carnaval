@@ -25,13 +25,60 @@
  "casais": [],
  "samba": {
   "ficha": [
+   "Autores: Cláudio Russo, Thiago Vaz, W. Corrêa, Richard Valença, Orlando Ambrosio, Miguel Dibo, Lico Monteiro e Cabeça do Ajax",
    "Intérprete: Bruno Ribas"
   ],
-  "autores": "",
+  "autores": "Cláudio Russo, Thiago Vaz, W. Corrêa, Richard Valença, Orlando Ambrosio, Miguel Dibo, Lico Monteiro e Cabeça do Ajax",
   "interprete": "Bruno Ribas",
-  "letra": [],
+  "letra": [
+   "CIÇO",
+   "O CRATO CRÊ NO SEU DESTINO",
+   "AO VER NASCER O DEUS MENINO",
+   "A ESPERANÇA DO SERTÃO",
+   "É ISSO",
+   "E MUITO MAIS QUE O POVO FALA",
+   "ABRE A JANELA, VARRE A SALA",
+   "PRA RECEBER CIÇO ROMÃO",
+   "O CARIRI DO SOLO MAIS RACHADO",
+   "VIU NO SEU PREDESTINADO",
+   "QUE O CABRA ERA SANTO",
+   "FOI ORDENADO POR ENSINAMENTO",
+   "ENTREGOU SEU SENTIMENTO",
+   "CONTRA A FOME E O QUEBRANTO",
+   "",
+   "E FEITO ESPELHO VIU A LUZ NO JUAZEIRO",
+   "SENTADO À MESA NA PARTILHA DO AMOR",
+   "ERA O CHAMADO AO JESUS MAIS BRASILEIRO",
+   "DIZIA O POVO: MEU PADIM É O SALVADOR",
+   "",
+   "E FEITO ESPELHO VIU A DOR DO SERTANEJO",
+   "SENTADO À MESA ONDE A SECA FOI MORAR",
+   "ENFRENTA A PESTE, VENCE O MEDO, BICHO-HOMEM",
+   "POIS A FÉ DO NORDESTINO NADA PODE CONTROLAR",
+   "",
+   "UM GRANDE CAOS",
+   "OUÇO GRITOS DA VARANDA",
+   "NA REVOLTA, SARABANDA",
+   "DOS PROFETAS E HOMENS MAUS",
+   "NÃO VEIO A CHUVA",
+   "MAS CRENDICE É O QUE CHOVIA",
+   "QUANDO A HÓSTIA PRA MARIA",
+   "EM SANGUE, SE DERRAMOU Ô Ô",
+   "CHEGOU O REDENTOR DA ZONA OESTE",
+   "TRÁS UM TANTO DO NORDESTE",
+   "E TEM O ENCANTO POPULAR",
+   "EM ROMARIA DAS CANDEIAS E DAS DORES",
+   "VOU CURAR OS DISSABORES",
+   "PRA VITÓRIA ALCANÇAR",
+   "",
+   "MEU BOI VERMELHO O MILAGREIRO VEM",
+   "TRAZ O MILAGRE PRA VILA VINTÉM (bis)",
+   "DE TODA MANEIRA NA QUARTA FEIRA",
+   "QUE OS ANJOS DIGAM AMÉM"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -60,5 +107,12 @@
  },
  "noite": "2024-02-10",
  "noiteNome": "Sábado, 10/02/2024",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=miguel2024",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ }
 }

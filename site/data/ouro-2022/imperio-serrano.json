@@ -25,13 +25,57 @@
  "casais": [],
  "samba": {
   "ficha": [
-   "Intérprete: Nêgo"
+   "Autores: Paulo Cesar Feital, Henrique Hoffmann, Andinho Samara STS, André do Posto 7, Jefferson Oliveira e Ronaldo Fininho",
+   "Intérprete: Nêgo",
+   "Observação: Os créditos divergem entre as fontes. A Wikipédia lista Paulo César Feital, Henrique Hoffmann, Andinho Samara, Ronaldo Nunes, Igor Fininho, Jefferson Oliveira, STS, Rafael Gigante, Vinicius Ferreira e André do Posto 7."
   ],
-  "autores": "",
+  "autores": "Paulo Cesar Feital, Henrique Hoffmann, Andinho Samara STS, André do Posto 7, Jefferson Oliveira e Ronaldo Fininho",
   "interprete": "Nêgo",
-  "letra": [],
+  "letra": [
+   "Firma ponto no juremá, pro corpo fechar",
+   "Patuá e Ladainha",
+   "Risca pemba no chão",
+   "Tem erva, farinha e facão",
+   "A vida é rinha!",
+   "Ginga de Angola ancestral",
+   "Falange, Ogã, berimbau",
+   "Besouro... Saravá... Serrinha!",
+   "Canta o justiceiro vingador",
+   "Que Mestre Alípio ensinou",
+   "O negro há de se orgulhar",
+   "",
+   "Filho de faísca é fogo (bis)",
+   "Se entra no jogo é pra incendiar",
+   "",
+   "Camará... Mangangá... Toque de Cavalaria",
+   "Camará... Mangangá... Não aceita tirania",
+   "Se quebrar pra São Caetano (bis)",
+   "O cativo azeda o mel",
+   "Negro feito na cabaça não se rende a coronel",
+   "",
+   "No Tucum o fim da vida",
+   "Finda a vida nasce a luta",
+   "E o revide do pretume",
+   "Idalina força bruta",
+   "Amazonas valentia",
+   "Salve Manoel Pereira",
+   "Meia lua de caboclo rabo de arraia é pedreira",
+   "Não chore não meu mano",
+   "Que eu volto já",
+   "Contra toda intolerância sou Exu de Oxalá",
+   "Não chore não meu mano",
+   "Que eu volto já",
+   "Hoje o Rei da Resistência",
+   "Capoeira quer jogar",
+   "",
+   "Bate marimba Camará",
+   "Camugerê Paticumbum (bis)",
+   "Sou eu Império",
+   "Da Patente de Ogum"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -60,5 +104,12 @@
  },
  "noite": "2022-04-21",
  "noiteNome": "Quinta-feira, 21/04/2022",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=imperio2021",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ }
 }

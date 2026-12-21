@@ -41,13 +41,56 @@
  "casais": [],
  "samba": {
   "ficha": [
+   "Autores: Samir Trindade, Junior Fionda, Elson Ramires e Rildo Seixas",
    "Intérprete: Roninho"
   ],
-  "autores": "",
+  "autores": "Samir Trindade, Junior Fionda, Elson Ramires e Rildo Seixas",
   "interprete": "Roninho",
-  "letra": [],
+  "letra": [
+   "Banzo ê banzo ê vai embora",
+   "Ê saudade grande feito monte santo",
+   "Santifica o filho, mais um rei do Congo",
+   "Meu retinto peito bate em ritmo de bombo",
+   "Tenho a força do axé, ginga de Catupé",
+   "Agbê, gonguê rufam caixas de lembrança",
+   "Em São Paulo da esperança",
+   "Cor da pele fez lição",
+   "Nego véio ensinou",
+   "A talhar a... vida",
+   "Na coragem e na luta",
+   "Dessa gente perseguida",
+   "",
+   "Sonho meu!",
+   "De Erê, Ganga, Zumbi",
+   "Tantas páginas e livros",
+   "E miragens pela frente (bis)",
+   "Sonho meu!",
+   "Desde cedo aprendi",
+   "Que o verbo resistir",
+   "Se conjuga no presente",
+   "",
+   "Vencer as feridas (açoite cultural)",
+   "Arenas da vida (senzala social)",
+   "E ser bem amado (a luta ao fim servil)",
+   "Persistir no Brasil",
+   "É sangue de Palmares",
+   "Nas veias emoção, nos palcos meus altares",
+   "Orixá da nação",
+   "Espelho a cintilar a arte",
+   "Um santo, a cruz da liberdade",
+   "A Santa Cruz é liberdade",
+   "",
+   "Preto rei! Preto é rei",
+   "Nesse rio de Oxossi fiz o meu gongá",
+   "Preto rei! Preto é rei",
+   "Saravá Milton Gonçalves na coroa de Oxalá",
+   "",
+   "Obá obá obára ôôô...",
+   "Obá obá obára ôôô..."
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -75,5 +118,12 @@
  },
  "noite": "2022-04-21",
  "noiteNome": "Quinta-feira, 21/04/2022",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=santacruz2022",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ }
 }

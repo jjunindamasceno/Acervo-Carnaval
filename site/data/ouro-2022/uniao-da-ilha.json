@@ -44,13 +44,49 @@
  "casais": [],
  "samba": {
   "ficha": [
+   "Autores: Marquinhus do Banjo, Gugu das Candongas, Almir da Ilha, Júnior Nova Geração, Rafinha da Ilha, Romeu, Rafael Mikaia e Marcio André Filho",
    "Intérprete: Acraílson Forde (Ito Melodia)"
   ],
-  "autores": "",
+  "autores": "Marquinhus do Banjo, Gugu das Candongas, Almir da Ilha, Júnior Nova Geração, Rafinha da Ilha, Romeu, Rafael Mikaia e Marcio André Filho",
   "interprete": "Acraílson Forde (Ito Melodia)",
-  "letra": [],
+  "letra": [
+   "Mãe preta do Brasil",
+   "Rogai por nós, Aparecida!",
+   "Trago a esperança no olhar",
+   "Eu que mal sei rezar, Nossa Senhora!",
+   "Dobro o joelho aos seus pés",
+   "Santa Imaculada Conceição",
+   "O milagre aconteceu",
+   "Quebram-se as correntes pelo chão",
+   "Oh! Minha mãe...",
+   "Recebi nobre missão de amor",
+   "Vou seguindo em romaria",
+   "Levo o seu nome aonde for",
+   "",
+   "A vela acesa no altar, clareia",
+   "Bendito é o fruto mãe, semeia (bis)",
+   "Divina proteção a iluminar",
+   "Nada é impossível que eu não possa alcançar",
+   "",
+   "A fé transforma o meu destino",
+   "A paz vai reinar nos corações",
+   "Oh! Padroeira de tantos Brasis",
+   "Mais tolerância nesse meu país",
+   "Banhei seu rosário com axé",
+   "Na gira de candomblé, com Oxum na cachoeira",
+   "Agradecer... Por ver nascer o sol de um novo dia",
+   "Sou mais um filho de Maria",
+   "Entrego minha Ilha em suas mãos",
+   "E o povo canta em forma de oração",
+   "",
+   "Nossa Senhora Aparecida",
+   "Faço do samba um hino de amor (bis)",
+   "Cubra nossos filhos com seu manto",
+   "E abençoe a Ilha do Governador"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -77,5 +113,12 @@
  },
  "noite": "2022-04-20",
  "noiteNome": "Quarta-feira, 20/04/2022",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=ilha2022",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ }
 }

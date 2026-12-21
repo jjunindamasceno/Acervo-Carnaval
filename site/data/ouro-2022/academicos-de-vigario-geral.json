@@ -26,13 +26,54 @@
  "casais": [],
  "samba": {
   "ficha": [
+   "Autores: Júnior Fionda, Fagundinho, Luis Carlos D'avenida, Marcelinho Santos, Domenil Santos, Robert Farrow, Luiz Pião, Gigi da Estiva, Fadico, Romeu, Felipe Revelação, Silvana, Rodrigo Shumacher e Carlinho Ousadia",
    "Intérprete: Tem Tem Jr"
   ],
-  "autores": "",
+  "autores": "Júnior Fionda, Fagundinho, Luis Carlos D'avenida, Marcelinho Santos, Domenil Santos, Robert Farrow, Luiz Pião, Gigi da Estiva, Fadico, Romeu, Felipe Revelação, Silvana, Rodrigo Shumacher e Carlinho Ousadia",
   "interprete": "Tem Tem Jr",
-  "letra": [],
+  "letra": [
+   "SOU O FILHO DO CATIVEIRO",
+   "VENTO DE BALANÇAR MARÉ (ê maré)",
+   "O CLAMOR QUE VEM DOS TUMBEIROS",
+   "FIZ DO LARGO DO PASSO AXÉ",
+   "A CANDEIA DE ANGOLA, MOÇAMBIQUE E DO CONGO",
+   "FUI O CAIS DA ESPERANÇA",
+   "A PUJANÇA DO VALONGO",
+   "PRETOS NOVOS ACUADOS",
+   "FEITO RATOS DE ARMAZÉM",
+   "SUPLICAVAM PIEDADE",
+   "AOS SENHORES DO VINTÉM",
+   "",
+   "“DONDE” VEM ESSA VOZ SEU MOÇO",
+   "É UM CANTO DE ORAÇÃO",
+   "LERÊ LERÊ VEM DO MORRO DA CONCEIÇÃO (bis)",
+   "“DONDE” VEM ESSE CANTO FORRO",
+   "ECOA DE NORTE A SUL",
+   "É ALABÁ DA FALANGE DE OMULU",
+   "",
+   "IYÁ KEKERÊ FOI CIATA D’OXUM",
+   "QUILOMBO DA ARTE, CANGIRA VODUM",
+   "PRAZERES POR HEITOR QUE DEU O NOME",
+   "ONDE DONGA AO TELEFONE FEZ A JURA PRO SINHÔ",
+   "EU VI BROTAR JOÃO E PIXINGUINHA",
+   "NO TERREIRO DAS BAIANAS...",
+   "DE GANDHI FUI HERDEIRO DO AGOGÔ",
+   "SOU O FIM DE TODO AÇOITE",
+   "CRIA DA FAVELA",
+   "ONDE GUARDAM NOSSA ORIGEM",
+   "SOU VIGÁRIO SENTINELA",
+   "AOS REBANHOS DE PASTORES QUE ME QUEIRAM DESTRUIR",
+   "DA ESTIVA SOU PATENTE",
+   "NEGRO RUIM DE DESISTIR",
+   "",
+   "ATABAQUE EVOCOU ORIXÁ NO ILÊ",
+   "E O PONTO FIRMOU NO TOQUE DO ALABÊ (bis)",
+   "PEQUENA ÁFRICA... RAIZ CULTURAL",
+   "O SAMBA RESISTE NA PEDRA DO SAL"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -66,6 +107,11 @@
    "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Vig%C3%A1rio_Geral",
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Acadêmicos de Vigário Geral\""
+  },
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=vigario2021",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
   }
  }
 }

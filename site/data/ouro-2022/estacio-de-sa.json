@@ -25,13 +25,56 @@
  "casais": [],
  "samba": {
   "ficha": [
-   "Intérprete: Serginho do Porto"
+   "Autores: David Correa, Adilson Torres, Déo e Caruso",
+   "Intérprete: Serginho do Porto",
+   "Observação: Reedição do samba de 1995 (centenário do Flamengo)."
   ],
-  "autores": "",
+  "autores": "David Correa, Adilson Torres, Déo e Caruso",
   "interprete": "Serginho do Porto",
-  "letra": [],
+  "letra": [
+   "O céu rasgou",
+   "Na noite que reluzia",
+   "Um show de estrelas",
+   "Brilhou nos olhos",
+   "De um novo dia",
+   "A poesia",
+   "Enfeitada de luar",
+   "Encantou o Estácio (ó paixão)",
+   "Paixão que arde sem parar",
+   "",
+   "É Mengo, tengo",
+   "No meu quengo é só Flamengo (bis)",
+   "Uh ! Tererê",
+   "Sou Flamengo até morrer",
+   "",
+   "Seis jovens remadores",
+   "Fundam o grupo de regatas",
+   "Campeão o seu destino (ô)",
+   "É ganhar em terra e mar",
+   "Fazendo sol",
+   "Pode queimar, pode chover",
+   "Vou ver Fla-Flu",
+   "Fla-Vas vou ver",
+   "Diamante Negro, Fio Maravilha",
+   "Domingos da Guia, Zizinho, Pavão",
+   "Gazela Negra",
+   "Corre o tempo no olhar",
+   "Será que você lembra",
+   "Como eu lembro o mundial",
+   "Que o Zico foi buscar",
+   "Só amor",
+   "Na alegria e na dor (ôô)",
+   "Parabéns dessa galera",
+   "Campeã da nova era",
+   "",
+   "Cobra coral",
+   "Papagaio vintém (bis)",
+   "Vesti rubro-negro",
+   "Não tem pra ninguém"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -59,5 +102,12 @@
  },
  "noite": "2022-04-21",
  "noiteNome": "Quinta-feira, 21/04/2022",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=estacio2021",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ }
 }

@@ -7,7 +7,7 @@
   "#0b7a3b",
   "#ffffff"
  ],
- "enredo": "Onilé Cubango",
+ "enredo": "O Amor Preto Cura: Chica Xavier, a Mãe Baiana do Brasil",
  "carnavalesco": "João Vítor Araújo",
  "capa": "img/ouro-2022/academicos-do-cubango/capa-enredo.webp",
  "logo": null,
@@ -25,13 +25,59 @@
  "casais": [],
  "samba": {
   "ficha": [
+   "Autores: Cláudio Russo, Jr Fionda, Robson Ramos, Sardinha, Anderson Lemos, Rafael Duda, Alessandro Falcão e Rildo Seixas",
    "Intérprete: Pixulé"
   ],
-  "autores": "",
+  "autores": "Cláudio Russo, Jr Fionda, Robson Ramos, Sardinha, Anderson Lemos, Rafael Duda, Alessandro Falcão e Rildo Seixas",
   "interprete": "Pixulé",
-  "letra": [],
+  "letra": [
+   "Ô ô...",
+   "Sou a nobre nega mina",
+   "Lá da roça da Sabina",
+   "O quintal de Salvador",
+   "Ô ô... Preta Flor!",
+   "Fiz da arte a cartilha",
+   "Pra vencer toda quizila",
+   "Um caminho de amor",
+   "Rezava o Rosário de Maria",
+   "Ouvia os tambores do lugar",
+   "Seguia a minha fé em romaria",
+   "Na velha guia e no patuá",
+   "A Chica de Kelé, Exu deu direção",
+   "No ilê axé de São Sebastião",
+   "Janeiro começou, já era dia seis",
+   "Rainha em dia de Reis",
+   "",
+   "A Eparrei! Ela é Oyá, bela Oyá",
+   "Magé Bassã… Yalorixá (bis)",
+   "Sou filha de Oxóssi caçador",
+   "Odé odé oke arô",
+   "",
+   "Bradei a voz da cor",
+   "Meus ancestrais foram pilares",
+   "Francisca… do clã Nagô",
+   "Forjada em ventre de Palmares",
+   "Mamãe chamou, a luz de Orum vi clarear",
+   "E fiz morada no infinito de Oxalá",
+   "Ê baiana dos ventos e trovões",
+   "Que a força de Iansã leve amor aos corações",
+   "Batuqueiro toma frente na batalha",
+   "Desce a mão no couro pro senhor da palha",
+   "",
+   "Na pedra fria, no pé do morro (bis)",
+   "Dizem que mora um velho lá",
+   "",
+   "Sou Cubango de atotô, axé!",
+   "Chama viva da negrura...",
+   "Chica Xavier!",
+   "",
+   "Sou Cubango de atotô, axé!",
+   "Chama viva da ternura...",
+   "Me chamo Chica Xavier"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
  },
  "ficha": {
   "profissionais": [
@@ -59,5 +105,18 @@
  },
  "noite": "2022-04-20",
  "noiteNome": "Quarta-feira, 20/04/2022",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=cubango2022",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  },
+  "enredo": {
+   "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Cubango",
+   "nome": "Wikipédia",
+   "rotulo": "fonte",
+   "nota": "Wikipédia, Carnavalesco e Sambario: o enredo desfilado em 2022 foi a homenagem a Chica Xavier; \"Onilé Cubango\" era o enredo anunciado para 2021, abandonado."
+  }
+ }
 }
