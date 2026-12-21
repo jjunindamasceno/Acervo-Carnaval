@@ -1268,3 +1268,11 @@ html,body{overflow-x:clip}
 .festa{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw)}
 .minha-hero .festa{width:auto;margin:0}
 .cdg::before{left:calc(50% - 50vw);right:calc(50% - 50vw);border-radius:0;height:3px}
+
+.citar{margin-top:10px;max-width:68ch}
+.citar>summary{cursor:pointer;font-size:.8rem;color:var(--muted);list-style:none;display:inline-flex;align-items:center;gap:6px}
+.citar>summary::-webkit-details-marker{display:none}
+.citar>summary::before{content:"❝";font-size:1rem;line-height:1}
+.citar[open]>summary{color:var(--ink)}
+.citar .abnt{margin-top:8px}
+.logo-srv{width:18px;height:18px;flex:none}

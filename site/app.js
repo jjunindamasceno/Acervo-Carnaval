@@ -2443,6 +2443,7 @@ function versosLetra(letra) {
   return out;
 }
 async function renderSchool(slug, tab, item) {
+  if (!GLOBOPLAY) GLOBOPLAY = await getJSON("data/globoplay.json").catch(() => ({}));
   const [e, links, imgs, audio, jurados, ix, classif, escK] = await Promise.all([
     getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json"),
     getJSON(`data/${year}/audio.json`).catch(() => ({})),
@@ -2484,7 +2485,7 @@ async function renderSchool(slug, tab, item) {
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
-          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Vi este desfile" : "Já vi este desfile?"}</span></button>`; })() : ""}</div>
+          <div class="actions">${pdfLink(e, e.paginaInicial, "Livro original")}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Vi este desfile" : "Já vi este desfile?"}</span></button>`; })() : ""}${assistirHTML(e, year)}</div>
         </div>
         ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.pavilhao ? `<span class="logo-disco"><img class="logo bandeira" src="${esc(e.fotos.pavilhaoM || e.fotos.pavilhao)}" data-full="${esc(e.fotos.pavilhao)}" alt="Pavilhão da ${esc(e.nome)} em ${anoNum(year)}" data-zoom data-cap="Pavilhão da ${esc(e.nome)}, Carnaval ${anoNum(year)}"></span>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
       </div>${stripe(cores)}</section>
@@ -2811,28 +2812,50 @@ function pBreve(e, tab) {
 }
 /* quem assina o texto do enredo, segundo o próprio livro (1988–1992) */
 const autoriaHTML = e => e.autoriaTexto ? `<p class="autoria-texto">${esc(e.autoriaTexto.texto)} <span class="muted">(Livro Abre-Alas, p. ${e.autoriaTexto.pagina})</span></p>` : "";
+/* "Como citar (ABNT)" no fim de cada texto: referência à fonte primária (livro, PDF ou página original), com a data de acesso */
+const MES_ABNT = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+function citarHTML(e, page, sec, tipo) {
+  const d = new Date(), acesso = `${d.getDate()} ${MES_ABNT[d.getMonth()]} ${d.getFullYear()}`, ano = anoNum(year);
+  const cidade = /^sp-/.test(year) ? "São Paulo" : "Rio de Janeiro";
+  const autor = e.nome.toLocaleUpperCase("pt-BR"), obra = `${tipo} do enredo “${e.enredo || ""}”`;
+  let txt, html;
+  if (e.livro && page && !(e.web && sec && e.web.fontes && e.web.fontes[sec])) {
+    const org = (e.livro.editor || "LIESA").toLocaleUpperCase("pt-BR"), tit = e.livro.titulo || `Livro Abre-Alas ${ano}`, url = e.livro.url || e.livro.drive ? livroUrl(e, page) : "";
+    txt = `${autor}. ${obra}. In: ${org}. ${tit}. ${cidade}: ${e.livro.editor || "LIESA"}, ${ano}. p. ${page}.${url ? ` Disponível em: ${url}.` : ""} Acesso em: ${acesso}.`;
+    html = `${esc(autor)}. ${esc(obra)}. In: ${esc(org)}. <strong>${esc(tit)}</strong>. ${esc(cidade)}: ${esc(e.livro.editor || "LIESA")}, ${ano}. p. ${page}.${url ? ` Disponível em: ${esc(url)}.` : ""} Acesso em: ${acesso}.`;
+  } else if (e.web) {
+    const fonte = (sec && e.web.fontes && e.web.fontes[sec]) || e.web.fonte || `LIESA. Memória – Outros Carnavais ${ano}`, url = e.web.atual || e.web.escola || "";
+    txt = `${autor}. ${obra}. ${ano}. Fonte: ${fonte}.${url ? ` Disponível em: ${url}.` : ""} Acesso em: ${acesso}.`;
+    html = esc(txt);
+  } else if (e.pdf) {
+    const tit = `Livro Abre-Alas ${ano}${e.noiteNome ? ` – ${e.noiteNome}` : ""}`, url = `${e.pdf}#page=${page || e.paginaInicial}`;
+    txt = `${autor}. ${obra}. In: LIGA INDEPENDENTE DAS ESCOLAS DE SAMBA DO RIO DE JANEIRO (LIESA). ${tit}. Rio de Janeiro: LIESA, ${ano}.${page ? ` p. ${page}.` : ""} Disponível em: ${url}. Acesso em: ${acesso}.`;
+    html = esc(txt).replace(esc(tit), `<strong>${esc(tit)}</strong>`);
+  } else return "";
+  return `<details class="citar"><summary>Como citar (ABNT)</summary><div class="abnt"><p>${html}</p><button class="pill abnt-copia" type="button" data-cita="${esc(txt)}">${ICO_COPIA} <span>Copiar</span></button></div></details>`;
+}
 function pSinopse(e) {
   /* livro antigo como fonte principal: se a sinopse veio da web e o livro tem o texto do enredo, o livro vem primeiro */
   if (e.livro && e.historico.length && e.sinopse.length && e.web && e.web.fontes && e.web.fontes.sinopse) return `
   <div class="sec-head"><h2>Texto do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir texto")}</div></div>
   <div class="reading" data-read="historico" data-title="Texto do enredo · ${esc(e.nome)}">${toPara(e.historico, "clickable")}</div>
-  ${autoriaHTML(e)}${source(e, e.paginas.historico)}
+  ${autoriaHTML(e)}${source(e, e.paginas.historico)}${citarHTML(e, e.paginas.historico, null, "Texto")}
   <div class="sec-head"><h2>Sinopse (outra fonte)</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
-  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${toPara(e.sinopse, "clickable")}</div>${source(e, null, "sinopse")}`;
+  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${toPara(e.sinopse, "clickable")}</div>${source(e, null, "sinopse")}${citarHTML(e, null, "sinopse", "Sinopse")}`;
   const sin = e.sinopse.length ? e.sinopse : e.historico;
   const hist = e.sinopse.length ? e.historico : [];
   return `
   <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto do enredo" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : (e.web ? colabBox(e, "a sinopse") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`)}</div>
-  ${sin === e.historico ? autoriaHTML(e) : ""}${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}
+  ${sin === e.historico ? autoriaHTML(e) : ""}${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}${sin.length ? citarHTML(e, e.paginas.sinopse || e.paginas.historico, "sinopse", e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto" : "Histórico") : ""}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir histórico")}</div></div>
-    <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${autoriaHTML(e)}${source(e, e.paginas.historico)}` : ""}`;
+    <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${autoriaHTML(e)}${source(e, e.paginas.historico)}${citarHTML(e, e.paginas.historico, null, "Histórico")}` : ""}`;
 }
 function pJust(e) {
   return `
   <div class="sec-head"><h2>Justificativa do enredo</h2>${listenBtn("justificativa", "Ouvir justificativa")}</div>
   <div class="reading" data-read="justificativa" data-title="Justificativa · ${esc(e.nome)}">${e.justificativa.length ? toPara(e.justificativa, "clickable") : `<p class="empty">Não identificada automaticamente. Consulte o PDF.</p>`}</div>
-  ${source(e, e.paginas.justificativa, "justificativa")}`;
+  ${source(e, e.paginas.justificativa, "justificativa")}${e.justificativa.length ? citarHTML(e, e.paginas.justificativa, "justificativa", "Justificativa") : ""}`;
 }
 function card(e, c, kind, i) {
   const id = `${kind}-${i}`;
@@ -2882,6 +2905,19 @@ function reflow(lines) {
   if (cur) out.push(cur);
   return out;
 }
+/* assistir ao desfile: Globoplay quando o acervo registrou o vídeo (data/globoplay.json); senão, busca do desfile completo no YouTube */
+function assistirHTML(e, ano) {
+  if (+anoNum(ano) > ANO_ATUAL || +anoNum(ano) < 1970 || !temResultadoAno(ano)) return "";
+  const gp = ((GLOBOPLAY || {})[ano] || {})[e.slug];
+  const liga = /^sp/.test(ano) ? "São Paulo" : /^ouro/.test(ano) ? "Série Ouro" : "Rio";
+  const q = encodeURIComponent(`desfile completo ${e.nome} ${anoNum(ano)} carnaval ${liga === "Rio" ? "" : liga}`.trim());
+  return `${gp ? `<a class="pill" href="${esc(gp)}" target="_blank" rel="noopener" title="Desfile completo no Globoplay (grátis)">${LOGO_GP} Globoplay</a>` : ""}<a class="pill" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener" title="Procura o desfile completo no YouTube">${LOGO_YT} Desfile no YouTube</a>`;
+}
+let GLOBOPLAY = null;
+/* logos dos serviços (só para identificar o link; marcas dos respectivos donos) */
+const LOGO_YT = `<svg class="ic logo-srv" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11.2 5.8v8.4L18.4 10z" fill="#fff"/></svg>`;
+const LOGO_SP = `<svg class="ic logo-srv" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DB954"/><path d="M6.2 9.2c3.9-1.1 8.3-.8 11.7 1.1M6.8 12.4c3.2-.9 6.8-.6 9.6.9M7.4 15.4c2.5-.7 5.2-.5 7.3.7" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+const LOGO_GP = `<svg class="ic logo-srv" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="gpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2d55"/><stop offset="1" stop-color="#ff8a00"/></linearGradient></defs><circle cx="12" cy="12" r="12" fill="url(#gpg)"/><path d="M9.6 7.4v9.2l7.2-4.6z" fill="#fff"/></svg>`;
 function pSamba(e) {
   const s = e.samba;
   const q = encodeURIComponent(`${e.nome} samba enredo ${anoNum(year)}`);
@@ -2899,8 +2935,8 @@ function pSamba(e) {
         ${yt ? `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${esc(yt)}" height="215" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" title="Samba no YouTube"></iframe></div>` : ""}
         ${sp ? `<div class="embed"><iframe src="https://open.spotify.com/embed/${esc(sp)}" height="152" allow="encrypted-media" loading="lazy" title="Samba no Spotify"></iframe></div>` : ""}
         <div class="actions">
-          <a class="pill" href="${yt ? `https://www.youtube.com/watch?v=${esc(yt)}` : `https://www.youtube.com/results?search_query=${q}`}" target="_blank" rel="noopener">YouTube</a>
-          <a class="pill" href="${sp ? `https://open.spotify.com/${esc(sp).replace(":", "/")}` : `https://open.spotify.com/search/${q}`}" target="_blank" rel="noopener">Spotify</a>
+          <a class="pill" href="${yt ? `https://www.youtube.com/watch?v=${esc(yt)}` : `https://www.youtube.com/results?search_query=${q}`}" target="_blank" rel="noopener">${LOGO_YT} YouTube</a>
+          <a class="pill" href="${sp ? `https://open.spotify.com/${esc(sp).replace(":", "/")}` : `https://open.spotify.com/search/${q}`}" target="_blank" rel="noopener">${LOGO_SP} Spotify</a>
         </div>
       </div>
       <div class="facts" style="margin-top:14px">
@@ -2912,7 +2948,7 @@ function pSamba(e) {
   <div class="sec-head"><h2>Justificativa do samba</h2>${listenBtn("justSamba", "Ouvir justificativa")}</div>
   <div class="reading" data-read="justSamba" data-title="Justificativa do samba · ${esc(e.nome)}">${toPara(s.justificativa, "clickable")}</div>` : ""}
   ${s.notas.length ? `<div class="sec-head"><h2>Notas e glossário</h2></div><div class="reading">${toPara(s.notas)}</div>` : ""}
-  ${source(e, e.paginas.justSamba || e.paginas.samba)}`;
+  ${source(e, e.paginas.justSamba || e.paginas.samba)}${s.justificativa.length ? citarHTML(e, e.paginas.justSamba || e.paginas.samba, "justSamba", "Justificativa do samba").replaceAll("do enredo “", "do samba-enredo “") : ""}`;
 }
 /* roteiro em texto (livros antigos, por OCR): itens do desfile (comissão, carros, alas, casais) em destaque */
 const RX_ITEM_ROT = /^(\d{1,2}\s*[ºª°o]?\s*[-–.]?\s*(carro|alegoria|ala|casal|trip[ée])|ala\s*(n[ºo°.]*\s*)?\d|carro|alegoria|trip[ée]|comiss[ãa]o de frente|abre.?alas|bateria|baianas|velha.?guarda|(primeiro|segundo|terceiro|1º|2º|3º)\s+casal|mestre.?sala)/i;
@@ -2988,6 +3024,13 @@ function pPesquisa(e) {
 function wirePanel(e, tab, panel) {
   panel.addEventListener("click", ev => {
     const t = ev.target;
+    const cb = t.closest("[data-cita]");
+    if (cb) {
+      const sp = cb.querySelector("span");
+      (navigator.clipboard ? navigator.clipboard.writeText(cb.dataset.cita) : Promise.reject()).then(() => { sp.textContent = "Copiado"; })
+        .catch(() => { const r = document.createRange(); r.selectNodeContents(cb.previousElementSibling); getSelection().removeAllRanges(); getSelection().addRange(r); });
+      setTimeout(() => { sp.textContent = "Copiar"; }, 1800); return;
+    }
     if (t.matches("[data-more]")) {
       const txt = t.closest(".ala").querySelector(".txt");
       txt.classList.toggle("clamp"); t.textContent = txt.classList.contains("clamp") ? "Ler tudo" : "Recolher";
