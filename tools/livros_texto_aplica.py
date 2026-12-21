@@ -36,7 +36,7 @@ def main():
         e.setdefault("paginas", {})
         if not ficha:
             if r.get("texto") and not e.get("historico"):
-                e["historico"] = r["texto"]; e["paginas"]["historico"] = r["paginas"][0]; mud.append("texto do enredo")
+                e["historico"] = r["texto"]; e["paginas"]["historico"] = r.get("hist") or r["paginas"][0]; mud.append("texto do enredo")
             if r.get("autoria"):
                 e["autoriaTexto"] = {"texto": r["autoria"], "pagina": r.get("fonteAut") or r["paginas"][0]}; mud.append("autoria")
         else:

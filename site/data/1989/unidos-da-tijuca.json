@@ -91,5 +91,13 @@
  },
  "noite": "1989-02-06",
  "noiteNome": "Segunda-feira, 06/02/1989",
- "ordem": 3
+ "ordem": 3,
+ "livro": {
+  "arquivo": "1989_02",
+  "url": "https://web.archive.org/web/2id_/https://drive.usercontent.google.com/download?id=1fh1j23W7Fd8wUojfEjJWOtAkmzFvY0t0&export=download&confirm=t",
+  "drive": "https://drive.google.com/file/d/1fh1j23W7Fd8wUojfEjJWOtAkmzFvY0t0/view",
+  "paginaInicial": 35,
+  "paginaFinal": 56,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ }
 }

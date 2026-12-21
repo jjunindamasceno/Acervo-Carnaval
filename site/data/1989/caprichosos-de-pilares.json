@@ -13,8 +13,30 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 100
+ },
+ "historico": [
+  "SÓ ISSO? É BRASIL — Todos gostam do que é bom e tiram tudo de nosso país. É só ver o que o dia-a-dia diz...",
+  "“O que é bom todo mundo gosta”, e disto ninguém duvida, não é atoa que o mundo todo continua cada vez mais a se interessar pelo Brasil.",
+  "A partir daí os Carnavalescos da Caprichosos de Pilares convocam toda a comunidade a cair no samba, para mostrar com arte e alegria a síntese do momento que o nosso país atravessa deixando caprichosamente um grito de alerta para o povão.",
+  "— É mole? O que é bom todo mundo gosta! — E como... — É café, é cacau, é laranja, é algodão... — Mas, só isso é Brasil? — Não... — É também “Ratão”!",
+  "SAI DESSA BRASIL — “O Planalto, Plano e Alto. Os ratos soltos nas salas e o povo lá embaixo... É ouro que corre que entra, que sai e que ninguém viu. SAI DESSA BRASIL!”",
+  "É o Brasil mostrando-se nos seus intermináveis dias de transição com os personagens da “aproveitação” desfrutando das mordomias e do luxo que a ciranda financeira propícia.",
+  "— E o que é bom todo mundo gosta? — Tá no ouro, no poder, na ilusão de ser.",
+  "SE LIGA BRASIL — Com a batida forte de teu samba percebe as riquezas do chão. Abre o coração e a mente e muda o que está em tuas mãos.",
+  "A exuberância de um Brasil pleno de riquezas aparece aqui na forma de um caleidoscópio de cores. A imaginação criativa apresenta em linguagem direta um paraíso que deve ser preservado. SE LIGA BRASIL! É o chamado, alegre e festivo, do “jeito” de nossa gente. Um grito de alerta para cuidar e desfrutar do que Deus nos deu generosamente.",
+  "— Pô! estão acabando com tudo... — É, é bom a gente se ligar! — Se bobeá a gente fica só no lixo. — Se liga Brasil! antes que seja tarde.",
+  "SE VALORIZA BRASIL — Escuta tua própria voz na ressonância de teus ritmos e de tua música, espalhados por todo o mapa nas milformas de tua cultura.",
+  "Para cada parte deste país existe uma arte que a expressa. Essa imensa variedade de folclore, artezanato e cultura, formam a síntese alegórica do potencial criativo do Brasileiro.",
+  "— Tudo isso é nosso? — É, bonito demais! — Pô, estão até exportando... — Só brasileiro que não vê! — Se curte Brasil! Valoriza o que é seu.",
+  "GINGA BRASIL — No calor de tua terra e na alegria de teu povo ginga na corda bamba do dia-a-dia, transformando a realidade em fantasia.",
+  "O enredo canta o desejo de um país prazeiroso, extravazando na brincadeira da praia, do futebol, e do carnaval os sentimentos contidos do povo, afirmando com esta imagem o espírito de que, “O QUE É BOM TODO MUNDO GOSTA”.",
+  "— Pô, legal. — O que é bom todo mundo gosta! — É e eu também quero — Então se toca e vê se acorda!",
+  "ACORDA BRASIL — Sai dessa depressão canaliza teu sonho transformando a Nação. Acorda gigante na vontade de tua multidão!",
+  "O grito de alerta do “O que é bom todo mundo gosta!” toma aqui a forma de um chamado ao despertar do povo e a tomada de consciência de si próprios como verdadeiros produtores da riqueza desta nação.",
+  "É o povo espontaneamente nas ruas, contrastando com o Gigante adormecido, mostrando a alegria e o desejo de uma verdadeira liberdade porém... ACORDA BRASIL! é o grito que ainda continua..."
+ ],
  "sinopse": [],
  "justificativa": [],
  "pesquisa": [],
@@ -87,5 +109,17 @@
  },
  "noite": "1989-02-05",
  "noiteNome": "Domingo, 05/02/1989",
- "ordem": 7
+ "ordem": 7,
+ "livro": {
+  "arquivo": "1989_01",
+  "url": "https://web.archive.org/web/2id_/https://drive.usercontent.google.com/download?id=1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g&export=download&confirm=t",
+  "drive": "https://drive.google.com/file/d/1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g/view",
+  "paginaInicial": 94,
+  "paginaFinal": 112,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Texto assinado por Renato Lage e Lilian Rabello (carnavalescos)",
+  "pagina": 105
+ }
 }

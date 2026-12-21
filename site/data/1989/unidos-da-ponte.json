@@ -13,8 +13,18 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 37
+ },
+ "historico": [
+  "Inspirada pela avalanche de agressões que vem sofrendo o nosso meio-ambiente, a UNIDOS DA PONTE desenvolveu para o Carnaval de 89 o enredo ecológico “VIDA QUE TE QUERO VIVA”. Uma reflexão aberta, divertida e crítica sobre a destruição que vem sofrendo a nossa flora e fauna — Patrimônios da Humanidade.",
+  "Natureza é vida. Se a Natureza morre, acaba a vida. Há de se criar uma consciência de preservação da Natureza, da Ecologia, da Vida. O progresso, ideal de todos, tem que ter como objetivo único a melhoria das condições de vida.",
+  "Alerta geral! S.O.S. Cidade. É hora do rush. O trânsito engarrafado, violento. Buzinas. Poluição sonora. Ar enfumaçado de óleo diesel. Cubatão. O ambiente era naturalmente limpo. Lindo. Agora, poluído. Cidades maravilhosas de enchentes, desabrigados, esgotos entupidos, lixo, espigões e favelas. Agrotóxicos e pesticidas. E a flora urbana?",
+  "Vamos preservar a Natureza. S.O.S. Brasil. Oh! Meu Brasil. Estão comercializando tuas matas, cachoeiras e cascatas. Peles e pedras preciosas. Tua fauna rica e rara. Indústrias? Sim. Hidrelétricas? Sim. Mas, cuidado! Sete-Quedas dançou. Brasil, os homens negociam tua ecologia. S.O.S. Pantanal. S.O.S. Jacaré. S.O.S. Jaguar. Caça e pesca indiscriminada. Caçador-contrabandista. Aí, o bicho pega! O mercúrio no ouro, nos rios e nos peixes. S.O.S. Amazônia desmatada. O pulmão do mundo respira mal. S.O.S. Mata Atlântica. Mico-leão, animal em extinção. S.O.S. Pintor-Verdadeiro. S.O.S. Boto Cor-de-rosa. Fundo do mar. Baleias. É proibido exterminar a caça, a pesca e a mata. Carajás. Moto-serra. Queimadas. Desmatamento, jamais. Reflorestamento, já. Vamos oxigenar. S.O.S. Tartaruga. Mas Brasil, não ande à passos de tartaruga na defesa da Natureza.",
+  "S.O.S. Mundo. Guerra atômica. Era do lixo nuclear. Perigo radioativo no ar. Efeito estufa. Clima da Terra abalado. Não nos esqueçamos de Chernobyl, Goiânia. Césio 137. Hiroshima nunca mais. S.O.S. Camada de Ozônio, Natureza onipresente. Energia solar. Míssil da folia sobrevoa a Avenida. Míssil da paz e da alegria. Paz nas estrelas. No mundo, os recursos naturais são esgotáveis. Precisamos preservá-los.",
+  "A Ponte pretende estender seu grito de alerta ao maior número de pessoas. Juntos, homens, mulheres e crianças, vindos dos mais diversos pontos do país, formaremos um verdadeiro “exército ecológico” em defesa da Natureza. Ao som das cuícas, tamborins, tambores, pandeiros e reco-recos... o míssil da folia vai passar!",
+  "Atenção! Todos nós somos responsáveis. Vamos defender em todos os momentos de nossas existências, a “VIDA QUE TE QUERO VIVA”."
+ ],
  "sinopse": [],
  "justificativa": [],
  "pesquisa": [],
@@ -85,5 +95,17 @@
  },
  "noite": "1989-02-05",
  "noiteNome": "Domingo, 05/02/1989",
- "ordem": 3
+ "ordem": 3,
+ "livro": {
+  "arquivo": "1989_01",
+  "url": "https://web.archive.org/web/2id_/https://drive.usercontent.google.com/download?id=1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g&export=download&confirm=t",
+  "drive": "https://drive.google.com/file/d/1wdtBlOnTuudS9iWRlyG7cb9RCsDSzi6g/view",
+  "paginaInicial": 36,
+  "paginaFinal": 45,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Texto/copidesque/capa, na ficha técnica: Sancler Boiron, Sid Camillo, Genilda Maria",
+  "pagina": 36
+ }
 }
