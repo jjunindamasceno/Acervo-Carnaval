@@ -6036,7 +6036,14 @@
    "escudo": "fotos/acervo/uniao-da-ilha/escudo.webp"
   },
   "imperio-serrano": {
-   "escudo": "fotos/acervo/imperio-serrano/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperio-serrano/escudo-sf.webp",
+   "capa": "img/1988/imperio-serrano/capa.webp",
+   "capaM": "img/1988/imperio-serrano/capa.m.webp",
+   "capaFonte": "LIESA, Livro Abre-Alas 1988, p. 107 do volume escaneado",
+   "capaLivro": {
+    "arquivo": "1988_02",
+    "pagina": 107
+   }
   },
   "caprichosos-de-pilares": {
    "escudo": "fotos/acervo/caprichosos-de-pilares/escudo-sf.webp"
