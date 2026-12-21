@@ -9,13 +9,13 @@
  },
  "http://bib.pucminas.br/teses/ComunicacaoSocial_AndreViannaMaricato_18956.pdf": {
   "arquivo": "3cabbecb-bib.pucminas.br_teses_ComunicacaoSocial_AndreViannaMaricato_18956.pdf",
-  "data": "2026-12-21T02:08Z",
+  "data": "2026-12-21T07:25Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://biblioteca.cmseixal.pt/Documentao/Servi%C3%A7os/Espa%C3%A7o%20Jovem/Teatro%20de%20Sombras.pdf": {
   "arquivo": "6de0a1d4-biblioteca.cmseixal.pt_Documentao_Servi_C3_A7os_Espa_C3_A7o_20Jovem_Teatro_20de_20Sombras.pdf",
-  "data": "2026-12-21T02:10Z",
+  "data": "2026-12-21T07:34Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
@@ -25,9 +25,16 @@
  },
  "http://dialogica.ufam.edu.br/PDF/no3/Eduardo_Aspectos_da_escrita_na_Historia_da_humanidade.pdf": {
   "arquivo": "5a57a492-dialogica.ufam.edu.br_PDF_no3_Eduardo_Aspectos_da_escrita_na_Historia_da_humanidade.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -5] No address associated with hostname>"
+  "data": "2026-12-21T07:34Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20170712214532",
+  "erroOriginal": "<urlopen error [Errno -5] No address associated with hostname>",
+  "statusOriginal": "erro",
+  "bytes": 135485,
+  "sha256": "1f24b100fc8097587f86af9f657e26c6a062f5f29c0fc6456b394aa45b85f63b",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20170712214532id_/http://dialogica.ufam.edu.br/PDF/no3/Eduardo_Aspectos_da_escrita_na_Historia_da_humanidade.pdf"
  },
  "http://encontro2014.rj.anpuh.org/resources/anais/27/1364911531_ARQUIVO_Final.pdf": {
   "arquivo": "99b0683e-encontro2014.rj.anpuh.org_resources_anais_27_1364911531_ARQUIVO_Final.pdf",
@@ -39,9 +46,16 @@
  },
  "http://memoria.bn.br/pdf/153079/per153079_1919_00699.pdf": {
   "arquivo": "c7a65a25-memoria.bn.br_pdf_153079_per153079_1919_00699.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-21T07:34Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20230507211457",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 4169467,
+  "sha256": "60f8ec2a3349ca987e9a1b8811992dafba4139077ce004cf67c98cbc330c8e85",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20230507211457id_/http://memoria.bn.br/pdf/153079/per153079_1919_00699.pdf"
  },
  "http://nupaub.fflch.usp.br/sites/nupaub.fflch.usp.br/files/color/simbolagua.pdf": {
   "arquivo": "00161698-nupaub.fflch.usp.br_sites_nupaub.fflch.usp.br_files_color_simbolagua.pdf",
@@ -49,9 +63,16 @@
  },
  "http://portal.iphan.gov.br/uploads/ckfinder/arquivos/Dossi-%20Matrizes%20do%20Samba.pdf": {
   "arquivo": "e2738c48-portal.iphan.gov.br_uploads_ckfinder_arquivos_Dossi-_20Matrizes_20do_20Samba.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-21T07:35Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20251112090540",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 8011423,
+  "sha256": "cfd93536f51c1ece21374c66265eec3c483213af22276526a8f0690d97548169",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20251112090540id_/http://portal.iphan.gov.br/uploads/ckfinder/arquivos/Dossi-%20Matrizes%20do%20Samba.pdf"
  },
  "http://unb.revistaintercambio.net.br/24h/pessoa/temp/anexo/1003/1335/2147.pdf": {
   "arquivo": "0785c0b1-unb.revistaintercambio.net.br_24h_pessoa_temp_anexo_1003_1335_2147.pdf",
@@ -63,9 +84,16 @@
  },
  "http://www.ao.com.br/download/urutau.pdf": {
   "arquivo": "92e140ab-www.ao.com.br_download_urutau.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-21T07:37Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20201221144014",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 862479,
+  "sha256": "941f0cff2d18e0fb23ed3b7e86044d1d32ea8ff0ebb4e5bdadb380f7c07bbd49",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20201221144014id_/http://www.ao.com.br/download/urutau.pdf"
  },
  "http://www.aprh.pt/rh/pdf/v37n1-divulgacao-1.pdf": {
   "arquivo": "41d36de9-www.aprh.pt_rh_pdf_v37n1-divulgacao-1.pdf",
@@ -73,7 +101,7 @@
  },
  "http://www.bahia-principe.com/idc/recursos_web/excursoesHoteis/idioma4/Jamaica.pdf": {
   "arquivo": "625ec14a-www.bahia-principe.com_idc_recursos_web_excursoesHoteis_idioma4_Jamaica.pdf",
-  "data": "2026-12-21T02:10Z",
+  "data": "2026-12-21T07:37Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -187,12 +215,7 @@
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/10/apuracao/2018/justificativa.pdf": {
   "arquivo": "27aae3f6-www.carnavalpaulistano.com.br_conteudo_escola_10_apuracao_2018_justificativa.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": 200,
-  "bytes": 26350778,
-  "sha256": "0bc84b9af6291725d42c4c8d7539ba991094a23733fb545973fb7b6d59f8c377",
-  "tipo": "application/pdf",
-  "final": "http://www.carnavalpaulistano.com.br/conteudo/escola/10/apuracao/2018/justificativa.pdf"
+  "status": "já salvo"
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/11/apuracao/2008/justificativa.pdf": {
   "arquivo": "259ad3ec-www.carnavalpaulistano.com.br_conteudo_escola_11_apuracao_2008_justificativa.pdf",
@@ -292,12 +315,7 @@
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/14/apuracao/2015/justificativa.pdf": {
   "arquivo": "4b1f3de7-www.carnavalpaulistano.com.br_conteudo_escola_14_apuracao_2015_justificativa.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": 200,
-  "bytes": 14246999,
-  "sha256": "13775faf9393619a8a11c953293022de047349b323c894f3b84a221e91983430",
-  "tipo": "application/pdf",
-  "final": "http://www.carnavalpaulistano.com.br/conteudo/escola/14/apuracao/2015/justificativa.pdf"
+  "status": "já salvo"
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/14/apuracao/2016/justificativa.pdf": {
   "arquivo": "c0ac8ab0-www.carnavalpaulistano.com.br_conteudo_escola_14_apuracao_2016_justificativa.pdf",
@@ -465,12 +483,7 @@
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/19/apuracao/2018/justificativa.pdf": {
   "arquivo": "741fff78-www.carnavalpaulistano.com.br_conteudo_escola_19_apuracao_2018_justificativa.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": 200,
-  "bytes": 25642541,
-  "sha256": "6428ee260ea678667c88a65f34225c7f0795a6e2c6c5581f431487c2c49595cd",
-  "tipo": "application/pdf",
-  "final": "http://www.carnavalpaulistano.com.br/conteudo/escola/19/apuracao/2018/justificativa.pdf"
+  "status": "já salvo"
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/19/apuracao/2025/justificativa.pdf": {
   "arquivo": "9d2c3105-www.carnavalpaulistano.com.br_conteudo_escola_19_apuracao_2025_justificativa.pdf",
@@ -830,12 +843,7 @@
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/76/apuracao/2020/justificativa.pdf": {
   "arquivo": "3b7551d9-www.carnavalpaulistano.com.br_conteudo_escola_76_apuracao_2020_justificativa.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": 200,
-  "bytes": 13006753,
-  "sha256": "732d637a745469d2c8cd9297e2452d46fe62d768650ef2088c97eb8b8f4a3559",
-  "tipo": "application/pdf",
-  "final": "http://www.carnavalpaulistano.com.br/conteudo/escola/76/apuracao/2020/justificativa.pdf"
+  "status": "já salvo"
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/76/apuracao/2022/justificativa.pdf": {
   "arquivo": "f93473eb-www.carnavalpaulistano.com.br_conteudo_escola_76_apuracao_2022_justificativa.pdf",
@@ -939,31 +947,45 @@
  },
  "http://www.cult.ufba.br/enecul2005/AyeskaPaulafreitas.pdf": {
   "arquivo": "0bb49984-www.cult.ufba.br_enecul2005_AyeskaPaulafreitas.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-21T07:37Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20260312170051",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 290902,
+  "sha256": "6ea7e2183a51216af791b27b13f009f44e477229b8d700b015c15bd759f23feb",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20260312170051id_/http://www.cult.ufba.br/enecul2005/AyeskaPaulafreitas.pdf"
  },
  "http://www.dan.unb.br/images/doc/Dissertacao_260.pdf": {
   "arquivo": "f1763644-www.dan.unb.br_images_doc_Dissertacao_260.pdf",
-  "data": "2026-12-21T02:10Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-21T07:38Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20220422170731",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 10667483,
+  "sha256": "ac2c8e3796cbba99831ec1e35105cf156c9e33e459fc87b5c6338cdc1d884a25",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20220422170731id_/http://www.dan.unb.br/images/doc/Dissertacao_260.pdf"
  },
  "http://www.fw.uri.br/publicacoes/literaturaemdebate/artigos/arld08.pdf": {
   "arquivo": "afe7f845-www.fw.uri.br_publicacoes_literaturaemdebate_artigos_arld08.pdf",
-  "data": "2026-12-21T02:10Z",
+  "data": "2026-12-21T07:38Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://www.historialivre.com/antiga/importancia_dos_rios.pdf": {
   "arquivo": "136514f2-www.historialivre.com_antiga_importancia_dos_rios.pdf",
-  "data": "2026-12-21T02:10Z",
+  "data": "2026-12-21T07:38Z",
   "status": 522,
   "erro": "<none>"
  },
  "http://www.ilea.ufrgs.br/episteme/portal/pdf/numero20/episteme20_artigo_marshall.pdf": {
   "arquivo": "2e2e71ef-www.ilea.ufrgs.br_episteme_portal_pdf_numero20_episteme20_artigo_marshall.pdf",
-  "data": "2026-12-21T02:11Z",
+  "data": "2026-12-21T07:41Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
@@ -973,19 +995,19 @@
  },
  "http://www.labpac.faed.udesc.br/e%20festa%20de%20boi_izaura%20lila%20l%20ribeiro.pdf": {
   "arquivo": "90991c24-www.labpac.faed.udesc.br_e_20festa_20de_20boi_izaura_20lila_20l_20ribeiro.pdf",
-  "data": "2026-12-21T02:11Z",
+  "data": "2026-12-21T07:42Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://www.lusanova.com.br/share/files/Europa%202016/Ex%C3%B3ticos/40-41.pdf": {
   "arquivo": "2f11b8cb-www.lusanova.com.br_share_files_Europa_202016_Ex_C3_B3ticos_40-41.pdf",
-  "data": "2026-12-21T02:12Z",
+  "data": "2026-12-21T07:51Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://www.memoria.uff.br/images/documentos/primeiros_tempos/panorama_social-19001930.pdf": {
   "arquivo": "0156c1eb-www.memoria.uff.br_images_documentos_primeiros_tempos_panorama_social-19001930.pdf",
-  "data": "2026-12-21T02:12Z",
+  "data": "2026-12-21T07:51Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -995,31 +1017,38 @@
  },
  "http://www.museudamusicaitu.com.br/download/mostras/07.pdf": {
   "arquivo": "037a302a-www.museudamusicaitu.com.br_download_mostras_07.pdf",
-  "data": "2026-12-21T02:12Z",
+  "data": "2026-12-21T07:52Z",
   "status": 302,
   "erro": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
  "http://www.realp.unb.br/jspui/bitstream/10482/34851/1/2018_MirianMarquesRechetnicou.pdf": {
   "arquivo": "00e2aa09-www.realp.unb.br_jspui_bitstream_10482_34851_1_2018_MirianMarquesRechetnicou.pdf",
-  "data": "2026-12-21T02:12Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-21T07:52Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20240521202357",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 3845611,
+  "sha256": "ba9fe1be9ff50d5e69feaeacecd434cf37c0a025993a677dd1dbbfe606f6a8a9",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20240521202357id_/http://www.realp.unb.br/jspui/bitstream/10482/34851/1/2018_MirianMarquesRechetnicou.pdf"
  },
  "http://www.repositorio.ufc.br/bitstream/riufc/6267/1/2013_dis_jljsoares.pdf": {
   "arquivo": "9bb09378-www.repositorio.ufc.br_bitstream_riufc_6267_1_2013_dis_jljsoares.pdf",
-  "data": "2026-12-21T02:12Z",
+  "data": "2026-12-21T07:52Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://www.scielo.br/pdf/tem/v21n37/1413-7704-tem-21-37-00022.pdf": {
   "arquivo": "f355095a-www.scielo.br_pdf_tem_v21n37_1413-7704-tem-21-37-00022.pdf",
-  "data": "2026-12-21T02:14Z",
+  "data": "2026-12-21T08:01Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://www.smarcos.br/novoportal/images/stories/revista_psyche/19artigovidille.pdf": {
   "arquivo": "726eaeb3-www.smarcos.br_novoportal_images_stories_revista_psyche_19artigovidille.pdf",
-  "data": "2026-12-21T02:14Z",
+  "data": "2026-12-21T08:01Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -1029,19 +1058,33 @@
  },
  "http://www.uece.br/mpgnt/dmdocuments/MARQUES,T.M.P.pdf": {
   "arquivo": "637092d8-www.uece.br_mpgnt_dmdocuments_MARQUES_T.M.P.pdf",
-  "data": "2026-12-21T02:15Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-21T08:10Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20191001035456",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 5480865,
+  "sha256": "d266ba64eae49f1cc1bb3b403d730d90102bdd83fc6a5d64792d6e81e7c6ebe2",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20191001035456id_/http://www.uece.br/mpgnt/dmdocuments/MARQUES,T.M.P.pdf"
  },
  "http://www.ufjf.br/darandina/files/2010/01/artigo17.pdf": {
   "arquivo": "32c9758d-www.ufjf.br_darandina_files_2010_01_artigo17.pdf",
-  "data": "2026-12-21T02:15Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-21T08:11Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20220422184321",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 73413,
+  "sha256": "d944e78571180653e2d0672c7bfe65e5dd5343020760a7c7480b76296d69a0af",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20220422184321id_/http://www.ufjf.br/darandina/files/2010/01/artigo17.pdf"
  },
  "http://www.unicap.br/tede/tde_arquivos/5/TDE-2010-08-13T111852Z340/Publico/dissertacao_antonio_ivemar.pdf": {
   "arquivo": "d8c2da95-www.unicap.br_tede_tde_arquivos_5_TDE-2010-08-13T111852Z340_Publico_dissertacao_antonio_ivemar.pdf",
-  "data": "2026-12-21T02:15Z",
+  "data": "2026-12-21T08:11Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1059,13 +1102,13 @@
  },
  "https://anpuh.org.br/uploads/anais-simposios/pdf/201901/1548772004_221487887fd1a9c02a9ef7815d2c83e8.pdf": {
   "arquivo": "841b8219-anpuh.org.br_uploads_anais-simposios_pdf_201901_1548772004_221487887fd1a9c02a9ef7815d2c83e8.pdf",
-  "data": "2026-12-21T02:15Z",
+  "data": "2026-12-21T08:11Z",
   "status": 404,
   "erro": "Not Found"
  },
  "https://cpdoc.fgv.br/sites/default/files/verbetes/primeirarepublica/REVOLTA%20DA%20ARMADA.pdf": {
   "arquivo": "e847da3b-cpdoc.fgv.br_sites_default_files_verbetes_primeirarepublica_REVOLTA_20DA_20ARMADA.pdf",
-  "data": "2026-12-21T02:15Z",
+  "data": "2026-12-21T08:11Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1075,7 +1118,7 @@
  },
  "https://irpcdn.multiscreensite.com/f2cb5335/files/uploaded/DOC%20Mestre%20Vitalino%20%281%29.pdf": {
   "arquivo": "2251d70c-irpcdn.multiscreensite.com_f2cb5335_files_uploaded_DOC_20Mestre_20Vitalino_20_281_29.pdf",
-  "data": "2026-12-21T02:15Z",
+  "data": "2026-12-21T08:11Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1201,13 +1244,13 @@
  },
  "https://repositorio.ufba.br/bitstream/ri/2331/1/CadCRH-2007-393%20CS.pdf": {
   "arquivo": "0b44bd17-repositorio.ufba.br_bitstream_ri_2331_1_CadCRH-2007-393_20CS.pdf",
-  "data": "2026-12-21T02:15Z",
+  "data": "2026-12-21T08:11Z",
   "status": 468,
   "erro": ""
  },
  "https://repositorio.ufc.br/bitstream/riufc/62196/3/2021_tcc_gsborges.pdf": {
   "arquivo": "fd1f38fe-repositorio.ufc.br_bitstream_riufc_62196_3_2021_tcc_gsborges.pdf",
-  "data": "2026-12-21T02:16Z",
+  "data": "2026-12-21T08:11Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -1217,7 +1260,7 @@
  },
  "https://www.laymert.com.br/wp-content/uploads/2015/02/Relato-da-visita-%C3%A0Aldeia-Watoriki-%E2%80%93-festa-da-pupunha.pdf": {
   "arquivo": "4b327f8c-www.laymert.com.br_wp-content_uploads_2015_02_Relato-da-visita-_C3_A0Aldeia-Watoriki-_E2_80_93-festa-da-pupunha.pdf",
-  "data": "2026-12-21T02:17Z",
+  "data": "2026-12-21T08:20Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1231,14 +1274,21 @@
  },
  "https://www.ufmg.br/cienciaparatodos/wp-content/uploads/2012/08/leituraparatodos/e5_30alendaamazonicadeboiuna.pdf": {
   "arquivo": "002193b8-www.ufmg.br_cienciaparatodos_wp-content_uploads_2012_08_leituraparatodos_e5_30alendaamazonicadeboiuna.pdf",
-  "data": "2026-12-21T02:17Z",
+  "data": "2026-12-21T08:20Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "https://www.ufmg.br/revistaufmg/downloads/22/11-Artigo-11-p142-159.pdf": {
   "arquivo": "0215eff7-www.ufmg.br_revistaufmg_downloads_22_11-Artigo-11-p142-159.pdf",
-  "data": "2026-12-21T02:17Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-21T08:20Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20240521070802",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 1048576,
+  "sha256": "555f35c249370db3e45c8eb5bb62d7b73f36d71080fa16b459bb9e61de6aeceb",
+  "tipo": "application/pdf",
+  "final": "https://web.archive.org/web/20240521070802id_/https://www.ufmg.br/revistaufmg/downloads/22/11-Artigo-11-p142-159.pdf"
  }
 }
