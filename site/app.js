@@ -2911,7 +2911,7 @@ function assistirHTML(e, ano) {
   const gp = ((GLOBOPLAY || {})[ano] || {})[e.slug];
   const liga = /^sp/.test(ano) ? "São Paulo" : /^ouro/.test(ano) ? "Série Ouro" : "Rio";
   const q = encodeURIComponent(`desfile completo ${e.nome} ${anoNum(ano)} carnaval ${liga === "Rio" ? "" : liga}`.trim());
-  return `${gp ? `<a class="pill" href="${esc(gp)}" target="_blank" rel="noopener" title="Desfile completo no Globoplay (grátis)">${LOGO_GP} Globoplay</a>` : ""}<a class="pill" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener" title="Procura o desfile completo no YouTube">${LOGO_YT} Desfile no YouTube</a>`;
+  return `${gp ? `<a class="pill" href="${esc(gp)}" target="_blank" rel="noopener" title="Desfile completo no Globoplay (grátis com cadastro)">${LOGO_GP} Globoplay</a>` : ""}<a class="pill" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener" title="Procura o desfile completo no YouTube">${LOGO_YT} Desfile no YouTube</a>`;
 }
 let GLOBOPLAY = null;
 /* logos dos serviços (só para identificar o link; marcas dos respectivos donos) */
