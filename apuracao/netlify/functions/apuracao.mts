@@ -1,3 +1,5 @@
+/* SUBSTITUÍDO por functions/api/aovivo.js e functions/api/tally.js (Cloudflare Pages, no mesmo endereço do site):
+   este serviço no Netlify nunca chegou a ser publicado por falta de créditos. Mantido só como referência. */
 /* Apuração ao vivo do Acervo Carnaval.
    GET  /api/aovivo?ano=2027 (ou sp-2027)  devolve as notas no formato que o site lê (data/<ano>/aovivo.json).
         Fonte principal: o arquivo público de notas que o g1 usa na própria página da apuração (as notas são as da

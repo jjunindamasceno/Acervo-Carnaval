@@ -61,8 +61,9 @@ jobs:
           sleep 20
           home=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "https://$SUB/" || true)
           dado=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "https://$SUB/data/anos.json" || true)
+          api=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "https://$SUB/api/aovivo?ano=2026" || true)
           tipo=$(curl -sI -m 30 "https://$SUB/audio/intro/$(ls site/audio/intro | head -1)" | grep -i '^content-type' | tr -d '\r' || true)
-          printf 'endereco=https://%s/\ninicio=%s\ndados=%s\naudio=%s\nerro=%s\nquando=%s\n' "$SUB" "$home" "$dado" "$tipo" "${ERRO:-}" "$(date -u +%FT%TZ)" > .github/cf-pages.txt
+          printf 'endereco=https://%s/\ninicio=%s\ndados=%s\napuracao_api=%s\naudio=%s\nerro=%s\nquando=%s\n' "$SUB" "$home" "$dado" "$api" "$tipo" "${ERRO:-}" "$(date -u +%FT%TZ)" > .github/cf-pages.txt
           cat .github/cf-pages.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

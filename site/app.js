@@ -2287,10 +2287,10 @@ function ligarBump(desde = 0, agora = false) {
    data/<ano>/aovivo.json, atualizado durante a leitura das notas:
    { aoVivo, atualizado (ISO), encerrado, jurados, regra ("descarte"|"descarte2"|"soma"), quesitos e curtos (na ordem de leitura),
      desempate (índices), fonte, escolas: { slug: { notas: [[notas do 1º quesito lido], [...]] } }, penalidades: { slug: pontos } }
-   Durante a apuração o serviço (apuracao/, no Netlify) lê as notas do arquivo público que o g1 usa na página dele,
+   Durante a apuração o serviço (functions/api/aovivo.js, no Cloudflare Pages) lê as notas do arquivo público que o g1 usa na página dele,
    com o formulário do Tally como reserva. A página consulta a cada 30 s; o gráfico anda até o último quesito lido. Em #/<ano>/ao-vivo, simulação com uma apuração já encerrada. */
 const AV_INTERVALO = 30000;
-const AV_SERVICO = "https://acervo-apuracao.netlify.app/api/aovivo";
+const AV_SERVICO = "https://acervo-carnaval.pages.dev/api/aovivo";  /* functions/api/aovivo.js, no Cloudflare Pages */
 const somaQ = (ns, nj, regra) => {
   if (!ns || !ns.length) return 0;
   const tot = ns.reduce((a, b) => a + b, 0);
