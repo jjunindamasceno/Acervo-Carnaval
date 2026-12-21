@@ -92,5 +92,14 @@
  },
  "noite": "1983-02-13",
  "noiteNome": "Domingo, 13/02/1983",
- "ordem": 2
+ "ordem": 2,
+ "horsConcours": true,
+ "fontesCampos": {
+  "horsConcours": {
+   "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1983",
+   "nome": "Wikipédia",
+   "rotulo": "fonte",
+   "nota": "não foi julgada: apagão na Sapucaí durante o desfile"
+  }
+ }
 }

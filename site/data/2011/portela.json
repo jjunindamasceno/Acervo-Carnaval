@@ -1335,5 +1335,14 @@
  "noite": "domingo",
  "noiteNome": "Domingo",
  "ordem": 3,
- "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-domingo.pdf"
+ "pdf": "https://liesa.org.br/downloads/memoria/outros-carnavais/2011/abre-alas-domingo.pdf",
+ "horsConcours": true,
+ "fontesCampos": {
+  "horsConcours": {
+   "url": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2011",
+   "nome": "Wikipédia",
+   "rotulo": "fonte",
+   "nota": "barracão atingido pelo incêndio na Cidade do Samba; desfilou sem julgamento"
+  }
+ }
 }
