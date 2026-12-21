@@ -16,7 +16,7 @@ def coleta(site):
     def walk(x):
         if isinstance(x, dict): [walk(v) for v in x.values()]
         elif isinstance(x, list): [walk(v) for v in x]
-        elif isinstance(x, str) and re.match(r"https?://", x): us.add(x.split("#")[0].strip())
+        elif isinstance(x, str) and re.match(r"https?://", x): us.add(x.split("#")[0].strip().rstrip(".,;"))
     for f in glob.glob(os.path.join(site, "data", "**", "*.json"), recursive=True):
         if f.endswith("audio.json"): continue
         try: walk(json.load(open(f, encoding="utf-8")))
