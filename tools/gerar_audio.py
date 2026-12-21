@@ -25,7 +25,8 @@ OUT_DIR = os.environ.get("AUDIO_OUT"); BASE = os.environ.get("AUDIO_BASE")
 
 def secoes(d):
     sin = d["sinopse"] or d["historico"]
-    return [("sinopse", sin), ("justificativa", d["justificativa"]), ("justSamba", d["samba"]["justificativa"])]
+    hist = d["historico"] if d["sinopse"] else []  # histórico só tem botão próprio quando há sinopse
+    return [("sinopse", sin), ("justificativa", d["justificativa"]), ("justSamba", d["samba"]["justificativa"]), ("historico", hist)]
 
 idx = json.load(open(os.path.join(data_dir, "index.json")))
 for noite in idx["noites"]:
@@ -37,7 +38,7 @@ for noite in idx["noites"]:
                 nome = f"{ANO}-{e['slug']}-{sec}.mp3"
                 out_rel, out = BASE + nome, os.path.join(OUT_DIR, nome)
                 feito = manifest.get(e["slug"], {}).get(sec, {})
-                if feito.get("voz") == VOZ and feito.get("src"): continue  # já existe (em qualquer release)
+                if feito.get("voz") == VOZ and feito.get("src") and len(feito.get("marks", [])) == len(paras): continue  # já existe (em qualquer release)
             else:
                 out_rel = f"audio/{ANO}/{e['slug']}/{sec}.mp3"
                 out = os.path.join(SITE, out_rel)

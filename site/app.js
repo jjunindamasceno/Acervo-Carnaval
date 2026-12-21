@@ -2825,7 +2825,7 @@ function pSinopse(e) {
   <div class="sec-head"><h2>${e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto do enredo" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : (e.web ? colabBox(e, "a sinopse") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`)}</div>
   ${sin === e.historico ? autoriaHTML(e) : ""}${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}
-  ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2></div>
+  ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir histórico")}</div></div>
     <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${autoriaHTML(e)}${source(e, e.paginas.historico)}` : ""}`;
 }
 function pJust(e) {
