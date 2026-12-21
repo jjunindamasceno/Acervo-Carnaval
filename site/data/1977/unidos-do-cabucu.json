@@ -28,7 +28,7 @@
    "Compositores: Waldir Prateado"
   ],
   "autores": "Waldir Prateado",
-  "interprete": "",
+  "interprete": "Beto",
   "letra": [
    "Vamos cantar",
    "Os jesuítas e os índios do Brasil",
@@ -89,5 +89,11 @@
  },
  "noite": "1977-02-20",
  "noiteNome": "Domingo, 20/02/1977",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas De Enredo Das Escolas De Samba Do Grupo 1 - Carnaval 1977",
+   "url": "https://www.discogs.com/release/5785631-Various-Sambas-De-Enredo-Das-Escolas-De-Samba-Do-Grupo-1-Carnaval-1977"
+  }
+ }
 }

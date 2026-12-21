@@ -29,7 +29,7 @@
    "Compositores: Nelson Coelho/ Roberto Lindolfo/ Ditão"
   ],
   "autores": "Nelson Coelho/ Roberto Lindolfo/ Ditão",
-  "interprete": "",
+  "interprete": "Dom Marcos",
   "letra": [
    "Na terra do churrasco",
    "E chimarrão",
@@ -95,5 +95,11 @@
  },
  "noite": "1984-03-04",
  "noiteNome": "Domingo, 04/03/1984",
- "ordem": 2
+ "ordem": 2,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas De Enredo Das Escolas De Samba 1º Grupo - Carnaval S. Paulo 84",
+   "url": "https://www.discogs.com/release/23320526-Various-Sambas-De-Enredo-Das-Escolas-De-Samba-1º-Grupo-Carnaval-S-Paulo-84"
+  }
+ }
 }

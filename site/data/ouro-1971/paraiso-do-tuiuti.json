@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Sirley",
   "letra": [
    "Rio, a natureza",
    "Beleza te ofertou",
@@ -80,5 +80,11 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 10
+ "ordem": 10,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas-Enrêdo - 1971 - 2º Grupo",
+   "url": "https://www.discogs.com/release/22787138-Various-Sambas-Enrêdo-1971-2º-Grupo"
+  }
+ }
 }

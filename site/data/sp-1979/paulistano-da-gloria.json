@@ -27,7 +27,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Geraldo Filme",
   "letra": [
    "Um preto velho contou",
    "O Brasil era imperial",
@@ -87,5 +87,11 @@
  },
  "noite": "1979-02-25",
  "noiteNome": "Domingo, 25/02/1979",
- "ordem": 3
+ "ordem": 3,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas De Enredo Das Escolas De Samba Do Grupo I De São Paulo (UESP)",
+   "url": "https://www.discogs.com/release/15520126-Various-Sambas-De-Enredo-Das-Escolas-De-Samba-Do-Grupo-I-De-São-Paulo-UESP"
+  }
+ }
 }

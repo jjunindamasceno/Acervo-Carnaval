@@ -28,7 +28,7 @@
    "Compositores: Walter de Oliveira"
   ],
   "autores": "Walter de Oliveira",
-  "interprete": "",
+  "interprete": "Silvio",
   "letra": [
    "Com plenitude em meus desvarios",
    "Eu vou agora relatar",
@@ -87,5 +87,11 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas-Enrêdo - 1971 - 2º Grupo",
+   "url": "https://www.discogs.com/release/22787138-Various-Sambas-Enrêdo-1971-2º-Grupo"
+  }
+ }
 }

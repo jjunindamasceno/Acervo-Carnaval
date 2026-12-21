@@ -3,7 +3,7 @@ name: Notícias do dia
 # para a notícia original) em site/data/noticias.json e republica o site.
 on:
   schedule:
-    - cron: "47 11 * * *"   # todos os dias, 8h47 em Brasília
+    - cron: "0 16 * * *"   # todos os dias, 13h em Brasília
   workflow_dispatch:
 permissions:
   contents: write

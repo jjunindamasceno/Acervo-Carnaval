@@ -12,6 +12,10 @@ import json, os, re, sys, unicodedata, glob
 
 D = "site/data"
 APLICA = "--aplica" in sys.argv
+# Conferidos à mão e deixados de fora: "As Gatas" é coro feminino citado em vários discos de 1976 (não é o intérprete
+# oficial de cada escola), "Coro da Escola" não é nome de intérprete, e o samba do Império do Cambuci 1978 não bate com o enredo.
+EXCLUI = {("ouro-1976", "imperio-do-maranga"), ("ouro-1976", "independentes-do-zumbi"), ("ouro-1976", "unidos-da-tijuca"),
+          ("ouro-1978", "sao-clemente"), ("sp-1978", "imperio-do-cambuci")}
 
 def sa(s):
     return "".join(c for c in unicodedata.normalize("NFD", s or "") if unicodedata.category(c) != "Mn").lower()
@@ -103,7 +107,7 @@ def main():
         ok = r["sim"] >= 0.34
         st = "OK" if ok and not atual else ("igual" if sa(atual) == sa(r["interprete"]) else ("já tem: " + atual if atual else "DUVIDA (samba não bate com o enredo)"))
         linhas.append(f"{r['a']:12} {r['s']:34} {r['interprete']:40} sim={r['sim']:.2f} {st}\n    acervo: {r['enredo'][:90]}\n    disco:  {r['faixa'][:90]}  [{r['disco'][:70]}] {r['url']}")
-        if ok and not atual: aplicar.append(r)
+        if ok and not atual and (r["a"], r["s"]) not in EXCLUI: aplicar.append(r)
     os.makedirs("tools/revisao/discogs", exist_ok=True)
     open("tools/revisao/discogs/cruzamento.txt", "w").write("\n".join(linhas) + "\n")
     print(len(achados), "faixas ligadas a desfiles;", len(aplicar), "intérpretes novos aplicáveis")

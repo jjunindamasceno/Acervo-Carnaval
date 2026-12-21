@@ -28,7 +28,7 @@
    "Compositores: Afoxê"
   ],
   "autores": "Afoxê",
-  "interprete": "",
+  "interprete": "Mané Da Viola",
   "letra": [
    "Quem canta seus males espanta",
    "Diz um dito popular",
@@ -82,5 +82,11 @@
  },
  "noite": "1978-02-05",
  "noiteNome": "Domingo, 05/02/1978",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas-Enredo De São Paulo - Carnaval De 1978",
+   "url": "https://www.discogs.com/release/15517888-Various-Sambas-Enredo-De-São-Paulo-Carnaval-De-1978"
+  }
+ }
 }

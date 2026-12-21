@@ -26,7 +26,7 @@
  "samba": {
   "ficha": [],
   "autores": "",
-  "interprete": "",
+  "interprete": "Murilão",
   "letra": [],
   "notas": [],
   "justificativa": []
@@ -51,5 +51,11 @@
  },
  "noite": "1979-02-25",
  "noiteNome": "Domingo, 25/02/1979",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas De Enredo Das Escolas De Samba Do Grupo I De São Paulo (UESP)",
+   "url": "https://www.discogs.com/release/15520126-Various-Sambas-De-Enredo-Das-Escolas-De-Samba-Do-Grupo-I-De-São-Paulo-UESP"
+  }
+ }
 }

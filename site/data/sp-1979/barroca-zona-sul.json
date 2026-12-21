@@ -28,7 +28,7 @@
    "Compositores: João Mota/ Batucada/ Cláudio"
   ],
   "autores": "João Mota/ Batucada/ Cláudio",
-  "interprete": "",
+  "interprete": "João Mota",
   "letra": [
    "Viva a colombina",
    "Viva o pierrot (ôôôô)",
@@ -85,5 +85,11 @@
  },
  "noite": "1979-02-25",
  "noiteNome": "Domingo, 25/02/1979",
- "ordem": 11
+ "ordem": 11,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas De Enredo Das Escolas De Samba Do Grupo I De São Paulo (UESP)",
+   "url": "https://www.discogs.com/release/15520126-Various-Sambas-De-Enredo-Das-Escolas-De-Samba-Do-Grupo-I-De-São-Paulo-UESP"
+  }
+ }
 }

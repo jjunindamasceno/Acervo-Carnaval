@@ -28,7 +28,7 @@
    "Compositores: Silvio Modesto"
   ],
   "autores": "Silvio Modesto",
-  "interprete": "",
+  "interprete": "Armando Daguer",
   "letra": [
    "Ao despontar na passarela",
    "Barroca traz pra esse carnaval",
@@ -91,5 +91,11 @@
  },
  "noite": "1977",
  "noiteNome": "Escolas (em ordem de classificação)",
- "ordem": null
+ "ordem": null,
+ "fontesCampo": {
+  "interprete": {
+   "fonte": "Discogs: Sambas Enredo De São Paulo",
+   "url": "https://www.discogs.com/release/15094411-Various-Sambas-Enredo-De-São-Paulo"
+  }
+ }
 }
