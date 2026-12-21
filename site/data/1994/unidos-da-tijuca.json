@@ -533,5 +533,9 @@
   "paginaFinal": 81,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
  },
- "_livroVence": true
+ "_livroVence": true,
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Sylvio Cunha",
+  "pagina": 62
+ }
 }

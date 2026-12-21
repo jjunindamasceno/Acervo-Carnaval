@@ -493,5 +493,9 @@
   "paginaFinal": 211,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
  },
- "_livroVence": true
+ "_livroVence": true,
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Alex Varela e Alexandre Louzada",
+  "pagina": 172
+ }
 }

@@ -655,5 +655,9 @@
   "paginaFinal": 39,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
  },
- "_livroVence": true
+ "_livroVence": true,
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Hiram Araújo, Vicente Datolli e Ricardo Cravo Albim",
+  "pagina": 8
+ }
 }

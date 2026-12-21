@@ -391,5 +391,9 @@
   "paginaFinal": 201,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
  },
- "_livroVence": true
+ "_livroVence": true,
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Paulo Barros e Consultores da Casa da Ciência da Universidade Federal do Rio de Janeiro",
+  "pagina": 158
+ }
 }

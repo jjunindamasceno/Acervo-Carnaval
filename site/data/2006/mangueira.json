@@ -625,5 +625,9 @@
   "paginaFinal": 107,
   "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
  },
- "_livroVence": true
+ "_livroVence": true,
+ "autoriaTexto": {
+  "texto": "Autor(es) da sinopse, na ficha técnica: Osvaldo Martins e Max Lopes",
+  "pagina": 74
+ }
 }
