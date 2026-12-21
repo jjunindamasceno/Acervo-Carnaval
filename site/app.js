@@ -1516,12 +1516,24 @@ function resultadoHTML(ap0, idx, fotos) {
 /* ---------- títulos de uma escola ---------- */
 /* fotos do pavilhão enviadas para escolas sem bandeira no acervo */
 const PAVILHAO_IMG = { "brasil-de-santos": "fotos/acervo/brasil-de-santos/pavilhao.webp", "primeira-do-itaim-paulista": "fotos/acervo/primeira-do-itaim-paulista/pavilhao.webp" };
+/* ficha da escola: idade, fundação e madrinha (data/fundacao.json, com fonte); campo sem fonte não aparece */
+function fichaEscola(f) {
+  if (!f || !(f.f || f.m)) return "";
+  const hoje = new Date(); let idade = "";
+  if (f.f) { const [a, m, d] = f.f.split("-").map(Number); let n = hoje.getFullYear() - a;
+    if (m && d && (hoje.getMonth() + 1 < m || (hoje.getMonth() + 1 === m && hoje.getDate() < d))) n--;
+    idade = m && d ? `${n} ${n === 1 ? "ano" : "anos"}` : `${n - 1} ou ${n} anos`; }
+  const MES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+  const data = f.f ? (() => { const [a, m, d] = f.f.split("-").map(Number); return d ? `${d}${d === 1 ? "º" : ""} de ${MES[m - 1]} de ${a}` : m ? `${MES[m - 1]} de ${a}` : String(a); })() : "";
+  return `<dl class="tit-ficha">${f.f ? `<div><dt>Idade</dt><dd>${idade}</dd></div><div><dt>Fundação</dt><dd>${data}</dd></div>` : ""}${f.m ? `<div><dt>Madrinha</dt><dd>${esc(f.m)}</dd></div>` : ""}</dl>`;
+}
 async function renderTitulos(slug, anos, cid) {
   /* #/escola/<slug>/sp ou /rj escolhe a cidade; sem isso, vale a do último ano visitado */
   if (cid === "sp" && !SPde(year)) year = anos.filter(a => /^sp-\d{4}$/.test(a)).filter(a => +anoNum(a) <= new Date().getFullYear()).pop();
   if (cid === "rj" && SPde(year)) year = anos.filter(a => /^\d{4}$/.test(a)).filter(a => +a <= new Date().getFullYear()).pop();
   const SP = cidadeDoAno().slug === "sp";
-  const [tit, imgs, idx, hist] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`), getJSON(`data/historico-${SP ? "sp" : "rj"}.json`).catch(() => ({}))]);
+  const [tit, imgs, idx, hist, fundAll] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`), getJSON(`data/historico-${SP ? "sp" : "rj"}.json`).catch(() => ({})), getJSON("data/fundacao.json").catch(() => ({}))]);
+  const fund = ((fundAll || {})[SP ? "sp" : "rj"] || {})[slug];
   let info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
   const desfilouNoAno = !!info;  /* o link "Enredo de <ano>" só aparece se a escola desfilou no ano escolhido */
   for (const a of anos.slice().reverse()) {
@@ -1564,6 +1576,7 @@ async function renderTitulos(slug, anos, cid) {
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
       <p class="tit-conta">${lista.length ? `${lista.length} ${lista.length === 1 ? "título" : "títulos"} ${SP ? "no carnaval paulistano" : "no carnaval carioca"}` : `Ainda sem títulos na primeira divisão do carnaval ${SP ? "paulistano" : "carioca"}`}</p>
+      ${fichaEscola(fund)}
       ${escolaAtiva(hl) ? `<a class="quadra pill" href="${linkQuadra(info.nome, SP ? "São Paulo" : "Rio de Janeiro")}" target="_blank" rel="noopener">${ICO_PINO} Quadra no mapa</a>` : ""}</div>
     </div>
     ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" alt="Pavilhão da ${esc(info.nome)}"><figcaption>Pavilhão</figcaption></figure>` : ""}
