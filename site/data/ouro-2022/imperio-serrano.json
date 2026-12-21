@@ -26,8 +26,7 @@
  "samba": {
   "ficha": [
    "Autores: Paulo Cesar Feital, Henrique Hoffmann, Andinho Samara STS, André do Posto 7, Jefferson Oliveira e Ronaldo Fininho",
-   "Intérprete: Nêgo",
-   "Observação: Os créditos divergem entre as fontes. A Wikipédia lista Paulo César Feital, Henrique Hoffmann, Andinho Samara, Ronaldo Nunes, Igor Fininho, Jefferson Oliveira, STS, Rafael Gigante, Vinicius Ferreira e André do Posto 7."
+   "Intérprete: Nêgo"
   ],
   "autores": "Paulo Cesar Feital, Henrique Hoffmann, Andinho Samara STS, André do Posto 7, Jefferson Oliveira e Ronaldo Fininho",
   "interprete": "Nêgo",
@@ -109,7 +108,8 @@
   "compositores": {
    "url": "https://www.sambariocarnaval.com/index.php?sambando=imperio2021",
    "nome": "Sambario / Carnavalesco / Wikipédia",
-   "rotulo": "fonte"
+   "rotulo": "fonte",
+   "nota": "Créditos conforme o Sambario (escolha editorial do acervo; outras fontes divergem)."
   }
  }
 }
