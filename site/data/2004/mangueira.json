@@ -13,8 +13,25 @@
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
- "paginas": {},
- "historico": [],
+ "paginas": {
+  "historico": 193
+ },
+ "historico": [
+  "O brilho do ouro um dia acabou. O tempo se foi, o caminho ficou. Pra testemunhar, sem medo de errar, que a fibra mineira é também imortal, a vida renasce, do sonho acordada, na paisagem encantada da Estrada Real. Mangueira percorre essa rota da História e traz pra avenida seu canto de glória.",
+  "Em cada curva do caminho, uma lembrança do passado. Mineiramente, de mansinho, eu vou dando meu recado. Sem alarde, sapatinho, que o barroco é rebuscado — e o patrimônio está tombado. Bendito tombamento, que guardou o tesouro pra quem queira visitar o ciclo do ouro. A ficha caiu: quem não conhece Minas desconhece o Brasil.",
+  "Estrada do sonho, da ambição e do poder, até hoje é real, em tudo igual ao que o Brasil queria ser.",
+  "Jóia rara da coroa, vai beijando a terra boa onde foi a pioneira. Sobe lenta, desce ligeira, serpenteia as montanhas e invade as entranhas da alma brasileira.",
+  "Se engana quem pensa que o fausto acabou e a vida presente virou conformismo. A estrada que um dia o ouro escoou é a mesma que hoje está cheia de gente trazendo riqueza fazendo turismo. É o ouro que volta e visita o passado naquele rincão. É como se o tempo, por ter-se ausentado, pedisse perdão.",
+  "Não falta personagem nessa longa viagem. Índio, escravo e garimpeiro, mais poeta, inconfidente e tropeiro. Gente que não acaba mais, escrevendo a história das minas gerais. Cada qual com sua crença, seu desejo ou seu pecado - num vai e vem de doido, pela estrada do eldorado.",
+  "E quanto lugar bonito brotou do chão nas Alterosas com os grandes veios de ouro e de pedras preciosas! Vila Rica, poderosa, era o centro da agitação. Hoje chama Ouro Preto e mantém a tradição. Que dizer de outras tantas, como a velha Sabará, ou da bela Diamantina, do famoso JK! São tantas, e tão bonitas, que eu não quero ir embora. Só se for pra ir morar em São João ou Juiz de Fora.",
+  "São Lourenço, Cambuquira, Caxambu, água pura que os males cura, essa nunca vai se acabar. Deste solo sai riqueza que não para de jorrar.",
+  "Que trem bão essa viagem, essa estrada não é pouca! Se não pega pela vista, me amarra pela boca. Haja fome, meu irmão, que o cardápio é de primeira - e nem falo do feijão que vem com couve mineira. Nem do queijo e da cocada, muito menos ambrosia — que aí é jogo baixo, se provar é covardia. Duvido que alguém resista é da prima da melaça que sai do mesmo alambique com o nome de cachaça. Marvada pinga tem na estrada até o fim do roteiro quando acaba em Parati, que é do Rio de Janeiro.",
+  "Feliz é Mangueira, que faz da beleza da gente mineira o seu carnaval. Feliz é meu samba, que sai pela vida na alegria incontida da Estrada Real.",
+  "Quem nunca foi, quem nunca viu... não sabe tudo, das belezas do Brasil",
+  "O que corta essa estrada é mais que a vista pode alcançar. É a alma de um país inteiro pulsando em solo mineiro e que parece não acabar. Do Brasil tem tudo um pouco, nem que seja um bocadinho. Está na torre de cada igreja, está na obra do Aleijadinho.",
+  "Por isso Mangueira se encanta com a beleza das gerais. Sambando seus males espanta e evoca seus ancestrais. Mas olha em frente, pro presente, e vê no rosto que a gente não quer só olhar pra trás.",
+  "Canta, Minas, a riqueza do Brasil colonial. Canta, Rio de Janeiro o seu mineiro carnaval."
+ ],
  "sinopse": [
   "O brilho do ouro um dia acabou.O tempo se foi, o caminho ficou.Pra testemunhar, sem medo de errar, que a fibra mineira é também imortal, a vida renasce, do sonho acordada, na paisagem encantada da Estrada Real. Mangueira percorre essa rota da historia e traz pra avenida seu canto de glória.",
   "Em cada curva do caminho, uma lembrança do passado. mineiramente, de mansinho, eu vou dando meu recado.Sem alarde, sapatinho, o que o barroco e rebuscado - e o patrimônio está tombado. Bendito tombamento, que guardou o tesouro pra quem queira visitar o ciclo está tombado. Bendito tombamento, que guardou o tesouro pra quem queira visitar o ciclo do ouro. A ficha caiu: quem não conhece Minas desconhece Brasil estrada do sonho, da ambição e do poder, ate hoje é real, em tudo igual ao que o Brasil queria ser.",
@@ -115,9 +132,24 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2004 – Estação Primeira de Mangueira",
   "fonteLetra": "da página da escola no Galeria do Samba (2004)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Galeria do Samba, Carnaval de 2004 – Estação Primeira de Mangueira"
+  }
  },
  "noite": "2004-02-22",
  "noiteNome": "Domingo, 22/02/2004",
- "ordem": 6
+ "ordem": 6,
+ "livro": {
+  "arquivo": "2004",
+  "url": "https://drive.google.com/file/d/1Z_tBuC87wxenMcn7scSTKmVmWgty8sJe/view",
+  "drive": "https://drive.google.com/file/d/1Z_tBuC87wxenMcn7scSTKmVmWgty8sJe/view",
+  "paginaInicial": 188,
+  "paginaFinal": 221,
+  "nota": "Transcrição automática (OCR) do livro escaneado; pode conter erros de leitura."
+ },
+ "autoriaTexto": {
+  "texto": "Carnavalesco: Max Lopes. Texto: Osvaldo Martins. Pesquisa: Marcos Roza",
+  "pagina": 194
+ }
 }
