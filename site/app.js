@@ -70,7 +70,7 @@ const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#8a8a8a", "#
 const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
 
 /* ---------- utilidades de texto ---------- */
-const isSub = (p) => p.length < 70 && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
+const isSub = (p) => p.length < 70 && !p.includes("\n") && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
 /* glossários colados num parágrafo só ("Termo – definição; Termo – definição; …") viram um verbete por linha */
 const RX_VERB = /; (?=[A-ZÀ-Ý][^;–—:]{0,40} [–—-] )/;
 const verbetes = (p) => {
@@ -88,7 +88,7 @@ const pdfLink = (esc_, page, label = "PDF original") => esc_.livro && page && (e
   `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
 const source = (e, page, sec) => e.livro && page && !(e.web && sec && e.web.fontes && e.web.fontes[sec]) ?
   `<p class="source">Fonte: ${esc(e.livro.editor || "LIESA")}, <em>${esc(e.livro.titulo || `Livro Abre-Alas ${anoNum(year)}`)}</em>, ${esc(e.nome)}, p. ${page} ${e.livro.digital ? "do PDF" : "do volume escaneado"}. ${esc(e.livro.nota || "")}${e.livro.url || e.livro.drive ? ` <a href="${livroUrl(e, page)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p>` : e.web && sec && e.web.fontes && e.web.fontes[sec] ?
-  `<p class="source">Fonte: ${esc(e.web.fontes[sec])}.</p>` : e.web ?
+  `<p class="source">Fonte: ${esc(e.web.fontes[sec])}.${e.web.links && e.web.links[sec] ? ` <a href="${esc(e.web.links[sec])}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p>` : e.web ?
   `<p class="source">Fonte: ${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
   `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a> · <a href="${copiaIA(e.pdf)}#page=${page || e.paginaInicial}" target="_blank" rel="noopener" title="Se o site da LIESA estiver fora do ar">cópia no Internet Archive</a>.</p>`;
 /* cópia de segurança do PDF no Internet Archive (Wayback Machine): "2id_" abre a captura mais recente, com o arquivo original */
@@ -2868,7 +2868,7 @@ function citarHTML(e, page, sec, tipo) {
     txt = `${autor}. ${obra}. In: ${org}. ${tit}. ${cidade}: ${e.livro.editor || "LIESA"}, ${ano}. p. ${page}.${url ? ` Disponível em: ${url}.` : ""} Acesso em: ${acesso}.`;
     html = `${esc(autor)}. ${esc(obra)}. In: ${esc(org)}. <strong>${esc(tit)}</strong>. ${esc(cidade)}: ${esc(e.livro.editor || "LIESA")}, ${ano}. p. ${page}.${url ? ` Disponível em: ${esc(url)}.` : ""} Acesso em: ${acesso}.`;
   } else if (e.web) {
-    const fonte = (sec && e.web.fontes && e.web.fontes[sec]) || e.web.fonte || `LIESA. Memória – Outros Carnavais ${ano}`, url = e.web.atual || e.web.escola || "";
+    const fonte = (sec && e.web.fontes && e.web.fontes[sec]) || e.web.fonte || `LIESA. Memória – Outros Carnavais ${ano}`, url = (sec && e.web.links && e.web.links[sec]) || e.web.atual || e.web.escola || "";
     txt = `${autor}. ${obra}. ${ano}. Fonte: ${fonte}.${url ? ` Disponível em: ${url}.` : ""} Acesso em: ${acesso}.`;
     html = esc(txt);
   } else if (e.pdf) {
