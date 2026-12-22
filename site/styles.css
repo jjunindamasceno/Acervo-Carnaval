@@ -1383,11 +1383,18 @@ html,body{overflow-x:clip}
 .alb-sh-im{display:grid;place-items:center;min-height:min(52vh,440px);margin:12px 0 0;color:var(--muted);font-size:.9rem}.alb-sh-im img{max-height:min(52vh,440px);max-width:100%;border-radius:14px;box-shadow:0 6px 20px rgba(30,24,12,.22)}.alb-sh .alb-abas{position:static;margin:12px 0 0}.alb-sh [hidden]{display:none}
 /* os dois álbuns: pôsteres na cor de cada carnaval */
 .estante{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:640px;margin:6px auto 0}
-.alb-capa{aspect-ratio:3/4.2;color:#fff;text-decoration:none;border-radius:20px;background:radial-gradient(120% 80% at 50% 0,color-mix(in srgb,var(--capa) 82%,#fff),var(--capa) 60%);transition:transform .25s,box-shadow .25s}
-.alb-fio{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px 10px;text-align:center}
-.alb-capa small{font-size:.78rem;opacity:.85}.alb-capa svg{width:min(66%,160px);height:auto}
-.alb-capa strong{font-family:var(--serif);font-size:clamp(1.4rem,6.4vw,2.1rem);line-height:1.05;letter-spacing:-.01em}
-.alb-capa em{font-style:normal;font-size:.76rem;opacity:.85;font-variant-numeric:tabular-nums}.alb-capa .alb-bar{width:62%;margin:2px 0 0;background:rgba(255,255,255,.25)}.alb-capa .alb-bar i{background:#fff}
+.alb-capa{position:relative;overflow:hidden;aspect-ratio:3/4.2;color:#fff;text-decoration:none;border-radius:20px;background:linear-gradient(color-mix(in srgb,var(--capa) 72%,#000),var(--capa) 55%,color-mix(in srgb,var(--capa) 80%,#fff));transition:transform .25s,box-shadow .25s}
+.alb-fio{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;padding:clamp(16px,5.500vw,30px) 10px 0;text-align:center}
+.alb-capa strong{white-space:nowrap;font-family:var(--serif);font-size:clamp(1.05rem,5.100vw,2.100rem);line-height:1.05;letter-spacing:-.01em}
+.alb-capa em{font-style:normal;font-size:.76rem;opacity:.9;font-variant-numeric:tabular-nums}.alb-capa .alb-bar{width:56%;margin:1px 0 0;height:3px;background:rgba(255,255,255,.25)}.alb-capa .alb-bar i{background:#fff}
+/* a avenida em movimento: no Rio o arco sobe e as faixas da pista correm; no Anhembi os postes crescem e acendem em sequência */
+.av{position:absolute;inset:0;width:100%;height:100%}
+.av-anda{fill:#eeb211;transform-origin:150px 308px;animation:avAnda 1.900s linear infinite}@keyframes avAnda{to{transform:scale(1.5)}}
+.av-sobe{transform-origin:150px 320px;animation:avSobe 1.300s cubic-bezier(.3,.7,.2,1) both}@keyframes avSobe{from{transform:scaleY(0)}}
+.av-poste{transform-origin:106px -31px;animation:avPoste .7s cubic-bezier(.3,1.200,.4,1) both;animation-delay:calc((5 - var(--i))*.12s)}@keyframes avPoste{from{transform:scale(0) rotate(30deg)}}
+.av-luz{fill:#ffe9a8;opacity:.2;animation:avLuz 3.600s ease-in-out infinite;animation-delay:calc(.9s + (5 - var(--i))*.22s)}@keyframes avLuz{0%,55%,100%{opacity:.16}18%{opacity:.75}}
+.av-risca{transform-origin:150px 420px;animation:avSobe 1s .2s ease-out both}
+@media (prefers-reduced-motion:reduce){.av *{animation:none!important}}
 @media (hover:hover){.alb-capa:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,24,12,.22)}}.alb-capa:active{transform:scale(.98)}
 .alb-cid{border-top:3px solid var(--capa);padding-top:14px;margin-top:34px}.alb-cid:first-child{margin-top:0}.alb-cid h2{font-family:var(--serif);font-size:1.6rem;margin:0}.alb-cid h2 small{font:600 .8rem var(--sans);color:var(--muted);margin-left:6px}.alb-cid h3{font-size:.95rem;margin:20px 0 0;color:var(--muted);font-weight:600}
 .alb-nota{font-size:.8rem;color:var(--muted);text-align:center;margin:26px 0 0}
