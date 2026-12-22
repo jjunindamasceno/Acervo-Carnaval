@@ -389,7 +389,7 @@ async function renderLanding(anos) {
   <section class="cidades academia-entrada album-entrada">
     <a class="cidade-row" href="#/album" style="--cc:#c8102e">
       <span class="cid-txt"><span class="cid-nome">Meu álbum</span><span class="cid-comps"><span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span></span></span>
-      <span class="alb-mini"></span>
+      <span class="alb-mini" aria-hidden="true">${[["rj", "Rio"], ["sp", "SP"]].map(([k, t]) => `<i style="--capa:${ALB_LIVRO[k].cor}">${k === "rj" ? avenidaRio() : avenidaSP()}<b>${t}</b></i>`).join("")}</span>
     </a>
   </section>
   <h2 class="label inicio-sec acad-sec">Pesquisa</h2>
@@ -551,16 +551,11 @@ function albFig(D, slug, a, colada, legenda, extra = "", num = "") {
     : `<span class="fg-sem">${esc0 ? `<img src="${esc(esc0)}" alt="" loading="lazy" decoding="async">` : `<em>${esc(nome.slice(0, 1))}</em>`}</span>`;
   return `<button type="button" class="fg${colada ? " on" : ""}${arte ? "" : " fg-esc"} ${extra}" data-fig="${esc(slug)}|${esc(a)}" data-n="${num}" style="--k0:${c[0]};--k1:${c[1] || c[0]}" aria-label="${colada ? "Ver figurinha" : "Colar figurinha"}: ${esc(nome)} ${anoNum(a)}"><span class="fg-c"${num ? ` data-n="${num}"` : ""}>${dentro}</span><b>${esc(legenda || nome)}</b></button>`;
 }
-/* leque com as últimas figurinhas (página do álbum e página inicial) */
-const albLeque = (D, vs, n) => { const l = vs.slice(-n); while (l.length < n) l.unshift(null);
-  return `<span class="leque" aria-hidden="true">${l.map((v, i) => { const im = v && (D.imgs[v.a] || {})[v.slug] || {}, arte = im.capaM || im.capa, e = v && D.escudo(v.slug, v.a), c = v ? coresDe(v.slug, (D.H(v.slug, v.a) || {}).co) : [];
-    return `<i class="${v ? "" : "vz"}" style="--i:${i - (n - 1) / 2};${v ? `--k0:${c[0]};--k1:${c[1] || c[0]}` : ""}">${arte ? `<img src="${esc(arte)}" alt="">` : e ? `<img class="e" src="${esc(e)}" alt="">` : ""}</i>`; }).join("")}</span>`; };
 async function albumInicio() {
   const box = document.querySelector(".album-entrada"); if (!box) return;
   const [D, S] = await Promise.all([albDados(), calculaSelos()]), vs = albVistos(D), ok = S.filter(x => x.n >= x.meta).length;
   box.querySelector(".cid-comps").innerHTML = vs.length ? `<span class="cid-comp"><i></i>${vs.length} desfile${vs.length === 1 ? "" : "s"} colado${vs.length === 1 ? "" : "s"}</span><span class="cid-comp"><i></i>${ok} de ${S.length} selos</span>`
     : `<span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span>`;
-  box.querySelector(".alb-mini").innerHTML = albLeque(D, vs, 3);
 }
 /* dois álbuns: um para cada carnaval, com cor e emblema próprios */
 const ALB_LIVRO = { rj: { nome: "Rio de Janeiro", do: "do Rio", cor: "#1f4796", ico: "sapucai", pre: ["", "ouro-"] }, sp: { nome: "São Paulo", do: "de São Paulo", cor: "#a3241d", ico: "anhembi", pre: ["sp-", "sp-a1-"] } };

@@ -1314,13 +1314,12 @@ html,body{overflow-x:clip}
 .alb-topo{margin:12px 0 16px}
 .alb-topo h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.2rem,9vw,3.4rem);line-height:1.02;letter-spacing:-.02em;margin:0 0 8px}
 .alb-topo p{margin:0;color:var(--muted)}
-/* leque das últimas figurinhas */
-.leque{position:relative;display:block;width:230px;height:150px;--w:78px}
-.leque i{position:absolute;left:50%;top:18px;width:var(--w);aspect-ratio:3/4;margin-left:calc(var(--w)/-2);border-radius:7px;border:3px solid #fff;background:linear-gradient(150deg,var(--k0),var(--k1));overflow:hidden;box-shadow:0 4px 12px rgba(30,24,12,.2);transform:translate(calc(var(--i)*48%),calc(var(--i)*var(--i)*4px)) rotate(calc(var(--i)*8deg));display:grid;place-items:center}
-.leque i.vz{background:var(--soft);border:1.5px dashed color-mix(in srgb,var(--muted) 45%,transparent);box-shadow:none}
-.leque img{width:100%;height:100%;object-fit:cover}.leque img.e{width:74%;height:auto;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:50%;padding:3px}
-.alb-mini .leque{width:104px;height:78px;--w:44px}.alb-mini .leque i{top:8px;border-width:2px;border-radius:5px;transition:transform .3s}.alb-mini .leque i.vz{border-width:1.5px}
-@media (hover:hover){.cidade-row:hover .alb-mini .leque i{transform:translate(calc(var(--i)*60%),calc(var(--i)*var(--i)*4px)) rotate(calc(var(--i)*13deg))}}
+/* página inicial: os dois álbuns, Rio e São Paulo, lado a lado e levemente abertos */
+.alb-mini{position:relative;display:block;flex:none;width:116px;height:88px}
+.alb-mini i{position:absolute;top:6px;left:8px;width:55px;aspect-ratio:3/4;border-radius:7px;border:2px solid #fff;overflow:hidden;background:linear-gradient(color-mix(in srgb,var(--capa) 72%,#000),var(--capa) 60%);box-shadow:0 4px 12px rgba(30,24,12,.22);transform:rotate(-6deg);transition:transform .3s}
+.alb-mini i+i{left:auto;right:8px;transform:rotate(6deg)}
+.alb-mini b{position:absolute;inset:7px 0 auto;text-align:center;font:700 .82rem/1 var(--serif);color:#fff}
+@media (hover:hover){.cidade-row:hover .alb-mini i{transform:translateX(-4px) rotate(-10deg)}.cidade-row:hover .alb-mini i+i{transform:translateX(4px) rotate(10deg)}}
 .alb-num{grid-template-columns:repeat(4,1fr)!important}.alb-num dd small{font-size:.55em;color:var(--muted);font-weight:500}
 /* abas do mesmo tamanho */
 .alb-abas{position:sticky;top:calc(66px + env(safe-area-inset-top));z-index:20;display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:4px;margin:18px 0 20px;background:var(--soft);border:1px solid var(--line);border-radius:14px}
