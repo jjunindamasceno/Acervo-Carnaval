@@ -2898,8 +2898,8 @@ function citarHTML(e, page, sec, tipo) {
   return `<div class="citar"><button type="button" class="citar-abre" aria-expanded="false">Como citar (ABNT)</button><div class="abnt" hidden><p>${html}</p><button class="pill abnt-copia" type="button" data-cita="${esc(txt)}">${ICO_COPIA} <span>Copiar</span></button></div></div>`;
 }
 /* sem sinopse: indica uma reportagem sobre o enredo, dizendo que é reportagem */
-const reportagemHTML = e => { const r = e.web && e.web.reportagem;
-  return r ? `<div class="colab reportagem"><h3>A sinopse não foi localizada</h3><p>Para conhecer o enredo, há esta reportagem do ${esc(r.veiculo)} (${esc(r.data)}): <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>. É texto jornalístico, não o texto oficial da escola.</p></div>` : ""; };
+const reportagemHTML = e => { const r = e.web && e.web.reportagem, o = e.web && e.web.original;
+  return (o ? `<div class="colab reportagem"><h3>Este enredo é uma reedição</h3><p>A sinopse do desfile original está no acervo: <a href="#/${esc(o.rota)}/sinopse">${esc(e.nome)} ${esc(o.ano)}</a>. A escola pode adaptar o texto na reedição.</p></div>` : "") + (r ? `<div class="colab reportagem"><h3>A sinopse não foi localizada</h3><p>Para conhecer o enredo, há esta reportagem do ${esc(r.veiculo)} (${esc(r.data)}): <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>. É texto jornalístico, não o texto oficial da escola.</p></div>` : ""); };
 function pSinopse(e) {
   /* livro antigo como fonte principal: se a sinopse veio da web e o livro tem o texto do enredo, o livro vem primeiro */
   if (e.livro && e.historico.length && e.sinopse.length && e.web && e.web.fontes && e.web.fontes.sinopse) return `
