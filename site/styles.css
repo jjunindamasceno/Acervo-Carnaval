@@ -1351,14 +1351,14 @@ html,body{overflow-x:clip}
 :root[data-tema=escuro] .fg:not(.on) .fg-sem{opacity:.34}
 .fg:not(.on) .fg-c::after{content:attr(data-n);position:absolute;right:6px;bottom:6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:var(--paper);border:1px solid var(--line);color:var(--muted);font:600 .68rem/18px var(--sans)}
 .fg b{font-size:.76rem;line-height:1.25;font-weight:600;overflow-wrap:anywhere}.fg:not(.on) b{color:var(--muted);font-weight:500}
-.fg.on .fg-c{border:4px solid #fff;border-radius:8px;background:#fff;box-shadow:0 1px 2px rgba(30,24,12,.22),0 5px 14px rgba(30,24,12,.16);transform:rotate(var(--r))}
+.fg.on .fg-c{border:4px solid #fff;border-radius:8px;background:#fff;box-shadow:0 1px 2px rgba(30,24,12,.22),0 5px 14px rgba(30,24,12,.16)}
 .fg.on .fg-c>img{border-radius:4px}
 .fg.on .fg-sem{background:linear-gradient(150deg,var(--k0) 0 58%,var(--k1) 58.4%);border-radius:4px}
 .fg.on .fg-sem img{width:70%;background:#fff;border-radius:50%;padding:6px;box-shadow:0 2px 8px rgba(0,0,0,.2)}.fg.on .fg-sem em{color:#fff}
 .fg.on .fg-c::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.5) 50%,transparent 58%);transform:translateX(-110%);pointer-events:none}
-@media (hover:hover){.fg.on:hover .fg-c{transform:rotate(0) scale(1.03)}.fg.on:hover .fg-c::after{transform:translateX(110%);transition:transform .7s}.fg:not(.on):hover .fg-c{border-color:var(--ink)}}
+@media (hover:hover){.fg.on:hover .fg-c{transform:scale(1.03)}.fg.on:hover .fg-c::after{transform:translateX(110%);transition:transform .7s}.fg:not(.on):hover .fg-c{border-color:var(--ink)}}
 .fg.cola{animation:fgCola .5s cubic-bezier(.25,1.4,.45,1) backwards}.fg.cola .fg-c::after{animation:fgBrilho .8s .35s ease-out}
-@keyframes fgCola{0%{transform:translateY(-26px) scale(1.35) rotate(9deg);opacity:0}60%{transform:scale(.96);opacity:1}100%{transform:none}}
+@keyframes fgCola{0%{transform:translateY(-26px) scale(1.35);opacity:0}60%{transform:scale(.96);opacity:1}100%{transform:none}}
 @keyframes fgBrilho{to{transform:translateX(110%)}}
 /* o livro: capa dura por baixo, folhas por cima, lombada à esquerda (celular) ou no meio (computador) */
 .livro-cx{position:relative;margin-bottom:22px;scroll-margin-top:calc(130px + env(safe-area-inset-top))}.alb-nav{scroll-margin-top:calc(130px + env(safe-area-inset-top))}

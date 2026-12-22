@@ -541,13 +541,12 @@ async function albDados() {
 }
 /* desfiles marcados que o acervo conhece (ignora chaves antigas) */
 const albVistos = D => todosVistos().filter(v => D.linha(v.slug, v.a));
-const albGiro = (slug, a) => { let h = 7; for (const c of slug + a) h = (h * 31 + c.charCodeAt(0)) % 997; return ((h % 41) / 10 - 2).toFixed(1); };
 function albFig(D, slug, a, colada, legenda, extra = "", num = "") {
   const im = (D.imgs[a] || {})[slug] || {}, h = D.H(slug, a) || {}, c = coresDe(slug, h.co), esc0 = D.escudo(slug, a), nome = D.nome(slug, a);
   const arte = im.capaM || im.capa;
   const dentro = colada && arte ? `<img src="${esc(arte)}" alt="" loading="lazy" decoding="async">`
     : `<span class="fg-sem">${esc0 ? `<img src="${esc(esc0)}" alt="" loading="lazy" decoding="async">` : `<em>${esc(nome.slice(0, 1))}</em>`}</span>`;
-  return `<button type="button" class="fg${colada ? " on" : ""}${arte ? "" : " fg-esc"} ${extra}" data-fig="${esc(slug)}|${esc(a)}" data-n="${num}" style="--r:${albGiro(slug, a)}deg;--k0:${c[0]};--k1:${c[1] || c[0]}" aria-label="${colada ? "Ver figurinha" : "Colar figurinha"}: ${esc(nome)} ${anoNum(a)}"><span class="fg-c"${num ? ` data-n="${num}"` : ""}>${dentro}</span><b>${esc(legenda || nome)}</b></button>`;
+  return `<button type="button" class="fg${colada ? " on" : ""}${arte ? "" : " fg-esc"} ${extra}" data-fig="${esc(slug)}|${esc(a)}" data-n="${num}" style="--k0:${c[0]};--k1:${c[1] || c[0]}" aria-label="${colada ? "Ver figurinha" : "Colar figurinha"}: ${esc(nome)} ${anoNum(a)}"><span class="fg-c"${num ? ` data-n="${num}"` : ""}>${dentro}</span><b>${esc(legenda || nome)}</b></button>`;
 }
 /* leque com as últimas figurinhas (página do álbum e página inicial) */
 const albLeque = (D, vs, n) => { const l = vs.slice(-n); while (l.length < n) l.unshift(null);
