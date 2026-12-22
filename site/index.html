@@ -28,6 +28,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <script>/* tema: escolha salva (dia, leitura, noite) ou o do sistema; aplicado antes de pintar a página */
 (function(){var t=localStorage.getItem("aa.tema");if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro";document.documentElement.dataset.tema=t;})();</script>
+<script>/* convite de instalação do navegador: pode chegar antes do app.js */addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__pedidoInstalar=e})</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -78,6 +79,7 @@
 <main id="app" tabindex="-1"></main>
 <footer class="site-foot">
   <p>Projeto pessoal e acadêmico, sem fins lucrativos. Todo o conteúdo textual e visual pertence às agremiações e às ligas que organizam os desfiles.</p>
+  <p class="foot-instala"><button type="button" class="pill" data-instalar>Adicionar o Acervo à tela inicial</button></p>
   <details class="foot-cred foot-dados"><summary>Meus dados</summary><div class="md-corpo"></div></details>
   <details class="foot-cred"><summary>Fontes e créditos</summary>
   <p><strong>Rio de Janeiro:</strong> <a href="https://liesa.org.br/carnaval/livro-abre-alas.html" target="_blank" rel="noopener">LIESA – Liga Independente das Escolas de Samba do Rio de Janeiro</a>, que publica os Livros Abre-Alas oficiais.<br>

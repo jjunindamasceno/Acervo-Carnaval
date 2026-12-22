@@ -1287,3 +1287,17 @@ html,body{overflow-x:clip}
 .tit-ficha dt{color:var(--muted);font-weight:600}
 .tit-ficha dt::after{content:":"}
 .tit-ficha dd{margin:0}
+
+/* convite para instalar: botão largo e passo a passo */
+.instalar .ins-bt{grid-column:1/-1;justify-content:center;min-height:46px;font-size:.98rem;font-weight:600;width:100%}
+.ins-bt svg,.ins-pi svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.instalar .ins-como{grid-column:1/-1;margin-top:0;font-size:.82rem}
+.instalar .ins-x{align-self:start;min-width:32px;min-height:32px}
+.ins-dlg{max-width:360px;border-radius:22px}
+.ins-cx{text-align:center;padding:6px 4px}.ins-cx img{display:block;margin:0 auto;border-radius:14px;box-shadow:0 4px 14px -4px rgba(0,0,0,.4)}
+.ins-cx h3{margin:12px 0 14px;font-size:1.25rem}
+.ins-cx ol{list-style:none;margin:0 0 18px;padding:0;display:grid;gap:12px;text-align:left}
+.ins-cx li{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;font-size:.98rem;line-height:1.35}
+.ins-cx small{display:block;opacity:.75;margin-top:2px}
+.ins-pi{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in oklch,#2457c5 14%,var(--paper));color:var(--ink)}
+.ins-cx .pill{width:100%;justify-content:center;min-height:46px}

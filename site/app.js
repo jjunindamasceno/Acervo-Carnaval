@@ -666,27 +666,55 @@ function ligaMeusDados() {
     } catch (e) { msg("Este arquivo não é uma cópia do Acervo Carnaval."); }
   });
 }
-/* convite para instalar na tela inicial (vira app: tela cheia, abre mais rápido, funciona sem internet) */
-let pedidoInstalar = null;
-window.addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); pedidoInstalar = ev; document.querySelectorAll("[data-instalar]").forEach(b => { b.hidden = false; }); });
-window.addEventListener("appinstalled", () => { document.querySelectorAll(".instalar").forEach(x => x.remove()); });
+/* convite para instalar na tela inicial (vira app: tela cheia, abre mais rápido, funciona sem internet).
+   Android e computador: o botão abre o aviso do próprio navegador. iPhone: a Apple não deixa o site abrir esse aviso; o botão mostra o passo a passo com desenhos. */
+let pedidoInstalar = window.__pedidoInstalar || null; /* o evento pode chegar antes deste arquivo: o index.html guarda */
+window.addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); pedidoInstalar = ev; });
+const semConvite = () => { document.querySelectorAll(".instalar, .foot-instala").forEach(x => x.remove()); const d = $("#insDlg"); if (d) d.close(); };
+window.addEventListener("appinstalled", semConvite);
+const jaInstalado = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const ehIOS = () => /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const INS_ICO = {
+  comp: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3.5M8 7l4-4 4 4M7 10.5H5.5v10h13v-10H17"/></svg>`,
+  mais: `<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/></svg>`,
+  ok: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`,
+  menu: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5.5" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="12" cy="18.5" r="1.2"/></svg>`,
+  nav: `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>` };
+function passosInstalar() {
+  const ua = navigator.userAgent;
+  if (/Instagram|FBAN|FBAV|TikTok|musical_ly/i.test(ua)) return { t: "Abra no navegador primeiro", l: [["menu", "Toque no menu <b>•••</b> no canto da tela"], ["nav", `Escolha <b>Abrir no navegador</b>`], ["mais", "Lá, toque de novo em <b>Adicionar à tela inicial</b>"]] };
+  if (ehIOS()) return { t: "No iPhone são três toques", l: [["comp", `Toque em <b>Compartilhar</b> na barra do navegador<small>Não achou? Toque antes nos três pontinhos <b>•••</b></small>`], ["mais", "Role a lista e toque em <b>Adicionar à Tela de Início</b>"], ["ok", "Confirme em <b>Adicionar</b>"]] };
+  if (/Android/.test(ua)) return { t: "No Android são três toques", l: [["menu", "Abra o <b>menu do navegador</b> (três pontinhos)"], ["mais", "Toque em <b>Adicionar à tela inicial</b> ou <b>Instalar app</b>"], ["ok", "Confirme em <b>Instalar</b>"]] };
+  return { t: "No computador", l: [["menu", "Abra o <b>menu do navegador</b>"], ["mais", "Escolha <b>Instalar Acervo Carnaval</b> (no Safari: Arquivo › <b>Adicionar ao Dock</b>)"], ["ok", "Confirme em <b>Instalar</b>"]] };
+}
+function guiaInstalar() {
+  let d = $("#insDlg");
+  if (!d) { d = document.createElement("dialog"); d.id = "insDlg"; d.className = "dlg ins-dlg"; document.body.appendChild(d); d.addEventListener("click", ev => { if (ev.target === d || ev.target.closest("[data-ins-ok]")) d.close(); }); }
+  const g = passosInstalar();
+  d.innerHTML = `<div class="ins-cx"><img src="icon-192.png" alt="" width="60" height="60"><h3>${g.t}</h3><ol>${g.l.map(([i, t]) => `<li><span class="ins-pi">${INS_ICO[i]}</span><span>${t}</span></li>`).join("")}</ol><button type="button" class="pill solid" data-ins-ok>Entendi</button></div>`;
+  d.showModal();
+}
 function cartaoInstalar() {
-  if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) return "";
-  if (localStorage.getItem("aa.instalaFechou")) return "";
-  const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-  const como = ios ? `No Safari, toque em <b>Compartilhar</b> <span class="ins-ico" aria-hidden="true">⬆︎</span> e depois em <b>Adicionar à Tela de Início</b>.`
-    : `No menu do navegador (⋮), escolha <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.`;
+  if (jaInstalado() || localStorage.getItem("aa.instalaFechou")) return "";
+  const como = ehIOS() ? `Ou faça você mesmo: no navegador, toque em <b>Compartilhar</b> e depois em <b>Adicionar à Tela de Início</b>.`
+    : `Ou faça você mesmo: no menu do navegador (⋮), escolha <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.`;
   return `<section class="instalar" aria-label="Instalar o Acervo">
     <img src="icon.svg" alt="" width="44" height="44">
-    <div><strong>Tenha o Acervo como aplicativo</strong><span>Abre em tela cheia, mais rápido, funciona sem internet e guarda seus dados com mais segurança.</span>
-      <span class="ins-como">${como}</span></div>
-    <div class="ins-acoes"><button type="button" class="pill solid" data-instalar ${pedidoInstalar ? "" : "hidden"}>Instalar</button>
-      <button type="button" class="ins-x" data-instalar-fecha aria-label="Agora não">×</button></div></section>`;
+    <div><strong>Tenha o Acervo como aplicativo</strong><span>Abre em tela cheia, mais rápido, funciona sem internet e guarda seus dados com mais segurança.</span></div>
+    <button type="button" class="ins-x" data-instalar-fecha aria-label="Agora não">×</button>
+    <button type="button" class="pill solid ins-bt" data-instalar>${INS_ICO.mais} Adicionar à tela inicial</button>
+    <span class="ins-como">${como}</span></section>`;
 }
 document.addEventListener("click", async ev => {
-  if (ev.target.closest("[data-instalar]") && pedidoInstalar) { pedidoInstalar.prompt(); const r = await pedidoInstalar.userChoice.catch(() => ({})); pedidoInstalar = null; if (r && r.outcome === "accepted") document.querySelectorAll(".instalar").forEach(x => x.remove()); }
+  if (ev.target.closest("[data-instalar]")) {
+    if (!pedidoInstalar) return guiaInstalar();
+    const p = pedidoInstalar; pedidoInstalar = null; window.__pedidoInstalar = null;
+    try { p.prompt(); const r = await p.userChoice; if (r && r.outcome === "accepted") semConvite(); } catch (e) { guiaInstalar(); }
+  }
   else if (ev.target.closest("[data-instalar-fecha]")) { localStorage.setItem("aa.instalaFechou", "1"); ev.target.closest(".instalar").remove(); }
 });
+/* no rodapé fica um atalho para quem fechou o convite */
+if (jaInstalado()) document.querySelectorAll(".foot-instala").forEach(x => x.remove());
 const minhaEscola = () => { try { return JSON.parse(localStorage.getItem(MINHA)); } catch (e) { return null; } };
 async function renderMinha(acao) {
   clearSchoolColors();
