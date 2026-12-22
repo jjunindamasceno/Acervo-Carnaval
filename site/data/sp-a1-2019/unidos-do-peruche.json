@@ -15,7 +15,19 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "1º Setor",
+  "África... Berço da humanidade... O início de tudo!\nMoldado em barro surge um ser, o nosso ser... O ponto de partida.\nNum lugar místico e belo onde floresce a vida!\nUne-se o céu e a terra no bailar da criação, “Orum Aiyê.\nTambores ecoam na batida precisa das mãos negras\nTribos em rituais dançam e contemplam cada descoberta que o mundo lhe oferece\nUma força feminina e maternal embala a continuidade da vida!\nÉ a fertilidade desta terra contagiando o homem que brinca de viver...\nQue descobre a vida e desvenda o mundo!\nNossos ancestrais adormecem com o passar dos tempos, vidas se renovam...\nMas em um futuro distante, “Lucy” despertará!\nRevelando à humanidade os segredos da nossa existência.",
+  "2º Setor",
+  "Terra de tantos impérios.\nDe um povo a frente de seu tempo, que observou o ciclo da vida\nPlantou sementes e dela se fez o pão\nSímbolos e grafias escreveram mais um legado ao mundo.\nDesbravando fronteiras alcançou os astros\nNa busca do autoconhecimento remediou e preservou o corpo\nExplorou o solo, extraiu dele a matéria prima\nE em cada passo um novo traço, agregando à vida um toque de arte!\nExternando conceitos e valorizando a etnia, a moral e também a religião.\nA mão que esculpiu e modelou, valorizou a própria espécie.\nTalhou a madeira recriando a criação\nEdificando matematicamente o mundo!\nDe novo bate forte o tambor, faz tremer esse chão, ritualiza...\nDança... E traz na dança a sensibilidade e a força que só negro tem\nPrepara sua mala oh negro!\nPois uma longa viagem está por vir...\nO mundo te espera!",
+  "3º Setor",
+  "Página infeliz da nossa história!\nMares de lamento e dor\nBrota a lágrima clara... Escorre sobre a pele escura... Aguenta!\nPisa firme em outras terras, em um mundo outrora tão distante dos olhos\nTraz nas mãos as marcas da lida, no peito a saudade e na cabeça sua bagagem.\nÉ hora de plantar em outro chão, dar ao branco outro tom\nGinga na roda negro! Arisco, esperto... Finge que é dança!\nBota a lenha pra queimar, prepara o cuscuz, acarajé e o abará... Alimenta este mundo!\nCanta mãe preta! Nina... Ensina essa brincadeira de ser negro... Valoriza!\n“Bota o Rei Congo no Congado” e traduz o seu saber.\nPicassos rendem-se a sua arte “meu nego”... É primitivo? É futurista? É a arte!\nLança ao mundo seus dons e seus tons\nToca charangueiros, mostra o afoxé, traz também agogô, xequerê e atabaque\nVem Ciata, socorre meu samba... Não deixa esse samba morrer...\nBate no terreiro... Será que é macumba?\nChama o orixá! Vem “Menininha”...\nEncanta Verger... É o canto, é a dança...\nÉ o meu Candomblé!",
+  "4º Setor",
+  "Nosso presente projeta o futuro, o futuro é nosso!!!\nE o meu orgulho é negro!\nSábios trazem o novo, mostrando a capacidade deste povo.\nCriam, remodelam e traduzem ao mundo sua sapiência\nMestres nos mostram a resistência. Clamam pela liberdade e pela igualdade\nE só seguindo estes ensinamentos semearemos o bem e louvaremos a paz...\nTeremos uma humanidade livre!\nE liberdade é a arte de transitar pela vida...\nA paz na terra há de reinar... Não é utopia, já dizia Sun Rá!\nVamos acorrentar todo o preconceito construído ao longo do tempo\nRecriaremos o passado e ele estará presente em nosso futuro\nVeremos brilhar o sol que ilumina as mentes\nQue respeita o verde, e que extingue os males\nOnde a tolerância seja plena e credos sejam respeitados.\nUma nova era se aproxima, resgatando outra consciência\nPois está nascendo uma nova África com alicerces ancestrais\nE diante de seus mais primitivos conhecimentos\nPartilhará ao mundo seus mais belos conceitos.\nPois se todos nós nos alimentamos do fruto de uma evolução negra\nPor que tanto preconceito?\nRaça não está na cor... Raça não está na dor...\nMinha raça é humana!",
+  "África, o futuro da humanidade!",
+  "“O dia em que pararmos de nos preocupar com Consciência Negra, Amarela ou Branca e nos preocuparmos com Consciência Humana, o racismo desaparece.” (Morgan Feeman)",
+  "Carnavalesco: Amauri Santos"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -85,9 +97,17 @@
   "fonte": "SASP – Acervo Virtual do Carnaval SP, 2019 (Grupo de Acesso 1) – Unidos do Peruche",
   "fonteLetra": "da página da escola no acervo da SASP (2019)",
   "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
-  "semSinopse": "A SASP não traz a sinopse deste enredo."
+  "fontes": {
+   "sinopse": "texto oficial da escola publicado por SASP, “Peruche apresenta enredo, carnavalesco e mestre-sala para buscar o retorno ao grupo Especial”, 25 jun. 2018"
+  },
+  "links": {
+   "sinopse": "https://sasp.com.br/wp-content/uploads/2018/06/Sinopse-2-Peruche-Carnaval-2019.pdf"
+  }
  },
  "noite": "2019-03-03",
  "noiteNome": "Domingo, 03/03/2019",
- "ordem": 7
+ "ordem": 7,
+ "_manual": {
+  "sinopse": "sasp"
+ }
 }

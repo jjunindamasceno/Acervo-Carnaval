@@ -15,7 +15,20 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Mensagem ao poeta perucheano,",
+  "Celebra o dikamba Martinho em forma de samba!\nCelebra em letra, melodia e síncope\nCelebra…",
+  "I\nAquece o couro do tambor!\nEscuta o toque primordial, vigoroso, forte como o trovão!\nPercute o grito místico do animal na escuridão da mata\nAmplifica o estampido intenso no espaço sem fim…\nCanta os sons de África e Brasil, irmãos unidos em cantos, danças e requebros\nRevela as origens de povos que se reconhecem nos sons tribais\nFaz tremer as ancas das negras, agita os corpos dos guerreiros em transe\nEspalha no ar a energia dos povos de raiz\nFesteja, ritualiza, enfeitiça!\nEvoca os deuses de dois mundos!\nIrmana os dikambas de África! Irmana os irmãos da América!\nIrmana Angola! Irmana Pindorama!",
+  "II",
+  "Joga as sementes da música ao vento!\nCapta os sons que brotaram na cuca do menino Martinho!\nOuve o farfalhar das folhas dos cafezais de Duas Barras\nFesteja em folguedos, em cirandas…\nPonteia violas, folia com os reis!\nBate na palma da mão uma canção calangueada\nReza pra São Benedito, reza pra Nossa Senhora da Conceição…\nCaminha com os devotos em procissão\nIrmana em ladainhas! Irmana em terreiros!\nIrmana em lavouras! Irmana em louvores!",
+  "III",
+  "Vem com o dikamba ao berço do Samba!\nOuve a melodia que vem do trinar do Bando de Tangarás\nSeduz um novo amor à luz da lua\nCantarola em bom tom um laraiá-laiá\nDesliza entre as partituras gravadas nas calçadas de uma Vila musical\nRespira o ar que se espalha das ramas dos oitis do Boulevard\nPuxa uma cadeira, bebe com os boêmios…\nUne asfalto e favela\nIrmana o poeta! Irmana a princesa!\nIrmana Noel! Irmana Isabel!",
+  "IV",
+  "Cruza fronteiras\nViaja pelo mundo de língua portuguesa!\nRedescobre com Martinho os traços que nos unem\nDesfila pelos mares em uma nau de versos livres\nDesembarca trocando alegrias\nColore os lusófonos de negritude\nEscreve a poesia dos muitos cantares da nossa língua\nIrradia arte pelos novos mundos, chê menino!\nIrmana as vozes lusitanas! Irmana saberes!\nIrmana as terras lusófonas! Irmana a Terra…",
+  "V",
+  "Vem cantar mais um samba-enredo na Avenida\nExalta o sambista de 80 fevereiros\nBaila com a porta-bandeira e beija o pavilhão alviceleste\nRevive um Carnaval de Ilusões\nCanta as glórias do passado e propaga a liberdade\nLouva as raízes da nossa gente\nColhe felicidade na festança do arraiá\nRevela, enfim, que a beleza é a missão de todo artista\nSê tu artista também! Sê música!\nSê Martinho!\nIrmana o samba! Irmana a Avenida!\nEmana Energia!\nCelebra Dikamba!\nCelebra…\nAxé!",
+  "Carnavalesco: Mauro Quintaes\nTexto: João Gustavo Melo"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -85,9 +98,14 @@
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2018\"",
   "fonteLetra": "da página da escola no acervo da SASP (2018)",
   "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
   "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23791",
-  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23791"
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23791",
+  "fontes": {
+   "sinopse": "texto oficial da escola publicado por SASP, “Leia a sinopse do enredo da Unidos da Peruche para 2018”, 25 maio 2017"
+  },
+  "links": {
+   "sinopse": "https://sasp.com.br/sinopseperuche2018/"
+  }
  },
  "noite": "2018-02-09",
  "noiteNome": "Sexta-feira, 09/02/2018",
@@ -98,5 +116,8 @@
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Unidos do Peruche\""
   }
+ },
+ "_manual": {
+  "sinopse": "sasp"
  }
 }
