@@ -24,8 +24,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Antonio Barroso e Nilo Braga"
+  ],
+  "autores": "Antonio Barroso e Nilo Braga",
   "interprete": "",
   "letra": [
    "Tributo às raízes viemos prestar",
@@ -76,5 +78,12 @@
  },
  "noite": "1971-02-21",
  "noiteNome": "Domingo, 21/02/1971",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=lucas",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

@@ -24,8 +24,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Juca e Ercílio"
+  ],
+  "autores": "Juca e Ercílio",
   "interprete": "",
   "letra": [
    "Brasil, ó Brasil,",
@@ -77,5 +79,12 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=santatereza",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

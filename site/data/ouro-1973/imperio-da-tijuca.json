@@ -24,12 +24,37 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: João Galvão, Mário Pereira e Wilmar Costa"
+  ],
+  "autores": "João Galvão, Mário Pereira e Wilmar Costa",
   "interprete": "Mauro Affonso",
-  "letra": [],
+  "letra": [
+   "Depois que a pindorama se tornou Brasil",
+   "Tudo se concretizou, tudo aqui evoluiu",
+   "O tanto de produtos exportados",
+   "Mostra o quanto a terra progrediu",
+   "Hoje tudo é alegria pois o progresso eclodiu",
+   "Com amor e poesia venho te cantar Brasil",
+   "",
+   "É Brasil minha gente terra sem par (bis)",
+   "E Brasil pra frente sem parar, oi",
+   "",
+   "Bendito seja o arrojo deste povo unido",
+   "Que despertou e gigante adormecido",
+   "A exploração de seu solo é algo sensacional",
+   "Quer no reino animal, vegetal ou mineral",
+   "Terra colorida, ho! Quanto esplendor",
+   "Tudo em ti, Pátria querida, inspira amor",
+   "",
+   "Esquindo-lê-lê, esquindo-lá-lá",
+   "O progresso está presente e ninguém pode negar (bis)",
+   "Esquindo-lê-lê, esquindo-lá-lá",
+   "Abram alas minha gente, deixe o meu Brasil passar"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (www.sambariocarnaval.com/index.php?sambando=imperiotijuca)"
  },
  "ficha": {
   "profissionais": [
@@ -56,6 +81,11 @@
    "url": "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_da_Tijuca",
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Império da Tijuca\""
+  },
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=imperiotijuca",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
   }
  }
 }

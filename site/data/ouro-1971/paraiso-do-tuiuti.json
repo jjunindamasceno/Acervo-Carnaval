@@ -24,8 +24,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Noca e Poliba"
+  ],
+  "autores": "Noca e Poliba",
   "interprete": "Sirley",
   "letra": [
    "Rio, a natureza",
@@ -85,6 +87,13 @@
   "interprete": {
    "fonte": "Discogs: Sambas-Enrêdo - 1971 - 2º Grupo",
    "url": "https://www.discogs.com/release/22787138-Various-Sambas-Enrêdo-1971-2º-Grupo"
+  }
+ },
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=tuiuti",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
   }
  }
 }

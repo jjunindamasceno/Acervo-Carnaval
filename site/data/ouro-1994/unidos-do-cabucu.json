@@ -25,9 +25,9 @@
  "casais": [],
  "samba": {
   "ficha": [
-   "Intérprete: Ciganerey"
+   "Autores: Ney do Cabuçu, Jadir, Karlinhos Madureira e Werneck"
   ],
-  "autores": "",
+  "autores": "Ney do Cabuçu, Jadir, Karlinhos Madureira e Werneck",
   "interprete": "Ciganerey",
   "letra": [
    "No despertar do sol, 18 de junho",
@@ -92,5 +92,12 @@
  },
  "noite": "1994-02-11",
  "noiteNome": "Sexta-feira, 11/02/1994",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=cabucu",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

@@ -25,9 +25,9 @@
  "casais": [],
  "samba": {
   "ficha": [
-   "Compositores: O Rio dos Vice-Reis"
+   "Autores: Rubens Fausto (Rubinho) e Paulo Fernandes Lima (Paulinho)"
   ],
-  "autores": "",
+  "autores": "Rubens Fausto (Rubinho) e Paulo Fernandes Lima (Paulinho)",
   "interprete": "",
   "letra": [
    "Belas páginas",
@@ -99,5 +99,12 @@
  },
  "noite": "1969-02-16",
  "noiteNome": "Domingo, 16/02/1969",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=santacruz",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

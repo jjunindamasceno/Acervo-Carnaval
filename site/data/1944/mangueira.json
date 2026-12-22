@@ -24,12 +24,40 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Cartola"
+  ],
+  "autores": "Cartola",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "Samba, melodia divina",
+   "Tu es mais empolgante",
+   "Girando vem da colina",
+   "Samba, original e verdadeiro",
+   "Orgulho do folclore brasileiro",
+   "O teu linear de vitórias",
+   "Foi na Praça Onze de outrora",
+   "As lindas fantasias",
+   "Que cenário modificou",
+   "As batucadas",
+   "Do saudoso Sinhô",
+   "Oh que reinado de orgia",
+   "Onde o samba imperava",
+   "Matizando alegria",
+   "Glória ao samba",
+   "Glória ao samba",
+   "Rei como és, escolas de samba",
+   "Deram mais esplendor ao nosso carnaval",
+   "O samba fascinante penetrava o Municipal",
+   "Suas platéias deslumbrantes",
+   "Atingem terras bem distantes",
+   "Não encontrando porteiras",
+   "O samba conquistou",
+   "Platéias estrangeiras"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (www.sambariocarnaval.com/index.php?sambando=mangueira)"
  },
  "ficha": {
   "profissionais": [
@@ -58,6 +86,11 @@
    "url": "https://pt.wikipedia.org/wiki/Esta%C3%A7%C3%A3o_Primeira_de_Mangueira",
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Estação Primeira de Mangueira\""
+  },
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=mangueira",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
   }
  }
 }

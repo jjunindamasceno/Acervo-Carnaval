@@ -24,12 +24,43 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Lola, Newton e Paulo César"
+  ],
+  "autores": "Lola, Newton e Paulo César",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "O meu passado é de glórias",
+   "Sou Brasil",
+   "Quatro séculos e meio de histórias",
+   "Salve o meu povo varonil",
+   "Personagens, datas, acontecimentos históricos",
+   "Glórias de muita importância de nossa nação",
+   "Raiava o dia e o gigante crescia",
+   "A literatura fundava a sua academia",
+   "Colégio Menino Jesus",
+   "Faculdade ele se transformou",
+   "Era o primeiro passo",
+   "O gigante acordou",
+   "Brasil, Brasil",
+   "A Transamazônica presente",
+   "Ninguém segura este país pra frente",
+   "Larararararararara ei",
+   "Larararararararara",
+   "Até no futebol o Brasil se consagrou",
+   "90 milhões em ação",
+   "Pra frente Brasil",
+   "Do meu coração",
+   "E o povo vibrava",
+   "Homenageando o Brasil campeão",
+   "",
+   "Mais uma página de glória",
+   "Os arquivos nacionais (bis)",
+   "Tu ficarás na história"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (www.sambariocarnaval.com/index.php?sambando=cordovil)"
  },
  "ficha": {
   "profissionais": [
@@ -49,5 +80,12 @@
  },
  "noite": "1972-02-13",
  "noiteNome": "Domingo, 13/02/1972",
- "ordem": 9
+ "ordem": 9,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=cordovil",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

@@ -25,9 +25,9 @@
  "casais": [],
  "samba": {
   "ficha": [
-   "Intérprete: Beto Pernada"
+   "Autores: Iba Nunes e Gilberto (Beto)"
   ],
-  "autores": "",
+  "autores": "Iba Nunes e Gilberto (Beto)",
   "interprete": "Beto Pernada",
   "letra": [
    "Ó meu povo",
@@ -85,5 +85,12 @@
  },
  "noite": "1976-02-29",
  "noiteNome": "Domingo, 29/02/1976",
- "ordem": 18
+ "ordem": 18,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=cabucu",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

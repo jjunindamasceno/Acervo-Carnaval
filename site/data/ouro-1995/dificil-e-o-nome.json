@@ -24,8 +24,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Serginho do Porto, André Fullgaz, Pituca e Sérgio Saracutaco"
+  ],
+  "autores": "Serginho do Porto, André Fullgaz, Pituca e Sérgio Saracutaco",
   "interprete": "",
   "letra": [
    "Vou mostrar",
@@ -83,5 +85,12 @@
  },
  "noite": "1995-02-25",
  "noiteNome": "Sábado, 25/02/1995",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=dificil",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

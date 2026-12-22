@@ -24,12 +24,43 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Maninho 22, Vicente das Neves, Vaguinho, Pitimbu e Becão"
+  ],
+  "autores": "Maninho 22, Vicente das Neves, Vaguinho, Pitimbu e Becão",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "Hoje é domingo amor",
+   "Na quinta vou me divertir",
+   "Vou levar minha família",
+   "Se a vista é boa vamos nós curtir",
+   "Quanta alegria",
+   "O verde nos traz, recanto de paz",
+   "O índio mito, Araribóia viveu",
+   "O jesuíta teu solo enriqueceu",
+   "Foi residência da família imperial",
+   "E a mocidade traz pra este carnaval",
+   "",
+   "Vou ver macaco Tião",
+   "Vou ver, eu vou (bis)",
+   "Tem zoeira, brincadeira, muita animação",
+   "",
+   "És o meu recanto favorito",
+   "Onde tudo é mais bonito e sou criança",
+   "No trenzinho, pedalinho",
+   "Ou num jogo de pelada, voa lembranças",
+   "",
+   "És reduto do amor (amor, amor)",
+   "Dos casais enamorados",
+   "que um português de coração nos ofertou",
+   "",
+   "Bola rola, tudo rola",
+   "Tem quitutes de Iaiá (bis)",
+   "Canta e encanta, Jacarepaguá"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (www.sambariocarnaval.com/index.php?sambando=mocidadeunida)"
  },
  "ficha": {
   "profissionais": [
@@ -51,5 +82,12 @@
  },
  "noite": "1995-02-24",
  "noiteNome": "Sexta-feira, 24/02/1995",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=mocidadeunida",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }

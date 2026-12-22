@@ -24,8 +24,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Luiz de Lima"
+  ],
+  "autores": "Luiz de Lima",
   "interprete": "Natanael",
   "letra": [
    "Alegria minha gente",
@@ -93,6 +95,11 @@
    "url": "https://pt.wikipedia.org/wiki/Unidos_de_Lucas",
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Unidos de Lucas\""
+  },
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=lucas",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
   }
  }
 }

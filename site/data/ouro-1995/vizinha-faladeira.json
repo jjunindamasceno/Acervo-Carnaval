@@ -25,8 +25,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: Carlos Pessoa, Ageu Coisa Boa, Arthur e Ticarlos"
+  ],
+  "autores": "Carlos Pessoa, Ageu Coisa Boa, Arthur e Ticarlos",
   "interprete": "Carlinhos Emoção",
   "letra": [
    "Bate forte coração!",
@@ -85,6 +87,11 @@
    "url": "https://pt.wikipedia.org/wiki/Vizinha_Faladeira",
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Vizinha Faladeira\""
+  },
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=vizinha",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
   }
  }
 }

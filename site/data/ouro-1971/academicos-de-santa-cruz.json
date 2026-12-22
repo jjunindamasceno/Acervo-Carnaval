@@ -24,8 +24,10 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
-  "autores": "",
+  "ficha": [
+   "Autores: José Carlos Silva (Zé Carlão) e Jaci Silva (Campo Grande)"
+  ],
+  "autores": "José Carlos Silva (Zé Carlão) e Jaci Silva (Campo Grande)",
   "interprete": "Valdir Cruz",
   "letra": [
    "Vibra a platéia",
@@ -81,6 +83,11 @@
    "url": "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz",
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Acadêmicos de Santa Cruz\""
+  },
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=santacruz",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
   }
  }
 }

@@ -25,10 +25,9 @@
  "casais": [],
  "samba": {
   "ficha": [
-   "Compositores: Pouca saúde, muita saúva, os males do Brasil são",
-   "Intérprete: Geraldão"
+   "Autores: Helinho 107, Mais Velho e Nino"
   ],
-  "autores": "",
+  "autores": "Helinho 107, Mais Velho e Nino",
   "interprete": "Geraldão",
   "letra": [
    "Desperta Brasil",
@@ -93,5 +92,12 @@
  },
  "noite": "1986-02-07",
  "noiteNome": "Sexta-feira, 07/02/1986",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=saoclemente",
+   "rotulo": "Sambario",
+   "nome": "Sambario, letras de sambas-enredo"
+  }
+ }
 }
