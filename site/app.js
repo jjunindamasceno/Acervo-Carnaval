@@ -117,6 +117,7 @@ async function route() {
     else if (parts[0] === "escola" && parts[1]) await renderTitulos(parts[1], anos, parts[2]);
     else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1], parts[2], parts[3] === "sp") : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
+    else if (parts[0] === "idades") await renderIdades(parts[1], parts[2]);
     else if (parts[0] === "duelo") await renderDuelo(parts[1], parts[2], parts[3]);
     else if (parts[0] === "album") await renderAlbum(parts[1]);
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
@@ -1777,7 +1778,7 @@ function resultadoHTML(ap0, idx, fotos) {
 /* fotos do pavilhão enviadas para escolas sem bandeira no acervo */
 const PAVILHAO_IMG = { "brasil-de-santos": "fotos/acervo/brasil-de-santos/pavilhao.webp", "primeira-do-itaim-paulista": "fotos/acervo/primeira-do-itaim-paulista/pavilhao.webp" };
 /* ficha da escola: idade, fundação e madrinha (data/fundacao.json, com fonte); campo sem fonte não aparece */
-function fichaEscola(f) {
+function fichaEscola(f, link) {
   if (!f || !(f.f || f.m)) return "";
   const hoje = new Date(); let idade = "";
   if (f.f) { const [a, m, d] = f.f.split("-").map(Number); let n = hoje.getFullYear() - a;
@@ -1785,7 +1786,35 @@ function fichaEscola(f) {
     idade = m && d ? `${n} ${n === 1 ? "ano" : "anos"}` : `${n - 1} ou ${n} anos`; }
   const MES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
   const data = f.f ? (() => { const [a, m, d] = f.f.split("-").map(Number); return d ? `${d}${d === 1 ? "º" : ""} de ${MES[m - 1]} de ${a}` : m ? `${MES[m - 1]} de ${a}` : String(a); })() : "";
-  return `<dl class="tit-ficha">${f.f ? `<div><dt>Idade</dt><dd>${idade}</dd></div><div><dt>Fundação</dt><dd>${data}</dd></div>` : ""}${f.m ? `<div><dt>Madrinha</dt><dd>${esc(f.m)}</dd></div>` : ""}</dl>`;
+  return `<dl class="tit-ficha">${f.f ? `<div><dt>Idade</dt><dd><a href="${link}">${idade}</a></dd></div><div><dt>Fundação</dt><dd><a href="${link}">${data}</a></dd></div>` : ""}${f.m ? `<div><dt>Madrinha</dt><dd>${esc(f.m)}</dd></div>` : ""}</dl>`;
+}
+/* ranking de idade: da escola mais velha à mais nova, com as datas de data/fundacao.json */
+async function renderIdades(cid, eu) {
+  cid = cid === "sp" ? "sp" : "rj"; clearSchoolColors(); document.title = "Idade das escolas · Acervo Carnaval";
+  const [fund, H, D] = await Promise.all([getJSON("data/fundacao.json"), getJSON(`data/historico-${cid}.json`), albDados()]);
+  const F = fund[cid], hoje = new Date(), MES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+  const ultimo = Math.max(...Object.values(H).flatMap(h => h.l.map(r => +anoNum(r.a))));
+  const atual = s => H[s].l.some(r => +anoNum(r.a) === ultimo);
+  const todas = Object.keys(H).filter(s => F[s] && F[s].f).map(s => { const [a, m, d] = F[s].f.split("-").map(Number);
+    return { s, n: H[s].n, f: F[s].f, a, data: `${d}${d === 1 ? "º" : ""} ${MES[m - 1]} ${a}`, idade: hoje.getFullYear() - a - (hoje.getMonth() + 1 < m || hoje.getMonth() + 1 === m && hoje.getDate() < d ? 1 : 0), cor: corLinha(s, H[s].co) }; }).sort((x, y) => x.f < y.f ? -1 : 1);
+  const escura = c => /^#[0-9a-f]{6}$/i.test(c) && lum(c) < .03;
+  let so = !(eu && H[eu] && !atual(eu));
+  const pinta = () => {
+    const l = so ? todas.filter(x => atual(x.s)) : todas, mx = l[0].idade, k = l.findIndex(x => x.s === eu), sem = Object.keys(H).filter(s => atual(s) && !(F[s] && F[s].f)).map(s => H[s].n);
+    let dec = null;
+    app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › ${eu && H[eu] ? `<a href="#/escola/${eu}/${cid}">${esc(H[eu].n)}</a> › ` : ""}Idade das escolas</div>
+    <h1 class="est-tit">Da mais velha à mais nova</h1>
+    <nav class="alb-abas id-abas" aria-label="Carnaval">${[["rj", "Rio de Janeiro"], ["sp", "São Paulo"]].map(([c, t]) => `<a href="#/idades/${c}"${c === cid ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
+    <div class="alb-comps id-filtro"><button type="button" data-so="1" aria-pressed="${so}">Carnaval ${ultimo}</button><button type="button" data-so="" aria-pressed="${!so}">Todas do acervo</button></div>
+    ${k >= 0 ? `<button type="button" class="id-eu" data-id-ir style="--sc1:${l[k].cor}"><b>${k + 1}ª</b><span><strong>${esc(l[k].n)}</strong> tem ${l[k].idade} anos e é a ${k === 0 ? "mais velha" : k === l.length - 1 ? "mais nova" : `${k + 1}ª mais velha`} entre ${l.length} escolas</span></button>` : ""}
+    <ol class="ids">${l.map((x, i) => { const d = Math.floor(x.a / 10) * 10, cab = d !== dec ? `<li class="id-dec">Fundadas nos anos ${d < 2000 ? String(d).slice(2) : d}</li>` : ""; dec = d; const e = D.escudo(x.s, cid === "sp" ? "sp-0" : "0");
+      return `${cab}<li><a href="#/escola/${x.s}/${cid}" class="${x.s === eu ? "eu" : ""}" style="--sc1:${x.cor};--w:${(x.idade / mx * 100).toFixed(1)}%;--i:${Math.min(i, 14)}"><i>${i + 1}</i>${e ? `<img src="${esc(e)}" alt="" width="40" height="40" loading="lazy" decoding="async">` : `<span class="est-sem"></span>`}<span class="id-n"><strong>${esc(x.n)}</strong><small>${x.data}</small></span><b>${x.idade}<small> anos</small></b><span class="id-b"><span${escura(x.cor) ? " data-escura" : ""}></span></span></a></li>`; }).join("")}</ol>
+    <p class="fonte">Datas de fundação: Wikipédia. A idade conta os anos completos até hoje.${so && sem.length ? ` Sem data confirmada: ${esc(sem.join(", "))}.` : so ? "" : " Só entram as escolas do acervo com data de fundação confirmada; algumas já não desfilam."}</p>`;
+  };
+  pinta();
+  app.onclick = ev => { const b = ev.target.closest("[data-so]"); if (b) { so = !!b.dataset.so; pinta(); return; }
+    if (ev.target.closest("[data-id-ir]")) app.querySelector(".ids .eu").scrollIntoView({ behavior: "smooth", block: "center" }); };
+  window.scrollTo(0, 0);
 }
 async function renderTitulos(slug, anos, cid) {
   /* #/escola/<slug>/sp ou /rj escolhe a cidade; sem isso, vale a do último ano visitado */
@@ -1836,7 +1865,7 @@ async function renderTitulos(slug, anos, cid) {
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
       <p class="tit-conta">${lista.length ? `${lista.length} ${lista.length === 1 ? "título" : "títulos"} ${SP ? "no carnaval paulistano" : "no carnaval carioca"}` : `Ainda sem títulos na primeira divisão do carnaval ${SP ? "paulistano" : "carioca"}`}</p>
-      ${fichaEscola(fund)}
+      ${fichaEscola(fund, `#/idades/${SP ? "sp" : "rj"}/${slug}`)}
       ${escolaAtiva(hl) ? `<a class="quadra pill" href="${linkQuadra(info.nome, SP ? "São Paulo" : "Rio de Janeiro")}" target="_blank" rel="noopener">${ICO_PINO} Quadra no mapa</a>` : ""}</div>
     </div>
     ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" alt="Pavilhão da ${esc(info.nome)}"><figcaption>Pavilhão</figcaption></figure>` : ""}

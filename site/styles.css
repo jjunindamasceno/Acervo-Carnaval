@@ -1405,3 +1405,21 @@ html,body{overflow-x:clip}
 .fl{padding:28px 30px 24px;margin:0}.fl-d{display:flex;flex-direction:column}.fl-pe{margin-top:auto;padding-top:24px}.fl .fgs{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:20px 16px}
 .vf,.vf-fixa{top:9px;left:11px;right:11px}.vf.meia{left:50%;right:11px}.vf-fixa.e{right:50%}.vf-fixa.d{left:50%}.vf-f{border-radius:6px}
 }
+/* ---------- ranking de idade das escolas ---------- */
+.tit-ficha dd a{text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}
+.id-abas{position:static;grid-template-columns:1fr 1fr;margin:14px 0 10px}
+.id-eu{display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin-top:14px;padding:12px 16px;border:1px solid var(--line);border-left:5px solid var(--sc1);border-radius:14px;background:var(--paper)}
+.id-eu b{font-family:var(--serif);font-size:1.7rem;line-height:1}.id-eu span{font-size:.9rem;line-height:1.35;color:var(--muted)}.id-eu strong{color:var(--ink)}
+.ids{list-style:none;margin:6px 0 0;padding:0}
+.id-dec{font-size:.8rem;font-weight:600;color:var(--muted);padding:24px 0 6px}
+.ids a{display:grid;grid-template-columns:24px 40px 1fr auto;gap:4px 12px;align-items:center;padding:10px 8px;margin:0 -8px;border-radius:12px;text-decoration:none;color:var(--ink)}
+.ids a>i{font-style:normal;font-size:.85rem;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums}
+.ids img,.ids .est-sem{width:40px;height:40px;object-fit:contain}
+.id-n{min-width:0}.id-n strong{display:block;font-size:.95rem;line-height:1.25;font-weight:600}.id-n small{color:var(--muted);font-size:.78rem}
+.ids a>b{font-family:var(--serif);font-size:1.45rem;line-height:1;font-variant-numeric:tabular-nums}.ids a>b small{font:500 .74rem var(--sans);color:var(--muted)}
+.id-b{grid-column:3/-1;height:5px;border-radius:5px;background:var(--line);overflow:hidden}.id-b span{display:block;height:100%;width:var(--w);border-radius:5px;background:var(--sc1);transform-origin:0 50%;animation:idB .7s calc(var(--i)*45ms) cubic-bezier(.2,.8,.3,1) backwards}
+[data-tema=escuro] .id-b span[data-escura]{background:#fff}
+.ids a.eu{background:color-mix(in oklch,var(--sc1) 11%,var(--paper));box-shadow:0 0 0 1px color-mix(in oklch,var(--sc1) 45%,transparent)}
+@media (hover:hover){.ids a:not(.eu):hover{background:var(--soft)}}
+@keyframes idB{from{transform:scaleX(0)}}
+@media (prefers-reduced-motion:reduce){.id-b span{animation:none}}
