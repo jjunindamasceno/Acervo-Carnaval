@@ -33,6 +33,7 @@ imgs = json.load(open(os.path.join(SITE, "data/imagens.json"), encoding="utf-8")
 hoje = datetime.date.today().isoformat()
 urls = [URL, URL + "#/estatisticas"]
 n = 0
+og = {}
 for k in sorted(os.listdir(os.path.join(SITE, "data"))):
     ip = os.path.join(SITE, "data", k, "index.json")
     if not RX.match(k) or not os.path.exists(ip): continue
@@ -65,10 +66,15 @@ for k in sorted(os.listdir(os.path.join(SITE, "data"))):
             # prévia do WhatsApp: JPEG pequeno (alguns apps não mostram WebP)
             if Image and foto != "icon-512.png":
                 try:
-                    with Image.open(os.path.join(SITE, foto)) as im0:
-                        im0 = im0.convert("RGB"); im0.thumbnail((520, 520))
-                        im0.save(os.path.join(out, "og.jpg"), "JPEG", quality=74, optimize=True)
-                    foto = f"d/{k}/{slug}/og.jpg"
+                    # a mesma imagem (ex.: escudo da escola) serve a vários desfiles: um JPEG só, para poupar arquivos
+                    if foto not in og:
+                        rel = "d/og/" + re.sub(r"[^a-z0-9]+", "-", os.path.splitext(foto)[0].lower()) + ".jpg"
+                        os.makedirs(os.path.join(SITE, "d/og"), exist_ok=True)
+                        with Image.open(os.path.join(SITE, foto)) as im0:
+                            im0 = im0.convert("RGB"); im0.thumbnail((520, 520))
+                            im0.save(os.path.join(SITE, rel), "JPEG", quality=74, optimize=True)
+                        og[foto] = rel
+                    foto = og[foto]
                 except Exception:
                     pass
             rota = f"#/{k}/{slug}"

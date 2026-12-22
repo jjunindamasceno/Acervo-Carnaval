@@ -389,7 +389,7 @@ async function renderLanding(anos) {
   <section class="cidades academia-entrada album-entrada">
     <a class="cidade-row" href="#/album" style="--cc:#c8102e">
       <span class="cid-txt"><span class="cid-nome">Meu álbum</span><span class="cid-comps"><span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span></span></span>
-      <span class="alb-mini" aria-hidden="true">${[["rj", "Rio"], ["sp", "SP"]].map(([k, t]) => `<i style="--capa:${ALB_LIVRO[k].cor}">${k === "rj" ? avenidaRio() : avenidaSP()}<b>${t}</b></i>`).join("")}</span>
+      <span class="alb-mini" aria-hidden="true">${[["rj", "RJ"], ["sp", "SP"]].map(([k, t]) => `<i style="--capa:${ALB_LIVRO[k].cor}">${k === "rj" ? avenidaRio() : avenidaSP()}<b>${t}</b></i>`).join("")}</span>
     </a>
   </section>
   <h2 class="label inicio-sec acad-sec">Pesquisa</h2>
@@ -577,7 +577,7 @@ async function albumInicio() {
     : `<span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span>`;
 }
 /* dois álbuns: um para cada carnaval, com cor e emblema próprios */
-const ALB_LIVRO = { rj: { nome: "Rio de Janeiro", do: "do Rio", cor: "#1f4796", ico: "sapucai", pre: ["", "ouro-"] }, sp: { nome: "São Paulo", do: "de São Paulo", cor: "#a3241d", ico: "anhembi", pre: ["sp-", "sp-a1-"] } };
+const ALB_LIVRO = { rj: { nome: "Rio de Janeiro", uf: "RJ", cor: "#1f4796", ico: "sapucai", pre: ["", "ouro-"] }, sp: { nome: "São Paulo", uf: "SP", cor: "#a3241d", ico: "anhembi", pre: ["sp-", "sp-a1-"] } };
 /* as avenidas, desenhadas sobre fotos: o arco da Apoteose (Rio) e os postes curvos do Anhembi (São Paulo) */
 const ARCO_APOTEOSE = "M150 196C153.4 196.4 164.1 196.7 170.7 198.3C177.3 199.8 183.2 201.8 189.5 205.4C195.7 209 202.2 214.1 208.3 219.7C214.4 225.3 220.7 232.5 226.1 238.9C231.6 245.2 235.9 251 241.2 257.7C246.5 264.4 252.6 272.1 258.1 279.1C263.6 286.1 270.2 294.6 274.1 299.8C278 305 280.3 308.5 281.6 310.3L268.8 310.3C267.9 308.8 266.8 306.5 263.2 301.3C259.6 296 251.9 285.6 247.2 278.7C242.5 271.8 239.2 266.1 235 259.9C230.7 253.7 226 246.9 221.8 241.5C217.6 236.1 213.9 231.7 209.8 227.6C205.6 223.5 201.6 219.5 197 217.1C192.4 214.6 186.5 213.2 182.3 212.9C178.2 212.6 175.3 214 172.2 215.2C169.1 216.3 166.3 217.7 163.9 219.7C161.5 221.7 159.6 224.3 157.9 227.2C156.2 230.2 154.9 232.5 153.9 237.4C153 242.2 152.5 248.2 152.1 256.2C151.6 264.1 151.3 280.4 151.1 285.3L148.9 285.3C148.7 280.4 148.4 264.1 147.9 256.2C147.5 248.2 147 242.2 146.1 237.4C145.1 232.5 143.8 230.2 142.1 227.2C140.4 224.3 138.5 221.7 136.1 219.7C133.7 217.7 130.9 216.3 127.8 215.2C124.7 214 121.8 212.6 117.7 212.9C113.5 213.2 107.6 214.6 103 217.1C98.4 219.5 94.4 223.5 90.2 227.6C86.1 231.7 82.4 236.1 78.2 241.5C74 246.9 69.3 253.7 65 259.9C60.8 266.1 57.5 271.8 52.8 278.7C48.1 285.6 40.4 296 36.8 301.3C33.2 306.5 32.1 308.8 31.2 310.3L18.4 310.3C19.7 308.5 22 305 25.9 299.8C29.8 294.6 36.4 286.1 41.9 279.1C47.4 272.1 53.5 264.4 58.8 257.7C64.1 251 68.4 245.2 73.9 238.9C79.3 232.5 85.6 225.3 91.7 219.7C97.8 214.1 104.3 209 110.5 205.4C116.8 201.8 122.7 199.8 129.3 198.3C135.9 196.7 146.6 196.4 150 196z";
 const ARCO_ESPESSURA = "M150 196C153.4 196.4 164.1 196.7 170.7 198.3C177.3 199.8 183.2 201.8 189.5 205.4C195.7 209 202.2 214.1 208.3 219.7C214.4 225.3 220.7 232.5 226.1 238.9C231.6 245.2 235.9 251 241.2 257.7C246.5 264.4 252.6 272.1 258.1 279.1C263.6 286.1 270.2 294.6 274.1 299.8C278 305 280.3 308.5 281.6 310.3L279.7 310.7C278.3 308.9 275.3 305 271.3 299.8C267.2 294.5 260.8 286.1 255.3 279.1C249.8 272.1 243.6 264.4 238.4 257.7C233.1 251 229 245 223.7 238.9C218.4 232.7 212.3 225.9 206.4 220.8C200.5 215.7 194.5 211.5 188.5 208.4C182.6 205.3 177.1 203.3 170.7 202C164.3 200.7 153.4 200.8 150 200.5C146.6 200.8 135.7 200.7 129.3 202C122.9 203.3 117.4 205.3 111.5 208.4C105.5 211.5 99.5 215.7 93.6 220.8C87.7 225.9 81.6 232.7 76.3 238.9C71 245 66.9 251 61.6 257.7C56.4 264.4 50.2 272.1 44.7 279.1C39.2 286.1 32.8 294.5 28.7 299.8C24.7 305 21.7 308.9 20.3 310.7L18.4 310.3C19.7 308.5 22 305 25.9 299.8C29.8 294.6 36.4 286.1 41.9 279.1C47.4 272.1 53.5 264.4 58.8 257.7C64.1 251 68.4 245.2 73.9 238.9C79.3 232.5 85.6 225.3 91.7 219.7C97.8 214.1 104.3 209 110.5 205.4C116.8 201.8 122.7 199.8 129.3 198.3C135.9 196.7 146.6 196.4 150 196z";
@@ -596,7 +596,7 @@ const avenidaSP = () => `<svg class="av av-sp" viewBox="0 0 300 420" preserveAsp
 const albCid = a => SPde(a) ? "sp" : "rj";
 function albCapa(D, cid, tag, attr) {
   const L = ALB_LIVRO[cid], n = albVistos(D).filter(v => albCid(v.a) === cid).length, tot = Object.keys(D.anos).filter(a => albCid(a) === cid).reduce((s, a) => s + D.anos[a].length, 0);
-  return `<${tag} class="alb-capa" ${attr} style="--capa:${L.cor}">${cid === "rj" ? avenidaRio() : avenidaSP()}<span class="alb-fio"><strong>${L.nome}</strong><em>${n.toLocaleString("pt-BR")} de ${tot.toLocaleString("pt-BR")} figurinhas</em>${n ? `<i class="alb-bar"><i style="width:${Math.max(3, n / tot * 100)}%"></i></i>` : ""}</span></${tag}>`;
+  return `<${tag} class="alb-capa" ${attr} style="--capa:${L.cor}">${cid === "rj" ? avenidaRio() : avenidaSP()}<span class="alb-fio"><strong>Álbum ${L.uf}</strong><em>${n.toLocaleString("pt-BR")} de ${tot.toLocaleString("pt-BR")} figurinhas</em>${n ? `<i class="alb-bar"><i style="width:${Math.max(3, n / tot * 100)}%"></i></i>` : ""}</span></${tag}>`;
 }
 /* pôster do ano: campeãs em quadros grandes, todas do mesmo tamanho, e as outras em fileiras sempre cheias.
    Grade de 60 colunas em que uma arte de c colunas ocupa c linhas; k: campeãs, por: quadros por fileira */
@@ -644,8 +644,8 @@ async function renderAlbum(sub) {
   const m = minhaEscola();
   let a = D.anos[sub] ? sub : D.anos[sessionStorage.getItem(chavePag)] ? sessionStorage.getItem(chavePag) : ultimo(cid === "sp" ? "sp-" : "");
   app.innerHTML = `<div class="alb">
-  <div class="crumbs"><a href="#/">Acervo</a> › ${cid ? `<a href="#/album">Meu álbum</a> › ${L.nome}` : "Meu álbum"}</div>
-  <section class="alb-topo"><h1>${cid ? `Álbum ${L.do}` : "Meu álbum"}</h1><button type="button" class="alb-share" data-alb-share aria-label="Compartilhar os desfiles que eu vi" hidden>${ICON_SHARE}</button><p>${cid ? "Segure nas escolas que você viu desfilar." : "Cole os desfiles que você já viu, na avenida ou pela TV."}</p></section>
+  <div class="crumbs"><a href="#/">Acervo</a> › ${cid ? `<a href="#/album">Meu álbum</a> › Álbum ${L.uf}` : "Meu álbum"}</div>
+  <section class="alb-topo"><h1>${cid ? `Álbum ${L.uf}` : "Meu álbum"}</h1><button type="button" class="alb-share" data-alb-share aria-label="Compartilhar os desfiles que eu vi" hidden>${ICON_SHARE}</button><p>${cid ? "Segure nas escolas que você viu desfilar." : "Cole os desfiles que você já viu, na avenida ou pela TV."}</p></section>
   ${cid ? "" : `<dl class="cv-num alb-num"></dl>`}
   <nav class="alb-abas" aria-label="Partes do álbum">${[["", "paginas", "Álbuns"], ["/figurinhas", "figurinhas", "Coladas"], ["/selos", "selos", "Selos"]].map(([h, k, t]) => `<a href="#/album${h}"${k === aba ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
   <div class="alb-corpo"></div>
@@ -691,10 +691,10 @@ async function renderAlbum(sub) {
     const p = albPre(a), quadro = corpo.querySelector(".pt-cx"), velha = quadro.querySelector(".pt");
     const M = posterMelhor(slugs.length, ks, ks === 3 || ks > 4 ? [4] : [3]), G = posterMelhor(slugs.length, ks, ks > 3 ? [6] : [6, 5, 4, 3]);
     const nova = document.createElement("section"); nova.className = "pt alb-pag"; nova.style.cssText = `--capa:${L.cor}`;
-    nova.innerHTML = `<header><h2>${anoNum(a)}</h2><div><span>Carnaval ${L.do}</span><nav aria-label="Divisão">${ALB_COMP.filter(x => L.pre.includes(x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}">${n}</button>`).join("")}</nav></div></header>
+    nova.innerHTML = `<header><h2>${anoNum(a)}</h2><div><span>Carnaval ${L.uf}</span><nav aria-label="Divisão">${ALB_COMP.filter(x => L.pre.includes(x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}">${n}</button>`).join("")}</nav></div></header>
       <div class="pt-g"><div class="pt-m">${slugs.map((s, i) => `<div class="pt-q${i < M.k && M.v[i][0] >= 30 ? " gm" : ""}${i < G.k && G.v[i][0] >= 20 ? " gg" : ""}${M.v[i][1] < 20 ? " mn" : ""}" style="--m:${M.v[i][0]};--mh:${M.v[i][1]};--g:${G.v[i][0]};--gh:${G.v[i][1]}${M.off && i === M.off[0] ? `;--mi:${M.off[1]}` : ""}">${albFig(D, s, a, viDe(s, a).has(a), nomes[s])}${campea(s) ? `<i class="pt-c" title="Campeã">${ICO_TROFEU}<span>Campeã</span></i>` : lugar(s) ? `<i class="pt-n" title="${lugar(s)}º lugar">${lugar(s)}º</i>` : ""}</div>`).join("")}</div></div>
       <i class="alb-bar"><i></i></i><footer><span role="status"></span><span>Acervo Carnaval</span></footer>`;
-    corpo.querySelector(".pt-pe").innerHTML = `<button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a><a href="#/album/${cid === "rj" ? "sp" : "rj"}">Ir para ${cid === "rj" ? "São Paulo" : "o Rio"}</a>`;
+    corpo.querySelector(".pt-pe").innerHTML = `<button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a><a href="#/album/${cid === "rj" ? "sp" : "rj"}">Álbum ${cid === "rj" ? "SP" : "RJ"}</a>`;
     if (velha) velha.replaceWith(nova); else quadro.append(nova);
     conta();
     if (sentido && nova.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) nova.animate([{ transform: `translateX(${sentido > 0 ? 36 : -36}px)`, opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2,.7,.3,1)" });
@@ -760,7 +760,7 @@ async function desenhaAlbum(D, vs, ano) {
   /* título */
   const cid = ano && ALB_LIVRO[albCid(ano)], c = ano && ALB_COMP.find(q => q[0] === albPre(ano)), carn = new Set(vs.map(v => v.a)).size;
   x.fillStyle = "#f4f0e6"; x.textBaseline = "alphabetic";
-  if (ano) { x.font = `800 210px ${SER}`; x.fillText(anoNum(ano), MX - 6, 286); x.textAlign = "right"; x.font = `500 38px ${SAN}`; x.fillStyle = "#c9c2b2"; x.fillText(`Carnaval ${cid.do}`, W - MX, 236); x.fillText(c[2], W - MX, 286); x.textAlign = "left"; }
+  if (ano) { x.font = `800 210px ${SER}`; x.fillText(anoNum(ano), MX - 6, 286); x.textAlign = "right"; x.font = `500 38px ${SAN}`; x.fillStyle = "#c9c2b2"; x.fillText(`Carnaval ${cid.uf}`, W - MX, 236); x.fillText(c[2], W - MX, 286); x.textAlign = "left"; }
   else { x.font = `800 104px ${SER}`; x.fillText("Carnavais que", MX, 190); x.fillText("eu já vi", MX, 300); }
   x.font = `600 36px ${SAN}`; x.fillStyle = "#e3b341";
   const pl = (n, u, p) => `${n.toLocaleString("pt-BR")} ${n === 1 ? u : p}`;
