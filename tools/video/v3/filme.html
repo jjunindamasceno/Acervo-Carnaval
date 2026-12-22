@@ -1,12 +1,12 @@
 <!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500&display=block" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500&family=Figtree:wght@400;500;600&display=block" rel="stylesheet">
 <style>
 @font-face{font-family:"J reto";src:url(/home/user/abre-alas/site/fonts/j-reto.woff2) format("woff2");unicode-range:U+004A,U+006A;font-weight:100 900}
 *{box-sizing:border-box;margin:0}body{overflow:hidden;background:#f7f5f0}
 #q{position:relative;overflow:hidden;font-family:Inter,sans-serif}
 #q>*{position:absolute}
 .linha{overflow:hidden;padding:.12em 0 .2em}
-.v{font-family:"J reto",Fraunces,serif;font-weight:300;letter-spacing:-.025em;line-height:1;white-space:nowrap}
+.v{font-family:Figtree,sans-serif;font-weight:500;letter-spacing:-.035em;line-height:1;white-space:nowrap}
 .v>span,.s>span{display:block;will-change:transform}
 .s{font-weight:400;letter-spacing:-.005em;overflow:hidden;white-space:nowrap;padding:.15em 0}
 .card{border-radius:26px;overflow:hidden;box-shadow:0 40px 80px -30px #0005;will-change:transform}.card img{width:100%;height:100%;object-fit:cover;display:block}
@@ -18,7 +18,7 @@
 .sc.e{background:#121110}.sc img{position:absolute;left:0;top:0;width:390px}
 .hd{position:absolute;left:0;top:0;width:390px;height:66px;overflow:hidden}
 .tq{position:absolute;width:46px;height:46px;margin:-23px;border-radius:50%;background:#8885;box-shadow:0 0 0 1px #fff6;opacity:0}
-#logo{font-family:Fraunces,serif;white-space:nowrap;letter-spacing:-.03em}#logo b{font-weight:600}#logo i{font-style:normal;font-weight:300;opacity:.62}
+#logo{font-family:Fraunces,serif;font-variation-settings:'opsz' 9;white-space:nowrap;letter-spacing:-.025em}#logo b{font-weight:700}#logo i{font-style:normal;font-weight:400;opacity:.65}
 #fio{height:3px;border-radius:3px;background:linear-gradient(90deg,#1f6fd6,#e0a11b,#d8438a,#1f9d63,#c8102e)}
 #onda i{position:absolute;bottom:0;width:3px;border-radius:3px;background:#1a4fb8}
 </style></head><body><div id="q"></div><script>
@@ -28,8 +28,8 @@ const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,oo=x=>1-Math.pow(1-x,4),ii=x=>x*
 const el=(tag,cls,pai=q)=>{const e=document.createElement(tag);if(cls)e.className=cls;pai.appendChild(e);return e};
 const R='/home/user/abre-alas/',C='cap/';
 // ---- medidas por formato
-const L=HZ?{fs:172,ss:34,vx:190,vy:400,sy:626,al:'left',fx:1120,fy:120,fz:1.5,cw:520,ch:650,cy:640,ty:88,tf:104,anoY:1004}
-          :{fs:176,ss:38,vx:0,vy:196,sy:418,al:'center',fx:164,fy:585,fz:1.93,cw:700,ch:875,cy:1080,ty:300,tf:124,anoY:1610};
+const L=HZ?{fs:150,ss:36,vx:240,vy:408,sy:608,al:'left',fx:1190,fy:56,fz:1.147,cw:520,ch:650,cy:640,ty:92,tf:92,anoY:1004}
+          :{fs:150,ss:38,vx:0,vy:122,sy:314,al:'center',fx:223,fy:480,fz:1.625,cw:700,ch:875,cy:1080,ty:225,tf:112,anoY:1610};
 const TW=HZ?900:W;
 // ---- fundo
 const fundo=el('div');fundo.style.cssText='inset:0;background:#f7f5f0';
@@ -40,11 +40,11 @@ const M=(s,a,f)=>texto(s,a,f,{fs:L.tf,y:L.ty,x:0,w:W,al:'center'});
 M('O desfile passa.',.5,7);M('A memória fica.',7.6,HZ?10.3:12);
 const CEN=[['Leia','sinopses e letras de samba',18],['Ouça','sinopses narradas',24],['Confira','a apuração, nota a nota',30],['Compare','duas escolas, lado a lado',36],['Torça','com as cores da sua escola',42],['Avalie','dê nota como um jurado',48],['Desafie','os amigos no quiz',54],['Acompanhe','a contagem e as notícias',60],['Pesquise','391 trabalhos acadêmicos',68]];
 const FIMC=74;
-CEN.forEach(([v,s,a],i)=>{const f=i<CEN.length-1?CEN[i+1][2]:FIMC;texto(v,a,f,HZ&&v.length>8?{fs:150,y:L.vy+16}:{});texto(s,a,f,{fs:L.ss,y:L.sy,cls:'s',d:.1})});
-texto('De graça.',74,78,{fs:HZ?170:170,y:H/2-(HZ?200:210),x:0,w:W,al:'center',d:.12});texto('Sem anúncio.',74,78,{fs:HZ?170:170,y:H/2-(HZ?10:10),x:0,w:W,al:'center',d:.12+B});
+CEN.forEach(([v,s,a],i)=>{const f=i<CEN.length-1?CEN[i+1][2]:FIMC;texto(v,a,f);texto(s,a,f,{fs:L.ss,y:L.sy,cls:'s',d:.1})});
+texto('De graça.',74,78,{fs:HZ?150:146,y:H/2-(HZ?200:210),x:0,w:W,al:'center',d:.12});texto('Sem anúncio.',74,78,{fs:HZ?150:146,y:H/2-(HZ?10:10),x:0,w:W,al:'center',d:.12+B});
 // ---- marca
 const logo=el('div');logo.id='logo';logo.innerHTML='<b>Acervo</b> <i>Carnaval</i>';
-texto('Mais de 3.700 desfiles, de 1932 até hoje',12.6,18,{fs:L.ss,y:HZ?590:372,cls:'s'});
+texto('Mais de 3.700 desfiles, de 1932 até hoje',12.6,18,{fs:L.ss,y:HZ?592:314,cls:'s'});
 const fio=el('div');fio.id='fio';const url=texto('acervo-carnaval.pages.dev',80,200,{fs:HZ?36:42,y:H/2+(HZ?92:112),x:0,w:W,al:'center',cls:'s'});
 // ---- linha do tempo das artes
 const AR=[['2008','mocidade'],['2009','grande-rio'],['2010','porto-da-pedra'],['2011','portela'],['2012','sao-clemente'],['2013','imperatriz-leopoldinense'],['ouro-2015','imperio-serrano'],['2016','uniao-da-ilha'],['2017','salgueiro'],['sp-2018','vai-vai'],['2019','unidos-da-tijuca'],['sp-2020','colorado-do-bras'],['2022','grande-rio'],['sp-2023','aguia-de-ouro'],['2024','viradouro'],['sp-2025','rosas-de-ouro'],['2026','portela']];
@@ -65,8 +65,8 @@ S.esc=rolo('esc.png',0,t=>t<18*B?0:YO*io(p(t,18.4*B,5*B)));
 const tampa=el('div','',S.esc.d);tampa.style.cssText='position:absolute;left:32px;top:96px;width:326px;height:298px;background:#194cad';
 S.ouv=estados(['ouvir0.png','ouvir1.png','ouvir2.png','ouvir3.png'],0,[.75,1.4,2.05]);
 {const d=sc(),I=[...Array(150)].map((_,i)=>img('bump/'+String(i).padStart(3,'0')+'.jpg',d));S.bump={d,f:t=>{const n=Math.round(149*cl(t/(5.2*B)));I.forEach((x,i)=>x.style.visibility=i===n?'inherit':'hidden')}}}
-S.duelo=rolo('duelo.png',0,t=>mix(0,250,io(p(t,.55,1.5))));
-S.minha=rolo('minha.png',0,t=>mix(0,330,io(p(t,.7,1.6))));
+S.duelo=rolo('duelo.png',0,t=>mix(0,266,io(p(t,.55,1.5))));
+S.minha=rolo('minha.png',0,t=>mix(0,382,io(p(t,.7,1.6))));
 S.jur=estados(['jur0.png','jur1.png','jur2.png'],1,[.95,1.75],[window.TJ1||[63,378,.95],window.TJ2||[116,657,1.75]]);
 S.quiz=estados(['qz-a.png','qz-b.png','qz-c.png'],1,[.9,1.35],[[150,424,.9]]);
 {const d=sc(1),I=[40,39,38,37,36,35,34,33,32,31,30].map(n=>img('cont'+n+'.png',d));S.cont={d,f:t=>{const n=Math.round(10*io(cl((t-.35)/1.15)));I.forEach((x,i)=>x.style.visibility=i===n?'inherit':'hidden')}}}
@@ -75,7 +75,7 @@ S.acad=rolo('acad.png',1,t=>mix(0,620,io(p(t,.5,1.9))));
 const SEQ=[['esc',12],['ouv',24],['bump',30],['duelo',36],['minha',42],['jur',48],['quiz',54],['cont',60],['not',64],['acad',68]];
 // ondas da narração
 const onda=el('div');onda.id='onda';const NO=HZ?56:48,barras=[...Array(NO)].map((_,i)=>{const b=el('i','',onda);b.style.left=i*9+'px';return b});
-onda.style.cssText+=`;left:${HZ?L.vx+4:(W-NO*9)/2}px;top:${HZ?720:492}px;width:${NO*9}px;height:44px`;
+onda.style.cssText+=`;left:${HZ?L.vx+4:(W-NO*9)/2}px;top:${HZ?706:392}px;width:${NO*9}px;height:44px`;
 function cor(a,b,k){const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16));const A=h(a),Z=h(b);return`rgb(${A.map((v,i)=>Math.round(mix(v,Z[i],k)))})`}
 window.render=t=>{const b=t/B;
  const esc=io(p(t,48*B-.12,.4))*(1-io(p(t,FIMC*B-.05,.45)));
@@ -93,7 +93,7 @@ window.render=t=>{const b=t/B;
  const sobe=1-Math.pow(1-p(t,9.9*B,2.3*B),4),sai=ii(p(t,FIMC*B-.3,.5));const respiro=1+.012*Math.sin(t*.5);
  const fz=L.fz,fx=L.fx,fy=L.fy+(1-sobe)*(H-L.fy+80)+sai*(H-L.fy+140)+5*Math.sin(t*.9);
  fone.style.visibility=b>9.8&&t<FIMC*B+.25?'visible':'hidden';fone.style.transform=`translate(${fx}px,${fy}px) scale(${fz})`;
- cx.style.background=cor('#111111','#262421',esc);cx2.style.opacity=esc;
+ cx.style.background=cor('#111111','#45413b',esc);cx2.style.opacity=esc;
  // arte pousa na página
  const pouso=io(p(t,9.9*B,2.1*B)),hv=heroiOn&&b<12.05;heroi.style.visibility=hv?'visible':'hidden';tampa.style.visibility=b<12?'inherit':'hidden';
  if(hv){const x0=W/2-L.cw/2,y0=L.cy-L.ch/2,x1=fx+85*fz,y1=fy+103.7*fz,w=mix(L.cw,220*fz,pouso),h=mix(L.ch,272.4*fz,pouso);heroi.style.width=w+'px';heroi.style.height=h+'px';heroi.style.borderRadius=mix(26,10*fz,pouso)+'px';heroi.style.transform=`translate(${mix(x0,x1,pouso)}px,${mix(y0,y1,pouso)}px)`}
@@ -102,11 +102,11 @@ window.render=t=>{const b=t/B;
   S0.d.style.visibility=on?'inherit':'hidden';if(!on)return;S0.d.style.zIndex=i;S0.d.style.opacity=troca?p(t,A-.12,.3):1;S0.d.style.transform=`translateX(${(1-ent)*390-sai2*118}px)`;S0.d.style.filter=sai2?`brightness(${1-.35*sai2})`:'none';S0.f(n==='esc'?t:t-A)});
  // marca
  const L1=b>=12.2&&b<18.05,L2=b>=78;logo.style.visibility=L1||L2?'visible':'hidden';
- if(L1){const e=expo(p(t,12.2*B,.8)),o=1-p(t,17.55*B,.2);logo.style.cssText+=`;left:${L.vx}px;width:${TW}px;text-align:${L.al};font-size:${HZ?118:122}px;top:${HZ?430:206}px;opacity:${e*o};transform:translateY(${(1-e)*26}px);color:${tinta}`}
- if(L2){const e=expo(p(t,78*B,1.3));logo.style.cssText+=`;left:0;width:${W}px;text-align:center;font-size:${HZ?150:132}px;top:${H/2-(HZ?130:120)}px;opacity:${e};transform:scale(${mix(.965,1,e)});color:#16140f`}
+ if(L1){const e=expo(p(t,12.2*B,.8)),o=1-p(t,17.55*B,.2);logo.style.cssText+=`;left:${L.vx}px;width:${TW}px;text-align:${L.al};font-size:${HZ?100:112}px;top:${HZ?442:146}px;opacity:${e*o};transform:translateY(${(1-e)*26}px);color:${tinta}`}
+ if(L2){const e=expo(p(t,78*B,1.3));logo.style.cssText+=`;left:0;width:${W}px;text-align:center;font-size:${HZ?140:112}px;top:${H/2-(HZ?130:120)}px;opacity:${e};transform:scale(${mix(.965,1,e)});color:#16140f`}
  const ef=io(p(t,78.6*B,1.1)),lw=(HZ?760:660)*ef;fio.style.visibility=L2?'visible':'hidden';fio.style.width=lw+'px';fio.style.left=(W-lw)/2+'px';fio.style.top=H/2+(HZ?66:72)+'px';
  // onda
  const oo2=p(t,24.4*B,.3)*(1-p(t,29.5*B,.2));onda.style.opacity=oo2;if(oo2)barras.forEach((x,i)=>{const e=Math.sin((i+.5)/NO*Math.PI);x.style.height=4+40*e*Math.pow(Math.abs(Math.sin(t*5.1+i*.55)*Math.sin(t*3.3+i*1.7)),.8)+'px'});
 };
-window.pronto=Promise.all([document.fonts.load('300 100px Fraunces'),document.fonts.load('600 100px Fraunces'),document.fonts.load('400 40px Inter'),document.fonts.load('300 100px "J reto"','J'),...[...document.images].map(i=>i.decode().catch(e=>console.log('IMG',i.src)))]).then(()=>render(0));
+window.pronto=Promise.all([document.fonts.load('500 100px Figtree'),document.fonts.load('700 100px Fraunces'),document.fonts.load('400 100px Fraunces'),document.fonts.load('600 100px Fraunces'),document.fonts.load('400 40px Inter'),...[...document.images].map(i=>i.decode().catch(e=>console.log('IMG',i.src)))]).then(()=>render(0));
 </script></body></html>
