@@ -1,19 +1,19 @@
 {
  "http://15.vianetworks.com.br": {
   "arquivo": "d70e5759-15.vianetworks.com.br.html",
-  "data": "2026-12-22T03:57Z",
+  "data": "2026-12-22T08:42Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://21dedezembro2012.blogspot.com.br/2013/10/profecias-hopi-alarmante-verdade-sobre.html": {
   "arquivo": "ee548ce7-21dedezembro2012.blogspot.com.br_2013_10_profecias-hopi-alarmante-verdade-sobre.html",
-  "data": "2026-12-22T03:57Z",
+  "data": "2026-12-22T08:42Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://a-arca.uol.com.br/v2/artigosdt.asp?sec=4&ssec=11&cdn=5632": {
   "arquivo": "11007ee5-a-arca.uol.com.br_v2_artigosdt.asp_sec_4_ssec_11_cdn_5632.html",
-  "data": "2026-12-22T03:59Z",
+  "data": "2026-12-22T08:44Z",
   "status": 200,
   "via": "wayback",
   "captura": "20060502083801",
@@ -53,13 +53,13 @@
  },
  "http://agenciabrasil.ebc.com.br/geral/noticia/2017-09/chacrinha-100-anos-conheca-trajetoria-do-velhoguerreiro": {
   "arquivo": "9ef4c6e1-agenciabrasil.ebc.com.br_geral_noticia_2017-09_chacrinha-100-anos-conheca-trajetoria-do-velhoguerreiro.html",
-  "data": "2026-12-22T04:01Z",
+  "data": "2026-12-22T08:44Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://agenciabrasil.ebc.com.br/internacional/noticia/2017-08/trump-anuncia-projeto-parareduzir-metade-imigracao-legal-aos-eua": {
   "arquivo": "ab48f452-agenciabrasil.ebc.com.br_internacional_noticia_2017-08_trump-anuncia-projeto-parareduzir-metade-imigracao-legal-aos-eua.html",
-  "data": "2026-12-22T04:01Z",
+  "data": "2026-12-22T08:44Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -74,28 +74,21 @@
  },
  "http://ahistoriadepetropolis.blogspot.com/2013/03/o-caminho-novo.html": {
   "arquivo": "2b40ccfd-ahistoriadepetropolis.blogspot.com_2013_03_o-caminho-novo.html",
-  "data": "2026-12-22T04:01Z",
+  "data": "2026-12-22T08:44Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://ahistoriadepetropolis.blogspot.com/2013/04/a-estrada-de-ferro-de-petropolis.html": {
   "arquivo": "0e3d35d3-ahistoriadepetropolis.blogspot.com_2013_04_a-estrada-de-ferro-de-petropolis.html",
-  "data": "2026-12-22T04:03Z",
+  "data": "2026-12-22T08:46Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://alimentereceitas.blogspot.com.br/2011/10/o-rei-de-todos-os-queijos-suicos.html": {
   "arquivo": "f700feca-alimentereceitas.blogspot.com.br_2011_10_o-rei-de-todos-os-queijos-suicos.html",
-  "data": "2026-12-22T04:04Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20160707230442",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 245803,
-  "sha256": "5f82b6cd4aafa57b9488eb0262ed63edce2d16ddaac6ad64489b1b1be76129e9",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "https://web.archive.org/web/20160707230442id_/http://alimentereceitas.blogspot.com.br/2011/10/o-rei-de-todos-os-queijos-suicos.html"
+  "data": "2026-12-22T08:47Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://almanaque.folha.uol.com.br/ilustrada_16mar1952.htm": {
   "arquivo": "39e9a670-almanaque.folha.uol.com.br_ilustrada_16mar1952.htm",
@@ -117,13 +110,13 @@
  },
  "http://amaivos.uol.com.br/amaivos09/noticia/noticia.asp?cod_noticia=8053&cod_canal=42": {
   "arquivo": "e6ca9ac3-amaivos.uol.com.br_amaivos09_noticia_noticia.asp_cod_noticia_8053_cod_canal_42.html",
-  "data": "2026-12-22T04:06Z",
+  "data": "2026-12-22T08:49Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://ammedeiros.wordpress.com/2006/08/30/arrepio-na-pele/": {
   "arquivo": "8090804c-ammedeiros.wordpress.com_2006_08_30_arrepio-na-pele.html",
-  "data": "2026-12-22T04:06Z",
+  "data": "2026-12-22T08:49Z",
   "status": 200,
   "via": "wayback",
   "captura": "20081227102807",
@@ -172,28 +165,28 @@
  },
  "http://app.uff.br/riuff/handle/1/24627": {
   "arquivo": "285bba21-app.uff.br_riuff_handle_1_24627.html",
-  "data": "2026-12-22T04:06Z",
+  "data": "2026-12-22T08:49Z",
   "status": 200,
   "bytes": 658180,
-  "sha256": "89bda5877ba22c2ca7c2b8758ef8545e29ef51924eb6321af3532fca72005f7a",
+  "sha256": "44162c7dead0f069e394f8609e51fec76e1d4c4d26dd47f96af03ebeb84fb870",
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.uff.br/items/5d6a9327-f6c4-4f4a-aa70-2543c31a7b3d"
  },
  "http://app.uff.br/riuff/handle/1/25648": {
   "arquivo": "320e1f6c-app.uff.br_riuff_handle_1_25648.html",
-  "data": "2026-12-22T04:06Z",
+  "data": "2026-12-22T08:49Z",
   "status": 200,
   "bytes": 661837,
-  "sha256": "44c47475af210df24c11707f0eaceed0e42a40c1be33d022e1733041e59814a6",
+  "sha256": "7902680bd4af65a0b87fe37bd658e5e566f3586b80c1f8c2790a4e94f89e6fc3",
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.uff.br/items/49d3c028-77ea-4166-a397-83e19825fc61"
  },
  "http://app.uff.br/riuff/handle/1/29306": {
   "arquivo": "10d418a9-app.uff.br_riuff_handle_1_29306.html",
-  "data": "2026-12-22T04:06Z",
+  "data": "2026-12-22T08:49Z",
   "status": 200,
   "bytes": 665054,
-  "sha256": "033f7dd9cd8d49866ed940054baf25ec746fb725a85070abc53f42eb4608785b",
+  "sha256": "4c058a61e9b39b7f3442b5c90f375d3dd27558fc75169ba70ef26de015919e56",
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.uff.br/items/bec89c22-38a0-475e-98df-856b97b3c133"
  },
@@ -235,22 +228,15 @@
  },
  "http://artesanatosustentavel.com.br/2016/02/mestre-manuel-eudocio-o-discipulo-de-mestre-vitalinoque-tinha-estilo-proprio/": {
   "arquivo": "21b1019d-artesanatosustentavel.com.br_2016_02_mestre-manuel-eudocio-o-discipulo-de-mestre-vitalinoque-tinha-estilo-proprio.html",
-  "data": "2026-12-22T04:07Z",
+  "data": "2026-12-22T08:50Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://ashistoriasdosmonumentosdorio.blogspot.com.br/2013/10/os-chafarizes-que-desapareceram-na.html": {
   "arquivo": "09b847cd-ashistoriasdosmonumentosdorio.blogspot.com.br_2013_10_os-chafarizes-que-desapareceram-na.html",
-  "data": "2026-12-22T04:09Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20180213212811",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 183410,
-  "sha256": "4381923d27a6d09828dd4c992f9ec0cbffbbef0e24a5f3ea44ee9ef30c4fbb0d",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "https://web.archive.org/web/20180213212811id_/http://ashistoriasdosmonumentosdorio.blogspot.com.br/2013/10/os-chafarizes-que-desapareceram-na.html"
+  "data": "2026-12-22T08:52Z",
+  "status": 404,
+  "erro": "Not Found"
  },
  "http://ateus.net/artigos/ciencia/a-evolucao-biologica/": {
   "arquivo": "8114779b-ateus.net_artigos_ciencia_a-evolucao-biologica.html",
@@ -272,19 +258,19 @@
  },
  "http://aulasparticulares.org/material-de-apoio/fisica/mecanica/os-trens-mais-rapidos-do-mundo": {
   "arquivo": "b6a33560-aulasparticulares.org_material-de-apoio_fisica_mecanica_os-trens-mais-rapidos-do-mundo.html",
-  "data": "2026-12-22T04:10Z",
+  "data": "2026-12-22T08:54Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://aventurasnahistoria.uol.com.br/noticias/acervo/bartolomeu-lourenco-gusmao-padre-queria-voar434927.phtml": {
   "arquivo": "f2cbbdb0-aventurasnahistoria.uol.com.br_noticias_acervo_bartolomeu-lourenco-gusmao-padre-queria-voar434927.phtml.html",
-  "data": "2026-12-22T04:11Z",
+  "data": "2026-12-22T08:56Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://basilio.fundaj.gov.br/pesquisaescolar/index.php?option=com_content&id=1053:ribeirinhos": {
   "arquivo": "8d38b16a-basilio.fundaj.gov.br_pesquisaescolar_index.php_option_com_content_id_1053_ribeirinhos.html",
-  "data": "2026-12-22T04:15Z",
+  "data": "2026-12-22T08:56Z",
   "status": 200,
   "via": "wayback",
   "captura": "20221122021004",
@@ -342,16 +328,16 @@
  },
  "http://biocombustivel.info": {
   "arquivo": "8fb9e92a-biocombustivel.info.html",
-  "data": "2026-12-22T04:15Z",
+  "data": "2026-12-22T08:56Z",
   "status": 200,
   "via": "wayback",
-  "captura": "20190823221057",
+  "captura": "20180719112649",
   "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
   "statusOriginal": "erro",
-  "bytes": 195469,
-  "sha256": "685d5c1ac6577fdfaae1ad8c0bcf8ea6ba462bd5da07d23aa779ca4b936b7d5b",
+  "bytes": 3936,
+  "sha256": "626115cca00c8216b3718f3a3c2ea0360dc0b0ddf0aa1cdf6c9e4b665fb4c619",
   "tipo": "text/html; charset=UTF-8",
-  "final": "https://web.archive.org/web/20190823221057id_/http://biocombustivel.info/"
+  "final": "https://web.archive.org/web/20180719112649id_/http://www.biocombustivel.info/"
  },
  "http://biografias.netsaber.com.br/ver_biografia_c_583.html": {
   "arquivo": "719e7aac-biografias.netsaber.com.br_ver_biografia_c_583.html",
@@ -364,7 +350,7 @@
  },
  "http://biografiasgls.blogspot.com.br/2014/02/clovis-bornay.html": {
   "arquivo": "a2cdca50-biografiasgls.blogspot.com.br_2014_02_clovis-bornay.html",
-  "data": "2026-12-22T04:15Z",
+  "data": "2026-12-22T08:58Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -379,19 +365,19 @@
  },
  "http://blogs.diariodonordeste.com.br/cariri/cultura/folia-de-reis-toma-conta-das-ruas-do-cariricearense/": {
   "arquivo": "35bde690-blogs.diariodonordeste.com.br_cariri_cultura_folia-de-reis-toma-conta-das-ruas-do-cariricearense.html",
-  "data": "2026-12-22T04:18Z",
+  "data": "2026-12-22T09:02Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://blogs.diariodonordeste.com.br/cariri/cultura/professor-explica-tradicao-do-reisado-no-cariri/": {
   "arquivo": "e9edd7b2-blogs.diariodonordeste.com.br_cariri_cultura_professor-explica-tradicao-do-reisado-no-cariri.html",
-  "data": "2026-12-22T04:18Z",
+  "data": "2026-12-22T09:02Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://blogs.estadao.com.br/daniel-piza/senna-o-mito-mais-rapido-da-f-1": {
   "arquivo": "f9bab4e9-blogs.estadao.com.br_daniel-piza_senna-o-mito-mais-rapido-da-f-1.html",
-  "data": "2026-12-22T04:18Z",
+  "data": "2026-12-22T09:02Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -406,7 +392,7 @@
  },
  "http://bndigital.bn.gov.br": {
   "arquivo": "07270d67-bndigital.bn.gov.br.html",
-  "data": "2026-12-22T04:18Z",
+  "data": "2026-12-22T09:02Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -421,22 +407,22 @@
  },
  "http://br.geocities. Acessado": {
   "arquivo": "6222fcf8-br.geocities._Acessado.html",
-  "data": "2026-12-22T04:18Z",
+  "data": "2026-12-22T09:02Z",
   "status": "erro",
   "erro": "URL can't contain control characters. 'br.geocities. Acessado' (found at least ' ')"
  },
  "http://br.geocities.com/sylvioouriquefragoso/martelo4.html": {
   "arquivo": "367d69bc-br.geocities.com_sylvioouriquefragoso_martelo4.html",
-  "data": "2026-12-22T04:18Z",
+  "data": "2026-12-22T09:02Z",
   "status": 200,
   "via": "wayback",
   "captura": "20091019101757",
   "erroOriginal": "Not Found on Accelerator",
   "statusOriginal": 404,
   "bytes": 16877,
-  "sha256": "d3a91aff278b2793fbffd1c81281d9c8a7f5d6f726b9c1d91b5981583f43a08e",
+  "sha256": "948de9da6ec633aea2b64fb8f3cd8be2e3301851b4ef9a44c1a4f327560e6f14",
   "tipo": "text/html",
-  "final": "https://web.archive.org/web/20090727093857id_/http://br.geocities.com/sylvioouriquefragoso/martelo4.html"
+  "final": "https://web.archive.org/web/20091019101757id_/http://br.geocities.com/sylvioouriquefragoso/martelo4.html"
  },
  "http://brasil.elpais.com/brasil/2016/10/06/cultura/1475783173_431412.html?id_externo_rsoc=FB_B": {
   "arquivo": "89ac50e1-brasil.elpais.com_brasil_2016_10_06_cultura_1475783173_431412.html_id_externo_rsoc_FB_B.html",
@@ -449,79 +435,79 @@
  },
  "http://brasil.estadao.com.br/noticias/geral,cemiterio-de-ny-guarda-historia-de-judeus-dobrasil,900304": {
   "arquivo": "4fe582fd-brasil.estadao.com.br_noticias_geral_cemiterio-de-ny-guarda-historia-de-judeus-dobrasil_900304.html",
-  "data": "2026-12-22T04:18Z",
+  "data": "2026-12-22T09:02Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://brasilescola.uol.com.br/china/made-in-china-como-china-virou-potencia.htm>": {
   "arquivo": "32991c82-brasilescola.uol.com.br_china_made-in-china-como-china-virou-potencia.htm",
-  "data": "2026-12-22T04:20Z",
+  "data": "2026-12-22T09:02Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://brasilescola.uol.com.br/curiosidades/a-rota-seda.htm": {
   "arquivo": "1923981e-brasilescola.uol.com.br_curiosidades_a-rota-seda.htm",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:02Z",
   "status": 200,
-  "bytes": 141359,
-  "sha256": "e13922ee5e5f1b62d0e515d2c570bcc56677ed4547a65d26b3cd6a1d4f071d84",
+  "bytes": 141357,
+  "sha256": "31ffe30b1a309496401ee4de9a1efcfcfe4e66610f4798e973882cadd6dcbaeb",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/curiosidades/a-rota-seda.htm"
  },
  "http://brasilescola.uol.com.br/curiosidades/o-que-e-a-lenda-do-santo-graal.htm": {
   "arquivo": "6b1c8f11-brasilescola.uol.com.br_curiosidades_o-que-e-a-lenda-do-santo-graal.htm",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:02Z",
   "status": 200,
-  "bytes": 122855,
-  "sha256": "124edc323f97314fb84a4f69aab627ed23ab0344b0a1ae0d766f2474a5ed445c",
+  "bytes": 122853,
+  "sha256": "f7a216e216c488bbd76e1c35cfaf3ac9d4865fbb51fe30d81a5fb72137be03ee",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/curiosidades/o-que-e-a-lenda-do-santo-graal.htm"
  },
  "http://brasilescola.uol.com.br/datas-comemorativas/dia-telefone.htm": {
   "arquivo": "6b034260-brasilescola.uol.com.br_datas-comemorativas_dia-telefone.htm",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:02Z",
   "status": 200,
-  "bytes": 125660,
-  "sha256": "9fd9a373d629c6f4e0fd6df648511d896f8ddf36024cce0eea66bf0b969d5356",
+  "bytes": 125658,
+  "sha256": "92a603a3e03eb6f2947eea19bc5964e22385667e4ec6609c8f44a250f0e5495d",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/datas-comemorativas/dia-telefone.htm"
  },
  "http://brasilescola.uol.com.br/folclore/iara.htm": {
   "arquivo": "c0251158-brasilescola.uol.com.br_folclore_iara.htm",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:03Z",
   "status": 200,
-  "bytes": 124907,
-  "sha256": "e654971189d86eacb7cd9a5d394c68848ef69a777a334444fcc0d08b97e50465",
+  "bytes": 124905,
+  "sha256": "82212697de366a489cfebbbd5b70f2f31fe2b6675db1445fc8e97ad70c210fa5",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/folclore/iara.htm"
  },
  "http://brasilescola.uol.com.br/historiag/invencao-imprensa.htm": {
   "arquivo": "3dd1dcfd-brasilescola.uol.com.br_historiag_invencao-imprensa.htm",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:03Z",
   "status": 200,
-  "bytes": 131160,
-  "sha256": "49b54d1dd298ce6c36ce69a3274955c6c4b29f8d7c396db17e25e590ee45095a",
+  "bytes": 131158,
+  "sha256": "eeff019c082278ef5b9e9a2ee72f0edcd1d6517f4c90f19ed04a4ec210b11f3a",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/historiag/invencao-imprensa.htm"
  },
  "http://brasilescola.uol.com.br/matematica/o-abaco.htm": {
   "arquivo": "8de956c8-brasilescola.uol.com.br_matematica_o-abaco.htm",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:03Z",
   "status": 200,
-  "bytes": 114842,
-  "sha256": "d010039ba97d686985b883962afb8c1d299713c75c2f31a73701cccdb82d12d3",
+  "bytes": 114840,
+  "sha256": "2bb439daa9478ca4920cb7f6dbf27ba29b03322c8deb720a3c70e7a96446a129",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/matematica/o-abaco.htm"
  },
  "http://bravonline.abril.com.br/materia/depois-do-fim-do-mundo": {
   "arquivo": "6fe371ee-bravonline.abril.com.br_materia_depois-do-fim-do-mundo.html",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:03Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://brintrup-film.de/PAGES/TEXT%20FILM%20PAGES/treatment%20Tambor%20P.html": {
   "arquivo": "66200da0-brintrup-film.de_PAGES_TEXT_20FILM_20PAGES_treatment_20Tambor_20P.html",
-  "data": "2026-12-22T04:22Z",
+  "data": "2026-12-22T09:04Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -536,9 +522,16 @@
  },
  "http://cafehistoria.ning.com/profiles/blogs/guia-e-hist-rias-de-guia": {
   "arquivo": "ba5c5d69-cafehistoria.ning.com_profiles_blogs_guia-e-hist-rias-de-guia.html",
-  "data": "2026-12-22T04:22Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T09:04Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20170504050319",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 69140,
+  "sha256": "886b6870f67b6a0eb5297deef85b0f51d7781c8a370e32911e95daeeac2c58fc",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20170504050319id_/http://cafehistoria.ning.com/profiles/blogs/guia-e-hist-rias-de-guia"
  },
  "http://caixeirasdaguia.wordpress.com/caixa-do-divino/": {
   "arquivo": "51727e42-caixeirasdaguia.wordpress.com_caixa-do-divino.html",
@@ -569,31 +562,31 @@
  },
  "http://chc.cienciahoje.uol.com.br/a-fantastica-historia-do-chocolate/": {
   "arquivo": "24bcebfb-chc.cienciahoje.uol.com.br_a-fantastica-historia-do-chocolate.html",
-  "data": "2026-12-22T04:24Z",
+  "data": "2026-12-22T09:05Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/as-aventuras-de-marco-polo": {
   "arquivo": "6137b3c3-chc.cienciahoje.uol.com.br_as-aventuras-de-marco-polo.html",
-  "data": "2026-12-22T04:41Z",
+  "data": "2026-12-22T09:22Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/como-chegar-la-sem-se-perder": {
   "arquivo": "92c7b54f-chc.cienciahoje.uol.com.br_como-chegar-la-sem-se-perder.html",
-  "data": "2026-12-22T04:49Z",
+  "data": "2026-12-22T09:30Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/recordistas-na-corrida": {
   "arquivo": "c829f55d-chc.cienciahoje.uol.com.br_recordistas-na-corrida.html",
-  "data": "2026-12-22T04:57Z",
+  "data": "2026-12-22T09:38Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/se-liga": {
   "arquivo": "6776999b-chc.cienciahoje.uol.com.br_se-liga.html",
-  "data": "2026-12-22T05:06Z",
+  "data": "2026-12-22T09:46Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -608,13 +601,20 @@
  },
  "http://ciclodaseras.blogspot.com.br/2008/12/calendrio-maia-corrobora-profecia-hindu.html": {
   "arquivo": "7c710b3c-ciclodaseras.blogspot.com.br_2008_12_calendrio-maia-corrobora-profecia-hindu.html",
-  "data": "2026-12-22T05:14Z",
-  "status": 429,
-  "erro": "Too Many Requests"
+  "data": "2026-12-22T09:54Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20170405175530",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 56036,
+  "sha256": "7a5a6820947ef5730cee9809a87e2c70fd77a315759ce0796639e6378e5daa46",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20170405175530id_/http://ciclodaseras.blogspot.com.br/2008/12/calendrio-maia-corrobora-profecia-hindu.html"
  },
  "http://ciclodaseras.blogspot.com.br/2008/12/profecias-dos-indios-hopis.html": {
   "arquivo": "b47de143-ciclodaseras.blogspot.com.br_2008_12_profecias-dos-indios-hopis.html",
-  "data": "2026-12-22T05:16Z",
+  "data": "2026-12-22T09:54Z",
   "status": 200,
   "via": "wayback",
   "captura": "20170405235824",
@@ -627,7 +627,7 @@
  },
  "http://ciencia.hsw.uol.com.br/area-51.htm": {
   "arquivo": "b5d0cb0a-ciencia.hsw.uol.com.br_area-51.htm",
-  "data": "2026-12-22T05:17Z",
+  "data": "2026-12-22T09:55Z",
   "status": 200,
   "via": "wayback",
   "captura": "20140823014517",
@@ -640,19 +640,26 @@
  },
  "http://ciencia.hsw.uol.com.br/camuflagem-animal.htm": {
   "arquivo": "09b222d3-ciencia.hsw.uol.com.br_camuflagem-animal.htm",
-  "data": "2026-12-22T05:17Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T09:55Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20160630145926",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 51425,
+  "sha256": "49a73ffa61b6c81edf38a42cff091f897742d636f2ff2d43fb33326f5d7cb7a5",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20160630145926id_/http://ciencia.hsw.uol.com.br/camuflagem-animal.htm"
  },
  "http://ciencia.hsw.uol.com.br/dez-teorias-conspiracao2.html": {
   "arquivo": "2337dedd-ciencia.hsw.uol.com.br_dez-teorias-conspiracao2.html",
-  "data": "2026-12-22T05:19Z",
+  "data": "2026-12-22T09:55Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://ciencia.hsw.uol.com.br/e-se-alguem-viajar-a-velocidade-da-luz.htm": {
   "arquivo": "fbd270fa-ciencia.hsw.uol.com.br_e-se-alguem-viajar-a-velocidade-da-luz.htm",
-  "data": "2026-12-22T05:20Z",
+  "data": "2026-12-22T09:55Z",
   "status": 200,
   "via": "wayback",
   "captura": "20170213061611",
@@ -665,7 +672,7 @@
  },
  "http://ciencia.hsw.uol.com.br/eletricidade.htm": {
   "arquivo": "8684d573-ciencia.hsw.uol.com.br_eletricidade.htm",
-  "data": "2026-12-22T05:20Z",
+  "data": "2026-12-22T09:56Z",
   "status": 200,
   "via": "wayback",
   "captura": "20170126031455",
@@ -678,26 +685,33 @@
  },
  "http://ciencia.hsw.uol.com.br/homem-das-cavernas.htm": {
   "arquivo": "f8a5074d-ciencia.hsw.uol.com.br_homem-das-cavernas.htm",
-  "data": "2026-12-22T05:21Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T09:57Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20160913093248",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 53308,
+  "sha256": "94bb3725758ae588c95375eba99da024f587e4d9a6e0b376201d5f6b4696f7fc",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20160913093248id_/http://ciencia.hsw.uol.com.br/homem-das-cavernas.htm"
  },
  "http://ciencia.hsw.uol.com.br/penas-de-pavao1.htm": {
   "arquivo": "4841231f-ciencia.hsw.uol.com.br_penas-de-pavao1.htm",
-  "data": "2026-12-22T05:22Z",
+  "data": "2026-12-22T09:58Z",
   "status": 200,
   "via": "wayback",
-  "captura": "20121124090425",
+  "captura": "20130315020204",
   "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
   "statusOriginal": "erro",
-  "bytes": 41389,
-  "sha256": "fd601703e68255cf81a61524df5db03a85768b3003b1986c347c2a4d810f8def",
+  "bytes": 36994,
+  "sha256": "65d5c66fa720b76d714e6d847f83dba3764b834ced12aec305cd9b6b306c9bda",
   "tipo": "text/html; charset=UTF-8",
-  "final": "https://web.archive.org/web/20121124090425id_/http://ciencia.hsw.uol.com.br/penas-de-pavao1.htm"
+  "final": "https://web.archive.org/web/20130315020204id_/http://ciencia.hsw.uol.com.br/penas-de-pavao1.htm"
  },
  "http://cienciahoje.uol.com.br/colunas/cacadores-de-fosseis/a-descoberta-de-um-novo-elo-perdido": {
   "arquivo": "1e7aeb46-cienciahoje.uol.com.br_colunas_cacadores-de-fosseis_a-descoberta-de-um-novo-elo-perdido.html",
-  "data": "2026-12-22T05:28Z",
+  "data": "2026-12-22T09:59Z",
   "status": 200,
   "via": "wayback",
   "captura": "20150510130022",
@@ -710,7 +724,7 @@
  },
  "http://cienciahoje.uol.com.br/revista-ch/2012/290/as-viagens-no-tempo": {
   "arquivo": "b431cab5-cienciahoje.uol.com.br_revista-ch_2012_290_as-viagens-no-tempo.html",
-  "data": "2026-12-22T05:29Z",
+  "data": "2026-12-22T09:59Z",
   "status": 200,
   "via": "wayback",
   "captura": "20150329032033",
@@ -723,22 +737,19 @@
  },
  "http://cinegnose.blogspot.com.br/2015/08/amor-e-paradoxos-quanticos-no-filme-em.html": {
   "arquivo": "1a2d70b4-cinegnose.blogspot.com.br_2015_08_amor-e-paradoxos-quanticos-no-filme-em.html",
-  "data": "2026-12-22T05:32Z",
-  "status": 200,
-  "bytes": 358568,
-  "sha256": "472811f0f33c535e5f25a37908c7ee592ba08edfe463f21d814bf5115c48a820",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "http://cinegnose.blogspot.com/2015/08/amor-e-paradoxos-quanticos-no-filme-em.html"
+  "data": "2026-12-22T10:03Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://cinema.cineclick.uol.com.br/filmes/ficha/nomefilme/quilombo/id/8860": {
   "arquivo": "1111d542-cinema.cineclick.uol.com.br_filmes_ficha_nomefilme_quilombo_id_8860.html",
-  "data": "2026-12-22T05:33Z",
+  "data": "2026-12-22T10:05Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://cinema.terra.com.br/ficha/0,,TIC-OI5583-MNfilmes,00.html": {
   "arquivo": "4d34ea8a-cinema.terra.com.br_ficha_0_TIC-OI5583-MNfilmes_00.html",
-  "data": "2026-12-22T05:35Z",
+  "data": "2026-12-22T10:05Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -753,24 +764,21 @@
  },
  "http://cleofas.com.br/a-historia-da-guarda-suica-do-papa/": {
   "arquivo": "65432eb0-cleofas.com.br_a-historia-da-guarda-suica-do-papa.html",
-  "data": "2026-12-22T05:44Z",
+  "data": "2026-12-22T10:14Z",
   "status": 503,
   "erro": "Service Unavailable"
  },
  "http://cliquemusic.uol.com.br/discos/ver/eterna-chama--candeia-20-anos": {
   "arquivo": "00143ae9-cliquemusic.uol.com.br_discos_ver_eterna-chama--candeia-20-anos.html",
-  "data": "2026-12-22T05:45Z",
+  "data": "2026-12-22T10:15Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://coisadaantiga.blogspot.com/2008/07/compositor-nelson-cavaquinho-em-78-rpm.html": {
   "arquivo": "e25a61c3-coisadaantiga.blogspot.com_2008_07_compositor-nelson-cavaquinho-em-78-rpm.html",
-  "data": "2026-12-22T06:02Z",
-  "status": 200,
-  "bytes": 56180,
-  "sha256": "6d36bbdedc7665fd95bc5a8046a6c71bbd553c472582495dc0e07419a7704897",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "http://coisadaantiga.blogspot.com/2008/07/compositor-nelson-cavaquinho-em-78-rpm.html"
+  "data": "2026-12-22T10:32Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://conceito.de/invencao": {
   "arquivo": "c0ec0ba9-conceito.de_invencao.html",
@@ -783,7 +791,7 @@
  },
  "http://conexaoarte.arteblog.com.br/986/ROMERO-BRITTO-Trajetoria-do-pintor-pernambucano/": {
   "arquivo": "afc5afb1-conexaoarte.arteblog.com.br_986_ROMERO-BRITTO-Trajetoria-do-pintor-pernambucano.html",
-  "data": "2026-12-22T06:02Z",
+  "data": "2026-12-22T10:34Z",
   "status": 200,
   "via": "wayback",
   "captura": "20090215035206",
@@ -796,25 +804,25 @@
  },
  "http://conquista-do-espaco.blogspot.com.br/2010/05/rumo-ao-espaco_30.html?m=1": {
   "arquivo": "4ead1e91-conquista-do-espaco.blogspot.com.br_2010_05_rumo-ao-espaco_30.html_m_1.html",
-  "data": "2026-12-22T06:02Z",
+  "data": "2026-12-22T10:34Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://contraversao.com/pai-extraterrestre-mais-insano-da-historia-h-r-giger-morre-aos-74anos/http://www.myswitzerland.com/pt/wasserland-schweiz.html": {
   "arquivo": "f7f5f3d1--extraterrestre-mais-insano-da-historia-h-r-giger-morre-aos-74anos_http_www.myswitzerland.com_pt_wasserland-schweiz.html",
-  "data": "2026-12-22T06:04Z",
+  "data": "2026-12-22T10:36Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://correntedahistoria.blogspot.com.br/2012/03/fenicios-povo-do-mar.html": {
   "arquivo": "78b63efe-correntedahistoria.blogspot.com.br_2012_03_fenicios-povo-do-mar.html",
-  "data": "2026-12-22T06:06Z",
+  "data": "2026-12-22T10:38Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://criancasponto.com/o-flautista-de-hamelin-irmaos-grimm/": {
   "arquivo": "c672712c-criancasponto.com_o-flautista-de-hamelin-irmaos-grimm.html",
-  "data": "2026-12-22T06:08Z",
+  "data": "2026-12-22T10:40Z",
   "status": 200,
   "via": "wayback",
   "captura": "20110410183440",
@@ -827,7 +835,7 @@
  },
  "http://criatividadeaplicada.com/2008/10/11/biomimetica-criatividade-e-inovacao-inspiradas-pela-natureza": {
   "arquivo": "7a12375d-criatividadeaplicada.com_2008_10_11_biomimetica-criatividade-e-inovacao-inspiradas-pela-natureza.html",
-  "data": "2026-12-22T06:08Z",
+  "data": "2026-12-22T10:40Z",
   "status": 200,
   "via": "wayback",
   "captura": "20180717161902",
@@ -840,37 +848,40 @@
  },
  "http://cultura.estadao.com.br/noticias/cinema,invencao-sem-futuro-dos-irmaos-lumiere--o-cinema-faz-120anos,10000005794": {
   "arquivo": "b4737815-cultura.estadao.com.br_noticias_cinema_invencao-sem-futuro-dos-irmaos-lumiere--o-cinema-faz-120anos_10000005794.html",
-  "data": "2026-12-22T06:08Z",
+  "data": "2026-12-22T10:40Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://culturanordestina;blogspot.com/2007/11/dicionario-nordestino.html": {
   "arquivo": "5f9c8793-culturanordestina_blogspot.com_2007_11_dicionario-nordestino.html",
-  "data": "2026-12-22T06:10Z",
+  "data": "2026-12-22T10:42Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://culturapopular2.blogspot.com.br/2010/04/origem-de-algumas-expressoes.html": {
   "arquivo": "9c3de223-culturapopular2.blogspot.com.br_2010_04_origem-de-algumas-expressoes.html",
-  "data": "2026-12-22T06:10Z",
+  "data": "2026-12-22T10:42Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://dererummundi.blogspot.com/2009/10/darwin-diario-do-beagle-fosseis.html": {
   "arquivo": "b6ba1452-dererummundi.blogspot.com_2009_10_darwin-diario-do-beagle-fosseis.html",
-  "data": "2026-12-22T06:12Z",
-  "status": 429,
-  "erro": "Too Many Requests"
+  "data": "2026-12-22T10:44Z",
+  "status": 200,
+  "bytes": 262731,
+  "sha256": "0dfcfc00b7d6e75f8d21c7eb1e1ddf195794173602767e503f2ca4f07bffc4e1",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://dererummundi.blogspot.com/2009/10/darwin-diario-do-beagle-fosseis.html"
  },
  "http://diariodebiologia.com/2012/05/como-seria-nossa-visao-se-tivessemos-olhos-de-aguia/": {
   "arquivo": "c670f21e-diariodebiologia.com_2012_05_como-seria-nossa-visao-se-tivessemos-olhos-de-aguia.html",
-  "data": "2026-12-22T06:14Z",
+  "data": "2026-12-22T10:46Z",
   "status": 522,
   "erro": ""
  },
  "http://diariodonordeste.verdesmares.com.br/cadernos/regional/monolitos-sao-a-sintese-do-semi-arido1.14175": {
   "arquivo": "7a540ff9-diariodonordeste.verdesmares.com.br_cadernos_regional_monolitos-sao-a-sintese-do-semi-arido1.14175.html",
-  "data": "2026-12-22T06:17Z",
+  "data": "2026-12-22T10:49Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -885,20 +896,20 @@
  },
  "http://dicionariompb.com.br/banda-eva/dados-artisticos": {
   "arquivo": "02dce35e-dicionariompb.com.br_banda-eva_dados-artisticos.html",
-  "data": "2026-12-22T06:18Z",
+  "data": "2026-12-22T10:49Z",
   "status": 200,
   "via": "wayback",
-  "captura": "20200811071143",
+  "captura": "20191212192437",
   "erroOriginal": "Not Found",
   "statusOriginal": 404,
-  "bytes": 23405,
-  "sha256": "6b8bf1b76c26a9f0c087fdb33fdfa0d60985cd001ede63b82b4faa09ece480a4",
+  "bytes": 22988,
+  "sha256": "9aa8e14826d501aed9ed744a507b9dac7133a8fb7a425e302bb286c8d59fdb9c",
   "tipo": "text/html",
-  "final": "https://web.archive.org/web/20200811071143id_/http://dicionariompb.com.br/banda-eva/dados-artisticos"
+  "final": "https://web.archive.org/web/20191212192437id_/http://dicionariompb.com.br/banda-eva/dados-artisticos"
  },
  "http://dicionariompb.com.br/bloco-afro-ile-aiye/dados-artisticos": {
   "arquivo": "5f7be856-dicionariompb.com.br_bloco-afro-ile-aiye_dados-artisticos.html",
-  "data": "2026-12-22T06:18Z",
+  "data": "2026-12-22T10:54Z",
   "status": 200,
   "via": "wayback",
   "captura": "20190909093418",
@@ -911,13 +922,20 @@
  },
  "http://dicionariompb.com.br/bloco-afro-olodum": {
   "arquivo": "20ea74db-dicionariompb.com.br_bloco-afro-olodum.html",
-  "data": "2026-12-22T06:18Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T10:54Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20201028172301",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 18211,
+  "sha256": "2ed57c4f052e32af5762d3ab475fd2396bad87da7dcafc2d3223ea9d9c55a3d7",
+  "tipo": "text/html",
+  "final": "https://web.archive.org/web/20201028172301id_/http://dicionariompb.com.br/bloco-afro-olodum"
  },
  "http://dicionariompb.com.br/candeia": {
   "arquivo": "4d00d8eb-dicionariompb.com.br_candeia.html",
-  "data": "2026-12-22T06:20Z",
+  "data": "2026-12-22T10:54Z",
   "status": 200,
   "via": "wayback",
   "captura": "20210914132738",
@@ -930,7 +948,7 @@
  },
  "http://dicionariompb.com.br/candeia/dados-artisticos": {
   "arquivo": "42056292-dicionariompb.com.br_candeia_dados-artisticos.html",
-  "data": "2026-12-22T06:21Z",
+  "data": "2026-12-22T10:56Z",
   "status": 200,
   "via": "wayback",
   "captura": "20200930161658",
@@ -943,19 +961,26 @@
  },
  "http://dicionariompb.com.br/daniela-mercury/biografia": {
   "arquivo": "5db584eb-dicionariompb.com.br_daniela-mercury_biografia.html",
-  "data": "2026-12-22T06:21Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T10:56Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20201126151606",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 18393,
+  "sha256": "4c5c8ca54ebbb7b5b34ab0aa4e8d232aa303f2be89c1f1926f8c44674c60258f",
+  "tipo": "text/html",
+  "final": "https://web.archive.org/web/20201126151606id_/http://dicionariompb.com.br/daniela-mercury/biografia"
  },
  "http://dicionariompb.com.br/ivete-sangalo/biografia": {
   "arquivo": "0f62718a-dicionariompb.com.br_ivete-sangalo_biografia.html",
-  "data": "2026-12-22T06:23Z",
+  "data": "2026-12-22T10:58Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://dicionariompb.com.br/margareth-menezes/biografia": {
   "arquivo": "1948c300-dicionariompb.com.br_margareth-menezes_biografia.html",
-  "data": "2026-12-22T06:27Z",
+  "data": "2026-12-22T10:58Z",
   "status": 200,
   "via": "wayback",
   "captura": "20151122091340",
@@ -968,44 +993,37 @@
  },
  "http://dicionariompb.com.br/tia-dodo/dados-artisticos": {
   "arquivo": "96e52524-dicionariompb.com.br_tia-dodo_dados-artisticos.html",
-  "data": "2026-12-22T06:27Z",
+  "data": "2026-12-22T11:00Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://dicionariompb.com.br/timbalada/dados-artisticos": {
   "arquivo": "e4441e80-dicionariompb.com.br_timbalada_dados-artisticos.html",
-  "data": "2026-12-22T06:27Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20200129115307",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 23492,
-  "sha256": "c47aedc0daba4d51f12c7b1f61f928e8b78d2977b5914dbbe4dca5b2fc806446",
-  "tipo": "text/html",
-  "final": "https://web.archive.org/web/20200129115307id_/http://dicionariompb.com.br/timbalada/dados-artisticos"
+  "data": "2026-12-22T11:00Z",
+  "status": 404,
+  "erro": "Not Found"
  },
  "http://dicionariosvarios.blogspot.com.br/2009/06/dicionario-guarani-tupi-tupiantigo.html": {
   "arquivo": "4ad8924d-dicionariosvarios.blogspot.com.br_2009_06_dicionario-guarani-tupi-tupiantigo.html",
-  "data": "2026-12-22T06:29Z",
+  "data": "2026-12-22T11:02Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://directory.google.com/Top/Games/Video_Games/": {
   "arquivo": "757df872-directory.google.com_Top_Games_Video_Games.html",
-  "data": "2026-12-22T06:31Z",
+  "data": "2026-12-22T11:04Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://dirtylittlemummie.vilabol.uol.com.br/livros/bazin.htm": {
   "arquivo": "e87362b0-dirtylittlemummie.vilabol.uol.com.br_livros_bazin.htm",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:07Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://docplayer.com.br/17311941-Arquitetura-gotica-atraves-da-catedral-de-notre-dame.html": {
   "arquivo": "4fa4c4c5-docplayer.com.br_17311941-Arquitetura-gotica-atraves-da-catedral-de-notre-dame.html",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:07Z",
   "status": 200,
   "via": "wayback",
   "captura": "20221122024344",
@@ -1018,7 +1036,7 @@
  },
  "http://docplayer.com.br/7344156-Localizacao-dos-25-rios-mais-importantes-do-mundo.html": {
   "arquivo": "8c0948e8-docplayer.com.br_7344156-Localizacao-dos-25-rios-mais-importantes-do-mundo.html",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:07Z",
   "status": 200,
   "via": "wayback",
   "captura": "20221122021000",
@@ -1058,19 +1076,19 @@
  },
  "http://dx.doi.org/10.1590/S0102-69091998000300004": {
   "arquivo": "bb8d4cef-dx.doi.org_10.1590_S0102-69091998000300004.html",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:07Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://editoraunesp.com.br/blog/-da-abolicao-da-escravatura-aos-dias-atuais-populacaonegra-ainda-enfrenta-desafios": {
   "arquivo": "a20eb59e-editoraunesp.com.br_blog_-da-abolicao-da-escravatura-aos-dias-atuais-populacaonegra-ainda-enfrenta-desafios.html",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:07Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://edubase.sbu.unicamp.br:8080/jspui/handle/EDBASE/5918": {
   "arquivo": "89c777aa-edubase.sbu.unicamp.br_8080_jspui_handle_EDBASE_5918.html",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:09Z",
   "status": 200,
   "via": "wayback",
   "captura": "20230522005259",
@@ -1083,7 +1101,7 @@
  },
  "http://educacao.uol.com.br/atualidades/ult1685u285.jhtm": {
   "arquivo": "03679c55-educacao.uol.com.br_atualidades_ult1685u285.jhtm.html",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:09Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -1134,7 +1152,7 @@
  },
  "http://educacao.uol.com.br/biografias/ult1789u495.jhtm": {
   "arquivo": "0c3ed4ae-educacao.uol.com.br_biografias_ult1789u495.jhtm.html",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:09Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -1185,7 +1203,7 @@
  },
  "http://educacao.uol.com.br/disciplinas/historia/pre-historia-2-o-surgimento-do-ser-humano-e-os-periodospre-historicos.htm": {
   "arquivo": "e6ca58b2-educacao.uol.com.br_disciplinas_historia_pre-historia-2-o-surgimento-do-ser-humano-e-os-periodospre-historicos.htm",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:09Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -1200,31 +1218,31 @@
  },
  "http://educaterra.terra.com.br/voltaire/500br/carnaval.htm": {
   "arquivo": "21f0eea5-educaterra.terra.com.br_voltaire_500br_carnaval.htm",
-  "data": "2026-12-22T06:34Z",
+  "data": "2026-12-22T11:09Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://educaterra.terra.com.br/voltaire/cultura/bacantes.htm": {
   "arquivo": "d6d8173c-educaterra.terra.com.br_voltaire_cultura_bacantes.htm",
-  "data": "2026-12-22T06:43Z",
+  "data": "2026-12-22T11:18Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://educaterra.terra.com.br/voltaire/cultura/viajantes1.htm": {
   "arquivo": "70bc00e9-educaterra.terra.com.br_voltaire_cultura_viajantes1.htm",
-  "data": "2026-12-22T06:47Z",
+  "data": "2026-12-22T11:22Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://educaterra.terra.com.br/voltaire/index_cultura.htm": {
   "arquivo": "1a837a88-educaterra.terra.com.br_voltaire_index_cultura.htm",
-  "data": "2026-12-22T06:51Z",
+  "data": "2026-12-22T11:26Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://edukavita.blogspot.com.br/2014/10/teufelsbrucke-ponte-do-diabo-na-suica.html": {
   "arquivo": "0fff7893-edukavita.blogspot.com.br_2014_10_teufelsbrucke-ponte-do-diabo-na-suica.html",
-  "data": "2026-12-22T06:56Z",
+  "data": "2026-12-22T11:30Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -1239,7 +1257,7 @@
  },
  "http://efisica.if.usp.br/mecanica/curioso/historia/antiguidade": {
   "arquivo": "d88df2c1-efisica.if.usp.br_mecanica_curioso_historia_antiguidade.html",
-  "data": "2026-12-22T06:58Z",
+  "data": "2026-12-22T11:32Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -1254,7 +1272,7 @@
  },
  "http://empresasefinancas.hsw.uol.com.br/contas-bancos-suicos4.htm": {
   "arquivo": "90bbfe8f-empresasefinancas.hsw.uol.com.br_contas-bancos-suicos4.htm",
-  "data": "2026-12-22T07:07Z",
+  "data": "2026-12-22T11:41Z",
   "status": 200,
   "via": "wayback",
   "captura": "20121130111740",
@@ -1267,52 +1285,55 @@
  },
  "http://enchantedmind.com/tangram/tangram.htm": {
   "arquivo": "24bb8dab-enchantedmind.com_tangram_tangram.htm",
-  "data": "2026-12-22T07:07Z",
+  "data": "2026-12-22T11:41Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://enciclopedia.itaucultural.org.br/pessoa10299/albert-eckhout": {
   "arquivo": "b4253e58-enciclopedia.itaucultural.org.br_pessoa10299_albert-eckhout.html",
-  "data": "2026-12-22T07:07Z",
+  "data": "2026-12-22T11:41Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://enciclopedia.itaucultural.org.br/pessoa6962/zacharias-wagener": {
   "arquivo": "b0828362-enciclopedia.itaucultural.org.br_pessoa6962_zacharias-wagener.html",
-  "data": "2026-12-22T07:07Z",
+  "data": "2026-12-22T11:41Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://enciclopedia.itaucultural.org.br/pessoa9982/frans-post": {
   "arquivo": "8489969c-enciclopedia.itaucultural.org.br_pessoa9982_frans-post.html",
-  "data": "2026-12-22T07:07Z",
+  "data": "2026-12-22T11:42Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://eng.cathedral.ru/spasa_na_krovi": {
   "arquivo": "ee01dd74-eng.cathedral.ru_spasa_na_krovi.html",
-  "data": "2026-12-22T07:07Z",
+  "data": "2026-12-22T11:42Z",
   "status": 200,
   "via": "wayback",
-  "captura": "20200204013150",
+  "captura": "20191226014758",
   "erroOriginal": "Not Found",
   "statusOriginal": 404,
   "bytes": 9878,
-  "sha256": "a95fb3a92cce7d2cbab709ecb730c341314c019af4ea1980898549c0634870e9",
+  "sha256": "f9297f05c01f849357cf1e19322b1e35358073af263a53843fb6d36365af5dd0",
   "tipo": "text/html; charset=utf-8",
-  "final": "https://web.archive.org/web/20200204013150id_/http://eng.cathedral.ru/spasa_na_krovi"
+  "final": "https://web.archive.org/web/20191226014758id_/http://eng.cathedral.ru/spasa_na_krovi/"
  },
  "http://epoca.globo.com/ciencia-e-meio-ambiente/blog-do-planeta/noticia/2016/11/rio-doce-continuaimerso-na-lama-um-ano-apos-desastre-da-samarco.html": {
   "arquivo": "573105fb-cia-e-meio-ambiente_blog-do-planeta_noticia_2016_11_rio-doce-continuaimerso-na-lama-um-ano-apos-desastre-da-samarco.html",
-  "data": "2026-12-22T07:07Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T11:44Z",
+  "status": 504,
+  "erro": "Gateway Time-out"
  },
  "http://epoca.globo.com/tempo/noticia/2015/11/mariana-os-dramas-e-culpas-pela-tragedia.html": {
   "arquivo": "13add569-epoca.globo.com_tempo_noticia_2015_11_mariana-os-dramas-e-culpas-pela-tragedia.html",
-  "data": "2026-12-22T07:09Z",
-  "status": 504,
-  "erro": "Gateway Time-out"
+  "data": "2026-12-22T11:45Z",
+  "status": 200,
+  "bytes": 68047,
+  "sha256": "f130e5d0a52a5587da0814b06f653f6c73fb2a938bbd1a49e4ee1212f7518c59",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://epoca.globo.com/tempo/noticia/2015/11/mariana-os-dramas-e-culpas-pela-tragedia.html"
  },
  "http://escola.britannica.com.br/article/481109/rioDanubiohttp://www.entreculturas.com.br/2011/07/danubio": {
   "arquivo": "76e8d164-escola.britannica.com.br_article_481109_rioDanubiohttp_www.entreculturas.com.br_2011_07_danubio.html",
@@ -1334,7 +1355,7 @@
  },
  "http://esporte.hsw.uol.com.br/automobilismo1.htm": {
   "arquivo": "85e620ab-esporte.hsw.uol.com.br_automobilismo1.htm",
-  "data": "2026-12-22T07:10Z",
+  "data": "2026-12-22T11:45Z",
   "status": 200,
   "via": "wayback",
   "captura": "20100706103823",
@@ -1347,7 +1368,7 @@
  },
  "http://esporte.hsw.uol.com.br/formula-um.htm": {
   "arquivo": "4ea3c138-esporte.hsw.uol.com.br_formula-um.htm",
-  "data": "2026-12-22T07:10Z",
+  "data": "2026-12-22T11:48Z",
   "status": 200,
   "via": "wayback",
   "captura": "20170303020527",
@@ -1396,22 +1417,19 @@
  },
  "http://esportes.terra.com.br/automobilismo/formula1/f1-onboard/blog/2013/04/19/ha-28-anos-senna-vencia-sua-1ªcorrida-e-assombrava-a-f1": {
   "arquivo": "4830ad44-s.terra.com.br_automobilismo_formula1_f1-onboard_blog_2013_04_19_ha-28-anos-senna-vencia-sua-1_corrida-e-assombrava-a-f1.html",
-  "data": "2026-12-22T07:10Z",
+  "data": "2026-12-22T11:48Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://evoluindomais.blogspot.com/": {
   "arquivo": "cdcdbdcc-evoluindomais.blogspot.com.html",
-  "data": "2026-12-22T07:19Z",
-  "status": 200,
-  "bytes": 72572,
-  "sha256": "db0044be35265bc9ca5f30174c30df7ce392baee8fc4c033ed09884d192988dd",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "http://evoluindomais.blogspot.com/"
+  "data": "2026-12-22T11:57Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://exame.abril.com.br/tecnologia/noticias/5-teorias-para-o-fim-do-mundo": {
   "arquivo": "810b7bc2-exame.abril.com.br_tecnologia_noticias_5-teorias-para-o-fim-do-mundo.html",
-  "data": "2026-12-22T07:19Z",
+  "data": "2026-12-22T11:59Z",
   "status": 200,
   "via": "wayback",
   "captura": "20160902201020",
@@ -1424,7 +1442,7 @@
  },
  "http://exame.abril.com.br/tecnologia/noticias/solar-impulse-2-este-aviao-esta-perto-de-fazer-historia": {
   "arquivo": "133d482c-exame.abril.com.br_tecnologia_noticias_solar-impulse-2-este-aviao-esta-perto-de-fazer-historia.html",
-  "data": "2026-12-22T07:19Z",
+  "data": "2026-12-22T12:00Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -5] No address associated with hostname>"
  },
@@ -1439,24 +1457,21 @@
  },
  "http://fabiopestanaramos.blogspot.com/2010/12/importancia-do-papel-do-escravode.html?m=1": {
   "arquivo": "e20a8de5-fabiopestanaramos.blogspot.com_2010_12_importancia-do-papel-do-escravode.html_m_1.html",
-  "data": "2026-12-22T07:19Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T12:00Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://fabiopestanaramos.blogspot.com/2011/01/atuacao-dos-escravos-de-ganhona.html?m=1": {
   "arquivo": "283fce91-fabiopestanaramos.blogspot.com_2011_01_atuacao-dos-escravos-de-ganhona.html_m_1.html",
-  "data": "2026-12-22T07:22Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T12:02Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://farofadbatata.blogspot.com.br/2009/07/rota-dos-brinquedos-da-alemanha-rota.html": {
   "arquivo": "9573bcbb-farofadbatata.blogspot.com.br_2009_07_rota-dos-brinquedos-da-alemanha-rota.html",
-  "data": "2026-12-22T07:23Z",
-  "status": 200,
-  "bytes": 73724,
-  "sha256": "82f9fc5734d850eea92a91cc0e9f05da6bd4b6ef54bbc102257ae4e86f1b0d1e",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "http://farofadbatata.blogspot.com/2009/07/rota-dos-brinquedos-da-alemanha-rota.html"
+  "data": "2026-12-22T12:03Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://fasnacht.ch/": {
   "arquivo": "313de0dc-fasnacht.ch.html",
@@ -1469,33 +1484,27 @@
  },
  "http://fatosquemudaramomundo.blogspot.com.br/2008/11/inveno-da-imprensa.html": {
   "arquivo": "c1d9ffa3-fatosquemudaramomundo.blogspot.com.br_2008_11_inveno-da-imprensa.html",
-  "data": "2026-12-22T07:23Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T12:05Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://filosofianodia-a-dia.blogspot.com.br/2015/04/viagens-namitologia-na-literatura-na.html": {
   "arquivo": "66814dfa-filosofianodia-a-dia.blogspot.com.br_2015_04_viagens-namitologia-na-literatura-na.html",
-  "data": "2026-12-22T07:23Z",
-  "status": 200,
-  "bytes": 362689,
-  "sha256": "58ded586c6157b5ec504dc87dc6a8b44b97e5a5838c5a0b6dc904c72d724ca8e",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "http://filosofianodia-a-dia.blogspot.com/2015/04/viagens-namitologia-na-literatura-na.html"
+  "data": "2026-12-22T12:07Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://fimdostempos.net/profecias-maias-2012.html": {
   "arquivo": "f0092a6a-fimdostempos.net_profecias-maias-2012.html",
-  "data": "2026-12-22T07:23Z",
+  "data": "2026-12-22T12:09Z",
   "status": 522,
   "erro": "<none>"
  },
  "http://fisicamaglev.blogspot.com.br/2011/06/trem-bala-magnetico.html": {
   "arquivo": "005b7225-fisicamaglev.blogspot.com.br_2011_06_trem-bala-magnetico.html",
-  "data": "2026-12-22T07:25Z",
-  "status": 200,
-  "bytes": 47455,
-  "sha256": "80a3bde190c96e8d5f96adc07adb417834ee22cd9d1c740ef6e76dffcd2fe899",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "http://fisicamaglev.blogspot.com/2011/06/trem-bala-magnetico.html"
+  "data": "2026-12-22T12:11Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://fotografiamais.com.br/historia-completa-da-fotografia": {
   "arquivo": "9700aa13-fotografiamais.com.br_historia-completa-da-fotografia.html",
@@ -1508,73 +1517,73 @@
  },
  "http://franciscanos.org.br/?p=23189": {
   "arquivo": "342e3683-franciscanos.org.br_p_23189.html",
-  "data": "2026-12-22T07:25Z",
+  "data": "2026-12-22T12:13Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://g1.globo.com/Noticias/Mundo/0,,MUL1408926-5602,00LULA+RECLAMA+DE+IMPUNIDADE+PARA+BANQUEIROS+E+PARAISOS+FISCAIS.html": {
   "arquivo": "9841f17d-g1.globo.com_Noticias_Mundo_0_MUL1408926-5602_00LULA_RECLAMA_DE_IMPUNIDADE_PARA_BANQUEIROS_E_PARAISOS_FISCAIS.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/bomdiabrasil/0,,MUL1400002-16020,00NO+DIA+DO+SAMBA+BOM+DIA+HOMENAGEIA+DODO+DA+PORTELA.html": {
   "arquivo": "4e11d058-g1.globo.com_bomdiabrasil_0_MUL1400002-16020_00NO_DIA_DO_SAMBA_BOM_DIA_HOMENAGEIA_DODO_DA_PORTELA.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/ceara/noticia/2015/04/primeiro-acude-do-pais-cedro-busca-titulo-depatrimonio-mundial.html": {
   "arquivo": "a9c57f89-g1.globo.com_ceara_noticia_2015_04_primeiro-acude-do-pais-cedro-busca-titulo-depatrimonio-mundial.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/fantastico/noticia/2014/12/jornada-da-vida-viaja-ate-o-berco-da-humanidadeetiopia.html": {
   "arquivo": "7c20b629-g1.globo.com_fantastico_noticia_2014_12_jornada-da-vida-viaja-ate-o-berco-da-humanidadeetiopia.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/fantastico/noticia/2016/02/milhares-de-fieis-homenageiam-padre-cicero-emjuazeiro-do-norte-ce.html": {
   "arquivo": "21aee917-g1.globo.com_fantastico_noticia_2016_02_milhares-de-fieis-homenageiam-padre-cicero-emjuazeiro-do-norte-ce.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-news/noticia/2012/03/caixinhas-de-musica-de-marca-suica-tem-valor-igual-ao-deapartamento.html": {
   "arquivo": "aed4ffc4-g1.globo.com_globo-news_noticia_2012_03_caixinhas-de-musica-de-marca-suica-tem-valor-igual-ao-deapartamento.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-reporter/noticia/2012/04/o-pioneirismo-do-barao-de-maua-trazmodernidade-ao-pais-sobre-trilhos.html": {
   "arquivo": "a265bcdf-g1.globo.com_globo-reporter_noticia_2012_04_o-pioneirismo-do-barao-de-maua-trazmodernidade-ao-pais-sobre-trilhos.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-reporter/noticia/2016/09/maior-plantacao-de-rosas-do-brasil-fica-noceara-na-serra-de-ibiapaba.html": {
   "arquivo": "4ec98e9a-g1.globo.com_globo-reporter_noticia_2016_09_maior-plantacao-de-rosas-do-brasil-fica-noceara-na-serra-de-ibiapaba.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:22Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-reporter/noticia/2016/09/trilha-no-parque-de-ubajara-no-ceara-levarios-cachoeiras-e-gruta.html": {
   "arquivo": "181ee335-g1.globo.com_globo-reporter_noticia_2016_09_trilha-no-parque-de-ubajara-no-ceara-levarios-cachoeiras-e-gruta.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:24Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/jornal-hoje/noticia/2015/08/poluicao-faz-aumentar-quantidade-de-aguapes-no-riotiete-sp.html": {
   "arquivo": "e6d5bb41-g1.globo.com_jornal-hoje_noticia_2015_08_poluicao-faz-aumentar-quantidade-de-aguapes-no-riotiete-sp.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:24Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/jornal-nacional/noticia/2017/11/entra-em-vigor-lei-de-migracao-que-damais-direitos-estrangeiros.html": {
   "arquivo": "27138be8-g1.globo.com_jornal-nacional_noticia_2017_11_entra-em-vigor-lei-de-migracao-que-damais-direitos-estrangeiros.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:24Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1589,21 +1598,28 @@
  },
  "http://g1.globo.com/rj/regiao-serrana/noticia/2014/02/palacio-quitandinha-em-petropolis-rjcompleta-70-anos-de-historia.html": {
   "arquivo": "96fae2d9-g1.globo.com_rj_regiao-serrana_noticia_2014_02_palacio-quitandinha-em-petropolis-rjcompleta-70-anos-de-historia.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:24Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/tecnologia/noticia/2013/09/street-view-traz-passeio-virtual-em-acelerador-de-particulasna-suica.html": {
   "arquivo": "de8d6999-g1.globo.com_tecnologia_noticia_2013_09_street-view-traz-passeio-virtual-em-acelerador-de-particulasna-suica.html",
-  "data": "2026-12-22T07:34Z",
+  "data": "2026-12-22T12:24Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://gcn.net.br/noticias/214996/clubinho/2017/11/a-descoberta-do-fogo-mudou-a-vida-do-homem": {
   "arquivo": "4e351d2c-gcn.net.br_noticias_214996_clubinho_2017_11_a-descoberta-do-fogo-mudou-a-vida-do-homem.html",
-  "data": "2026-12-22T07:34Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T12:24Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20220121202258",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 65773,
+  "sha256": "7acbf2fae88db7e141cff3c8b2903e1f4ea6ad70ac36e53d5de294912c8cba2e",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20220121202258id_/http://gcn.net.br/noticias/214996/clubinho/2017/11/a-descoberta-do-fogo-mudou-a-vida-do-homem"
  },
  "http://genesiscontradarwin.blogspot.com/2008/06/pavo-e-cincia-versus-darwin.html": {
   "arquivo": "1e0a3588-genesiscontradarwin.blogspot.com_2008_06_pavo-e-cincia-versus-darwin.html",
@@ -1643,9 +1659,16 @@
  },
  "http://globoplay.globo.com/v/2246789": {
   "arquivo": "f49f1ee8-globoplay.globo.com_v_2246789.html",
-  "data": "2026-12-22T07:36Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T12:26Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20221122020925",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 55429,
+  "sha256": "6eda38a3ffc204e84bafb252b91e7764007f8209548d0c7a6fd0edac9e7e7eb7",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20221122020925id_/https://globoplay.globo.com/v/2246789/"
  },
  "http://goldtrip.com.br/roteiro/tailandia-casual-tour-privativo": {
   "arquivo": "73f50888-goldtrip.com.br_roteiro_tailandia-casual-tour-privativo.html",
@@ -1658,7 +1681,7 @@
  },
  "http://greensavers.sapo.pt/2013/10/12/jamaica-crocodilos-em-risco-devido-ao-comercio-de-carne-e-ovos": {
   "arquivo": "b4c6bbd9-greensavers.sapo.pt_2013_10_12_jamaica-crocodilos-em-risco-devido-ao-comercio-de-carne-e-ovos.html",
-  "data": "2026-12-22T07:40Z",
+  "data": "2026-12-22T12:27Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1673,34 +1696,34 @@
  },
  "http://guaiaca.ufpel.edu.br/xmlui/handle/prefix/16530": {
   "arquivo": "7d16f2d3-guaiaca.ufpel.edu.br_xmlui_handle_prefix_16530.html",
-  "data": "2026-12-22T07:40Z",
+  "data": "2026-12-22T12:28Z",
   "status": 468,
   "erro": ""
  },
  "http://guerras.brasilescola.com/seculo-xx/bell-x1-primeiro-supersonico.htm": {
   "arquivo": "e436fa76-guerras.brasilescola.com_seculo-xx_bell-x1-primeiro-supersonico.htm",
-  "data": "2026-12-22T07:40Z",
+  "data": "2026-12-22T12:28Z",
   "status": 200,
-  "bytes": 116682,
-  "sha256": "f23d3595167e444ebcf14175adfb95ace3d672f947db42e3debc7ac0fa6ab3af",
+  "bytes": 116680,
+  "sha256": "d147c112e7eda282bef1316342eb4cac4104dbf99c70062410bb47d58dbb3b2e",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/guerras/bell-x1-primeiro-supersonico.htm"
  },
  "http://guerreirossioux.blogspot.com.br": {
   "arquivo": "dd9dabec-guerreirossioux.blogspot.com.br.html",
-  "data": "2026-12-22T07:40Z",
+  "data": "2026-12-22T12:28Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://guiaculturalcentrodorio.com.br/cordao-da-bola-preta/": {
   "arquivo": "173ff47c-guiaculturalcentrodorio.com.br_cordao-da-bola-preta.html",
-  "data": "2026-12-22T07:42Z",
+  "data": "2026-12-22T12:30Z",
   "status": 503,
   "erro": "Service Unavailable"
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/bandeirantes-destruir-dominar-435260.shtml": {
   "arquivo": "0da69602-guiadoestudante.abril.com.br_aventuras-historia_bandeirantes-destruir-dominar-435260.shtml.html",
-  "data": "2026-12-22T07:43Z",
+  "data": "2026-12-22T12:32Z",
   "status": 200,
   "via": "wayback",
   "captura": "20160517111003",
@@ -1713,7 +1736,7 @@
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/piratas-terror-mares-433573.shtml": {
   "arquivo": "a44baa03-guiadoestudante.abril.com.br_aventuras-historia_piratas-terror-mares-433573.shtml.html",
-  "data": "2026-12-22T07:43Z",
+  "data": "2026-12-22T12:32Z",
   "status": 200,
   "via": "wayback",
   "captura": "20160806150826",
@@ -1726,25 +1749,25 @@
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/rota-seda-infinita-highway-434345.shtml": {
   "arquivo": "b3238206-guiadoestudante.abril.com.br_aventuras-historia_rota-seda-infinita-highway-434345.shtml.html",
-  "data": "2026-12-22T07:43Z",
+  "data": "2026-12-22T12:32Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/saga-santo-graal-436036.shtml": {
   "arquivo": "a25bcadb-guiadoestudante.abril.com.br_aventuras-historia_saga-santo-graal-436036.shtml.html",
-  "data": "2026-12-22T07:45Z",
+  "data": "2026-12-22T12:34Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/verdadeira-historia-livro-viagens-gulliver-jonathanswift-683002.shtml": {
   "arquivo": "51be9d98-guiadoestudante.abril.com.br_aventuras-historia_verdadeira-historia-livro-viagens-gulliver-jonathanswift-683002.shtml.html",
-  "data": "2026-12-22T07:48Z",
+  "data": "2026-12-22T12:36Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://guiadoestudante.abril.com.br/blogs/curiosidades-historicas/2014/05/05/conheca-10-fatossobre-a-vida-de-napoleao-bonaparte": {
   "arquivo": "0760f49c-guiadoestudante.abril.com.br_blogs_curiosidades-historicas_2014_05_05_conheca-10-fatossobre-a-vida-de-napoleao-bonaparte.html",
-  "data": "2026-12-22T07:48Z",
+  "data": "2026-12-22T12:36Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1759,7 +1782,7 @@
  },
  "http://guiadoscuriosos.com.br/categorias/3248/1/ayrton-senna.html": {
   "arquivo": "bb1b2db6-guiadoscuriosos.com.br_categorias_3248_1_ayrton-senna.html",
-  "data": "2026-12-22T07:48Z",
+  "data": "2026-12-22T12:36Z",
   "status": 200,
   "via": "wayback",
   "captura": "20160408165943",
@@ -1772,7 +1795,7 @@
  },
  "http://guiadoscuriosos.uol.com.br": {
   "arquivo": "feca1e03-guiadoscuriosos.uol.com.br.html",
-  "data": "2026-12-22T07:48Z",
+  "data": "2026-12-22T12:36Z",
   "status": 200,
   "via": "wayback",
   "captura": "20200322072958",
@@ -1785,49 +1808,49 @@
  },
  "http://hdl.handle.net/10183/117563": {
   "arquivo": "a455d30c-hdl.handle.net_10183_117563.html",
-  "data": "2026-12-22T07:53Z",
+  "data": "2026-12-22T12:38Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/132667": {
   "arquivo": "45be6eba-hdl.handle.net_10183_132667.html",
-  "data": "2026-12-22T07:54Z",
+  "data": "2026-12-22T12:39Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/140163": {
   "arquivo": "a8e655bc-hdl.handle.net_10183_140163.html",
-  "data": "2026-12-22T07:56Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T12:39Z",
+  "status": 502,
+  "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/141315": {
   "arquivo": "9b3dba39-hdl.handle.net_10183_141315.html",
-  "data": "2026-12-22T07:58Z",
+  "data": "2026-12-22T12:39Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/169090": {
   "arquivo": "aec1ddfe-hdl.handle.net_10183_169090.html",
-  "data": "2026-12-22T07:59Z",
+  "data": "2026-12-22T12:40Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/189584": {
   "arquivo": "0a0fef3f-hdl.handle.net_10183_189584.html",
-  "data": "2026-12-22T08:02Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T12:40Z",
+  "status": 502,
+  "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/195968": {
   "arquivo": "4b918247-hdl.handle.net_10183_195968.html",
-  "data": "2026-12-22T08:06Z",
+  "data": "2026-12-22T12:40Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/211513": {
   "arquivo": "bc20568e-hdl.handle.net_10183_211513.html",
-  "data": "2026-12-22T08:06Z",
+  "data": "2026-12-22T12:40Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
@@ -1925,19 +1948,19 @@
  },
  "http://hellonet.teithe.gr/PT/aboutgreece/more/olympic_games_pt.htm": {
   "arquivo": "2a774e72-hellonet.teithe.gr_PT_aboutgreece_more_olympic_games_pt.htm",
-  "data": "2026-12-22T08:07Z",
+  "data": "2026-12-22T12:40Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://hisbrasileiras. 04/10/2017": {
   "arquivo": "48ec0ed4-hisbrasileiras._04_10_2017.html",
-  "data": "2026-12-22T08:09Z",
+  "data": "2026-12-22T12:42Z",
   "status": "erro",
   "erro": "URL can't contain control characters. 'hisbrasileiras. 04' (found at least ' ')"
  },
  "http://historiadomundo.uol.com.br/egipcia": {
   "arquivo": "7a33390f-historiadomundo.uol.com.br_egipcia.html",
-  "data": "2026-12-22T08:09Z",
+  "data": "2026-12-22T12:42Z",
   "status": 200,
   "bytes": 75164,
   "sha256": "2998e580fd60744896faf630d6217a8f277e2fed7fa6d7396e3927ef9aa30f97",
@@ -1946,7 +1969,7 @@
  },
  "http://historiadomundo.uol.com.br/idade-antiga/santo-graal.htm": {
   "arquivo": "bc0ba642-historiadomundo.uol.com.br_idade-antiga_santo-graal.htm",
-  "data": "2026-12-22T08:09Z",
+  "data": "2026-12-22T12:42Z",
   "status": 200,
   "bytes": 72474,
   "sha256": "8a5153daa6e7c57d3e008ce76844e6f60086d414fbc8afb9a2b72df5400e2ae0",
@@ -1955,7 +1978,7 @@
  },
  "http://historiadomundo.uol.com.br/idade-moderna/invencao-imprensa.htm": {
   "arquivo": "5cedb82a-historiadomundo.uol.com.br_idade-moderna_invencao-imprensa.htm",
-  "data": "2026-12-22T08:09Z",
+  "data": "2026-12-22T12:42Z",
   "status": 200,
   "bytes": 67476,
   "sha256": "93155ae05398d3b0d2f54aa713d5977bb3e8c0ab10834822397890d6735e4486",
@@ -1964,13 +1987,13 @@
  },
  "http://historiae": {
   "arquivo": "414c8795-historiae.html",
-  "data": "2026-12-22T08:09Z",
+  "data": "2026-12-22T12:42Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://historiaecinema2.blogspot.com/2010/04/indiana-jones-e-o-reino-da-caveira-de.html": {
   "arquivo": "d3765e39-historiaecinema2.blogspot.com_2010_04_indiana-jones-e-o-reino-da-caveira-de.html",
-  "data": "2026-12-22T08:10Z",
+  "data": "2026-12-22T12:43Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -2003,13 +2026,13 @@
  },
  "http://hotsite.diariodonordeste.com.br/especiais/fios-de-tradicao/rendas-do-mar/origem": {
   "arquivo": "592645f7-hotsite.diariodonordeste.com.br_especiais_fios-de-tradicao_rendas-do-mar_origem.html",
-  "data": "2026-12-22T08:12Z",
+  "data": "2026-12-22T12:45Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://hypescience.com/as-9-mais-estranhas-lojas-do-mundohttp://blog.shoppub.com.br/o-mercadoflutuante-de-muara-kuin": {
   "arquivo": "8d40e289-hypescience.com_as-9-mais-estranhas-lojas-do-mundohttp_blog.shoppub.com.br_o-mercadoflutuante-de-muara-kuin.html",
-  "data": "2026-12-22T08:21Z",
+  "data": "2026-12-22T12:54Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -2024,13 +2047,13 @@
  },
  "http://idgnow.com.br/ti-corporativa/2017/01/11/maior-supercomputador-da-america-latina-santosdumont-entra-no-top-500/": {
   "arquivo": "4cdaf80d-idgnow.com.br_ti-corporativa_2017_01_11_maior-supercomputador-da-america-latina-santosdumont-entra-no-top-500.html",
-  "data": "2026-12-22T08:21Z",
+  "data": "2026-12-22T12:54Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://ihp.org.br/26072015/lib_ihp/docs/casl20090618.htm": {
   "arquivo": "ecf300c2-ihp.org.br_26072015_lib_ihp_docs_casl20090618.htm",
-  "data": "2026-12-22T08:21Z",
+  "data": "2026-12-22T12:54Z",
   "status": 200,
   "via": "wayback",
   "captura": "20221005060453",
@@ -2043,7 +2066,7 @@
  },
  "http://ihp.org.br/26072015/lib_ihp/docs/ofsf20111203a.htm": {
   "arquivo": "b0c174d7-ihp.org.br_26072015_lib_ihp_docs_ofsf20111203a.htm",
-  "data": "2026-12-22T08:21Z",
+  "data": "2026-12-22T12:54Z",
   "status": 200,
   "via": "wayback",
   "captura": "20220623123048",
@@ -2074,9 +2097,16 @@
  },
  "http://ims.uol.com.br/": {
   "arquivo": "c354ad6d-ims.uol.com.br.html",
-  "data": "2026-12-22T08:21Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T12:54Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20140209082227",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 78632,
+  "sha256": "bc9219b1655593193e3b190102ee78fa6fd9d315eb8de80ca9461e7d9e540e4f",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20140209082227id_/http://ims.uol.com.br/"
  },
  "http://infobart.blogspot.com.br/2008/06/primitivos-relgios-mecnicos.html": {
   "arquivo": "9ec83b4b-infobart.blogspot.com.br_2008_06_primitivos-relgios-mecnicos.html",
@@ -2089,19 +2119,35 @@
  },
  "http://informatica.hsw.uol.com.br/hacker.htm": {
   "arquivo": "4aa4687f-informatica.hsw.uol.com.br_hacker.htm",
-  "data": "2026-12-22T08:23Z",
+  "data": "2026-12-22T12:54Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://inmemorian.multiply.com/": {
   "arquivo": "8d19d1e7-inmemorian.multiply.com.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T13:12Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20160306054645",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 4635,
+  "sha256": "e59e4457b1cdbb6caceaae3c1d7eab6fa9b4fa76634e05ab0ebfdb81e62e368f",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20160306054645id_/http://inmemorian.multiply.com/"
  },
  "http://institutomiguelarraes.com.br": {
   "arquivo": "ebc2d176-institutomiguelarraes.com.br.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T13:12Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20120614044455",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 11267,
+  "sha256": "f51f929b3ae7f638edb4951c292e352641484a310fc3d8eea6b1d3ffaa9213e3",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20120614044455id_/http://www.institutomiguelarraes.com.br/"
  },
  "http://jangadabrasil.com.br": {
   "arquivo": "9b726c0a-jangadabrasil.com.br.html",
@@ -2114,6 +2160,7 @@
  },
  "http://jeremiasboob.blogspot.com/2004/09/volta-do-lanterninha.html": {
   "arquivo": "35e5b783-jeremiasboob.blogspot.com_2004_09_volta-do-lanterninha.html",
+  "data": "2026-12-22T13:12Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -7680,8 +7727,93 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://carnavalesco.com.br/academicos-do-tucuruvi-divulga-sinopse-do-enredo-para-o-carnaval-2026/"
  },
+ "https://carnavalesco.com.br/adoniran-e-o-enredo-da-dragoes-da-real-para-o-carnaval-2022-leia-a-sinopse/": {
+  "arquivo": "9463a048-carnavalesco.com.br_adoniran-e-o-enredo-da-dragoes-da-real-para-o-carnaval-2022-leia-a-sinopse.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/aluja-da-independente-tricolor-vence-disputa-de-samba-enredo-para-homenagear-obas-do-rei-no-carnaval-2027/": {
+  "arquivo": "092a9968-valesco.com.br_aluja-da-independente-tricolor-vence-disputa-de-samba-enredo-para-homenagear-obas-do-rei-no-carnaval-2027.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/ana-luisa-e-gabi-celebram-conquista-na-corte-do-rio-carnaval-2027-e-projetam-estreia-na-sapucai/": {
+  "arquivo": "48061b52-carnavalesco.com.br_ana-luisa-e-gabi-celebram-conquista-na-corte-do-rio-carnaval-2027-e-projetam-estreia-na-sapucai.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://carnavalesco.com.br/analise-do-primeiro-dia-de-ensaios-tecnicos-no-anhembi/": {
   "arquivo": "dc2acc21-carnavalesco.com.br_analise-do-primeiro-dia-de-ensaios-tecnicos-no-anhembi.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/arranco-divulga-enredo-e-sinopse-para-o-carnaval-2024/": {
+  "arquivo": "9fd6f41f-carnavalesco.com.br_arranco-divulga-enredo-e-sinopse-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracao-atual-bicampea-tatuape-conta-historia-dos-grandes-guerreiros-com-promessa-de-desfile-suntuoso/": {
+  "arquivo": "f9e1179a-rnavalesco.com.br_barracao-atual-bicampea-tatuape-conta-historia-dos-grandes-guerreiros-com-promessa-de-desfile-suntuoso.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracao-imperio-de-casa-verde-contra-ataca-e-projeta-desfile-de-facil-interpretacao-sem-perder-gigantismo/": {
+  "arquivo": "eabf2165-alesco.com.br_barracao-imperio-de-casa-verde-contra-ataca-e-projeta-desfile-de-facil-interpretacao-sem-perder-gigantismo.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-acesso-1-sp-colorado-do-bras-traz-a-forca-do-mandacaru-para-falar-do-povo-nordestino/": {
+  "arquivo": "7dfcfb6b-carnavalesco.com.br_barracoes-acesso-1-sp-colorado-do-bras-traz-a-forca-do-mandacaru-para-falar-do-povo-nordestino.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-acesso-1-sp-milenio-conta-a-criacao-do-mundo-na-visao-de-vovo-cici/": {
+  "arquivo": "5cc79663-carnavalesco.com.br_barracoes-acesso-1-sp-milenio-conta-a-criacao-do-mundo-na-visao-de-vovo-cici.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-acesso-1-sp-perola-negra-levara-ao-anhembi-a-historia-das-quebradeiras-de-coco-babacu/": {
+  "arquivo": "cf3608b3-carnavalesco.com.br_barracoes-acesso-1-sp-perola-negra-levara-ao-anhembi-a-historia-das-quebradeiras-de-coco-babacu.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-andre-machado-confirma-volta-de-padrao-rosas-de-ouro-e-assegura-barracao-mais-adiantado/": {
+  "arquivo": "ac01db07-carnavalesco.com.br_barracoes-andre-machado-confirma-volta-de-padrao-rosas-de-ouro-e-assegura-barracao-mais-adiantado.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-gavioes-da-fiel-aposta-em-reedicao-com-linguagem-diferente/": {
+  "arquivo": "a036a20c-carnavalesco.com.br_barracoes-gavioes-da-fiel-aposta-em-reedicao-com-linguagem-diferente.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-jorge-freitas-destaca-forca-da-mulher-em-desfile-milionario-como-carnavalesco-da-mancha-verde/": {
+  "arquivo": "3d4df231-navalesco.com.br_barracoes-jorge-freitas-destaca-forca-da-mulher-em-desfile-milionario-como-carnavalesco-da-mancha-verde.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-mocidade-alegre-homenageia-rio-amazonas-atraves-de-lenda-romantica/": {
+  "arquivo": "6b802fbb-carnavalesco.com.br_barracoes-mocidade-alegre-homenageia-rio-amazonas-atraves-de-lenda-romantica.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-sao-paulo-2023-gavioes-da-fiel-prega-a-uniao-entre-as-religioes-em-enredo-educativo-para-o-carnaval-2023/": {
+  "arquivo": "a8d8a853-om.br_barracoes-sao-paulo-2023-gavioes-da-fiel-prega-a-uniao-entre-as-religioes-em-enredo-educativo-para-o-carnaval-2023.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-sao-paulo-2023-guerreiro-valente-independente-prepara-rica-aula-pela-historia-de-troia-e-mitologia-grega/": {
+  "arquivo": "720cb5d6-om.br_barracoes-sao-paulo-2023-guerreiro-valente-independente-prepara-rica-aula-pela-historia-de-troia-e-mitologia-grega.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barracoes-sao-paulo-voltando-para-o-grupo-especial-colorado-do-bras-traz-africa-com-tematica-ludica/": {
+  "arquivo": "7386f354-carnavalesco.com.br_barracoes-sao-paulo-voltando-para-o-grupo-especial-colorado-do-bras-traz-africa-com-tematica-ludica.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/barroca-e-resistencia-por-um-novo-amanha-escola-muda-identidade-aposta-em-enredo-indigena-e-promete-investir-forte-na-estetica/": {
+  "arquivo": "fe818ac1-a-e-resistencia-por-um-novo-amanha-escola-muda-identidade-aposta-em-enredo-indigena-e-promete-investir-forte-na-estetica.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -7690,38 +7822,95 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://carnavalesco.com.br/botafogo-samba-clube-apresenta-enredo-manifesto-contra-a-violencia-a-mulher-para-o-carnaval-2027/": {
-  "arquivo": "5ec96ff7-carnavalesco.com.br_botafogo-samba-clube-apresenta-enredo-manifesto-contra-a-violencia-a-mulher-para-o-carnaval-2027.html",
-  "data": "2026-12-21T06:07Z",
-  "status": 200,
-  "bytes": 168774,
-  "sha256": "561cf3e59e22ec9cf41b597ed5cdc7acf5dad9eba1afc30cd06c02246219fb6d",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "https://carnavalesco.com.br/botafogo-samba-clube-apresenta-enredo-manifesto-contra-a-violencia-a-mulher-para-o-carnaval-2027/"
- },
- "https://carnavalesco.com.br/colorado-do-bras-tem-comissao-de-frente-e-primeiro-casal-como-principais-destaques-do-minidesfile/": {
-  "arquivo": "18b7f437-carnavalesco.com.br_colorado-do-bras-tem-comissao-de-frente-e-primeiro-casal-como-principais-destaques-do-minidesfile.html",
+ "https://carnavalesco.com.br/bem-mais-que-um-caso-de-amor-contando-sua-propria-historia-vila-maria-promete-emocionar-seus-componentes/": {
+  "arquivo": "e048ff74-avalesco.com.br_bem-mais-que-um-caso-de-amor-contando-sua-propria-historia-vila-maria-promete-emocionar-seus-componentes.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://carnavalesco.com.br/com-criatividade-cenica-tucuruvi-transforma-minidesfile-em-uma-grande-encenacao/": {
-  "arquivo": "2be450aa-carnavalesco.com.br_com-criatividade-cenica-tucuruvi-transforma-minidesfile-em-uma-grande-encenacao.html",
+ "https://carnavalesco.com.br/com-abordagem-propria-camisa-verde-e-branco-revela-identidade-de-seu-enredo-sobre-exu/": {
+  "arquivo": "7caeb5d5-carnavalesco.com.br_com-abordagem-propria-camisa-verde-e-branco-revela-identidade-de-seu-enredo-sobre-exu.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://carnavalesco.com.br/dira-paes-vai-integrar-a-comissao-de-frente-da-beija-flor-no-carnaval-2027/": {
-  "arquivo": "36235ed8-carnavalesco.com.br_dira-paes-vai-integrar-a-comissao-de-frente-da-beija-flor-no-carnaval-2027.html",
+ "https://carnavalesco.com.br/com-homenagem-a-seus-90-anos-de-historia-vai-vai-apresenta-enredo-e-chico-spinoza-para-2020/": {
+  "arquivo": "a3ce1af6-carnavalesco.com.br_com-homenagem-a-seus-90-anos-de-historia-vai-vai-apresenta-enredo-e-chico-spinoza-para-2020.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://carnavalesco.com.br/estacio-sinopse-do-enredo-para-o-carnaval-2027/": {
-  "arquivo": "0d36398e-carnavalesco.com.br_estacio-sinopse-do-enredo-para-o-carnaval-2027.html",
-  "data": "2026-12-21T06:07Z",
-  "status": 200,
-  "bytes": 195387,
-  "sha256": "511b2320540efa8881777ae40228323d84f4a0372d6e57f08f3de9ba1680d686",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "https://carnavalesco.com.br/estacio-sinopse-do-enredo-para-o-carnaval-2027/"
+ "https://carnavalesco.com.br/confira-a-sinopse-da-unidos-da-ponte-para-o-carnaval-2024/": {
+  "arquivo": "1b9ebf27-carnavalesco.com.br_confira-a-sinopse-da-unidos-da-ponte-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/confira-justificativas-dos-jurados-da-serie-a/": {
+  "arquivo": "c0cca3e9-carnavalesco.com.br_confira-justificativas-dos-jurados-da-serie-a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/confira-todas-justificativas-das-notas-dos-julgadores-do-grupo-especial-do-rio-no-carnaval-2025/": {
+  "arquivo": "d0bc14fa-carnavalesco.com.br_confira-todas-justificativas-das-notas-dos-julgadores-do-grupo-especial-do-rio-no-carnaval-2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/conheca-a-sinopse-do-enredo-da-porto-da-pedra-para-o-proximo-carnaval/": {
+  "arquivo": "8d17ac71-carnavalesco.com.br_conheca-a-sinopse-do-enredo-da-porto-da-pedra-para-o-proximo-carnaval.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/conheca-a-sinopse-do-enredo-da-uniao-de-marica-para-o-carnaval-2024/": {
+  "arquivo": "c91fe776-carnavalesco.com.br_conheca-a-sinopse-do-enredo-da-uniao-de-marica-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/conheca-a-sinopse-e-logo-do-enredo-do-tatuape-para-o-carnaval-2021/": {
+  "arquivo": "1f6b6ece-carnavalesco.com.br_conheca-a-sinopse-e-logo-do-enredo-do-tatuape-para-o-carnaval-2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/conheca-o-enredo-da-dragoes-da-real-para-o-carnaval-2020/": {
+  "arquivo": "7b8e2d1a-carnavalesco.com.br_conheca-o-enredo-da-dragoes-da-real-para-o-carnaval-2020.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/especial-barracao-vai-vai-promete-carnaval-grandioso-em-comparacao-aos-desfiles-anteriores/": {
+  "arquivo": "e2ecfc83-carnavalesco.com.br_especial-barracao-vai-vai-promete-carnaval-grandioso-em-comparacao-aos-desfiles-anteriores.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/especial-barracoes-sp-imperio-de-casa-verde-levara-ao-anhembi-a-espiritualidade-de-fafa-de-belem/": {
+  "arquivo": "65789039-carnavalesco.com.br_especial-barracoes-sp-imperio-de-casa-verde-levara-ao-anhembi-a-espiritualidade-de-fafa-de-belem.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/especial-barracoes-sp-mocidade-alegre-contara-a-saga-do-samurai-yasuke-no-carnaval-2023/": {
+  "arquivo": "a39a1876-carnavalesco.com.br_especial-barracoes-sp-mocidade-alegre-contara-a-saga-do-samurai-yasuke-no-carnaval-2023.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/especial-barracoes-sp-morro-da-casa-verde-viaja-por-imperios-e-reinos-guiada-pelos-guardioes-de-dynasteia/": {
+  "arquivo": "ee1ab2e3-valesco.com.br_especial-barracoes-sp-morro-da-casa-verde-viaja-por-imperios-e-reinos-guiada-pelos-guardioes-de-dynasteia.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/especial-barracoes-sp-roseira-aborda-racismo-homenageara-personalidades-e-aposta-em-trazer-luta-dos-dias-atuais/": {
+  "arquivo": "22d23f6b-o.com.br_especial-barracoes-sp-roseira-aborda-racismo-homenageara-personalidades-e-aposta-em-trazer-luta-dos-dias-atuais.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/especial-barracoes-sp-x-9-paulistana-declara-seu-amor-a-rainha-do-samba-dona-ivone-lara/": {
+  "arquivo": "ef1f5a1e-carnavalesco.com.br_especial-barracoes-sp-x-9-paulistana-declara-seu-amor-a-rainha-do-samba-dona-ivone-lara.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/estacio-divulga-sinopse-do-enredo-em-homenagem-ao-flamengo/": {
+  "arquivo": "82c10c1e-carnavalesco.com.br_estacio-divulga-sinopse-do-enredo-em-homenagem-ao-flamengo.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/inocentes-de-belford-roxo-samba-enredo-para-o-carnaval-2022/": {
+  "arquivo": "73cc220f-carnavalesco.com.br_inocentes-de-belford-roxo-samba-enredo-para-o-carnaval-2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://carnavalesco.com.br/inocentes-de-belford-roxo-troca-enredo-para-o-carnaval-2027-e-anuncia-novo-tema/": {
   "arquivo": "d43465bc-carnavalesco.com.br_inocentes-de-belford-roxo-troca-enredo-para-o-carnaval-2027-e-anuncia-novo-tema.html",
@@ -7732,8 +7921,348 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://carnavalesco.com.br/inocentes-de-belford-roxo-troca-enredo-para-o-carnaval-2027-e-anuncia-novo-tema/"
  },
- "https://carnavalesco.com.br/representatividade-e-inclusao-marcam-resultado-da-eleicao-da-corte-lgbt-do-rio-carnaval-2027/": {
-  "arquivo": "6e2f56ab-carnavalesco.com.br_representatividade-e-inclusao-marcam-resultado-da-eleicao-da-corte-lgbt-do-rio-carnaval-2027.html",
+ "https://carnavalesco.com.br/justificativas-das-notas-dadas-pelos-julgadores-para-os-desfiles-da-serie-ouro-no-carnaval-2023/": {
+  "arquivo": "d577bf13-carnavalesco.com.br_justificativas-das-notas-dadas-pelos-julgadores-para-os-desfiles-da-serie-ouro-no-carnaval-2023.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/justificativas-das-notas-dos-julgadores-da-serie-a-em-2020/": {
+  "arquivo": "a1222f4e-carnavalesco.com.br_justificativas-das-notas-dos-julgadores-da-serie-a-em-2020.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/leia-a-sinopse-do-enredo-da-unidos-de-bangu-para-o-carnaval-2024/": {
+  "arquivo": "751a4cdc-carnavalesco.com.br_leia-a-sinopse-do-enredo-da-unidos-de-bangu-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/leia-a-sinopse-do-enredo-da-unidos-de-padre-miguel-para-o-carnaval-2024/": {
+  "arquivo": "5115e5d9-carnavalesco.com.br_leia-a-sinopse-do-enredo-da-unidos-de-padre-miguel-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/mancha-verde-divulga-enredo-e-sinopse-para-o-carnaval-2024/": {
+  "arquivo": "4a5ddc20-carnavalesco.com.br_mancha-verde-divulga-enredo-e-sinopse-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/misturando-critica-e-desfile-leve-dom-bosco-de-itaquera-pretende-abrir-grupo-de-acesso-i-contando-um-nordeste-diferente/": {
+  "arquivo": "4edfabcb-_misturando-critica-e-desfile-leve-dom-bosco-de-itaquera-pretende-abrir-grupo-de-acesso-i-contando-um-nordeste-diferente.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/nene-de-vila-matilde-anuncia-enredo-para-o-carnaval-2025/": {
+  "arquivo": "2122d670-carnavalesco.com.br_nene-de-vila-matilde-anuncia-enredo-para-o-carnaval-2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/prefeito-sanciona-lei-do-carnaval-e-promete-organizar-calendario-de-pagamentos-para-escolas-de-samba-do-rio/": {
+  "arquivo": "4cd80bc3-lesco.com.br_prefeito-sanciona-lei-do-carnaval-e-promete-organizar-calendario-de-pagamentos-para-escolas-de-samba-do-rio.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/publico-aprova-antecipacao-dos-ensaios-tecnicos-no-anhembi-e-destaca-forca-das-comunidades/": {
+  "arquivo": "1ae6ef79-carnavalesco.com.br_publico-aprova-antecipacao-dos-ensaios-tecnicos-no-anhembi-e-destaca-forca-das-comunidades.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/rendimento-do-samba-enredo-e-destaque-no-ensaio-tecnico-da-nene-de-vila-matilde/": {
+  "arquivo": "ec6b4ba0-carnavalesco.com.br_rendimento-do-samba-enredo-e-destaque-no-ensaio-tecnico-da-nene-de-vila-matilde.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-baracoes-tucuruvi-promete-nova-estetica-no-carnaval-2019/": {
+  "arquivo": "15d53553-carnavalesco.com.br_serie-baracoes-tucuruvi-promete-nova-estetica-no-carnaval-2019.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-aguia-de-ouro-prepara-desfile-questionador-e-carnavalesco-destaca-organizacao/": {
+  "arquivo": "401d9f7b-carnavalesco.com.br_serie-barracoes-aguia-de-ouro-prepara-desfile-questionador-e-carnavalesco-destaca-organizacao.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-com-enredo-afro-diferente-barroca-zona-sul-abre-o-carnaval-paulistano-de-2020/": {
+  "arquivo": "e123e7fa-carnavalesco.com.br_serie-barracoes-com-enredo-afro-diferente-barroca-zona-sul-abre-o-carnaval-paulistano-de-2020.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-com-homenagem-ao-rei-dom-sebastiao-colorado-do-bras-unira-brasil-e-portugal-em-seu-desfile/": {
+  "arquivo": "1fb91d87-alesco.com.br_serie-barracoes-com-homenagem-ao-rei-dom-sebastiao-colorado-do-bras-unira-brasil-e-portugal-em-seu-desfile.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-com-imponencia-bangu-celebrara-vida-e-carreira-de-leci-brandao/": {
+  "arquivo": "144aaf31-carnavalesco.com.br_serie-barracoes-com-imponencia-bangu-celebrara-vida-e-carreira-de-leci-brandao.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-enredo-com-contexto-historico-e-leitura-moderna-promete-impactar-durante-desfile-da-dragoes/": {
+  "arquivo": "dc729d09-lesco.com.br_serie-barracoes-enredo-com-contexto-historico-e-leitura-moderna-promete-impactar-durante-desfile-da-dragoes.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-entre-frevos-cores-e-reconstrucao-a-inocentes-de-belford-roxo-ganha-forma-para-o-carnaval-2026/": {
+  "arquivo": "cae5ecb3-co.com.br_serie-barracoes-entre-frevos-cores-e-reconstrucao-a-inocentes-de-belford-roxo-ganha-forma-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-fechando-os-desfiles-imperio-de-casa-verde-conta-a-historia-da-comunicacao-citando-carlinhos-maia/": {
+  "arquivo": "c7758185-com.br_serie-barracoes-fechando-os-desfiles-imperio-de-casa-verde-conta-a-historia-da-comunicacao-citando-carlinhos-maia.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-homenageando-o-povo-cigano-perola-negra-celebra-seu-retorno-ao-grupo-especial/": {
+  "arquivo": "d901e4bb-carnavalesco.com.br_serie-barracoes-homenageando-o-povo-cigano-perola-negra-celebra-seu-retorno-ao-grupo-especial.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-imperio-de-casa-verde-promete-muitos-elementos-historicos-para-seu-desfile-de-2020/": {
+  "arquivo": "66511b15-carnavalesco.com.br_serie-barracoes-imperio-de-casa-verde-promete-muitos-elementos-historicos-para-seu-desfile-de-2020.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-inocentes-promete-levar-a-historia-dos-trabalhadores-informais-com-muita-alegria-e-colorido-para-a-sapucai/": {
+  "arquivo": "b00bc478-rie-barracoes-inocentes-promete-levar-a-historia-dos-trabalhadores-informais-com-muita-alegria-e-colorido-para-a-sapucai.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-lins-imperial-levara-historia-de-mussum-em-seu-retorno-a-sapucai/": {
+  "arquivo": "1994696f-carnavalesco.com.br_serie-barracoes-lins-imperial-levara-historia-de-mussum-em-seu-retorno-a-sapucai.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-mancha-verde-projeta-desfile-impactante-e-movimentos-cenicos-nas-alegorias/": {
+  "arquivo": "22d19d23-carnavalesco.com.br_serie-barracoes-mancha-verde-projeta-desfile-impactante-e-movimentos-cenicos-nas-alegorias.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-mauro-quintaes-revela-que-dragoes-da-real-tera-uma-cara-nova-no-desfile-de-2019/": {
+  "arquivo": "1fc291e6-carnavalesco.com.br_serie-barracoes-mauro-quintaes-revela-que-dragoes-da-real-tera-uma-cara-nova-no-desfile-de-2019.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-mocidade-alegre-exalta-clementina-de-jesus/": {
+  "arquivo": "bc264564-carnavalesco.com.br_serie-barracoes-mocidade-alegre-exalta-clementina-de-jesus.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-mostrando-a-forca-das-mulheres-mocidade-alegre-homenageia-as-orixas-femininas/": {
+  "arquivo": "d41e8b1e-carnavalesco.com.br_serie-barracoes-mostrando-a-forca-das-mulheres-mocidade-alegre-homenageia-as-orixas-femininas.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-niteroi-estreia-na-sapucai-com-a-responsabilidade-de-representar-os-450-anos-da-cidade/": {
+  "arquivo": "b498dcc7-rnavalesco.com.br_serie-barracoes-niteroi-estreia-na-sapucai-com-a-responsabilidade-de-representar-os-450-anos-da-cidade.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-rosas-de-ouro-ira-inovar-e-pretende-muitos-elementos-tecnologicos-para-seu-desfile/": {
+  "arquivo": "a6a5c354-carnavalesco.com.br_serie-barracoes-rosas-de-ouro-ira-inovar-e-pretende-muitos-elementos-tecnologicos-para-seu-desfile.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sao-clemente-levara-historia-e-vida-de-ze-katimba-para-avenida-e-sonha-com-retorno-ao-grupo-especial/": {
+  "arquivo": "7c8de36c-.br_serie-barracoes-sao-clemente-levara-historia-e-vida-de-ze-katimba-para-avenida-e-sonha-com-retorno-ao-grupo-especial.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sao-paulo-com-pequeno-principe-no-sertao-tom-maior-esta-pronta-para-o-desfile/": {
+  "arquivo": "5d7997a6-carnavalesco.com.br_serie-barracoes-sao-paulo-com-pequeno-principe-no-sertao-tom-maior-esta-pronta-para-o-desfile.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sereno-de-campo-grande-volta-para-sapucai-abordando-a-relacao-oya-e-santa-barbara/": {
+  "arquivo": "e0963a79-carnavalesco.com.br_serie-barracoes-sereno-de-campo-grande-volta-para-sapucai-abordando-a-relacao-oya-e-santa-barbara.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-africa-brasil-e-musica-imperio-de-casa-verde-projeta-uma-nova-identidade-de-desfile/": {
+  "arquivo": "3f311440-rnavalesco.com.br_serie-barracoes-sp-africa-brasil-e-musica-imperio-de-casa-verde-projeta-uma-nova-identidade-de-desfile.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-almejando-o-desfile-das-campeas-barroca-zona-sul-aposta-na-fe-de-ze-pilintra/": {
+  "arquivo": "62dbfcf9-carnavalesco.com.br_serie-barracoes-sp-almejando-o-desfile-das-campeas-barroca-zona-sul-aposta-na-fe-de-ze-pilintra.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-barroca-conta-o-proprio-jubileu-de-ouro-na-otica-de-pe-rachado/": {
+  "arquivo": "d597615b-carnavalesco.com.br_serie-barracoes-sp-barroca-conta-o-proprio-jubileu-de-ouro-na-otica-de-pe-rachado.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-barroca-promete-surpresas-para-contar-os-oruns-de-iansa/": {
+  "arquivo": "f99c9350-carnavalesco.com.br_serie-barracoes-sp-barroca-promete-surpresas-para-contar-os-oruns-de-iansa.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-camisa-verde-e-branco-busca-retomada-com-enredo-que-da-voz-a-invisiveis/": {
+  "arquivo": "81d80912-carnavalesco.com.br_serie-barracoes-sp-camisa-verde-e-branco-busca-retomada-com-enredo-que-da-voz-a-invisiveis.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-cirandando-com-lia-de-itamaraca-nene-de-vila-matilde-sonha-com-volta-ao-grupo-especial/": {
+  "arquivo": "0338f24d-valesco.com.br_serie-barracoes-sp-cirandando-com-lia-de-itamaraca-nene-de-vila-matilde-sonha-com-volta-ao-grupo-especial.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-com-a-alma-do-povo-da-bahia-mancha-verde-quer-impactar-o-publico-na-sexta/": {
+  "arquivo": "de7758e4-carnavalesco.com.br_serie-barracoes-sp-com-a-alma-do-povo-da-bahia-mancha-verde-quer-impactar-o-publico-na-sexta.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-com-ailton-krenak-mocidade-unida-da-mooca-contara-verdadeira-historia-do-brasil-em-primeiro-enredo-indigena/": {
+  "arquivo": "cdd12866-barracoes-sp-com-ailton-krenak-mocidade-unida-da-mooca-contara-verdadeira-historia-do-brasil-em-primeiro-enredo-indigena.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-dom-bosco-exalta-a-arte-circense-e-propria-historia/": {
+  "arquivo": "e1fb5a50-carnavalesco.com.br_serie-barracoes-sp-dom-bosco-exalta-a-arte-circense-e-propria-historia.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-em-busca-do-retorno-ao-grupo-especial-humildade-de-odu-obara-volta-a-avenida-como-trunfo-da-mancha-verde/": {
+  "arquivo": "1d3bf37e-ie-barracoes-sp-em-busca-do-retorno-ao-grupo-especial-humildade-de-odu-obara-volta-a-avenida-como-trunfo-da-mancha-verde.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-imperio-de-casa-verde-utiliza-a-literatura-para-protestar/": {
+  "arquivo": "be75398e-carnavalesco.com.br_serie-barracoes-sp-imperio-de-casa-verde-utiliza-a-literatura-para-protestar.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-independente-tricolor-conta-historia-das-agojies-unico-exercito-totalmente-feminino/": {
+  "arquivo": "4cca36ae-rnavalesco.com.br_serie-barracoes-sp-independente-tricolor-conta-historia-das-agojies-unico-exercito-totalmente-feminino.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-inspirados-na-cop-30-vila-maria-promete-passar-mensagem-de-conscientizacao-na-avenida/": {
+  "arquivo": "fc3b6bed-avalesco.com.br_serie-barracoes-sp-inspirados-na-cop-30-vila-maria-promete-passar-mensagem-de-conscientizacao-na-avenida.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-mocidade-alegre-transforma-o-anhembi-em-palco-para-homenagear-lea-garcia/": {
+  "arquivo": "761b5001-carnavalesco.com.br_serie-barracoes-sp-mocidade-alegre-transforma-o-anhembi-em-palco-para-homenagear-lea-garcia.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-nene-de-vila-matilde-conta-as-raizes-medievais-de-festas-brasileiras/": {
+  "arquivo": "d2e360c3-carnavalesco.com.br_serie-barracoes-sp-nene-de-vila-matilde-conta-as-raizes-medievais-de-festas-brasileiras.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-no-ritmo-indigena-tom-maior-apresentara-uma-opera-de-orfeu-no-anhembi/": {
+  "arquivo": "b5ef0e46-carnavalesco.com.br_serie-barracoes-sp-no-ritmo-indigena-tom-maior-apresentara-uma-opera-de-orfeu-no-anhembi.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-perola-negra-apresenta-discografia-de-jair-rodrigues-paixao-pelo-carnaval-e-por-duas-escolas-cariocas/": {
+  "arquivo": "695a9861-serie-barracoes-sp-perola-negra-apresenta-discografia-de-jair-rodrigues-paixao-pelo-carnaval-e-por-duas-escolas-cariocas.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-rosas-de-ouro-aposta-na-cura-projeta-alegorias-diferentes-e-homenagem-comovente/": {
+  "arquivo": "1a53e23a-carnavalesco.com.br_serie-barracoes-sp-rosas-de-ouro-aposta-na-cura-projeta-alegorias-diferentes-e-homenagem-comovente.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-sp-tatuape-exalta-mata-de-sao-joao-em-diversos-aspectos/": {
+  "arquivo": "fff31339-carnavalesco.com.br_serie-barracoes-sp-tatuape-exalta-mata-de-sao-joao-em-diversos-aspectos.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-tatuape-prepara-desfile-de-2020-com-grandiosidade-nos-elementos-cenograficos/": {
+  "arquivo": "1f55d925-carnavalesco.com.br_serie-barracoes-tatuape-prepara-desfile-de-2020-com-grandiosidade-nos-elementos-cenograficos.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-tom-maior-busca-trazer-reflexoes-para-o-anhembi/": {
+  "arquivo": "88d920f5-carnavalesco.com.br_serie-barracoes-tom-maior-busca-trazer-reflexoes-para-o-anhembi.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-um-ceu-de-fitas-da-academicos-de-niteroi-com-muita-tradicao-e-resistencia/": {
+  "arquivo": "90ed3234-carnavalesco.com.br_serie-barracoes-um-ceu-de-fitas-da-academicos-de-niteroi-com-muita-tradicao-e-resistencia.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-uniao-do-parque-acari-promete-levar-a-resistencia-no-corpo-e-na-alma-em-sua-estreia-na-sapucai/": {
+  "arquivo": "6bf6d371-co.com.br_serie-barracoes-uniao-do-parque-acari-promete-levar-a-resistencia-no-corpo-e-na-alma-em-sua-estreia-na-sapucai.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-uniao-do-parque-acari-transforma-brasiliana-em-espetaculo-de-cores-ilusao-de-otica-e-homenagem-a-aroldo-costa/": {
+  "arquivo": "434b09eb--barracoes-uniao-do-parque-acari-transforma-brasiliana-em-espetaculo-de-cores-ilusao-de-otica-e-homenagem-a-aroldo-costa.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-vigario-geral-traz-maior-sao-joao-do-mundo-para-a-sapucai/": {
+  "arquivo": "67a639a7-carnavalesco.com.br_serie-barracoes-vigario-geral-traz-maior-sao-joao-do-mundo-para-a-sapucai.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-vila-maria-aposta-em-emocao-e-surpresas-para-conquistar-o-inedito-titulo-do-grupo-especial/": {
+  "arquivo": "7df74ae0-alesco.com.br_serie-barracoes-vila-maria-aposta-em-emocao-e-surpresas-para-conquistar-o-inedito-titulo-do-grupo-especial.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-vila-maria-apresenta-imagem-diferente-da-china-e-desfile-com-mensagem-de-uniao/": {
+  "arquivo": "6cf60590-carnavalesco.com.br_serie-barracoes-vila-maria-apresenta-imagem-diferente-da-china-e-desfile-com-mensagem-de-uniao.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-barracoes-voltando-ao-grupo-de-acesso-i-torcida-jovem-ja-almeja-vaga-no-grupo-especial/": {
+  "arquivo": "4b0442b8-carnavalesco.com.br_serie-barracoes-voltando-ao-grupo-de-acesso-i-torcida-jovem-ja-almeja-vaga-no-grupo-especial.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/serie-de-barracoes-tom-maior-aposta-em-enredo-reflexivo-e-que-valoriza-a-cultura-negra/": {
+  "arquivo": "c4f0764a-carnavalesco.com.br_serie-de-barracoes-tom-maior-aposta-em-enredo-reflexivo-e-que-valoriza-a-cultura-negra.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-da-porto-da-pedra-para-o-carnaval-2026/": {
+  "arquivo": "7116e8c7-carnavalesco.com.br_sinopse-da-porto-da-pedra-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-dragoes-da-real-para-o-carnaval-2024/": {
+  "arquivo": "2e58ea68-carnavalesco.com.br_sinopse-do-enredo-da-dragoes-da-real-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-em-cima-da-hora-para-o-carnaval-2026/": {
+  "arquivo": "854139c9-carnavalesco.com.br_sinopse-do-enredo-da-em-cima-da-hora-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-estacio-de-sa-para-o-carnaval-2024/": {
+  "arquivo": "5c2e5f07-carnavalesco.com.br_sinopse-do-enredo-da-estacio-de-sa-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-estacio-de-sa-para-o-carnaval-2026/": {
+  "arquivo": "35a21971-carnavalesco.com.br_sinopse-do-enredo-da-estacio-de-sa-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-mocidade-alegre-para-o-carnaval-2024/": {
+  "arquivo": "71acc937-carnavalesco.com.br_sinopse-do-enredo-da-mocidade-alegre-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-uniao-da-ilha-para-o-carnaval-2024/": {
+  "arquivo": "f27ba654-carnavalesco.com.br_sinopse-do-enredo-da-uniao-da-ilha-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-uniao-da-ilha-para-o-carnaval-2026/": {
+  "arquivo": "3d2f6941-carnavalesco.com.br_sinopse-do-enredo-da-uniao-da-ilha-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-da-uniao-de-marica-para-o-carnaval-2026/": {
+  "arquivo": "406e3bbf-carnavalesco.com.br_sinopse-do-enredo-da-uniao-de-marica-para-o-carnaval-2026.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -7746,6 +8275,31 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://carnavalesco.com.br/sinopse-do-enredo-da-unidos-de-padre-miguel-para-o-carnaval-2026/"
  },
+ "https://carnavalesco.com.br/sinopse-do-enredo-do-arranco-para-o-carnaval-2026/": {
+  "arquivo": "29a002e3-carnavalesco.com.br_sinopse-do-enredo-do-arranco-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-do-imperio-da-tijuca-para-o-carnaval-2024/": {
+  "arquivo": "a3a76c0a-carnavalesco.com.br_sinopse-do-enredo-do-imperio-da-tijuca-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-do-imperio-serrano-para-o-carnaval-2024/": {
+  "arquivo": "563ffae0-carnavalesco.com.br_sinopse-do-enredo-do-imperio-serrano-para-o-carnaval-2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-do-imperio-serrano-para-o-carnaval-2026/": {
+  "arquivo": "a900f6b0-carnavalesco.com.br_sinopse-do-enredo-do-imperio-serrano-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/sinopse-do-enredo-do-imperio-serrano-para-o-proximo-carnaval/": {
+  "arquivo": "7a05ca75-carnavalesco.com.br_sinopse-do-enredo-do-imperio-serrano-para-o-proximo-carnaval.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://carnavalesco.com.br/sinopse-do-enredo-do-jacarezinho-sobre-xande-de-pilares-para-o-carnaval-2026/": {
   "arquivo": "41482179-carnavalesco.com.br_sinopse-do-enredo-do-jacarezinho-sobre-xande-de-pilares-para-o-carnaval-2026.html",
   "data": "2026-12-21T06:07Z",
@@ -7755,13 +8309,18 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://carnavalesco.com.br/sinopse-do-enredo-do-jacarezinho-sobre-xande-de-pilares-para-o-carnaval-2026/"
  },
- "https://carnavalesco.com.br/uniao-de-marica-mostra-organizacao-e-tem-julinho-e-rute-como-grandes-destaques-em-ensaio/": {
-  "arquivo": "f4efa32d-carnavalesco.com.br_uniao-de-marica-mostra-organizacao-e-tem-julinho-e-rute-como-grandes-destaques-em-ensaio.html",
+ "https://carnavalesco.com.br/sinopse-do-enredo-do-sossego-para-o-proximo-carnaval/": {
+  "arquivo": "a4a388d8-carnavalesco.com.br_sinopse-do-enredo-do-sossego-para-o-proximo-carnaval.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://carnavalesco.com.br/unidos-da-ponte-conquista-casa-propria-e-celebra-momento-historico-com-coirmas/": {
-  "arquivo": "cac79bb1-carnavalesco.com.br_unidos-da-ponte-conquista-casa-propria-e-celebra-momento-historico-com-coirmas.html",
+ "https://carnavalesco.com.br/siopse-do-enredo-da-unidos-da-ponte-para-o-carnaval-2026/": {
+  "arquivo": "addbc82b-carnavalesco.com.br_siopse-do-enredo-da-unidos-da-ponte-para-o-carnaval-2026.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/uniao-de-marica-mostra-organizacao-e-tem-julinho-e-rute-como-grandes-destaques-em-ensaio/": {
+  "arquivo": "f4efa32d-carnavalesco.com.br_uniao-de-marica-mostra-organizacao-e-tem-julinho-e-rute-como-grandes-destaques-em-ensaio.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -7782,6 +8341,21 @@
   "sha256": "97db1d8c5b47333998fee959b7836392697c5aaeaffc2c7b97ad9d462f5667ed",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://carnavalesco.com.br/unidos-de-padre-miguel-2027-leia-a-sinopse-do-enredo/"
+ },
+ "https://carnavalesco.com.br/unidos-de-padre-miguel-divulga-sinopse-do-enredo-para-2021/": {
+  "arquivo": "6cd21e29-carnavalesco.com.br_unidos-de-padre-miguel-divulga-sinopse-do-enredo-para-2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/vai-vai-abrira-o-sabado-de-carnaval-com-enredo-de-oposicao-ao-sistema-com-critica-importante-e-homenagem-ao-hip-hop/": {
+  "arquivo": "71c8aa2b-m.br_vai-vai-abrira-o-sabado-de-carnaval-com-enredo-de-oposicao-ao-sistema-com-critica-importante-e-homenagem-ao-hip-hop.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://carnavalesco.com.br/vila-maria-leva-alto-astral-ao-anhembi-e-tem-comunidade-como-destaque-no-primeiro-ensaio/": {
+  "arquivo": "eefa1587-carnavalesco.com.br_vila-maria-leva-alto-astral-ao-anhembi-e-tem-comunidade-como-destaque-no-primeiro-ensaio.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://carnegiemnh.org/the-jack-o-lanterns-origins/ http://museudefolclore.cnfcp.gov.br/exposicao/ http://www.cnfcp.gov.br/interna.php?ID_Secao=100 https://g1.globo.com/globo-reporter/noticia/2012/04/o-sonho-de-cruzar-amazoniasobre-trilhos-hoje-enferruja-na-mata.html https://g1.globo.com/mt/mato-grosso/noticia/noiva-de-branco-vaga-pelas-ruas-decuiaba-a-noite-reza-a-lenda.ghtml https://g1.globo.com/pb/paraiba/noticia/2023/10/31/lenda-da-mulher-de-branco-queassombra-fortaleza-historica-atrai-turistas-e-curiosos-em-cabedelo-pb.ghtml https://www1.folha.uol.com.br/ilustrada/2022/12/conheca-a-lenda-do-boitataassustadora-e-enorme-cobra-que-brilha-a-luz-lua.shtml https://butantan.gov.br/bubutantan/conheca-a-historia-do-curupira-o-defensor-dasarvores-e-dosanimais": {
   "arquivo": "bb87e6d6-rilha-a-luz-lua.shtml_https_butantan.gov.br_bubutantan_conheca-a-historia-do-curupira-o-defensor-dasarvores-e-dosanimais.html",
@@ -8923,15 +9497,6 @@
   "tipo": "text/html",
   "final": "https://liesa.org.br/memoria/outros-carnavais/2010/justificativa-dos-jurados.html"
  },
- "https://liesa.org.br/memoria/outros-carnavais/2011/": {
-  "arquivo": "7ac49f33-liesa.org.br_memoria_outros-carnavais_2011.html",
-  "data": "2026-12-21T06:21Z",
-  "status": 200,
-  "bytes": 23508,
-  "sha256": "581721f9331118d74cc05280882c812bcb1a2cc0b974be8c400dc3b376e154cc",
-  "tipo": "text/html",
-  "final": "https://liesa.org.br/memoria/outros-carnavais/2011/"
- },
  "https://liesa.org.br/memoria/outros-carnavais/2011/justificativa-dos-jurados.html": {
   "arquivo": "67a4656a-liesa.org.br_memoria_outros-carnavais_2011_justificativa-dos-jurados.html",
   "data": "2026-12-21T06:21Z",
@@ -9333,6 +9898,16 @@
   "status": 403,
   "erro": "Forbidden"
  },
+ "https://ligarj.com.br/justificacarnaval2025ligarj/": {
+  "arquivo": "cdc3dd64-ligarj.com.br_justificacarnaval2025ligarj.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligarj.com.br/liga-rj-divulga-justificativas-das-notas-dos-julgadores-para-o-carnaval-2022/": {
+  "arquivo": "b8111585-ligarj.com.br_liga-rj-divulga-justificativas-das-notas-dos-julgadores-para-o-carnaval-2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://ligasp.com.br/": {
   "arquivo": "928d36e5-ligasp.com.br.html",
   "data": "2026-12-21T06:22Z",
@@ -9341,6 +9916,11 @@
   "sha256": "667f8d2657d8905b22c84e59634561b28bd1b49a4c21cf06e2a96aa43a5e3ed7",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://ligasp.com.br/"
+ },
+ "https://ligasp.com.br/a-vida-e-um-sonho-pintado-em-aquarela-e-o-enredo-da-dragoes-da-real/": {
+  "arquivo": "a208ca1e-ligasp.com.br_a-vida-e-um-sonho-pintado-em-aquarela-e-o-enredo-da-dragoes-da-real.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://ligasp.com.br/acesse-as-justificativas-das-notas-do-carnaval-sp-2022/": {
   "arquivo": "2ec2ec8c-ligasp.com.br_acesse-as-justificativas-das-notas-do-carnaval-sp-2022.html",
@@ -9360,6 +9940,11 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://ligasp.com.br/acesse-as-justificativas-das-notas-do-carnaval-sp-2023/"
  },
+ "https://ligasp.com.br/colorado-do-bras-divulga-sinopse-do-enredo-sobre-carolina-maria-de-jesus/": {
+  "arquivo": "297329e4-ligasp.com.br_colorado-do-bras-divulga-sinopse-do-enredo-sobre-carolina-maria-de-jesus.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://ligasp.com.br/confira-as-justificativas-das-notas-do-carnaval-de-sao-paulo-2024/": {
   "arquivo": "d47ef59c-ligasp.com.br_confira-as-justificativas-das-notas-do-carnaval-de-sao-paulo-2024.html",
   "data": "2026-12-21T06:22Z",
@@ -9368,6 +9953,11 @@
   "sha256": "0506108ee64fda5bc930f95c9496d4cbcf7db7df45dd24780d7d5f29e7676502",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://ligasp.com.br/confira-as-justificativas-das-notas-do-carnaval-de-sao-paulo-2024/"
+ },
+ "https://ligasp.com.br/enredo-da-imperio-de-casa-verde-homenageia-carlinhos-maia/": {
+  "arquivo": "19ed2741-ligasp.com.br_enredo-da-imperio-de-casa-verde-homenageia-carlinhos-maia.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://ligasp.com.br/escolas/academicos-do-tatuape-2/": {
   "arquivo": "a278f58c-ligasp.com.br_escolas_academicos-do-tatuape-2.html",
@@ -9495,6 +10085,21 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://ligasp.com.br/escolas/vai-vai-2/"
  },
+ "https://ligasp.com.br/imperio-de-casa-verde-divulga-enredo-para-o-proximo-ano/": {
+  "arquivo": "4db7f4db-ligasp.com.br_imperio-de-casa-verde-divulga-enredo-para-o-proximo-ano.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/independente-define-os-gritos-de-resistencia-como-seu-novo-enredo/": {
+  "arquivo": "fa270ca4-ligasp.com.br_independente-define-os-gritos-de-resistencia-como-seu-novo-enredo.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/krenak-o-presente-ancestral-e-o-enredo-da-mum-para-2025/": {
+  "arquivo": "aa459281-ligasp.com.br_krenak-o-presente-ancestral-e-o-enredo-da-mum-para-2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://ligasp.com.br/leia-as-justificativas-das-notas-do-carnaval-sp-2025/": {
   "arquivo": "177e6c20-ligasp.com.br_leia-as-justificativas-das-notas-do-carnaval-sp-2025.html",
   "data": "2026-12-21T06:22Z",
@@ -9512,6 +10117,51 @@
   "sha256": "26930bc4f3e7f18d0c60e1310e124b01b5cc969f60674eb998baf5f5d7f106a5",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://ligasp.com.br/leia-as-justificativas-das-notas-do-carnaval-sp-2026/"
+ },
+ "https://ligasp.com.br/mancha-verde-celebrara-o-universo-literario-de-ruth-rocha-no-carnaval-2027/": {
+  "arquivo": "daab9ed0-ligasp.com.br_mancha-verde-celebrara-o-universo-literario-de-ruth-rocha-no-carnaval-2027.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/mocidade-alegre-anuncia-enredo-para-2025/": {
+  "arquivo": "77997e42-ligasp.com.br_mocidade-alegre-anuncia-enredo-para-2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/murilo-lobo-fala-sobre-inspiracoes-para-enredo-sobre-mulheres-da-terceiro-milenio/": {
+  "arquivo": "9d4298ac-ligasp.com.br_murilo-lobo-fala-sobre-inspiracoes-para-enredo-sobre-mulheres-da-terceiro-milenio.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/o-tempo-nao-para-cazuza-o-poeta-vive-e-o-enredo-do-camisa-verde-e-branco/": {
+  "arquivo": "be7bc302-ligasp.com.br_o-tempo-nao-para-cazuza-o-poeta-vive-e-o-enredo-do-camisa-verde-e-branco.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/planeta-agua-e-o-enredo-da-mancha-verde-para-o-carnaval-2021/": {
+  "arquivo": "03b4fa24-ligasp.com.br_planeta-agua-e-o-enredo-da-mancha-verde-para-o-carnaval-2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/pura-magia-feiticaria-e-encantaria-diz-amarildo-de-mello-sobre-enredo-da-leandro/": {
+  "arquivo": "4473dfa6-ligasp.com.br_pura-magia-feiticaria-e-encantaria-diz-amarildo-de-mello-sobre-enredo-da-leandro.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/tom-maior-reedita-enredo-historico-para-2025/": {
+  "arquivo": "aa922fb8-ligasp.com.br_tom-maior-reedita-enredo-historico-para-2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/unidos-de-sao-lucas-anuncia-enredo-para-2025/": {
+  "arquivo": "d2e60bcb-ligasp.com.br_unidos-de-sao-lucas-anuncia-enredo-para-2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligasp.com.br/unidos-de-vila-maria-divulga-samba-enredo-para-2021/": {
+  "arquivo": "09d05c40-ligasp.com.br_unidos-de-vila-maria-divulga-samba-enredo-para-2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://ligasp.com.br/veja-as-justificativas-das-notas-do-carnaval-sp-2020/": {
   "arquivo": "3cee2878-ligasp.com.br_veja-as-justificativas-das-notas-do-carnaval-sp-2020.html",
@@ -9584,8 +10234,18 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY1pmSlJnd0h2X2dvaGpTOXlCak4wRmhIeEZPamxlT1MyeXNackNqYzdhaTY4MVdnNTBGcUg2OTVBS29HVHJVU1NVZjZOT01jMTgxY2xmNTNRLTgwVmFXOENOOThiYWhDN3V1OVBTU3pzeG0yWVZOa2tmTlo4QThqdmZBRjlxZXkxNWhyMXRrRTNudFgyQm1CNTBfNU9rZFo2Q2FhalJIbkpRd1RTaHBuYmhOa1o4WFhOblEtTnh4elJQUjlGUThERGJVVXN5Q2pRbHBMdg?oc=5": {
+  "arquivo": "8f32c078-qdmZBRjlxZXkxNWhyMXRrRTNudFgyQm1CNTBfNU9rZFo2Q2FhalJIbkpRd1RTaHBuYmhOa1o4WFhOblEtTnh4elJQUjlGUThERGJVVXN5Q2pRbHBMdg_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQemVyMzBSR0FoOWpIdmR0clcwekV2dm84MVB1MGN6NngyMkE3aVFCekpQWF9MMkdya0dvcC1FSGlIZHIwbXdZRTl6OTRycVI0VEdfUHFEbXZBVlp5UmxKREVyVHowT3YtZnQxcThwVHFxMWp2Z0JYZ2xOb2RNcXFVR0p1akRITVI0OGFSR1hmV0Zsa2VVdGlLTnJmVmo0UHJ2VllyeVhvbUs5QU1uRHNtRmM1c0dCcW1rV29CM29FMzRMR3dySmlXMHBrZF9kT3pybnBiag?oc=5": {
   "arquivo": "934b356e-VR0p1akRITVI0OGFSR1hmV0Zsa2VVdGlLTnJmVmo0UHJ2VllyeVhvbUs5QU1uRHNtRmM1c0dCcW1rV29CM29FMzRMR3dySmlXMHBrZF9kT3pybnBiag_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWDVxTHQwTl9ueVlkVXZHVmJtQmdTVlJTeGw3QzVWWlRkSktFdS1XcXh1bmJGZ0l6aWd3UjZnTm05eXFkSkQzLUR1R1I5TUw1NmJQX3JPX1k2aW1XajlmZ00xTWtIQ29WOFk3OUVDemU3cEtHRFdOVnFTRzVGWVVJSnZZSElEQk5YSzZnSTZ5UnQzbzIzeGFxSkUzSDl3aktsdnh0RUgyak1MTU9mVk5kd0ZocEJHYmhqenBlOFU3VklpeUVrRVhMeTdLN3lKWTRFTGM5eFc3dzFsQQ?oc=5": {
+  "arquivo": "146ce880-EQk5YSzZnSTZ5UnQzbzIzeGFxSkUzSDl3aktsdnh0RUgyak1MTU9mVk5kd0ZocEJHYmhqenBlOFU3VklpeUVrRVhMeTdLN3lKWTRFTGM5eFc3dzFsQQ_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9601,11 +10261,6 @@
  },
  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT0poX2VNTzltZkZtRE1Tc3ZWTE96TTBubzJqVERKemNRWFV3VWZOeFQtX1F2TzVKMFQwQjJIQU5YdnNwNGp2RUFrbGxaUGt2YkVIMUExVGlESGpJck1YSkxSV05mRXozUEdsYkF4aWNNT0lqeVdDYkRfYldUV3d6V21ybnpmbkNYQW1LbldqWVRJN0kwLWpPUkhLTmE4RjlWTVAwSkROZzRKN3MzdGpKeF92M3FiQmJ5M3NHMTk1LUFUQ2F0QllHLXNydHkxNUFzLUUtM0V0YmVmQnpGakYwNw?oc=5": {
   "arquivo": "18e1fdd5-LbldqWVRJN0kwLWpPUkhLTmE4RjlWTVAwSkROZzRKN3MzdGpKeF92M3FiQmJ5M3NHMTk1LUFUQ2F0QllHLXNydHkxNUFzLUUtM0V0YmVmQnpGakYwNw_oc_5.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
- },
- "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU3JxaUFCdkRBUjhJenJ5ZWduQWhGR1dZY3BkRjN5VjhUS2tadTlaYmExV0JyaWZ5VFltVTNmeDEzZFY0c0k1RUhYU08zS0pKdWU1NjFYLWVBVTh0NjlWSFJyN3dVOGRVQTluc2RYREZxbDBORUtTYm9DNmJ2VTNiUWpmQjU2a0ZrUkNVZ1RsMlQ5bnp4NHk3SlExUFZoYUVtWi1xNXBPUXhZM0NOazRIOHFsdGVkVFdLUUp3RkhKYmlyZjRFSGxyd3lwRGtvSjRWWl9MZUpmU19XSHBNZDJiTkR0YzLSAfMBQVVfeXFMTWtVcTJkcVlndHRuZTE5RTBYX3lfeXJvU2NVX1pUQWlCZWI3QU1IbTA4WE9jc2R1MFJ1dEhnVHhQWmFxQ3dTdmwxTUtqT2ZmUXRtdE1vaWR4bUF4b2FSZFpwR2thWEd5RzltRVNUUlZEbUdNRHlLbVlkUDVkZll6aVRXVXlfNDBoSXpwWUo5QnoxX0Y1MXMtd3lkU2Y4a09qSVdBR2FBeXpTcUk5NGVLNHd3Q3R1cFBPc1lzT3dhYVJBMGhta1dzTm5sbkpDam1pSFJGSFFXXzI1VGdvR0FSY1FYeDBGdkZOV3pNc3FPaGlaYjRz?oc=5": {
-  "arquivo": "004f6963-09qSVdBR2FBeXpTcUk5NGVLNHd3Q3R1cFBPc1lzT3dhYVJBMGhta1dzTm5sbkpDam1pSFJGSFFXXzI1VGdvR0FSY1FYeDBGdkZOV3pNc3FPaGlaYjRz_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9634,8 +10289,23 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUVctb2hVQ3ZkZjBoeUUwNC12dm5KZGRNOVE2Z2xPLTB4Wkk4NFIzeVA1ZXExVUJzZ3BjakNaclFObzBDOTRtSXFnLUJGVHU2dXJKbVdmMTVTcEZwNVViMVlMS2N5aVNaQ0k0X3FWMWhDVWgzc2FMU2Voa3BkQ2J6cll4Yw?oc=5": {
-  "arquivo": "e4fb2f1b-zeVA1ZXExVUJzZ3BjakNaclFObzBDOTRtSXFnLUJGVHU2dXJKbVdmMTVTcEZwNVViMVlMS2N5aVNaQ0k0X3FWMWhDVWgzc2FMU2Voa3BkQ2J6cll4Yw_oc_5.html",
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlWVFQYjRLMkZuNUdTcjFycTU3WHpZN0NjdHVaUmYxT0Fmc29YU0ZKQVJ1cnFnbkNBQXU4a3ZaMnZoaTlxSDd2UHRSazIzLUZNY1V0QktGTU54TFJBSTZMM2xSNWhIenozOGJMSzNucHV5Y25BbnBMdVQ4bEs4dW8?oc=5": {
+  "arquivo": "17e346bd-c29YU0ZKQVJ1cnFnbkNBQXU4a3ZaMnZoaTlxSDd2UHRSazIzLUZNY1V0QktGTU54TFJBSTZMM2xSNWhIenozOGJMSzNucHV5Y25BbnBMdVQ4bEs4dW8_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWUEJObHFLVlEyWkFOelJHWmQ5T0J4QWJIUnNTVi1RMnRZcmJKbmdNcXJYZkF0M2h5M2pWN2RCWjFPSDVMREVpYUNPek5CSWVlTy1yLV9Bcmx6QTJGSndxOU43NnBrTjNpQWdlNURtRlV5Z1NCM3o0YnByclU?oc=5": {
+  "arquivo": "9025bd0e-MnRZcmJKbmdNcXJYZkF0M2h5M2pWN2RCWjFPSDVMREVpYUNPek5CSWVlTy1yLV9Bcmx6QTJGSndxOU43NnBrTjNpQWdlNURtRlV5Z1NCM3o0YnByclU_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSnNodnBZcmwzUndEbzBpdDh1aFk2RkVmVTBscDZGVHdxX0xSRDdoYU1qLU9jNGNjTU1iTjk5dmVoa2xnSW5TNkl3Z285WDBSSUI4UUotbkh0UkJna2NBdS1TV0M4bEtFMHZNdk5MTm90Y081NVVwdmItQUJ4WEljYg?oc=5": {
+  "arquivo": "8449ac93-SRDdoYU1qLU9jNGNjTU1iTjk5dmVoa2xnSW5TNkl3Z285WDBSSUI4UUotbkh0UkJna2NBdS1TV0M4bEtFMHZNdk5MTm90Y081NVVwdmItQUJ4WEljYg_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSDNTazgzaEhqenVrMnFwS3BIbjgxN0RsRHV5YUE4clJULUNfaGYyeG05MWpULU9kamUwY1lNbVBLMU9naUNUQWlKNWVpN21JNV9tb3BJMzdqTXhuWm9LTzdOd0VTQ1NRTm95cjUtS1BXS3k1VHNOLXM2NUR4VDUwa2QyMA?oc=5": {
+  "arquivo": "cc051caa-yeG05MWpULU9kamUwY1lNbVBLMU9naUNUQWlKNWVpN21JNV9tb3BJMzdqTXhuWm9LTzdOd0VTQ1NRTm95cjUtS1BXS3k1VHNOLXM2NUR4VDUwa2QyMA_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9644,23 +10314,33 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWYyc0V3SXBxV1NmbFF1ZTBscGtkRV80M0cwb3ExLTZQalJHQXRSdmE5NjVnRTY3Ym5IYlFRUEJIbHBrQkhoOW5WTDdfLUpma19kd2ZkQUNZb19ZNFhxV0RmMXJjYWx5UGZfWF9XZy15enFJaG9fSzFYZTV6Sm9tRlhmdzc?oc=5": {
+  "arquivo": "dee28804-dmE5NjVnRTY3Ym5IYlFRUEJIbHBrQkhoOW5WTDdfLUpma19kd2ZkQUNZb19ZNFhxV0RmMXJjYWx5UGZfWF9XZy15enFJaG9fSzFYZTV6Sm9tRlhmdzc_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://news.google.com/rss/articles/CBMihgJBVV95cUxOa1JxLVNLcHZSekRkOG1uMEV4Mkl1SnlwaG5pcEUxMzNRa0NleGY1TGM1eHM4d0JGWm91TUtEQzRJbnhZaEtNbGtoRm9PT3NScEhnZFhGMzZreTFpUXRwcmpsQkFFdjhYV3VpRjFtcEp0a2dhNGZtRldhejg2N3pXc0Y3Rk9LMXJfVVR6Y2VhTG51WWk3R0JlRmRxcTUtUTFaRGY5enp6WFRvVUdKc1R1NzQtTko0VGhIYV9FTUI4UFRfNHlkVTBJWUZCbjFpcFVTeGhSVXBlZHRndGxLZ2xWY091T1V6OXpXUUZ0WkRVaUwyaEd0eVVlUWZiVW5sU1NRQV9hU3F30gGUAkFVX3lxTE1SMk9BZWZ3aEp2aG50NlM1ejdMcHo1YlFBYXYySUZxeDYxMm1zaFFtalN4d2VBWThlem9hdEUxMk5MVU9tQTRHbXgwbi1nQkxLbDVVSkJ3aHlSOXNwREE3UUNBaEZmcm56c1Exdkwwb21QR0lGSElVQW5zUDFiRGpPTlEtd0FjODhHeGY2bGlCc1NhbjRUWHIxVllTMWxBbnVUTVpuTTR1NnkydWJadld4NGpBN3JBSF92WUFqdjRVVmVyUDlZOThNMjViM2sxREtRMkVON0pOYjdsUHQyckQxM01xTVZYZUlSeG14TGJ5M2hkVXNOYUJ3bXBVQUpMMlV5T2dpVEk5Ql93VHJYeDM4RGZhYw?oc=5": {
   "arquivo": "bc601113-VVmVyUDlZOThNMjViM2sxREtRMkVON0pOYjdsUHQyckQxM01xTVZYZUlSeG14TGJ5M2hkVXNOYUJ3bXBVQUpMMlV5T2dpVEk5Ql93VHJYeDM4RGZhYw_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYWZVRjBHVFM4djktWHVYclVHNkJxWndlZWFuNndyeTB6X3o5QzA5U1hmWEVJdFhuOEhXRUloZjdKcE9iYWo0M3pwZzFRQmI2UGdLMHdqNDVkTVZ4Mm1aT3F4cFR0SEVpeXgxcEY4cUFLWmkwRk8zUzM0TFhnU1o0Qk1HV3JFSXM?oc=5": {
-  "arquivo": "fb740953-WEVJdFhuOEhXRUloZjdKcE9iYWo0M3pwZzFRQmI2UGdLMHdqNDVkTVZ4Mm1aT3F4cFR0SEVpeXgxcEY4cUFLWmkwRk8zUzM0TFhnU1o0Qk1HV3JFSXM_oc_5.html",
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxPS2ZjLUFZRmZGZ244MEZnb0wzNHd6eExTREE5WFhtM1hMZDR6cXRlMDd2X3RMbTgxQVRpNHVDRjJFU0pMOUdqNG5jWnhKSVFPMUJLU2dHRmlfSWtCR0ViSUdUa21LUkpUWDh4RkNZTXNFanRJTmY5TFlUUDZXZVVMVTZUYUhTZHc?oc=5": {
+  "arquivo": "17615dd8-X3RMbTgxQVRpNHVDRjJFU0pMOUdqNG5jWnhKSVFPMUJLU2dHRmlfSWtCR0ViSUdUa21LUkpUWDh4RkNZTXNFanRJTmY5TFlUUDZXZVVMVTZUYUhTZHc_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZXNDQUpKLW91elNfSU1mUUZuaUhJSXFLdXgteDg1enVGQlpGdDJSdzdSMTl1U0dUSngxZnRTRWJNQVl2SDBXMEJLVXdiNFpWSFlIUXRBSGZJaTlOb1NLaVFqZzZETk1ITnJTVldwUjZYTGIwbzRJQ3E4Yno1dHRYdGdSS1B4QU9S?oc=5": {
-  "arquivo": "c91c6a36-Tl1U0dUSngxZnRTRWJNQVl2SDBXMEJLVXdiNFpWSFlIUXRBSGZJaTlOb1NLaVFqZzZETk1ITnJTVldwUjZYTGIwbzRJQ3E4Yno1dHRYdGdSS1B4QU9S_oc_5.html",
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekcwOXRueXBwRUNUdl9RSXl4elEtYmk4T1AwR2FCNTZRdVdKMThoX18tWDlsbDBKV1lVNjEycC13RTBhLURsX1V0YVFoS1lJbk9pMlVoNHYzQnZPQVY3aUMybVFMZmNkRjBVbjJ0MncwRXNyWkRYa1FzTHhQV1NJbEo0c01LTkE?oc=5": {
+  "arquivo": "b26efb18-WDlsbDBKV1lVNjEycC13RTBhLURsX1V0YVFoS1lJbk9pMlVoNHYzQnZPQVY3aUMybVFMZmNkRjBVbjJ0MncwRXNyWkRYa1FzTHhQV1NJbEo0c01LTkE_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMXdvZS1Mc1hYX0ZlUDBTbUdwLUZxUndrZFBDekZ3Tzk5QzFyYV9WNWJsMFlsSGVFdlR4WWlaajc4UFdHVXI0cjhrRFB3enRxZ2JWZ0VvbUxILVdyNmd0UGplTnVfMHFtNkdhcXRQOGY1NktkS0FRUWE4V01sSGI3VU5uZ19BSGNzLXVr?oc=5": {
   "arquivo": "68ba71b3-GVFdlR4WWlaajc4UFdHVXI0cjhrRFB3enRxZ2JWZ0VvbUxILVdyNmd0UGplTnVfMHFtNkdhcXRQOGY1NktkS0FRUWE4V01sSGI3VU5uZ19BSGNzLXVr_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRENQZ1FSRFJ3dmNUYzFyMHl3S0lQc2J0Y2xwcWtaWmFmTWJGeDdWVFhvRXpzLUJZczNQamlGcEpZVWE4ZEtwNzA0b09jTk4wZGVnVkt5MnZPWjktQmJreGR0VVdINHJJV2xTbllRZldtbDhkQUo0Y0I2SDhaQVBsNTl4QV9OUWE3UEdnM0Y2RzluZDBqWTV4ZzN0OXQtYnZqc3BQYmN6SzBJMlVsYXMzSFNaWUN5d2JOeGJxUWRENlpKVF9ZQ0hSbUtJdl95Znp3TFBPSzRDMGlfMFJxbW9pMlVER2xRSy1YNThPU25kVzk2dS1BMWpTQkxDTHcwUDFhTDZZcHkxbDNYM1E?oc=5": {
+  "arquivo": "75ed9249-d2JOeGJxUWRENlpKVF9ZQ0hSbUtJdl95Znp3TFBPSzRDMGlfMFJxbW9pMlVER2xRSy1YNThPU25kVzk2dS1BMWpTQkxDTHcwUDFhTDZZcHkxbDNYM1E_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9671,11 +10351,6 @@
  },
  "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQlpSQkpVRGFWeXE3RHBsWWFrdkxjZHNzYjFDM0tfU3hPeERUZU93d0NFVEFxVFlvX3U4MUszeTB6QzZaMjRINUV3ZjF2NU53bmp4dGNKdWJMc2JUdFV4ZF9LakJCVkE5OHlVeUtHVzlCWWtxaTRueTlTN3BYWEhEWTlocS1EeEhtbFJkWE13?oc=5": {
   "arquivo": "7ce1842c-3U4MUszeTB6QzZaMjRINUV3ZjF2NU53bmp4dGNKdWJMc2JUdFV4ZF9LakJCVkE5OHlVeUtHVzlCWWtxaTRueTlTN3BYWEhEWTlocS1EeEhtbFJkWE13_oc_5.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
- },
- "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTE5na0dFQlUyWGcwY1JpLUgyemZxZVdSQ1NNN2tmajE3Tk5acHpYRlFXZ1VIVVlCaldpWEVSYkltSmZvUkRLWGRjaEsyR2xFcGNzZ3dpOVNrdEJiNVk0SVc4VjVxdnMwdXdMdmF3SUdDTmZ0TXUySXlwMHlRYXlHdE9wT1pvdUpmRFNDdTVyQzVPeTYt0gGUAUFVX3lxTE5MTmdrR0VCVTJYZzBjUmktSDJ6ZnFlV1JDU003a2ZqMTdOTlpwelhGUVdnVUhVWUJqV2lYRVJiSW1KZm9SREtYZGNoSzJHbEVwY3Nnd2k5U2t0QmI1WTRJVzhWNXF2czB1d0x2YXdJR0NOZnRNdTJJeXAweVFheUd0T3BPWm91SmZEU0N1NXJDNU95Ni0?oc=5": {
-  "arquivo": "2cabfb77-SW1KZm9SREtYZGNoSzJHbEVwY3Nnd2k5U2t0QmI1WTRJVzhWNXF2czB1d0x2YXdJR0NOZnRNdTJJeXAweVFheUd0T3BPWm91SmZEU0N1NXJDNU95Ni0_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9709,6 +10384,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://news.google.com/rss/articles/CBMilwFBVV95cUxPazN5aVpsaENjQkZIVFExYVZ5VV92WVA4WkxSQVhNNFlvVjg3T1hPbFJya01zd3BITk5xTjBKRGpmWU13MDZQQ3hOUXpDLWZjT0FPZUJsQTRpODltMWladmw1dnhldElmczkzN1dUQTZ2OTdCbTJWYlpTOWU1bFZFVXdSUVJSY21BandOOTlidnlDTXh0SGFv?oc=5": {
+  "arquivo": "dbdfdfa7-U13MDZQQ3hOUXpDLWZjT0FPZUJsQTRpODltMWladmw1dnhldElmczkzN1dUQTZ2OTdCbTJWYlpTOWU1bFZFVXdSUVJSY21BandOOTlidnlDTXh0SGFv_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNUJRN0ZlU0lEVlVaNHBRMmF6NEZxVzdjOHRYa3dmaWlCM0I1VmlkbHIzd2Jla2pOc2VkbVlBb2tyYWZEc2p4MTVqaWZNR1hCYVgxMUF2OU5IZDNvbWNZVE1tVzNiLUN0azdJb2I1YmZFYnBCcDA4QldTd25mZzdUeEZsSXhUQTh1bm1YcEE2UTc1UU9FZEQ1cGNR?oc=5": {
   "arquivo": "9909b674-2p4MTVqaWZNR1hCYVgxMUF2OU5IZDNvbWNZVE1tVzNiLUN0azdJb2I1YmZFYnBCcDA4QldTd25mZzdUeEZsSXhUQTh1bm1YcEE2UTc1UU9FZEQ1cGNR_oc_5.html",
   "status": "adiado",
@@ -9729,8 +10409,18 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3ZRX1NqMm9xOGRjTEoyMXBFWHRoS3ZZTTFyM1IzSjA4UGN3WmYwcXN3Um45bmp6dkdmX0YzSG9ieG1odUlSdjJUUW00T0Vhb09TOENxbXd3d2JDcFppU0huY0VJTWhvXzZnLTJtMElTbjBSQ0tSOW5OQVEzVXFBUEwyUmpkNHF4S1pnUnFBM1lvNjJjY2xBR0VtSUN1Zw?oc=5": {
+  "arquivo": "d69047e1-UUW00T0Vhb09TOENxbXd3d2JDcFppU0huY0VJTWhvXzZnLTJtMElTbjBSQ0tSOW5OQVEzVXFBUEwyUmpkNHF4S1pnUnFBM1lvNjJjY2xBR0VtSUN1Zw_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMEQzTDc2YzVTRWYyaVZZQzZuWjlsYkE5WEM5V1F3a29JaTZDMGVKa1BhcnFkenk4RERvYS05VVlBajIzNGFqUmpvRVNWUzJKWlg0bGE2UmJ4YnRhQklZMVlTUzhHM1hOZXlaWGxXeEFKNEhRaWJheWIwY1hEUlhOUWlkV242TTV3SHNpRjJ3QzcxU0JaSFJEcTNhZkdfcFE?oc=5": {
   "arquivo": "f03f7984-RVNWUzJKWlg0bGE2UmJ4YnRhQklZMVlTUzhHM1hOZXlaWGxXeEFKNEhRaWJheWIwY1hEUlhOUWlkV242TTV3SHNpRjJ3QzcxU0JaSFJEcTNhZkdfcFE_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOC1TOGw4TG1XSDNwakhrRFBKMExmRDdDSVQ2RjlQeFREMTlGMUFJQ1VMd3VtaUljY1BQb19LQnZpQkdsQVVsYVVaR0lTNnJoSVpicXJXUVNZLVI1TUZaZ3F3emxQT2xKZEMzdERESWlqejRtQVBxNVhxU1Nld1JlZVczZUhuQUREaXU3a1NncWduejNVM25FeFlCM0hwemNM?oc=5": {
+  "arquivo": "6c99f21d-0lTNnJoSVpicXJXUVNZLVI1TUZaZ3F3emxQT2xKZEMzdERESWlqejRtQVBxNVhxU1Nld1JlZVczZUhuQUREaXU3a1NncWduejNVM25FeFlCM0hwemNM_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9744,18 +10434,8 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd0tNeG1aRlRIRERmTEU0bFYzWkdKMmlqR0pxSVlGMXd1TTc4TkFwUTFZbjVhbXl4dkJJSS1mUnJFaWNfNVhBTzNFYW5MclRoTTFxVXBaMEo4QVJISzJaV2stRjBRUldHbWNsTlhVOW9mcG03aVJkMTNsX2NTMzhVQ1kzU3g3bjdpVmtmdFFIcmRWMGoyUWh4ZWlrLUlVOTFodURKUldB?oc=5": {
-  "arquivo": "809023bc-TFxVXBaMEo4QVJISzJaV2stRjBRUldHbWNsTlhVOW9mcG03aVJkMTNsX2NTMzhVQ1kzU3g3bjdpVmtmdFFIcmRWMGoyUWh4ZWlrLUlVOTFodURKUldB_oc_5.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
- },
- "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNXVqTFFpam5uWGZZOG41UWNuc2liTUpSYVdIOE55NE5oaHhtREJvT2pYb3lKWFpBM2R1bVJDVnlMbmotWDdjcDdGTWpRZjJiZFZrejI3TmxXRlJwVWd4R3FfVjFEeFRzQS1TY3JXNTdvUnJFQVZMZFE1c0dlNm5pY2w5R3RWdVAtQmdQNkZENzVSSm02dkszZFNrUUFqZEJNRnNvUlV3?oc=5": {
-  "arquivo": "241cd808-FZrejI3TmxXRlJwVWd4R3FfVjFEeFRzQS1TY3JXNTdvUnJFQVZMZFE1c0dlNm5pY2w5R3RWdVAtQmdQNkZENzVSSm02dkszZFNrUUFqZEJNRnNvUlV3_oc_5.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
- },
- "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbFJhS29taERHYUw3SnFRZlMwZVdna0czdUI0bDhJTmNFTVZ1ZnRubmZmLURXUHhCanFodWNtdU1WZkgzeGFRcXB4M3hENFhJdnNfNV9OZjlNNGlWN3k5WnFiQ0p4b2lnTlJpQnN5TlZtLW5PRGxQcUlaSFRtM0luYTJVXzVqaUIwMTRNUUd3bEpRQWQtS0lnUlZucDBLSDg0cWwtSzZn?oc=5": {
-  "arquivo": "897ce9bf-nNfNV9OZjlNNGlWN3k5WnFiQ0p4b2lnTlJpQnN5TlZtLW5PRGxQcUlaSFRtM0luYTJVXzVqaUIwMTRNUUd3bEpRQWQtS0lnUlZucDBLSDg0cWwtSzZn_oc_5.html",
+ "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZkpyUDVsTDVDS0x0c01GMTd3bWswaEZTWFQzUkJYa3lDaDVGNlEzQXQ4YWQwZzY3TWVCR2czbjlrMVE4VEt2YlNublRsdFpYN2U1TEszU1hfaGNkRndyaEs1SUpGR1ZWTFpsWmxEMW9fRXVZVENqRXZkSlQxQUotR291cUVqemRnRWRQSU5mYkRKbzlSRDFURzkwaTBQOXFiUkMw?oc=5": {
+  "arquivo": "ddffacfb-FpYN2U1TEszU1hfaGNkRndyaEs1SUpGR1ZWTFpsWmxEMW9fRXVZVENqRXZkSlQxQUotR291cUVqemRnRWRQSU5mYkRKbzlSRDFURzkwaTBQOXFiUkMw_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9774,18 +10454,8 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQTM2T3lhLTJiVTdiUjhXdTFjem85c2p3MmNqbDFYZ3BvUEdqMXdQNHFEUTJjazhiRkVOcHNqZjBDV2daT0JvRGlsRWNrSkFQS2xud1FMTHNBdFRXN1E0SGU1Y0k4c3BGLW10LTdkN084bnh6Yjd6Rmo1QjVta0cyNWwwZjNkV2RkemYwLVNXM0MybUE0eFN6a3BZbHo3S01RVGxOUldlLS1rVUnSAbABQVVfeXFMT2VGWl9fSmZGODFXeW1OOHc5Z0h4YkNGM0VRdXFOT0VzcXBHOW56dVZZZzZRWTFMaHNpaTZnYjZxem9JLTFBRzBBSEllRmlHV2VCU2JLaC00UG9VSjNKd0V6NzNzNUdKemM3bUktV25BYW1ZdVB4TC1jdU9Yd0F1X3RubWd2VEU1QlVmVERrMjAyNEpnRTVnTU5mSUNzTXJ1c0xwLUR2Q1RhLVRIbi1ERkw?oc=5": {
-  "arquivo": "5a831f26-SjNKd0V6NzNzNUdKemM3bUktV25BYW1ZdVB4TC1jdU9Yd0F1X3RubWd2VEU1QlVmVERrMjAyNEpnRTVnTU5mSUNzTXJ1c0xwLUR2Q1RhLVRIbi1ERkw_oc_5.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
- },
  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSndXNVBvcUMwNWpaZXpQcm9hUjZTc2phU3NVOXp2ZG1RVXZfeXRGVDAxOFBJa3JaSkJsZUp3Q0llRUNrYzdMU1FDZWt1WXROc0JhcWx0SUJHWUR1S3FiOVFzTjExZU5NQ2hjTVRzTUFtRVN0MkRVUnE0dTNKYnRSWFhwTlFsbDZxdE1qSzl6VVgtWnBYT2RJclJhVm5PNFROdW5sOUdoTFJZMnc?oc=5": {
   "arquivo": "924a36fe-SUJHWUR1S3FiOVFzTjExZU5NQ2hjTVRzTUFtRVN0MkRVUnE0dTNKYnRSWFhwTlFsbDZxdE1qSzl6VVgtWnBYT2RJclJhVm5PNFROdW5sOUdoTFJZMnc_oc_5.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
- },
- "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTdkMWEyazExX0dmSG84UzBRdHhTWDEzNk9Ja0R2OFNOVkJ3SVl5U2duMU14Q2swYkVoSklZOHhRSkpndVVwRC1wMkQ1dEVacWlGUzRKQndEektLWFY3aS1XOWtuNXRCY01oMHlPQ0VPdmlCYUxidWJfZlpRU2VDcU41aE5DQkVZUmZVYWMtX252OTNKRGVxYkludkRWRGktZHFySGxyT1lwNGVR?oc=5": {
-  "arquivo": "71a0de91-ndEektLWFY3aS1XOWtuNXRCY01oMHlPQ0VPdmlCYUxidWJfZlpRU2VDcU41aE5DQkVZUmZVYWMtX252OTNKRGVxYkludkRWRGktZHFySGxyT1lwNGVR_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9799,8 +10469,13 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdkExN2h5T3ZSTHNaZHNNRUhoV2FIejh4SVBGMGtNVnlQTXpDNkk2bWlLcThOVVZOX2wtWk8tZF95OFhBOUlpUzlFMXVJSWZBNXdKZVVrdV9rWDJrT0tHVlZha2dyVEJKX2NYcDRyd05LWWtOZTdpckR1b2stSjZBMEpLLUJMTl9ybXo4NzlsT25hRmc5eHZQeTJOcTFuNW9xNURPSUpoU3Nadl9sTkE?oc=5": {
-  "arquivo": "9aa7fa08-WDJrT0tHVlZha2dyVEJKX2NYcDRyd05LWWtOZTdpckR1b2stSjZBMEpLLUJMTl9ybXo4NzlsT25hRmc5eHZQeTJOcTFuNW9xNURPSUpoU3Nadl9sTkE_oc_5.html",
+ "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU3VpQUVHekFwUHdBUUJQekd0Ukt1Q2hZcVNjTGRqcXRPOWx6V0pwWkU4OUsxSmV4dnVJbk9MUndTekZDS1VCaVBhSnBPWFNBZGdsYXJIQzQ3T3ZiTkVERkd5YkRGQmVmbUlRT1JYTzR1UklBVmcwLU1SWlBsd0JOLXRYQTBQeFVVNkJtX0NkUUlPaC05czNseXItOHVlQnU1b0ROVUZtNXZ0b29ySWc?oc=5": {
+  "arquivo": "0911f56e-T3ZiTkVERkd5YkRGQmVmbUlRT1JYTzR1UklBVmcwLU1SWlBsd0JOLXRYQTBQeFVVNkJtX0NkUUlPaC05czNseXItOHVlQnU1b0ROVUZtNXZ0b29ySWc_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUnQtS3F0ekd6YzV5VnRYNlZzTDdCUGJRS2lJcTFkQjRIQ2lIUmtBNE1TRU1KWUpiWHZ5a2JLRXlLbEhsR0kzMEpuS0VEbV9CU1R1dFFTZEVEWGNYZy15OWFCMnVpeGRqSGMxUWRVLWtQVzg2S1M1NnVTdkpob0JmbFVzbXdyNF9YaDQtT2hfZEYwckE1bkM0dFZXSzZaSVJfakYzeUh0TlI5cUV4SXJN?oc=5": {
+  "arquivo": "1c829564-GNYZy15OWFCMnVpeGRqSGMxUWRVLWtQVzg2S1M1NnVTdkpob0JmbFVzbXdyNF9YaDQtT2hfZEYwckE1bkM0dFZXSzZaSVJfakYzeUh0TlI5cUV4SXJN_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9834,13 +10509,18 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZVhVZE92WTVCSTlKS0YtVU53WE56c0pFSmNVRnQyN09qV3VBS25jTHJQNHp0bzJpbGswTmpEbDhtTVJSb1RJT1lZXzBIRHRyMXVtMXIwV20xWkV3bkllcFA3TUdEbU1wT0ZNMndXcF9NZU5jd1RESEEwS0pZaGh6Qk9ZOEQ4bmFKb1ZwRGExRGgyMUtVOEhqZGhpXzNyd08yZzFrc0tDV0RwcjhVdDltUm5B?oc=5": {
+  "arquivo": "29ca8b34-kllcFA3TUdEbU1wT0ZNMndXcF9NZU5jd1RESEEwS0pZaGh6Qk9ZOEQ4bmFKb1ZwRGExRGgyMUtVOEhqZGhpXzNyd08yZzFrc0tDV0RwcjhVdDltUm5B_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://news.google.com/rss/articles/CBMisgJBVV95cUxNVldVYTBUT182cHQwUzRCYnhtODExTnkyd1pxN29rY1g3VEJiLXB3clNfZHZKazl6VFZiZ1dwYlNfVWIzWFNkbVhhWFphM3ZzbDZlUUJ2ZnZtNENpOE5GUzVEVHBUdHpmOF9SZ19MU2VCZ2h1ZFRsU2hIVmxLU0sxS00zdEs1d0gtWC1ISXhVVFl5VHNoSl9yZXF1V0s2V0hlT2NHTERnamVoNzJqUUNqVVl5dlRhNVdwTnhvNTJxSklwQWRtY1hCazFSZzJMQ0dHTzVxanZ2T3R3blFNMTVIMGxJX2x3OFdfTW5MY0VtS1JQdVhMcGtnZzh3T3ZPSTg5M2xvZ1gzZkFETEQ1cGpONzhQblpfMWdtbVppSVB4dkRWRkpEUzc0bncxWXAxM011NkHSAcACQVVfeXFMT0NYNmZ0WFgzSzNnTEVINjY4aGIzdlZ1RVh1OW9GMDNIcjZKWlNEekhKZnBnMlp1eXZ1TXBmMWJULW9YYURFejhyQWQ2MGE2eElUZ0hSdXdtUWc4N3VGRUxKbEFobVY4YVh0SEhsS1ZaTmRWODg0bzBoUXhNczcwMlFsSEo4R3lqLXpIaGNUdlhkNndRakZtMFJ0Y05XbmdnY2dSaENZcXJibWtnakpkTXFVSS1DYmdHQXVqM2xPNGZYOFFXT0lzczUtVnlLNVdrSjVobFFkQTZSUHB2YnlvWV9fa0hta0FEZ2VXYmFiQTJ6LTNrbklNZGZEUF9mTjFZZHdWR2YzSmhZRUJmTXFSSG9nWDN4Ym9EWkU5TS1WdTlHTFMycGVwYWhUWi1HNlBORTdJVEpkbWM2ejNNZ010dEc?oc=5": {
   "arquivo": "3943e499-YmFiQTJ6LTNrbklNZGZEUF9mTjFZZHdWR2YzSmhZRUJmTXFSSG9nWDN4Ym9EWkU5TS1WdTlHTFMycGVwYWhUWi1HNlBORTdJVEpkbWM2ejNNZ010dEc_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMiswFBVV95cUxOanBqUVRuaGRDR0JqZUVLRU1CV1pfejNySFN2Vk9yclY3UkNPZzgya0ktd1QyNVZZazktcDliVWx4Wm16cVZnLWxpRUp1WkFic0ZiMzZrTjlGa2laSDhBR296MVpjOVVsVkllZEdGRDVDbk9iR0pXSXV6UFlnZmROTkVwRXh1VE5XazN0NnRpWWJFR09VczNVSUpTaDJPRnFraWxPLWtzSmxoaWZDZVh1VElscw?oc=5": {
-  "arquivo": "77619b42-BR296MVpjOVVsVkllZEdGRDVDbk9iR0pXSXV6UFlnZmROTkVwRXh1VE5XazN0NnRpWWJFR09VczNVSUpTaDJPRnFraWxPLWtzSmxoaWZDZVh1VElscw_oc_5.html",
+ "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQmlLaEdQZU1TNFFTNTZ1WGFWb1l2YmVMb3RVdnJPN0tKWlVIc25zWXd1U0RXbTAwclltVERnZ2c5NTBrREQyNi1pczFEVm9WNmZOX1ltaUdSNE1TMVVkYlZfRlQ4OHBWa2Zyc3BWVzZUeHZhNG95bDN1SlM3LTBKeHozdUFVQzBnMm4tZEFNRDFVRUdJei1UYkVSMTJ5aVFoS3lEZXExMndTeC1mXzg5cldQMA?oc=5": {
+  "arquivo": "0a48176b-kYlZfRlQ4OHBWa2Zyc3BWVzZUeHZhNG95bDN1SlM3LTBKeHozdUFVQzBnMm4tZEFNRDFVRUdJei1UYkVSMTJ5aVFoS3lEZXExMndTeC1mXzg5cldQMA_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9864,8 +10544,8 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMitgFBVV95cUxQc3F5Y2pUeGFLOUVncC11WHN3UmZEczhZTURzbmdCM1ZReFlQWUhYOG1TNENTVk1Ja0FvWk1KUmVPOGw4TUVHa2tTN0MtRFZsS2Jmblg1RkVSY3ItRS1PRldqczFOMnczSmE4QUdZc1puN1ZtN2NwMmhudmZwLWJfdDI2bVFzWlJ3ejN1MXFQUjJMZjBLN1RwVUVhajEzc25wcmpVckxWNTc0OWt3QlNVTF9YTmVNdw?oc=5": {
-  "arquivo": "41199f96-qczFOMnczSmE4QUdZc1puN1ZtN2NwMmhudmZwLWJfdDI2bVFzWlJ3ejN1MXFQUjJMZjBLN1RwVUVhajEzc25wcmpVckxWNTc0OWt3QlNVTF9YTmVNdw_oc_5.html",
+ "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQy1xWUVNRm91bDc5azhKelRDbElXSDZadl9acV93UC1uM1RSeDZiaWpwN1JicUVvaUtjejYtUHVVVzRiREdhLUNReWFHdGo1SmFNX3RaS3pwV1BkVmZ0Z085ZnRsejhKWGsxMGduUU5XODZBZHQ2NnNLSFZPdTExMlNiVUNJS0FCbm12TXNfNzl0bE9ZV3V6WnpVYzRkMzZMWXh0aXpLNGdad3UtLUZ3VTRMZ1o?oc=5": {
+  "arquivo": "5625e304-Z085ZnRsejhKWGsxMGduUU5XODZBZHQ2NnNLSFZPdTExMlNiVUNJS0FCbm12TXNfNzl0bE9ZV3V6WnpVYzRkMzZMWXh0aXpLNGdad3UtLUZ3VTRMZ1o_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9876,6 +10556,11 @@
  },
  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOc2NLWWMyQUVqTVRaUkE1VU5xdEtpcUZINGNfVjRBbHM3RVptSXM1TzVKMTYtMjVHM0I0ZXNuWVJQdHdHdFZVVkxwekJrR2FzRmpZbnd5M1JZSXdvOGJkM2dyWmtqcmJCbjVPdkUwRzZFZGZMa19JZ1BSMGozd194NjVmMjFhNnNVR1AzVFNDSzhpNzVnYnQxcTFCekNIVFQxU1k5MVQ5NEVORHdXbG9qUDhiX29lakE?oc=5": {
   "arquivo": "b227b23a-WmtqcmJCbjVPdkUwRzZFZGZMa19JZ1BSMGozd194NjVmMjFhNnNVR1AzVFNDSzhpNzVnYnQxcTFCekNIVFQxU1k5MVQ5NEVORHdXbG9qUDhiX29lakE_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWldubVYzZHNhRjE4M0NsOVh4bHozWXI3cEIzRHI2QVlCY1B0VGt1Q1lCLUxBU0ZwSElJb2RiTlZicGR4TUhGRUtZRWRNSWdHVDdQczNCRDk1Yi1ZOGozTWZNWkJiZXdCTjFaekk2SnhXMm9FM2x4WU05ekNpbUxhTWpDaTVoQUd4N0hJa2h5enZUblhGbFpQX3lzVDZJMUdLVHNQdlpLZ3dQemdUa1FlN3dtRUNNVXdLUmc?oc=5": {
+  "arquivo": "7d104f13-ZXdCTjFaekk2SnhXMm9FM2x4WU05ekNpbUxhTWpDaTVoQUd4N0hJa2h5enZUblhGbFpQX3lzVDZJMUdLVHNQdlpLZ3dQemdUa1FlN3dtRUNNVXdLUmc_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9891,6 +10576,11 @@
  },
  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2R1cGEtWTRxTDhPSEJMOGptNzR1clhFaFBLbWxUTC12LXNBQjB3dG9KXzU0akQ4cDJ6RG1sc3VoNV9NMmtpWWhneGdoUi15ZEpsNURBMjJkNFFERVdINFJmNVR3SkI0ZmVUQzNCVDlHMG9ja0JFak9qa2ZwYUJqcFdNN0R1SFp4Vmw5YzhXd1pta1R6dE1vcU01MFk3c05JQkZPSUcxX0hhaTNvb3JRYTNEbDFuV2pKUGlj?oc=5": {
   "arquivo": "f53e47ec-kI0ZmVUQzNCVDlHMG9ja0JFak9qa2ZwYUJqcFdNN0R1SFp4Vmw5YzhXd1pta1R6dE1vcU01MFk3c05JQkZPSUcxX0hhaTNvb3JRYTNEbDFuV2pKUGlj_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeFBiTHJQV2dDMXI3dllTZmVhcGF3bXRuR0QtTzBJWkZOaGRwNk16ZXFSMUJzT1ZhNFhqTjR0YVU3NVc1UzZEYTlwVkExWjIxTXpoMi1VZThMUF92aEhfVWpHYklpX2RaWWlRN3I0ajlaRnl4WHVyYWpXcFVsQ2d1c2tDYmxtSVVyanpjb0xEQ1QwYWIybnRaZ24xUnNsZ0lPX2JPOUhSTU1LZmhwNDJDclZKdVdPa19hai0wSw?oc=5": {
+  "arquivo": "c5707c14-aWWlRN3I0ajlaRnl4WHVyYWpXcFVsQ2d1c2tDYmxtSVVyanpjb0xEQ1QwYWIybnRaZ24xUnNsZ0lPX2JPOUhSTU1LZmhwNDJDclZKdVdPa19hai0wSw_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -9924,6 +10614,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaXMySU9NYkp6cTFvY19ucGJqM0xQaW5nbUhyMG1JdWYzU3BjY2dyaDhicVI0QlpSY0Uxa0ZqQkZ3YXE5SlNEV0lfVzllMHA4LW4xQ2JZVVdlREJMX3JKd0pNQ3J5eksxTXc0azZwVUVyMGgyZDF1ckpmWnd2NE1CYk5zUTJjZl9RZmRnTGVNLUJ1d3paSEtmTEpTMGtncGdPcHVwWnZmdk5JRmlOZlplTW1MeHBfSzlfR2lpZ0F6MzZLZ1E1?oc=5": {
+  "arquivo": "bf35c5e2-UVyMGgyZDF1ckpmWnd2NE1CYk5zUTJjZl9RZmRnTGVNLUJ1d3paSEtmTEpTMGtncGdPcHVwWnZmdk5JRmlOZlplTW1MeHBfSzlfR2lpZ0F6MzZLZ1E1_oc_5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVUta1VaTkVCaVRKYWJ0cGUxOVhVaUliNUZuNVRfZnYyVDVIdkhkWTNkY0p3Tk9NekR3T3Njd1NWeVBHaGhwWDBybkJRQWVSX2lEcEtiOVhtYjVDS1RGZnhVQTN0RndYSk4wMElYeWVxWC1GT1hOZjlhYk5ZcVdOQl9Fcmp6YklYOUtoVjRfNHFDdThlSkIxUy1Jc1VZMjFoLUlDenVadEdTRHRqNk80N3VMTDUtT3JlLUN3WGtEbDZfRmFxb3c?oc=5": {
   "arquivo": "b41fc8c3-WC1GT1hOZjlhYk5ZcVdOQl9Fcmp6YklYOUtoVjRfNHFDdThlSkIxUy1Jc1VZMjFoLUlDenVadEdTRHRqNk80N3VMTDUtT3JlLUN3WGtEbDZfRmFxb3c_oc_5.html",
   "status": "adiado",
@@ -9944,8 +10639,8 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUno2WFd6bkZEWUNGRnZBVElTLXN4eFZaREtXS0FGUW5HcHByc1hGR1Z3OFhFTDJmUk84SmlkTlJFbEdEbEM2RWtvVmU1MU51MElQSW03WEp4Zlg4TVJpQjZlN3RMTE1sc2JJc0ZGZXNfaG13YmFzYVhucXZYX1ZfQVRXcUFYNnFWTEtZR3NMYVRvTjdvTTVnR3F1M0JfYlFib3FHbFIwS0pERmN1UUl2SU9FR3lHOUc3VkxLOWQxYzg3MFZadTNxWg?oc=5": {
-  "arquivo": "c9601333-3YmFzYVhucXZYX1ZfQVRXcUFYNnFWTEtZR3NMYVRvTjdvTTVnR3F1M0JfYlFib3FHbFIwS0pERmN1UUl2SU9FR3lHOUc3VkxLOWQxYzg3MFZadTNxWg_oc_5.html",
+ "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUVcxTnYtaVotNjlMaF9wZW1NS1FnR2JWR3c2STFLTmRVdlNEbkZ1UTNnaC03WkdvNWZhX1NCREtnVnZhZEszQU9PZmcwRWZRdU1XN1lrVldQQWVTdVNYZHhfX1dfdmpoQ2NFNU5aRDBfZ2pQV3RFQkxlN0FYZWJwMTdJTTVzSC12UElYUjBTS3NXaFNZTzR1UEZ1VW42MC1BUG9laWR5U3dlbDljNFpHdHlfV1Zhaml4QXpRTTJ5SlhaTl85M3hNd2ZfRW4?oc=5": {
+  "arquivo": "14aed2f9-QkxlN0FYZWJwMTdJTTVzSC12UElYUjBTS3NXaFNZTzR1UEZ1VW42MC1BUG9laWR5U3dlbDljNFpHdHlfV1Zhaml4QXpRTTJ5SlhaTl85M3hNd2ZfRW4_oc_5.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -10300,6 +10995,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Niter%C3%B3i": {
+  "arquivo": "99072e69-pt.wikipedia.org_wiki_Acad_C3_AAmicos_de_Niter_C3_B3i.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_de_Santa_Cruz": {
   "arquivo": "9c82af54-pt.wikipedia.org_wiki_Acad_C3_AAmicos_de_Santa_Cruz.html",
   "status": "adiado",
@@ -10330,8 +11030,18 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Ipiranga": {
+  "arquivo": "bd3923d0-pt.wikipedia.org_wiki_Acad_C3_AAmicos_do_Ipiranga.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Salgueiro": {
   "arquivo": "dfe54ac5-pt.wikipedia.org_wiki_Acad_C3_AAmicos_do_Salgueiro.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Acad%C3%AAmicos_do_Sossego": {
+  "arquivo": "ea38b483-pt.wikipedia.org_wiki_Acad_C3_AAmicos_do_Sossego.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -10345,6 +11055,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Alegria_da_Zona_Sul": {
+  "arquivo": "7f141b24-pt.wikipedia.org_wiki_Alegria_da_Zona_Sul.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Antigo_Egito": {
   "arquivo": "e20a8484-pt.wikipedia.org_wiki_Antigo_Egito.html",
   "data": "2026-12-21T06:31Z",
@@ -10353,6 +11068,11 @@
   "sha256": "370de21cc65ee673a76cf550330712cdd7ba5d01a3dad1112e90df7ec6c44df4",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://pt.wikipedia.org/wiki/Antigo_Egito"
+ },
+ "https://pt.wikipedia.org/wiki/Aprendizes_de_Lucas": {
+  "arquivo": "e995ad77-pt.wikipedia.org_wiki_Aprendizes_de_Lucas.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://pt.wikipedia.org/wiki/Arranco": {
   "arquivo": "d6c105b8-pt.wikipedia.org_wiki_Arranco.html",
@@ -10374,6 +11094,26 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Boi_da_Ilha_do_Governador": {
+  "arquivo": "9691bcc1-pt.wikipedia.org_wiki_Boi_da_Ilha_do_Governador.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Botafogo_Samba_Clube": {
+  "arquivo": "e2c79681-pt.wikipedia.org_wiki_Botafogo_Samba_Clube.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Cabe%C3%A7%C3%B5es_de_Vila_Prudente": {
+  "arquivo": "8dc26609-pt.wikipedia.org_wiki_Cabe_C3_A7_C3_B5es_de_Vila_Prudente.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Cachoeira_Imp%C3%A9rio_do_Samba": {
+  "arquivo": "2f71feb0-pt.wikipedia.org_wiki_Cachoeira_Imp_C3_A9rio_do_Samba.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Caju": {
   "arquivo": "4233fc4d-pt.wikipedia.org_wiki_Caju.html",
   "data": "2026-12-21T06:31Z",
@@ -10390,6 +11130,11 @@
  },
  "https://pt.wikipedia.org/wiki/Camisa_Verde_e_Branco": {
   "arquivo": "3dbf66e5-pt.wikipedia.org_wiki_Camisa_Verde_e_Branco.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Can%C3%A1rios_das_Laranjeiras": {
+  "arquivo": "a84ac2b9-pt.wikipedia.org_wiki_Can_C3_A1rios_das_Laranjeiras.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -10436,6 +11181,16 @@
   "status": "erro",
   "erro": "'ascii' codec can't encode character '\\xf4' in position 18: ordinal not in range(128)"
  },
+ "https://pt.wikipedia.org/wiki/Dif%C3%ADcil_%C3%89_o_Nome": {
+  "arquivo": "4aafb4bd-pt.wikipedia.org_wiki_Dif_C3_ADcil__C3_89_o_Nome.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Dom_Bosco_%28escola_de_samba%29": {
+  "arquivo": "e730a924-pt.wikipedia.org_wiki_Dom_Bosco__28escola_de_samba_29.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Drag%C3%B5es_da_Real_%28escola_de_samba%29": {
   "arquivo": "a563645e-pt.wikipedia.org_wiki_Drag_C3_B5es_da_Real__28escola_de_samba_29.html",
   "status": "adiado",
@@ -10479,13 +11234,33 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Falc%C3%A3o_do_Morro_Itaquerense": {
+  "arquivo": "424891a0-pt.wikipedia.org_wiki_Falc_C3_A3o_do_Morro_Itaquerense.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Flor_da_Vila_Dalila": {
   "arquivo": "144acf40-pt.wikipedia.org_wiki_Flor_da_Vila_Dalila.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Folha_Azul_dos_Marujos": {
+  "arquivo": "8026ee40-pt.wikipedia.org_wiki_Folha_Azul_dos_Marujos.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Foli%C3%B5es_de_Botafogo": {
+  "arquivo": "0f50d8ad-pt.wikipedia.org_wiki_Foli_C3_B5es_de_Botafogo.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Gavi%C3%B5es_da_Fiel": {
   "arquivo": "e74e5333-pt.wikipedia.org_wiki_Gavi_C3_B5es_da_Fiel.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Lapeano": {
+  "arquivo": "a8486742-pt.wikipedia.org_wiki_Imp_C3_A9rio_Lapeano.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -10501,6 +11276,11 @@
  },
  "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_de_Casa_Verde": {
   "arquivo": "65d232e4-pt.wikipedia.org_wiki_Imp_C3_A9rio_de_Casa_Verde.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_do_Cambuci": {
+  "arquivo": "9ecffd34-pt.wikipedia.org_wiki_Imp_C3_A9rio_do_Cambuci.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -10632,6 +11412,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Mocidade_Unida_da_Mooca": {
+  "arquivo": "ad8feefb-pt.wikipedia.org_wiki_Mocidade_Unida_da_Mooca.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Morro_da_Casa_Verde": {
   "arquivo": "b1ab2006-pt.wikipedia.org_wiki_Morro_da_Casa_Verde.html",
   "status": "adiado",
@@ -10657,8 +11442,28 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Paulistano_da_Gl%C3%B3ria": {
+  "arquivo": "5b333b9d-pt.wikipedia.org_wiki_Paulistano_da_Gl_C3_B3ria.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Portela_%28escola_de_samba%29": {
   "arquivo": "ebbb9273-pt.wikipedia.org_wiki_Portela__28escola_de_samba_29.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Pr%C3%ADncipe_Negro_%28escola_de_samba%29": {
+  "arquivo": "48747824-pt.wikipedia.org_wiki_Pr_C3_ADncipe_Negro__28escola_de_samba_29.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Primeira_da_Aclima%C3%A7%C3%A3o": {
+  "arquivo": "13263894-pt.wikipedia.org_wiki_Primeira_da_Aclima_C3_A7_C3_A3o.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Primeira_do_Itaim_Paulista": {
+  "arquivo": "bf643328-pt.wikipedia.org_wiki_Primeira_do_Itaim_Paulista.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -11194,6 +11999,16 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_2026"
  },
+ "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_São_Paulo_em_2012": {
+  "arquivo": "de4ab8db-pt.wikipedia.org_wiki_Resultados_do_Carnaval_de_S_o_Paulo_em_2012.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_São_Paulo_em_2019": {
+  "arquivo": "90e00c93-pt.wikipedia.org_wiki_Resultados_do_Carnaval_de_S_o_Paulo_em_2019.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1977": {
   "arquivo": "455e6701-pt.wikipedia.org_wiki_Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1977.html",
   "data": "2026-12-21T06:33Z",
@@ -11301,6 +12116,11 @@
   "sha256": "06174787a03eb924a020b0e13eb95ad10cabdfcc1a329e52848dc9d965d262bd",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1989"
+ },
+ "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1990": {
+  "arquivo": "60c5a102-pt.wikipedia.org_wiki_Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1990.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1991": {
   "arquivo": "6e7fc324-pt.wikipedia.org_wiki_Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1991.html",
@@ -11627,8 +12447,18 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Sereno_de_Campo_Grande": {
+  "arquivo": "90e5cc52-pt.wikipedia.org_wiki_Sereno_de_Campo_Grande.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Tom_Maior": {
   "arquivo": "a592b01e-pt.wikipedia.org_wiki_Tom_Maior.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Tradi%C3%A7%C3%A3o_%28escola_de_samba%29": {
+  "arquivo": "61791b29-pt.wikipedia.org_wiki_Tradi_C3_A7_C3_A3o__28escola_de_samba_29.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -11642,8 +12472,48 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Independente_da_Vila_Prudente": {
+  "arquivo": "7f36325e-pt.wikipedia.org_wiki_Uni_C3_A3o_Independente_da_Vila_Prudente.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Uni%C3%A3o_da_Ilha_do_Governador": {
   "arquivo": "6facba52-pt.wikipedia.org_wiki_Uni_C3_A3o_da_Ilha_do_Governador.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Uni%C3%A3o_de_Jacarepagu%C3%A1": {
+  "arquivo": "020583f8-pt.wikipedia.org_wiki_Uni_C3_A3o_de_Jacarepagu_C3_A1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Uni%C3%A3o_de_Maric%C3%A1": {
+  "arquivo": "b0acfec8-pt.wikipedia.org_wiki_Uni_C3_A3o_de_Maric_C3_A1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Uni%C3%A3o_de_Vaz_Lobo": {
+  "arquivo": "50c28aac-pt.wikipedia.org_wiki_Uni_C3_A3o_de_Vaz_Lobo.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Uni%C3%A3o_do_Parque_Acari": {
+  "arquivo": "a54b92c8-pt.wikipedia.org_wiki_Uni_C3_A3o_do_Parque_Acari.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Uni%C3%A3o_do_Parque_Curicica": {
+  "arquivo": "d5e83c9e-pt.wikipedia.org_wiki_Uni_C3_A3o_do_Parque_Curicica.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Unidos_da_Capela": {
+  "arquivo": "f74657aa-pt.wikipedia.org_wiki_Unidos_da_Capela.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Unidos_da_Piedade": {
+  "arquivo": "de3e4223-pt.wikipedia.org_wiki_Unidos_da_Piedade.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -11654,6 +12524,11 @@
  },
  "https://pt.wikipedia.org/wiki/Unidos_da_Tijuca": {
   "arquivo": "3cdb53d1-pt.wikipedia.org_wiki_Unidos_da_Tijuca.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Unidos_da_Vila_Santa_Tereza": {
+  "arquivo": "204b550f-pt.wikipedia.org_wiki_Unidos_da_Vila_Santa_Tereza.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -11687,13 +12562,28 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Unidos_de_Nil%C3%B3polis": {
+  "arquivo": "5fb8b71a-pt.wikipedia.org_wiki_Unidos_de_Nil_C3_B3polis.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Unidos_de_Padre_Miguel": {
   "arquivo": "b34f469a-pt.wikipedia.org_wiki_Unidos_de_Padre_Miguel.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Unidos_de_S%C3%A3o_Lucas": {
+  "arquivo": "cd88d8b4-pt.wikipedia.org_wiki_Unidos_de_S_C3_A3o_Lucas.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Unidos_de_S%C3%A3o_Miguel": {
   "arquivo": "b545d79a-pt.wikipedia.org_wiki_Unidos_de_S_C3_A3o_Miguel.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Unidos_de_Santa_B%C3%A1rbara": {
+  "arquivo": "b82d9339-pt.wikipedia.org_wiki_Unidos_de_Santa_B_C3_A1rbara.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -11712,6 +12602,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Unidos_do_Campinho": {
+  "arquivo": "d2f6a7fa-pt.wikipedia.org_wiki_Unidos_do_Campinho.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Unidos_do_Jacarezinho": {
   "arquivo": "17c6392e-pt.wikipedia.org_wiki_Unidos_do_Jacarezinho.html",
   "status": "adiado",
@@ -11724,6 +12619,11 @@
  },
  "https://pt.wikipedia.org/wiki/Unidos_do_Porto_da_Pedra": {
   "arquivo": "b4c45ee3-pt.wikipedia.org_wiki_Unidos_do_Porto_da_Pedra.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Unidos_do_Vale_Encantado": {
+  "arquivo": "c6c2c104-pt.wikipedia.org_wiki_Unidos_do_Vale_Encantado.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -12177,6 +13077,11 @@
   "arquivo": "e57bfa6b-sambaderaiz.org_albuns_clara-nacao-1982.html",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ "https://sasp.com.br/liga-sp-divulga-justificativas-do-carnaval-2019-e-nota-esclarecendo-que-os-jurados-cumpriram-rigorosamente-o-criterio-de-julgamento/": {
+  "arquivo": "9ba0b7b8-ulga-justificativas-do-carnaval-2019-e-nota-esclarecendo-que-os-jurados-cumpriram-rigorosamente-o-criterio-de-julgamento.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://schema.org": {
   "arquivo": "042224a3-schema.org.html",
@@ -12854,6 +13759,11 @@
   "sha256": "4a9897f54ccfa2c56f7dd775915a6ad895498dacc21ff4f94018739967be3617",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://srzd.com/blog/carnaval/sao-paulo/perola-negra-enredo-historia-povo-cigano/"
+ },
+ "https://srzd.com/blog/carnaval/sao-paulo/qual-o-seu-samba-preferido-no-acesso-1-do-carnaval-de-sp-2027/": {
+  "arquivo": "a052af4c-srzd.com_blog_carnaval_sao-paulo_qual-o-seu-samba-preferido-no-acesso-1-do-carnaval-de-sp-2027.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://srzd.com/blog/carnaval/sao-paulo/tom-maior-divulga-sinopse-logotipo-oficial-enredo-e-coisa-de-preto/": {
   "arquivo": "fabde18a-srzd.com_blog_carnaval_sao-paulo_tom-maior-divulga-sinopse-logotipo-oficial-enredo-e-coisa-de-preto.html",
@@ -13816,6 +14726,61 @@
  },
  "https://www.roqueboamorte.com/a-festa-dos-olhos-do-rei. Acesso em: [junho de 2025]": {
   "arquivo": "6b01e81a-www.roqueboamorte.com_a-festa-dos-olhos-do-rei._Acesso_em_junho_de_2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=cubango2022": {
+  "arquivo": "262c1a3c-www.sambariocarnaval.com_index.php_sambando_cubango2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=estacio2021": {
+  "arquivo": "fa76d672-www.sambariocarnaval.com_index.php_sambando_estacio2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=ilha2022": {
+  "arquivo": "79da4136-www.sambariocarnaval.com_index.php_sambando_ilha2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=imperio2021": {
+  "arquivo": "92c40eaf-www.sambariocarnaval.com_index.php_sambando_imperio2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=imperiodatijuca2021": {
+  "arquivo": "e7abc6cf-www.sambariocarnaval.com_index.php_sambando_imperiodatijuca2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=lins2021": {
+  "arquivo": "ccaff5e5-www.sambariocarnaval.com_index.php_sambando_lins2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=miguel2021": {
+  "arquivo": "1cf9a095-www.sambariocarnaval.com_index.php_sambando_miguel2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=miguel2024": {
+  "arquivo": "1d31c85e-www.sambariocarnaval.com_index.php_sambando_miguel2024.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=porto2022": {
+  "arquivo": "c29035f7-www.sambariocarnaval.com_index.php_sambando_porto2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=santacruz2022": {
+  "arquivo": "e67bdc55-www.sambariocarnaval.com_index.php_sambando_santacruz2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=vigario2021": {
+  "arquivo": "1dfaf2f3-www.sambariocarnaval.com_index.php_sambando_vigario2021.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
