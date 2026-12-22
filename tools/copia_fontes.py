@@ -5,7 +5,10 @@ Uso: python3 tools/copia_fontes.py <lote> <pasta_saida> [ja_salvos.txt]
 Grava os arquivos em <pasta_saida>/arquivos/ e o manifesto <pasta_saida>/<lote>.json
 ({url: {arquivo, bytes, sha256, tipo, status, data}}). Endereços que recusam acesso
 automatizado só são anotados como falha (nada de contornar bloqueio). Para fontes que saíram do ar
-(404, 410, domínio extinto), guarda a captura mais recente do Internet Archive, quando existe ("via": "wayback").
+(404, 410, domínio extinto) ou que o próprio site passou a servir vazias (0 byte), guarda a melhor captura
+do Internet Archive, quando existe ("via": "wayback").
+Continua de onde parou: o que já está em <pasta_saida>/arquivos/ e no manifesto anterior (docs/copias/<lote>.json)
+não é baixado de novo. TEMPO (minutos) limita a rodada, para dar tempo de enviar o que foi copiado.
 """
 import hashlib, json, os, re, sys, time, urllib.request, urllib.error, urllib.parse
 from datetime import datetime, timezone
@@ -63,42 +66,64 @@ def baixa(u, tentativas=4):
             time.sleep(10 * t)
 
 
+def valido(u, dados):
+    """arquivo vazio não é cópia; endereço .pdf tem de trazer um PDF"""
+    if not dados.strip(): return False
+    return not u.lower().split("?")[0].endswith(".pdf") or b"%PDF" in dados[:1024]
+
+
 def wayback(u):
-    """se a fonte saiu do ar, procura a captura mais recente no Internet Archive"""
+    """se a fonte saiu do ar, procura no Internet Archive a captura mais recente que não esteja vazia"""
     try:
-        api = "https://archive.org/wayback/available?url=" + urllib.parse.quote(u, safe="")
-        with urllib.request.urlopen(urllib.request.Request(api, headers=UA), timeout=60) as r:
-            snap = json.load(r).get("archived_snapshots", {}).get("closest") or {}
-        if not snap.get("available") or not str(snap.get("status", "")).startswith("2"): return None
-        ts = snap["timestamp"]
-        st, dados, tipo, final = baixa(f"https://web.archive.org/web/{ts}id_/{u}", 3)
-        return st, dados, tipo, final, ts
+        api = "https://web.archive.org/cdx/search/cdx?output=json&filter=statuscode:200&fl=timestamp,length&collapse=digest&limit=-15&url=" + urllib.parse.quote(u, safe="")
+        _, corpo, _, _ = baixa(api, 3)
+        caps = [c for c in json.loads(corpo or b"[]")[1:] if c[1].isdigit()]
     except Exception:
         return None
+    for ts, _ in sorted(caps, key=lambda c: (int(c[1]) > 1500, c[0]), reverse=True)[:4]:
+        try:
+            st, dados, tipo, final = baixa(f"https://web.archive.org/web/{ts}id_/{u}", 3)
+            if valido(u, dados): return st, dados, tipo, final, ts
+        except Exception:
+            continue
+    return None
 
 
 man, ult = {}, {}
+ANT = os.path.join(os.path.dirname(__file__), "..", "docs", "copias", f"{LOTE}.json")
+antes = json.load(open(ANT)) if os.path.exists(ANT) else {}
+FIM = time.time() + 60 * float(os.environ.get("TEMPO", 10**6))
+seguidas = {}  # falhas passageiras seguidas por site: depois de 8, o site fica para a próxima rodada
 for i, u in enumerate(urls, 1):
-    arq = nome(u)
+    arq = nome(u); a = antes.get(u, {})
+    cam = os.path.join(OUT, "arquivos", arq)
     if arq in JA:
-        man[u] = {"arquivo": arq, "status": "já salvo"}; continue
+        man[u] = a if a.get("bytes") else {"arquivo": arq, "status": "já salvo"}; continue
+    if a.get("status") == 200 and a.get("bytes") and os.path.exists(cam) and os.path.getsize(cam) == a["bytes"]:
+        man[u] = a; continue
+    host = u.split("/")[2]
+    if time.time() > FIM or seguidas.get(host, 0) >= 8:
+        man[u] = {"arquivo": arq, "status": a.get("status") if a.get("erro") else "adiado", "erro": a.get("erro") or "ficou para a próxima rodada"}; continue
     reg = {"arquivo": arq, "data": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
     res = None
     try:
-        res = baixa(u)
+        res = baixa(u, 2 if seguidas.get(host, 0) else 4); seguidas[host] = 0
+        if not res[1].strip(): res = None; reg.update(status="vazio", erro="o site devolve um arquivo vazio")
     except urllib.error.HTTPError as e:
         reg.update(status=e.code, erro=str(e.reason))
+        if e.code in TRANSIT: seguidas[host] = seguidas.get(host, 0) + 1
     except Exception as e:
         reg.update(status="erro", erro=str(e)[:200])
+        if "Name or service" not in str(e): seguidas[host] = seguidas.get(host, 0) + 1
     # só para fonte que saiu do ar (404, 410, domínio extinto); quem recusa robôs (403, 406, 451) fica como falha
-    fora_do_ar = reg.get("status") in (404, 410) or any(x in reg.get("erro", "") for x in ("Name or service not known", "No address associated"))
+    fora_do_ar = reg.get("status") in (404, 410, "vazio") or any(x in reg.get("erro", "") for x in ("Name or service not known", "No address associated"))
     if res is None and fora_do_ar:
         wb = wayback(u)
         if wb:
             res = wb[:4]; reg.update(via="wayback", captura=wb[4], erroOriginal=reg.pop("erro", ""), statusOriginal=reg.get("status"))
     if res:
         st, dados, tipo, final = res
-        open(os.path.join(OUT, "arquivos", arq), "wb").write(dados)
+        open(cam, "wb").write(dados)
         reg.update(status=st, bytes=len(dados), sha256=hashlib.sha256(dados).hexdigest(), tipo=tipo, final=final)
     man[u] = reg
     if i % 100 == 0: print(f"{i}/{len(urls)}", flush=True)

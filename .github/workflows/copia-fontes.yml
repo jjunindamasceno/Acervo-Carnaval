@@ -59,7 +59,17 @@ jobs:
             --notes "Cópia de segurança, para uso pessoal e acadêmico sem fins lucrativos, das fontes citadas no Acervo Carnaval. Os direitos pertencem aos autores e às instituições de origem (LIESA, Liga-SP, SASP, Galeria do Samba e outras). Rascunho privado: não é publicado."
           gh release view "$TAG" --json assets -q '.assets[].name' > ja.txt || true
           wc -l ja.txt
+      - name: Recuperar o que já foi copiado (páginas e áudios)
+        if: ${{ !startsWith(matrix.lote, 'pdf') }}
+        run: |
+          mkdir -p out/arquivos antes
+          if gh release download "$TAG" -p "$LOTE.tar.gz.part*" -D antes 2>/dev/null; then
+            cat antes/"$LOTE".tar.gz.part* | tar -xzf - -C out/arquivos && ls out/arquivos | wc -l
+          fi
+          rm -rf antes
       - name: Baixar
+        env:
+          TEMPO: "270"
         run: python3 tools/copia_fontes.py "$LOTE" out $([ "${LOTE#pdf}" != "$LOTE" ] && echo ja.txt)
       - name: Enviar
         run: |

@@ -2,7 +2,7 @@
 """Procura no Oasisbr (IBICT) teses, dissertações, TCCs e artigos sobre escolas de samba que ainda não estão
 na Academia. Uso: python3 tools/academia_coleta.py <saida.json>
 Grava candidatos com os metadados brutos (título, autores, orientador, data, instituição, resumo, links)."""
-import json, re, sys, time, unicodedata, urllib.parse, urllib.request
+import json, os, re, sys, time, unicodedata, urllib.parse, urllib.request
 UA = {"User-Agent": "AcervoCarnavalBot/1.0 (projeto academico sem fins lucrativos)"}
 API = "https://oasisbr.ibict.br/vufind/api/v1/"
 CONSULTAS = ['"escola de samba"', '"escolas de samba"', '"samba-enredo"', '"samba enredo"', '"sambas-enredo"', "carnavalesco desfile",
@@ -34,8 +34,12 @@ for c in CONSULTAS:
             pg += 1; time.sleep(0.5)
         time.sleep(0.5)
     print(c, len(achados), flush=True)
-saida = []
+json.dump(achados, open(sys.argv[1] + ".achados", "w"), ensure_ascii=False)
+PARCIAL = sys.argv[1] + ".parcial"   # grava aos poucos: se cair, a próxima rodada continua
+saida = json.load(open(PARCIAL)) if os.path.exists(PARCIAL) else []
+feitos = {r["id"] for r in saida}
 for i, (rid, fmt) in enumerate(achados.items()):
+    if rid in feitos: continue
     try: raw = get("record", id=rid, **{"field[]": "rawData"})["records"][0]["rawData"]
     except Exception as e: print("falhou", rid, e); continue
     def f(*ks):
@@ -50,7 +54,7 @@ for i, (rid, fmt) in enumerate(achados.items()):
                   "resumo": f("dc.description.abstract.por.fl_txt_mv", "dc.description.abstract.fl_txt_mv", "description"),
                   "fonte": raw.get("dc.source.none.fl_str_mv"), "url": (raw.get("url") or [None])[0],
                   "assuntos": raw.get("topic") or raw.get("dc.subject.por.fl_str_mv") or []})
-    if i % 25 == 0: print(i, len(achados), flush=True)
+    if i % 25 == 0: print(i, len(achados), flush=True); json.dump(saida, open(PARCIAL, "w"), ensure_ascii=False)
     time.sleep(0.3)
 json.dump(saida, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)
 print("candidatos:", len(saida))
