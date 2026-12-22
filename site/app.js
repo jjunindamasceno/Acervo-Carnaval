@@ -3309,6 +3309,8 @@ const ORDEM_TEMAS = ["claro", "leitura", "escuro"];
 /* tema escuro: versões claras dos escudos que somem no fundo preto */
 const ESCUDO_CLARO = { "fotos/mini/rj-viradouro.webp": "fotos/mini/rj-viradouro-claro.webp", "fotos/mini/sp-vai-vai.webp": "fotos/mini/sp-vai-vai-claro.webp", "fotos/mini/rj-beija-flor.webp": "fotos/mini/rj-beija-flor-claro.webp",
   "fotos/palpite/viradouro.webp": "fotos/palpite/viradouro-claro.webp", "fotos/acervo/vai-vai/escudo.webp": "fotos/acervo/vai-vai/escudo-claro.webp",
+  /* Inocentes: a pomba branca do recorte some no fundo preto; no escuro vai o escudo original numa bola branca */
+  "fotos/acervo/inocentes-de-belford-roxo/escudo.webp": "fotos/acervo/inocentes-de-belford-roxo/escudo-claro.webp",
   /* Beija-Flor: o escudo inteiro dentro de uma bola branca */
   "fotos/palpite/beija-flor.webp": "fotos/palpite/beija-flor-bola.webp" };
 function escudosTema(raiz) {
