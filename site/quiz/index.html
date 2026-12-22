@@ -131,6 +131,7 @@ ol.rank b{font-variant-numeric:tabular-nums;white-space:nowrap}
 .gain.zero{color:var(--mut);font-size:22px}
 .cur{background:var(--soft);border-radius:12px;padding:14px 16px;margin:14px 0}
 .cur small{display:block;color:var(--mut);margin-top:6px;font-size:.8rem}
+.cur-f{margin-top:8px;font-size:.8rem;color:var(--mut)}.cur-f summary{cursor:pointer;display:inline-block;padding:4px 0}
 blockquote.sin{margin:0 0 14px;background:var(--soft);border-left:4px solid var(--gold);padding:14px 18px;border-radius:0 12px 12px 0;font-family:var(--serif);font-style:italic;line-height:1.5}
 .mut{color:var(--mut)}.center{text-align:center}
 details{border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:10px 14px;margin:8px 0}
@@ -577,7 +578,7 @@ function updPergunta(rev) {
     const me = R.jogadores?.[pid], g = me?.ganho || 0;
     const vencedor = R.vencedor && R.jogadores?.[R.vencedor];
     $('#dyn').innerHTML = `<p class="status" id="cd"></p>${vencedor ? `<p class="meta">🏆 ${esc(vencedor.nome)} chegou a ${meta()} pontos!</p>` : ''}${me ? `<p class="gain ${g ? '' : 'zero'}" id="gain">${g ? '+' + (animado === R.idx ? g : 0) + ' pts' : mine ? 'Não foi dessa vez' : 'Sem resposta'}</p>` : ''}
-      <div class="cur"><b>Você sabia?</b> ${q.curiosidade ? esc(q.curiosidade) : `A resposta certa é <b>${esc(q.opcoes[q.correta])}</b>.`}${q.fonte ? `<small>Fonte: ${esc(q.fonte)}</small>` : ''}</div>
+      <div class="cur"><b>Você sabia?</b> ${q.curiosidade ? esc(q.curiosidade) : `A resposta certa é <b>${esc(q.opcoes[q.correta])}</b>.`}${q.fonte ? `<details class="cur-f"><summary>Fonte</summary>${esc(q.fonte)}</details>` : ''}</div>
       ${me ? (() => { const pr = R.prontos?.[R.idx] || {}, hum = ps.filter(p => !p.bot && p.on !== false), n = hum.filter(p => pr[p.id]).length;
         return pr[pid] ? `<p class="status">Pronto! Esperando os outros (${n}/${hum.length})…</p>` : `<button id="pr" class="prox" type="button">${acabou() ? 'Ver pódio' : 'Próxima'} ›</button><p class="mut center" style="font-size:14px">${n}/${hum.length} prontos. Passa sozinho quando todos tocarem em Próxima.</p>`; })() : ''}
       ${hostBox}`;

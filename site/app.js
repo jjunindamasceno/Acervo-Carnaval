@@ -86,11 +86,13 @@ const rotuloFonte = (u, fb) => /wikipedia\.org/.test(u || "") ? "Página na Wiki
 const livroUrl = (e, page) => e.livro.url && /web\.archive\.org/.test(e.livro.url) ? `${e.livro.url}#page=${page}` : (e.livro.url || e.livro.drive);
 const pdfLink = (esc_, page, label = "PDF original") => esc_.livro && page && (esc_.livro.url || esc_.livro.drive) ? `<a class="pill" href="${livroUrl(esc_, page)}" target="_blank" rel="noopener">${ICON.doc} Livro original · p. ${page}</a>` : esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${rotuloFonte(esc_.web.atual || esc_.web.escola, esc_.web.rotulo || "Página na LIESA")}</a>` :
   `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
+/* a fonte fica recolhida: só a palavra "Fonte"; o toque abre o detalhe */
+const fonteDobra = html => `<details class="fonte-d"><summary>Fonte</summary><p class="source">${html}</p></details>`;
 const source = (e, page, sec) => e.livro && page && !(e.web && sec && e.web.fontes && e.web.fontes[sec]) ?
-  `<p class="source">Fonte: ${esc(e.livro.editor || "LIESA")}, <em>${esc(e.livro.titulo || `Livro Abre-Alas ${anoNum(year)}`)}</em>, ${esc(e.nome)}, p. ${page} ${e.livro.digital ? "do PDF" : "do volume escaneado"}. ${esc(e.livro.nota || "")}${e.livro.url || e.livro.drive ? ` <a href="${livroUrl(e, page)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p>` : e.web && sec && e.web.fontes && e.web.fontes[sec] ?
-  `<p class="source">Fonte: ${esc(e.web.fontes[sec])}.${e.web.links && e.web.links[sec] ? ` <a href="${esc(e.web.links[sec])}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p>` : e.web ?
-  `<p class="source">Fonte: ${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p>` :
-  `<p class="source">Fonte: LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a> · <a href="${copiaIA(e.pdf)}#page=${page || e.paginaInicial}" target="_blank" rel="noopener" title="Se o site da LIESA estiver fora do ar">cópia no Internet Archive</a>.</p>`;
+  `<details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(e.livro.editor || "LIESA")}, <em>${esc(e.livro.titulo || `Livro Abre-Alas ${anoNum(year)}`)}</em>, ${esc(e.nome)}, p. ${page} ${e.livro.digital ? "do PDF" : "do volume escaneado"}. ${esc(e.livro.nota || "")}${e.livro.url || e.livro.drive ? ` <a href="${livroUrl(e, page)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p></details>` : e.web && sec && e.web.fontes && e.web.fontes[sec] ?
+  `<details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(e.web.fontes[sec])}.${e.web.links && e.web.links[sec] ? ` <a href="${esc(e.web.links[sec])}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p></details>` : e.web ?
+  `<details class="fonte-d"><summary>Fonte</summary><p class="source">${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p></details>` :
+  `<details class="fonte-d"><summary>Fonte</summary><p class="source">LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a> · <a href="${copiaIA(e.pdf)}#page=${page || e.paginaInicial}" target="_blank" rel="noopener" title="Se o site da LIESA estiver fora do ar">cópia no Internet Archive</a>.</p></details>`;
 /* cópia de segurança do PDF no Internet Archive (Wayback Machine): "2id_" abre a captura mais recente, com o arquivo original */
 const copiaIA = u => `https://web.archive.org/web/2id_/${u}`;
 
@@ -566,20 +568,24 @@ function albCapa(D, cid, tag, attr) {
   const L = ALB_LIVRO[cid], n = albVistos(D).filter(v => albCid(v.a) === cid).length, tot = Object.keys(D.anos).filter(a => albCid(a) === cid).reduce((s, a) => s + D.anos[a].length, 0);
   return `<${tag} class="alb-capa" ${attr} style="--capa:${L.cor}"><span class="alb-fio"><small>Meu álbum</small><svg viewBox="6 10 52 42" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${SELO_DESENHO[L.ico]}</g></svg><strong>${L.nome}</strong><em>${n.toLocaleString("pt-BR")} de ${tot.toLocaleString("pt-BR")} figurinhas</em><i class="alb-bar"><i style="width:${n ? Math.max(3, n / tot * 100) : 0}%"></i></i></span></${tag}>`;
 }
-/* pôster do ano: a campeã no quadro grande e as outras em fileiras sempre cheias (60 colunas; por: quadros por fileira) */
-function posterVaos(n, por) {
-  const grande = n >= 5 && n - 1 >= 2 * (por - 2), v = [];
-  let l = n;
-  if (grande) { v.push(120 / por); for (let i = 0; i < 2 * (por - 2); i++) v.push(60 / por); l -= v.length; }
+/* pôster do ano: campeãs em quadros grandes, todas do mesmo tamanho, e as outras em fileiras sempre cheias.
+   Grade de 60 colunas em que uma arte de c colunas ocupa c linhas; k: campeãs, por: quadros por fileira */
+function posterVaos(n, k, por) {
+  const N = 60 / por, v = [], r = n - k; let l = r, off = 0;
+  if (k === 1 && n < 5) k = 0;
+  const lado = k && 2 * k <= por && r >= 2 * (por - 2 * k);
+  if (lado) { for (let i = 0; i < k; i++) v.push([2 * N, 2 * N]); const t = 2 * (por - 2 * k); for (let i = 0; i < t; i++) v.push([N, N]); l -= t; }
+  else if (k === 1) return null;
+  else if (k) { const q = k === 4 && por === 3 ? 2 : k <= 3 ? k : por < 5 ? 3 : Math.min(k, 5), C = 60 / q; if (C <= N) return null; for (let i = 0; i < k; i++) v.push([C, C]); if (k % q) off = [k - k % q, (60 - k % q * C) / 2 + 1]; }
+  else l = n;
   const cheias = Math.floor(l / por), sobra = l % por, junta = sobra && sobra < por / 2 && cheias;  /* sobra pequena divide espaço com a fileira de cima */
   const filas = Array(junta ? cheias - 1 : cheias).fill(por);
   if (junta) { const t = por + sobra; filas.push(Math.ceil(t / 2), Math.floor(t / 2)); } else if (sobra) filas.push(sobra);
-  filas.forEach(q => { for (let i = 0; i < q; i++) v.push(60 / q); });
-  const estica = Math.max(1, ...filas.map(q => por / q));
-  return { v, grande, estica, por };
+  filas.forEach(q => { for (let i = 0; i < q; i++) v.push([60 / q, N]); });
+  return { v, k, off, estica: Math.max(1, ...filas.map(q => por / q)) };
 }
-/* no computador, o número de quadros por fileira que menos estica as artes */
-const posterLargo = n => [6, 5, 4, 3].map(p => posterVaos(n, p)).filter(x => x.grande || n < 5).sort((x, y) => x.estica - y.estica || y.por - x.por)[0] || posterVaos(n, 3);
+/* o número de quadros por fileira que menos estica as artes */
+const posterMelhor = (n, k, op) => op.map(p => posterVaos(n, k, p)).filter(Boolean).sort((x, y) => x.estica - y.estica)[0] || posterVaos(n, 0, 3);
 /* segurar para colar: o anel (ou a faixa do botão) enche em 0,7 s, o celular vibra e a figurinha entra; mexer o dedo ou rolar cancela */
 const SEGURA_MS = 700;
 function seguraPara(raiz, sel, faz) {
@@ -610,27 +616,38 @@ async function renderAlbum(sub) {
   app.innerHTML = `<div class="alb">
   <div class="crumbs"><a href="#/">Acervo</a> › ${cid ? `<a href="#/album">Meu álbum</a> › ${L.nome}` : "Meu álbum"}</div>
   <section class="alb-topo"><h1>${cid ? `Álbum ${L.do}` : "Meu álbum"}</h1><button type="button" class="alb-share" data-alb-share aria-label="Compartilhar os desfiles que eu vi" hidden>${ICON_SHARE}</button><p>${cid ? "Segure nas escolas que você viu desfilar." : "Cole os desfiles que você já viu, na avenida ou pela TV."}</p></section>
-  <dl class="cv-num alb-num"></dl>
+  ${cid ? "" : `<dl class="cv-num alb-num"></dl>`}
   <nav class="alb-abas" aria-label="Partes do álbum">${[["", "paginas", "Álbuns"], ["/figurinhas", "figurinhas", "Coladas"], ["/selos", "selos", "Selos"]].map(([h, k, t]) => `<a href="#/album${h}"${k === aba ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
   <div class="alb-corpo"></div>
-  <p class="alb-nota">Seu álbum fica guardado só neste aparelho. <a href="#/meus-dados">Salvar uma cópia</a></p></div>`;
+  <p class="alb-nota"${cid ? " hidden" : ""}>Seu álbum fica guardado só neste aparelho. <a href="#/meus-dados">Salvar uma cópia</a></p></div>`;
   const corpo = app.querySelector(".alb-corpo");
   const topo = async () => {
-    const vs = albVistos(D).filter(v => !cid || albCid(v.a) === cid), S = await calculaSelos(); if (!app.contains(corpo)) return;
-    const el = app.querySelector(".alb-num"), novo = [["Desfiles", vs.length], ["Carnavais", new Set(vs.map(v => v.a)).size], ["Escolas", new Set(vs.map(v => (SPde(v.a) ? "sp|" : "") + v.slug)).size], cid ? ["Completos", Object.keys(D.anos).filter(x => albCid(x) === cid && vistosDe(x) === D.anos[x].length).length] : ["Selos", `${S.filter(x => x.n >= x.meta).length}<small>/${S.length}</small>`]];
+    const vs = albVistos(D), S = await calculaSelos(); if (!app.contains(corpo)) return;
     app.querySelector("[data-alb-share]").hidden = !albVistos(D).length;
+    const el = app.querySelector(".alb-num"); if (!el) return; const novo = [["Desfiles", vs.length], ["Carnavais", new Set(vs.map(v => v.a)).size], ["Escolas", new Set(vs.map(v => (SPde(v.a) ? "sp|" : "") + v.slug)).size], ["Selos", `${S.filter(x => x.n >= x.meta).length}<small>/${S.length}</small>`]];
     el.innerHTML = novo.map(([t, n]) => `<div><dt>${t}</dt><dd>${n}</dd></div>`).join("");
   };
   const vistosDe = x => D.anos[x].filter(s => viDe(s, x).has(x)).length;
-  /* aba Páginas: divisão, década, ano e a página do carnaval */
+  /* a barra dos anos: corre para o lado (mais antigos à esquerda) e o ano que para no meio abre */
+  let calada = 0;  /* enquanto a própria página move a barra, ela não troca o ano */
   const nav = () => {
-    const p = albPre(a), anosC = chaves.filter(x => albPre(x) === p).map(x => +anoNum(x)), d = Math.floor(anoNum(a) / 10) * 10, tem = new Set(anosC);
-    const decs = [...new Set(anosC.map(x => Math.floor(x / 10) * 10))].sort((x, y) => x - y), i = decs.indexOf(d);
-    corpo.querySelector(".alb-nav").innerHTML = `
-      <div class="alb-comps">${ALB_COMP.filter(x => L.pre.includes(x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}">${n}</button>`).join("")}</div>
-      <div class="alb-dec"><button type="button" data-alb-ano="${i > 0 ? p + Math.max(...anosC.filter(x => x < d)) : ""}" ${i > 0 ? "" : "disabled"} data-fica aria-label="Década anterior">‹</button><b>Anos ${d < 2000 ? String(d).slice(2) : d}</b><button type="button" data-alb-ano="${i < decs.length - 1 ? p + Math.min(...anosC.filter(x => x >= d + 10)) : ""}" ${i < decs.length - 1 ? "" : "disabled"} data-fica aria-label="Próxima década">›</button></div>
-      <div class="alb-anos">${Array.from({ length: 10 }, (_, k) => d + k).map(x => { if (!tem.has(x)) return `<span>${x}</span>`; const n = vistosDe(p + x), t = D.anos[p + x].length;
-        return `<button type="button" data-alb-ano="${p + x}" aria-pressed="${p + x === a}" class="${n === t ? "cheio" : ""}" style="--p:${(n / t * 100).toFixed(0)}%" aria-label="${x}: ${n} de ${t}">${x}</button>`; }).join("")}</div>`;
+    const p = albPre(a), box = corpo.querySelector(".alb-anos"), tr = box.querySelector("div");
+    if (box.dataset.p !== p) { box.dataset.p = p; tr.innerHTML = chaves.filter(x => albPre(x) === p).sort().map(x => `<button type="button" data-alb-ano="${x}">${anoNum(x)}</button>`).join(""); }
+    tr.querySelectorAll("button").forEach(b => { const x = b.dataset.albAno, n = vistosDe(x); b.classList.toggle("tem", !!n); b.classList.toggle("cheio", n === D.anos[x].length); if (x === a) b.setAttribute("aria-current", "true"); else b.removeAttribute("aria-current"); });
+    const at = tr.querySelector("[aria-current]"), alvo = at.offsetLeft + at.offsetWidth / 2 - tr.clientWidth / 2;
+    if (Math.abs(tr.scrollLeft - alvo) > 3) { const perto = tr.dataset.ok && Math.abs(tr.scrollLeft - alvo) < 900 && !matchMedia("(prefers-reduced-motion:reduce)").matches; calada = Date.now() + (perto ? 700 : 200); tr.scrollTo({ left: alvo, behavior: perto ? "smooth" : "instant" }); }
+    tr.dataset.ok = 1;
+    const l = [...tr.children], k = l.indexOf(at); box.querySelector("[data-p='-1']").disabled = !k; box.querySelector("[data-p='1']").disabled = k === l.length - 1;
+  };
+  const passo = d => { const b = corpo.querySelector(".alb-anos [aria-current]"), v = b && (d < 0 ? b.previousElementSibling : b.nextElementSibling); if (v) vai(v.dataset.albAno); };
+  const ligaBarra = () => {
+    const tr = corpo.querySelector(".alb-anos div"); let tm = 0, dedo = false;
+    const meio = () => { const c = tr.scrollLeft + tr.clientWidth / 2; return [...tr.children].reduce((m, b) => Math.abs(b.offsetLeft + b.offsetWidth / 2 - c) < Math.abs(m.offsetLeft + m.offsetWidth / 2 - c) ? b : m); };
+    const parou = () => { if (dedo || Date.now() < calada || !corpo.isConnected) return; vai(meio().dataset.albAno); };
+    const espera = () => { clearTimeout(tm); tm = setTimeout(parou, 170); };
+    tr.addEventListener("scroll", espera, { passive: true });
+    tr.addEventListener("touchstart", () => { dedo = true; calada = 0; }, { passive: true });
+    ["touchend", "touchcancel"].forEach(e => tr.addEventListener(e, () => { dedo = false; espera(); }, { passive: true }));
   };
   const conta = () => { const n = vistosDe(a), t = D.anos[a].length, el = corpo.querySelector(".pt"); if (!el) return;
     el.querySelector("[role=status]").textContent = n === t ? "Página completa!" : `${n} de ${t} coladas`; el.classList.toggle("cheio", n === t);
@@ -640,20 +657,19 @@ async function renderAlbum(sub) {
     const pedido = a, [idx, cl] = await Promise.all([getJSON(`data/${a}/index.json`).catch(() => null), getJSON(`data/${a}/classificacao.json`).catch(() => ({}))]); if (pedido !== a || !corpo.isConnected) return;
     const ordem = idx ? idx.noites.flatMap(n => n.escolas) : [], nomes = Object.fromEntries(ordem.map(e => [e.slug, e.nome]));
     const slugs = ordem.length ? ordem.map(e => e.slug).filter(s => D.anos[a].includes(s)) : D.anos[a].slice();
-    const campea = s => { const h = D.linha(s, a); return !!(h && h.c); }, k0 = slugs.findIndex(campea); if (k0 > 0) slugs.unshift(...slugs.splice(k0, 1));
-    const p = albPre(a), c = ALB_COMP.find(x => x[0] === p), quadro = corpo.querySelector(".pt-cx"), velha = quadro.querySelector(".pt");
-    const anosC = chaves.filter(x => albPre(x) === p).sort(), k = anosC.indexOf(a), M = posterVaos(slugs.length, 3), G = posterLargo(slugs.length);
-    const nova = document.createElement("section"); nova.className = "pt alb-pag"; nova.style.cssText = `--capa:${L.cor};--pm:${M.por};--pg:${G.por}`;
-    nova.innerHTML = `<header><h2>${anoNum(a)}</h2><span>Carnaval ${L.do}<br>${c[2]}</span></header>
-      <div class="pt-g"><div class="pt-m">${slugs.map((s, i) => `<div class="pt-q${i ? "" : ` g1${M.grande ? " gm" : ""}${G.grande ? " gg" : ""}`}" style="--m:${M.v[i]};--g:${G.v[i]}">${albFig(D, s, a, viDe(s, a).has(a), nomes[s])}${campea(s) ? `<i class="pt-c" title="Campeã">${ICO_TROFEU}<span>Campeã</span></i>` : ""}</div>`).join("")}</div></div>
+    const campea = s => { const h = D.linha(s, a); return !!(h && h.c); }, ks = slugs.filter(campea).length; slugs.sort((x, y) => campea(y) - campea(x));
+    const p = albPre(a), quadro = corpo.querySelector(".pt-cx"), velha = quadro.querySelector(".pt");
+    const M = posterMelhor(slugs.length, ks, ks === 3 || ks > 4 ? [4] : [3]), G = posterMelhor(slugs.length, ks, ks > 3 ? [6] : [6, 5, 4, 3]);
+    const nova = document.createElement("section"); nova.className = "pt alb-pag"; nova.style.cssText = `--capa:${L.cor}`;
+    nova.innerHTML = `<header><h2>${anoNum(a)}</h2><div><span>Carnaval ${L.do}</span><nav aria-label="Divisão">${ALB_COMP.filter(x => L.pre.includes(x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}">${n}</button>`).join("")}</nav></div></header>
+      <div class="pt-g"><div class="pt-m">${slugs.map((s, i) => `<div class="pt-q${i < M.k && M.v[i][0] >= 30 ? " gm" : ""}${i < G.k && G.v[i][0] >= 20 ? " gg" : ""}${M.v[i][1] < 20 ? " mn" : ""}" style="--m:${M.v[i][0]};--mh:${M.v[i][1]};--g:${G.v[i][0]};--gh:${G.v[i][1]}${M.off && i === M.off[0] ? `;--mi:${M.off[1]}` : ""}">${albFig(D, s, a, viDe(s, a).has(a), nomes[s])}${campea(s) ? `<i class="pt-c" title="Campeã">${ICO_TROFEU}<span>Campeã</span></i>` : ""}</div>`).join("")}</div></div>
       <i class="alb-bar"><i></i></i><footer><span role="status"></span><span>Acervo Carnaval</span></footer>`;
-    corpo.querySelector(".alb-vira").innerHTML = [[anosC[k - 1], -1], [anosC[k + 1], 1]].map(([x, s]) => `<button type="button" data-alb-ano="${x || ""}"${x ? "" : " disabled"}>${x ? (s < 0 ? `‹ ${anoNum(x)}` : `${anoNum(x)} ›`) : s < 0 ? "Início" : "Fim"}</button>`).join(`<button type="button" data-alb-escolhe>Trocar ano</button>`);
-    corpo.querySelector(".pt-pe").innerHTML = `<button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a>`;
+    corpo.querySelector(".pt-pe").innerHTML = `<button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a><a href="#/album/${cid === "rj" ? "sp" : "rj"}">Ir para ${cid === "rj" ? "São Paulo" : "o Rio"}</a>`;
     if (velha) velha.replaceWith(nova); else quadro.append(nova);
     conta();
     if (sentido && nova.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) nova.animate([{ transform: `translateX(${sentido > 0 ? 36 : -36}px)`, opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2,.7,.3,1)" });
   };
-  const vai = x => { if (!D.anos[x] || x === a) return; const s = albPre(x) === albPre(a) ? anoNum(x) - anoNum(a) : 1; a = x; sessionStorage.setItem(chavePag, a); nav(); pagina(s); };
+  const vai = x => { if (!D.anos[x] || x === a) return; const s = albPre(x) === albPre(a) ? anoNum(x) - anoNum(a) : 1; a = x; sessionStorage.setItem(chavePag, a); nav(); pagina(s); const cx = corpo.querySelector(".pt-cx"); if (cx.getBoundingClientRect().top < 0) cx.scrollIntoView({ block: "start" }); };
   /* aba Coladas: todas as figurinhas da pessoa, por década */
   const coladas = () => {
     const vs = albVistos(D).sort((x, y) => anoNum(y.a) - anoNum(x.a) || D.nome(x.slug, x.a).localeCompare(D.nome(y.slug, y.a)));
@@ -666,13 +682,14 @@ async function renderAlbum(sub) {
   const estante = () => { corpo.innerHTML = `<div class="estante">${["rj", "sp"].map(c => albCapa(D, c, "a", `href="#/album/${c}"`)).join("")}</div>`; };
   if (aba === "paginas" && !cid) estante();
   else if (aba === "paginas") {
-    corpo.innerHTML = `<div class="pt-cx"></div><div class="alb-vira"></div><p class="pt-pe"></p><div class="alb-nav"></div><a class="alb-dica" href="#/album/${cid === "rj" ? "sp" : "rj"}"><b>Álbum ${ALB_LIVRO[cid === "rj" ? "sp" : "rj"].do}</b><span>Abrir o outro álbum →</span></a>`;
+    corpo.innerHTML = `<div class="pt-cx"></div><nav class="alb-anos" aria-label="Anos"><button type="button" data-p="-1" aria-label="Ano anterior">‹</button><div></div><button type="button" data-p="1" aria-label="Próximo ano">›</button></nav><p class="pt-pe"></p>`;
+    ligaBarra();
     nav(); await pagina();
     /* arrastar para o lado troca o ano */
     const lv = corpo.querySelector(".pt-cx"); let x0 = null, y0 = 0;
     lv.addEventListener("touchstart", ev => { x0 = ev.touches.length === 1 ? ev.touches[0].clientX : null; y0 = ev.touches[0].clientY; }, { passive: true });
     lv.addEventListener("touchend", ev => { if (x0 == null) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
-      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2.2) { const b = corpo.querySelectorAll(".alb-vira [data-alb-ano]")[dx < 0 ? 1 : 0]; if (b && !b.disabled) vai(b.dataset.albAno); } }, { passive: true }); }
+      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2.2) passo(dx < 0 ? 1 : -1); }, { passive: true }); }
   else if (aba === "figurinhas") coladas(); else await selos();
   await topo();
   /* chamada depois de qualquer marcação: nova figurinha entra com o gesto de colar */
@@ -688,8 +705,8 @@ async function renderAlbum(sub) {
     const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on), [data-alb-todas]");
     if (ev.target.closest("[data-alb-share]")) return albCompartilha(D, cid && aba === "paginas" ? a : null);
     if (cp) { const k = cp.dataset.albComp, igual = k + anoNum(a); vai(D.anos[igual] ? igual : ultimo(k)); }
-    else if (ev.target.closest("[data-alb-escolhe]")) corpo.querySelector(".alb-nav").scrollIntoView({ behavior: "smooth", block: "start" });
-    else if (an && an.dataset.albAno) { vai(an.dataset.albAno); const lv = corpo.querySelector(".pt-cx"); if (!("fica" in an.dataset) && lv.getBoundingClientRect().top < 0) lv.scrollIntoView({ block: "start" }); }
+    else if (ev.target.closest("[data-p]")) passo(+ev.target.closest("[data-p]").dataset.p);
+    else if (an) vai(an.dataset.albAno);
     /* toque rápido não cola: só avisa; teclado e leitor de tela (clique sem ponteiro) colam direto */
     else if (f) { if (ev.detail === 0) await cola(f); else dicaSegura(f); }
   };
@@ -1242,7 +1259,7 @@ async function renderAcademia() {
     <p>Defendeu um TCC, dissertação, tese ou publicou um artigo sobre carnaval ou escolas de samba? Envie os dados pelo formulário. Publicamos a ficha com o resumo e o link para o trabalho no repositório oficial, sempre com a sua autorização.</p>
     ${FORM_ACADEMIA ? `<a class="pill solid-acad" href="${FORM_ACADEMIA}" target="_blank" rel="noopener">Enviar meu trabalho ${ICO_EXT}</a>` : `<span class="pill" aria-disabled="true">Formulário em breve</span>`}
   </section>
-  <p class="fonte">${esc(ac.fonte)} Os textos dos resumos são dos próprios autores e pertencem a eles.</p>`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${esc(ac.fonte)} Os textos dos resumos são dos próprios autores e pertencem a eles.</p></details>`;
   const nav = app.querySelector(".acad-temas"), unisEl = app.querySelector(".acad-unis"), filtro = app.querySelector(".acad-filtro");
   nav.addEventListener("click", ev => {
     const b = ev.target.closest(".chip"); if (!b) return;
@@ -1301,7 +1318,7 @@ async function renderFicha(id) {
     <p class="ficha-acoes"><a class="pill solid-acad" href="${esc(w.url)}" target="_blank" rel="noopener">${w.soRegistro === "capes" ? "Ver na Plataforma Sucupira (CAPES)" : w.soRegistro ? "Ver o registro no Oasisbr" : art ? "Ler o artigo completo" : "Ler o trabalho completo"} ${ICO_EXT}</a></p>
     <h2 class="label ficha-label">Como citar (ABNT)</h2>
     <div class="abnt"><p>${ref.html}</p><button class="pill abnt-copia" type="button">${ICO_COPIA} <span>Copiar</span></button></div>
-    <p class="fonte">${w.soRegistro ? "Dados bibliográficos" : `Resumo e dados reproduzidos ${art ? "da revista" : `do repositório da ${esc(U.sigla)}`}, conferidos`} ${/oasisbr/.test(w.bdtd) ? `no <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Oasisbr (IBICT)</a>` : `na <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Biblioteca Digital Brasileira de Teses e Dissertações (IBICT)</a>`}. Todos os direitos pertencem ${/ e |;/.test(w.autor) ? "aos autores" : "a quem escreveu"}.</p>
+    <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${w.soRegistro ? "Dados bibliográficos" : `Resumo e dados reproduzidos ${art ? "da revista" : `do repositório da ${esc(U.sigla)}`}, conferidos`} ${/oasisbr/.test(w.bdtd) ? `no <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Oasisbr (IBICT)</a>` : `na <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Biblioteca Digital Brasileira de Teses e Dissertações (IBICT)</a>`}. Todos os direitos pertencem ${/ e |;/.test(w.autor) ? "aos autores" : "a quem escreveu"}.</p></details>
   </section>`;
   const bt = app.querySelector(".abnt-copia");
   bt.addEventListener("click", async () => {
@@ -1401,7 +1418,7 @@ async function renderYear(sim) {
         <span class="arrow" aria-hidden="true">→</span>
       </a></li>`; }).join("")}
       </ol>
-      ${n.pdf ? `<a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>` : `${n.aviso ? `<p class="source">${esc(n.aviso)}</p>` : ""}${n.pagina ? `<a class="pill sub-pdf" href="${n.pagina}" target="_blank" rel="noopener">${ICON.doc} ${/liesa\.org\.br/.test(n.pagina) ? `Escolas ${anoNum(year)} na LIESA` : rotuloFonte(n.pagina, "Fonte").replace("Página", "Ver")}</a>` : ""}`}
+      ${n.pdf ? `<a class="pill sub-pdf" href="${n.pdf}" target="_blank" rel="noopener">${ICON.doc} Livro da noite (${esc(n.nome.toLowerCase())})</a>` : `${n.aviso ? `<p class="source aviso">${esc(n.aviso)}</p>` : ""}${n.pagina ? `<a class="pill sub-pdf" href="${n.pagina}" target="_blank" rel="noopener">${ICON.doc} ${/liesa\.org\.br/.test(n.pagina) ? `Escolas ${anoNum(year)} na LIESA` : rotuloFonte(n.pagina, "Fonte").replace("Página", "Ver")}</a>` : ""}`}
       </div>
     </details>`).join("")}
   </section>
@@ -1709,7 +1726,7 @@ function classifSimplesHTML(cl, idx, fotos) {
       ${c.pos === 1 ? `<span class="r-marca champ" title="Campeã">${ICO_TROFEU}<span class="sr">Campeã</span></span>` : `<span class="r-marca"></span>`}
     </a></li>`; }).join("")}
     </ol>
-    ${cl._fonte ? `<p class="source">${esc(cl._fonte)}</p>` : ""}
+    ${cl._fonte ? `<details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(cl._fonte)}</p></details>` : ""}
   </section>`;
 }
 
@@ -1843,14 +1860,14 @@ function resultadoHTML(ap0, idx, fotos) {
     ${ap0.julgadores ? `<details class="sub">
       <summary><span class="sub-tit"><strong>Julgadores</strong><span>Quem julgou cada quesito</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
       <div class="sub-corpo"><dl class="julg">${ap0.julgadores.map(([q, ns]) => `<div><dt>${esc(q)}</dt><dd>${ns.map(esc).join(", ")}</dd></div>`).join("")}</dl>
-      <p class="notas-leg">Nomes: <a href="${esc(ap0.julgadoresFonte[1])}" target="_blank" rel="noopener">${esc(ap0.julgadoresFonte[0])}</a>.</p></div>
+      ${fonteDobra(`<a href="${esc(ap0.julgadoresFonte[1])}" target="_blank" rel="noopener">${esc(ap0.julgadoresFonte[0])}</a>.`)}</div>
     </details>` : ""}
     ${ap0.semOrdem ? `<p class="notas-leg">Sem gráfico: a fonte não informa a ordem em que os quesitos foram lidos.</p>` : ap.porDia ? "" : `<h3 class="sub-h">Gráfico</h3>
     <p class="small-lead">Posição de cada escola depois de cada quesito lido, na ordem da leitura. Toque numa escola para destacar a trajetória dela.</p>
     <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${nq}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
     <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>
     <p class="bump-resumo" aria-live="polite"></p>`}
-    <p class="fonte">Fonte: ${ap.mapaNome ? `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">${esc(ap.mapaNome)}</a>${ap.oficial ? `, com totais conferidos na <a href="${esc(ap.oficial)}" target="_blank" rel="noopener">classificação oficial da LIESA</a>` : ", com totais conferidos com a classificação do acervo"}` : `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>`}.</p>
+    <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${ap.mapaNome ? `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">${esc(ap.mapaNome)}</a>${ap.oficial ? `, com totais conferidos na <a href="${esc(ap.oficial)}" target="_blank" rel="noopener">classificação oficial da LIESA</a>` : ", com totais conferidos com a classificação do acervo"}` : `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>`}.</p></details>
   </section>`;
 }
 
@@ -1884,7 +1901,7 @@ async function renderIdades(cid, eu) {
     <nav class="alb-abas id-abas" aria-label="Carnaval">${[["rj", "Rio de Janeiro"], ["sp", "São Paulo"]].map(([c, t]) => `<a href="#/idades/${c}"${c === cid ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
     <ol class="ranking ids">${todas.map((x, i) => { const e = D.escudo(x.s, cid === "sp" ? "sp-0" : "0");
       return `<li><a class="r-row${x.s === eu ? " eu" : ""}" href="#/escola/${x.s}/${cid}" style="--sc1:${x.cor}"><span class="r-pos">${i + 1}º</span>${e ? `<img class="t-escudo" src="${esc(e)}" alt="" loading="lazy" decoding="async">` : `<span class="t-escudo"></span>`}<span class="r-nome"><strong>${esc(x.n)}</strong><span>${x.data}</span></span><span class="id-anos"><b>${x.idade}</b> anos</span></a></li>`; }).join("")}</ol>
-    <p class="fonte">Datas de fundação: Wikipédia. A idade conta os anos completos até hoje, a partir da data que cada escola adota; algumas começaram como bloco ou cordão, como a Portela (1923) e a Vai-Vai (1930). Entram todas as escolas do acervo com data confirmada, de qualquer grupo; algumas já não desfilam.${cid === "rj" ? " Aprendizes de Lucas e Unidos da Capela não aparecem porque se uniram em 1966 e formaram a Unidos de Lucas." : ""}${sem.length ? ` Sem data confirmada: ${esc(sem.join(", "))}.` : ""}</p>`;
+    <details class="fonte-d"><summary>Fonte</summary><p class="fonte">Datas de fundação: Wikipédia. A idade conta os anos completos até hoje, a partir da data que cada escola adota; algumas começaram como bloco ou cordão, como a Portela (1923) e a Vai-Vai (1930). Entram todas as escolas do acervo com data confirmada, de qualquer grupo; algumas já não desfilam.${cid === "rj" ? " Aprendizes de Lucas e Unidos da Capela não aparecem porque se uniram em 1966 e formaram a Unidos de Lucas." : ""}${sem.length ? ` Sem data confirmada: ${esc(sem.join(", "))}.` : ""}</p></details>`;
   window.scrollTo(0, 0);
 }
 async function renderTitulos(slug, anos, cid) {
@@ -1957,7 +1974,7 @@ async function renderTitulos(slug, anos, cid) {
   ${historicoHTML(slug, (hist[slug] || {}).l || [], cor, anos)}
   </div>
   ${desfilouNoAno ? `<p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${anoNum(year)}</a></p>` : ""}
-  <p class="fonte">${SP ? `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p>` : `Fonte: <a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p>`}`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${SP ? `<a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p></details>` : `<a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p></details>`}`;
   app.onclick = ev => { const b = ev.target.closest("[data-vis]"); if (!b) return;
     app.querySelectorAll("[data-vis]").forEach(x => x.setAttribute("aria-pressed", x === b));
     ["art", "tit", "des"].forEach(v => { const el = app.querySelector(".vis-" + v); if (el) el.hidden = b.dataset.vis !== v; });
@@ -2064,7 +2081,7 @@ const AUDIO_CDN = "https://acervo-carnaval-audio.pages.dev/";
 // dado preenchido a partir de outra fonte (ex.: verbete da Wikipédia): mostra de onde veio
 const fonteCampo = (e, campo) => {
   const f = (e.fontesCampos || {})[campo];
-  return f ? ` <a class="dd-fonte" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.nome || "Fonte")}${f.nota ? " · " + esc(f.nota) : ""}">${esc(f.rotulo || "fonte")}</a>` : "";
+  return f ? ` <a class="dd-fonte" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.nome || "Fonte")}${f.nota ? " · " + esc(f.nota) : ""}" aria-label="Fonte: ${esc(f.nome || f.rotulo || "abrir")}">fonte</a>` : "";
 };
 const MANUAL_2026 = "https://liesa.org.br/downloads/carnaval/Manual-do-Julgador-Carnaval-2026.pdf";
 /* critérios do Manual do Julgador LIESA 2026 (fls. 52–66), resumidos; peso = valor máximo do subquesito (o mínimo é 90% dele) */
@@ -2107,7 +2124,7 @@ async function renderJulgamento(aba = "hoje") {
   clearSchoolColors();
   const ABAS = [["hoje", "Hoje"], ["quesitos", "Quesitos"], ["antes", "Antigamente"], ["empates", "Empates"]];
   if (!ABAS.some(([k]) => k === aba)) aba = "hoje";
-  const fonte = t => `<p class="tj-leg jg-fonte">${t}</p>`;
+  const fonte = t => fonteDobra(t.replace(/^Fontes?: (.)/, (_, c) => c.toUpperCase()));
 
   /* --- hoje --- */
   const empate26 = Object.entries(cl26).filter(([k, v]) => !k.startsWith("_") && v.desempate).sort((a, b) => a[1].pos - b[1].pos);
@@ -2555,7 +2572,7 @@ async function renderEstatisticas() {
   <h1 class="est-tit">Quem mais venceu</h1>
   <p class="lead">Títulos de cada escola na primeira divisão. Toque numa escola para ver os anos e os enredos.</p>
   ${bloco("rj", "Rio de Janeiro")}${bloco("sp", "São Paulo")}
-  <p class="fonte">Fonte: Wikipédia, listas de campeãs do carnaval do <a href="${esc(est.rj.fonteUrl)}" target="_blank" rel="noopener">Rio de Janeiro</a> e de <a href="${esc(est.sp.fonteUrl)}" target="_blank" rel="noopener">São Paulo</a>, com base em Galeria do Samba e Sambario. Títulos divididos contam para cada campeã.</p>`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="fonte">Wikipédia, listas de campeãs do carnaval do <a href="${esc(est.rj.fonteUrl)}" target="_blank" rel="noopener">Rio de Janeiro</a> e de <a href="${esc(est.sp.fonteUrl)}" target="_blank" rel="noopener">São Paulo</a>, com base em Galeria do Samba e Sambario. Títulos divididos contam para cada campeã.</p></details>`;
   window.scrollTo(0, 0);
 }
 
@@ -2741,7 +2758,7 @@ function aoVivoHTML(av, idx, fotos, sim) {
     <p class="av-etapa" aria-live="polite">${etapa}</p>
     <ol class="ranking">${linhas}</ol>
     ${grafico}
-    <p class="fonte">${sim ? `Simulação com as notas reais da apuração de ${anoNum(year)}, lidas uma escola por vez. ` : ""}${av.fonte ? `Fonte: ${esc(av.fonte)}. ` : ""}A classificação considera os quesitos já lidos por inteiro. O resultado oficial é o mapa de notas da liga.</p>
+    <p class="fonte">${sim ? `Simulação com as notas reais da apuração de ${anoNum(year)}, lidas uma escola por vez. ` : ""}A classificação considera os quesitos já lidos por inteiro. O resultado oficial é o mapa de notas da liga.</p>${av.fonte ? fonteDobra(esc(av.fonte) + ".") : ""}
   </section>`;
 }
 /* liga a seção ao vivo: desenha, anima só o trecho novo e busca atualizações */
@@ -2997,7 +3014,7 @@ async function renderPessoa(tipo, s, fEsc, fSp) {
   <h2 class="hc-tit">${filtro ? `Carnavais na <a href="#/escola/${l[0].slug}${SPde(l[0].a) ? "/sp" : ""}">${esc(nomeEsc)}</a>` : "Todos os carnavais no acervo"}</h2>
   ${filtro ? "" : `<p class="small-lead">Do mais recente ao mais antigo, com a colocação quando a apuração está no acervo.</p>`}
   <div class="hc cv-lista">${Object.keys(dec).sort((a, b) => b - a).map((k, i) => `<details class="hc-dec"${i < 2 ? " open" : ""}><summary><span>Anos ${k}</span><span class="hc-n">${dec[k].length}</span></summary><ol class="hc-lista">${dec[k].map(linha).join("")}</ol></details>`).join("")}</div>
-  <p class="fonte">Fonte: ${T.fonte} (Livros Abre-Alas da LIESA, LIESA Memória, Galeria do Samba e Wikipédia, conforme o ano). Grafias diferentes do mesmo nome foram unificadas; nomes iguais de pessoas diferentes podem aparecer juntos.</p>`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${T.fonte} (Livros Abre-Alas da LIESA, LIESA Memória, Galeria do Samba e Wikipédia, conforme o ano). Grafias diferentes do mesmo nome foram unificadas; nomes iguais de pessoas diferentes podem aparecer juntos.</p></details>`;
   window.scrollTo(0, 0);
 }
 async function renderPessoas(tipo) {
@@ -3303,7 +3320,7 @@ function pSamba(e) {
   <div class="samba-wrap">
     <div>
       <div class="lyrics">${s.letra.length ? versosLetra(s.letra).map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>${!s.letra.length && e.web ? colabBox(e, "a letra do samba") : ""}${s.letra.length >= 4 && !s.letra.some(l => !l.trim() || l.includes("\n")) ? `<p class="estrofe-pede">As fontes deste samba não marcam a divisão em estrofes. Conhece a divisão certa? <a href="${linkEnvio(e)}" target="_blank" rel="noopener">Sugira aqui</a>.</p>` : ""}
-      ${!s.letra.length ? "" : s.fonteLetra ? `<p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}</p>` : `<p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}</p>`}
+      ${!s.letra.length ? "" : s.fonteLetra ? `<details class="fonte-d"><summary>Fonte</summary><p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}</p></details>` : `<details class="fonte-d"><summary>Fonte</summary><p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}</p></details>`}
     </div>
     <div>
       <div class="listen-box">
@@ -3361,17 +3378,17 @@ function pJurados(e) {
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
   <p class="lead small-lead">Em São Paulo, a Liga-SP publica um arquivo por escola, com as justificativas de todos os julgadores em todos os quesitos.</p>
   ${u ? `<div class="jurados"><a class="jurado" href="${esc(u)}" target="_blank" rel="noopener"><span class="j-k">Todos os quesitos</span><strong>${esc(e.nome)}</strong><span class="j-go">Ver justificativas ${ICON.doc}</span></a></div>` : `<p class="empty">A Liga-SP não publicou as justificativas desta escola.</p>`}
-  <p class="source">Fonte: ${esc(J._fonte)}. <a href="${esc(J.pagina)}" target="_blank" rel="noopener">Página da Liga-SP</a>.${J._nota ? ` ${esc(J._nota)}` : ""}</p>`; }
+  <details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(J._fonte)}. <a href="${esc(J.pagina)}" target="_blank" rel="noopener">Página da Liga-SP</a>.${J._nota ? ` ${esc(J._nota)}` : ""}</p></details>`; }
   if (!J || (e.noiteIdx < 0 && J.quesitos.some(q => q.jurados.some(j => j.paginas)))) return `<p class="empty">Justificativas dos jurados ainda não disponíveis para este ano.</p>`;
   if (!J.quesitos.length) return `
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
   <p class="lead small-lead">${esc(J._nota)}</p>
   ${J.pagina ? `<div class="actions-row"><a class="pill" href="${esc(J.pagina)}" target="_blank" rel="noopener">${ICON.doc} ${esc(J.paginaNome)}</a></div>` : ""}
-  <p class="source">Fonte: ${esc(J._fonte)}.</p>`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(J._fonte)}.</p></details>`;
   const par = J.umaPagina ? e.ordem - 1 : Math.floor((e.ordem - 1) / 2), semArq = J.quesitos.every(q => q.jurados.every(j => j.indisponivel));
   return `
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
-  <p class="lead small-lead">${semArq && J._nota ? esc(J._nota) : `As justificativas são manuscritas pelos julgadores e publicadas pela ${esc(J.entidade || "LIESA")}. ${J.quesitos.some(q => q.jurados.some(j => j.paginas)) ? "Cada botão abre o PDF oficial do jurado direto na página desta escola." : "Cada botão abre o PDF oficial do jurado, com as justificativas de todas as escolas na ordem dos desfiles."}${J.quesitos.reduce((n, q) => n + q.jurados.length, 0) < 20 ? " A LIESA só disponibiliza parte das justificativas deste ano." : ""}${J.quesitos.some(q => q.jurados.some(j => j.indisponivel)) ? ` ${J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0)} arquivos deste ano estão ${J.quesitos.some(q => q.jurados.some(j => j.indisponivel === "404")) ? "fora do ar" : "vazios"} no próprio site da ${esc(J.entidade || "LIESA")} e aparecem desativados.` : ""}${J._nota ? ` ${esc(J._nota)}` : ""}`}</p>
+  <p class="lead small-lead">${semArq && J._nota ? esc(J._nota) : `As justificativas são manuscritas pelos julgadores e publicadas pela ${esc(J.entidade || "LIESA")}. ${J.quesitos.some(q => q.jurados.some(j => j.paginas)) ? "Cada botão abre o PDF oficial do jurado direto na página desta escola." : "Cada botão abre o PDF oficial do jurado, com as justificativas de todas as escolas na ordem dos desfiles."}${J.quesitos.reduce((n, q) => n + q.jurados.length, 0) < 20 ? " A LIESA só disponibiliza parte das justificativas deste ano." : ""}${J.quesitos.some(q => q.jurados.some(j => j.indisponivel)) ? ` ${(n => n === 1 ? "Um arquivo deste ano está" : `${n} arquivos deste ano estão`)(J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0))} ${J.quesitos.some(q => q.jurados.some(j => j.indisponivel === "404")) ? "fora do ar" : J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0) === 1 ? "vazio" : "vazios"} no próprio site da ${esc(J.entidade || "LIESA")} e aparecem desativados.` : ""}${J._nota ? ` ${esc(J._nota)}` : ""}`}</p>
   <div class="quesitos">
     ${J.quesitos.map(q => `
     <section class="quesito">
@@ -3393,7 +3410,7 @@ function pJurados(e) {
     ${J.mapa ? `<a class="pill" href="${J.mapa}" target="_blank" rel="noopener">${ICON.doc} Mapa geral de notas</a>` : ""}
     <a class="pill" href="${J.pagina}" target="_blank" rel="noopener">${esc(J.paginaNome || "Página oficial da LIESA")}</a>
   </div>
-  <p class="source">Fonte: ${esc(J.entidade || "LIESA")} – Justificativas dos julgadores, Carnaval ${anoNum(year)}. ${semArq ? "" : `Os PDFs abrem no site oficial da ${esc(J.entidade || "LIESA")}.`}${/CARNAVALESCO/.test(J._fonte || "") ? " Endereços reunidos pelo CARNAVALESCO." : ""}</p>`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(J.entidade || "LIESA")} – Justificativas dos julgadores, Carnaval ${anoNum(year)}. ${semArq ? "" : `Os PDFs abrem no site oficial da ${esc(J.entidade || "LIESA")}.`}${/CARNAVALESCO/.test(J._fonte || "") ? " Endereços reunidos pelo CARNAVALESCO." : ""}</p></details>`;
 }
 function pPesquisa(e) {
   return `
