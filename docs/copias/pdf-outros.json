@@ -9,13 +9,13 @@
  },
  "http://bib.pucminas.br/teses/ComunicacaoSocial_AndreViannaMaricato_18956.pdf": {
   "arquivo": "3cabbecb-bib.pucminas.br_teses_ComunicacaoSocial_AndreViannaMaricato_18956.pdf",
-  "data": "2026-12-22T08:42Z",
+  "data": "2026-12-22T13:16Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://biblioteca.cmseixal.pt/Documentao/Servi%C3%A7os/Espa%C3%A7o%20Jovem/Teatro%20de%20Sombras.pdf": {
   "arquivo": "6de0a1d4-biblioteca.cmseixal.pt_Documentao_Servi_C3_A7os_Espa_C3_A7o_20Jovem_Teatro_20de_20Sombras.pdf",
-  "data": "2026-12-22T08:51Z",
+  "data": "2026-12-22T13:25Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
@@ -46,651 +46,413 @@
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ALEXANDRE-GON%C3%87ALVES.pdf": {
   "arquivo": "f42a4508-lierj.com.br_wp-content_uploads_2019_02_ALEXANDRE-GON_C3_87ALVES.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12118,
-  "sha256": "98f86a1452cca202c05e8e7d331cff63cde6004961e20018b15c5c35844e3c22",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ALEXANDRE-GON%C3%87ALVES.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ALINE-LIMA.pdf": {
   "arquivo": "0c007016-lierj.com.br_wp-content_uploads_2019_02_ALINE-LIMA.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12060,
-  "sha256": "b82b87171cba5e338f950a847fea5e390e53187ccf9732f40c9aad2974e495fa",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ALINE-LIMA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ANDR%C3%89-BONATTE.pdf": {
   "arquivo": "94b641cc-lierj.com.br_wp-content_uploads_2019_02_ANDR_C3_89-BONATTE.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12072,
-  "sha256": "383528675f35e66167d9af208a885c8649bbd2dafe49b375d346aa6e2a60f7c4",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ANDR%C3%89-BONATTE.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ANDR%C3%89-CAMARGO.pdf": {
   "arquivo": "1ccad0d9-lierj.com.br_wp-content_uploads_2019_02_ANDR_C3_89-CAMARGO.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12092,
-  "sha256": "f7a1126e929ad1b698a9ddde5c415ee52aab8db542ce3e7d38b5d3cb481d5fc1",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ANDR%C3%89-CAMARGO.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ANDR%C3%89-PEREIRA.pdf": {
   "arquivo": "7fdbb79f-lierj.com.br_wp-content_uploads_2019_02_ANDR_C3_89-PEREIRA.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12046,
-  "sha256": "745d0c74e9b17d1ba1488b755bb2c8e3cbd552e5e22d296ee2af970febbaf274",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ANDR%C3%89-PEREIRA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ANDREZZA-CUNHA.pdf": {
   "arquivo": "80152782-lierj.com.br_wp-content_uploads_2019_02_ANDREZZA-CUNHA.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12033,
-  "sha256": "4c780bd50236c79e9d937aa752b6236f1b4ae31301b0614a187e038811091be2",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ANDREZZA-CUNHA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ANG%C3%89LICA-LESSA.pdf": {
   "arquivo": "7f3edbf2-lierj.com.br_wp-content_uploads_2019_02_ANG_C3_89LICA-LESSA.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12087,
-  "sha256": "757650bf539d8f4371d9725fab033bb4eaa5518927766a33550a5f7fe9d8be51",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ANG%C3%89LICA-LESSA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/CARLOS-FRAGA.pdf": {
   "arquivo": "5bd21893-lierj.com.br_wp-content_uploads_2019_02_CARLOS-FRAGA.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12012,
-  "sha256": "05a2d121d3e131059da3f0727576cf0554525014e4aade4d8bd26cacf62f76a5",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/CARLOS-FRAGA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/EDIMAR-SILVA.pdf": {
   "arquivo": "cb6cb8c2-lierj.com.br_wp-content_uploads_2019_02_EDIMAR-SILVA.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12113,
-  "sha256": "0a98a956fa0e448062117817eb5892a2fe94043cc1c1a3c2011a5c4757db67d6",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/EDIMAR-SILVA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/F%C3%81BIO-CANEJO.pdf": {
   "arquivo": "da90fa4e-lierj.com.br_wp-content_uploads_2019_02_F_C3_81BIO-CANEJO.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12095,
-  "sha256": "66411c21c14992fd221853154077ee9a20b7ede02a1d20794df2d431823ddc46",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/F%C3%81BIO-CANEJO.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/FL%C3%81VIO-FREIRE-XAVIER.pdf": {
   "arquivo": "6d60535c-lierj.com.br_wp-content_uploads_2019_02_FL_C3_81VIO-FREIRE-XAVIER.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12169,
-  "sha256": "4d8cb0b844c325c4b1cc316841defc8ae0b7bda3ee77278222c421c90baa785e",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/FL%C3%81VIO-FREIRE-XAVIER.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/GILMAR-OLIVEIRA.pdf": {
   "arquivo": "390a72b4-lierj.com.br_wp-content_uploads_2019_02_GILMAR-OLIVEIRA.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12043,
-  "sha256": "2bf0fd252861e2fd21dacbda8eefbb74d475d1bf79ad0c69856eebcae013cbc9",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/GILMAR-OLIVEIRA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/GUSTAVO-LUIZ.pdf": {
   "arquivo": "9067a0bb-lierj.com.br_wp-content_uploads_2019_02_GUSTAVO-LUIZ.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12052,
-  "sha256": "2bfb166e3e5fd1ed0494fc80e5d56c2cf807cebf94ca3b73fe821758531dd7bc",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/GUSTAVO-LUIZ.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/IRENE-ORAZEM.pdf": {
   "arquivo": "f122be82-lierj.com.br_wp-content_uploads_2019_02_IRENE-ORAZEM.pdf",
-  "data": "2026-12-22T08:51Z",
-  "status": 200,
-  "bytes": 12057,
-  "sha256": "491b70b589596c1312e77328eb9b69e3b0354eaff8c47ca9c070a94881fd28a1",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/IRENE-ORAZEM.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/ISABEL-CALDAS.pdf": {
   "arquivo": "9c15cfc7-lierj.com.br_wp-content_uploads_2019_02_ISABEL-CALDAS.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12073,
-  "sha256": "de66a4889bdb59500ee082f9c53de104687cda562ed7f9d60c67c7a80d3be6bb",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/ISABEL-CALDAS.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/JO%C3%83O-CALHEIROS.pdf": {
   "arquivo": "40d6f56c-lierj.com.br_wp-content_uploads_2019_02_JO_C3_83O-CALHEIROS.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12016,
-  "sha256": "8c43810b5f5835f938c74381079ae2fec8cad6fa78c539af2894af9742f211a1",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/JO%C3%83O-CALHEIROS.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/JOS%C3%89-ANTONIO-RODRIGUES.pdf": {
   "arquivo": "17fcebed-lierj.com.br_wp-content_uploads_2019_02_JOS_C3_89-ANTONIO-RODRIGUES.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12121,
-  "sha256": "f494c95371e5360c066cb368f686a30ffcd612a2d892e609988443b2a7ad7c97",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/JOS%C3%89-ANTONIO-RODRIGUES.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/JOS%C3%89-MAURICIO-TAVARES.pdf": {
   "arquivo": "75c49be1-lierj.com.br_wp-content_uploads_2019_02_JOS_C3_89-MAURICIO-TAVARES.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12120,
-  "sha256": "b08db1da326081c7698b4a36dedc3ebff6091e23bdc04cc6171a52377f6ee880",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/JOS%C3%89-MAURICIO-TAVARES.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/LEVI-CINTRA.pdf": {
   "arquivo": "63393c5d-lierj.com.br_wp-content_uploads_2019_02_LEVI-CINTRA.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12030,
-  "sha256": "d9472271288d580b66b2ed581a531c07db470edfc971663af4ebcd608293e1ac",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/LEVI-CINTRA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/LUIZ-CARLOS-MEU-BOM.pdf": {
   "arquivo": "4d034646-lierj.com.br_wp-content_uploads_2019_02_LUIZ-CARLOS-MEU-BOM.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12014,
-  "sha256": "6ffc3f82e001cb1df1db6b9131f9212209f25c3d5c4d020cc84a3e516c6bf077",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/LUIZ-CARLOS-MEU-BOM.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/LUIZ-EDUARDO-FERNANDES.pdf": {
   "arquivo": "04744435-lierj.com.br_wp-content_uploads_2019_02_LUIZ-EDUARDO-FERNANDES.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12197,
-  "sha256": "f7e438ad4f5c2c7c4f8a6507cb875c100eac2b6d86605c2f1ab61a6d8f6141fa",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/LUIZ-EDUARDO-FERNANDES.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/MALU-COTRIM.pdf": {
   "arquivo": "fe363fcb-lierj.com.br_wp-content_uploads_2019_02_MALU-COTRIM.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12145,
-  "sha256": "8af66526b15183a88d5958c31e8a473c269823d338adccf23217f1dc63cccd6f",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/MALU-COTRIM.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/MARCIA-FREY.pdf": {
   "arquivo": "bf738d22-lierj.com.br_wp-content_uploads_2019_02_MARCIA-FREY.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12131,
-  "sha256": "2d083081c966c0a3d4e682cb717317d0b02b670fbaa63ef35115a349c40318b7",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/MARCIA-FREY.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/MARCOS-MONTEIRO.pdf": {
   "arquivo": "d062c41e-lierj.com.br_wp-content_uploads_2019_02_MARCOS-MONTEIRO.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12016,
-  "sha256": "57dc48c8de9df80d89f4b2ddb381fb27ceaad2d525e00cb19e09ae101e1c7cc2",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/MARCOS-MONTEIRO.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/NELSON-PESTANA.pdf": {
   "arquivo": "e1616037-lierj.com.br_wp-content_uploads_2019_02_NELSON-PESTANA.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12114,
-  "sha256": "2da3c2a7f024748617b28d2dd462e2ef56114dd0194852e55601c6ee70bdca85",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/NELSON-PESTANA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/OSCAR-BOL%C3%83O.pdf": {
   "arquivo": "6aaa8a3b-lierj.com.br_wp-content_uploads_2019_02_OSCAR-BOL_C3_83O.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12023,
-  "sha256": "fdcfe94179130e27ac3410df0cc4e894f3a5c0b202eb071b85110eae90efb762",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/OSCAR-BOL%C3%83O.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/PAULO-MELGA%C3%87O.pdf": {
   "arquivo": "f069e0c8-lierj.com.br_wp-content_uploads_2019_02_PAULO-MELGA_C3_87O.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12103,
-  "sha256": "1d2cd3d6bafb0e772857f9410c7c9f9c1d6b7de0dd692503714fd3b72a202282",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/PAULO-MELGA%C3%87O.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/RENATO-VAZQUEZ.pdf": {
   "arquivo": "fc400212-lierj.com.br_wp-content_uploads_2019_02_RENATO-VAZQUEZ.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12190,
-  "sha256": "e522a278ff0e4f317074239a362c57b76c0e73a659f6453d2201d800e736f778",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/RENATO-VAZQUEZ.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/RICARDO-LOPES.pdf": {
   "arquivo": "ba07187a-lierj.com.br_wp-content_uploads_2019_02_RICARDO-LOPES.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12053,
-  "sha256": "8257cc04356c3cb5022982ef1a06cc4a4c3a73eb18b79a25fc492c7eab086b76",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/RICARDO-LOPES.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/RUIDGLAN-BARROS.pdf": {
   "arquivo": "39d28af9-lierj.com.br_wp-content_uploads_2019_02_RUIDGLAN-BARROS.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12105,
-  "sha256": "c1d790a8562134b81c6618d93e68c0006968acb28b9169843a5ee10058ccac00",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/RUIDGLAN-BARROS.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/RUY-DE-OLIVEIRA.pdf": {
   "arquivo": "b5f7cecb-lierj.com.br_wp-content_uploads_2019_02_RUY-DE-OLIVEIRA.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12018,
-  "sha256": "50400b8ae9695e107f69ba2b1f78be9b4d5cb957f39aa1f156ceffb091ae399e",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/RUY-DE-OLIVEIRA.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/S%C3%89RGIO-LOBATO.pdf": {
   "arquivo": "3b644c53-lierj.com.br_wp-content_uploads_2019_02_S_C3_89RGIO-LOBATO.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12068,
-  "sha256": "05943978cadde47fc5e9e2844d2505ce127d9a95944439f33ad12e6f506ed2b0",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/S%C3%89RGIO-LOBATO.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/SUELY-MEDEIROS.pdf": {
   "arquivo": "dbde0fc8-lierj.com.br_wp-content_uploads_2019_02_SUELY-MEDEIROS.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12103,
-  "sha256": "54bb55d334073ead6e29079c53708e04edcc39ae82e9d4cec163b92d5b05acc7",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/SUELY-MEDEIROS.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/TANIA-NHARY.pdf": {
   "arquivo": "2de9c1e7-lierj.com.br_wp-content_uploads_2019_02_TANIA-NHARY.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12070,
-  "sha256": "437f128781db8f2e25f7f77afba3d5b7147666b825f6c22f85bd00f8cd401ed6",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/TANIA-NHARY.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/TIAGO-RIBEIRO.pdf": {
   "arquivo": "d42a0b3c-lierj.com.br_wp-content_uploads_2019_02_TIAGO-RIBEIRO.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12184,
-  "sha256": "caa801b96e717f6010467b11cd443cd84988585e6aa016cc5f5cec9e329c3ed1",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/TIAGO-RIBEIRO.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2019/02/VERA-ARAG%C3%83O.pdf": {
   "arquivo": "653306c8-lierj.com.br_wp-content_uploads_2019_02_VERA-ARAG_C3_83O.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12100,
-  "sha256": "8bd5f1bda3fc140e3d98d249203da40bc252adcc5e29ed138b08753ca7c86739",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2019/02/VERA-ARAG%C3%83O.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7o-Leonardo-Fartura-2_20200228142328.pdf": {
   "arquivo": "57570bbd-lierj.com.br_wp-content_uploads_2020_03_Alegorias-e-Adere_C3_A7o-Leonardo-Fartura-2_20200228142328.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12177,
-  "sha256": "c739834e53fc977cc5fdf1b4523045f54c133dbca5f7de73f066c4918f2149de",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7o-Leonardo-Fartura-2_20200228142328.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7os-Ana-Maria-Bottoni_20200228143535.pdf": {
   "arquivo": "2ce50fed-lierj.com.br_wp-content_uploads_2020_03_Alegorias-e-Adere_C3_A7os-Ana-Maria-Bottoni_20200228143535.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12163,
-  "sha256": "8dfe7c8d39911612fc2787082706840037f7d0b2c6440a0d5583b8d5ea0c65d4",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7os-Ana-Maria-Bottoni_20200228143535.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7os-Carlos-Alberto-Ma_20200228154016.pdf": {
   "arquivo": "2805b654-lierj.com.br_wp-content_uploads_2020_03_Alegorias-e-Adere_C3_A7os-Carlos-Alberto-Ma_20200228154016.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12076,
-  "sha256": "a9dfe493a7be3cfb6077af2bf0f5944cef501fd464bacaef62348ac9a111cf92",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7os-Carlos-Alberto-Ma_20200228154016.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7os-Isabela-Simis-202_20200228152812.pdf": {
   "arquivo": "bf8f8800-lierj.com.br_wp-content_uploads_2020_03_Alegorias-e-Adere_C3_A7os-Isabela-Simis-202_20200228152812.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12148,
-  "sha256": "1f7b50ebed3ad4c4ec010d7daa79ab8fce8a50df62b9ddddbaa5f9e5038b454d",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Alegorias-e-Adere%C3%A7os-Isabela-Simis-202_20200228152812.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Leandro-Osiris-2020_20200228205543.pdf": {
   "arquivo": "64faf7b2-lierj.com.br_wp-content_uploads_2020_03_Bateria-Leandro-Osiris-2020_20200228205543.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12072,
-  "sha256": "cfba46e5aa55f48c9ab697ebf261769c38299d03057deadd071d738322305aac",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Leandro-Osiris-2020_20200228205543.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Rocyr-Abbud-2020_20200228202231.pdf": {
   "arquivo": "e1e2c156-lierj.com.br_wp-content_uploads_2020_03_Bateria-Rocyr-Abbud-2020_20200228202231.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12149,
-  "sha256": "4bffb999cd2ae91cc68b9e525ab522ec2427308b0a312d4bf72b31bec756cec7",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Rocyr-Abbud-2020_20200228202231.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Rodrigo-Braz-2020_20200228204509.pdf": {
   "arquivo": "e93e324e-lierj.com.br_wp-content_uploads_2020_03_Bateria-Rodrigo-Braz-2020_20200228204509.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12141,
-  "sha256": "3fd6da81a502ac72c0981a71a3ab2dbdb335cb35b27a664e1a77f4be4c8f7e79",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Rodrigo-Braz-2020_20200228204509.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Xande-Figueiredo-2020_20200228203139.pdf": {
   "arquivo": "31147490-lierj.com.br_wp-content_uploads_2020_03_Bateria-Xande-Figueiredo-2020_20200228203139.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12149,
-  "sha256": "c0045ec04ec0ad3f57fc0f4c107d86c191c6d9a5294f8354ecb0fb62284377d8",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Bateria-Xande-Figueiredo-2020_20200228203139.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Comiss%C3%A3o-de-Frente-Fl%C3%A1vio-Freire-2020_20200228210739.pdf": {
   "arquivo": "9ee4846f-lierj.com.br_wp-content_uploads_2020_03_Comiss_C3_A3o-de-Frente-Fl_C3_A1vio-Freire-2020_20200228210739.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12221,
-  "sha256": "2ea9f9ce1e5df097f40afbccd63f44cca2d5434495360df665fb2a636851a9ad",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Comiss%C3%A3o-de-Frente-Fl%C3%A1vio-Freire-2020_20200228210739.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Comiss%C3%A3o-de-Frente-Thiago-Williams-202_20200228214214.pdf": {
   "arquivo": "d9ea632b-lierj.com.br_wp-content_uploads_2020_03_Comiss_C3_A3o-de-Frente-Thiago-Williams-202_20200228214214.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12228,
-  "sha256": "a02156de0107ae4f1f6026fb0db5d11caa05a6690542a7799c49f7b3902da2b0",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Comiss%C3%A3o-de-Frente-Thiago-Williams-202_20200228214214.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Comissa%CC%83o-de-Frente-Alui%CC%81sio-Oliveira-20_20200228211737.pdf": {
   "arquivo": "1cc7e77e-lierj.com.br_wp-content_uploads_2020_03_Comissa_CC_83o-de-Frente-Alui_CC_81sio-Oliveira-20_20200228211737.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12188,
-  "sha256": "184f481f44cfa893b5753d2963860f5da6f89fa5bd2898aeed2379e2a0492268",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Comissa%CC%83o-de-Frente-Alui%CC%81sio-Oliveira-20_20200228211737.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Comissa%CC%83o-de-Frente-Irene-Orazem-2020_20200228212815.pdf": {
   "arquivo": "eb7c1c41-lierj.com.br_wp-content_uploads_2020_03_Comissa_CC_83o-de-Frente-Irene-Orazem-2020_20200228212815.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12135,
-  "sha256": "93b45dcad4508495f4c1db4905e044b882d47252024ea3b6a64718324de6e82c",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Comissa%CC%83o-de-Frente-Irene-Orazem-2020_20200228212815.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Cl%C3%A9cia-dos-Reis-2020_20200228181438.pdf": {
   "arquivo": "e8ab0fc3-lierj.com.br_wp-content_uploads_2020_03_Enredo-Cl_C3_A9cia-dos-Reis-2020_20200228181438.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12043,
-  "sha256": "df515e01ccebe5e297aa0d201c16cd3726d20ae15d9b4579aa3eb4fb54f61c3e",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Cl%C3%A9cia-dos-Reis-2020_20200228181438.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Douglas-Coutinho-2020_20200228182333.pdf": {
   "arquivo": "575024fb-lierj.com.br_wp-content_uploads_2020_03_Enredo-Douglas-Coutinho-2020_20200228182333.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12178,
-  "sha256": "cb243f83fa129df0eaad7133b85eea9b30a34b21f461912dbaa4679faed6220d",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Douglas-Coutinho-2020_20200228182333.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Elizeu-de-Miranda-2020_20200228180040.pdf": {
   "arquivo": "7cd21b98-lierj.com.br_wp-content_uploads_2020_03_Enredo-Elizeu-de-Miranda-2020_20200228180040.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12145,
-  "sha256": "d882c5d8ca6bbea7cc7a62eb13e035ee23bee3b5eaa1bb27ce1cd0c8f67f505e",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Elizeu-de-Miranda-2020_20200228180040.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Josu%C3%A9-Leite-2020_20200228183642.pdf": {
   "arquivo": "dde44d8c-lierj.com.br_wp-content_uploads_2020_03_Enredo-Josu_C3_A9-Leite-2020_20200228183642.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12081,
-  "sha256": "1e67340d884404bdcd9fa26aa2ff93f838f9be4de4e7dd67a77afe10f3df9b5a",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Enredo-Josu%C3%A9-Leite-2020_20200228183642.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-F%C3%A1bio-Canejo-2020_20200228185905.pdf": {
   "arquivo": "2b8d619f-lierj.com.br_wp-content_uploads_2020_03_Evolu_C3_A7_C3_A3o-F_C3_A1bio-Canejo-2020_20200228185905.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12153,
-  "sha256": "96ab8854384eab96bcf1f386507e923d85ac2f195d59375ee83b3b49affe0861",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-F%C3%A1bio-Canejo-2020_20200228185905.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-Maria-Luiza-Cotrim_20200228190745.pdf": {
   "arquivo": "0ce4d0a5-lierj.com.br_wp-content_uploads_2020_03_Evolu_C3_A7_C3_A3o-Maria-Luiza-Cotrim_20200228190745.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12111,
-  "sha256": "52a35053be702c09fe981ba079dfac8b37435425dc3edb1a1326fd43e9fa2b85",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-Maria-Luiza-Cotrim_20200228190745.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-Paulo-Melga%C3%A7o-2020_20200228201257.pdf": {
   "arquivo": "88535238-lierj.com.br_wp-content_uploads_2020_03_Evolu_C3_A7_C3_A3o-Paulo-Melga_C3_A7o-2020_20200228201257.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12160,
-  "sha256": "06c2cc53342243031ef79bb12e90c65f452a53a690afb308587030e235eb09f5",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-Paulo-Melga%C3%A7o-2020_20200228201257.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-Roberto-Ara%C3%BAjo-2020_20200228185109.pdf": {
   "arquivo": "d90fda0d-lierj.com.br_wp-content_uploads_2020_03_Evolu_C3_A7_C3_A3o-Roberto-Ara_C3_BAjo-2020_20200228185109.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12191,
-  "sha256": "86c06bb89cd7a356dbe8410138b3e5265bc542f975c97d815b14b4b7f16891f6",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Evolu%C3%A7%C3%A3o-Roberto-Ara%C3%BAjo-2020_20200228185109.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Ant%C3%B4nio-Augusto-Pereira-2020_20200228162500.pdf": {
   "arquivo": "f9ca9d0e-lierj.com.br_wp-content_uploads_2020_03_Fantasia-Ant_C3_B4nio-Augusto-Pereira-2020_20200228162500.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12136,
-  "sha256": "f5ef0613ce6b408690b474a8fe3c10c5600aebf528d955dd643d2bb7f61ee42e",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Ant%C3%B4nio-Augusto-Pereira-2020_20200228162500.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Luciana-Gomes-2020_20200228163437.pdf": {
   "arquivo": "87f30c21-lierj.com.br_wp-content_uploads_2020_03_Fantasia-Luciana-Gomes-2020_20200228163437.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12197,
-  "sha256": "872c70a24aca8656749af06f8925d83e02a4591a9a453b9ba35ad00ea43673a8",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Luciana-Gomes-2020_20200228163437.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Luciano-Moreira-2020_20200228161614.pdf": {
   "arquivo": "0e1936fb-lierj.com.br_wp-content_uploads_2020_03_Fantasia-Luciano-Moreira-2020_20200228161614.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12074,
-  "sha256": "1694dc6fe662d62d613721c8f60cf300f4fb4617ecf176968e1e03d725194814",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Luciano-Moreira-2020_20200228161614.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Marcelo-Marques-2020_20200228160543-1.pdf": {
   "arquivo": "83ce6058-lierj.com.br_wp-content_uploads_2020_03_Fantasia-Marcelo-Marques-2020_20200228160543-1.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12127,
-  "sha256": "a1d906a78006b6de4ff0741b2a5c5b4a7e40c4023d454f33af3de0fb71cc4b59",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Fantasia-Marcelo-Marques-2020_20200228160543-1.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Guilherme-Strutt-2020_20200228165454.pdf": {
   "arquivo": "31f2091e-lierj.com.br_wp-content_uploads_2020_03_Harmonia-Guilherme-Strutt-2020_20200228165454.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12075,
-  "sha256": "5b958ddf6be6a770c16e7358de2d084c657ab8952ea1cb64c1664bc6801e696d",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Guilherme-Strutt-2020_20200228165454.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Laio-Lopes-2020_20200228164553.pdf": {
   "arquivo": "a2213550-lierj.com.br_wp-content_uploads_2020_03_Harmonia-Laio-Lopes-2020_20200228164553.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12109,
-  "sha256": "172cd1cc57f0c31258d2099cf6ee448c9a735c158e2aca2c5d72e967a9ffb6a8",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Laio-Lopes-2020_20200228164553.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Mauro-Luiz-da-Rocha-2020_20200228170312.pdf": {
   "arquivo": "40eda8a0-lierj.com.br_wp-content_uploads_2020_03_Harmonia-Mauro-Luiz-da-Rocha-2020_20200228170312.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12087,
-  "sha256": "4a62eb8519fcdd33477937a940727a3a83174250a9fd6695c106f53b397f02fb",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Mauro-Luiz-da-Rocha-2020_20200228170312.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Rodrigo-Coutinho-2020_20200228171206.pdf": {
   "arquivo": "e6b9410d-lierj.com.br_wp-content_uploads_2020_03_Harmonia-Rodrigo-Coutinho-2020_20200228171206.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12071,
-  "sha256": "bc9ac12487ac7a75a9e0b713b95eb82d03c6f36d88ca4932154af9fc04221c4b",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Harmonia-Rodrigo-Coutinho-2020_20200228171206.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Amanda-Pe%C3%A7anha-2020_20200228121547.pdf": {
   "arquivo": "b22bd05a-lierj.com.br_wp-content_uploads_2020_03_MS-e-PB-Amanda-Pe_C3_A7anha-2020_20200228121547.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12172,
-  "sha256": "88f2cdc28ed4799444d4b542a6e67670de86fb4b88d786b5eb0eb6f0ce85e52a",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Amanda-Pe%C3%A7anha-2020_20200228121547.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Karina-Fernandes-2020_20200228121532.pdf": {
   "arquivo": "3ab473a5-lierj.com.br_wp-content_uploads_2020_03_MS-e-PB-Karina-Fernandes-2020_20200228121532.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12119,
-  "sha256": "c1cb27426fbf7bb647e7b3db7c7d117a961b659b53d9664385dca114b39b877d",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Karina-Fernandes-2020_20200228121532.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Marlene-Caetano-2020_20200228121430.pdf": {
   "arquivo": "56fc1444-lierj.com.br_wp-content_uploads_2020_03_MS-e-PB-Marlene-Caetano-2020_20200228121430.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12073,
-  "sha256": "a7223f2274cba810f9dec486e1c281c9884c7673b28bb0e13b58d011cab7bdc0",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Marlene-Caetano-2020_20200228121430.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Vera-Arag%C3%A3o-2020_20200228121514.pdf": {
   "arquivo": "a3ddc4b5-lierj.com.br_wp-content_uploads_2020_03_MS-e-PB-Vera-Arag_C3_A3o-2020_20200228121514.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12108,
-  "sha256": "e24c1325536a1f8dcb47ccc5e4449e071757d299c89b86eaba62f24e527dc5cc",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/MS-e-PB-Vera-Arag%C3%A3o-2020_20200228121514.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Alexandre-Magalh%C3%A3es-2020_20200228122754.pdf": {
   "arquivo": "bf333d1b-lierj.com.br_wp-content_uploads_2020_03_Samba-Enredo-Alexandre-Magalh_C3_A3es-2020_20200228122754.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12112,
-  "sha256": "3e46d7904fad6206841e785a838c5165a3dfb182f316a78a6dac79c16fa50528",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Alexandre-Magalh%C3%A3es-2020_20200228122754.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Andr%C3%A9-Gimenes-2020_20200228125723.pdf": {
   "arquivo": "5933965b-lierj.com.br_wp-content_uploads_2020_03_Samba-Enredo-Andr_C3_A9-Gimenes-2020_20200228125723.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12095,
-  "sha256": "ee03c6c68ab51cd5e6bdd3ad1ba0fda3c5d5e4921250f5acfdc84e584635001c",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Andr%C3%A9-Gimenes-2020_20200228125723.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Maria-Am%C3%A9lia-Martins-2020_20200228124836.pdf": {
   "arquivo": "b159655d-lierj.com.br_wp-content_uploads_2020_03_Samba-Enredo-Maria-Am_C3_A9lia-Martins-2020_20200228124836.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12172,
-  "sha256": "d5db2c853abecc12c755705587ed14e3693165d8914e909f692b9aa72bb17ed3",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Maria-Am%C3%A9lia-Martins-2020_20200228124836.pdf"
+  "status": "já salvo"
  },
  "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Renato-Vazquez-2020_20200228123710.pdf": {
   "arquivo": "13e641bc-lierj.com.br_wp-content_uploads_2020_03_Samba-Enredo-Renato-Vazquez-2020_20200228123710.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 12077,
-  "sha256": "afae74576ad4e44cb72a02934979ae0b795768096ac928da1543c76df91e17ed",
-  "tipo": "text/html",
-  "final": "http://lierj.com.br/wp-content/uploads/2020/03/Samba-Enredo-Renato-Vazquez-2020_20200228123710.pdf"
+  "status": "já salvo"
+ },
+ "http://ligasp.com.br/releases/2019/aguia.pdf": {
+  "arquivo": "a079488a-ligasp.com.br_releases_2019_aguia.pdf",
+  "data": "2026-12-22T13:25Z",
+  "status": 404,
+  "erro": "Not Found"
+ },
+ "http://ligasp.com.br/releases/2019/barroca.pdf": {
+  "arquivo": "d6e95419-ligasp.com.br_releases_2019_barroca.pdf",
+  "data": "2026-12-22T13:25Z",
+  "status": 404,
+  "erro": "Not Found"
+ },
+ "http://ligasp.com.br/releases/2019/camisa.pdf": {
+  "arquivo": "a49bbbfb-ligasp.com.br_releases_2019_camisa.pdf",
+  "data": "2026-12-22T13:25Z",
+  "status": 404,
+  "erro": "Not Found"
+ },
+ "http://ligasp.com.br/releases/2019/colorado.pdf": {
+  "arquivo": "a1178398-ligasp.com.br_releases_2019_colorado.pdf",
+  "data": "2026-12-22T13:25Z",
+  "status": 404,
+  "erro": "Not Found"
+ },
+ "http://ligasp.com.br/releases/2019/dragoes.pdf": {
+  "arquivo": "acbf5168-ligasp.com.br_releases_2019_dragoes.pdf",
+  "data": "2026-12-22T13:27Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/gavioes.pdf": {
+  "arquivo": "31cc5a5c-ligasp.com.br_releases_2019_gavioes.pdf",
+  "data": "2026-12-22T13:36Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/imperio.pdf": {
+  "arquivo": "997a8884-ligasp.com.br_releases_2019_imperio.pdf",
+  "data": "2026-12-22T13:40Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/independente.pdf": {
+  "arquivo": "788719b7-ligasp.com.br_releases_2019_independente.pdf",
+  "data": "2026-12-22T13:44Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/leandro.pdf": {
+  "arquivo": "084aa752-ligasp.com.br_releases_2019_leandro.pdf",
+  "data": "2026-12-22T13:49Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/mancha.pdf": {
+  "arquivo": "fcbe4e1b-ligasp.com.br_releases_2019_mancha.pdf",
+  "data": "2026-12-22T13:53Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/mocidade.pdf": {
+  "arquivo": "946629b6-ligasp.com.br_releases_2019_mocidade.pdf",
+  "data": "2026-12-22T13:57Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/mum.pdf": {
+  "arquivo": "7b6b6f9f-ligasp.com.br_releases_2019_mum.pdf",
+  "data": "2026-12-22T14:01Z",
+  "status": "erro",
+  "erro": "<urlopen error timed out>"
+ },
+ "http://ligasp.com.br/releases/2019/nene.pdf": {
+  "arquivo": "60bd93f1-ligasp.com.br_releases_2019_nene.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/perola.pdf": {
+  "arquivo": "275d2659-ligasp.com.br_releases_2019_perola.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/peruche.pdf": {
+  "arquivo": "30a58629-ligasp.com.br_releases_2019_peruche.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/rosas.pdf": {
+  "arquivo": "4ce033ba-ligasp.com.br_releases_2019_rosas.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/tatuape.pdf": {
+  "arquivo": "9eecd259-ligasp.com.br_releases_2019_tatuape.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/tom.pdf": {
+  "arquivo": "d00ab472-ligasp.com.br_releases_2019_tom.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/tucuruvi.pdf": {
+  "arquivo": "a572f8b4-ligasp.com.br_releases_2019_tucuruvi.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/vaivai.pdf": {
+  "arquivo": "49d178d7-ligasp.com.br_releases_2019_vaivai.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/vilamaria.pdf": {
+  "arquivo": "d79f8d0c-ligasp.com.br_releases_2019_vilamaria.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://ligasp.com.br/releases/2019/x9.pdf": {
+  "arquivo": "746e8874-ligasp.com.br_releases_2019_x9.pdf",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://memoria.bn.br/pdf/153079/per153079_1919_00699.pdf": {
   "arquivo": "c7a65a25-memoria.bn.br_pdf_153079_per153079_1919_00699.pdf",
@@ -749,7 +511,7 @@
  },
  "http://www.bahia-principe.com/idc/recursos_web/excursoesHoteis/idioma4/Jamaica.pdf": {
   "arquivo": "625ec14a-www.bahia-principe.com_idc_recursos_web_excursoesHoteis_idioma4_Jamaica.pdf",
-  "data": "2026-12-22T08:52Z",
+  "data": "2026-12-22T14:05Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -763,21 +525,11 @@
  },
  "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2007/apuracao/2.pdf": {
   "arquivo": "5d7601a0-www.carnavalpaulistano.com.br_conteudo_carnaval_2007_apuracao_2.pdf",
-  "data": "2026-12-22T08:52Z",
-  "status": 200,
-  "bytes": 459539,
-  "sha256": "dc2adf81184c8cfef20fe4274af982dd7423ba725c9734339a20321d871ad885",
-  "tipo": "application/pdf",
-  "final": "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2007/apuracao/2.pdf"
+  "status": "já salvo"
  },
  "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2010/apuracao/2.pdf": {
   "arquivo": "c08e4a89-www.carnavalpaulistano.com.br_conteudo_carnaval_2010_apuracao_2.pdf",
-  "data": "2026-12-22T08:53Z",
-  "status": 200,
-  "bytes": 555962,
-  "sha256": "323249fddd495638c8de3422cbd46926d2dd1ea8ea6211a61edabd7eaa5f4e84",
-  "tipo": "application/pdf",
-  "final": "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2010/apuracao/2.pdf"
+  "status": "já salvo"
  },
  "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2013/apuracao/2.pdf": {
   "arquivo": "23bccb00-www.carnavalpaulistano.com.br_conteudo_carnaval_2013_apuracao_2.pdf",
@@ -817,12 +569,7 @@
  },
  "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2026/apuracao/2.pdf": {
   "arquivo": "b58879a2-www.carnavalpaulistano.com.br_conteudo_carnaval_2026_apuracao_2.pdf",
-  "data": "2026-12-22T08:53Z",
-  "status": 200,
-  "bytes": 371609,
-  "sha256": "dda3f132bcc274a81ba37caf5e98c667528434dfbd1e1d959b6f74d0ce6cf6ac",
-  "tipo": "application/pdf",
-  "final": "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2026/apuracao/2.pdf"
+  "status": "já salvo"
  },
  "http://www.carnavalpaulistano.com.br/conteudo/escola/1/apuracao/2008/justificativa.pdf": {
   "arquivo": "f2bad436-www.carnavalpaulistano.com.br_conteudo_escola_1_apuracao_2008_justificativa.pdf",
@@ -1648,19 +1395,19 @@
  },
  "http://www.fw.uri.br/publicacoes/literaturaemdebate/artigos/arld08.pdf": {
   "arquivo": "afe7f845-www.fw.uri.br_publicacoes_literaturaemdebate_artigos_arld08.pdf",
-  "data": "2026-12-22T08:53Z",
+  "data": "2026-12-22T14:05Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://www.historialivre.com/antiga/importancia_dos_rios.pdf": {
   "arquivo": "136514f2-www.historialivre.com_antiga_importancia_dos_rios.pdf",
-  "data": "2026-12-22T08:53Z",
+  "data": "2026-12-22T14:05Z",
   "status": 522,
   "erro": "<none>"
  },
  "http://www.ilea.ufrgs.br/episteme/portal/pdf/numero20/episteme20_artigo_marshall.pdf": {
   "arquivo": "2e2e71ef-www.ilea.ufrgs.br_episteme_portal_pdf_numero20_episteme20_artigo_marshall.pdf",
-  "data": "2026-12-22T08:55Z",
+  "data": "2026-12-22T14:08Z",
   "status": "erro",
   "erro": "<urlopen error [Errno 101] Network is unreachable>"
  },
@@ -1670,21 +1417,21 @@
  },
  "http://www.labpac.faed.udesc.br/e%20festa%20de%20boi_izaura%20lila%20l%20ribeiro.pdf": {
   "arquivo": "90991c24-www.labpac.faed.udesc.br_e_20festa_20de_20boi_izaura_20lila_20l_20ribeiro.pdf",
-  "data": "2026-12-22T09:04Z",
+  "data": "2026-12-22T14:17Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://www.lusanova.com.br/share/files/Europa%202016/Ex%C3%B3ticos/40-41.pdf": {
   "arquivo": "2f11b8cb-www.lusanova.com.br_share_files_Europa_202016_Ex_C3_B3ticos_40-41.pdf",
-  "data": "2026-12-22T09:13Z",
+  "data": "2026-12-22T14:26Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://www.memoria.uff.br/images/documentos/primeiros_tempos/panorama_social-19001930.pdf": {
   "arquivo": "0156c1eb-www.memoria.uff.br_images_documentos_primeiros_tempos_panorama_social-19001930.pdf",
-  "data": "2026-12-22T09:13Z",
-  "status": "erro",
-  "erro": "<urlopen error timed out>"
+  "data": "2026-12-22T14:26Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "http://www.memoriadamusica.com.br/site/images/stories/Na_Roda_do_Samba__Francisco_Guimares.pdf": {
   "arquivo": "98b282ac-www.memoriadamusica.com.br_site_images_stories_Na_Roda_do_Samba__Francisco_Guimares.pdf",
@@ -1692,7 +1439,7 @@
  },
  "http://www.museudamusicaitu.com.br/download/mostras/07.pdf": {
   "arquivo": "037a302a-www.museudamusicaitu.com.br_download_mostras_07.pdf",
-  "data": "2026-12-22T09:22Z",
+  "data": "2026-12-22T14:26Z",
   "status": 302,
   "erro": "The HTTP server returned a redirect error that would lead to an infinite loop.\nThe last 30x error message was:\nFound"
  },
@@ -1711,19 +1458,19 @@
  },
  "http://www.repositorio.ufc.br/bitstream/riufc/6267/1/2013_dis_jljsoares.pdf": {
   "arquivo": "9bb09378-www.repositorio.ufc.br_bitstream_riufc_6267_1_2013_dis_jljsoares.pdf",
-  "data": "2026-12-22T09:22Z",
+  "data": "2026-12-22T14:26Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://www.scielo.br/pdf/tem/v21n37/1413-7704-tem-21-37-00022.pdf": {
   "arquivo": "f355095a-www.scielo.br_pdf_tem_v21n37_1413-7704-tem-21-37-00022.pdf",
-  "data": "2026-12-22T09:31Z",
+  "data": "2026-12-22T14:35Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://www.smarcos.br/novoportal/images/stories/revista_psyche/19artigovidille.pdf": {
   "arquivo": "726eaeb3-www.smarcos.br_novoportal_images_stories_revista_psyche_19artigovidille.pdf",
-  "data": "2026-12-22T09:31Z",
+  "data": "2026-12-22T14:35Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -1759,7 +1506,7 @@
  },
  "http://www.unicap.br/tede/tde_arquivos/5/TDE-2010-08-13T111852Z340/Publico/dissertacao_antonio_ivemar.pdf": {
   "arquivo": "d8c2da95-www.unicap.br_tede_tde_arquivos_5_TDE-2010-08-13T111852Z340_Publico_dissertacao_antonio_ivemar.pdf",
-  "data": "2026-12-22T09:40Z",
+  "data": "2026-12-22T14:44Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1777,13 +1524,337 @@
  },
  "https://anpuh.org.br/uploads/anais-simposios/pdf/201901/1548772004_221487887fd1a9c02a9ef7815d2c83e8.pdf": {
   "arquivo": "841b8219-anpuh.org.br_uploads_anais-simposios_pdf_201901_1548772004_221487887fd1a9c02a9ef7815d2c83e8.pdf",
-  "data": "2026-12-22T09:40Z",
-  "status": "erro",
-  "erro": "<urlopen error timed out>"
+  "data": "2026-12-22T14:44Z",
+  "status": 404,
+  "erro": "Not Found"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO1_CAMILA_ALVES.pdf": {
+  "arquivo": "57116901-cms.ligarj.com.br_wp-content_uploads_2026_07_ALEGORIAS-MODULO1_CAMILA_ALVES.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 7295253,
+  "sha256": "425fb89aab3c2319031ca531ff6189eacfe682cd0ed89370e99b96943a82548e",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO1_CAMILA_ALVES.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO2-RENATO_COSTA.pdf": {
+  "arquivo": "3e06863a-cms.ligarj.com.br_wp-content_uploads_2026_07_ALEGORIAS-MODULO2-RENATO_COSTA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 8369445,
+  "sha256": "93b677ece3c18fb465dffd5e41949c05fecac8d403ccf49291f3eb4e5c0abcf0",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO2-RENATO_COSTA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO3_SERVOLO_JORGE.pdf": {
+  "arquivo": "11072152-cms.ligarj.com.br_wp-content_uploads_2026_07_ALEGORIAS-MODULO3_SERVOLO_JORGE.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 7017140,
+  "sha256": "a3e9dcacd67e99397c6aff7c34b05351931174a9d2441cad9ec17342ca2bf36c",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO3_SERVOLO_JORGE.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO4-ANA_MARIA_CARVALHO.pdf": {
+  "arquivo": "63bd87ea-cms.ligarj.com.br_wp-content_uploads_2026_07_ALEGORIAS-MODULO4-ANA_MARIA_CARVALHO.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 12500844,
+  "sha256": "d1a97bd4f041fe557005e31836de21bccd9698dbf3355c47b09e294e0f55d76d",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO4-ANA_MARIA_CARVALHO.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO1-PAULO_CESAR_CORREA.pdf": {
+  "arquivo": "dcbcfbab-cms.ligarj.com.br_wp-content_uploads_2026_07_BATERIA-MODULO1-PAULO_CESAR_CORREA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 15676984,
+  "sha256": "0ae83afa1b4ccb527b18380cae0259896c51d64a0c937d215b6f88f703e5a9e3",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO1-PAULO_CESAR_CORREA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO2-RICARDO_OLIVEIRA.pdf": {
+  "arquivo": "0f91d31a-cms.ligarj.com.br_wp-content_uploads_2026_07_BATERIA-MODULO2-RICARDO_OLIVEIRA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 14324647,
+  "sha256": "78bb51015186a1562c7382d407c3d413aafcb56cd834ecf50973b9e0a3011b87",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO2-RICARDO_OLIVEIRA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO3-RODRIGO_BRAZ.pdf": {
+  "arquivo": "f5ccccd3-cms.ligarj.com.br_wp-content_uploads_2026_07_BATERIA-MODULO3-RODRIGO_BRAZ.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 7419219,
+  "sha256": "2f902b65d02bd65b18404409a7900aa820ca87b84ecd2ce1585296975be4c4a1",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO3-RODRIGO_BRAZ.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO4-JORGE_GOMES.pdf": {
+  "arquivo": "2792d8ef-cms.ligarj.com.br_wp-content_uploads_2026_07_BATERIA-MODULO4-JORGE_GOMES.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 15463135,
+  "sha256": "afb5227083434082fcfc7bfc29c82ea21705cdfecf4640f16641f138a299c15f",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO4-JORGE_GOMES.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO1_SIMONE_ALENCAR.pdf": {
+  "arquivo": "c41c0201-cms.ligarj.com.br_wp-content_uploads_2026_07_COMISSAO-MODULO1_SIMONE_ALENCAR.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 5739454,
+  "sha256": "1e70768618cbfadde2347f424d2fd50adfbb44570f111b6bcb5f5cfe431b8dbb",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO1_SIMONE_ALENCAR.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO2-FERNANDO_GOMES.pdf": {
+  "arquivo": "8ceb5e01-cms.ligarj.com.br_wp-content_uploads_2026_07_COMISSAO-MODULO2-FERNANDO_GOMES.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 14296432,
+  "sha256": "df021081246f11519ee8115ca119151c11a4b552aa53e06a2aaded842b4894ae",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO2-FERNANDO_GOMES.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO3-FABIO_CANEJO.pdf": {
+  "arquivo": "4de3ae40-cms.ligarj.com.br_wp-content_uploads_2026_07_COMISSAO-MODULO3-FABIO_CANEJO.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 15350220,
+  "sha256": "990e0616b9ebd187a395a9f38c13d87dd2e5338ce57fd4975346ed19221b6d2b",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO3-FABIO_CANEJO.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO4-FLAVIO_XAVIER.pdf": {
+  "arquivo": "94280450-cms.ligarj.com.br_wp-content_uploads_2026_07_COMISSAO-MODULO4-FLAVIO_XAVIER.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 14813662,
+  "sha256": "cd940c83e0c293f779660849c90ffd1b1d968f9fcbd6f3666903aac9dc0c9c19",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO4-FLAVIO_XAVIER.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO2-CLECIA_DOS_REIS.pdf": {
+  "arquivo": "d31542a8-cms.ligarj.com.br_wp-content_uploads_2026_07_ENREDO-MODULO2-CLECIA_DOS_REIS.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 6907432,
+  "sha256": "78a0d42d56f6040a5ceeb9c346e5f7ce62e58875aa427dd942a61e583f5d7102",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO2-CLECIA_DOS_REIS.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO3-TALITA_CERQUEIRA.pdf": {
+  "arquivo": "34567e72-cms.ligarj.com.br_wp-content_uploads_2026_07_ENREDO-MODULO3-TALITA_CERQUEIRA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 6778336,
+  "sha256": "7a331eb46c126a81bf92c26948e7342efc5776862e3c9c8fd7f079d9959ef2ef",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO3-TALITA_CERQUEIRA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO4-FABRICIO_SILVA.pdf": {
+  "arquivo": "ca2c9d13-cms.ligarj.com.br_wp-content_uploads_2026_07_ENREDO-MODULO4-FABRICIO_SILVA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 8384300,
+  "sha256": "3851a08f1ca3971917f3d836f3edaf9bcd7b830aabf3b4082790eb6dd5c39b4e",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO4-FABRICIO_SILVA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO_MODULO1-ANA_APARECIDA_RIBEIRO.pdf": {
+  "arquivo": "4b8fd960-cms.ligarj.com.br_wp-content_uploads_2026_07_ENREDO_MODULO1-ANA_APARECIDA_RIBEIRO.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 5772991,
+  "sha256": "f50bd3492df9ca00c47b33fd74eefdb358429ca7ca75765f4df50e6b94f45542",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO_MODULO1-ANA_APARECIDA_RIBEIRO.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO1-ROBERTO_ARAUJO.pdf": {
+  "arquivo": "4fc61be0-cms.ligarj.com.br_wp-content_uploads_2026_07_EVOLUCAO-MODULO1-ROBERTO_ARAUJO.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 27467745,
+  "sha256": "88a85a3dcd555d1d7052d517c4b4984fd0ff00ea078009611e384a662da8ad8c",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO1-ROBERTO_ARAUJO.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO2-JAQUELINE_RODRIGUES.pdf": {
+  "arquivo": "e9fb3b42-cms.ligarj.com.br_wp-content_uploads_2026_07_EVOLUCAO-MODULO2-JAQUELINE_RODRIGUES.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 23563177,
+  "sha256": "99a9f805c038fdedc51ee49927b27e3629fe2ae3cc8de845db79281294367754",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO2-JAQUELINE_RODRIGUES.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO3-KARINA_SILVA.pdf": {
+  "arquivo": "6971b7be-cms.ligarj.com.br_wp-content_uploads_2026_07_EVOLUCAO-MODULO3-KARINA_SILVA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 20157815,
+  "sha256": "c1a6c9b9fb5a6c1f8e8884f35927f00408816f9021768d6b4d70bb88bbfe76ef",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO3-KARINA_SILVA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO4-MATHEUS_VICENTE.pdf": {
+  "arquivo": "e4b5687d-cms.ligarj.com.br_wp-content_uploads_2026_07_EVOLUCAO-MODULO4-MATHEUS_VICENTE.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 25837266,
+  "sha256": "87ceaa90a88453217c5ab80e29b2b894b177efabc4d27598f23b21d12ff0dc3b",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO4-MATHEUS_VICENTE.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO1-ANDERSON_FERREIRA.pdf": {
+  "arquivo": "43a5a10e-cms.ligarj.com.br_wp-content_uploads_2026_07_FANTASIA-MODULO1-ANDERSON_FERREIRA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 20208699,
+  "sha256": "61e4f2314be67dc923256de70b74082eedfa2dcbfb2a1a09fc467e1811978fa5",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO1-ANDERSON_FERREIRA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO2-LUCIANO_MOREIRA.pdf": {
+  "arquivo": "1c00f26b-cms.ligarj.com.br_wp-content_uploads_2026_07_FANTASIA-MODULO2-LUCIANO_MOREIRA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 25743372,
+  "sha256": "dd216fde21049a2b4c0562f7781db9ec113a498d5ef4ae6686b521c3c017fb50",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO2-LUCIANO_MOREIRA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO3-FANTASIA-ADRIAN_SILVEIRA.pdf": {
+  "arquivo": "8a2c9a60-cms.ligarj.com.br_wp-content_uploads_2026_07_FANTASIA-MODULO3-FANTASIA-ADRIAN_SILVEIRA.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 1760754,
+  "sha256": "11d0ae31a9815a1d197b8eeba3f466594a575d188e60288f792f2e3ec76cc164",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO3-FANTASIA-ADRIAN_SILVEIRA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO4-FANTASIA-IZABELA_C.pdf": {
+  "arquivo": "0f8c09a8-cms.ligarj.com.br_wp-content_uploads_2026_07_FANTASIA-MODULO4-FANTASIA-IZABELA_C.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 14096518,
+  "sha256": "fb68bf6e2f1883409e079db5dca6f92a2073175d36bc6510291740c18955ab6f",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO4-FANTASIA-IZABELA_C.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO2-JAIR_LUIZ.pdf": {
+  "arquivo": "ee8327f5-cms.ligarj.com.br_wp-content_uploads_2026_07_HARMONIA-MODULO2-JAIR_LUIZ.pdf",
+  "data": "2026-12-22T14:44Z",
+  "status": 200,
+  "bytes": 6691171,
+  "sha256": "a8392ad0e8ad133f22249cb0b27387c964513172e64b494e09c36eb6a2e71649",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO2-JAIR_LUIZ.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO3-JORGE_CARVALHO.pdf": {
+  "arquivo": "aa87a01e-cms.ligarj.com.br_wp-content_uploads_2026_07_HARMONIA-MODULO3-JORGE_CARVALHO.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 4924329,
+  "sha256": "5dbeb53b28b7ea315e60778c1095451e8a9d6516fafb4aa869ae4ee87d58932a",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO3-JORGE_CARVALHO.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO4-PAULO_ROBERTO.pdf": {
+  "arquivo": "df91fbe4-cms.ligarj.com.br_wp-content_uploads_2026_07_HARMONIA-MODULO4-PAULO_ROBERTO.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 4877389,
+  "sha256": "f6aa0f7f4ad1e88af7dc13b741a562fb04ac6e452afdae09a47744d104c74607",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO4-PAULO_ROBERTO.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA_MODULO1_ALEXANDRE_MAGALHAES.pdf": {
+  "arquivo": "9b2740ad-cms.ligarj.com.br_wp-content_uploads_2026_07_HARMONIA_MODULO1_ALEXANDRE_MAGALHAES.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 5272505,
+  "sha256": "bdb6c823e9a55fa406c8df0fa18db6f6c36896e93e4d1128d922460be0732856",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA_MODULO1_ALEXANDRE_MAGALHAES.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO1-THIAGO_WILLIAMS.pdf": {
+  "arquivo": "2caa56d5-cms.ligarj.com.br_wp-content_uploads_2026_07_MSPB-MODULO1-THIAGO_WILLIAMS.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 19147093,
+  "sha256": "6aafaf862486c598bc59e4d3c57b0adeddb0ec6b12d8dfaa04075ee2ccbfc810",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO1-THIAGO_WILLIAMS.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO2-SIMONE_DE_LIMA.pdf": {
+  "arquivo": "4dc8a579-cms.ligarj.com.br_wp-content_uploads_2026_07_MSPB-MODULO2-SIMONE_DE_LIMA.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 26357884,
+  "sha256": "2d33974c7608d6dea6d5f776a7dd1a12296362b385ea5f21fe7dd6bbbc139fc7",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO2-SIMONE_DE_LIMA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO3-MARTHA_LOPES.pdf": {
+  "arquivo": "f4233a01-cms.ligarj.com.br_wp-content_uploads_2026_07_MSPB-MODULO3-MARTHA_LOPES.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 19715684,
+  "sha256": "ada86149848451fd1d548efa6d62e85cc7004726d8feac7d64a7161eb05d732b",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO3-MARTHA_LOPES.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO4-ELIZEU_MIRANDA.pdf": {
+  "arquivo": "cfcdd6ea-cms.ligarj.com.br_wp-content_uploads_2026_07_MSPB-MODULO4-ELIZEU_MIRANDA.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 27498988,
+  "sha256": "3a44981d56678256306616fe84228cecd89982929f0c67f468ac08c852b9b082",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO4-ELIZEU_MIRANDA.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO1-BARBARA_PASSOS.pdf": {
+  "arquivo": "edafcf49-cms.ligarj.com.br_wp-content_uploads_2026_07_SAMBAENREDO-MODULO1-BARBARA_PASSOS.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 7209827,
+  "sha256": "a65c1555299994db836a424ac0d03d42ef117342aff2c1869f0a5a28873a4bd5",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO1-BARBARA_PASSOS.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO2-VINICIUS_CESAR.pdf": {
+  "arquivo": "373655d5-cms.ligarj.com.br_wp-content_uploads_2026_07_SAMBAENREDO-MODULO2-VINICIUS_CESAR.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 5996897,
+  "sha256": "d8deae0d9fd788f1c6429f6604bfb643038a7a7661326e1c6b7dad98be196445",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO2-VINICIUS_CESAR.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO3-RENATO_VASQUEZ.pdf": {
+  "arquivo": "45d7f722-cms.ligarj.com.br_wp-content_uploads_2026_07_SAMBAENREDO-MODULO3-RENATO_VASQUEZ.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 7341403,
+  "sha256": "38c71b11f324e1cc0bdf2cb99b97d30eab6ff8a77e4ca8cc0f8db212650e868e",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO3-RENATO_VASQUEZ.pdf"
+ },
+ "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO4-FERNANDA_GONCALVES.pdf": {
+  "arquivo": "690417a4-cms.ligarj.com.br_wp-content_uploads_2026_07_SAMBAENREDO-MODULO4-FERNANDA_GONCALVES.pdf",
+  "data": "2026-12-22T14:45Z",
+  "status": 200,
+  "bytes": 6919957,
+  "sha256": "10e2ba5fea297e6e1ade12f3071d210beed8e6d1923767683300218f04ae54a5",
+  "tipo": "application/pdf",
+  "final": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO4-FERNANDA_GONCALVES.pdf"
  },
  "https://cpdoc.fgv.br/sites/default/files/verbetes/primeirarepublica/REVOLTA%20DA%20ARMADA.pdf": {
   "arquivo": "e847da3b-cpdoc.fgv.br_sites_default_files_verbetes_primeirarepublica_REVOLTA_20DA_20ARMADA.pdf",
-  "data": "2026-12-22T09:49Z",
+  "data": "2026-12-22T14:45Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1793,449 +1864,168 @@
  },
  "https://irpcdn.multiscreensite.com/f2cb5335/files/uploaded/DOC%20Mestre%20Vitalino%20%281%29.pdf": {
   "arquivo": "2251d70c-irpcdn.multiscreensite.com_f2cb5335_files_uploaded_DOC_20Mestre_20Vitalino_20_281_29.pdf",
-  "data": "2026-12-22T09:49Z",
+  "data": "2026-12-22T14:46Z",
   "status": 404,
   "erro": "Not Found"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Ana-Maria-Bottoni.pdf": {
   "arquivo": "c099e3ca-ligarj.com.br_wp-content_uploads_2023_02_Alegoria-Ana-Maria-Bottoni.pdf",
-  "data": "2026-12-22T09:49Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023822",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7758744,
-  "sha256": "c19b069a56b35c8d85107e3feacb226346adca037c12716fd2f2277bf8701294",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023822id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Ana-Maria-Bottoni.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Carla-Maria.pdf": {
   "arquivo": "32646b61-ligarj.com.br_wp-content_uploads_2023_02_Alegoria-Carla-Maria.pdf",
-  "data": "2026-12-22T09:49Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023808",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 8328164,
-  "sha256": "0733adfa2f6aeae854c1d206d0e0e06f1a1906118f0653a3b911d86ee6ed217a",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023808id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Carla-Maria.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Renato-Costa.pdf": {
   "arquivo": "72bc8c42-ligarj.com.br_wp-content_uploads_2023_02_Alegoria-Renato-Costa.pdf",
-  "data": "2026-12-22T09:49Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023757",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7259614,
-  "sha256": "45f34043ab317bede9d55c762e408c15769eef03ae372358e77a926cd93b9952",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023757id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Renato-Costa.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Servolo.pdf": {
   "arquivo": "b439a502-ligarj.com.br_wp-content_uploads_2023_02_Alegoria-Servolo.pdf",
-  "data": "2026-12-22T09:49Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023759",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 8452694,
-  "sha256": "3d30978634599d3f52da6f00ab56b8b21582288b98d634ac4282907f9f60e054",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023759id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Servolo.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Jorge-Gomes.pdf": {
   "arquivo": "a7ef247f-ligarj.com.br_wp-content_uploads_2023_02_Bateria-Jorge-Gomes.pdf",
-  "data": "2026-12-22T09:49Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023917",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7245774,
-  "sha256": "aec3f722761bef193242e99bd2f0e393070fe8c872dcf767d7578f726a4f7e5b",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023917id_/https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Jorge-Gomes.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Paulo-Cesar.pdf": {
   "arquivo": "074423aa-ligarj.com.br_wp-content_uploads_2023_02_Bateria-Paulo-Cesar.pdf",
-  "data": "2026-12-22T09:49Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023742",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 8019642,
-  "sha256": "c5dac39821b538e6dd9e6cc9618a2b8ceac86c3d674c083d4e8205f31db175f0",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023742id_/https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Paulo-Cesar.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Ricardo-Silva.pdf": {
   "arquivo": "cd943696-ligarj.com.br_wp-content_uploads_2023_02_Bateria-Ricardo-Silva.pdf",
-  "data": "2026-12-22T09:50Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023754",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 6964916,
-  "sha256": "b78db7e397996163fa9de92e4a86a63acc6d040b60deedd84ed8ccc5e7f9cc5c",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023754id_/https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Ricardo-Silva.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Rodrigo-Braz.pdf": {
   "arquivo": "c03c1dc9-ligarj.com.br_wp-content_uploads_2023_02_Bateria-Rodrigo-Braz.pdf",
-  "data": "2026-12-22T09:50Z",
+  "data": "2026-12-22T14:46Z",
   "status": 404,
   "erro": "Not Found"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Marlene.pdf": {
   "arquivo": "3688a76e-ligarj.com.br_wp-content_uploads_2023_02_Casal-Marlene.pdf",
-  "data": "2026-12-22T09:50Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023756",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7438297,
-  "sha256": "bc4bbb5649047bcc40049e44b0b678e4397fe717d2e21f261a7209eccccf47fb",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023756id_/https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Marlene.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Plinio.pdf": {
   "arquivo": "35c88fec-ligarj.com.br_wp-content_uploads_2023_02_Casal-Plinio.pdf",
-  "data": "2026-12-22T09:50Z",
-  "status": 404,
-  "erro": "Not Found"
- },
- "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Bruna-Oliveira.pdf": {
-  "arquivo": "ef28a0cd-ligarj.com.br_wp-content_uploads_2023_02_Comissao-Bruna-Oliveira.pdf",
-  "data": "2026-12-22T09:50Z",
+  "data": "2026-12-22T14:46Z",
   "status": 200,
   "via": "wayback",
   "captura": "20230315023751",
   "erroOriginal": "Not Found",
   "statusOriginal": 404,
-  "bytes": 6928273,
-  "sha256": "cf0e2dc8f809109ad9133b0157570230b1ddafe93432fa492c4b152639635555",
+  "bytes": 8049636,
+  "sha256": "ddd26da082ab814a022faeb5e3111ee397c6b2d3b02dd20a9059c57685174382",
   "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023751id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Bruna-Oliveira.pdf"
+  "final": "https://web.archive.org/web/20230315023751id_/https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Plinio.pdf"
+ },
+ "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Bruna-Oliveira.pdf": {
+  "arquivo": "ef28a0cd-ligarj.com.br_wp-content_uploads_2023_02_Comissao-Bruna-Oliveira.pdf",
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Flavio-Xavier.pdf": {
   "arquivo": "432d9383-ligarj.com.br_wp-content_uploads_2023_02_Comissao-Flavio-Xavier.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023839",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7229405,
-  "sha256": "a85ad2a27fcb31474f0c36078a14e2c0843eb6f199ae149934c9f29961c28d2b",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023839id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Flavio-Xavier.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Simone-Marques.pdf": {
   "arquivo": "ea37661e-ligarj.com.br_wp-content_uploads_2023_02_Comissao-Simone-Marques.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023803",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 8209499,
-  "sha256": "8b78d150f50721c4c973445709f765375b91c5800b9ac6b51cbad37bd8f8df77",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023803id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Simone-Marques.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-de-Frente-Fernando-Antonio.pdf": {
   "arquivo": "1f4dc784-ligarj.com.br_wp-content_uploads_2023_02_Comissao-de-Frente-Fernando-Antonio.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023757",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 8112495,
-  "sha256": "ccb0d6ecb5ace74f292b9dfa316d09a823c710f8e682b97f96226b58b0b59142",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023757id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-de-Frente-Fernando-Antonio.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Camila-Correa.pdf": {
   "arquivo": "9de9e380-ligarj.com.br_wp-content_uploads_2023_02_Enredo-Camila-Correa.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023802",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 10464168,
-  "sha256": "bf2edb6711c68ec2000a948585214b232f66f6f43ba628f31ad29da09327f9a3",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023802id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Camila-Correa.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Clecia-dos-Reis.pdf": {
   "arquivo": "72672f7d-ligarj.com.br_wp-content_uploads_2023_02_Enredo-Clecia-dos-Reis.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023758",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9825394,
-  "sha256": "165a06d2d8eb36bde91d2c244e9723f5433b4ca7cf21fcfcb9e6375181259a14",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Clecia-dos-Reis.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Leandro-Machado.pdf": {
   "arquivo": "03300739-ligarj.com.br_wp-content_uploads_2023_02_Enredo-Leandro-Machado.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023852",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9947286,
-  "sha256": "4eac95e0504f25ef43150fea85e9c72a9ef8f9c4277fac80ec3d94c379c4a1f8",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023852id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Leandro-Machado.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Talita-Veloso.pdf": {
   "arquivo": "ed2608fb-ligarj.com.br_wp-content_uploads_2023_02_Enredo-Talita-Veloso.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023759",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9617015,
-  "sha256": "77fa534c842af7a06cf2fff69a5d694f1f03af7ddb039c07c2f22e0e54442385",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023759id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Talita-Veloso.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Fabio-Canejo.pdf": {
   "arquivo": "22f7c69b-ligarj.com.br_wp-content_uploads_2023_02_Evolucao-Fabio-Canejo.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023806",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9306092,
-  "sha256": "d7eb45ba1a6780187498eb964ff3074e90bf9c700d926ddb5f9dcd99a7c3ba13",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023806id_/https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Fabio-Canejo.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Jaqueline-Rodrigues.pdf": {
   "arquivo": "52bdb52d-ligarj.com.br_wp-content_uploads_2023_02_Evolucao-Jaqueline-Rodrigues.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023758",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 6642420,
-  "sha256": "fd96fe2cd2a449e81c58f0dfbb69c19faef87cbce4d7720f80cc3b9753c4579f",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Jaqueline-Rodrigues.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Matheus-Vicente.pdf": {
   "arquivo": "442d7376-ligarj.com.br_wp-content_uploads_2023_02_Evolucao-Matheus-Vicente.pdf",
-  "data": "2026-12-22T09:51Z",
+  "data": "2026-12-22T14:47Z",
   "status": 404,
   "erro": "Not Found"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Roberto-Manhaes.pdf": {
   "arquivo": "380071d6-ligarj.com.br_wp-content_uploads_2023_02_Evolucao-Roberto-Manhaes.pdf",
-  "data": "2026-12-22T09:51Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023758",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7734392,
-  "sha256": "fe91da772794798af0a8c361469d9e0dff9cfaed4d02f506a5da360ca2c5d2c8",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Roberto-Manhaes.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Adrian.pdf": {
   "arquivo": "5f2a85c4-ligarj.com.br_wp-content_uploads_2023_02_Fantasia-Adrian.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023802",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 8229180,
-  "sha256": "bd74544d3bd68e20852a5755e43298293137cfd73e304d3192ff7b97d02f5fc3",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023802id_/https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Adrian.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Anderson-Ferreira.pdf": {
   "arquivo": "67649bb6-ligarj.com.br_wp-content_uploads_2023_02_Fantasia-Anderson-Ferreira.pdf",
-  "data": "2026-12-22T09:52Z",
+  "data": "2026-12-22T14:48Z",
   "status": 404,
   "erro": "Not Found"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Antonio-Augusto.pdf": {
   "arquivo": "305ea861-ligarj.com.br_wp-content_uploads_2023_02_Fantasia-Antonio-Augusto.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023808",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9218712,
-  "sha256": "6519de22fcc45952ce5898375c3b549048e14b221d3fedbc2c02fc1df819e380",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023808id_/https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Antonio-Augusto.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Luciano-Moreira.pdf": {
   "arquivo": "fbafba50-ligarj.com.br_wp-content_uploads_2023_02_Fantasia-Luciano-Moreira.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023745",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7617266,
-  "sha256": "e87029286aa2e3fd2c8c7d3f64b574601b09a4f4c4466d0c6482417d47155cd4",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023745id_/https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Luciano-Moreira.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Alexandre-Magalhaes.pdf": {
   "arquivo": "1b42f5d8-ligarj.com.br_wp-content_uploads_2023_02_Harmonia-Alexandre-Magalhaes.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023758",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 10060435,
-  "sha256": "a207b3ff7d323252597f3ab11a6e7b1998e2bd676fc04224abdf94d9c2244b00",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Alexandre-Magalhaes.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Cristina-Reis.pdf": {
   "arquivo": "2088c785-ligarj.com.br_wp-content_uploads_2023_02_Harmonia-Cristina-Reis.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023800",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9151454,
-  "sha256": "1cd3295e14e0268432fcb39c92e93d285870f02e9c62a1075b821e40936c9b86",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023800id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Cristina-Reis.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Jorge-Carvalho.pdf": {
   "arquivo": "ddae5912-ligarj.com.br_wp-content_uploads_2023_02_Harmonia-Jorge-Carvalho.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023742",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9982081,
-  "sha256": "f3868aa482bdc73c758bd3e93f4829d0e5deca0dcb5d15382634ec42cdc2101d",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023742id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Jorge-Carvalho.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Laio-Lopes.pdf": {
   "arquivo": "61caea68-ligarj.com.br_wp-content_uploads_2023_02_Harmonia-Laio-Lopes.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023759",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 9582788,
-  "sha256": "d76057a934977ed69347188d69f3fe5ba739382222479857a8d21bca16080fa7",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023759id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Laio-Lopes.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Elizeu-de-Miranda.pdf": {
   "arquivo": "40b07e5e-ligarj.com.br_wp-content_uploads_2023_02_Mestre-sala-Elizeu-de-Miranda.pdf",
-  "data": "2026-12-22T09:52Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023748",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7798091,
-  "sha256": "3b6ba744d8ed0e4190c9d2064db331b13c980bdbebee2098a2a8b2f542c62972",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023748id_/https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Elizeu-de-Miranda.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Simone-de-Lima.pdf": {
   "arquivo": "655d1431-ligarj.com.br_wp-content_uploads_2023_02_Mestre-sala-Simone-de-Lima.pdf",
-  "data": "2026-12-22T09:53Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023748",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 6796539,
-  "sha256": "3e1dd818a349791b42069fb9bc5e813520895877995762ea1b1a4e5f38d9a607",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023748id_/https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Simone-de-Lima.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Barbara-Passos.pdf": {
   "arquivo": "6f60b1df-ligarj.com.br_wp-content_uploads_2023_02_Samba-Enredo-Barbara-Passos.pdf",
-  "data": "2026-12-22T09:53Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023802",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 6850384,
-  "sha256": "a9410fe1a2623d63ee73492962182eccbf09be7c117c988abb8444c2f1ecbf58",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023802id_/https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Barbara-Passos.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Fernanda-Goncalves.pdf": {
   "arquivo": "4ec0017c-ligarj.com.br_wp-content_uploads_2023_02_Samba-Enredo-Fernanda-Goncalves.pdf",
-  "data": "2026-12-22T09:53Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023811",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7904138,
-  "sha256": "f63fbcfa2d50e0a809c65a82de04a3f8b94eb9922e51e68a8b0f421a46cd6e01",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023811id_/https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Fernanda-Goncalves.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Renato-Vazquez.pdf": {
   "arquivo": "8e0e85b9-ligarj.com.br_wp-content_uploads_2023_02_Samba-Enredo-Renato-Vazquez.pdf",
-  "data": "2026-12-22T09:53Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023747",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 8896709,
-  "sha256": "a72f433340c50c5a2a71423553404e05c7939da08ad3f5aab01ef4a9c596e51c",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023747id_/https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Renato-Vazquez.pdf"
+  "status": "já salvo"
  },
  "https://ligarj.com.br/wp-content/uploads/2023/02/Sambas-Vinicius-Cesar.pdf": {
   "arquivo": "d8a0d84c-ligarj.com.br_wp-content_uploads_2023_02_Sambas-Vinicius-Cesar.pdf",
-  "data": "2026-12-22T09:53Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20230315023758",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 7654078,
-  "sha256": "df6d3113b7bf999812a158ba497a98d0c365c6d8b6cb8815168f7ca52f797c29",
-  "tipo": "application/pdf",
-  "final": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Sambas-Vinicius-Cesar.pdf"
+  "status": "já salvo"
  },
  "https://ligasp.com.br/wp-content/uploads/2025/03/JUSTIFICATIVAS-2025-ACADEMICOS-DO-TATUAPE.pdf": {
   "arquivo": "168f06d0-ligasp.com.br_wp-content_uploads_2025_03_JUSTIFICATIVAS-2025-ACADEMICOS-DO-TATUAPE.pdf",
@@ -2359,13 +2149,13 @@
  },
  "https://repositorio.ufba.br/bitstream/ri/2331/1/CadCRH-2007-393%20CS.pdf": {
   "arquivo": "0b44bd17-repositorio.ufba.br_bitstream_ri_2331_1_CadCRH-2007-393_20CS.pdf",
-  "data": "2026-12-22T09:53Z",
-  "status": "erro",
-  "erro": "<urlopen error timed out>"
+  "data": "2026-12-22T14:49Z",
+  "status": 468,
+  "erro": ""
  },
  "https://repositorio.ufc.br/bitstream/riufc/62196/3/2021_tcc_gsborges.pdf": {
   "arquivo": "fd1f38fe-repositorio.ufc.br_bitstream_riufc_62196_3_2021_tcc_gsborges.pdf",
-  "data": "2026-12-22T10:02Z",
+  "data": "2026-12-22T14:49Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -2375,9 +2165,9 @@
  },
  "https://www.laymert.com.br/wp-content/uploads/2015/02/Relato-da-visita-%C3%A0Aldeia-Watoriki-%E2%80%93-festa-da-pupunha.pdf": {
   "arquivo": "4b327f8c-www.laymert.com.br_wp-content_uploads_2015_02_Relato-da-visita-_C3_A0Aldeia-Watoriki-_E2_80_93-festa-da-pupunha.pdf",
-  "data": "2026-12-22T10:11Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T14:58Z",
+  "status": 404,
+  "erro": "Not Found"
  },
  "https://www.maxwell.vrac.puc-rio.br/27070/27070_3.PDF": {
   "arquivo": "2573ae42-www.maxwell.vrac.puc-rio.br_27070_27070_3.PDF",
@@ -2389,9 +2179,9 @@
  },
  "https://www.ufmg.br/cienciaparatodos/wp-content/uploads/2012/08/leituraparatodos/e5_30alendaamazonicadeboiuna.pdf": {
   "arquivo": "002193b8-www.ufmg.br_cienciaparatodos_wp-content_uploads_2012_08_leituraparatodos_e5_30alendaamazonicadeboiuna.pdf",
-  "data": "2026-12-22T10:20Z",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T14:58Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "https://www.ufmg.br/revistaufmg/downloads/22/11-Artigo-11-p142-159.pdf": {
   "arquivo": "0215eff7-www.ufmg.br_revistaufmg_downloads_22_11-Artigo-11-p142-159.pdf",

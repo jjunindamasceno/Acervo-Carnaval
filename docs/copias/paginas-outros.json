@@ -1,13 +1,13 @@
 {
  "http://15.vianetworks.com.br": {
   "arquivo": "d70e5759-15.vianetworks.com.br.html",
-  "data": "2026-12-22T08:42Z",
+  "data": "2026-12-22T13:16Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://21dedezembro2012.blogspot.com.br/2013/10/profecias-hopi-alarmante-verdade-sobre.html": {
   "arquivo": "ee548ce7-21dedezembro2012.blogspot.com.br_2013_10_profecias-hopi-alarmante-verdade-sobre.html",
-  "data": "2026-12-22T08:42Z",
+  "data": "2026-12-22T13:16Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -53,13 +53,13 @@
  },
  "http://agenciabrasil.ebc.com.br/geral/noticia/2017-09/chacrinha-100-anos-conheca-trajetoria-do-velhoguerreiro": {
   "arquivo": "9ef4c6e1-agenciabrasil.ebc.com.br_geral_noticia_2017-09_chacrinha-100-anos-conheca-trajetoria-do-velhoguerreiro.html",
-  "data": "2026-12-22T08:44Z",
+  "data": "2026-12-22T13:18Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://agenciabrasil.ebc.com.br/internacional/noticia/2017-08/trump-anuncia-projeto-parareduzir-metade-imigracao-legal-aos-eua": {
   "arquivo": "ab48f452-agenciabrasil.ebc.com.br_internacional_noticia_2017-08_trump-anuncia-projeto-parareduzir-metade-imigracao-legal-aos-eua.html",
-  "data": "2026-12-22T08:44Z",
+  "data": "2026-12-22T13:18Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -74,13 +74,13 @@
  },
  "http://ahistoriadepetropolis.blogspot.com/2013/03/o-caminho-novo.html": {
   "arquivo": "2b40ccfd-ahistoriadepetropolis.blogspot.com_2013_03_o-caminho-novo.html",
-  "data": "2026-12-22T08:44Z",
+  "data": "2026-12-22T13:18Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://ahistoriadepetropolis.blogspot.com/2013/04/a-estrada-de-ferro-de-petropolis.html": {
   "arquivo": "0e3d35d3-ahistoriadepetropolis.blogspot.com_2013_04_a-estrada-de-ferro-de-petropolis.html",
-  "data": "2026-12-22T08:46Z",
+  "data": "2026-12-22T13:20Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -110,7 +110,7 @@
  },
  "http://amaivos.uol.com.br/amaivos09/noticia/noticia.asp?cod_noticia=8053&cod_canal=42": {
   "arquivo": "e6ca9ac3-amaivos.uol.com.br_amaivos09_noticia_noticia.asp_cod_noticia_8053_cod_canal_42.html",
-  "data": "2026-12-22T08:49Z",
+  "data": "2026-12-22T13:21Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
@@ -190,6 +190,33 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.uff.br/items/bec89c22-38a0-475e-98df-856b97b3c133"
  },
+ "http://app.uff.br/riuff/handle/1/31952": {
+  "arquivo": "6e83e4f2-app.uff.br_riuff_handle_1_31952.html",
+  "data": "2026-12-22T13:21Z",
+  "status": 200,
+  "bytes": 653980,
+  "sha256": "d0f8e0298325772c0e2e3d3de7c860449ef921ea43bbba7115275363b500f78c",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://repositorio.uff.br/items/e7104776-3297-4af4-afa8-b45a800ebe91"
+ },
+ "http://app.uff.br/riuff/handle/1/32252": {
+  "arquivo": "39e9efdf-app.uff.br_riuff_handle_1_32252.html",
+  "data": "2026-12-22T13:21Z",
+  "status": 200,
+  "bytes": 659417,
+  "sha256": "add263902d064433d9fd905eeb637aceddea917295ac6d4be14441251d9f3181",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://repositorio.uff.br/items/7b2729c3-3dc8-4af0-9b5b-88bb15b55f8f"
+ },
+ "http://app.uff.br/riuff/handle/1/32717": {
+  "arquivo": "08d1dbb3-app.uff.br_riuff_handle_1_32717.html",
+  "data": "2026-12-22T13:22Z",
+  "status": 200,
+  "bytes": 655450,
+  "sha256": "dbac7dee5822aee5322481b014c031b1b2d578a6749bdd4edac25ccda5bbc0e8",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://repositorio.uff.br/items/af315885-b7ba-4d59-832a-59925e7fa239"
+ },
  "http://arte.folha.uol.com.br/tudo-sobre/rio-em-transformacao/rio-carioca": {
   "arquivo": "1848ffef-arte.folha.uol.com.br_tudo-sobre_rio-em-transformacao_rio-carioca.html",
   "data": "2026-12-21T02:14Z",
@@ -228,7 +255,7 @@
  },
  "http://artesanatosustentavel.com.br/2016/02/mestre-manuel-eudocio-o-discipulo-de-mestre-vitalinoque-tinha-estilo-proprio/": {
   "arquivo": "21b1019d-artesanatosustentavel.com.br_2016_02_mestre-manuel-eudocio-o-discipulo-de-mestre-vitalinoque-tinha-estilo-proprio.html",
-  "data": "2026-12-22T08:50Z",
+  "data": "2026-12-22T13:22Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
@@ -258,13 +285,13 @@
  },
  "http://aulasparticulares.org/material-de-apoio/fisica/mecanica/os-trens-mais-rapidos-do-mundo": {
   "arquivo": "b6a33560-aulasparticulares.org_material-de-apoio_fisica_mecanica_os-trens-mais-rapidos-do-mundo.html",
-  "data": "2026-12-22T08:54Z",
+  "data": "2026-12-22T13:24Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://aventurasnahistoria.uol.com.br/noticias/acervo/bartolomeu-lourenco-gusmao-padre-queria-voar434927.phtml": {
   "arquivo": "f2cbbdb0-aventurasnahistoria.uol.com.br_noticias_acervo_bartolomeu-lourenco-gusmao-padre-queria-voar434927.phtml.html",
-  "data": "2026-12-22T08:56Z",
+  "data": "2026-12-22T13:25Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
@@ -289,6 +316,15 @@
   "sha256": "1e099e9506fa64de47e735272ee32d17073db3d8b04a681a163348f5271c756e",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://baudashistoriasepoemas.blogspot.com/2010/04/irmaos-grimm.html"
+ },
+ "http://bdm.unb.br/handle/10483/12154": {
+  "arquivo": "2dfbf6ba-bdm.unb.br_handle_10483_12154.html",
+  "data": "2026-12-22T13:27Z",
+  "status": 200,
+  "bytes": 42439,
+  "sha256": "1f3851bbd7c62cfba57f0c24501c979cb4e07f9242e2f4faef86e5af2a197f70",
+  "tipo": "text/html;charset=UTF-8",
+  "final": "https://bdm.unb.br/handle/10483/12154"
  },
  "http://betoquintas.blogspot.com.br/2015/01/tupa-o-medianeiro.html": {
   "arquivo": "daa806ff-betoquintas.blogspot.com.br_2015_01_tupa-o-medianeiro.html",
@@ -328,7 +364,7 @@
  },
  "http://biocombustivel.info": {
   "arquivo": "8fb9e92a-biocombustivel.info.html",
-  "data": "2026-12-22T08:56Z",
+  "data": "2026-12-22T13:27Z",
   "status": 200,
   "via": "wayback",
   "captura": "20180719112649",
@@ -350,9 +386,9 @@
  },
  "http://biografiasgls.blogspot.com.br/2014/02/clovis-bornay.html": {
   "arquivo": "a2cdca50-biografiasgls.blogspot.com.br_2014_02_clovis-bornay.html",
-  "data": "2026-12-22T08:58Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T13:27Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://blogdeheraldica.blogspot.com/2008_10_26_archive.html": {
   "arquivo": "6ad379dc-blogdeheraldica.blogspot.com_2008_10_26_archive.html",
@@ -365,19 +401,19 @@
  },
  "http://blogs.diariodonordeste.com.br/cariri/cultura/folia-de-reis-toma-conta-das-ruas-do-cariricearense/": {
   "arquivo": "35bde690-blogs.diariodonordeste.com.br_cariri_cultura_folia-de-reis-toma-conta-das-ruas-do-cariricearense.html",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://blogs.diariodonordeste.com.br/cariri/cultura/professor-explica-tradicao-do-reisado-no-cariri/": {
   "arquivo": "e9edd7b2-blogs.diariodonordeste.com.br_cariri_cultura_professor-explica-tradicao-do-reisado-no-cariri.html",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://blogs.estadao.com.br/daniel-piza/senna-o-mito-mais-rapido-da-f-1": {
   "arquivo": "f9bab4e9-blogs.estadao.com.br_daniel-piza_senna-o-mito-mais-rapido-da-f-1.html",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -392,7 +428,7 @@
  },
  "http://bndigital.bn.gov.br": {
   "arquivo": "07270d67-bndigital.bn.gov.br.html",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -407,7 +443,7 @@
  },
  "http://br.geocities. Acessado": {
   "arquivo": "6222fcf8-br.geocities._Acessado.html",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": "erro",
   "erro": "URL can't contain control characters. 'br.geocities. Acessado' (found at least ' ')"
  },
@@ -435,79 +471,79 @@
  },
  "http://brasil.estadao.com.br/noticias/geral,cemiterio-de-ny-guarda-historia-de-judeus-dobrasil,900304": {
   "arquivo": "4fe582fd-brasil.estadao.com.br_noticias_geral_cemiterio-de-ny-guarda-historia-de-judeus-dobrasil_900304.html",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://brasilescola.uol.com.br/china/made-in-china-como-china-virou-potencia.htm>": {
   "arquivo": "32991c82-brasilescola.uol.com.br_china_made-in-china-como-china-virou-potencia.htm",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://brasilescola.uol.com.br/curiosidades/a-rota-seda.htm": {
   "arquivo": "1923981e-brasilescola.uol.com.br_curiosidades_a-rota-seda.htm",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 200,
   "bytes": 141357,
-  "sha256": "31ffe30b1a309496401ee4de9a1efcfcfe4e66610f4798e973882cadd6dcbaeb",
+  "sha256": "e458f28b2df5ca24d6aae24752c9502a890cb65cf88fa35c37160e0352725fa0",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/curiosidades/a-rota-seda.htm"
  },
  "http://brasilescola.uol.com.br/curiosidades/o-que-e-a-lenda-do-santo-graal.htm": {
   "arquivo": "6b1c8f11-brasilescola.uol.com.br_curiosidades_o-que-e-a-lenda-do-santo-graal.htm",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 200,
   "bytes": 122853,
-  "sha256": "f7a216e216c488bbd76e1c35cfaf3ac9d4865fbb51fe30d81a5fb72137be03ee",
+  "sha256": "a8584e0b49ace22da328dfca3dd9eb3d8cc6e0a5429f47f62dee923a509a26af",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/curiosidades/o-que-e-a-lenda-do-santo-graal.htm"
  },
  "http://brasilescola.uol.com.br/datas-comemorativas/dia-telefone.htm": {
   "arquivo": "6b034260-brasilescola.uol.com.br_datas-comemorativas_dia-telefone.htm",
-  "data": "2026-12-22T09:02Z",
+  "data": "2026-12-22T13:29Z",
   "status": 200,
   "bytes": 125658,
-  "sha256": "92a603a3e03eb6f2947eea19bc5964e22385667e4ec6609c8f44a250f0e5495d",
+  "sha256": "734243475117e374e426c4d7e3a09e366a6b4bd64773c009d383bfa328995f34",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/datas-comemorativas/dia-telefone.htm"
  },
  "http://brasilescola.uol.com.br/folclore/iara.htm": {
   "arquivo": "c0251158-brasilescola.uol.com.br_folclore_iara.htm",
-  "data": "2026-12-22T09:03Z",
+  "data": "2026-12-22T13:29Z",
   "status": 200,
   "bytes": 124905,
-  "sha256": "82212697de366a489cfebbbd5b70f2f31fe2b6675db1445fc8e97ad70c210fa5",
+  "sha256": "ff91e95303cf86c3cb7d04f827878a053474874979a135133a85f243f2f083fe",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/folclore/iara.htm"
  },
  "http://brasilescola.uol.com.br/historiag/invencao-imprensa.htm": {
   "arquivo": "3dd1dcfd-brasilescola.uol.com.br_historiag_invencao-imprensa.htm",
-  "data": "2026-12-22T09:03Z",
+  "data": "2026-12-22T13:29Z",
   "status": 200,
   "bytes": 131158,
-  "sha256": "eeff019c082278ef5b9e9a2ee72f0edcd1d6517f4c90f19ed04a4ec210b11f3a",
+  "sha256": "a9b767870db96abc49e15de955550976c0b3de1917c4e68cecded15e0891b2bd",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/historiag/invencao-imprensa.htm"
  },
  "http://brasilescola.uol.com.br/matematica/o-abaco.htm": {
   "arquivo": "8de956c8-brasilescola.uol.com.br_matematica_o-abaco.htm",
-  "data": "2026-12-22T09:03Z",
+  "data": "2026-12-22T13:29Z",
   "status": 200,
   "bytes": 114840,
-  "sha256": "2bb439daa9478ca4920cb7f6dbf27ba29b03322c8deb720a3c70e7a96446a129",
+  "sha256": "b6a74704f0cfe1202c6afd4f5e9723ef771f7f87364a2ef1cb348041fa1b5742",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/matematica/o-abaco.htm"
  },
  "http://bravonline.abril.com.br/materia/depois-do-fim-do-mundo": {
   "arquivo": "6fe371ee-bravonline.abril.com.br_materia_depois-do-fim-do-mundo.html",
-  "data": "2026-12-22T09:03Z",
+  "data": "2026-12-22T13:29Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://brintrup-film.de/PAGES/TEXT%20FILM%20PAGES/treatment%20Tambor%20P.html": {
   "arquivo": "66200da0-brintrup-film.de_PAGES_TEXT_20FILM_20PAGES_treatment_20Tambor_20P.html",
-  "data": "2026-12-22T09:04Z",
+  "data": "2026-12-22T13:29Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -522,7 +558,7 @@
  },
  "http://cafehistoria.ning.com/profiles/blogs/guia-e-hist-rias-de-guia": {
   "arquivo": "ba5c5d69-cafehistoria.ning.com_profiles_blogs_guia-e-hist-rias-de-guia.html",
-  "data": "2026-12-22T09:04Z",
+  "data": "2026-12-22T13:29Z",
   "status": 200,
   "via": "wayback",
   "captura": "20170504050319",
@@ -562,31 +598,31 @@
  },
  "http://chc.cienciahoje.uol.com.br/a-fantastica-historia-do-chocolate/": {
   "arquivo": "24bcebfb-chc.cienciahoje.uol.com.br_a-fantastica-historia-do-chocolate.html",
-  "data": "2026-12-22T09:05Z",
+  "data": "2026-12-22T13:29Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/as-aventuras-de-marco-polo": {
   "arquivo": "6137b3c3-chc.cienciahoje.uol.com.br_as-aventuras-de-marco-polo.html",
-  "data": "2026-12-22T09:22Z",
+  "data": "2026-12-22T13:46Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/como-chegar-la-sem-se-perder": {
   "arquivo": "92c7b54f-chc.cienciahoje.uol.com.br_como-chegar-la-sem-se-perder.html",
-  "data": "2026-12-22T09:30Z",
+  "data": "2026-12-22T13:55Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/recordistas-na-corrida": {
   "arquivo": "c829f55d-chc.cienciahoje.uol.com.br_recordistas-na-corrida.html",
-  "data": "2026-12-22T09:38Z",
+  "data": "2026-12-22T14:03Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://chc.cienciahoje.uol.com.br/se-liga": {
   "arquivo": "6776999b-chc.cienciahoje.uol.com.br_se-liga.html",
-  "data": "2026-12-22T09:46Z",
+  "data": "2026-12-22T14:11Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -601,16 +637,9 @@
  },
  "http://ciclodaseras.blogspot.com.br/2008/12/calendrio-maia-corrobora-profecia-hindu.html": {
   "arquivo": "7c710b3c-ciclodaseras.blogspot.com.br_2008_12_calendrio-maia-corrobora-profecia-hindu.html",
-  "data": "2026-12-22T09:54Z",
-  "status": 200,
-  "via": "wayback",
-  "captura": "20170405175530",
-  "erroOriginal": "Not Found",
-  "statusOriginal": 404,
-  "bytes": 56036,
-  "sha256": "7a5a6820947ef5730cee9809a87e2c70fd77a315759ce0796639e6378e5daa46",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "https://web.archive.org/web/20170405175530id_/http://ciclodaseras.blogspot.com.br/2008/12/calendrio-maia-corrobora-profecia-hindu.html"
+  "data": "2026-12-22T14:19Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://ciclodaseras.blogspot.com.br/2008/12/profecias-dos-indios-hopis.html": {
   "arquivo": "b47de143-ciclodaseras.blogspot.com.br_2008_12_profecias-dos-indios-hopis.html",
@@ -640,7 +669,7 @@
  },
  "http://ciencia.hsw.uol.com.br/camuflagem-animal.htm": {
   "arquivo": "09b222d3-ciencia.hsw.uol.com.br_camuflagem-animal.htm",
-  "data": "2026-12-22T09:55Z",
+  "data": "2026-12-22T14:21Z",
   "status": 200,
   "via": "wayback",
   "captura": "20160630145926",
@@ -653,7 +682,7 @@
  },
  "http://ciencia.hsw.uol.com.br/dez-teorias-conspiracao2.html": {
   "arquivo": "2337dedd-ciencia.hsw.uol.com.br_dez-teorias-conspiracao2.html",
-  "data": "2026-12-22T09:55Z",
+  "data": "2026-12-22T14:21Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
@@ -685,7 +714,7 @@
  },
  "http://ciencia.hsw.uol.com.br/homem-das-cavernas.htm": {
   "arquivo": "f8a5074d-ciencia.hsw.uol.com.br_homem-das-cavernas.htm",
-  "data": "2026-12-22T09:57Z",
+  "data": "2026-12-22T14:21Z",
   "status": 200,
   "via": "wayback",
   "captura": "20160913093248",
@@ -698,7 +727,7 @@
  },
  "http://ciencia.hsw.uol.com.br/penas-de-pavao1.htm": {
   "arquivo": "4841231f-ciencia.hsw.uol.com.br_penas-de-pavao1.htm",
-  "data": "2026-12-22T09:58Z",
+  "data": "2026-12-22T14:21Z",
   "status": 200,
   "via": "wayback",
   "captura": "20130315020204",
@@ -743,13 +772,13 @@
  },
  "http://cinema.cineclick.uol.com.br/filmes/ficha/nomefilme/quilombo/id/8860": {
   "arquivo": "1111d542-cinema.cineclick.uol.com.br_filmes_ficha_nomefilme_quilombo_id_8860.html",
-  "data": "2026-12-22T10:05Z",
+  "data": "2026-12-22T14:21Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://cinema.terra.com.br/ficha/0,,TIC-OI5583-MNfilmes,00.html": {
   "arquivo": "4d34ea8a-cinema.terra.com.br_ficha_0_TIC-OI5583-MNfilmes_00.html",
-  "data": "2026-12-22T10:05Z",
+  "data": "2026-12-22T14:21Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -764,13 +793,13 @@
  },
  "http://cleofas.com.br/a-historia-da-guarda-suica-do-papa/": {
   "arquivo": "65432eb0-cleofas.com.br_a-historia-da-guarda-suica-do-papa.html",
-  "data": "2026-12-22T10:14Z",
+  "data": "2026-12-22T14:30Z",
   "status": 503,
   "erro": "Service Unavailable"
  },
  "http://cliquemusic.uol.com.br/discos/ver/eterna-chama--candeia-20-anos": {
   "arquivo": "00143ae9-cliquemusic.uol.com.br_discos_ver_eterna-chama--candeia-20-anos.html",
-  "data": "2026-12-22T10:15Z",
+  "data": "2026-12-22T14:31Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -804,19 +833,19 @@
  },
  "http://conquista-do-espaco.blogspot.com.br/2010/05/rumo-ao-espaco_30.html?m=1": {
   "arquivo": "4ead1e91-conquista-do-espaco.blogspot.com.br_2010_05_rumo-ao-espaco_30.html_m_1.html",
-  "data": "2026-12-22T10:34Z",
+  "data": "2026-12-22T14:48Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://contraversao.com/pai-extraterrestre-mais-insano-da-historia-h-r-giger-morre-aos-74anos/http://www.myswitzerland.com/pt/wasserland-schweiz.html": {
   "arquivo": "f7f5f3d1--extraterrestre-mais-insano-da-historia-h-r-giger-morre-aos-74anos_http_www.myswitzerland.com_pt_wasserland-schweiz.html",
-  "data": "2026-12-22T10:36Z",
+  "data": "2026-12-22T14:50Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://correntedahistoria.blogspot.com.br/2012/03/fenicios-povo-do-mar.html": {
   "arquivo": "78b63efe-correntedahistoria.blogspot.com.br_2012_03_fenicios-povo-do-mar.html",
-  "data": "2026-12-22T10:38Z",
+  "data": "2026-12-22T14:52Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -848,40 +877,37 @@
  },
  "http://cultura.estadao.com.br/noticias/cinema,invencao-sem-futuro-dos-irmaos-lumiere--o-cinema-faz-120anos,10000005794": {
   "arquivo": "b4737815-cultura.estadao.com.br_noticias_cinema_invencao-sem-futuro-dos-irmaos-lumiere--o-cinema-faz-120anos_10000005794.html",
-  "data": "2026-12-22T10:40Z",
+  "data": "2026-12-22T14:54Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://culturanordestina;blogspot.com/2007/11/dicionario-nordestino.html": {
   "arquivo": "5f9c8793-culturanordestina_blogspot.com_2007_11_dicionario-nordestino.html",
-  "data": "2026-12-22T10:42Z",
+  "data": "2026-12-22T14:54Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://culturapopular2.blogspot.com.br/2010/04/origem-de-algumas-expressoes.html": {
   "arquivo": "9c3de223-culturapopular2.blogspot.com.br_2010_04_origem-de-algumas-expressoes.html",
-  "data": "2026-12-22T10:42Z",
+  "data": "2026-12-22T14:54Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://dererummundi.blogspot.com/2009/10/darwin-diario-do-beagle-fosseis.html": {
   "arquivo": "b6ba1452-dererummundi.blogspot.com_2009_10_darwin-diario-do-beagle-fosseis.html",
-  "data": "2026-12-22T10:44Z",
-  "status": 200,
-  "bytes": 262731,
-  "sha256": "0dfcfc00b7d6e75f8d21c7eb1e1ddf195794173602767e503f2ca4f07bffc4e1",
-  "tipo": "text/html; charset=UTF-8",
-  "final": "https://dererummundi.blogspot.com/2009/10/darwin-diario-do-beagle-fosseis.html"
+  "data": "2026-12-22T14:56Z",
+  "status": 429,
+  "erro": "Too Many Requests"
  },
  "http://diariodebiologia.com/2012/05/como-seria-nossa-visao-se-tivessemos-olhos-de-aguia/": {
   "arquivo": "c670f21e-diariodebiologia.com_2012_05_como-seria-nossa-visao-se-tivessemos-olhos-de-aguia.html",
-  "data": "2026-12-22T10:46Z",
+  "data": "2026-12-22T14:58Z",
   "status": 522,
   "erro": ""
  },
  "http://diariodonordeste.verdesmares.com.br/cadernos/regional/monolitos-sao-a-sintese-do-semi-arido1.14175": {
   "arquivo": "7a540ff9-diariodonordeste.verdesmares.com.br_cadernos_regional_monolitos-sao-a-sintese-do-semi-arido1.14175.html",
-  "data": "2026-12-22T10:49Z",
+  "data": "2026-12-22T15:02Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -896,7 +922,7 @@
  },
  "http://dicionariompb.com.br/banda-eva/dados-artisticos": {
   "arquivo": "02dce35e-dicionariompb.com.br_banda-eva_dados-artisticos.html",
-  "data": "2026-12-22T10:49Z",
+  "data": "2026-12-22T15:02Z",
   "status": 200,
   "via": "wayback",
   "captura": "20191212192437",
@@ -922,7 +948,7 @@
  },
  "http://dicionariompb.com.br/bloco-afro-olodum": {
   "arquivo": "20ea74db-dicionariompb.com.br_bloco-afro-olodum.html",
-  "data": "2026-12-22T10:54Z",
+  "data": "2026-12-22T15:02Z",
   "status": 200,
   "via": "wayback",
   "captura": "20201028172301",
@@ -961,7 +987,7 @@
  },
  "http://dicionariompb.com.br/daniela-mercury/biografia": {
   "arquivo": "5db584eb-dicionariompb.com.br_daniela-mercury_biografia.html",
-  "data": "2026-12-22T10:56Z",
+  "data": "2026-12-22T15:02Z",
   "status": 200,
   "via": "wayback",
   "captura": "20201126151606",
@@ -974,7 +1000,7 @@
  },
  "http://dicionariompb.com.br/ivete-sangalo/biografia": {
   "arquivo": "0f62718a-dicionariompb.com.br_ivete-sangalo_biografia.html",
-  "data": "2026-12-22T10:58Z",
+  "data": "2026-12-22T15:05Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -993,7 +1019,7 @@
  },
  "http://dicionariompb.com.br/tia-dodo/dados-artisticos": {
   "arquivo": "96e52524-dicionariompb.com.br_tia-dodo_dados-artisticos.html",
-  "data": "2026-12-22T11:00Z",
+  "data": "2026-12-22T15:05Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1005,19 +1031,19 @@
  },
  "http://dicionariosvarios.blogspot.com.br/2009/06/dicionario-guarani-tupi-tupiantigo.html": {
   "arquivo": "4ad8924d-dicionariosvarios.blogspot.com.br_2009_06_dicionario-guarani-tupi-tupiantigo.html",
-  "data": "2026-12-22T11:02Z",
+  "data": "2026-12-22T15:05Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://directory.google.com/Top/Games/Video_Games/": {
   "arquivo": "757df872-directory.google.com_Top_Games_Video_Games.html",
-  "data": "2026-12-22T11:04Z",
+  "data": "2026-12-22T15:07Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://dirtylittlemummie.vilabol.uol.com.br/livros/bazin.htm": {
   "arquivo": "e87362b0-dirtylittlemummie.vilabol.uol.com.br_livros_bazin.htm",
-  "data": "2026-12-22T11:07Z",
+  "data": "2026-12-22T15:09Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -1076,13 +1102,13 @@
  },
  "http://dx.doi.org/10.1590/S0102-69091998000300004": {
   "arquivo": "bb8d4cef-dx.doi.org_10.1590_S0102-69091998000300004.html",
-  "data": "2026-12-22T11:07Z",
+  "data": "2026-12-22T15:09Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://editoraunesp.com.br/blog/-da-abolicao-da-escravatura-aos-dias-atuais-populacaonegra-ainda-enfrenta-desafios": {
   "arquivo": "a20eb59e-editoraunesp.com.br_blog_-da-abolicao-da-escravatura-aos-dias-atuais-populacaonegra-ainda-enfrenta-desafios.html",
-  "data": "2026-12-22T11:07Z",
+  "data": "2026-12-22T15:09Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1101,9 +1127,12 @@
  },
  "http://educacao.uol.com.br/atualidades/ult1685u285.jhtm": {
   "arquivo": "03679c55-educacao.uol.com.br_atualidades_ult1685u285.jhtm.html",
-  "data": "2026-12-22T11:09Z",
-  "status": 403,
-  "erro": "Forbidden"
+  "data": "2026-12-22T15:09Z",
+  "status": 200,
+  "bytes": 576243,
+  "sha256": "6dc979eb8a58b964e302d633c3735d53323904bbb6fcfd1d6502b2f837b6ddca",
+  "tipo": "text/html;charset=UTF-8",
+  "final": "https://vestibular.uol.com.br/resumo-das-disciplinas/atualidades/derretimento-das-geleiras-a-antartida-esta-mesmo-derretendo.htm"
  },
  "http://educacao.uol.com.br/biografias/albert-einstein.jhtm": {
   "arquivo": "713ccb0d-educacao.uol.com.br_biografias_albert-einstein.jhtm.html",
@@ -1152,9 +1181,16 @@
  },
  "http://educacao.uol.com.br/biografias/ult1789u495.jhtm": {
   "arquivo": "0c3ed4ae-educacao.uol.com.br_biografias_ult1789u495.jhtm.html",
-  "data": "2026-12-22T11:09Z",
-  "status": 403,
-  "erro": "Forbidden"
+  "data": "2026-12-22T15:09Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20110523200011",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 54730,
+  "sha256": "2287ac4892a2e015d22b145cd78c35a4baee384e969024aa95cc55dfbf09edc0",
+  "tipo": "text/html; charset=iso-8859-15",
+  "final": "https://web.archive.org/web/20110523200011id_/http://educacao.uol.com.br/biografias/ult1789u495.jhtm"
  },
  "http://educacao.uol.com.br/ciencias/aves-penas.jhtm": {
   "arquivo": "c1e5fc63-educacao.uol.com.br_ciencias_aves-penas.jhtm.html",
@@ -1203,9 +1239,9 @@
  },
  "http://educacao.uol.com.br/disciplinas/historia/pre-historia-2-o-surgimento-do-ser-humano-e-os-periodospre-historicos.htm": {
   "arquivo": "e6ca58b2-educacao.uol.com.br_disciplinas_historia_pre-historia-2-o-surgimento-do-ser-humano-e-os-periodospre-historicos.htm",
-  "data": "2026-12-22T11:09Z",
-  "status": 403,
-  "erro": "Forbidden"
+  "data": "2026-12-22T15:10Z",
+  "status": 404,
+  "erro": "Not Found"
  },
  "http://educacao.uol.com.br/historia-brasil/historia-regime-militar.jhtm": {
   "arquivo": "88a48960-educacao.uol.com.br_historia-brasil_historia-regime-militar.jhtm.html",
@@ -1218,31 +1254,31 @@
  },
  "http://educaterra.terra.com.br/voltaire/500br/carnaval.htm": {
   "arquivo": "21f0eea5-educaterra.terra.com.br_voltaire_500br_carnaval.htm",
-  "data": "2026-12-22T11:09Z",
+  "data": "2026-12-22T15:10Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://educaterra.terra.com.br/voltaire/cultura/bacantes.htm": {
   "arquivo": "d6d8173c-educaterra.terra.com.br_voltaire_cultura_bacantes.htm",
-  "data": "2026-12-22T11:18Z",
+  "data": "2026-12-22T15:19Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://educaterra.terra.com.br/voltaire/cultura/viajantes1.htm": {
   "arquivo": "70bc00e9-educaterra.terra.com.br_voltaire_cultura_viajantes1.htm",
-  "data": "2026-12-22T11:22Z",
+  "data": "2026-12-22T15:23Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://educaterra.terra.com.br/voltaire/index_cultura.htm": {
   "arquivo": "1a837a88-educaterra.terra.com.br_voltaire_index_cultura.htm",
-  "data": "2026-12-22T11:26Z",
+  "data": "2026-12-22T15:27Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://edukavita.blogspot.com.br/2014/10/teufelsbrucke-ponte-do-diabo-na-suica.html": {
   "arquivo": "0fff7893-edukavita.blogspot.com.br_2014_10_teufelsbrucke-ponte-do-diabo-na-suica.html",
-  "data": "2026-12-22T11:30Z",
+  "data": "2026-12-22T15:31Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -1257,7 +1293,7 @@
  },
  "http://efisica.if.usp.br/mecanica/curioso/historia/antiguidade": {
   "arquivo": "d88df2c1-efisica.if.usp.br_mecanica_curioso_historia_antiguidade.html",
-  "data": "2026-12-22T11:32Z",
+  "data": "2026-12-22T15:33Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -1285,25 +1321,25 @@
  },
  "http://enchantedmind.com/tangram/tangram.htm": {
   "arquivo": "24bb8dab-enchantedmind.com_tangram_tangram.htm",
-  "data": "2026-12-22T11:41Z",
-  "status": 403,
-  "erro": "Forbidden"
+  "data": "2026-12-22T15:42Z",
+  "status": "erro",
+  "erro": "Remote end closed connection without response"
  },
  "http://enciclopedia.itaucultural.org.br/pessoa10299/albert-eckhout": {
   "arquivo": "b4253e58-enciclopedia.itaucultural.org.br_pessoa10299_albert-eckhout.html",
-  "data": "2026-12-22T11:41Z",
+  "data": "2026-12-22T15:43Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://enciclopedia.itaucultural.org.br/pessoa6962/zacharias-wagener": {
   "arquivo": "b0828362-enciclopedia.itaucultural.org.br_pessoa6962_zacharias-wagener.html",
-  "data": "2026-12-22T11:41Z",
+  "data": "2026-12-22T15:43Z",
   "status": 403,
   "erro": "Forbidden"
  },
  "http://enciclopedia.itaucultural.org.br/pessoa9982/frans-post": {
   "arquivo": "8489969c-enciclopedia.itaucultural.org.br_pessoa9982_frans-post.html",
-  "data": "2026-12-22T11:42Z",
+  "data": "2026-12-22T15:43Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -1322,13 +1358,13 @@
  },
  "http://epoca.globo.com/ciencia-e-meio-ambiente/blog-do-planeta/noticia/2016/11/rio-doce-continuaimerso-na-lama-um-ano-apos-desastre-da-samarco.html": {
   "arquivo": "573105fb-cia-e-meio-ambiente_blog-do-planeta_noticia_2016_11_rio-doce-continuaimerso-na-lama-um-ano-apos-desastre-da-samarco.html",
-  "data": "2026-12-22T11:44Z",
-  "status": 504,
-  "erro": "Gateway Time-out"
+  "data": "2026-12-22T15:43Z",
+  "status": 404,
+  "erro": "Not Found"
  },
  "http://epoca.globo.com/tempo/noticia/2015/11/mariana-os-dramas-e-culpas-pela-tragedia.html": {
   "arquivo": "13add569-epoca.globo.com_tempo_noticia_2015_11_mariana-os-dramas-e-culpas-pela-tragedia.html",
-  "data": "2026-12-22T11:45Z",
+  "data": "2026-12-22T15:44Z",
   "status": 200,
   "bytes": 68047,
   "sha256": "f130e5d0a52a5587da0814b06f653f6c73fb2a938bbd1a49e4ee1212f7518c59",
@@ -1417,7 +1453,7 @@
  },
  "http://esportes.terra.com.br/automobilismo/formula1/f1-onboard/blog/2013/04/19/ha-28-anos-senna-vencia-sua-1ªcorrida-e-assombrava-a-f1": {
   "arquivo": "4830ad44-s.terra.com.br_automobilismo_formula1_f1-onboard_blog_2013_04_19_ha-28-anos-senna-vencia-sua-1_corrida-e-assombrava-a-f1.html",
-  "data": "2026-12-22T11:48Z",
+  "data": "2026-12-22T15:45Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
@@ -1442,7 +1478,7 @@
  },
  "http://exame.abril.com.br/tecnologia/noticias/solar-impulse-2-este-aviao-esta-perto-de-fazer-historia": {
   "arquivo": "133d482c-exame.abril.com.br_tecnologia_noticias_solar-impulse-2-este-aviao-esta-perto-de-fazer-historia.html",
-  "data": "2026-12-22T12:00Z",
+  "data": "2026-12-22T15:54Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -5] No address associated with hostname>"
  },
@@ -1457,13 +1493,13 @@
  },
  "http://fabiopestanaramos.blogspot.com/2010/12/importancia-do-papel-do-escravode.html?m=1": {
   "arquivo": "e20a8de5-fabiopestanaramos.blogspot.com_2010_12_importancia-do-papel-do-escravode.html_m_1.html",
-  "data": "2026-12-22T12:00Z",
+  "data": "2026-12-22T15:54Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://fabiopestanaramos.blogspot.com/2011/01/atuacao-dos-escravos-de-ganhona.html?m=1": {
   "arquivo": "283fce91-fabiopestanaramos.blogspot.com_2011_01_atuacao-dos-escravos-de-ganhona.html_m_1.html",
-  "data": "2026-12-22T12:02Z",
+  "data": "2026-12-22T15:56Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -1484,7 +1520,7 @@
  },
  "http://fatosquemudaramomundo.blogspot.com.br/2008/11/inveno-da-imprensa.html": {
   "arquivo": "c1d9ffa3-fatosquemudaramomundo.blogspot.com.br_2008_11_inveno-da-imprensa.html",
-  "data": "2026-12-22T12:05Z",
+  "data": "2026-12-22T15:57Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -1496,7 +1532,7 @@
  },
  "http://fimdostempos.net/profecias-maias-2012.html": {
   "arquivo": "f0092a6a-fimdostempos.net_profecias-maias-2012.html",
-  "data": "2026-12-22T12:09Z",
+  "data": "2026-12-22T15:59Z",
   "status": 522,
   "erro": "<none>"
  },
@@ -1517,73 +1553,73 @@
  },
  "http://franciscanos.org.br/?p=23189": {
   "arquivo": "342e3683-franciscanos.org.br_p_23189.html",
-  "data": "2026-12-22T12:13Z",
+  "data": "2026-12-22T16:01Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://g1.globo.com/Noticias/Mundo/0,,MUL1408926-5602,00LULA+RECLAMA+DE+IMPUNIDADE+PARA+BANQUEIROS+E+PARAISOS+FISCAIS.html": {
   "arquivo": "9841f17d-g1.globo.com_Noticias_Mundo_0_MUL1408926-5602_00LULA_RECLAMA_DE_IMPUNIDADE_PARA_BANQUEIROS_E_PARAISOS_FISCAIS.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:10Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/bomdiabrasil/0,,MUL1400002-16020,00NO+DIA+DO+SAMBA+BOM+DIA+HOMENAGEIA+DODO+DA+PORTELA.html": {
   "arquivo": "4e11d058-g1.globo.com_bomdiabrasil_0_MUL1400002-16020_00NO_DIA_DO_SAMBA_BOM_DIA_HOMENAGEIA_DODO_DA_PORTELA.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:10Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/ceara/noticia/2015/04/primeiro-acude-do-pais-cedro-busca-titulo-depatrimonio-mundial.html": {
   "arquivo": "a9c57f89-g1.globo.com_ceara_noticia_2015_04_primeiro-acude-do-pais-cedro-busca-titulo-depatrimonio-mundial.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:10Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/fantastico/noticia/2014/12/jornada-da-vida-viaja-ate-o-berco-da-humanidadeetiopia.html": {
   "arquivo": "7c20b629-g1.globo.com_fantastico_noticia_2014_12_jornada-da-vida-viaja-ate-o-berco-da-humanidadeetiopia.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:10Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/fantastico/noticia/2016/02/milhares-de-fieis-homenageiam-padre-cicero-emjuazeiro-do-norte-ce.html": {
   "arquivo": "21aee917-g1.globo.com_fantastico_noticia_2016_02_milhares-de-fieis-homenageiam-padre-cicero-emjuazeiro-do-norte-ce.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:11Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-news/noticia/2012/03/caixinhas-de-musica-de-marca-suica-tem-valor-igual-ao-deapartamento.html": {
   "arquivo": "aed4ffc4-g1.globo.com_globo-news_noticia_2012_03_caixinhas-de-musica-de-marca-suica-tem-valor-igual-ao-deapartamento.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:11Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-reporter/noticia/2012/04/o-pioneirismo-do-barao-de-maua-trazmodernidade-ao-pais-sobre-trilhos.html": {
   "arquivo": "a265bcdf-g1.globo.com_globo-reporter_noticia_2012_04_o-pioneirismo-do-barao-de-maua-trazmodernidade-ao-pais-sobre-trilhos.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:11Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-reporter/noticia/2016/09/maior-plantacao-de-rosas-do-brasil-fica-noceara-na-serra-de-ibiapaba.html": {
   "arquivo": "4ec98e9a-g1.globo.com_globo-reporter_noticia_2016_09_maior-plantacao-de-rosas-do-brasil-fica-noceara-na-serra-de-ibiapaba.html",
-  "data": "2026-12-22T12:22Z",
+  "data": "2026-12-22T16:11Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/globo-reporter/noticia/2016/09/trilha-no-parque-de-ubajara-no-ceara-levarios-cachoeiras-e-gruta.html": {
   "arquivo": "181ee335-g1.globo.com_globo-reporter_noticia_2016_09_trilha-no-parque-de-ubajara-no-ceara-levarios-cachoeiras-e-gruta.html",
-  "data": "2026-12-22T12:24Z",
+  "data": "2026-12-22T16:11Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/jornal-hoje/noticia/2015/08/poluicao-faz-aumentar-quantidade-de-aguapes-no-riotiete-sp.html": {
   "arquivo": "e6d5bb41-g1.globo.com_jornal-hoje_noticia_2015_08_poluicao-faz-aumentar-quantidade-de-aguapes-no-riotiete-sp.html",
-  "data": "2026-12-22T12:24Z",
+  "data": "2026-12-22T16:11Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/jornal-nacional/noticia/2017/11/entra-em-vigor-lei-de-migracao-que-damais-direitos-estrangeiros.html": {
   "arquivo": "27138be8-g1.globo.com_jornal-nacional_noticia_2017_11_entra-em-vigor-lei-de-migracao-que-damais-direitos-estrangeiros.html",
-  "data": "2026-12-22T12:24Z",
+  "data": "2026-12-22T16:11Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1598,19 +1634,19 @@
  },
  "http://g1.globo.com/rj/regiao-serrana/noticia/2014/02/palacio-quitandinha-em-petropolis-rjcompleta-70-anos-de-historia.html": {
   "arquivo": "96fae2d9-g1.globo.com_rj_regiao-serrana_noticia_2014_02_palacio-quitandinha-em-petropolis-rjcompleta-70-anos-de-historia.html",
-  "data": "2026-12-22T12:24Z",
+  "data": "2026-12-22T16:13Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://g1.globo.com/tecnologia/noticia/2013/09/street-view-traz-passeio-virtual-em-acelerador-de-particulasna-suica.html": {
   "arquivo": "de8d6999-g1.globo.com_tecnologia_noticia_2013_09_street-view-traz-passeio-virtual-em-acelerador-de-particulasna-suica.html",
-  "data": "2026-12-22T12:24Z",
+  "data": "2026-12-22T16:13Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://gcn.net.br/noticias/214996/clubinho/2017/11/a-descoberta-do-fogo-mudou-a-vida-do-homem": {
   "arquivo": "4e351d2c-gcn.net.br_noticias_214996_clubinho_2017_11_a-descoberta-do-fogo-mudou-a-vida-do-homem.html",
-  "data": "2026-12-22T12:24Z",
+  "data": "2026-12-22T16:13Z",
   "status": 200,
   "via": "wayback",
   "captura": "20220121202258",
@@ -1659,7 +1695,7 @@
  },
  "http://globoplay.globo.com/v/2246789": {
   "arquivo": "f49f1ee8-globoplay.globo.com_v_2246789.html",
-  "data": "2026-12-22T12:26Z",
+  "data": "2026-12-22T16:13Z",
   "status": 200,
   "via": "wayback",
   "captura": "20221122020925",
@@ -1681,7 +1717,7 @@
  },
  "http://greensavers.sapo.pt/2013/10/12/jamaica-crocodilos-em-risco-devido-ao-comercio-de-carne-e-ovos": {
   "arquivo": "b4c6bbd9-greensavers.sapo.pt_2013_10_12_jamaica-crocodilos-em-risco-devido-ao-comercio-de-carne-e-ovos.html",
-  "data": "2026-12-22T12:27Z",
+  "data": "2026-12-22T16:16Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1696,28 +1732,35 @@
  },
  "http://guaiaca.ufpel.edu.br/xmlui/handle/prefix/16530": {
   "arquivo": "7d16f2d3-guaiaca.ufpel.edu.br_xmlui_handle_prefix_16530.html",
-  "data": "2026-12-22T12:28Z",
+  "data": "2026-12-22T16:18Z",
   "status": 468,
   "erro": ""
  },
  "http://guerras.brasilescola.com/seculo-xx/bell-x1-primeiro-supersonico.htm": {
   "arquivo": "e436fa76-guerras.brasilescola.com_seculo-xx_bell-x1-primeiro-supersonico.htm",
-  "data": "2026-12-22T12:28Z",
+  "data": "2026-12-22T16:18Z",
   "status": 200,
   "bytes": 116680,
-  "sha256": "d147c112e7eda282bef1316342eb4cac4104dbf99c70062410bb47d58dbb3b2e",
+  "sha256": "2b553f1e85c2519abddb70b55f628b81cabac486ef47b6e5179d5ef0c8dae5fd",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://brasilescola.uol.com.br/guerras/bell-x1-primeiro-supersonico.htm"
  },
  "http://guerreirossioux.blogspot.com.br": {
   "arquivo": "dd9dabec-guerreirossioux.blogspot.com.br.html",
-  "data": "2026-12-22T12:28Z",
-  "status": 429,
-  "erro": "Too Many Requests"
+  "data": "2026-12-22T16:18Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20180508204554",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 141237,
+  "sha256": "5d2436a8479bb5623555862930ad83ad324f39bfabee2a645e3b80011072263c",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20180508204554id_/http://guerreirossioux.blogspot.com.br/"
  },
  "http://guiaculturalcentrodorio.com.br/cordao-da-bola-preta/": {
   "arquivo": "173ff47c-guiaculturalcentrodorio.com.br_cordao-da-bola-preta.html",
-  "data": "2026-12-22T12:30Z",
+  "data": "2026-12-22T16:21Z",
   "status": 503,
   "erro": "Service Unavailable"
  },
@@ -1749,25 +1792,32 @@
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/rota-seda-infinita-highway-434345.shtml": {
   "arquivo": "b3238206-guiadoestudante.abril.com.br_aventuras-historia_rota-seda-infinita-highway-434345.shtml.html",
-  "data": "2026-12-22T12:32Z",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T16:22Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20150209211132",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 58475,
+  "sha256": "12ebf5ff16ecaad9188b9932a243cc812d3d05a292e10e9111eeb9abe9031f38",
+  "tipo": "text/html",
+  "final": "https://web.archive.org/web/20150209211132id_/http://guiadoestudante.abril.com.br/aventuras-historia/rota-seda-infinita-highway-434345.shtml"
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/saga-santo-graal-436036.shtml": {
   "arquivo": "a25bcadb-guiadoestudante.abril.com.br_aventuras-historia_saga-santo-graal-436036.shtml.html",
-  "data": "2026-12-22T12:34Z",
+  "data": "2026-12-22T16:23Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://guiadoestudante.abril.com.br/aventuras-historia/verdadeira-historia-livro-viagens-gulliver-jonathanswift-683002.shtml": {
   "arquivo": "51be9d98-guiadoestudante.abril.com.br_aventuras-historia_verdadeira-historia-livro-viagens-gulliver-jonathanswift-683002.shtml.html",
-  "data": "2026-12-22T12:36Z",
+  "data": "2026-12-22T16:23Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://guiadoestudante.abril.com.br/blogs/curiosidades-historicas/2014/05/05/conheca-10-fatossobre-a-vida-de-napoleao-bonaparte": {
   "arquivo": "0760f49c-guiadoestudante.abril.com.br_blogs_curiosidades-historicas_2014_05_05_conheca-10-fatossobre-a-vida-de-napoleao-bonaparte.html",
-  "data": "2026-12-22T12:36Z",
+  "data": "2026-12-22T16:23Z",
   "status": 404,
   "erro": "Not Found"
  },
@@ -1808,71 +1858,276 @@
  },
  "http://hdl.handle.net/10183/117563": {
   "arquivo": "a455d30c-hdl.handle.net_10183_117563.html",
-  "data": "2026-12-22T12:38Z",
+  "data": "2026-12-22T16:25Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/132667": {
   "arquivo": "45be6eba-hdl.handle.net_10183_132667.html",
-  "data": "2026-12-22T12:39Z",
+  "data": "2026-12-22T16:27Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/140163": {
   "arquivo": "a8e655bc-hdl.handle.net_10183_140163.html",
-  "data": "2026-12-22T12:39Z",
+  "data": "2026-12-22T16:27Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/141315": {
   "arquivo": "9b3dba39-hdl.handle.net_10183_141315.html",
-  "data": "2026-12-22T12:39Z",
+  "data": "2026-12-22T16:28Z",
+  "status": 502,
+  "erro": "Bad Gateway"
+ },
+ "http://hdl.handle.net/10183/158564": {
+  "arquivo": "32d8c45a-hdl.handle.net_10183_158564.html",
+  "data": "2026-12-22T16:28Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/169090": {
   "arquivo": "aec1ddfe-hdl.handle.net_10183_169090.html",
-  "data": "2026-12-22T12:40Z",
+  "data": "2026-12-22T16:28Z",
+  "status": "erro",
+  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+ },
+ "http://hdl.handle.net/10183/17673": {
+  "arquivo": "a875944d-hdl.handle.net_10183_17673.html",
+  "data": "2026-12-22T16:31Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/189584": {
   "arquivo": "0a0fef3f-hdl.handle.net_10183_189584.html",
-  "data": "2026-12-22T12:40Z",
+  "data": "2026-12-22T16:32Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
  "http://hdl.handle.net/10183/195968": {
   "arquivo": "4b918247-hdl.handle.net_10183_195968.html",
-  "data": "2026-12-22T12:40Z",
   "status": 502,
   "erro": "Bad Gateway"
  },
+ "http://hdl.handle.net/10183/199178": {
+  "arquivo": "6ea0a272-hdl.handle.net_10183_199178.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/10183/200353": {
+  "arquivo": "202b614c-hdl.handle.net_10183_200353.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://hdl.handle.net/10183/211513": {
   "arquivo": "bc20568e-hdl.handle.net_10183_211513.html",
-  "data": "2026-12-22T12:40Z",
   "status": 502,
   "erro": "Bad Gateway"
+ },
+ "http://hdl.handle.net/10183/211954": {
+  "arquivo": "ea0528c5-hdl.handle.net_10183_211954.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/10183/22518": {
+  "arquivo": "1e95bdbe-hdl.handle.net_10183_22518.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/10183/225729": {
+  "arquivo": "ef34ff45-hdl.handle.net_10183_225729.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/10183/237910": {
+  "arquivo": "9ff4a282-hdl.handle.net_10183_237910.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/10183/259203": {
+  "arquivo": "afa13700-hdl.handle.net_10183_259203.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://hdl.handle.net/10183/276970": {
   "arquivo": "05e147c3-hdl.handle.net_10183_276970.html",
   "status": "erro",
   "erro": "<urlopen error [Errno 101] Network is unreachable>"
  },
+ "http://hdl.handle.net/10183/297972": {
+  "arquivo": "8468d3e5-hdl.handle.net_10183_297972.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/10183/303863": {
+  "arquivo": "60bd1165-hdl.handle.net_10183_303863.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://hdl.handle.net/10183/37828": {
   "arquivo": "7cf82901-hdl.handle.net_10183_37828.html",
   "status": "erro",
   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+ },
+ "http://hdl.handle.net/10183/39338": {
+  "arquivo": "5f23feea-hdl.handle.net_10183_39338.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/10183/78674": {
+  "arquivo": "95e80640-hdl.handle.net_10183_78674.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/1080": {
+  "arquivo": "3b687c48-hdl.handle.net_11422_1080.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/11734": {
+  "arquivo": "21522736-hdl.handle.net_11422_11734.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/14308": {
+  "arquivo": "cf3c0028-hdl.handle.net_11422_14308.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/14747": {
+  "arquivo": "99b3cf41-hdl.handle.net_11422_14747.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/1477": {
+  "arquivo": "c105c436-hdl.handle.net_11422_1477.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/15055": {
+  "arquivo": "f59626aa-hdl.handle.net_11422_15055.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/16056": {
+  "arquivo": "a50f5e86-hdl.handle.net_11422_16056.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/16104": {
+  "arquivo": "3c6d255d-hdl.handle.net_11422_16104.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/16726": {
+  "arquivo": "e96b3fc0-hdl.handle.net_11422_16726.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/17351": {
+  "arquivo": "04788dca-hdl.handle.net_11422_17351.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/19647": {
+  "arquivo": "263930e9-hdl.handle.net_11422_19647.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/19856": {
+  "arquivo": "32e3d1ad-hdl.handle.net_11422_19856.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/19957": {
+  "arquivo": "18b1f1b4-hdl.handle.net_11422_19957.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/21152": {
+  "arquivo": "4b89b568-hdl.handle.net_11422_21152.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/21722": {
+  "arquivo": "246b9136-hdl.handle.net_11422_21722.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/23721": {
+  "arquivo": "1f7d9f19-hdl.handle.net_11422_23721.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/23773": {
+  "arquivo": "a842778c-hdl.handle.net_11422_23773.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/23935": {
+  "arquivo": "41cdc33c-hdl.handle.net_11422_23935.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/24470": {
+  "arquivo": "f50e6242-hdl.handle.net_11422_24470.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/26104": {
+  "arquivo": "73896c50-hdl.handle.net_11422_26104.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/26882": {
+  "arquivo": "9369eeaf-hdl.handle.net_11422_26882.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/27222": {
+  "arquivo": "276abab0-hdl.handle.net_11422_27222.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://hdl.handle.net/11422/28306": {
   "arquivo": "9d6e1ec1-hdl.handle.net_11422_28306.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "http://hdl.handle.net/11422/28522": {
+  "arquivo": "abfd6568-hdl.handle.net_11422_28522.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/2946": {
+  "arquivo": "31d29b68-hdl.handle.net_11422_2946.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/3856": {
+  "arquivo": "9bb71d47-hdl.handle.net_11422_3856.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/4175": {
+  "arquivo": "ab5e969a-hdl.handle.net_11422_4175.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://hdl.handle.net/11422/6169": {
   "arquivo": "e906664d-hdl.handle.net_11422_6169.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "http://hdl.handle.net/11422/6859": {
+  "arquivo": "2d96bc38-hdl.handle.net_11422_6859.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/11422/9888": {
+  "arquivo": "e8244cb4-hdl.handle.net_11422_9888.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://hdl.handle.net/11449/123968": {
   "arquivo": "dc3753ed-hdl.handle.net_11449_123968.html",
@@ -1910,6 +2165,11 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.unesp.br/entities/publication/794c44e1-926a-409e-aed8-ab7fd29a7857"
  },
+ "http://hdl.handle.net/11449/216348": {
+  "arquivo": "d55ec615-hdl.handle.net_11449_216348.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://hdl.handle.net/11449/86982": {
   "arquivo": "4d8e3a1e-hdl.handle.net_11449_86982.html",
   "data": "2026-12-21T03:17Z",
@@ -1946,15 +2206,25 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.unesp.br/entities/publication/47b398c6-3e69-4901-b499-0afaecd0db4c"
  },
+ "http://hdl.handle.net/unirio/11692": {
+  "arquivo": "efcde769-hdl.handle.net_unirio_11692.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "http://hdl.handle.net/unirio/11711": {
+  "arquivo": "5b4bd6d4-hdl.handle.net_unirio_11711.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://hellonet.teithe.gr/PT/aboutgreece/more/olympic_games_pt.htm": {
   "arquivo": "2a774e72-hellonet.teithe.gr_PT_aboutgreece_more_olympic_games_pt.htm",
-  "data": "2026-12-22T12:40Z",
+  "data": "2026-12-22T16:33Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://hisbrasileiras. 04/10/2017": {
   "arquivo": "48ec0ed4-hisbrasileiras._04_10_2017.html",
-  "data": "2026-12-22T12:42Z",
+  "data": "2026-12-22T16:34Z",
   "status": "erro",
   "erro": "URL can't contain control characters. 'hisbrasileiras. 04' (found at least ' ')"
  },
@@ -1987,13 +2257,13 @@
  },
  "http://historiae": {
   "arquivo": "414c8795-historiae.html",
-  "data": "2026-12-22T12:42Z",
+  "data": "2026-12-22T16:34Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -3] Temporary failure in name resolution>"
  },
  "http://historiaecinema2.blogspot.com/2010/04/indiana-jones-e-o-reino-da-caveira-de.html": {
   "arquivo": "d3765e39-historiaecinema2.blogspot.com_2010_04_indiana-jones-e-o-reino-da-caveira-de.html",
-  "data": "2026-12-22T12:43Z",
+  "data": "2026-12-22T16:35Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
@@ -2026,13 +2296,13 @@
  },
  "http://hotsite.diariodonordeste.com.br/especiais/fios-de-tradicao/rendas-do-mar/origem": {
   "arquivo": "592645f7-hotsite.diariodonordeste.com.br_especiais_fios-de-tradicao_rendas-do-mar_origem.html",
-  "data": "2026-12-22T12:45Z",
+  "data": "2026-12-22T16:37Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://hypescience.com/as-9-mais-estranhas-lojas-do-mundohttp://blog.shoppub.com.br/o-mercadoflutuante-de-muara-kuin": {
   "arquivo": "8d40e289-hypescience.com_as-9-mais-estranhas-lojas-do-mundohttp_blog.shoppub.com.br_o-mercadoflutuante-de-muara-kuin.html",
-  "data": "2026-12-22T12:54Z",
+  "data": "2026-12-22T16:46Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -2047,7 +2317,7 @@
  },
  "http://idgnow.com.br/ti-corporativa/2017/01/11/maior-supercomputador-da-america-latina-santosdumont-entra-no-top-500/": {
   "arquivo": "4cdaf80d-idgnow.com.br_ti-corporativa_2017_01_11_maior-supercomputador-da-america-latina-santosdumont-entra-no-top-500.html",
-  "data": "2026-12-22T12:54Z",
+  "data": "2026-12-22T16:46Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
@@ -2097,7 +2367,7 @@
  },
  "http://ims.uol.com.br/": {
   "arquivo": "c354ad6d-ims.uol.com.br.html",
-  "data": "2026-12-22T12:54Z",
+  "data": "2026-12-22T16:46Z",
   "status": 200,
   "via": "wayback",
   "captura": "20140209082227",
@@ -2119,13 +2389,13 @@
  },
  "http://informatica.hsw.uol.com.br/hacker.htm": {
   "arquivo": "4aa4687f-informatica.hsw.uol.com.br_hacker.htm",
-  "data": "2026-12-22T12:54Z",
+  "data": "2026-12-22T16:47Z",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
  "http://inmemorian.multiply.com/": {
   "arquivo": "8d19d1e7-inmemorian.multiply.com.html",
-  "data": "2026-12-22T13:12Z",
+  "data": "2026-12-22T17:04Z",
   "status": 200,
   "via": "wayback",
   "captura": "20160306054645",
@@ -2138,7 +2408,7 @@
  },
  "http://institutomiguelarraes.com.br": {
   "arquivo": "ebc2d176-institutomiguelarraes.com.br.html",
-  "data": "2026-12-22T13:12Z",
+  "data": "2026-12-22T17:04Z",
   "status": 200,
   "via": "wayback",
   "captura": "20120614044455",
@@ -2160,49 +2430,74 @@
  },
  "http://jeremiasboob.blogspot.com/2004/09/volta-do-lanterninha.html": {
   "arquivo": "35e5b783-jeremiasboob.blogspot.com_2004_09_volta-do-lanterninha.html",
-  "data": "2026-12-22T13:12Z",
+  "data": "2026-12-22T17:08Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://jongodaserrinha.org/mestres-e-mestras-do-jongo/": {
   "arquivo": "ae57e9ad-jongodaserrinha.org_mestres-e-mestras-do-jongo.html",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T17:10Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20261113190727",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 12139,
+  "sha256": "01c986c03d7577be0a1a4f924c342300645ff5e8d34dafa122818f1310e7c386",
+  "tipo": "text/html",
+  "final": "https://web.archive.org/web/20261113190727id_/http://jongodaserrinha.org/mestres-e-mestras-do-jongo/"
  },
  "http://jornalareliquia.blogspot.com.br/2011/01/estrada-real-rota-dos-bandeirantes-em.html": {
   "arquivo": "731a77a9-jornalareliquia.blogspot.com.br_2011_01_estrada-real-rota-dos-bandeirantes-em.html",
+  "data": "2026-12-22T17:11Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://jornalggn.com.br/blog/jota-a-botelho/uma-viagem-pelo-mundo-do-blues": {
   "arquivo": "3f45ac05-jornalggn.com.br_blog_jota-a-botelho_uma-viagem-pelo-mundo-do-blues.html",
+  "data": "2026-12-22T17:13Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://josiasdesouza.folha.blog.uol.com.br/secosemolhados/arch2006-08-20_2006-08-26.html": {
   "arquivo": "befc6791-josiasdesouza.folha.blog.uol.com.br_secosemolhados_arch2006-08-20_2006-08-26.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:13Z",
+  "status": 200,
+  "bytes": 716747,
+  "sha256": "fa128e2b5962ad4cf9fdcf824fe7be7b1f4b8df60b9938bdebb6befe8f4143b9",
+  "tipo": "text/html;charset=UTF-8",
+  "final": "https://www.uol.com.br/"
  },
  "http://jovemnerd.com.br/especiais/filmes/speed-racer-o-desenho-animado": {
   "arquivo": "dad8248d-jovemnerd.com.br_especiais_filmes_speed-racer-o-desenho-animado.html",
+  "data": "2026-12-22T17:13Z",
   "status": 404,
   "erro": "Not Found"
  },
  "http://jsomokovitz.blogspot.com.br/2014/05/agora-e-verdade-fim-do-mundo-em-2019.html": {
   "arquivo": "65e885de-jsomokovitz.blogspot.com.br_2014_05_agora-e-verdade-fim-do-mundo-em-2019.html",
+  "data": "2026-12-22T17:13Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://jvernept.blogspot.com.br/p/viagens-extraordinarias.html": {
   "arquivo": "4ba2df88-jvernept.blogspot.com.br_p_viagens-extraordinarias.html",
+  "data": "2026-12-22T17:15Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://leiaabiblia.blog.br/quem-sao-os-quatro-cavaleiros-do-apocalipse/": {
   "arquivo": "2bb69bd3-leiaabiblia.blog.br_quem-sao-os-quatro-cavaleiros-do-apocalipse.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T17:17Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20170929193052",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 27082,
+  "sha256": "b5a0598769f80152ba2c396818f6f90c5059ff03eb8483f5e80de2a4252e6151",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20170929193052id_/http://leiaabiblia.blog.br/quem-sao-os-quatro-cavaleiros-do-apocalipse/"
  },
  "http://letras-uruguay.espaciolatino.com/notas/guarinismos.htm": {
   "arquivo": "489d5fe0-letras-uruguay.espaciolatino.com_notas_guarinismos.htm",
@@ -2224,18 +2519,35 @@
  },
  "http://letras.terra.com.br/luiz-gonzaga/": {
   "arquivo": "e0174bf8-letras.terra.com.br_luiz-gonzaga.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T17:17Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20120607015151",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 79779,
+  "sha256": "1a8784b407e59e99f1ca75b9edda213703b81cdaaf26f110a77c013858fd194d",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20120607015151id_/http://letras.terra.com.br/luiz-gonzaga/"
  },
  "http://letras.terra.com.br/luiz-gonzaga/1561233/-O fole é a vida desse cantador Eu e meu fole": {
   "arquivo": "2994a2c7-letras.terra.com.br_luiz-gonzaga_1561233_-O_fole_a_vida_desse_cantador_Eu_e_meu_fole.html",
+  "data": "2026-12-22T17:22Z",
   "status": "erro",
-  "erro": "URL can't contain control characters. '/luiz-gonzaga/1561233/-O fole é a vida desse cantador Eu e meu fole' (found at least ' ')"
+  "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://letras.terra.com.br/salgueiro-rj/48738/": {
   "arquivo": "6e6fccbd-letras.terra.com.br_salgueiro-rj_48738.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T17:22Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20120609032932",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 47563,
+  "sha256": "00ba15efc8e4eae49594d6a828b4aadb6e5dc23cfa2598cd99587f367d5a826f",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20120609032932id_/http://letras.terra.com.br/salgueiro-rj/48738/"
  },
  "http://linhadasaguas.com.br/oba-o-equilibrio": {
   "arquivo": "be397de7-linhadasaguas.com.br_oba-o-equilibrio.html",
@@ -2248,6 +2560,7 @@
  },
  "http://linovillaventura.com.br/villaventura/?page_id=2": {
   "arquivo": "83584b5a-linovillaventura.com.br_villaventura_page_id_2.html",
+  "data": "2026-12-22T17:22Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -2262,28 +2575,54 @@
  },
  "http://lojaanabotafogo.com.br/a-historia-da-valsa": {
   "arquivo": "0b3a05eb-lojaanabotafogo.com.br_a-historia-da-valsa.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T17:22Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20190321204426",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 92585,
+  "sha256": "679469df375a7b81c1f709b1ab0809926c53baec94dda8c1f764d040ed734c0f",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20190321204426id_/http://lojaanabotafogo.com.br/a-historia-da-valsa"
  },
  "http://luizgonzaga.blogspot.com/2010_07_01_archive.html": {
   "arquivo": "5ee32398-luizgonzaga.blogspot.com_2010_07_01_archive.html",
+  "data": "2026-12-22T17:22Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://m.meusrelogiosantigos.com.br/curiosidades/a-historia-do-relogio": {
   "arquivo": "3030a2d3-m.meusrelogiosantigos.com.br_curiosidades_a-historia-do-relogio.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T17:24Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20171023184812",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 47014,
+  "sha256": "ce1ce809891397268db9aac492f7a31d075f1b35483054901c3256cedf337d2d",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20171023184812id_/http://m.meusrelogiosantigos.com.br/curiosidades/a-historia-do-relogio/"
  },
  "http://mariliacoltri.blogspot.com.br/2012/08/grandes-navegacoes-e-expansao-maritima.html": {
   "arquivo": "d5f2f2b0-mariliacoltri.blogspot.com.br_2012_08_grandes-navegacoes-e-expansao-maritima.html",
+  "data": "2026-12-22T17:27Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://members.tripod.com/~Abyssinia/Africa/index.html": {
   "arquivo": "4ae9b082-members.tripod.com_Abyssinia_Africa_index.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T17:29Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20071204133135",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 7336,
+  "sha256": "8eadc1afa380c5dbdcd879a2a85c791104773b41529bd92eb45c1c8882def5fa",
+  "tipo": "text/html",
+  "final": "https://web.archive.org/web/20071204133135id_/http://members.tripod.com/~Abyssinia/Africa/index.html"
  },
  "http://membres.lycos.fr/civilisations/nubie.htm": {
   "arquivo": "c2360c3b-membres.lycos.fr_civilisations_nubie.htm",
@@ -2296,63 +2635,82 @@
  },
  "http://memoria.bn.br/DocReader/030015_10/154829": {
   "arquivo": "8151ff28-memoria.bn.br_DocReader_030015_10_154829.html",
+  "data": "2026-12-22T17:30Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://memoria.bn.br/DocReader/030015_11/117407": {
   "arquivo": "c7e127bf-memoria.bn.br_DocReader_030015_11_117407.html",
+  "data": "2026-12-22T17:30Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://memoria.bn.br/DocReader/030015_11/249122": {
   "arquivo": "cb244d5f-memoria.bn.br_DocReader_030015_11_249122.html",
+  "data": "2026-12-22T17:30Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://memoria.bn.br/DocReader/030015_12/244824": {
   "arquivo": "ff2e1729-memoria.bn.br_DocReader_030015_12_244824.html",
+  "data": "2026-12-22T17:34Z",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
  },
  "http://memoria.bn.gov.br/DocReader/003581/103164": {
   "arquivo": "59a2ded5-memoria.bn.gov.br_DocReader_003581_103164.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:34Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "http://memoria.bn.gov.br/DocReader/003581/127165": {
   "arquivo": "296b0b40-memoria.bn.gov.br_DocReader_003581_127165.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:34Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "http://memoria.bn.gov.br/DocReader/003581/16602": {
   "arquivo": "47afeade-memoria.bn.gov.br_DocReader_003581_16602.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:35Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "http://memoria.bn.gov.br/DocReader/089842_07/68729": {
   "arquivo": "c996d3f1-memoria.bn.gov.br_DocReader_089842_07_68729.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:35Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "http://memoria.bn.gov.br/DocReader/089842_08/2744": {
   "arquivo": "74582ec4-memoria.bn.gov.br_DocReader_089842_08_2744.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:35Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "http://memoria.bn.gov.br/DocReader/154083_03/21924": {
   "arquivo": "53b7e2f6-memoria.bn.gov.br_DocReader_154083_03_21924.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:35Z",
+  "status": 403,
+  "erro": "Forbidden"
  },
  "http://memoriaglobo.globo.com/programas/jornalismo/telejornais/jornal-nacional/festas-juninas.htm": {
   "arquivo": "c8af1ed5-memoriaglobo.globo.com_programas_jornalismo_telejornais_jornal-nacional_festas-juninas.htm",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T17:35Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20191211083417",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 71095,
+  "sha256": "96863edb5c5c599d9206acf9de88543868edee326778069ad5988fe2367fcd91",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20191211083417id_/http://memoriaglobo.globo.com/programas/jornalismo/telejornais/jornal-nacional/festas-juninas.htm"
  },
  "http://memorias.blogs.sapo.pt/arquivo/148968.html; http://pt.wikipedia.org/wiki/Joe_Rosenthal": {
   "arquivo": "8da6a28b-memorias.blogs.sapo.pt_arquivo_148968.html_http_pt.wikipedia.org_wiki_Joe_Rosenthal.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
+  "data": "2026-12-22T17:35Z",
+  "status": 410,
+  "erro": "Gone"
  },
  "http://memoriasdemomo.com.br/": {
   "arquivo": "7afb64b2-memoriasdemomo.com.br.html",
@@ -2365,51 +2723,95 @@
  },
  "http://meuartigo.brasilescola.uol.com.br/historia-geral/os-moinhos.htm": {
   "arquivo": "00628c83-meuartigo.brasilescola.uol.com.br_historia-geral_os-moinhos.htm",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T17:39Z",
+  "status": 200,
+  "bytes": 63187,
+  "sha256": "f87ed659e80d1ba13b3d19f8d7ce29888a19879864671d170729b3ea6202844a",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://meuartigo.brasilescola.uol.com.br/historia-geral/os-moinhos.htm"
  },
  "http://mgturismo.com.br/2017/06/08/circo-imperial-da-china-no-brasil/": {
   "arquivo": "3b8e1d8e-mgturismo.com.br_2017_06_08_circo-imperial-da-china-no-brasil.html",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T17:39Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20191205203546",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 80492,
+  "sha256": "771acd3baedb3e65f59d9dd90a5174358750812ec7e86abb6119f3e8c8fc569c",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20191205203546id_/http://mgturismo.com.br/2017/06/08/circo-imperial-da-china-no-brasil/"
  },
  "http://michaelis.uol.com.br": {
   "arquivo": "3ec19d59-michaelis.uol.com.br.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T17:39Z",
+  "status": 200,
+  "bytes": 34798,
+  "sha256": "6b165cdf95a627260d31c0721285d97993bd64cee94bc70b954c11be8efd2200",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://michaelis.uol.com.br/"
  },
  "http://minasnerds.com.br/2016/03/11/arte-e-ciencia-conexoes-e-reflexoes": {
   "arquivo": "de14e1c5-minasnerds.com.br_2016_03_11_arte-e-ciencia-conexoes-e-reflexoes.html",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -5] No address associated with hostname>"
+  "data": "2026-12-22T17:40Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20190415015405",
+  "erroOriginal": "<urlopen error [Errno -5] No address associated with hostname>",
+  "statusOriginal": "erro",
+  "bytes": 88372,
+  "sha256": "148499ccc5095b5fff493f55652cdb5af9e0912a54932f13bbc3c484c2db39c1",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://web.archive.org/web/20190415015405id_/http://minasnerds.com.br/2016/03/11/arte-e-ciencia-conexoes-e-reflexoes"
  },
  "http://minilua.com/desenhos-que-marcaram-epoca-speed-racer-35": {
   "arquivo": "70a985ef-minilua.com_desenhos-que-marcaram-epoca-speed-racer-35.html",
+  "data": "2026-12-22T17:42Z",
   "status": 400,
   "erro": "Bad Request"
  },
  "http://misterioamazonia.blogspot.com.br/2012/04/lenda-do-boto-cor-de-rosa_19.html": {
   "arquivo": "77d9e96e-misterioamazonia.blogspot.com.br_2012_04_lenda-do-boto-cor-de-rosa_19.html",
+  "data": "2026-12-22T17:42Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://misterioamazonia.blogspot.com.br/2012/05/lenda-da-cobra-grande.html": {
   "arquivo": "424aae20-misterioamazonia.blogspot.com.br_2012_05_lenda-da-cobra-grande.html",
+  "data": "2026-12-22T17:44Z",
   "status": 429,
   "erro": "Too Many Requests"
  },
  "http://mitouverdade.blogs.sapo.pt/2691.html": {
   "arquivo": "ba0ac6b8-mitouverdade.blogs.sapo.pt_2691.html",
-  "status": 410,
-  "erro": "Gone"
+  "data": "2026-12-22T17:45Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20241214090841",
+  "erroOriginal": "Gone",
+  "statusOriginal": 410,
+  "bytes": 30088,
+  "sha256": "10b3008da34373538cb03a80f15136465c451bec561121e2a52d4bf039a7e783",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20241214090841id_/http://mitouverdade.blogs.sapo.pt/2691.html"
  },
  "http://mnemosyne.blog-city.com/mamferos__que__caminham__erectosdarwin__e_a__evoluo.htm": {
   "arquivo": "0f3cad03-mnemosyne.blog-city.com_mamferos__que__caminham__erectosdarwin__e_a__evoluo.htm",
-  "status": "erro",
-  "erro": "<urlopen error [Errno -2] Name or service not known>"
+  "data": "2026-12-22T17:45Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20110703084759",
+  "erroOriginal": "<urlopen error [Errno -2] Name or service not known>",
+  "statusOriginal": "erro",
+  "bytes": 57487,
+  "sha256": "2e1e65b72f1d62c50b31150803ad672e29c395bbe357c4b1e99e1560acc07571",
+  "tipo": "text/html; charset=utf-8",
+  "final": "https://web.archive.org/web/20110703084759id_/http://mnemosyne.blog-city.com/mamferos__que__caminham__erectosdarwin__e_a__evoluo.htm"
  },
  "http://mundodasbaratas.vilabol.uol.com.br/": {
   "arquivo": "0e1680cc-mundodasbaratas.vilabol.uol.com.br.html",
+  "data": "2026-12-22T17:45Z",
   "status": 403,
   "erro": "Forbidden"
  },
@@ -2424,18 +2826,34 @@
  },
  "http://mundoeducacao.bol.uol.com.br/historiageral/fabricas-tempo-relogio.htm": {
   "arquivo": "56c14be6-mundoeducacao.bol.uol.com.br_historiageral_fabricas-tempo-relogio.htm",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T17:45Z",
+  "status": 200,
+  "bytes": 345596,
+  "sha256": "d338b54ab1b00a3558317dcdfcbbfa77d156322f5a23cba1ac7e103ab4735f52",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://mundoeducacao.uol.com.br/historiageral/fabricas-tempo-relogio.htm"
  },
  "http://mundoeducacao.bol.uol.com.br/historiageral/origem-cinema.htm": {
   "arquivo": "281a154a-mundoeducacao.bol.uol.com.br_historiageral_origem-cinema.htm",
-  "status": "erro",
-  "erro": "<urlopen error [Errno 101] Network is unreachable>"
+  "data": "2026-12-22T17:45Z",
+  "status": 200,
+  "bytes": 350661,
+  "sha256": "90ea6b1f52db14266b5236f7e581f883fb8a4e008dd2614c9e7e201eedfb13db",
+  "tipo": "text/html; charset=UTF-8",
+  "final": "https://mundoeducacao.uol.com.br/historiageral/origem-cinema.htm"
  },
  "http://mundoestranho.abril.com.br/almanacao/conteudo_mundo_52910.shtml": {
   "arquivo": "044b87ac-mundoestranho.abril.com.br_almanacao_conteudo_mundo_52910.shtml.html",
-  "status": 404,
-  "erro": "Not Found"
+  "data": "2026-12-22T17:45Z",
+  "status": 200,
+  "via": "wayback",
+  "captura": "20080415141452",
+  "erroOriginal": "Not Found",
+  "statusOriginal": 404,
+  "bytes": 17835,
+  "sha256": "8ff062ce4bfd39eb7f5da5b3c6be31434f1ddba0767474fd69b13a3e51a7c992",
+  "tipo": "text/html",
+  "final": "https://web.archive.org/web/20080415141452id_/http://mundoestranho.abril.com.br/almanacao/conteudo_mundo_52910.shtml"
  },
  "http://mundoestranho.abril.com.br/materia/como-foi-inventado-o-automovel": {
   "arquivo": "bfb3b58a-mundoestranho.abril.com.br_materia_como-foi-inventado-o-automovel.html",
@@ -3582,6 +4000,11 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "http://repositorio.utfpr.edu.br/jspui/handle/1/16777": {
+  "arquivo": "ea2e289a-repositorio.utfpr.edu.br_jspui_handle_1_16777.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://retrotv.uol.com.br/series/o-tunel-do-tempo": {
   "arquivo": "00ad0975-retrotv.uol.com.br_series_o-tunel-do-tempo.html",
   "status": "erro",
@@ -3845,6 +4268,11 @@
   "status": 404,
   "erro": "Not Found"
  },
+ "http://tede.fecap.br:8080/handle/123456789/1035": {
+  "arquivo": "c2b033d2-tede.fecap.br_8080_handle_123456789_1035.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://tede.ufam.edu.br/handle/tede/2284": {
   "arquivo": "1f30ae05-tede.ufam.edu.br_handle_tede_2284.html",
   "status": "erro",
@@ -3867,6 +4295,11 @@
   "sha256": "f31d0a3324621a7442ea30718a11c634eb6d98fcb38887e201546bf274ed2b07",
   "tipo": "text/html; charset=utf-8",
   "final": "https://tede2.pucrs.br/items/9acaf96f-8d55-41ac-8cfb-8f8fd89dbab9"
+ },
+ "http://tede2.unicap.br:8080/handle/tede/1820": {
+  "arquivo": "54a9cec3-tede2.unicap.br_8080_handle_tede_1820.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://timebrasil.cob.org.br/esportes": {
   "arquivo": "4601c7c0-timebrasil.cob.org.br_esportes.html",
@@ -4358,6 +4791,11 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "http://www.bdtd.uerj.br/handle/1/13379": {
+  "arquivo": "b6ee6df0-www.bdtd.uerj.br_handle_1_13379.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://www.bdtd.uerj.br/handle/1/13611": {
   "arquivo": "b9e07e50-www.bdtd.uerj.br_handle_1_13611.html",
   "status": "erro",
@@ -4382,6 +4820,11 @@
   "arquivo": "9af929e3-www.bdtd.uerj.br_handle_1_17957.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "http://www.bdtd.uerj.br/handle/1/18903": {
+  "arquivo": "25603af3-www.bdtd.uerj.br_handle_1_18903.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://www.bdtd.uerj.br/handle/1/19344": {
   "arquivo": "0b482a34-www.bdtd.uerj.br_handle_1_19344.html",
@@ -4418,6 +4861,11 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "http://www.bdtd.uerj.br/handle/1/21771": {
+  "arquivo": "ce15a037-www.bdtd.uerj.br_handle_1_21771.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://www.bdtd.uerj.br/handle/1/23080": {
   "arquivo": "48dad658-www.bdtd.uerj.br_handle_1_23080.html",
   "status": "erro",
@@ -4432,6 +4880,11 @@
   "arquivo": "efae22c4-www.bdtd.uerj.br_handle_1_24353.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "http://www.bdtd.uerj.br/handle/1/25205": {
+  "arquivo": "207d4c3a-www.bdtd.uerj.br_handle_1_25205.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://www.bdtd.uerj.br/handle/1/25206": {
   "arquivo": "122b7a83-www.bdtd.uerj.br_handle_1_25206.html",
@@ -4458,6 +4911,11 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "http://www.bdtd.uerj.br/handle/1/26244": {
+  "arquivo": "ca1d03a8-www.bdtd.uerj.br_handle_1_26244.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://www.bdtd.uerj.br/handle/1/26567": {
   "arquivo": "c50ffd4e-www.bdtd.uerj.br_handle_1_26567.html",
   "status": "erro",
@@ -4478,6 +4936,11 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "http://www.bdtd.uerj.br/handle/1/7399": {
+  "arquivo": "7438de14-www.bdtd.uerj.br_handle_1_7399.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://www.bdtd.uerj.br/handle/1/7403": {
   "arquivo": "5e94787b-www.bdtd.uerj.br_handle_1_7403.html",
   "status": "erro",
@@ -4492,6 +4955,11 @@
   "arquivo": "abcadf5c-www.bdtd.uerj.br_handle_1_7448.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "http://www.bdtd.uerj.br/handle/1/7485": {
+  "arquivo": "2ffbe3f3-www.bdtd.uerj.br_handle_1_7485.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "http://www.bdtd.uerj.br/handle/1/7499": {
   "arquivo": "c780204c-www.bdtd.uerj.br_handle_1_7499.html",
@@ -5849,6 +6317,11 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.jesuita.org.br/handle/UNISINOS/7045"
  },
+ "http://www.repositorio.ufc.br/handle/riufc/29753": {
+  "arquivo": "7b59bf16-www.repositorio.ufc.br_handle_riufc_29753.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "http://www.revista.art.br/site-numero-15/05.pdf - M.Cunha Oliveira & M.Fatima hanaque": {
   "arquivo": "4558465a-www.revista.art.br_site-numero-15_05.pdf_-_M.Cunha_Oliveira_M.Fatima_hanaque.html",
   "status": "erro",
@@ -6419,6 +6892,11 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "https://app.uff.br/riuff/handle/1/1731": {
+  "arquivo": "7f588cc3-app.uff.br_riuff_handle_1_1731.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://app.uff.br/riuff/handle/1/20178": {
   "arquivo": "92c823c6-app.uff.br_riuff_handle_1_20178.html",
   "status": "erro",
@@ -6449,15 +6927,60 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "https://app.uff.br/riuff/handle/1/37061": {
+  "arquivo": "2ac31aad-app.uff.br_riuff_handle_1_37061.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://app.uff.br/riuff/handle/1/3769": {
   "arquivo": "780a2553-app.uff.br_riuff_handle_1_3769.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "https://app.uff.br/riuff/handle/1/39465": {
+  "arquivo": "3724d3bb-app.uff.br_riuff_handle_1_39465.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://app.uff.br/riuff/handle/1/39641": {
+  "arquivo": "dd921fcd-app.uff.br_riuff_handle_1_39641.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://app.uff.br/riuff/handle/1/40569": {
+  "arquivo": "894ab20b-app.uff.br_riuff_handle_1_40569.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://app.uff.br/riuff/handle/1/40610": {
+  "arquivo": "c70ce365-app.uff.br_riuff_handle_1_40610.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://app.uff.br/riuff/handle/1/40883": {
+  "arquivo": "60590532-app.uff.br_riuff_handle_1_40883.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://app.uff.br/riuff/handle/1/41239": {
   "arquivo": "b22a988a-app.uff.br_riuff_handle_1_41239.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "https://app.uff.br/riuff/handle/1/44233": {
+  "arquivo": "9668c824-app.uff.br_riuff_handle_1_44233.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://app.uff.br/riuff/handle/1/5590": {
+  "arquivo": "211667a0-app.uff.br_riuff_handle_1_5590.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://app.uff.br/riuff/handle/1/7192": {
+  "arquivo": "58c57729-app.uff.br_riuff_handle_1_7192.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://app.uff.br/riuff/handle/1/9668": {
   "arquivo": "d6903cc6-app.uff.br_riuff_handle_1_9668.html",
@@ -6487,6 +7010,11 @@
   "arquivo": "23480a64-aventurasnahistoria.uol.com.br_noticias_terra-brasilis_a-versalhes-brasileira-como-petropolis.html",
   "status": "erro",
   "erro": "<urlopen error [Errno -2] Name or service not known>"
+ },
+ "https://bdm.unb.br/handle/10483/28288": {
+  "arquivo": "4a70dd35-bdm.unb.br_handle_10483_28288.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://bdtd.ibict.br/vufind/Record/ANHE_abce49ad46e54fe53187d20f9afe24b6": {
   "arquivo": "79960052-bdtd.ibict.br_vufind_Record_ANHE_abce49ad46e54fe53187d20f9afe24b6.html",
@@ -8871,6 +9399,11 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.fgv.br/handle/10438/8208"
  },
+ "https://hdl.handle.net/10923/27649": {
+  "arquivo": "f2a1b6a1-hdl.handle.net_10923_27649.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://hdl.handle.net/11422/2382": {
   "arquivo": "3545c5af-hdl.handle.net_11422_2382.html",
   "status": "erro",
@@ -8903,6 +9436,16 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.unesp.br/entities/publication/9148265a-b4a8-499e-a666-36c6c34d4418"
  },
+ "https://hdl.handle.net/11449/317766": {
+  "arquivo": "212f715a-hdl.handle.net_11449_317766.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://hdl.handle.net/11449/318335": {
+  "arquivo": "bab97af9-hdl.handle.net_11449_318335.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://hdl.handle.net/11449/95608": {
   "arquivo": "7b027277-hdl.handle.net_11449_95608.html",
   "data": "2026-12-21T06:14Z",
@@ -8911,6 +9454,11 @@
   "sha256": "bcaab99fe2f00095296fb1bc203f9b2d257a3e2ee208b8f3e30d2a85939fc5db",
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.unesp.br/entities/publication/a2fa82aa-c2d0-4582-b861-f00d5a1b5068"
+ },
+ "https://hdl.handle.net/11600/73715": {
+  "arquivo": "94011958-hdl.handle.net_11600_73715.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://hdl.handle.net/1843/2232": {
   "arquivo": "40faeea8-hdl.handle.net_1843_2232.html",
@@ -9898,13 +10446,18 @@
   "status": 403,
   "erro": "Forbidden"
  },
- "https://ligarj.com.br/justificacarnaval2025ligarj/": {
-  "arquivo": "cdc3dd64-ligarj.com.br_justificacarnaval2025ligarj.html",
+ "https://ligarj.com.br/memoria/2024": {
+  "arquivo": "ef2616d5-ligarj.com.br_memoria_2024.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
- "https://ligarj.com.br/liga-rj-divulga-justificativas-das-notas-dos-julgadores-para-o-carnaval-2022/": {
-  "arquivo": "b8111585-ligarj.com.br_liga-rj-divulga-justificativas-das-notas-dos-julgadores-para-o-carnaval-2022.html",
+ "https://ligarj.com.br/memoria/2025": {
+  "arquivo": "ffd2ec43-ligarj.com.br_memoria_2025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ligarj.com.br/memoria/2026": {
+  "arquivo": "e5d2db7d-ligarj.com.br_memoria_2026.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -10711,6 +11264,916 @@
   "tipo": "text/html",
   "final": "https://novaescola.org.br/conteudo/2950/computadores-janelas-para-o-mundo"
  },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_0d9611a9c6e43f34e0774bb88cc4a708": {
+  "arquivo": "91535cfb-oasisbr.ibict.br_vufind_Record_BRCRIS_0d9611a9c6e43f34e0774bb88cc4a708.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_146ebf3f96d0091de5660d67944c0a28": {
+  "arquivo": "5010f60c-oasisbr.ibict.br_vufind_Record_BRCRIS_146ebf3f96d0091de5660d67944c0a28.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_1687ba84597e79bd41a115b943cd798a": {
+  "arquivo": "2652c250-oasisbr.ibict.br_vufind_Record_BRCRIS_1687ba84597e79bd41a115b943cd798a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_16c2477a0874af40f178c47136fe22d2": {
+  "arquivo": "4f26b189-oasisbr.ibict.br_vufind_Record_BRCRIS_16c2477a0874af40f178c47136fe22d2.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_180fdfdc25d0c97b6c1a8fa844250bb5": {
+  "arquivo": "2b5148a2-oasisbr.ibict.br_vufind_Record_BRCRIS_180fdfdc25d0c97b6c1a8fa844250bb5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_1eabcf38b766c04ce37430258c07970f": {
+  "arquivo": "a1485cda-oasisbr.ibict.br_vufind_Record_BRCRIS_1eabcf38b766c04ce37430258c07970f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_1eafbaa94ecbcf9c280586f760a969a7": {
+  "arquivo": "e4706868-oasisbr.ibict.br_vufind_Record_BRCRIS_1eafbaa94ecbcf9c280586f760a969a7.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_20707cdd4f5e271d44975468665c46e8": {
+  "arquivo": "961bf3a0-oasisbr.ibict.br_vufind_Record_BRCRIS_20707cdd4f5e271d44975468665c46e8.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_21c52ac9a37ace6c5eb5bcce43dceb19": {
+  "arquivo": "ee9c7cbe-oasisbr.ibict.br_vufind_Record_BRCRIS_21c52ac9a37ace6c5eb5bcce43dceb19.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_2b7da223936b2fde4b1918a24919e747": {
+  "arquivo": "3a4bef96-oasisbr.ibict.br_vufind_Record_BRCRIS_2b7da223936b2fde4b1918a24919e747.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_30de34858c943dc36de072eb5e9bdf68": {
+  "arquivo": "0f0c0785-oasisbr.ibict.br_vufind_Record_BRCRIS_30de34858c943dc36de072eb5e9bdf68.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_34dad91c33d5792295f254fd910fc2d5": {
+  "arquivo": "f86c2844-oasisbr.ibict.br_vufind_Record_BRCRIS_34dad91c33d5792295f254fd910fc2d5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_34e26e1e1985adb7963eb9c47e3a4f30": {
+  "arquivo": "85807fe3-oasisbr.ibict.br_vufind_Record_BRCRIS_34e26e1e1985adb7963eb9c47e3a4f30.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_36392a5a8a7885597a66699ce096b98c": {
+  "arquivo": "974a45a8-oasisbr.ibict.br_vufind_Record_BRCRIS_36392a5a8a7885597a66699ce096b98c.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_3766d295bd72f786c8690c1e84706cd9": {
+  "arquivo": "e4bb2fa4-oasisbr.ibict.br_vufind_Record_BRCRIS_3766d295bd72f786c8690c1e84706cd9.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_3ed6feef6ed0ece2a0aa10d9b84a8b29": {
+  "arquivo": "afe8af3f-oasisbr.ibict.br_vufind_Record_BRCRIS_3ed6feef6ed0ece2a0aa10d9b84a8b29.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_3f0b6dbbaa8d4f42289748c7de6925dd": {
+  "arquivo": "ffcd76c0-oasisbr.ibict.br_vufind_Record_BRCRIS_3f0b6dbbaa8d4f42289748c7de6925dd.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_3f2aa6d2b58fab1b1143126ade5f82c7": {
+  "arquivo": "f4ec3971-oasisbr.ibict.br_vufind_Record_BRCRIS_3f2aa6d2b58fab1b1143126ade5f82c7.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_4220970a33c1d7787dd3a38326810e01": {
+  "arquivo": "45e9ec6a-oasisbr.ibict.br_vufind_Record_BRCRIS_4220970a33c1d7787dd3a38326810e01.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_44d8e5a2248ad4d336185ec78d5e6927": {
+  "arquivo": "4fac8119-oasisbr.ibict.br_vufind_Record_BRCRIS_44d8e5a2248ad4d336185ec78d5e6927.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_462723f23ad9676d7083b19d8178cc1e": {
+  "arquivo": "00827bd6-oasisbr.ibict.br_vufind_Record_BRCRIS_462723f23ad9676d7083b19d8178cc1e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_521c80dfd4b30eb292b8a0e65cdbd38e": {
+  "arquivo": "bae9b36e-oasisbr.ibict.br_vufind_Record_BRCRIS_521c80dfd4b30eb292b8a0e65cdbd38e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_5c6ffacc1ec7dcd34937efc225406f8b": {
+  "arquivo": "21331a96-oasisbr.ibict.br_vufind_Record_BRCRIS_5c6ffacc1ec7dcd34937efc225406f8b.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_5df5dbd8ec916009e4aaacd3ab77e7d8": {
+  "arquivo": "621013fe-oasisbr.ibict.br_vufind_Record_BRCRIS_5df5dbd8ec916009e4aaacd3ab77e7d8.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_60a82bd82929850d0e3031747836cafc": {
+  "arquivo": "9bec03b0-oasisbr.ibict.br_vufind_Record_BRCRIS_60a82bd82929850d0e3031747836cafc.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_70c581ed9d20cf90dc5ebcfef81aa695": {
+  "arquivo": "e3f026af-oasisbr.ibict.br_vufind_Record_BRCRIS_70c581ed9d20cf90dc5ebcfef81aa695.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_733c9c498527170dbd30b333eaa28a5b": {
+  "arquivo": "f20881de-oasisbr.ibict.br_vufind_Record_BRCRIS_733c9c498527170dbd30b333eaa28a5b.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_7563e90157e1faa58da954bab2d3c820": {
+  "arquivo": "95ed2c85-oasisbr.ibict.br_vufind_Record_BRCRIS_7563e90157e1faa58da954bab2d3c820.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_808d64afc42673a8f222a191119fc5b3": {
+  "arquivo": "36a46861-oasisbr.ibict.br_vufind_Record_BRCRIS_808d64afc42673a8f222a191119fc5b3.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_833042179b304163373ed59cdb7ce037": {
+  "arquivo": "5b1fab14-oasisbr.ibict.br_vufind_Record_BRCRIS_833042179b304163373ed59cdb7ce037.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_859f15c0865641ce770f7ed499371338": {
+  "arquivo": "9ca2fa26-oasisbr.ibict.br_vufind_Record_BRCRIS_859f15c0865641ce770f7ed499371338.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_8792d800a3757b5ab33ed38abfc957d8": {
+  "arquivo": "a1141661-oasisbr.ibict.br_vufind_Record_BRCRIS_8792d800a3757b5ab33ed38abfc957d8.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_8bbe0cffb06bdad924371a5344eee3cc": {
+  "arquivo": "0b949c81-oasisbr.ibict.br_vufind_Record_BRCRIS_8bbe0cffb06bdad924371a5344eee3cc.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_8d719fc73cfa14ee927a218742404235": {
+  "arquivo": "47baa65e-oasisbr.ibict.br_vufind_Record_BRCRIS_8d719fc73cfa14ee927a218742404235.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_8f9b7827530fb81bd031fe4cf1e37500": {
+  "arquivo": "b5b8ace9-oasisbr.ibict.br_vufind_Record_BRCRIS_8f9b7827530fb81bd031fe4cf1e37500.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_9106dcad2d4ab2cbafa58c4ad3214fbf": {
+  "arquivo": "dfc7973f-oasisbr.ibict.br_vufind_Record_BRCRIS_9106dcad2d4ab2cbafa58c4ad3214fbf.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_96ad5efcdd73cea886b09cdb77b2fc46": {
+  "arquivo": "f7b947e1-oasisbr.ibict.br_vufind_Record_BRCRIS_96ad5efcdd73cea886b09cdb77b2fc46.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_9e7a8b58d8f222a4f6bda2ff0e343eb9": {
+  "arquivo": "4e12b347-oasisbr.ibict.br_vufind_Record_BRCRIS_9e7a8b58d8f222a4f6bda2ff0e343eb9.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_a8db706f05c6331271fd43cf703fdb21": {
+  "arquivo": "dc168e7a-oasisbr.ibict.br_vufind_Record_BRCRIS_a8db706f05c6331271fd43cf703fdb21.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_a996eb70786b2a27d1598170ab8005e6": {
+  "arquivo": "c48d2c91-oasisbr.ibict.br_vufind_Record_BRCRIS_a996eb70786b2a27d1598170ab8005e6.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_aa45fc60b6232e7d241450f63fcb8dff": {
+  "arquivo": "6f15cf1f-oasisbr.ibict.br_vufind_Record_BRCRIS_aa45fc60b6232e7d241450f63fcb8dff.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_ac8b7f014fe2adb5a07391ee5a832655": {
+  "arquivo": "e3359ae0-oasisbr.ibict.br_vufind_Record_BRCRIS_ac8b7f014fe2adb5a07391ee5a832655.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_b43c76d108f610d593113cf7e3002f15": {
+  "arquivo": "5a3d8c85-oasisbr.ibict.br_vufind_Record_BRCRIS_b43c76d108f610d593113cf7e3002f15.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_b44000d987c174bc4bb804e6450b377b": {
+  "arquivo": "2ee2e44b-oasisbr.ibict.br_vufind_Record_BRCRIS_b44000d987c174bc4bb804e6450b377b.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_b507aef93c3d2c24887713c61f88c3a0": {
+  "arquivo": "3c1872b5-oasisbr.ibict.br_vufind_Record_BRCRIS_b507aef93c3d2c24887713c61f88c3a0.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_bc91775423ca0e8c91fd3428a482f1fb": {
+  "arquivo": "11da0a9e-oasisbr.ibict.br_vufind_Record_BRCRIS_bc91775423ca0e8c91fd3428a482f1fb.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_c0d0d1ece7e7fac82036607c4785148d": {
+  "arquivo": "73e95167-oasisbr.ibict.br_vufind_Record_BRCRIS_c0d0d1ece7e7fac82036607c4785148d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_c8e9fc960dbb0be3655bc12c1db5977c": {
+  "arquivo": "4d446bdf-oasisbr.ibict.br_vufind_Record_BRCRIS_c8e9fc960dbb0be3655bc12c1db5977c.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_ca548f4c5b4fb6a9e31bb7236171e632": {
+  "arquivo": "f61b5613-oasisbr.ibict.br_vufind_Record_BRCRIS_ca548f4c5b4fb6a9e31bb7236171e632.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_cbcfc8e4ec7e2952cc4aa7c72c6736e1": {
+  "arquivo": "d131564a-oasisbr.ibict.br_vufind_Record_BRCRIS_cbcfc8e4ec7e2952cc4aa7c72c6736e1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_cd55fd3c26618199c511ae7495072efa": {
+  "arquivo": "d11243e6-oasisbr.ibict.br_vufind_Record_BRCRIS_cd55fd3c26618199c511ae7495072efa.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_ce53e5d128b5d54992c8da797a266e51": {
+  "arquivo": "5dd9f3f3-oasisbr.ibict.br_vufind_Record_BRCRIS_ce53e5d128b5d54992c8da797a266e51.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_d6ad4eededd911c8344310f280f5e427": {
+  "arquivo": "e87a5c88-oasisbr.ibict.br_vufind_Record_BRCRIS_d6ad4eededd911c8344310f280f5e427.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_d6f198348d79047a56faeb123c82c30e": {
+  "arquivo": "77f62ab8-oasisbr.ibict.br_vufind_Record_BRCRIS_d6f198348d79047a56faeb123c82c30e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_d9a6ae14f52623c000e07a09104be190": {
+  "arquivo": "5c039e29-oasisbr.ibict.br_vufind_Record_BRCRIS_d9a6ae14f52623c000e07a09104be190.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_dafd99cb8a0a937311a92f3583051fd4": {
+  "arquivo": "e9aa0e60-oasisbr.ibict.br_vufind_Record_BRCRIS_dafd99cb8a0a937311a92f3583051fd4.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_e2c6f1e70676096873239507578beae7": {
+  "arquivo": "99d96cdc-oasisbr.ibict.br_vufind_Record_BRCRIS_e2c6f1e70676096873239507578beae7.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_e9d8b0a80193fcc2a1d6297ba547a2cd": {
+  "arquivo": "37faa589-oasisbr.ibict.br_vufind_Record_BRCRIS_e9d8b0a80193fcc2a1d6297ba547a2cd.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_ea860c512ffaca638f9566091b000edd": {
+  "arquivo": "88c59044-oasisbr.ibict.br_vufind_Record_BRCRIS_ea860c512ffaca638f9566091b000edd.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_ed728cf9d528627a4d0700651a27a94c": {
+  "arquivo": "4558cd4b-oasisbr.ibict.br_vufind_Record_BRCRIS_ed728cf9d528627a4d0700651a27a94c.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_f1c2397f6062a8d649e60fa1e0ce6b31": {
+  "arquivo": "f7d1274c-oasisbr.ibict.br_vufind_Record_BRCRIS_f1c2397f6062a8d649e60fa1e0ce6b31.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_f498edd5e80e7545454f93f1a704db8d": {
+  "arquivo": "db81fb0c-oasisbr.ibict.br_vufind_Record_BRCRIS_f498edd5e80e7545454f93f1a704db8d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/BRCRIS_fd3f4054237feae61f4bae75a2188fd0": {
+  "arquivo": "9e3596e9-oasisbr.ibict.br_vufind_Record_BRCRIS_fd3f4054237feae61f4bae75a2188fd0.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/FECAP-0_ad94699372fccaceb3a88a3a84d02eb2": {
+  "arquivo": "ee1bf17c-oasisbr.ibict.br_vufind_Record_FECAP-0_ad94699372fccaceb3a88a3a84d02eb2.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/FURG_2ba4034947c6330199e35a7fd2512bda": {
+  "arquivo": "7674e953-oasisbr.ibict.br_vufind_Record_FURG_2ba4034947c6330199e35a7fd2512bda.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/FURG_ac0e158a08400e1e806186af3f695231": {
+  "arquivo": "c2eae56d-oasisbr.ibict.br_vufind_Record_FURG_ac0e158a08400e1e806186af3f695231.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/IFES-2_3147f00f0480042456fde65860cd8fc1": {
+  "arquivo": "d62ef2d5-oasisbr.ibict.br_vufind_Record_IFES-2_3147f00f0480042456fde65860cd8fc1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/IFES-2_6b0bd4b8b94d57f8805f1ac86ae33d9f": {
+  "arquivo": "cb406ccd-oasisbr.ibict.br_vufind_Record_IFES-2_6b0bd4b8b94d57f8805f1ac86ae33d9f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/IFSP-1_43884b6f8c886d63725f771935a8f1fa": {
+  "arquivo": "f6057560-oasisbr.ibict.br_vufind_Record_IFSP-1_43884b6f8c886d63725f771935a8f1fa.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/PUCR_8f88cabe63f81fd6aa7c6772f14de3a5": {
+  "arquivo": "b20d4e1d-oasisbr.ibict.br_vufind_Record_PUCR_8f88cabe63f81fd6aa7c6772f14de3a5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/PUC_RIO-1_53c99977c5cc86062f7c4fec8f52a6d6": {
+  "arquivo": "24ee635d-oasisbr.ibict.br_vufind_Record_PUC_RIO-1_53c99977c5cc86062f7c4fec8f52a6d6.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/PUC_RIO-1_68a396f7763ee5268042385c1a8b0700": {
+  "arquivo": "2a9fa270-oasisbr.ibict.br_vufind_Record_PUC_RIO-1_68a396f7763ee5268042385c1a8b0700.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/PUC_SP-1_255fd46a2975d1eebe04c37445a215c2": {
+  "arquivo": "376eb2aa-oasisbr.ibict.br_vufind_Record_PUC_SP-1_255fd46a2975d1eebe04c37445a215c2.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/PUC_SP-1_fc5701ab8cf07184fdbff38f21196335": {
+  "arquivo": "a4c39007-oasisbr.ibict.br_vufind_Record_PUC_SP-1_fc5701ab8cf07184fdbff38f21196335.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UCAP_27c15f6ba750d2927ca6dace693044cc": {
+  "arquivo": "126151c1-oasisbr.ibict.br_vufind_Record_UCAP_27c15f6ba750d2927ca6dace693044cc.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UDESC-2_1b96abea35b673a35679f36cb56acc2d": {
+  "arquivo": "eb9bb631-oasisbr.ibict.br_vufind_Record_UDESC-2_1b96abea35b673a35679f36cb56acc2d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UEA_52ecbd5df24705fd7cac70b7f8bb8a2a": {
+  "arquivo": "936202d9-oasisbr.ibict.br_vufind_Record_UEA_52ecbd5df24705fd7cac70b7f8bb8a2a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UEMA-3_2444e0cd2cf6b1a241fa5a2c8b66f55f": {
+  "arquivo": "a4b26df9-oasisbr.ibict.br_vufind_Record_UEMA-3_2444e0cd2cf6b1a241fa5a2c8b66f55f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UEMA-3_bfe303d57132fd497ba4abf4a1d865fa": {
+  "arquivo": "dae08e58-oasisbr.ibict.br_vufind_Record_UEMA-3_bfe303d57132fd497ba4abf4a1d865fa.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UEMA-3_c5883de026fa386cd104661e774ad2be": {
+  "arquivo": "f5fae321-oasisbr.ibict.br_vufind_Record_UEMA-3_c5883de026fa386cd104661e774ad2be.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UEMA-3_e7db156f832e9b6b10613f25b3524e01": {
+  "arquivo": "9eb4d5b6-oasisbr.ibict.br_vufind_Record_UEMA-3_e7db156f832e9b6b10613f25b3524e01.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UEPB-2_f60843b918243d1334ba7ae9757acafe": {
+  "arquivo": "8dc014af-oasisbr.ibict.br_vufind_Record_UEPB-2_f60843b918243d1334ba7ae9757acafe.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UERJ_34bb9ba0e02daa91b18ff1c587a6b166": {
+  "arquivo": "c452e21f-oasisbr.ibict.br_vufind_Record_UERJ_34bb9ba0e02daa91b18ff1c587a6b166.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UERJ_5538e3a29f406e6a769e029fa6134de6": {
+  "arquivo": "cced9933-oasisbr.ibict.br_vufind_Record_UERJ_5538e3a29f406e6a769e029fa6134de6.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UERJ_61f948d99e3a2cbca485984ae6861dc2": {
+  "arquivo": "6a39e9ea-oasisbr.ibict.br_vufind_Record_UERJ_61f948d99e3a2cbca485984ae6861dc2.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UERJ_70b6cc9159c50986e897f84c5cb7a1ca": {
+  "arquivo": "11dfa7e7-oasisbr.ibict.br_vufind_Record_UERJ_70b6cc9159c50986e897f84c5cb7a1ca.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UERJ_9fd94843ed1b55e096b7494846b21e84": {
+  "arquivo": "aa546db7-oasisbr.ibict.br_vufind_Record_UERJ_9fd94843ed1b55e096b7494846b21e84.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UERJ_b2865b8e3c671c3dcd923b7373125c8b": {
+  "arquivo": "c59c246a-oasisbr.ibict.br_vufind_Record_UERJ_b2865b8e3c671c3dcd923b7373125c8b.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UERJ_c1baa0df5deab60421bc7e0aa517b788": {
+  "arquivo": "1cfc722c-oasisbr.ibict.br_vufind_Record_UERJ_c1baa0df5deab60421bc7e0aa517b788.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFC-7_b6b3249b63ce09b78cd4a9df12c4fb8e": {
+  "arquivo": "726df37f-oasisbr.ibict.br_vufind_Record_UFC-7_b6b3249b63ce09b78cd4a9df12c4fb8e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_310a77b9138e245494e88f253df7c645": {
+  "arquivo": "5cfc04b4-oasisbr.ibict.br_vufind_Record_UFF-2_310a77b9138e245494e88f253df7c645.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_3523f4baefd560f8259239ba144f5156": {
+  "arquivo": "1318983a-oasisbr.ibict.br_vufind_Record_UFF-2_3523f4baefd560f8259239ba144f5156.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_3a54a3fbd5fa0a603cad15ee1e00af90": {
+  "arquivo": "72b9d818-oasisbr.ibict.br_vufind_Record_UFF-2_3a54a3fbd5fa0a603cad15ee1e00af90.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_6f0280219e0fde76c85e78263baebc54": {
+  "arquivo": "103753e2-oasisbr.ibict.br_vufind_Record_UFF-2_6f0280219e0fde76c85e78263baebc54.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_716a81851e80d597e9bc7497e32e5b1f": {
+  "arquivo": "70854121-oasisbr.ibict.br_vufind_Record_UFF-2_716a81851e80d597e9bc7497e32e5b1f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_9887dfba15e8382f894557bc32dd4ca1": {
+  "arquivo": "50f8a9a3-oasisbr.ibict.br_vufind_Record_UFF-2_9887dfba15e8382f894557bc32dd4ca1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_9ab6fcf1050604ddc361ef9398503b17": {
+  "arquivo": "7b80978c-oasisbr.ibict.br_vufind_Record_UFF-2_9ab6fcf1050604ddc361ef9398503b17.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_a20265fc900c858fc86d0be75981ebd2": {
+  "arquivo": "056e4b88-oasisbr.ibict.br_vufind_Record_UFF-2_a20265fc900c858fc86d0be75981ebd2.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_d5019eddffb88605e7c8cfb144c506d8": {
+  "arquivo": "f2a49f52-oasisbr.ibict.br_vufind_Record_UFF-2_d5019eddffb88605e7c8cfb144c506d8.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_d9dd4ffb1aa4519f5e623c439ae98b46": {
+  "arquivo": "67c650ef-oasisbr.ibict.br_vufind_Record_UFF-2_d9dd4ffb1aa4519f5e623c439ae98b46.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_df7c0407b3ece2cbf9e656aead4d45c4": {
+  "arquivo": "7c7980a1-oasisbr.ibict.br_vufind_Record_UFF-2_df7c0407b3ece2cbf9e656aead4d45c4.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_e6b7822530a2861366e82912061a960f": {
+  "arquivo": "6b3f0f5b-oasisbr.ibict.br_vufind_Record_UFF-2_e6b7822530a2861366e82912061a960f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFF-2_eabb94b0df9effef03b81585824454c1": {
+  "arquivo": "684c2fa8-oasisbr.ibict.br_vufind_Record_UFF-2_eabb94b0df9effef03b81585824454c1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFJF_e0fd4659ddc7be949cd3e68ff7eac070": {
+  "arquivo": "6063d10c-oasisbr.ibict.br_vufind_Record_UFJF_e0fd4659ddc7be949cd3e68ff7eac070.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFMS_5d37eebbbe3967e74d474a264a319c47": {
+  "arquivo": "d98eead0-oasisbr.ibict.br_vufind_Record_UFMS_5d37eebbbe3967e74d474a264a319c47.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFMS_aac49388817eabc7f9b3961407fa26ba": {
+  "arquivo": "e4b9c21d-oasisbr.ibict.br_vufind_Record_UFMS_aac49388817eabc7f9b3961407fa26ba.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFMT_26a7fe5972fcbb6111cd71fd69273a83": {
+  "arquivo": "ec7e0ed7-oasisbr.ibict.br_vufind_Record_UFMT_26a7fe5972fcbb6111cd71fd69273a83.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFPA_7ec5e61e7b3660e1968c36531d9206cc": {
+  "arquivo": "1b6d872a-oasisbr.ibict.br_vufind_Record_UFPA_7ec5e61e7b3660e1968c36531d9206cc.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFPA_d6c0e4584508d9544a74320f9d40e11f": {
+  "arquivo": "e4a1b1d4-oasisbr.ibict.br_vufind_Record_UFPA_d6c0e4584508d9544a74320f9d40e11f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFPB-2_3f3e828f78cf21fc60e422e311740a2b": {
+  "arquivo": "aa60d968-oasisbr.ibict.br_vufind_Record_UFPB-2_3f3e828f78cf21fc60e422e311740a2b.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFPB-2_7940ff245685d8f95793462425564145": {
+  "arquivo": "1bb00f4d-oasisbr.ibict.br_vufind_Record_UFPB-2_7940ff245685d8f95793462425564145.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFPB-2_f39943f481ac3ba93125790fa77ef4a8": {
+  "arquivo": "8b378cd9-oasisbr.ibict.br_vufind_Record_UFPB-2_f39943f481ac3ba93125790fa77ef4a8.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_0f0ce5c588dfc0c6385259a639b9a6d1": {
+  "arquivo": "8025c329-oasisbr.ibict.br_vufind_Record_UFRGS-2_0f0ce5c588dfc0c6385259a639b9a6d1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_11990e55a1814ee790c2080eda169b52": {
+  "arquivo": "74ec9ed4-oasisbr.ibict.br_vufind_Record_UFRGS-2_11990e55a1814ee790c2080eda169b52.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_13c544f59887603959db4616ab4cb851": {
+  "arquivo": "2ace9bd6-oasisbr.ibict.br_vufind_Record_UFRGS-2_13c544f59887603959db4616ab4cb851.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_1795affa8ac4533fee68fb53c88e900a": {
+  "arquivo": "bee30b31-oasisbr.ibict.br_vufind_Record_UFRGS-2_1795affa8ac4533fee68fb53c88e900a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_1c8421899fbe7385557e85e31e96dd47": {
+  "arquivo": "04b69a45-oasisbr.ibict.br_vufind_Record_UFRGS-2_1c8421899fbe7385557e85e31e96dd47.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_1efeb9d006bd79f14bad7c7c818476fc": {
+  "arquivo": "1ef719cc-oasisbr.ibict.br_vufind_Record_UFRGS-2_1efeb9d006bd79f14bad7c7c818476fc.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_2d78e3f242ace4dc18662163115e41d0": {
+  "arquivo": "6e7e4d1f-oasisbr.ibict.br_vufind_Record_UFRGS-2_2d78e3f242ace4dc18662163115e41d0.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_7cd463ee9fb13cb44c8d4f19fa948141": {
+  "arquivo": "d8de9718-oasisbr.ibict.br_vufind_Record_UFRGS-2_7cd463ee9fb13cb44c8d4f19fa948141.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_87d1d51c3a45f02c40c23493e2f32388": {
+  "arquivo": "32f82d35-oasisbr.ibict.br_vufind_Record_UFRGS-2_87d1d51c3a45f02c40c23493e2f32388.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_9ebe188ffa85a284b7779541258725c2": {
+  "arquivo": "f62b6e06-oasisbr.ibict.br_vufind_Record_UFRGS-2_9ebe188ffa85a284b7779541258725c2.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_a507cdca312e95638ed9866c0b62bb20": {
+  "arquivo": "8559ce49-oasisbr.ibict.br_vufind_Record_UFRGS-2_a507cdca312e95638ed9866c0b62bb20.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_b54a0c84944cdda5a1202ff5a56b07cd": {
+  "arquivo": "499e47eb-oasisbr.ibict.br_vufind_Record_UFRGS-2_b54a0c84944cdda5a1202ff5a56b07cd.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRGS-2_f768dc864340b5dada0b70322b6e0b75": {
+  "arquivo": "b5cc752a-oasisbr.ibict.br_vufind_Record_UFRGS-2_f768dc864340b5dada0b70322b6e0b75.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_0a43b6c4f3dd1b54077d7b92281f87cd": {
+  "arquivo": "f944d1c0-oasisbr.ibict.br_vufind_Record_UFRJ_0a43b6c4f3dd1b54077d7b92281f87cd.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_0f7770453b1ffbde54bdb96b735585dd": {
+  "arquivo": "adfc325e-oasisbr.ibict.br_vufind_Record_UFRJ_0f7770453b1ffbde54bdb96b735585dd.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_180f8ee2a958f709bcfc5a305205ebc0": {
+  "arquivo": "23c88c4d-oasisbr.ibict.br_vufind_Record_UFRJ_180f8ee2a958f709bcfc5a305205ebc0.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_189a24bcb0bf0a7c16af78bc915f7c65": {
+  "arquivo": "ec31686f-oasisbr.ibict.br_vufind_Record_UFRJ_189a24bcb0bf0a7c16af78bc915f7c65.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_24ac4f8f6612dff615b657e1c129ab3c": {
+  "arquivo": "f8714860-oasisbr.ibict.br_vufind_Record_UFRJ_24ac4f8f6612dff615b657e1c129ab3c.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_309e70410c164dbc3f8768c0d059567d": {
+  "arquivo": "8d237293-oasisbr.ibict.br_vufind_Record_UFRJ_309e70410c164dbc3f8768c0d059567d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_53d0ae00f2e3657bba704d49da2117d1": {
+  "arquivo": "e12ed938-oasisbr.ibict.br_vufind_Record_UFRJ_53d0ae00f2e3657bba704d49da2117d1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_591c60768dc9c99e25e3fcd429cefb9f": {
+  "arquivo": "1aa0dd86-oasisbr.ibict.br_vufind_Record_UFRJ_591c60768dc9c99e25e3fcd429cefb9f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_738cf6c56cd910acba19ed6cdf118e8e": {
+  "arquivo": "d8c63c3c-oasisbr.ibict.br_vufind_Record_UFRJ_738cf6c56cd910acba19ed6cdf118e8e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_7625b448a155b1f04728597f76dc271a": {
+  "arquivo": "ec3a072c-oasisbr.ibict.br_vufind_Record_UFRJ_7625b448a155b1f04728597f76dc271a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_7cdbd06c4d5ee34543090d1e45cd5f1a": {
+  "arquivo": "127959ba-oasisbr.ibict.br_vufind_Record_UFRJ_7cdbd06c4d5ee34543090d1e45cd5f1a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_7e5b811ca863e80c9e4967f0a929cbdb": {
+  "arquivo": "987e5410-oasisbr.ibict.br_vufind_Record_UFRJ_7e5b811ca863e80c9e4967f0a929cbdb.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_8cd1b4ed4a73c5716bd5a3a565726c0a": {
+  "arquivo": "11327260-oasisbr.ibict.br_vufind_Record_UFRJ_8cd1b4ed4a73c5716bd5a3a565726c0a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_8e351bd53213d45b8cf12f40e99fd0ca": {
+  "arquivo": "cfaaee9d-oasisbr.ibict.br_vufind_Record_UFRJ_8e351bd53213d45b8cf12f40e99fd0ca.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_9377974dc5928569476a51dc6944173a": {
+  "arquivo": "cec64748-oasisbr.ibict.br_vufind_Record_UFRJ_9377974dc5928569476a51dc6944173a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_999a4b329793cd487201e9a71f1f2440": {
+  "arquivo": "a0f1d4d1-oasisbr.ibict.br_vufind_Record_UFRJ_999a4b329793cd487201e9a71f1f2440.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_a00b086a57f3d85643bf6e1659be867d": {
+  "arquivo": "0778fdfe-oasisbr.ibict.br_vufind_Record_UFRJ_a00b086a57f3d85643bf6e1659be867d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_a7e9d7fc4fd63f0902e5ca1f49538b83": {
+  "arquivo": "f3ce0b9b-oasisbr.ibict.br_vufind_Record_UFRJ_a7e9d7fc4fd63f0902e5ca1f49538b83.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_badf2994ab3fecab49bc187624fd1fd4": {
+  "arquivo": "8570c123-oasisbr.ibict.br_vufind_Record_UFRJ_badf2994ab3fecab49bc187624fd1fd4.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_bcfe4b07af10909492c8606d92f3fc8d": {
+  "arquivo": "560551a2-oasisbr.ibict.br_vufind_Record_UFRJ_bcfe4b07af10909492c8606d92f3fc8d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_bf95f842e2534560bb8ded9c4feb738d": {
+  "arquivo": "11f9c412-oasisbr.ibict.br_vufind_Record_UFRJ_bf95f842e2534560bb8ded9c4feb738d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_d26dab8ee34ac149203f796bb356002f": {
+  "arquivo": "51ba2d7e-oasisbr.ibict.br_vufind_Record_UFRJ_d26dab8ee34ac149203f796bb356002f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_e1d5a8b65b76ca4a3958f1688f1b1e3f": {
+  "arquivo": "87832749-oasisbr.ibict.br_vufind_Record_UFRJ_e1d5a8b65b76ca4a3958f1688f1b1e3f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_e9294f00920a5efc8592da867bd1b521": {
+  "arquivo": "1d2d4dbb-oasisbr.ibict.br_vufind_Record_UFRJ_e9294f00920a5efc8592da867bd1b521.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_f095ea017c59d2e7e0581e1bcedbd572": {
+  "arquivo": "62bcfd35-oasisbr.ibict.br_vufind_Record_UFRJ_f095ea017c59d2e7e0581e1bcedbd572.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_f3d7dc640e9f847a6908b5fdfb18baa3": {
+  "arquivo": "9d47a704-oasisbr.ibict.br_vufind_Record_UFRJ_f3d7dc640e9f847a6908b5fdfb18baa3.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_f3fd051869b6e3755a2997764be094d6": {
+  "arquivo": "4462de54-oasisbr.ibict.br_vufind_Record_UFRJ_f3fd051869b6e3755a2997764be094d6.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRJ_fc7ad58b3b277149fe6cdb371342ea0a": {
+  "arquivo": "faca1cd1-oasisbr.ibict.br_vufind_Record_UFRJ_fc7ad58b3b277149fe6cdb371342ea0a.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRN_25876ccd6cbd04682454024ad5517f43": {
+  "arquivo": "30305a62-oasisbr.ibict.br_vufind_Record_UFRN_25876ccd6cbd04682454024ad5517f43.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRN_2f64035a7ec05b9908338729e8da62df": {
+  "arquivo": "6e75f3cf-oasisbr.ibict.br_vufind_Record_UFRN_2f64035a7ec05b9908338729e8da62df.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRPE_38f459efde6a7ab178087bf5934cbf7e": {
+  "arquivo": "672aac84-oasisbr.ibict.br_vufind_Record_UFRPE_38f459efde6a7ab178087bf5934cbf7e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRRJ-1_19a6d9270d605f7e1c8a14d6b4a059ae": {
+  "arquivo": "5d691e1e-oasisbr.ibict.br_vufind_Record_UFRRJ-1_19a6d9270d605f7e1c8a14d6b4a059ae.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFRRJ-1_aff05fa4bd0220936399ba7dec415a40": {
+  "arquivo": "c8f618ef-oasisbr.ibict.br_vufind_Record_UFRRJ-1_aff05fa4bd0220936399ba7dec415a40.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFS-2_318c949e36dd5c2de59ef6d0d4058f5e": {
+  "arquivo": "6f33240a-oasisbr.ibict.br_vufind_Record_UFS-2_318c949e36dd5c2de59ef6d0d4058f5e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFS-2_53e10a773adc90efdef42fae25c5f582": {
+  "arquivo": "5c4f5318-oasisbr.ibict.br_vufind_Record_UFS-2_53e10a773adc90efdef42fae25c5f582.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFSC_3ab60b2af3497b0f06b275f5b2dd4175": {
+  "arquivo": "26489581-oasisbr.ibict.br_vufind_Record_UFSC_3ab60b2af3497b0f06b275f5b2dd4175.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFSC_3efddb5c4bef10349e2fec2e98205954": {
+  "arquivo": "285d54ad-oasisbr.ibict.br_vufind_Record_UFSC_3efddb5c4bef10349e2fec2e98205954.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFSC_ffc6bbbcf0647432ca9b2c7ef0fec70f": {
+  "arquivo": "fc9fafee-oasisbr.ibict.br_vufind_Record_UFSC_ffc6bbbcf0647432ca9b2c7ef0fec70f.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFSP_5496b678d7763d425381502b25b98617": {
+  "arquivo": "24397045-oasisbr.ibict.br_vufind_Record_UFSP_5496b678d7763d425381502b25b98617.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFSP_6dcac7bc5a25101a1a031dd446e24613": {
+  "arquivo": "87c5d6e2-oasisbr.ibict.br_vufind_Record_UFSP_6dcac7bc5a25101a1a031dd446e24613.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFSP_d19b999dd90a0e3c2dff4167fe058255": {
+  "arquivo": "3f269f77-oasisbr.ibict.br_vufind_Record_UFSP_d19b999dd90a0e3c2dff4167fe058255.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFSP_e5bfa8ef11f7b64c7951bc3201a5257e": {
+  "arquivo": "b3964ab5-oasisbr.ibict.br_vufind_Record_UFSP_e5bfa8ef11f7b64c7951bc3201a5257e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFU_183c573c521e05e20b979b95f4adb41b": {
+  "arquivo": "7ca6b5a5-oasisbr.ibict.br_vufind_Record_UFU_183c573c521e05e20b979b95f4adb41b.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFU_4c8246644b2fab1592ac6bb3b76a8d80": {
+  "arquivo": "def542a0-oasisbr.ibict.br_vufind_Record_UFU_4c8246644b2fab1592ac6bb3b76a8d80.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UFU_837db495da915ddef1023453e737eaff": {
+  "arquivo": "cdf7cec9-oasisbr.ibict.br_vufind_Record_UFU_837db495da915ddef1023453e737eaff.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNB-2_b8bf7817005f67982d3e7e0438aea047": {
+  "arquivo": "76a4c5af-oasisbr.ibict.br_vufind_Record_UNB-2_b8bf7817005f67982d3e7e0438aea047.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNB-2_cecc750669ec8002f3f3fb7e0004775c": {
+  "arquivo": "0e1b7b42-oasisbr.ibict.br_vufind_Record_UNB-2_cecc750669ec8002f3f3fb7e0004775c.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNIP_0aba5ce8e4111d5e7cccda33a7b80b68": {
+  "arquivo": "7a7dffed-oasisbr.ibict.br_vufind_Record_UNIP_0aba5ce8e4111d5e7cccda33a7b80b68.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNIP_98d3770a7d60b588c3fe1a17b9c515c5": {
+  "arquivo": "59092870-oasisbr.ibict.br_vufind_Record_UNIP_98d3770a7d60b588c3fe1a17b9c515c5.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNIRIO_3fe78cadc0d328d48cca80952818ee25": {
+  "arquivo": "c3cef491-oasisbr.ibict.br_vufind_Record_UNIRIO_3fe78cadc0d328d48cca80952818ee25.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNIRIO_8f9f5f1a465c6c20c4a0f4a63c7771e3": {
+  "arquivo": "de31bf8b-oasisbr.ibict.br_vufind_Record_UNIRIO_8f9f5f1a465c6c20c4a0f4a63c7771e3.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNSP_2ce6efbbe49235e2a17e09b3b023e437": {
+  "arquivo": "0b7df071-oasisbr.ibict.br_vufind_Record_UNSP_2ce6efbbe49235e2a17e09b3b023e437.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNSP_77ab6786ba5727e39913572294c49478": {
+  "arquivo": "743c9e3e-oasisbr.ibict.br_vufind_Record_UNSP_77ab6786ba5727e39913572294c49478.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UNSP_d456ef4fe969d482a0a495a00639be1d": {
+  "arquivo": "66ce4de5-oasisbr.ibict.br_vufind_Record_UNSP_d456ef4fe969d482a0a495a00639be1d.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/USP_a162e528208fc9addf3836e5309688ab": {
+  "arquivo": "8c830992-oasisbr.ibict.br_vufind_Record_USP_a162e528208fc9addf3836e5309688ab.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/USP_cea71e3dee35eaf10f6cf33a9ec9df2e": {
+  "arquivo": "f1613702-oasisbr.ibict.br_vufind_Record_USP_cea71e3dee35eaf10f6cf33a9ec9df2e.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://oasisbr.ibict.br/vufind/Record/UTFPR-12_22b61a0e379fa5d8f3c5212753370abc": {
+  "arquivo": "eda4d2ab-oasisbr.ibict.br_vufind_Record_UTFPR-12_22b61a0e379fa5d8f3c5212753370abc.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://observatoriodeeducacao.institutounibanco.org.br/em-debate/desigualdade-racial-naeducacao/?utm_source=google&utm_medium=cpc&utm_campaign=11358183974&utm_content": {
   "arquivo": "d3cf110e-co.org.br_em-debate_desigualdade-racial-naeducacao_utm_source_google_utm_medium_cpc_utm_campaign_11358183974_utm_content.html",
   "data": "2026-12-21T06:24Z",
@@ -11259,6 +12722,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Gaviões_da_Fiel": {
+  "arquivo": "eb4babf6-pt.wikipedia.org_wiki_Gavi_es_da_Fiel.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Imp%C3%A9rio_Lapeano": {
   "arquivo": "a8486742-pt.wikipedia.org_wiki_Imp_C3_A9rio_Lapeano.html",
   "status": "adiado",
@@ -11291,6 +12759,11 @@
  },
  "https://pt.wikipedia.org/wiki/Imperatriz_Leopoldinense": {
   "arquivo": "c2addf54-pt.wikipedia.org_wiki_Imperatriz_Leopoldinense.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Império_de_Casa_Verde": {
+  "arquivo": "07b491ae-pt.wikipedia.org_wiki_Imp_rio_de_Casa_Verde.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -12457,6 +13930,11 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://pt.wikipedia.org/wiki/Torcida_Jovem_do_Santos": {
+  "arquivo": "8f44ca12-pt.wikipedia.org_wiki_Torcida_Jovem_do_Santos.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://pt.wikipedia.org/wiki/Tradi%C3%A7%C3%A3o_%28escola_de_samba%29": {
   "arquivo": "61791b29-pt.wikipedia.org_wiki_Tradi_C3_A7_C3_A3o__28escola_de_samba_29.html",
   "status": "adiado",
@@ -12474,6 +13952,11 @@
  },
  "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Independente_da_Vila_Prudente": {
   "arquivo": "7f36325e-pt.wikipedia.org_wiki_Uni_C3_A3o_Independente_da_Vila_Prudente.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://pt.wikipedia.org/wiki/Uni%C3%A3o_Independente_da_Zona_Sul": {
+  "arquivo": "01969922-pt.wikipedia.org_wiki_Uni_C3_A3o_Independente_da_Zona_Sul.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -12684,18 +14167,53 @@
   "status": 403,
   "erro": "Forbidden"
  },
+ "https://repositorio.furg.br/handle/123456789/11241": {
+  "arquivo": "e3241cc9-repositorio.furg.br_handle_123456789_11241.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.furg.br/handle/123456789/12027": {
+  "arquivo": "65ca7f02-repositorio.furg.br_handle_123456789_12027.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ifes.edu.br/handle/123456789/4538": {
+  "arquivo": "ee626f53-repositorio.ifes.edu.br_handle_123456789_4538.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.ifes.edu.br/handle/123456789/6074": {
   "arquivo": "a088358e-repositorio.ifes.edu.br_handle_123456789_6074.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "https://repositorio.ifes.edu.br/handle/123456789/932": {
+  "arquivo": "811be5d4-repositorio.ifes.edu.br_handle_123456789_932.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ifsp.edu.br/handle/123456789/2079": {
+  "arquivo": "7b388390-repositorio.ifsp.edu.br_handle_123456789_2079.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.pucsp.br/bitstream/handle/24071/1/Luciana%20de%20Oliveira%20Miranda%2": {
   "arquivo": "ee37cf62-repositorio.pucsp.br_bitstream_handle_24071_1_Luciana_20de_20Oliveira_20Miranda_2.html",
   "status": 400,
   "erro": "Bad Request"
  },
+ "https://repositorio.pucsp.br/jspui/handle/handle/29203": {
+  "arquivo": "e81ef1a7-repositorio.pucsp.br_jspui_handle_handle_29203.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.pucsp.br/jspui/handle/handle/32610": {
   "arquivo": "2040b04a-repositorio.pucsp.br_jspui_handle_handle_32610.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.pucsp.br/jspui/handle/handle/42047": {
+  "arquivo": "78f43dec-repositorio.pucsp.br_jspui_handle_handle_42047.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -12716,6 +14234,11 @@
   "sha256": "0dfa59da7a5c2394086097fed8fb167f83f01253616dbb26c70db6c1ae890ca1",
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.sis.puc-campinas.edu.br/items/2024a6d3-cf2f-4dbc-acc8-3f8a8eddfd04"
+ },
+ "https://repositorio.udesc.br/handle/UDESC/12359": {
+  "arquivo": "278b7546-repositorio.udesc.br_handle_UDESC_12359.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.udesc.br/handle/UDESC/17620": {
   "arquivo": "4c0545d7-repositorio.udesc.br_handle_UDESC_17620.html",
@@ -12762,6 +14285,31 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.uel.br/items/45f31cd8-621a-4c2f-b7c4-c4980521dc09"
  },
+ "https://repositorio.uema.br/jspui/handle/123456789/3330": {
+  "arquivo": "963e8526-repositorio.uema.br_jspui_handle_123456789_3330.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.uema.br/jspui/handle/123456789/5120": {
+  "arquivo": "f7ba32f3-repositorio.uema.br_jspui_handle_123456789_5120.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.uema.br/jspui/handle/123456789/6447": {
+  "arquivo": "8952ef1e-repositorio.uema.br_jspui_handle_123456789_6447.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.uema.br/jspui/handle/123456789/6825": {
+  "arquivo": "31348227-repositorio.uema.br_jspui_handle_123456789_6825.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.uepb.edu.br/handle/123456789/73394": {
+  "arquivo": "14e3adc7-repositorio.uepb.edu.br_handle_123456789_73394.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.ufba.br/handle/ri/41924": {
   "arquivo": "48f6d0b6-repositorio.ufba.br_handle_ri_41924.html",
   "status": "erro",
@@ -12803,6 +14351,11 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.ufjf.br/items/3f8adf73-ac17-4512-903c-827254e59cc0"
  },
+ "https://repositorio.ufjf.br/jspui/handle/ufjf/9960": {
+  "arquivo": "41f92a78-repositorio.ufjf.br_jspui_handle_ufjf_9960.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.ufma.br/jspui/bitstream/1/295/1/Festa%2520do%2520Divino%2520no%2520": {
   "arquivo": "6d24d90f-repositorio.ufma.br_jspui_bitstream_1_295_1_Festa_2520do_2520Divino_2520no_2520.html",
   "status": "erro",
@@ -12812,6 +14365,16 @@
   "arquivo": "2be9b4a5-repositorio.ufms.br_handle_123456789_10945.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "https://repositorio.ufms.br/handle/123456789/13790": {
+  "arquivo": "c65a92fc-repositorio.ufms.br_handle_123456789_13790.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ufms.br/handle/123456789/14163": {
+  "arquivo": "786452f7-repositorio.ufms.br_handle_123456789_14163.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.ufms.br/handle/123456789/5090": {
   "arquivo": "3ffb8e4a-repositorio.ufms.br_handle_123456789_5090.html",
@@ -12838,10 +14401,35 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "https://repositorio.ufpa.br/handle/2011/7829": {
+  "arquivo": "1fcc0297-repositorio.ufpa.br_handle_2011_7829.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ufpa.br/handle/2011/7844": {
+  "arquivo": "cc7784ba-repositorio.ufpa.br_handle_2011_7844.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.ufpa.br/handle/2011/8649": {
   "arquivo": "72f90cc7-repositorio.ufpa.br_handle_2011_8649.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "https://repositorio.ufpb.br/jspui/handle/123456789/26663": {
+  "arquivo": "4e1d2586-repositorio.ufpb.br_jspui_handle_123456789_26663.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ufpb.br/jspui/handle/123456789/37143": {
+  "arquivo": "3093e4ad-repositorio.ufpb.br_jspui_handle_123456789_37143.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ufpb.br/jspui/handle/tede/6617": {
+  "arquivo": "4a7baa38-repositorio.ufpb.br_jspui_handle_tede_6617.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.ufpe.br/handle/123456789/71097": {
   "arquivo": "358f573d-repositorio.ufpe.br_handle_123456789_71097.html",
@@ -12853,10 +14441,20 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "https://repositorio.ufrn.br/handle/123456789/69512": {
+  "arquivo": "bcdcae77-repositorio.ufrn.br_handle_123456789_69512.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.ufrn.br/jspui/handle/123456789/16340": {
   "arquivo": "f7f525d5-repositorio.ufrn.br_jspui_handle_123456789_16340.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "https://repositorio.ufrn.br/jspui/handle/123456789/21335": {
+  "arquivo": "23283f3a-repositorio.ufrn.br_jspui_handle_123456789_21335.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.ufrn.br/jspui/handle/123456789/26671": {
   "arquivo": "f2fb458b-repositorio.ufrn.br_jspui_handle_123456789_26671.html",
@@ -12868,6 +14466,11 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "https://repositorio.ufsc.br/handle/123456789/115615": {
+  "arquivo": "ad80e993-repositorio.ufsc.br_handle_123456789_115615.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.ufsc.br/handle/123456789/216448": {
   "arquivo": "1d2f59b1-repositorio.ufsc.br_handle_123456789_216448.html",
   "data": "2026-12-21T06:57Z",
@@ -12876,6 +14479,11 @@
   "sha256": "6635fcf39ae7f47d7c01f38fe175be433da4e16809467b4f9ebf8548843917be",
   "tipo": "text/html;charset=utf-8",
   "final": "https://repositorio.ufsc.br/handle/123456789/216448"
+ },
+ "https://repositorio.ufsc.br/handle/123456789/230166": {
+  "arquivo": "d3595a94-repositorio.ufsc.br_handle_123456789_230166.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.ufsc.br/handle/123456789/251604": {
   "arquivo": "51ca8866-repositorio.ufsc.br_handle_123456789_251604.html",
@@ -12904,6 +14512,11 @@
   "tipo": "text/html;charset=utf-8",
   "final": "https://repositorio.ufsc.br/xmlui/handle/123456789/177345"
  },
+ "https://repositorio.ufsc.br/xmlui/handle/123456789/177923": {
+  "arquivo": "0113d5a7-repositorio.ufsc.br_xmlui_handle_123456789_177923.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.ufu.br/handle/123456789/15445": {
   "arquivo": "0e53c6e9-repositorio.ufu.br_handle_123456789_15445.html",
   "status": "erro",
@@ -12913,6 +14526,21 @@
   "arquivo": "bf86b52c-repositorio.ufu.br_handle_123456789_21302.html",
   "status": "erro",
   "erro": "<urlopen error timed out>"
+ },
+ "https://repositorio.ufu.br/handle/123456789/32621": {
+  "arquivo": "c8bc1fc7-repositorio.ufu.br_handle_123456789_32621.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ufu.br/handle/123456789/38653": {
+  "arquivo": "62ff5700-repositorio.ufu.br_handle_123456789_38653.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.ufu.br/handle/123456789/41948": {
+  "arquivo": "3467e0b0-repositorio.ufu.br_handle_123456789_41948.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.ul.pt/bitstream/10451/48251/1/MIGUEL_Representar%20o%20mundo%2C%2": {
   "arquivo": "ff215b1f-repositorio.ul.pt_bitstream_10451_48251_1_MIGUEL_Representar_20o_20mundo_2C_2.html",
@@ -12928,6 +14556,16 @@
   "arquivo": "e45324c2-repositorio.unifesp.br_handle_11600_66709.html",
   "status": 403,
   "erro": "Forbidden"
+ },
+ "https://repositorio.unifesp.br/handle/11600/66824": {
+  "arquivo": "8942b7d8-repositorio.unifesp.br_handle_11600_66824.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://repositorio.unifesp.br/handle/11600/67821": {
+  "arquivo": "eb2b5014-repositorio.unifesp.br_handle_11600_67821.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://repositorio.unilab.edu.br/jspui/handle/123456789/5060": {
   "arquivo": "cb431726-repositorio.unilab.edu.br_jspui_handle_123456789_5060.html",
@@ -12956,6 +14594,11 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.unilab.edu.br/jspui/handle/123456789/834"
  },
+ "https://repositorio.unipampa.edu.br/jspui/handle/riu/7104": {
+  "arquivo": "2e8173a9-repositorio.unipampa.edu.br_jspui_handle_riu_7104.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://repositorio.upf.br/handle/123456789/8353": {
   "arquivo": "d46a1cf5-repositorio.upf.br_handle_123456789_8353.html",
   "data": "2026-12-21T07:02Z",
@@ -12973,6 +14616,11 @@
   "sha256": "7b560a25f02fe8823e774a410d3df2c3d3827b5e29c72c45cbb30b1ec95a2170",
   "tipo": "text/html; charset=utf-8",
   "final": "https://repositorio.uscs.edu.br/items/ba85b053-056d-4959-ba37-1c9c895ef497"
+ },
+ "https://repository.ufrpe.br/handle/123456789/5414": {
+  "arquivo": "a7b2d8a3-repository.ufrpe.br_handle_123456789_5414.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://revistacaju.com.br/2016/06/24/caju/": {
   "arquivo": "a4efbecb-revistacaju.com.br_2016_06_24_caju.html",
@@ -13013,10 +14661,25 @@
   "status": "erro",
   "erro": "<urlopen error timed out>"
  },
+ "https://ri.uea.edu.br/handle/riuea/2789": {
+  "arquivo": "7762f2ab-ri.uea.edu.br_handle_riuea_2789.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://ri.ufs.br/jspui/handle/riufs/15348": {
   "arquivo": "6f50b0ac-ri.ufs.br_jspui_handle_riufs_15348.html",
   "status": "erro",
   "erro": "<urlopen error [Errno 101] Network is unreachable>"
+ },
+ "https://ri.ufs.br/jspui/handle/riufs/19898": {
+  "arquivo": "3d7efc2a-ri.ufs.br_jspui_handle_riufs_19898.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://ri.ufs.br/jspui/handle/riufs/22351": {
+  "arquivo": "f9ea3ea6-ri.ufs.br_jspui_handle_riufs_22351.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://rima.ufrrj.br/jspui/handle/20.500.14407/10061": {
   "arquivo": "fa872e92-rima.ufrrj.br_jspui_handle_20.500.14407_10061.html",
@@ -13033,6 +14696,11 @@
   "status": "erro",
   "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
  },
+ "https://rima.ufrrj.br/jspui/handle/20.500.14407/20025": {
+  "arquivo": "9aa6b206-rima.ufrrj.br_jspui_handle_20.500.14407_20025.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://rima.ufrrj.br/jspui/handle/20.500.14407/23329": {
   "arquivo": "f5ad9217-rima.ufrrj.br_jspui_handle_20.500.14407_23329.html",
   "status": "erro",
@@ -13042,6 +14710,11 @@
   "arquivo": "37a69198-rima.ufrrj.br_jspui_handle_20.500.14407_23644.html",
   "status": "erro",
   "erro": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>"
+ },
+ "https://rima.ufrrj.br/jspui/handle/20.500.14407/50": {
+  "arquivo": "e91cb90c-rima.ufrrj.br_jspui_handle_20.500.14407_50.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://riufma.ufma.br/handle/tede/4693": {
   "arquivo": "7e67d78a-riufma.ufma.br_handle_tede_4693.html",
@@ -13192,11 +14865,6 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://srzd.com/blog/carnaval/rio-de-janeiro/laroye-xica-da-silva-ouca-o-samba-do-salgueiro-para-o-carnaval-2027/"
  },
- "https://srzd.com/blog/carnaval/rio-de-janeiro/morre-milton-peracio-fundador-e-presidente-grande-rio/": {
-  "arquivo": "5d8a884b-srzd.com_blog_carnaval_rio-de-janeiro_morre-milton-peracio-fundador-e-presidente-grande-rio.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
- },
  "https://srzd.com/blog/carnaval/rio-de-janeiro/nosso-norte-e-o-sul-em-manifesto-veja-a-arte-do-enredo-da-mocidade/": {
   "arquivo": "8206908e-srzd.com_blog_carnaval_rio-de-janeiro_nosso-norte-e-o-sul-em-manifesto-veja-a-arte-do-enredo-da-mocidade.html",
   "data": "2026-12-21T07:11Z",
@@ -13340,11 +15008,6 @@
   "sha256": "b584dd151ff2d0480da5d84d1e2fb1cddca54ea249276c7bc12880e1423e006f",
   "tipo": "text/html; charset=UTF-8",
   "final": "https://srzd.com/blog/carnaval/sao-paulo/anhembi-enredo-inspirado-album-milton-nascimento/"
- },
- "https://srzd.com/blog/carnaval/sao-paulo/apos-abertura-da-temporada-quando-serao-os-proximos-ensaios-tecnicos-no-anhembi/": {
-  "arquivo": "68e57728-srzd.com_blog_carnaval_sao-paulo_apos-abertura-da-temporada-quando-serao-os-proximos-ensaios-tecnicos-no-anhembi.html",
-  "status": "adiado",
-  "erro": "ficou para a próxima rodada"
  },
  "https://srzd.com/blog/carnaval/sao-paulo/apos-lancar-enredo-dom-bosco-de-itaquera-informa-samba-enredo/": {
   "arquivo": "3c99e8c7-srzd.com_blog_carnaval_sao-paulo_apos-lancar-enredo-dom-bosco-de-itaquera-informa-samba-enredo.html",
@@ -13981,6 +15644,136 @@
   "tipo": "text/html; charset=UTF-8",
   "final": "https://srzd.com/blog/carnaval/sao-paulo/x-9-paulistana-mostra-facil-leitura-em-enredo-indigena/"
  },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=10470458": {
+  "arquivo": "62068d5f-apes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_10470458.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=10594008": {
+  "arquivo": "d4fbe96c-apes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_10594008.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=10780263": {
+  "arquivo": "04649885-apes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_10780263.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=10911775": {
+  "arquivo": "eb6506d7-apes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_10911775.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=1189982": {
+  "arquivo": "2bedd8c0-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_1189982.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=1350472": {
+  "arquivo": "c0c155cf-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_1350472.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=1423459": {
+  "arquivo": "6046591e-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_1423459.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=151385": {
+  "arquivo": "74d8111b-.capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_151385.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=2243553": {
+  "arquivo": "65d1aa8e-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_2243553.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=2276940": {
+  "arquivo": "3566ed11-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_2276940.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=2416316": {
+  "arquivo": "e38314a3-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_2416316.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=2553502": {
+  "arquivo": "8b0f65e4-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_2553502.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=2576141": {
+  "arquivo": "fcccfe99-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_2576141.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=3737746": {
+  "arquivo": "cc2989e6-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_3737746.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=4182998": {
+  "arquivo": "17a42b5a-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_4182998.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=4531703": {
+  "arquivo": "cd3d618a-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_4531703.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=4949407": {
+  "arquivo": "f1715295-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_4949407.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=6443368": {
+  "arquivo": "504cf786-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_6443368.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=6526430": {
+  "arquivo": "ae93a1da-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_6526430.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7081833": {
+  "arquivo": "7fb314be-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_7081833.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7126259": {
+  "arquivo": "fa66676b-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_7126259.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7281622": {
+  "arquivo": "fcc78770-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_7281622.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7505975": {
+  "arquivo": "dfa18d41-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_7505975.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7616839": {
+  "arquivo": "fb8a798e-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_7616839.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=7631564": {
+  "arquivo": "ab23110b-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_7631564.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://sucupira.capes.gov.br/sucupira/public/consultas/coleta/trabalhoConclusao/viewTrabalhoConclusao.jsf?popup=true&id_trabalho=9219038": {
+  "arquivo": "d3d7af36-capes.gov.br_sucupira_public_consultas_coleta_trabalhoConclusao_viewTrabalhoConclusao.jsf_popup_true_id_trabalho_9219038.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://super.abril.com.br/historia/bussola": {
   "arquivo": "fab5ea79-super.abril.com.br_historia_bussola.html",
   "data": "2026-12-21T07:12Z",
@@ -14539,6 +16332,11 @@
   "tipo": "text/html; charset=utf-8",
   "final": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=28417&idi=1"
  },
+ "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=45190&idi=1": {
+  "arquivo": "c26a3c86-www.maxwell.vrac.puc-rio.br_colecao.php_strSecao_resultado_nrSeq_45190_idi_1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=49472&idi=1": {
   "arquivo": "afdbfcec-www.maxwell.vrac.puc-rio.br_colecao.php_strSecao_resultado_nrSeq_49472_idi_1.html",
   "data": "2026-12-21T07:17Z",
@@ -14592,6 +16390,11 @@
   "sha256": "999777c26e2b449f0a324bce847ea71fb6d38ee9462a33eb9372904453508e55",
   "tipo": "text/html; charset=utf-8",
   "final": "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=70615&idi=1"
+ },
+ "https://www.maxwell.vrac.puc-rio.br/colecao.php?strSecao=resultado&nrSeq=8999&idi=1": {
+  "arquivo": "3a07fd33-www.maxwell.vrac.puc-rio.br_colecao.php_strSecao_resultado_nrSeq_8999_idi_1.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
  },
  "https://www.mg.gov.br/conheca-minas/folclore": {
   "arquivo": "d3a3d48e-www.mg.gov.br_conheca-minas_folclore.html",
@@ -14729,8 +16532,23 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://www.sambariocarnaval.com/index.php?sambando=cabucu": {
+  "arquivo": "74e936e7-www.sambariocarnaval.com_index.php_sambando_cabucu.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=cordovil": {
+  "arquivo": "f58bbf56-www.sambariocarnaval.com_index.php_sambando_cordovil.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://www.sambariocarnaval.com/index.php?sambando=cubango2022": {
   "arquivo": "262c1a3c-www.sambariocarnaval.com_index.php_sambando_cubango2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=dificil": {
+  "arquivo": "96a6bc80-www.sambariocarnaval.com_index.php_sambando_dificil.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -14754,8 +16572,28 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://www.sambariocarnaval.com/index.php?sambando=imperiotijuca": {
+  "arquivo": "e0d73876-www.sambariocarnaval.com_index.php_sambando_imperiotijuca.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=jacarepagua": {
+  "arquivo": "bdaf10c7-www.sambariocarnaval.com_index.php_sambando_jacarepagua.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://www.sambariocarnaval.com/index.php?sambando=lins2021": {
   "arquivo": "ccaff5e5-www.sambariocarnaval.com_index.php_sambando_lins2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=lucas": {
+  "arquivo": "fad41f66-www.sambariocarnaval.com_index.php_sambando_lucas.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=mangueira": {
+  "arquivo": "8a443737-www.sambariocarnaval.com_index.php_sambando_mangueira.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -14769,8 +16607,18 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://www.sambariocarnaval.com/index.php?sambando=mocidadeunida": {
+  "arquivo": "b47b38c5-www.sambariocarnaval.com_index.php_sambando_mocidadeunida.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://www.sambariocarnaval.com/index.php?sambando=porto2022": {
   "arquivo": "c29035f7-www.sambariocarnaval.com_index.php_sambando_porto2022.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=santacruz": {
+  "arquivo": "7d702d20-www.sambariocarnaval.com_index.php_sambando_santacruz.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
@@ -14779,8 +16627,28 @@
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },
+ "https://www.sambariocarnaval.com/index.php?sambando=santatereza": {
+  "arquivo": "a999f0fd-www.sambariocarnaval.com_index.php_sambando_santatereza.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=saoclemente": {
+  "arquivo": "32ce8fa0-www.sambariocarnaval.com_index.php_sambando_saoclemente.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=tuiuti": {
+  "arquivo": "e6cad1ce-www.sambariocarnaval.com_index.php_sambando_tuiuti.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
  "https://www.sambariocarnaval.com/index.php?sambando=vigario2021": {
   "arquivo": "1dfaf2f3-www.sambariocarnaval.com_index.php_sambando_vigario2021.html",
+  "status": "adiado",
+  "erro": "ficou para a próxima rodada"
+ },
+ "https://www.sambariocarnaval.com/index.php?sambando=vizinha": {
+  "arquivo": "30deffb6-www.sambariocarnaval.com_index.php_sambando_vizinha.html",
   "status": "adiado",
   "erro": "ficou para a próxima rodada"
  },

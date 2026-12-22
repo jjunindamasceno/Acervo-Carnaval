@@ -1,4 +1,265 @@
 {
+ "https://galeriadosamba.com.br/carnaval/1978/notas/": {
+  "arquivo": "8ccfbf0f-galeriadosamba.com.br_carnaval_1978_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 37194,
+  "sha256": "5791dadfc8db1ee621b76014beea77a81cc8f9ad3d59361e08a403173ea3cab8",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1978/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1979/notas/": {
+  "arquivo": "45ebd094-galeriadosamba.com.br_carnaval_1979_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 31969,
+  "sha256": "6024f005c4e435383a2eea47c50e062b7369fe88298a704f8f3da9adf3569681",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1979/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1980/notas/": {
+  "arquivo": "fa82918f-galeriadosamba.com.br_carnaval_1980_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 83053,
+  "sha256": "273f324d35a9731df60ece0b36ef888126d62765dc6c9bf9608ddf84e581b592",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1980/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1981/notas/": {
+  "arquivo": "a2016a32-galeriadosamba.com.br_carnaval_1981_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 34446,
+  "sha256": "5ea6d5281f245b4539258b3568c0b1f861a6b9d262bebda66eee91ddd12448ee",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1981/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1985/notas/": {
+  "arquivo": "9de0f4b5-galeriadosamba.com.br_carnaval_1985_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 47102,
+  "sha256": "1206a28cf6ddf0bd4d49141c3a303df3e076a247c04477648a39f4c3f692fa8a",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1985/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1986/notas/": {
+  "arquivo": "018f541a-galeriadosamba.com.br_carnaval_1986_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 45410,
+  "sha256": "1844e03e97b5c6ab719c8f494ba79b5f8c64a9f50c4ce8fcf50b87974cd66849",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1986/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1987/notas/": {
+  "arquivo": "82cb66ba-galeriadosamba.com.br_carnaval_1987_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 73586,
+  "sha256": "3d83dc7f1328d2f8363a58472d00e44cc27206d253d02bead0e4ec154a5504cf",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1987/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1988/notas/": {
+  "arquivo": "2b7b66d7-galeriadosamba.com.br_carnaval_1988_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 73621,
+  "sha256": "329c953e3ce774bb1e1f57abac6bb42720cc7a646778aeaec5f0bc1e2f2f5586",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1988/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1989/notas/": {
+  "arquivo": "0c502c1c-galeriadosamba.com.br_carnaval_1989_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 64812,
+  "sha256": "423ffd9a1aef6511c319d48bd8649cab63d6f65710cffe50798ff0dd55a8dbf1",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1989/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1990/notas/": {
+  "arquivo": "d115f438-galeriadosamba.com.br_carnaval_1990_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 60718,
+  "sha256": "e4bf89785306433a5262a058f069417c7ac03343b0549a98445aa44300d24608",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1990/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1991/notas/": {
+  "arquivo": "09706cf5-galeriadosamba.com.br_carnaval_1991_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 54992,
+  "sha256": "28698aaaceb0f1403e630e790c5a81ce10e5a527474a198c4359d44883ede8bf",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1991/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1992/notas/": {
+  "arquivo": "8ab739e4-galeriadosamba.com.br_carnaval_1992_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 53312,
+  "sha256": "2a92573010d250beac4064b2e53db3548df85466fb1433441f2cf5ad00f8a2d7",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1992/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1993/notas/": {
+  "arquivo": "ba74f463-galeriadosamba.com.br_carnaval_1993_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 47514,
+  "sha256": "e8913052227139ae67a33dc615cbd1148bc9ffb4df217cd7bf6da27972905c45",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1993/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1994/notas/": {
+  "arquivo": "406e9392-galeriadosamba.com.br_carnaval_1994_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 50649,
+  "sha256": "036aaf925f31af6bd1b590b8e52486c2eac94711fadee52b021de7a546662c3c",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1994/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1995/notas/": {
+  "arquivo": "7fcc748b-galeriadosamba.com.br_carnaval_1995_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 80372,
+  "sha256": "5cd77cb6fcee26fe10ed82d0f08eecd9c656b7f8cdebe3da5d69b455b1ae4e50",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1995/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1997/notas/": {
+  "arquivo": "c3899342-galeriadosamba.com.br_carnaval_1997_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 64494,
+  "sha256": "ca4074b0bd152aca94128f387c3828b8b1736d3a9953d90f1cb9c93537f4dcec",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1997/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1998/notas/": {
+  "arquivo": "e3c20587-galeriadosamba.com.br_carnaval_1998_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 138849,
+  "sha256": "8ad8409f59bf2459d71502b5de334939de8f3194d3e91c536a0a63be18575acc",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1998/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/1999/notas/": {
+  "arquivo": "483a3809-galeriadosamba.com.br_carnaval_1999_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 74660,
+  "sha256": "f9ca446495663041bb4e140e0d825cf8aff151c264397787e7c312e17f08bbb0",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/1999/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2000/notas/": {
+  "arquivo": "8e67b7d0-galeriadosamba.com.br_carnaval_2000_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 70186,
+  "sha256": "54c0f6dd31b9996352f409a90952885ada091c27ebcc13e8c2b185a02ec73474",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2000/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2001/notas/": {
+  "arquivo": "58f13142-galeriadosamba.com.br_carnaval_2001_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 105880,
+  "sha256": "d6fc3815d3a1729a52046de061fff86d486974be78d31991a9578ed64ce42517",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2001/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2002/notas/": {
+  "arquivo": "2aef9865-galeriadosamba.com.br_carnaval_2002_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 96491,
+  "sha256": "fdadbd1d1b6db9e174ca692f6decbee925b9c2ecbd213b4d1b4bc4c6aaa821b9",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2002/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2003/notas/": {
+  "arquivo": "8448cf30-galeriadosamba.com.br_carnaval_2003_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 58532,
+  "sha256": "7b430b7a2abccb93e2f8562d1f2a4dd8bbe8e2af38ea26afada53b5a92bb68ca",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2003/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2004/notas/": {
+  "arquivo": "f5291668-galeriadosamba.com.br_carnaval_2004_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 53391,
+  "sha256": "31def53ab80d14ee84f8f27f75a95af9e5427789e7a265cfa17919f5ff39eedb",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2004/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2005/notas/": {
+  "arquivo": "2269604e-galeriadosamba.com.br_carnaval_2005_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 58064,
+  "sha256": "6e1b6a0bf474e0b6d642095b57917fb9ece69cfbfc4cbd2c2e22e47fd63669ea",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2005/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2006/notas/": {
+  "arquivo": "2ed156bf-galeriadosamba.com.br_carnaval_2006_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 53778,
+  "sha256": "046f25672a0efd186a07ad59dcea8d3f3d9b44f3f60213096ce2f4d390b1a79b",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2006/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2014/notas/": {
+  "arquivo": "f965c3f8-galeriadosamba.com.br_carnaval_2014_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 102262,
+  "sha256": "67284ceb12d74c8a11c234d6c6e897dd9236a5c5ac2c299ef811635dccccc8ea",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2014/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2015/notas/": {
+  "arquivo": "77566321-galeriadosamba.com.br_carnaval_2015_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 98070,
+  "sha256": "eef7797c897addc9018e5581d7cc0434d34e634a6bb1d6cb1448435ad4661ac8",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2015/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2016/notas/": {
+  "arquivo": "1ef3d990-galeriadosamba.com.br_carnaval_2016_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 49844,
+  "sha256": "380db383427581f7ccd94aaaf76f4a47d8b66537177970cc3aae6fe1336ae916",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2016/notas/"
+ },
+ "https://galeriadosamba.com.br/carnaval/2017/notas/": {
+  "arquivo": "294395d9-galeriadosamba.com.br_carnaval_2017_notas.html",
+  "data": "2026-12-22T13:16Z",
+  "status": 200,
+  "bytes": 50589,
+  "sha256": "ee0fb4611a200a1624048a151ed9fa44831ee02e5b37accb55d019cafb68dc36",
+  "tipo": "text/html",
+  "final": "https://galeriadosamba.com.br/carnaval/2017/notas/"
+ },
  "https://www.galeriadosamba.com.br/carnaval/1932/resultado/": {
   "arquivo": "2c833686-www.galeriadosamba.com.br_carnaval_1932_resultado.html",
   "data": "2026-12-21T07:26Z",
