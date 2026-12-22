@@ -1,0 +1,10 @@
+/* uso: node render.js <pasta com cap/, tempos.json, montagem.html> <v|h> <saida.mp4 | pasta de amostras> [tempos,separados,por,vírgula] */
+const {chromium}=require('playwright'),{spawn}=require('child_process'),fs=require('fs'),path=require('path');
+const [,,DIR,modo,saida,am]=process.argv,FPS=30,N=am?1:4;
+(async()=>{const T=JSON.parse(fs.readFileSync(path.join(DIR,'tempos.json')));const [W,H]=modo==='h'?[1920,1080]:[1080,1920];const b=await chromium.launch({args:['--allow-file-access-from-files']});
+const pag=async()=>{const p=await b.newPage({viewport:{width:W,height:H}});p.on('pageerror',e=>console.log('ERRO',e.message));await p.addInitScript(([T,c,y])=>{window.TEMPOS=T;window.CAPAS=c;window.YINST=y},[T,+process.env.CAPAS||42,(process.env.YINST||'600,300').split(',').map(Number)]);await p.goto('file://'+path.resolve(DIR,'montagem.html')+(modo==='h'?'?h':''));await p.evaluate(()=>window.pronto);return p};
+if(am){fs.mkdirSync(saida,{recursive:true});const p=await pag();for(const t of am.split(',')){await p.evaluate(t=>render(t),+t);await p.screenshot({path:path.join(saida,modo+(+t).toFixed(2).padStart(5,'0')+'.jpg'),type:'jpeg',quality:85})}await b.close();return}
+const total=Math.round(T.total*FPS),tam=Math.ceil(total/N);const partes=[];
+await Promise.all([...Array(N)].map(async(_,k)=>{const p=await pag(),f=saida+'.'+k+'.mp4';partes[k]=f;const ff=spawn('ffmpeg',['-y','-loglevel','error','-f','image2pipe','-framerate',FPS,'-c:v','mjpeg','-i','-','-c:v','libx264','-preset','medium','-crf','18','-pix_fmt','yuv420p','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709',f],{stdio:['pipe','inherit','inherit']});
+for(let i=k*tam;i<Math.min(total,(k+1)*tam);i++){await p.evaluate(t=>render(t),i/FPS);const s=await p.screenshot({type:'jpeg',quality:95});if(!ff.stdin.write(s))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r));console.log('parte',k)}));
+fs.writeFileSync(saida+'.txt',partes.map(f=>`file '${path.resolve(f)}'`).join('\n'));await b.close()})()
