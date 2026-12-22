@@ -1,18 +1,18 @@
 endereco=https://acervo-carnaval-audio.pages.dev/
-arquivos=1961
+arquivos=1991
 teste=1935-depois-eu-digo-sinopse.mp3 200 content-type: audio/mpeg
-quando=2026-12-22T09:34:56Z
+quando=2026-12-22T23:04:42Z
 --- fim do log da publicação ---
 npm warn deprecated rollup-plugin-inject@3.0.2: This package has been deprecated and is no longer maintained. Please use @rollup/plugin-inject.
 npm warn deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
 ✨ Compiled Worker successfully
-Uploading... (1957/1962)
-Uploading... (1958/1962)
-Uploading... (1960/1962)
-Uploading... (1962/1962)
-✨ Success! Uploaded 5 files (1957 already uploaded) (1.98 sec)
+Uploading... (1961/1992)
+Uploading... (1971/1992)
+Uploading... (1981/1992)
+Uploading... (1992/1992)
+✨ Success! Uploaded 31 files (1961 already uploaded) (11.28 sec)
 
 ✨ Uploading _headers
 ✨ Uploading Functions bundle
 🌎 Deploying...
-✨ Deployment complete! Take a peek over at https://3aecf282.acervo-carnaval-audio.pages.dev
+✨ Deployment complete! Take a peek over at https://0a567f55.acervo-carnaval-audio.pages.dev
