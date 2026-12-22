@@ -1805,7 +1805,6 @@ function resultadoHTML(ap0, idx, fotos) {
 /* ---------- títulos de uma escola ---------- */
 /* fotos do pavilhão enviadas para escolas sem bandeira no acervo */
 const PAVILHAO_IMG = Object.fromEntries(["brasil-de-santos", "primeira-do-itaim-paulista", "independentes-de-cordovil", "unidos-de-campinho", "lavapes", "principe-negro", "imperio-do-cambuci", "cachoeira-imperio-do-samba", "uniao-independente-da-zona-sul"].map(s => [s, `fotos/acervo/${s}/pavilhao.webp`]));
-const PAVILHAO_NOTA = { "imperio-do-cambuci": "Pavilhão (redesenho digital do original)" };
 /* ficha da escola: idade, fundação e madrinha (data/fundacao.json, com fonte); campo sem fonte não aparece */
 function fichaEscola(f, link) {
   if (!f || !(f.f || f.m)) return "";
@@ -1888,7 +1887,7 @@ async function renderTitulos(slug, anos, cid) {
       ${fichaEscola(fund, `#/idades/${SP ? "sp" : "rj"}/${slug}`)}
       ${escolaAtiva(hl) ? `<a class="quadra pill" href="${linkQuadra(info.nome, SP ? "São Paulo" : "Rio de Janeiro")}" target="_blank" rel="noopener">${ICO_PINO} Quadra no mapa</a>` : ""}</div>
     </div>
-    ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" data-zoom data-cap="Pavilhão da ${esc(info.nome)}" alt="Pavilhão da ${esc(info.nome)}"><figcaption>${PAVILHAO_NOTA[slug] || "Pavilhão"}</figcaption></figure>` : ""}
+    ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" alt="Pavilhão da ${esc(info.nome)}"></figure>` : ""}
     ${stripe(c)}
   </section>
   ${artes.length ? `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="art">Artes</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>` : `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>`}
@@ -3718,7 +3717,7 @@ Promise.all([getJSON("data/imagens.json"), getJSON("data/historico-rj.json").cat
         if (f.escudo && !m.has(f.escudo)) m.set(f.escudo, { cap: nome });
         const mini = `fotos/mini/${SPde(a) ? "sp" : "rj"}-${slug}.webp`, ult = m.get(mini);
         if (f.escudo && (!ult || ult.ano < anoNum(a))) m.set(mini, { full: f.escudo, cap: nome, ano: anoNum(a), esc: true });
-        for (const k of ["pavilhao", "pavilhaoM"]) if (f[k]) m.set(f[k], { full: f.pavilhao, cap: nome ? `Pavilhão da ${nome}, Carnaval ${anoNum(a)}` : "" }); } }
+        for (const k of ["pavilhao", "pavilhaoM"]) if (f[k]) m.set(f[k], { full: f.pavilhao, cap: "" }); } }
     escudosZoom = m; }).catch(() => {});
 function abreZoom(t, full, cap) {
   const lb = $("#lightbox"), li = $("img", lb);
@@ -3731,7 +3730,7 @@ function abreZoom(t, full, cap) {
 }
 document.addEventListener("click", ev => { const t = ev.target;
   /* só na página da escola: topo do desfile e escudo da página de títulos/desempenho */
-  if (t.tagName !== "IMG" || !t.matches(".school-hero [data-zoom], .tit-escudo, .tj-esc")) return;
+  if (t.tagName !== "IMG" || !t.matches(".school-hero [data-zoom], .tit-escudo, .tit-pav img, .tj-esc")) return;
   const info = escudosZoom && escudosZoom.get(t.getAttribute("src"));
   ev.preventDefault(); ev.stopPropagation();
   abreZoom(t, t.dataset.full || (info && info.full), t.dataset.cap || (info && info.cap)); }, true);
