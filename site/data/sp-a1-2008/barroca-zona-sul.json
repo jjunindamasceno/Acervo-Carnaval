@@ -28,7 +28,7 @@
    "Compositores: Compositores: Loirinho/ Marcinho Zona Sul/ Mussa/ Naio Denay"
   ],
   "autores": "Compositores: Loirinho/ Marcinho Zona Sul/ Mussa/ Naio Denay",
-  "interprete": "",
+  "interprete": "Agnaldo Amaral",
   "letra": [
    "Aportou",
    "No Brasil colonial e brilhou",
@@ -88,5 +88,12 @@
  },
  "noite": "2008-02-03",
  "noiteNome": "Domingo, 03/02/2008",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Barroca_Zona_Sul",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, “Barroca Zona Sul”"
+  }
+ }
 }

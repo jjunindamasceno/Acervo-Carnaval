@@ -31,7 +31,7 @@ for f in sorted(glob.glob(f"{D}/sp-*/index.json")):
             if e["slug"] not in conh or e.get("cores"): conh[e["slug"]] = (e["nome"], e.get("cores") or [])
 pornome = {M.norm(v[0]): k for k, v in conh.items()}
 pornome.update({k: v for k, v in M.APELIDO.items()})
-pornome.update({"independente": "independente-tricolor", "dom bosco": "dom-bosco-de-itaquera", "imperatriz da pauliceia": "imperatriz-da-pauliceia",
+pornome.update({"independente": "independente-tricolor", "uniao independente da zona sul": "uniao-independente-da-zona-sul", "dom bosco": "dom-bosco-de-itaquera", "imperatriz da pauliceia": "imperatriz-da-pauliceia",
                 "camisa 12": "camisa-12", "uirapuru da mooca": "uirapuru-da-mooca", "brinco da marquesa": "brinco-da-marquesa"})
 escudos = {}
 im = json.load(open(f"{D}/imagens.json"))

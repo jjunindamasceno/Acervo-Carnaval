@@ -3504,13 +3504,21 @@
    "escudo": "fotos/acervo/colorado-do-bras/escudo.webp"
   },
   "mancha-verde": {
-   "escudo": "fotos/acervo/mancha-verde/escudo.webp"
+   "escudo": "fotos/acervo/mancha-verde/escudo.webp",
+   "capa": "img/sp-2022/mancha-verde/capa.webp",
+   "capaFonte": "Liga-SP (divulgação da escola)",
+   "capaLink": "https://ligasp.com.br/planeta-agua-e-o-enredo-da-mancha-verde-para-o-carnaval-2021/",
+   "capaM": "img/sp-2022/mancha-verde/capa.m.webp"
   },
   "tom-maior": {
    "escudo": "fotos/acervo/tom-maior/escudo.webp"
   },
   "unidos-de-vila-maria": {
-   "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-vila-maria/escudo.webp",
+   "capa": "img/sp-2022/unidos-de-vila-maria/capa.webp",
+   "capaFonte": "Liga-SP (divulgação da escola)",
+   "capaLink": "https://ligasp.com.br/unidos-de-vila-maria-divulga-samba-enredo-para-2021/",
+   "capaM": "img/sp-2022/unidos-de-vila-maria/capa.m.webp"
   },
   "academicos-do-tatuape": {
    "escudo": "fotos/acervo/academicos-do-tatuape/escudo.webp"
@@ -3545,7 +3553,11 @@
    "capaM": "img/sp-2022/rosas-de-ouro/capa.m.webp"
   },
   "imperio-de-casa-verde": {
-   "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp"
+   "escudo": "fotos/acervo/imperio-de-casa-verde/escudo.webp",
+   "capa": "img/sp-2022/imperio-de-casa-verde/capa.webp",
+   "capaFonte": "Liga-SP (divulgação da escola)",
+   "capaLink": "https://ligasp.com.br/enredo-da-imperio-de-casa-verde-homenageia-carlinhos-maia/",
+   "capaM": "img/sp-2022/imperio-de-casa-verde/capa.m.webp"
   }
  },
  "sp-2023": {
@@ -8679,9 +8691,6 @@
   "morro-da-casa-verde": {
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo.webp"
   },
-  "independente-tricolor": {
-   "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
-  },
   "primeira-da-aclimacao": {
    "escudo": "fotos/acervo/primeira-da-aclimacao/escudo.webp"
   }
@@ -8714,9 +8723,6 @@
   }
  },
  "sp-a1-2000": {
-  "independente-tricolor": {
-   "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
-  },
   "unidos-de-sao-lucas": {
    "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo.webp"
   },
@@ -8736,9 +8742,6 @@
  "sp-a1-2001": {
   "flor-da-vila-dalila": {
    "escudo": "fotos/acervo/flor-da-vila-dalila/escudo.webp"
-  },
-  "independente-tricolor": {
-   "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
   },
   "imperio-do-cambuci": {
    "escudo": "fotos/acervo/imperio-do-cambuci/escudo.webp"
@@ -8872,9 +8875,6 @@
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp"
-  },
-  "independente-tricolor": {
-   "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
   },
   "camisa-12": {
    "escudo": "fotos/acervo/camisa-12/escudo.webp"
@@ -9328,7 +9328,11 @@
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
   },
   "estrela-do-terceiro-milenio": {
-   "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp"
+   "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo.webp",
+   "capa": "img/sp-a1-2022/estrela-do-terceiro-milenio/capa.webp",
+   "capaFonte": "Liga-SP (divulgação da escola)",
+   "capaLink": "https://ligasp.com.br/murilo-lobo-fala-sobre-inspiracoes-para-enredo-sobre-mulheres-da-terceiro-milenio/",
+   "capaM": "img/sp-a1-2022/estrela-do-terceiro-milenio/capa.m.webp"
   },
   "x-9-paulistana": {
    "escudo": "fotos/acervo/x-9-paulistana/escudo-sf.webp",
@@ -9338,7 +9342,11 @@
    "capaM": "img/sp-a1-2022/x-9-paulistana/capa.m.webp"
   },
   "leandro-de-itaquera": {
-   "escudo": "fotos/acervo/leandro-de-itaquera/escudo-sf.webp"
+   "escudo": "fotos/acervo/leandro-de-itaquera/escudo-sf.webp",
+   "capa": "img/sp-a1-2022/leandro-de-itaquera/capa.webp",
+   "capaFonte": "Liga-SP (divulgação da escola)",
+   "capaLink": "https://ligasp.com.br/pura-magia-feiticaria-e-encantaria-diz-amarildo-de-mello-sobre-enredo-da-leandro/",
+   "capaM": "img/sp-a1-2022/leandro-de-itaquera/capa.m.webp"
   },
   "perola-negra": {
    "escudo": "fotos/acervo/perola-negra/escudo.webp"

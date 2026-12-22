@@ -44,7 +44,7 @@
   "ficha": [
    "Intérprete: Leléu, Diego Nicolau, Gilberto Gomes, Niu Souza"
   ],
-  "autores": "",
+  "autores": "Claudinho Mattos, Daniel Louzada, Diego Moura, Diego Nicolau, Dudu Oliveira, Ênio Almeida, Erik Borges, Fábio Borges, Felipe Filósofo, Fernando Johara, Marcello Bertolo, PC Portugal, Renan Gemeo, Rodrigo e Vitor Adolfo",
   "interprete": "Leléu, Diego Nicolau, Gilberto Gomes, Niu Souza",
   "letra": [
    "Eu vou viajar pela luz do teu olhar",
@@ -110,5 +110,12 @@
  },
  "noite": "2012-02-18",
  "noiteNome": "Sábado, 18/02/2012",
- "ordem": 6
+ "ordem": 6,
+ "fontesCampos": {
+  "autores": {
+   "url": "https://pt.wikipedia.org/wiki/Unidos_do_Viradouro",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, “Unidos do Viradouro”"
+  }
+ }
 }

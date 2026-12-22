@@ -2,7 +2,7 @@
  "nome": "Torcida Jovem",
  "slug": "torcida-jovem",
  "nomeLivro": "Torcida Jovem",
- "presidente": "",
+ "presidente": "Valdir Henrique da Silva Júnior",
  "cores": [
   "#16140f",
   "#ffffff"
@@ -85,5 +85,12 @@
  },
  "noite": "2011-03-06",
  "noiteNome": "Domingo, 06/03/2011",
- "ordem": 1
+ "ordem": 1,
+ "fontesCampos": {
+  "presidente": {
+   "url": "https://pt.wikipedia.org/wiki/Torcida_Jovem_do_Santos",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, “Torcida Jovem do Santos”"
+  }
+ }
 }

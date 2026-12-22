@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Fantástica Máquina dos Sonhos",
- "carnavalesco": "",
+ "carnavalesco": "Cebola",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -89,5 +89,12 @@
  },
  "noite": "2001-02-25",
  "noiteNome": "Domingo, 25/02/2001",
- "ordem": 8
+ "ordem": 8,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Império_de_Casa_Verde",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, “Império de Casa Verde”"
+  }
+ }
 }

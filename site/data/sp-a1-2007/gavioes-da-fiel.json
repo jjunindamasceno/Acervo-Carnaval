@@ -8,7 +8,7 @@
   "#ffffff"
  ],
  "enredo": "Anchieta, José do Brasil",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Freitas",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -112,5 +112,12 @@
  },
  "noite": "2007-02-18",
  "noiteNome": "Domingo, 18/02/2007",
- "ordem": 5
+ "ordem": 5,
+ "fontesCampos": {
+  "carnavalesco": {
+   "url": "https://pt.wikipedia.org/wiki/Gaviões_da_Fiel",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, “Gaviões da Fiel”"
+  }
+ }
 }

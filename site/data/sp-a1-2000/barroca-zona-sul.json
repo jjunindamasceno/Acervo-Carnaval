@@ -45,7 +45,7 @@
    "Compositores: Loirinho/ Vicentinho/ Marcinho Zona Sul/ Moisés Santiago"
   ],
   "autores": "Loirinho/ Vicentinho/ Marcinho Zona Sul/ Moisés Santiago",
-  "interprete": "",
+  "interprete": "Moisés Santiago",
   "letra": [
    "Soam os tambores da mãe África",
    "Guerreiros pintados à luta",
@@ -100,5 +100,12 @@
  },
  "noite": "2000-03-05",
  "noiteNome": "Domingo, 05/03/2000",
- "ordem": 4
+ "ordem": 4,
+ "fontesCampos": {
+  "interprete": {
+   "url": "https://pt.wikipedia.org/wiki/Barroca_Zona_Sul",
+   "rotulo": "Wikipédia",
+   "nome": "Wikipédia, “Barroca Zona Sul”"
+  }
+ }
 }
