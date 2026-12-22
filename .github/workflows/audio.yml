@@ -82,6 +82,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # estado atual, não o do início da fila (evita conflito quando duas gerações correm em sequência)
       - uses: actions/download-artifact@v4
         with:
           pattern: audio-json-*
@@ -100,3 +102,4 @@ jobs:
           git commit -m "Narrações em áudio: $(ls baixados | sed 's/audio-json-//' | sort | tr '\n' ' ' | cut -c1-200)"
           git pull --rebase -q && git push
           gh workflow run pages.yml
+          gh workflow run cf-pages.yml
