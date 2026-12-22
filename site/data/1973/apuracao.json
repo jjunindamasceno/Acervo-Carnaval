@@ -1,0 +1,641 @@
+{
+ "_fonte": "Notas: mapa de apuração publicado pelo Sambario, que credita o livro \"Da Candelária à Apoteose\", de Pérsio Gomyde Brasil, e o site da LIESA; transcrito da imagem e conferido linha a linha pela soma.",
+ "mapa": "http://www.sambariocarnaval.com/index.php?sambando=mapa1973",
+ "mapaNome": "Sambario, mapa de apuração",
+ "quesitos": [
+  "Bateria",
+  "Letra do Samba",
+  "Melodia",
+  "Harmonia",
+  "Evolução",
+  "Mestre-Sala e Porta-Bandeira",
+  "Enredo",
+  "Fantasias",
+  "Comissão de Frente",
+  "Alegorias"
+ ],
+ "curtos": [
+  "Bateria",
+  "Letra",
+  "Melodia",
+  "Harmonia",
+  "Evolução",
+  "MS & PB",
+  "Enredo",
+  "Fantasias",
+  "Comissão",
+  "Alegorias"
+ ],
+ "desempate": [],
+ "jurados": 1,
+ "regra": "soma",
+ "extras": [
+  "Cronometragem"
+ ],
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para Unidos do Jacarezinho, Em Cima da Hora, Imperatriz Leopoldinense, Unidos de Vila Isabel. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.",
+ "nomes": {
+  "unidos-do-jacarezinho": "Unidos do Jacarezinho",
+  "tupy-de-bras-de-pina": "Tupy de Brás de Pina",
+  "portela": "Portela",
+  "em-cima-da-hora": "Em Cima da Hora",
+  "imperatriz-leopoldinense": "Imperatriz Leopoldinense",
+  "salgueiro": "Acadêmicos do Salgueiro",
+  "mangueira": "Estação Primeira de Mangueira",
+  "vila-isabel": "Unidos de Vila Isabel",
+  "mocidade": "Mocidade Independente de Padre Miguel",
+  "imperio-serrano": "Império Serrano"
+ },
+ "rebaixadas": [],
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Olavo Sargentelli"
+   ]
+  ],
+  [
+   "Letra do Samba",
+   [
+    "Amaral Gurgel"
+   ]
+  ],
+  [
+   "Melodia",
+   [
+    "Ciro de Souza"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Alexandre Gedey"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Armando Nesi"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Madeleine Rosny"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Aurélio B. de Hollanda"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Oly Heidberg"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Álvaro Alves Filho"
+   ]
+  ],
+  [
+   "Alegorias",
+   [
+    "Dayse Lúcidi Mendes"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Sambario",
+  "http://www.sambariocarnaval.com/index.php?sambando=mapa1973"
+ ],
+ "escolas": {
+  "mangueira": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "penalidade": 0.0,
+   "total": 59.0,
+   "posicao": 1,
+   "extras": [
+    10.0
+   ]
+  },
+  "imperio-serrano": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    4.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0
+   ],
+   "penalidade": 0.0,
+   "total": 58.0,
+   "posicao": 2,
+   "extras": [
+    10.0
+   ]
+  },
+  "salgueiro": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     3.0
+    ],
+    [
+     5.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    4.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    3.0,
+    5.0
+   ],
+   "penalidade": 0.0,
+   "total": 56.0,
+   "posicao": 3,
+   "extras": [
+    10.0
+   ]
+  },
+  "portela": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    5.0,
+    3.0,
+    3.0,
+    3.0,
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    5.0
+   ],
+   "penalidade": 0.0,
+   "total": 53.0,
+   "posicao": 4,
+   "extras": [
+    10.0
+   ]
+  },
+  "imperatriz-leopoldinense": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     3.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    5.0,
+    3.0,
+    4.0,
+    4.0,
+    5.0,
+    4.0,
+    5.0,
+    4.0,
+    4.0
+   ],
+   "penalidade": 0.0,
+   "total": 51.0,
+   "posicao": 5,
+   "extras": [
+    10.0
+   ],
+   "ajuste": -2.0
+  },
+  "em-cima-da-hora": {
+   "notas": [
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ],
+    [
+     3.0
+    ],
+    [
+     4.0
+    ],
+    [
+     3.0
+    ],
+    [
+     4.0
+    ]
+   ],
+   "totais": [
+    4.0,
+    5.0,
+    4.0,
+    4.0,
+    4.0,
+    4.0,
+    3.0,
+    4.0,
+    3.0,
+    4.0
+   ],
+   "penalidade": 0.0,
+   "total": 50.0,
+   "posicao": 6,
+   "extras": [
+    10.0
+   ],
+   "ajuste": 1.0
+  },
+  "mocidade": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     3.0
+    ],
+    [
+     4.0
+    ],
+    [
+     3.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ],
+    [
+     2.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    4.0,
+    3.0,
+    4.0,
+    3.0,
+    4.0,
+    4.0,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "penalidade": 0.0,
+   "total": 45.0,
+   "posicao": 7,
+   "extras": [
+    10.0
+   ]
+  },
+  "vila-isabel": {
+   "notas": [
+    [
+     3.0
+    ],
+    [
+     4.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ],
+    [
+     2.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ],
+    [
+     2.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ]
+   ],
+   "totais": [
+    3.0,
+    4.0,
+    3.0,
+    3.0,
+    2.0,
+    4.0,
+    4.0,
+    2.0,
+    3.0,
+    3.0
+   ],
+   "penalidade": 0.0,
+   "total": 42.0,
+   "posicao": 8,
+   "extras": [
+    10.0
+   ],
+   "ajuste": 1.0
+  },
+  "tupy-de-bras-de-pina": {
+   "notas": [
+    [
+     4.0
+    ],
+    [
+     3.0
+    ],
+    [
+     2.0
+    ],
+    [
+     2.0
+    ],
+    [
+     3.0
+    ],
+    [
+     5.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ]
+   ],
+   "totais": [
+    4.0,
+    3.0,
+    2.0,
+    2.0,
+    3.0,
+    5.0,
+    3.0,
+    3.0,
+    3.0,
+    3.0
+   ],
+   "penalidade": 0.0,
+   "total": 41.0,
+   "posicao": 9,
+   "extras": [
+    10.0
+   ]
+  },
+  "unidos-do-jacarezinho": {
+   "notas": [
+    [
+     4.0
+    ],
+    [
+     3.0
+    ],
+    [
+     3.0
+    ],
+    [
+     2.0
+    ],
+    [
+     2.0
+    ],
+    [
+     4.0
+    ],
+    [
+     4.0
+    ],
+    [
+     2.0
+    ],
+    [
+     2.0
+    ],
+    [
+     2.0
+    ]
+   ],
+   "totais": [
+    4.0,
+    3.0,
+    3.0,
+    2.0,
+    2.0,
+    4.0,
+    4.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "penalidade": 0.0,
+   "total": 37.0,
+   "posicao": 10,
+   "extras": [
+    10.0
+   ],
+   "ajuste": -1.0
+  }
+ }
+}

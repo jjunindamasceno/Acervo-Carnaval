@@ -1,0 +1,636 @@
+{
+ "_fonte": "Notas: mapa de apuração publicado pelo Sambario, que credita o livro \"Da Candelária à Apoteose\", de Pérsio Gomyde Brasil, e o site da LIESA; transcrito da imagem e conferido linha a linha pela soma.",
+ "mapa": "http://www.sambariocarnaval.com/index.php?sambando=mapa1970",
+ "mapaNome": "Sambario, mapa de apuração",
+ "quesitos": [
+  "Bateria",
+  "Letra do Samba",
+  "Harmonia e Melodia",
+  "Evolução",
+  "Mestre-Sala e Porta-Bandeira",
+  "Enredo",
+  "Comissão de Frente e Fantasia",
+  "Alegorias",
+  "Conjunto",
+  "Desfile de Qualidade"
+ ],
+ "curtos": [
+  "Bateria",
+  "Letra",
+  "Harm./Mel.",
+  "Evolução",
+  "MS & PB",
+  "Enredo",
+  "CF/Fant.",
+  "Alegorias",
+  "Conjunto",
+  "Qualidade"
+ ],
+ "desempate": [],
+ "jurados": 1,
+ "regra": "soma",
+ "extras": [
+  "Cronometragem"
+ ],
+ "nomes": {
+  "unidos-do-jacarezinho": "Unidos do Jacarezinho",
+  "academicos-de-santa-cruz": "Acadêmicos de Santa Cruz",
+  "mocidade": "Mocidade Independente de Padre Miguel",
+  "imperio-serrano": "Império Serrano",
+  "estacio-de-sa": "Unidos de São Carlos",
+  "imperatriz-leopoldinense": "Imperatriz Leopoldinense",
+  "salgueiro": "Acadêmicos do Salgueiro",
+  "mangueira": "Estação Primeira de Mangueira",
+  "vila-isabel": "Unidos de Vila Isabel",
+  "portela": "Portela"
+ },
+ "rebaixadas": [],
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Mozart Araujo"
+   ]
+  ],
+  [
+   "Letra do Samba",
+   [
+    "Lêdo Ivo"
+   ]
+  ],
+  [
+   "Harmonia e Melodia",
+   [
+    "Sérgio Bittencourt"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Bertha Rozanova"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Riva Shiper"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Elba Nogueira"
+   ]
+  ],
+  [
+   "Comissão de Frente e Fantasia",
+   [
+    "Danúbio Galvão"
+   ]
+  ],
+  [
+   "Alegorias",
+   [
+    "Flory Gama"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Péricles de Barros"
+   ]
+  ],
+  [
+   "Desfile de Qualidade",
+   [
+    "Paulina Katz"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Sambario",
+  "http://www.sambariocarnaval.com/index.php?sambando=mapa1970"
+ ],
+ "escolas": {
+  "portela": {
+   "notas": [
+    [
+     10.0
+    ],
+    [
+     7.0
+    ],
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     5.0
+    ],
+    [
+     8.0
+    ],
+    [
+     5.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    7.0,
+    9.0,
+    8.0,
+    10.0,
+    8.0,
+    8.0,
+    5.0,
+    8.0,
+    5.0
+   ],
+   "penalidade": 0.0,
+   "total": 88.0,
+   "posicao": 1,
+   "extras": [
+    10.0
+   ]
+  },
+  "salgueiro": {
+   "notas": [
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     3.0
+    ],
+    [
+     8.0
+    ],
+    [
+     4.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    8.0,
+    7.0,
+    8.0,
+    9.0,
+    8.0,
+    8.0,
+    3.0,
+    8.0,
+    4.0
+   ],
+   "penalidade": 0.0,
+   "total": 83.0,
+   "posicao": 2,
+   "extras": [
+    10.0
+   ]
+  },
+  "mangueira": {
+   "notas": [
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     6.0
+    ],
+    [
+     10.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     4.0
+    ],
+    [
+     6.0
+    ],
+    [
+     4.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    8.0,
+    7.0,
+    6.0,
+    10.0,
+    7.0,
+    8.0,
+    4.0,
+    6.0,
+    4.0
+   ],
+   "penalidade": 0.0,
+   "total": 79.0,
+   "posicao": 3,
+   "extras": [
+    10.0
+   ]
+  },
+  "mocidade": {
+   "notas": [
+    [
+     10.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ],
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     3.0
+    ],
+    [
+     6.0
+    ],
+    [
+     3.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    7.0,
+    7.0,
+    7.0,
+    9.0,
+    8.0,
+    8.0,
+    3.0,
+    6.0,
+    3.0
+   ],
+   "penalidade": 0.0,
+   "total": 78.0,
+   "posicao": 4,
+   "extras": [
+    10.0
+   ]
+  },
+  "vila-isabel": {
+   "notas": [
+    [
+     8.0
+    ],
+    [
+     6.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     6.0
+    ],
+    [
+     7.0
+    ],
+    [
+     4.0
+    ],
+    [
+     7.0
+    ],
+    [
+     4.0
+    ]
+   ],
+   "totais": [
+    8.0,
+    6.0,
+    7.0,
+    8.0,
+    10.0,
+    6.0,
+    7.0,
+    4.0,
+    7.0,
+    4.0
+   ],
+   "penalidade": 0.0,
+   "total": 77.0,
+   "posicao": 5,
+   "extras": [
+    10.0
+   ]
+  },
+  "imperatriz-leopoldinense": {
+   "notas": [
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     5.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     3.0
+    ],
+    [
+     5.0
+    ],
+    [
+     1.0
+    ]
+   ],
+   "totais": [
+    8.0,
+    8.0,
+    8.0,
+    5.0,
+    10.0,
+    8.0,
+    8.0,
+    3.0,
+    5.0,
+    1.0
+   ],
+   "penalidade": 0.0,
+   "total": 74.0,
+   "posicao": 6,
+   "extras": [
+    10.0
+   ]
+  },
+  "estacio-de-sa": {
+   "notas": [
+    [
+     8.0
+    ],
+    [
+     5.0
+    ],
+    [
+     6.0
+    ],
+    [
+     7.0
+    ],
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     2.0
+    ],
+    [
+     7.0
+    ],
+    [
+     3.0
+    ]
+   ],
+   "totais": [
+    8.0,
+    5.0,
+    6.0,
+    7.0,
+    9.0,
+    7.0,
+    8.0,
+    2.0,
+    7.0,
+    3.0
+   ],
+   "penalidade": 0.0,
+   "total": 72.0,
+   "posicao": 7,
+   "extras": [
+    10.0
+   ]
+  },
+  "imperio-serrano": {
+   "notas": [
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ],
+    [
+     6.0
+    ],
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     2.0
+    ],
+    [
+     7.0
+    ],
+    [
+     2.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    7.0,
+    7.0,
+    6.0,
+    9.0,
+    8.0,
+    8.0,
+    2.0,
+    7.0,
+    2.0
+   ],
+   "penalidade": 0.0,
+   "total": 65.0,
+   "posicao": 8,
+   "extras": [
+    0.0
+   ]
+  },
+  "unidos-do-jacarezinho": {
+   "notas": [
+    [
+     6.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     6.0
+    ],
+    [
+     3.0
+    ],
+    [
+     5.0
+    ],
+    [
+     2.0
+    ],
+    [
+     4.0
+    ],
+    [
+     1.0
+    ]
+   ],
+   "totais": [
+    6.0,
+    4.0,
+    5.0,
+    4.0,
+    6.0,
+    3.0,
+    5.0,
+    2.0,
+    4.0,
+    1.0
+   ],
+   "penalidade": 0.0,
+   "total": 50.0,
+   "posicao": 9,
+   "extras": [
+    10.0
+   ]
+  },
+  "academicos-de-santa-cruz": {
+   "notas": [
+    [
+     7.0
+    ],
+    [
+     3.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     3.0
+    ],
+    [
+     4.0
+    ],
+    [
+     2.0
+    ],
+    [
+     3.0
+    ],
+    [
+     1.0
+    ]
+   ],
+   "totais": [
+    7.0,
+    3.0,
+    5.0,
+    4.0,
+    5.0,
+    3.0,
+    4.0,
+    2.0,
+    3.0,
+    1.0
+   ],
+   "penalidade": 0.0,
+   "total": 37.0,
+   "posicao": 10,
+   "extras": [
+    0.0
+   ]
+  }
+ }
+}

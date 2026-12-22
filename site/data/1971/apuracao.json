@@ -1,0 +1,734 @@
+{
+ "_fonte": "Notas: mapa de apuração publicado pelo Sambario, que credita o livro \"Da Candelária à Apoteose\", de Pérsio Gomyde Brasil, e o site da LIESA; transcrito da imagem e conferido linha a linha pela soma.",
+ "mapa": "http://www.sambariocarnaval.com/index.php?sambando=mapa1971",
+ "mapaNome": "Sambario, mapa de apuração",
+ "quesitos": [
+  "Bateria",
+  "Letra do Samba",
+  "Melodia",
+  "Harmonia",
+  "Evolução",
+  "Mestre-Sala e Porta-Bandeira",
+  "Enredo",
+  "Fantasias",
+  "Comissão de Frente",
+  "Alegorias",
+  "Conjunto",
+  "Desfile de Qualidade"
+ ],
+ "curtos": [
+  "Bateria",
+  "Letra",
+  "Melodia",
+  "Harmonia",
+  "Evolução",
+  "MS & PB",
+  "Enredo",
+  "Fantasias",
+  "Comissão",
+  "Alegorias",
+  "Conjunto",
+  "Qualidade"
+ ],
+ "desempate": [],
+ "jurados": 1,
+ "regra": "soma",
+ "extras": [
+  "Cronometragem"
+ ],
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para Portela. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.",
+ "nomes": {
+  "unidos-de-padre-miguel": "Unidos de Padre Miguel",
+  "imperio-da-tijuca": "Império da Tijuca",
+  "estacio-de-sa": "Unidos de São Carlos",
+  "salgueiro": "Acadêmicos do Salgueiro",
+  "imperatriz-leopoldinense": "Imperatriz Leopoldinense",
+  "mangueira": "Estação Primeira de Mangueira",
+  "mocidade": "Mocidade Independente de Padre Miguel",
+  "vila-isabel": "Unidos de Vila Isabel",
+  "imperio-serrano": "Império Serrano",
+  "portela": "Portela"
+ },
+ "rebaixadas": [],
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Lindolfo Gaya"
+   ]
+  ],
+  [
+   "Letra do Samba",
+   [
+    "Aziz Ahmed"
+   ]
+  ],
+  [
+   "Melodia",
+   [
+    "Egberto Gismonti"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Cláudio Basbastefano"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Não informado"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Elba Nogueira"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Péricles de Barros"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Luis Jasmin"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Danúbio Galvão"
+   ]
+  ],
+  [
+   "Alegorias",
+   [
+    "Pedro C. de Araújo"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Johnny Franklin"
+   ]
+  ],
+  [
+   "Desfile de Qualidade",
+   [
+    "Stelinha Egg"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Sambario",
+  "http://www.sambariocarnaval.com/index.php?sambando=mapa1971"
+ ],
+ "escolas": {
+  "salgueiro": {
+   "notas": [
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    9.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 128.0,
+   "posicao": 1,
+   "extras": [
+    10.0
+   ]
+  },
+  "portela": {
+   "notas": [
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     6.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    10.0,
+    8.0,
+    7.0,
+    9.0,
+    10.0,
+    10.0,
+    9.0,
+    6.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 116.0,
+   "posicao": 2,
+   "extras": [
+    10.0
+   ],
+   "ajuste": -2.0
+  },
+  "imperio-serrano": {
+   "notas": [
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     5.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    7.0,
+    8.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    9.0,
+    5.0,
+    9.0,
+    10.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 111.0,
+   "posicao": 3,
+   "extras": [
+    10.0
+   ]
+  },
+  "mangueira": {
+   "notas": [
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     6.0
+    ],
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     7.0
+    ],
+    [
+     10.0
+    ],
+    [
+     6.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    8.0,
+    7.0,
+    6.0,
+    8.0,
+    10.0,
+    9.0,
+    8.0,
+    10.0,
+    7.0,
+    10.0,
+    6.0
+   ],
+   "penalidade": 0.0,
+   "total": 108.0,
+   "posicao": 4,
+   "extras": [
+    10.0
+   ]
+  },
+  "vila-isabel": {
+   "notas": [
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     9.0
+    ],
+    [
+     5.0
+    ],
+    [
+     6.0
+    ],
+    [
+     5.0
+    ],
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ]
+   ],
+   "totais": [
+    8.0,
+    8.0,
+    8.0,
+    9.0,
+    7.0,
+    9.0,
+    5.0,
+    6.0,
+    5.0,
+    8.0,
+    10.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 103.0,
+   "posicao": 5,
+   "extras": [
+    10.0
+   ]
+  },
+  "estacio-de-sa": {
+   "notas": [
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     6.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    7.0,
+    7.0,
+    8.0,
+    7.0,
+    6.0,
+    7.0,
+    7.0,
+    8.0,
+    7.0,
+    10.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 101.0,
+   "posicao": 6,
+   "extras": [
+    10.0
+   ]
+  },
+  "imperatriz-leopoldinense": {
+   "notas": [
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     6.0
+    ],
+    [
+     5.0
+    ],
+    [
+     7.0
+    ],
+    [
+     6.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    8.0,
+    10.0,
+    8.0,
+    7.0,
+    6.0,
+    5.0,
+    7.0,
+    6.0,
+    8.0,
+    7.0,
+    8.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 97.0,
+   "posicao": 7,
+   "extras": [
+    10.0
+   ]
+  },
+  "imperio-da-tijuca": {
+   "notas": [
+    [
+     6.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     5.0
+    ],
+    [
+     7.0
+    ],
+    [
+     4.0
+    ],
+    [
+     8.0
+    ],
+    [
+     6.0
+    ],
+    [
+     5.0
+    ],
+    [
+     8.0
+    ],
+    [
+     9.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    6.0,
+    10.0,
+    9.0,
+    5.0,
+    7.0,
+    4.0,
+    8.0,
+    6.0,
+    5.0,
+    8.0,
+    9.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 94.0,
+   "posicao": 8,
+   "extras": [
+    10.0
+   ]
+  },
+  "mocidade": {
+   "notas": [
+    [
+     10.0
+    ],
+    [
+     6.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     5.0
+    ],
+    [
+     3.0
+    ],
+    [
+     6.0
+    ],
+    [
+     6.0
+    ],
+    [
+     3.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    6.0,
+    7.0,
+    8.0,
+    5.0,
+    3.0,
+    6.0,
+    6.0,
+    3.0,
+    7.0,
+    7.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 86.0,
+   "posicao": 9,
+   "extras": [
+    10.0
+   ]
+  },
+  "unidos-de-padre-miguel": {
+   "notas": [
+    [
+     7.0
+    ],
+    [
+     5.0
+    ],
+    [
+     7.0
+    ],
+    [
+     5.0
+    ],
+    [
+     6.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     5.0
+    ],
+    [
+     4.0
+    ],
+    [
+     5.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    7.0,
+    5.0,
+    7.0,
+    5.0,
+    6.0,
+    4.0,
+    5.0,
+    5.0,
+    4.0,
+    5.0,
+    7.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 77.0,
+   "posicao": 10,
+   "extras": [
+    10.0
+   ]
+  }
+ }
+}
