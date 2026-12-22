@@ -1413,10 +1413,12 @@ html,body{overflow-x:clip}
 /* ---------- segurar para colar ---------- */
 .alb-pag .fg,[data-alb-todas]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:pan-y}.alb-pag .fg img{-webkit-user-drag:none;pointer-events:none}
 .livro{touch-action:pan-y}
-.fg.segura .fg-c{border-color:#c8102e;border-style:solid}
-.fg.segura .fg-c::before{content:"";position:absolute;inset:0;z-index:1;background:color-mix(in srgb,#c8102e 20%,transparent);transform-origin:50% 100%;animation:segSobe .58s .12s linear both}
+.fg.segura .fg-c{border-color:#d6a419;border-style:solid}
+/* faixa dourada, igual para todas as escolas */
+.fg.segura .fg-c::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,214,102,.75),rgba(214,164,25,.6));border-top:3px solid #f0c13c;animation:segSobe .58s .12s linear both}.fg.segura .fg-sem{z-index:1}
+:root[data-tema=escuro] .fg.segura .fg-sem{opacity:1}
 .fg.segura .fg-sem{filter:none;opacity:.9;transition:opacity .5s .15s}
-[data-alb-todas]{position:relative;overflow:hidden}[data-alb-todas].segura::before{content:"";position:absolute;inset:0;background:color-mix(in srgb,#c8102e 22%,transparent);transform-origin:0 50%;animation:segLado .58s .12s linear both}
-@keyframes segSobe{from{transform:scaleY(0)}}@keyframes segLado{from{transform:scaleX(0)}}
+[data-alb-todas]{position:relative;overflow:hidden}[data-alb-todas].segura::before{content:"";position:absolute;inset:0;background:rgba(230,180,50,.5);transform-origin:0 50%;animation:segLado .58s .12s linear both}
+@keyframes segSobe{from{transform:translateY(101%)}}@keyframes segLado{from{transform:scaleX(0)}}
 .alb-dica-seg{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;background:var(--ink);color:var(--bg);padding:11px 18px;border-radius:99px;font-size:.88rem;font-weight:600;white-space:nowrap;pointer-events:none;animation:dicaSeg 1.7s both}
 @keyframes dicaSeg{0%{opacity:0;translate:0 10px}12%,80%{opacity:1;translate:0 0}100%{opacity:0}}
