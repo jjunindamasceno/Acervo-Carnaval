@@ -98,7 +98,8 @@ seguidas = {}  # falhas passageiras seguidas por site: depois de 8, o site fica 
 for i, u in enumerate(urls, 1):
     arq = nome(u); a = antes.get(u, {})
     cam = os.path.join(OUT, "arquivos", arq)
-    if arq in JA:
+    falso = u.split("/")[2] in PERDIDOS and a.get("via") != "wayback"  # a "cópia" guardada era a página do dono novo do domínio
+    if arq in JA and not falso:
         man[u] = a if a.get("bytes") else {"arquivo": arq, "status": "já salvo"}; continue
     if a.get("status") == 200 and a.get("bytes") and os.path.exists(cam) and os.path.getsize(cam) == a["bytes"]:
         man[u] = a; continue

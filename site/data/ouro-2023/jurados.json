@@ -3,29 +3,42 @@
  "entidade": "Liga RJ",
  "pagina": "https://carnavalesco.com.br/justificativas-das-notas-dadas-pelos-julgadores-para-os-desfiles-da-serie-ouro-no-carnaval-2023/",
  "paginaNome": "Lista no CARNAVALESCO",
+ "umaPagina": true,
  "quesitos": [
   {
    "nome": "Mestre-Sala e Porta-Bandeira",
    "jurados": [
     {
      "nome": "Marlene Costa Caetano",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Marlene.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023756id_/https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Marlene.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Simone de Lima",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Simone-de-Lima.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023748id_/https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Simone-de-Lima.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Eliseu de Miranda Corrêa",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Elizeu-de-Miranda.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023748id_/https://ligarj.com.br/wp-content/uploads/2023/02/Mestre-sala-Elizeu-de-Miranda.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Plínio Flores",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Plinio.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023751id_/https://ligarj.com.br/wp-content/uploads/2023/02/Casal-Plinio.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -34,23 +47,35 @@
    "jurados": [
     {
      "nome": "Flávio Freire Xavier",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Flavio-Xavier.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023839id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Flavio-Xavier.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Fernando Gomes",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-de-Frente-Fernando-Antonio.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023757id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-de-Frente-Fernando-Antonio.pdf",
+     "paginas": [
+      [3, 4, 5, 7, 8, 9, 10],
+      [13, 14, 15, 16, 17, 18, 19, 20]
+     ]
     },
     {
      "nome": "Bruna Oliveira",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Bruna-Oliveira.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023751id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Bruna-Oliveira.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Simone Marques",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Simone-Marques.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023803id_/https://ligarj.com.br/wp-content/uploads/2023/02/Comissao-Simone-Marques.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -59,23 +84,35 @@
    "jurados": [
     {
      "nome": "Clécia dos Reis",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Clecia-dos-Reis.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Clecia-dos-Reis.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Camila Correa",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Camila-Correa.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023802id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Camila-Correa.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Talita Veloso",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Talita-Veloso.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023759id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Talita-Veloso.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Leandro Lima",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Leandro-Machado.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023852id_/https://ligarj.com.br/wp-content/uploads/2023/02/Enredo-Leandro-Machado.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -84,8 +121,11 @@
    "jurados": [
     {
      "nome": "Luciano Moreira",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Luciano-Moreira.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023745id_/https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Luciano-Moreira.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Anderson Nascimento",
@@ -94,13 +134,19 @@
     },
     {
      "nome": "Adrian Nunes",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Adrian.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023802id_/https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Adrian.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Antônio Pereira",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Antonio-Augusto.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023808id_/https://ligarj.com.br/wp-content/uploads/2023/02/Fantasia-Antonio-Augusto.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -109,8 +155,11 @@
    "jurados": [
     {
      "nome": "Fábio Canejo",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Fabio-Canejo.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023806id_/https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Fabio-Canejo.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Matheus Vicente",
@@ -119,13 +168,19 @@
     },
     {
      "nome": "Roberto Araújo Manhães",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Roberto-Manhaes.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Roberto-Manhaes.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Jaqueline Rodrigues",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Jaqueline-Rodrigues.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Evolucao-Jaqueline-Rodrigues.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -134,23 +189,35 @@
    "jurados": [
     {
      "nome": "Ana Maria Bottoni",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Ana-Maria-Bottoni.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023822id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Ana-Maria-Bottoni.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Renato Costa",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Renato-Costa.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023757id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Renato-Costa.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Sérvolo Alves",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Servolo.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023759id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Servolo.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Carla Maria",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Carla-Maria.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023808id_/https://ligarj.com.br/wp-content/uploads/2023/02/Alegoria-Carla-Maria.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -159,23 +226,35 @@
    "jurados": [
     {
      "nome": "Renato Vazquez",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Renato-Vazquez.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023747id_/https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Renato-Vazquez.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Barbara Passos",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Barbara-Passos.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023802id_/https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Barbara-Passos.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Fernanda Gonçalves",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Fernanda-Goncalves.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023811id_/https://ligarj.com.br/wp-content/uploads/2023/02/Samba-Enredo-Fernanda-Goncalves.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Vinícius Cesar",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Sambas-Vinicius-Cesar.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Sambas-Vinicius-Cesar.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -184,8 +263,11 @@
    "jurados": [
     {
      "nome": "Jorge Gomes",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Jorge-Gomes.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023917id_/https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Jorge-Gomes.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Rodrigo Braz",
@@ -194,13 +276,19 @@
     },
     {
      "nome": "Paulo Cesar Correa",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Paulo-Cesar.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023742id_/https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Paulo-Cesar.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Ricardo da Silva",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Ricardo-Silva.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023754id_/https://ligarj.com.br/wp-content/uploads/2023/02/Bateria-Ricardo-Silva.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   },
@@ -209,26 +297,38 @@
    "jurados": [
     {
      "nome": "Laio Lopes",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Laio-Lopes.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023759id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Laio-Lopes.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Cristina Reis",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Cristina-Reis.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023800id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Cristina-Reis.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Alexandre Magalhães",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Alexandre-Magalhaes.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023758id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Alexandre-Magalhaes.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     },
     {
      "nome": "Jorge Carvalho",
-     "pdf": "https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Jorge-Carvalho.pdf",
-     "indisponivel": "404"
+     "pdf": "https://web.archive.org/web/20230315023742id_/https://ligarj.com.br/wp-content/uploads/2023/02/Harmonia-Jorge-Carvalho.pdf",
+     "paginas": [
+      [3, 4, 5, 6, 7, 8, 9],
+      [12, 13, 14, 15, 16, 17, 18, 19]
+     ]
     }
    ]
   }
  ],
- "_nota": "Os arquivos das justificativas de 2023 saíram do ar quando o site da Liga RJ foi refeito. Ficam aqui os nomes dos julgadores de cada quesito."
+ "_nota": "O site da liga foi refeito e perdeu os cadernos de 2023; os botões abrem a cópia guardada no Internet Archive, que não tem esses três."
 }
