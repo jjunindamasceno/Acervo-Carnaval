@@ -569,9 +569,9 @@ const ARCO_ESPESSURA = "M150 196C153.4 196.4 164.1 196.7 170.7 198.3C177.3 199.8
 const POSTE_ANHEMBI = "M107.8 -31.7C107.1 -33 105.9 -35.8 103.1 -39.6C100.4 -43.4 96 -50.4 91.2 -54.7C86.4 -59 79.8 -62.8 74.2 -65.3C68.5 -67.9 62.1 -69 57.3 -70C52.5 -71 47.2 -71.2 45.1 -71.4L44.9 -69C46.8 -68.7 52 -68.5 56.7 -67.4C61.4 -66.3 67.5 -65 72.8 -62.5C78.2 -59.9 84.3 -56.3 88.8 -52.1C93.3 -47.9 97.1 -41 99.7 -37.2C102.2 -33.4 103.2 -30.8 104 -29.5z";
 const avenidaRio = () => `<svg class="av av-rj" viewBox="0 0 300 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <defs><clipPath id="avSobe"><rect class="av-sobe" x="0" y="180" width="300" height="140"/></clipPath><clipPath id="avChao"><rect x="0" y="322" width="300" height="98"/></clipPath></defs>
-  <path d="M0 310h300v12H0z" fill="#000" opacity=".16"/><path d="M95 303h110v16H95z" fill="#fff" opacity=".2"/><path d="M100 305.500h100" stroke="#fff" stroke-width="2.200" stroke-dasharray=".1 6.200" stroke-linecap="round"/>
+  <path d="M0 310h300v12H0z" fill="#000" opacity=".16"/><path d="M95 303h110v16H95z" fill="#fff" opacity=".2"/><path class="av-palco" d="M100 305.500h100" stroke="#fff" stroke-width="2.200" stroke-dasharray=".1 6.200" stroke-linecap="round"/>
   <path d="M96 322h108l166 98H-70z" fill="#f6f1de"/><path d="M0 318l96 2v3L0 361zM300 318l-96 2v3l96 38z" fill="#5b9be8" opacity=".75"/>
-  <g clip-path="url(#avChao)"><g class="av-anda">${Array.from({ length: 9 }, (_, k) => 5 * 1.5 ** k).map(d => `<path d="M${150 - d * .1} ${308 + d}h${(d * .2).toFixed(1)}l${(d * .035).toFixed(1)} ${(d * .24).toFixed(1)}h${(-d * .27).toFixed(1)}z"/>`).join("")}</g></g>
+  <g clip-path="url(#avChao)"><g class="av-faixas">${Array.from({ length: 9 }, (_, k) => 5 * 1.5 ** k).map(d => `<path d="M${150 - d * .1} ${308 + d}h${(d * .2).toFixed(1)}l${(d * .035).toFixed(1)} ${(d * .24).toFixed(1)}h${(-d * .27).toFixed(1)}z"/>`).join("")}</g></g>
   <g clip-path="url(#avSobe)"><path d="${ARCO_APOTEOSE}" fill="#f6f1de"/><path d="${ARCO_ESPESSURA}" fill="#8f8a5c" opacity=".55"/></g></svg>`;
 const avenidaSP = () => `<svg class="av av-sp" viewBox="0 0 300 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
   <path d="M150 322L0 268v72zM150 322l150-54v72z" fill="#fff" opacity=".2"/><path d="M150 322L0 283v11zM150 322l150-39v11z" fill="#5b9be8" opacity=".8"/>

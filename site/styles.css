@@ -1387,9 +1387,9 @@ html,body{overflow-x:clip}
 .alb-fio{position:relative;display:flex;flex-direction:column;align-items:center;gap:7px;padding:clamp(16px,5.500vw,30px) 10px 0;text-align:center}
 .alb-capa strong{white-space:nowrap;font-family:var(--serif);font-size:clamp(1.05rem,5.100vw,2.100rem);line-height:1.05;letter-spacing:-.01em}
 .alb-capa em{font-style:normal;font-size:.76rem;opacity:.9;font-variant-numeric:tabular-nums}.alb-capa .alb-bar{width:56%;margin:1px 0 0;height:3px;background:rgba(255,255,255,.25)}.alb-capa .alb-bar i{background:#fff}
-/* a avenida em movimento: no Rio o arco sobe e as faixas da pista correm; no Anhembi os postes crescem e acendem em sequência */
+/* a avenida em movimento: no Rio o arco sobe e as luzes do palco piscam; no Anhembi os postes crescem e acendem em sequência */
 .av{position:absolute;inset:0;width:100%;height:100%}
-.av-anda{fill:#eeb211;transform-origin:150px 308px;animation:avAnda 1.900s linear infinite}@keyframes avAnda{to{transform:scale(1.5)}}
+.av-faixas{fill:#eeb211}.av-palco{animation:avPalco 2.800s 1.200s ease-in-out infinite}@keyframes avPalco{50%{opacity:.45}}
 .av-sobe{transform-origin:150px 320px;animation:avSobe 1.300s cubic-bezier(.3,.7,.2,1) both}@keyframes avSobe{from{transform:scaleY(0)}}
 .av-poste{transform-origin:106px -31px;animation:avPoste .7s cubic-bezier(.3,1.200,.4,1) both;animation-delay:calc((5 - var(--i))*.12s)}@keyframes avPoste{from{transform:scale(0) rotate(30deg)}}
 .av-luz{fill:#ffe9a8;opacity:.2;animation:avLuz 3.600s ease-in-out infinite;animation-delay:calc(.9s + (5 - var(--i))*.22s)}@keyframes avLuz{0%,55%,100%{opacity:.16}18%{opacity:.75}}
