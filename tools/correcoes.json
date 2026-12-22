@@ -1,8 +1,29 @@
 {
- "_sobre": "Correções manuais sobre o texto extraído dos PDFs. Fonte de validação: Wikipédia (tabelas de carnavais de cada escola) e fichas da memória da LIESA.",
- "2010/mangueira": {"carnavalesco": "Jaime Cezário e Jorge Caribé", "_motivo": "O livro traz só a comissão de carnaval; Wikipédia e LIESA concordam."},
- "2011/mangueira": {"carnavalesco": "Mauro Quintaes e Wagner Gonçalves", "_motivo": "O livro traz só 'Comissão de Carnaval'; Wikipédia e LIESA concordam."},
- "2014/sao-clemente": {"enredo": "Favela", "carnavalesco": "Bruno César, João Vítor, Max Lopes e Tiago Martins", "_motivo": "Texto da página de Pesquisa grudado na extração."},
- "2014/beija-flor": {"carnavalesco": "Laíla, Fran Sérgio, Ubiratan Silva, Victor Santos e André Cezari", "_motivo": "Texto da pesquisa grudado; nomes do próprio livro."},
- "2014/vila-isabel": {"carnavalesco": "Cid Carvalho e Comissão de Carnaval (Erler Schall Junior, Alex Varela, Rita de Cássia e Julio Cerqueira)", "_motivo": "Caixa alta do PDF normalizada."}
+  "_sobre": "Correções manuais sobre o texto extraído dos PDFs. Fonte de validação: Wikipédia (tabelas de carnavais de cada escola) e fichas da memória da LIESA.",
+  "2010/mangueira": {
+    "carnavalesco": "Jaime Cezário e Jorge Caribé",
+    "_motivo": "O livro traz só a comissão de carnaval; Wikipédia e LIESA concordam."
+  },
+  "2011/mangueira": {
+    "carnavalesco": "Mauro Quintaes e Wagner Gonçalves",
+    "_motivo": "O livro traz só 'Comissão de Carnaval'; Wikipédia e LIESA concordam."
+  },
+  "2014/sao-clemente": {
+    "enredo": "Favela",
+    "carnavalesco": "Bruno César, João Vítor, Max Lopes e Tiago Martins",
+    "_motivo": "Texto da página de Pesquisa grudado na extração."
+  },
+  "2014/beija-flor": {
+    "carnavalesco": "Laíla, Fran Sérgio, Ubiratan Silva, Victor Santos e André Cezari",
+    "_motivo": "Texto da pesquisa grudado; nomes do próprio livro."
+  },
+  "2014/vila-isabel": {
+    "carnavalesco": "Cid Carvalho e Comissão de Carnaval (Erler Schall Junior, Alex Varela, Rita de Cássia e Julio Cerqueira)",
+    "_motivo": "Caixa alta do PDF normalizada."
+  },
+  "sp-a1-2027/independente-tricolor": {
+    "enredo": "Os Três Obás do Rei: Na Bahia da Poesia, dos Traços e das Canções",
+    "carnavalesco": "Yuri Aguiar e Luiz Marques",
+    "_fonte": "CARNAVALESCO, 12/04/2026 e 27/07/2026; a SASP repetia o enredo da Dragões da Real"
+  }
 }

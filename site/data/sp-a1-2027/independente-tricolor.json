@@ -8,15 +8,18 @@
   "#ffffff",
   "#16140f"
  ],
- "enredo": "Sob As Bençãos de Xangô a Coroação do Príncipe Reinaldo",
- "carnavalesco": "Comissão de Carnaval",
+ "enredo": "Os Três Obás do Rei: Na Bahia da Poesia, dos Traços e das Canções",
+ "carnavalesco": "Yuri Aguiar e Luiz Marques",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "A Independente Tricolor pede licença a Exu e saúda o Rei de Oyó para levar à avenida uma ode à amizade, à espiritualidade e à identidade nacional. Ao escolher como enredo a interseção cultural entre Jorge Amado, Hector Carybé e Dorival Caymmi, a escola não apenas celebra três gênios da arte, mas mergulha no âmago do que define o ser brasileiro: a resistência ancestral e o sincretismo que transborda em axé. A justificativa para este enredo reside na necessidade de resgatar as raízes que sustentam a nossa cultura popular. Jorge, Carybé e Caymmi não foram apenas observadores da Bahia. Eles foram seus arquitetos espirituais. Através da literatura, das artes plásticas e da música, eles transformaram o Candomblé, as ladeiras de Salvador e a vida do povo simples em um patrimônio universal.",
+  "Levar esse tema para o Carnaval é reafirmar que a arte é uma ferramenta de luta e preservação. A Independente Tricolor escolhe exaltar a trajetória desses três amigos que, iniciados sob as bençãos dos orixás, dedicaram suas vidas a dar voz e cor aos deuses africanos e ao povo negro. Ao cruzar a linha de chegada, a Independente Tricolor não terá apenas realizado um desfile. Terá erguido um altar em plena avenida, provando que a amizade de Jorge, Carybé e Caymmi é a chama eterna que ilumina a alma do Brasil."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -69,7 +72,7 @@
  },
  "ficha": {
   "profissionais": [
-   "Carnavalesco: Comissão de Carnaval"
+   "Carnavalesco: Yuri Aguiar e Luiz Marques"
   ]
  },
  "links": {
@@ -87,7 +90,14 @@
   "breve": [
    "jurados"
   ],
-  "semSinopse": "A SASP não traz a sinopse deste enredo."
+  "semSinopse": "A SASP não traz a sinopse deste enredo.",
+  "fontes": {
+   "sinopse": "texto de lançamento do enredo, publicado pela escola nas redes sociais e transcrito pelo CARNAVALESCO, “Independente Tricolor homenageia três artistas filhos de Xangô em enredo para 2027”, 12 abr. 2026. Não é a sinopse completa"
+  },
+  "links": {
+   "sinopse": "https://carnavalesco.com.br/aluja-da-independente-tricolor-vence-disputa-de-samba-enredo-para-homenagear-obas-do-rei-no-carnaval-2027/"
+  },
+  "tituloSinopse": "Texto de lançamento do enredo"
  },
  "noite": "2027-02-07",
  "noiteNome": "Domingo, 07/02/2027",
@@ -95,5 +105,17 @@
  "_manual": {
   "samba": true,
   "presidente": true
+ },
+ "fontesCampos": {
+  "enredo": {
+   "url": "https://carnavalesco.com.br/aluja-da-independente-tricolor-vence-disputa-de-samba-enredo-para-homenagear-obas-do-rei-no-carnaval-2027/",
+   "rotulo": "CARNAVALESCO",
+   "nome": "CARNAVALESCO, 27 jul. 2026"
+  },
+  "carnavalesco": {
+   "url": "https://carnavalesco.com.br/aluja-da-independente-tricolor-vence-disputa-de-samba-enredo-para-homenagear-obas-do-rei-no-carnaval-2027/",
+   "rotulo": "CARNAVALESCO",
+   "nome": "CARNAVALESCO, 27 jul. 2026"
+  }
  }
 }
