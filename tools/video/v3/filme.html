@@ -47,7 +47,7 @@ const logo=el('div');logo.id='logo';logo.innerHTML='<b>Acervo</b> <i>Carnaval</i
 texto('Mais de 3.700 desfiles, de 1932 até hoje',12.6,18,{fs:L.ss,y:HZ?592:314,cls:'s'});
 const fio=el('div');fio.id='fio';const url=texto('acervo-carnaval.pages.dev',80,200,{fs:HZ?36:42,y:H/2+(HZ?92:112),x:0,w:W,al:'center',cls:'s'});
 // ---- linha do tempo das artes
-const AR=[['2008','mocidade'],['2009','grande-rio'],['2010','porto-da-pedra'],['2011','portela'],['2012','sao-clemente'],['2013','imperatriz-leopoldinense'],['ouro-2015','imperio-serrano'],['2016','uniao-da-ilha'],['2017','salgueiro'],['sp-2018','vai-vai'],['2019','unidos-da-tijuca'],['sp-2020','colorado-do-bras'],['2022','grande-rio'],['sp-2023','aguia-de-ouro'],['2024','viradouro'],['sp-2025','rosas-de-ouro'],['2026','portela']];
+const AR=[['2008','mocidade'],['2009','grande-rio'],['2010','porto-da-pedra'],['2011','portela'],['2012','sao-clemente'],['2013','imperatriz-leopoldinense'],['ouro-2015','imperio-serrano'],['2016','uniao-da-ilha'],['2017','salgueiro'],['sp-2018','vai-vai'],['2019','unidos-da-tijuca'],['sp-2020','colorado-do-bras'],['2022','grande-rio'],['sp-2023','aguia-de-ouro'],['2024','vila-isabel'],['sp-2025','rosas-de-ouro'],['2026','viradouro']];
 const caps=(window.CAPAS||[]);const reel=AR.map(([a,s])=>{const c=caps.find(x=>x[0]===a&&x[1]===s);const u=c?c[2]:null;if(!u)console.log('SEM CAPA',a,s);return{a:a.slice(-4),u}}).filter(x=>x.u);
 const NF=reel.length-1,pas=L.cw+(HZ?70:80);
 const sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.innerHTML='<filter id="mb" x="-20%" width="140%"><feGaussianBlur id="mbg" stdDeviation="0 0"/></filter>';sv.style.cssText='position:absolute;width:0;height:0';q.appendChild(sv);const mbg=sv.querySelector('#mbg');
@@ -60,9 +60,9 @@ const heroi=el('div','card');heroi.style.cssText+=`;left:0;top:0;transform-origi
 const sc=(esc)=>el('div','sc'+(esc?' e':''),tela),img=(s,pai)=>{const i=el('img','',pai);i.src=C+s;return i};
 function rolo(s,esc,f){const d=sc(esc),i=img(s,d),h=el('div','hd',d),j=img(s,h);return{d,f:(t,D)=>{const y=f(t,D);i.style.transform=`translateY(${-y}px)`}}}
 function estados(l,esc,ts,toques=[]){const d=sc(esc),I=l.map(s=>img(s,d)),K=toques.map(([x,y])=>{const k=el('div','tq',d);k.style.left=x+'px';k.style.top=y+'px';return k});return{d,f:(t,D)=>{I.forEach((im,i)=>im.style.opacity=i?p(t,ts[i-1],.12):1);K.forEach((k,i)=>{const a=toques[i][2],z=t-a;k.style.opacity=z<-.3||z>.35?0:z<0?1+z/.3:1-z/.35;k.style.transform=`scale(${z<0?1.25+z*-1:1+z*1.6})`})}}}
-const YO=window.YO||963,S={};
+const YO=window.YO||1354,S={};
 S.esc=rolo('esc.png',0,t=>t<18*B?0:YO*io(p(t,18.4*B,5*B)));
-const tampa=el('div','',S.esc.d);tampa.style.cssText='position:absolute;left:32px;top:96px;width:326px;height:298px;background:#194cad';
+const tampa=el('div','',S.esc.d);tampa.style.cssText='position:absolute;left:32px;top:96px;width:326px;height:298px;background:#c8102e';
 S.ouv=estados(['ouvir0.png','ouvir1.png','ouvir2.png','ouvir3.png'],0,[.75,1.4,2.05]);
 {const d=sc(),I=[...Array(150)].map((_,i)=>img('bump/'+String(i).padStart(3,'0')+'.jpg',d));S.bump={d,f:t=>{const n=Math.round(149*cl(t/(5.2*B)));I.forEach((x,i)=>x.style.visibility=i===n?'inherit':'hidden')}}}
 S.duelo=rolo('duelo.png',0,t=>mix(0,266,io(p(t,.55,1.5))));
@@ -75,8 +75,11 @@ S.acad=rolo('acad.png',1,t=>mix(0,620,io(p(t,.5,1.9))));
 const SEQ=[['esc',12],['ouv',24],['bump',30],['duelo',36],['minha',42],['jur',48],['quiz',54],['cont',60],['not',64],['acad',68]];
 // ondas da narração
 const onda=el('div');onda.id='onda';const NO=HZ?56:48,barras=[...Array(NO)].map((_,i)=>{const b=el('i','',onda);b.style.left=i*9+'px';return b});
-onda.style.cssText+=`;left:${HZ?L.vx+4:(W-NO*9)/2}px;top:${HZ?706:392}px;width:${NO*9}px;height:44px`;
+onda.style.cssText+=`;left:${HZ?L.vx:(W-NO*9)/2}px;top:${HZ?706:392}px;width:${NO*9}px;height:44px`;
 function cor(a,b,k){const h=x=>[1,3,5].map(i=>parseInt(x.slice(i,i+2),16));const A=h(a),Z=h(b);return`rgb(${A.map((v,i)=>Math.round(mix(v,Z[i],k)))})`}
+// alinhamento pelo desenho da letra: cada letra traz um respiro próprio, maior nas grandes; sem isto a palavra e a frase começam em pontos diferentes
+function alinha(){const c=document.createElement('canvas').getContext('2d');const ajusta=(e,txt,fonte,al,esp)=>{c.font=fonte;c.letterSpacing=esp;const m=c.measureText(txt);return al==='left'?m.actualBoundingBoxLeft:m.width/2-(m.actualBoundingBoxRight-m.actualBoundingBoxLeft)/2};
+ TX.forEach(x=>{const s=getComputedStyle(x.sp),al=x.e.style.textAlign,d=ajusta(x.e,x.sp.textContent,`${s.fontWeight} ${s.fontSize} ${s.fontFamily}`,al,s.letterSpacing);if(al==='left'){x.e.style.left=parseFloat(x.e.style.left)-30+'px';x.e.style.paddingLeft='30px';x.e.style.width=parseFloat(x.e.style.width)+30+'px'}x.sp.style.marginLeft=d+'px';x.sp.style.marginRight=-d+'px'})}
 window.render=t=>{const b=t/B;
  const esc=io(p(t,48*B-.12,.4))*(1-io(p(t,FIMC*B-.05,.45)));
  fundo.style.background=cor('#f7f5f0','#121110',esc);const tinta=cor('#16140f','#f1ede4',esc),cinza=cor('#6f6a60','#a19b8f',esc);
@@ -96,17 +99,17 @@ window.render=t=>{const b=t/B;
  cx.style.background=cor('#111111','#45413b',esc);cx2.style.opacity=esc;
  // arte pousa na página
  const pouso=io(p(t,9.9*B,2.1*B)),hv=heroiOn&&b<12.05;heroi.style.visibility=hv?'visible':'hidden';tampa.style.visibility=b<12?'inherit':'hidden';
- if(hv){const x0=W/2-L.cw/2,y0=L.cy-L.ch/2,x1=fx+85*fz,y1=fy+103.7*fz,w=mix(L.cw,220*fz,pouso),h=mix(L.ch,272.4*fz,pouso);heroi.style.width=w+'px';heroi.style.height=h+'px';heroi.style.borderRadius=mix(26,10*fz,pouso)+'px';heroi.style.transform=`translate(${mix(x0,x1,pouso)}px,${mix(y0,y1,pouso)}px)`}
+ if(hv){const x0=W/2-L.cw/2,y0=L.cy-L.ch/2,x1=fx+85*fz,y1=fy+103.12*fz,w=mix(L.cw,220*fz,pouso),h=mix(L.ch,275.36*fz,pouso);heroi.style.width=w+'px';heroi.style.height=h+'px';heroi.style.borderRadius=mix(26,10*fz,pouso)+'px';heroi.style.transform=`translate(${mix(x0,x1,pouso)}px,${mix(y0,y1,pouso)}px)`}
  // telas
  SEQ.forEach(([n,a],i)=>{const S0=S[n],A=(i?a:9)*B,F=i<SEQ.length-1?SEQ[i+1][1]*B:1e9,dT=.55,troca=n==='ouv',ent=i?(troca?1:io(p(t,A-.12,dT))):1,prox=SEQ[i+1],sai2=prox&&prox[0]!=='ouv'?io(p(t,F-.12,dT)):0;const on=(i?t>=A-.12:true)&&t<F-.12+dT+(prox&&prox[0]==='ouv'?.3:0);
   S0.d.style.visibility=on?'inherit':'hidden';if(!on)return;S0.d.style.zIndex=i;S0.d.style.opacity=troca?p(t,A-.12,.3):1;S0.d.style.transform=`translateX(${(1-ent)*390-sai2*118}px)`;S0.d.style.filter=sai2?`brightness(${1-.35*sai2})`:'none';S0.f(n==='esc'?t:t-A)});
  // marca
  const L1=b>=12.2&&b<18.05,L2=b>=78;logo.style.visibility=L1||L2?'visible':'hidden';
- if(L1){const e=expo(p(t,12.2*B,.8)),o=1-p(t,17.55*B,.2);logo.style.cssText+=`;left:${L.vx}px;width:${TW}px;text-align:${L.al};font-size:${HZ?100:112}px;top:${HZ?442:146}px;opacity:${e*o};transform:translateY(${(1-e)*26}px);color:${tinta}`}
+ if(L1){const e=expo(p(t,12.2*B,.8)),o=1-p(t,17.55*B,.2);logo.style.cssText+=`;left:${L.vx-(HZ?2:0)}px;width:${TW}px;text-align:${L.al};font-size:${HZ?100:112}px;top:${HZ?442:146}px;opacity:${e*o};transform:translateY(${(1-e)*26}px);color:${tinta}`}
  if(L2){const e=expo(p(t,78*B,1.3));logo.style.cssText+=`;left:0;width:${W}px;text-align:center;font-size:${HZ?140:112}px;top:${H/2-(HZ?130:120)}px;opacity:${e};transform:scale(${mix(.965,1,e)});color:#16140f`}
  const ef=io(p(t,78.6*B,1.1)),lw=(HZ?760:660)*ef;fio.style.visibility=L2?'visible':'hidden';fio.style.width=lw+'px';fio.style.left=(W-lw)/2+'px';fio.style.top=H/2+(HZ?66:72)+'px';
  // onda
  const oo2=p(t,24.4*B,.3)*(1-p(t,29.5*B,.2));onda.style.opacity=oo2;if(oo2)barras.forEach((x,i)=>{const e=Math.sin((i+.5)/NO*Math.PI);x.style.height=4+40*e*Math.pow(Math.abs(Math.sin(t*5.1+i*.55)*Math.sin(t*3.3+i*1.7)),.8)+'px'});
 };
-window.pronto=Promise.all([document.fonts.load('500 100px Figtree'),document.fonts.load('700 100px Fraunces'),document.fonts.load('400 100px Fraunces'),document.fonts.load('600 100px Fraunces'),document.fonts.load('400 40px Inter'),...[...document.images].map(i=>i.decode().catch(e=>console.log('IMG',i.src)))]).then(()=>render(0));
+window.pronto=Promise.all([document.fonts.load('500 100px Figtree'),document.fonts.load('700 100px Fraunces'),document.fonts.load('400 100px Fraunces'),document.fonts.load('600 100px Fraunces'),document.fonts.load('400 40px Inter'),...[...document.images].map(i=>i.decode().catch(e=>console.log('IMG',i.src)))]).then(()=>{alinha();render(0)});
 </script></body></html>
