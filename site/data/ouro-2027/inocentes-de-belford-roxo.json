@@ -73,7 +73,15 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviado ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Reginaldo Gomes",
+   "Carnavalesco: Wagner Gonçalves",
+   "Direção de Carnaval: Julinho Fonseca",
+   "Direção de Harmonia: Rafa Marques e Eddie Murphy",
+   "Intérprete: Charles Silva",
+   "Mestre de Bateria: Washington Paz",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Vinícius Jesus e Thainá Teixeira"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -88,7 +96,13 @@
   "breve": [
    "jurados"
   ],
-  "semSinopse": "Sinopse ainda não reunida no acervo."
+  "semSinopse": "Sinopse ainda não reunida no acervo.",
+  "fontes": {
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/inocentes-de-belford-roxo"
+  }
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",

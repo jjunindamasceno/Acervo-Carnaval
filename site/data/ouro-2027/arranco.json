@@ -192,7 +192,16 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviada ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Tatiana Santos",
+   "Presidente de Honra: Antônio Carlos Júnior",
+   "Carnavalesco: Driko Rodrigues",
+   "Direção de Carnaval: Alex Sandro, Cosme Márcio e Múcio Travassos",
+   "Direção de Harmonia: Fábio Rodrigues, Fabiano Al-Alam e Miguel Júnior",
+   "Intérprete: Pâmela Falcão e Rodrigo Tinoco",
+   "Mestre de Bateria: Laísa Lima",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Denadir Garcia e Diego Falcão"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -210,7 +219,11 @@
   "semSinopse": "Sinopse ainda não reunida no acervo.",
   "fontes": {
    "sinopse": "Arranco do Engenho de Dentro, divulgação oficial nas redes sociais (16/7/2026); enviado ao acervo por colaborador",
-   "pesquisa": "Arranco do Engenho de Dentro, divulgação oficial nas redes sociais (16/7/2026); enviado ao acervo por colaborador"
+   "pesquisa": "Arranco do Engenho de Dentro, divulgação oficial nas redes sociais (16/7/2026); enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/arranco"
   }
  },
  "noite": "2027-02-06",

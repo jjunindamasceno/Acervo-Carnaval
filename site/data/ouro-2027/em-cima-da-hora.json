@@ -166,7 +166,16 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviada ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Heitor Fernandes",
+   "Presidente de Honra: Vinícius Drumond",
+   "Carnavalesco: Cahê Rodrigues e Rodrigo Almeida",
+   "Direção de Carnaval: Wallace Capoeira",
+   "Direção de Harmonia: Marcelo Varanda",
+   "Intérprete: Igor Vianna e Igor Pitta",
+   "Mestre de Bateria: Léo Capoeira",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Marlon Flores e Winnie Lopes"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -185,7 +194,11 @@
   "fontes": {
    "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador",
    "justificativa": "divulgação oficial da escola; enviado ao acervo por colaborador",
-   "pesquisa": "divulgação oficial da escola; enviado ao acervo por colaborador"
+   "pesquisa": "divulgação oficial da escola; enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/em-cima-da-hora"
   }
  },
  "noite": "2027-02-06",

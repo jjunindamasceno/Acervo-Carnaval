@@ -37,6 +37,7 @@ GRAFIAS_PRES = {
     "Marcelo Caliu Petrus Filho": "Marcelo Calil Petrus Filho", "Giovane Riente": "Giovanni Riente", "Ney Filard": "Ney Filardi",
     "Sidnei Carriuolo Antônio": "Sidnei Carrioulo Antonio", "Rivadávia Maya": "Rivadávia Maia", "José Lima Galvão": "José de Lima Galvão",
     "Eduardo Santos Teixeira": "Eduardo dos Santos Teixeira", "Padre Rosalvino Morán Viñayo": 'Rosalvino Moran Viñayo - "Padre Rosalvino"',
+    "Moysés Antônio Coutinho Filho (Zezo)": "Moysés Antônio Coutinho (Zezo)",
 }
 # intérpretes: grafias do mesmo nome nos livros (variante -> forma usada no acervo)
 GRAFIAS_INT = {"Nego": "Nêgo", "Zé Paulo": "Zé Paulo Sierra", "José Paulo Sierra": "Zé Paulo Sierra", "Ciganerei": "Ciganerey", "Cigareney": "Ciganerey",

@@ -95,7 +95,15 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviado ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Valdir By Toko",
+   "Carnavalesco: Carlos Eduardo (Cadu)",
+   "Direção de Carnaval: Jurandir Baptista",
+   "Direção de Harmonia: Dedel de Jesus, Jussara Roque e Wallace Irani",
+   "Intérprete: Ailton Santos e Matheus Gaúcho",
+   "Mestre de Bateria: Darllan Nascimento e Rafael Pelezinho",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Leonam Santos e Jessica Ferreira"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -113,7 +121,11 @@
   "semSinopse": "Sinopse ainda não reunida no acervo.",
   "fontes": {
    "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador",
-   "pesquisa": "divulgação oficial da escola; enviado ao acervo por colaborador"
+   "pesquisa": "divulgação oficial da escola; enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/jacarezinho"
   }
  },
  "noite": "2027-02-05",

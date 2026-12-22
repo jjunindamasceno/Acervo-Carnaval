@@ -156,7 +156,16 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviada ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Edson Marinho",
+   "Presidente de Honra: Leziario Nascimento",
+   "Carnavalesco: Marcus Paulo",
+   "Direção de Carnaval: Edvaldo Fonseca, Alexandre Moraes e Mário Mattos",
+   "Direção de Harmonia: Nívea Maria, Almeida e Eduardo Campista",
+   "Intérprete: Vitor Cunha e Guto",
+   "Mestre de Bateria: Chuvisco",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Feliciano Júnior e Raphaela Caboclo"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -175,7 +184,11 @@
   "fontes": {
    "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador",
    "justificativa": "divulgação oficial da escola; enviado ao acervo por colaborador",
-   "pesquisa": "divulgação oficial da escola; enviado ao acervo por colaborador"
+   "pesquisa": "divulgação oficial da escola; enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/estacio-de-sa"
   }
  },
  "noite": "2027-02-06",

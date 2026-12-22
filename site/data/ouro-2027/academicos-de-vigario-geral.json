@@ -114,7 +114,16 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviada ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Elizabeth da Cunha (Betinha)",
+   "Presidente de Honra: Dionísio Lins",
+   "Carnavalesco: Márcio Puluker e Robson Goulart",
+   "Direção de Carnaval: Ismar Silva e Ney Lopes",
+   "Direção de Harmonia: Ismar Silva, Ney Lopes e Carlos Jorge",
+   "Intérprete: Danilo Cezar",
+   "Mestre de Bateria: Luygui",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Johny Mattos e Lorenna Brito"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -131,7 +140,11 @@
   ],
   "semSinopse": "Sinopse ainda não reunida no acervo.",
   "fontes": {
-   "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador"
+   "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/vigario"
   }
  },
  "noite": "2027-02-05",

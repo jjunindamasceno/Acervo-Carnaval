@@ -3043,7 +3043,7 @@ function pFicha(e) {
   return `
   <div class="sec-head"><h2>Ficha técnica</h2>${pdfLink(e, e.paginas.bateria)}</div>
   <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Conjunto", f.conjunto)}${box("Comissão de frente", f.comissao)}${box("Mestre-sala e porta-bandeira", f.casais)}${box("Informações complementares", f.complementares)}${box("Profissionais da escola", f.profissionais)}</div>
-  ${source(e, e.paginas.bateria)}`;
+  ${source(e, e.paginas.bateria, "ficha")}`;
 }
 function pJurados(e) {
   const J = e.jurados;

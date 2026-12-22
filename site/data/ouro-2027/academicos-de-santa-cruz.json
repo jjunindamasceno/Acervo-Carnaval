@@ -2,7 +2,7 @@
  "nome": "Acadêmicos de Santa Cruz",
  "slug": "academicos-de-santa-cruz",
  "nomeLivro": "Acadêmicos de Santa Cruz",
- "presidente": "Bruno Rodrigues",
+ "presidente": "Moysés Antônio Coutinho Filho (Zezo)",
  "cores": [
   "#0b7a3b",
   "#ffffff"
@@ -84,7 +84,15 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviada ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Moysés Antônio Coutinho Filho (Zezo)",
+   "Carnavalesco: Alexandre Louzada",
+   "Direção de Carnaval: Ricardo Simpatia",
+   "Direção de Harmonia: Luiz Carlos (Fininho) e José Barros (Cobrinha)",
+   "Intérprete: Rafael Tinguinha",
+   "Mestre de Bateria: Riquinho e Cleison Brown",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Thiaguinho Mendonça e Cassianne Figueiredo"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -102,7 +110,11 @@
   "semSinopse": "Sinopse ainda não reunida no acervo.",
   "fontes": {
    "justificativa": "divulgação oficial da escola; enviado ao acervo por colaborador",
-   "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador"
+   "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/santa-cruz"
   }
  },
  "noite": "2027-02-06",

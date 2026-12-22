@@ -93,7 +93,15 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviada ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Sandro Lima",
+   "Carnavalesco: Alexandre Rangel e Raphael Torres",
+   "Direção de Carnaval: Marcelo do Rap",
+   "Direção de Harmonia: Luiz Carlos Amâncio",
+   "Intérprete: Nêgo",
+   "Mestre de Bateria: Bruno Marfim",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Leonardo Moreira e Beatriz Paula"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -110,7 +118,11 @@
   ],
   "semSinopse": "Sinopse ainda não reunida no acervo.",
   "fontes": {
-   "sinopse": "Galeria do Samba, texto divulgado pela escola; enviado ao acervo por colaborador"
+   "sinopse": "Galeria do Samba, texto divulgado pela escola; enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/botafogo-samba-clube"
   }
  },
  "noite": "2027-02-06",

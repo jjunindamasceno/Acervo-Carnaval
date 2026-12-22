@@ -77,7 +77,16 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviado ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Ney Filardi",
+   "Presidente de Honra: Sávio Neves",
+   "Carnavalesco: Guilherme Estevão",
+   "Direção de Carnaval: Alderico Junior",
+   "Direção de Harmonia: Lucas Martins e Valber Frutuoso",
+   "Intérprete: Tem-Tem Jr",
+   "Mestre de Bateria: Marcelo Santos",
+   "1º casal de Mestre-Sala e Porta-Bandeira: João Oliveira e Duda Martins"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -92,7 +101,13 @@
   "breve": [
    "jurados"
   ],
-  "semSinopse": "Sinopse ainda não reunida no acervo."
+  "semSinopse": "Sinopse ainda não reunida no acervo.",
+  "fontes": {
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/uniao-da-ilha"
+  }
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",

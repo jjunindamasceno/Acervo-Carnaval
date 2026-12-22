@@ -120,7 +120,15 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviado ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Thiago Almeida",
+   "Carnavalesco: Annik Salmon",
+   "Direção de Carnaval: Flávio Azevedo",
+   "Direção de Harmonia: Comissão de Harmonia",
+   "Intérprete: Chicão",
+   "Mestre de Bateria: Jhonny",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Alex Marcelino e Thaís Romi"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -138,7 +146,11 @@
   "semSinopse": "Sinopse ainda não reunida no acervo.",
   "fontes": {
    "justificativa": "divulgação oficial da escola; enviado ao acervo por colaborador",
-   "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador"
+   "sinopse": "divulgação oficial da escola; enviado ao acervo por colaborador",
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/sao-clemente"
   }
  },
  "noite": "2027-02-05",

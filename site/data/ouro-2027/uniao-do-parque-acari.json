@@ -82,7 +82,15 @@
   "fonteLetra": "a partir da divulgação oficial do samba pela escola (enviado ao acervo por colaborador)"
  },
  "ficha": {
-  "profissionais": []
+  "profissionais": [
+   "Presidente: Carlos Eduardo Farias",
+   "Carnavalesco: Rodrigo Marques e Guilherme Diniz",
+   "Direção de Carnaval: Cida Lima, Jones Champdry, Yago Werneck e Rogério Santos",
+   "Direção de Harmonia: Marvio Araújo, Yuri Maia e Alex Campos",
+   "Intérprete: Tainara Martins e Thiago Acácio",
+   "Mestre de Bateria: Daniel Silva e Erik Castro",
+   "1º casal de Mestre-Sala e Porta-Bandeira: Renan Oliveira e Amanda Poblete"
+  ]
  },
  "links": {},
  "modelo": "web",
@@ -97,7 +105,13 @@
   "breve": [
    "jurados"
   ],
-  "semSinopse": "Sinopse ainda não reunida no acervo."
+  "semSinopse": "Sinopse ainda não reunida no acervo.",
+  "fontes": {
+   "ficha": "Liga RJ, página da escola (consultada em 22/12/2026), conferida com o noticiário do CARNAVALESCO; os cargos podem mudar até o desfile"
+  },
+  "links": {
+   "ficha": "https://ligarj.com.br/escolas/uniao-do-parque-acari"
+  }
  },
  "noite": "2027-02-06",
  "noiteNome": "Sábado, 06/02/2027",
