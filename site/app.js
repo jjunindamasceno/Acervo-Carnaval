@@ -540,6 +540,9 @@ async function albDados() {
     nome: (slug, a) => (H(slug, a) || {}).n || slug, escudo: (slug, a) => ((imgs[a] || {})[slug] || {}).escudo || ult[(SPde(a) ? "sp|" : "") + slug] || "" };
 }
 /* desfiles marcados que o acervo conhece (ignora chaves antigas) */
+/* ordem do álbum: campeãs, depois a classificação; sem colocação registrada, no fim, na ordem do desfile */
+const albPos = (D, s, a) => { const h = D.linha(s, a) || {}; return h.c ? 0 : h.p || 999; };
+const albOrdem = (D, l, a) => l.slice().sort((x, y) => albPos(D, x, a) - albPos(D, y, a));
 const albVistos = D => todosVistos().filter(v => D.linha(v.slug, v.a));
 function albFig(D, slug, a, colada, legenda, extra = "", num = "") {
   const im = (D.imgs[a] || {})[slug] || {}, h = D.H(slug, a) || {}, c = coresDe(slug, h.co), esc0 = D.escudo(slug, a), nome = D.nome(slug, a);
@@ -669,13 +672,13 @@ async function renderAlbum(sub) {
   const pagina = async sentido => {
     const pedido = a, [idx, cl] = await Promise.all([getJSON(`data/${a}/index.json`).catch(() => null), getJSON(`data/${a}/classificacao.json`).catch(() => ({}))]); if (pedido !== a || !corpo.isConnected) return;
     const ordem = idx ? idx.noites.flatMap(n => n.escolas) : [], nomes = Object.fromEntries(ordem.map(e => [e.slug, e.nome]));
-    const slugs = ordem.length ? ordem.map(e => e.slug).filter(s => D.anos[a].includes(s)) : D.anos[a].slice();
-    const campea = s => { const h = D.linha(s, a); return !!(h && h.c); }, ks = slugs.filter(campea).length; slugs.sort((x, y) => campea(y) - campea(x));
+    const slugs = albOrdem(D, ordem.length ? ordem.map(e => e.slug).filter(s => D.anos[a].includes(s)) : D.anos[a], a);
+    const campea = s => { const h = D.linha(s, a); return !!(h && h.c); }, ks = slugs.filter(campea).length, lugar = s => { const n = albPos(D, s, a); return n && n < 999 ? n : 0; };
     const p = albPre(a), quadro = corpo.querySelector(".pt-cx"), velha = quadro.querySelector(".pt");
     const M = posterMelhor(slugs.length, ks, ks === 3 || ks > 4 ? [4] : [3]), G = posterMelhor(slugs.length, ks, ks > 3 ? [6] : [6, 5, 4, 3]);
     const nova = document.createElement("section"); nova.className = "pt alb-pag"; nova.style.cssText = `--capa:${L.cor}`;
     nova.innerHTML = `<header><h2>${anoNum(a)}</h2><div><span>Carnaval ${L.do}</span><nav aria-label="Divisão">${ALB_COMP.filter(x => L.pre.includes(x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}">${n}</button>`).join("")}</nav></div></header>
-      <div class="pt-g"><div class="pt-m">${slugs.map((s, i) => `<div class="pt-q${i < M.k && M.v[i][0] >= 30 ? " gm" : ""}${i < G.k && G.v[i][0] >= 20 ? " gg" : ""}${M.v[i][1] < 20 ? " mn" : ""}" style="--m:${M.v[i][0]};--mh:${M.v[i][1]};--g:${G.v[i][0]};--gh:${G.v[i][1]}${M.off && i === M.off[0] ? `;--mi:${M.off[1]}` : ""}">${albFig(D, s, a, viDe(s, a).has(a), nomes[s])}${campea(s) ? `<i class="pt-c" title="Campeã">${ICO_TROFEU}<span>Campeã</span></i>` : ""}</div>`).join("")}</div></div>
+      <div class="pt-g"><div class="pt-m">${slugs.map((s, i) => `<div class="pt-q${i < M.k && M.v[i][0] >= 30 ? " gm" : ""}${i < G.k && G.v[i][0] >= 20 ? " gg" : ""}${M.v[i][1] < 20 ? " mn" : ""}" style="--m:${M.v[i][0]};--mh:${M.v[i][1]};--g:${G.v[i][0]};--gh:${G.v[i][1]}${M.off && i === M.off[0] ? `;--mi:${M.off[1]}` : ""}">${albFig(D, s, a, viDe(s, a).has(a), nomes[s])}${campea(s) ? `<i class="pt-c" title="Campeã">${ICO_TROFEU}<span>Campeã</span></i>` : lugar(s) ? `<i class="pt-n" title="${lugar(s)}º lugar">${lugar(s)}º</i>` : ""}</div>`).join("")}</div></div>
       <i class="alb-bar"><i></i></i><footer><span role="status"></span><span>Acervo Carnaval</span></footer>`;
     corpo.querySelector(".pt-pe").innerHTML = `<button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a><a href="#/album/${cid === "rj" ? "sp" : "rj"}">Ir para ${cid === "rj" ? "São Paulo" : "o Rio"}</a>`;
     if (velha) velha.replaceWith(nova); else quadro.append(nova);
@@ -756,7 +759,7 @@ async function desenhaAlbum(D, vs, ano) {
   for (let f = 0; f < best.f; f++) {
     const q = base + (f >= best.f - extra ? 1 : 0), w = (AW - gap * (q - 1)) / q, h = best.h;
     for (let i = 0; i < q; i++, k++) {
-      const v = L[k], o = im[k], X = MX + i * (w + gap), cor = coresDe(v.slug, (D.H(v.slug, v.a) || {}).co), nome = D.nome(v.slug, v.a);
+      const v = L[k], o = im[k], X = MX + i * (w + gap), cor = coresDe(v.slug, (D.H(v.slug, v.a) || {}).co), lug = albPos(D, v.slug, v.a), nome = `${ano && lug < 999 ? `${lug || 1}º ` : ""}${D.nome(v.slug, v.a)}`;
       x.save(); x.beginPath(); x.roundRect(X, y, w, h, Math.min(16, w * .07)); x.clip();
       if (o.arte) { const z = Math.max(w / o.arte.width, h / o.arte.height), iw = o.arte.width * z, ih = o.arte.height * z; x.drawImage(o.arte, X + (w - iw) / 2, y + (h - ih) * (h < ih ? .3 : .5), iw, ih); }
       else { const g = x.createLinearGradient(X, y, X + w * .6, y + h); g.addColorStop(0, cor[0]); g.addColorStop(.62, cor[0]); g.addColorStop(.625, cor[1] || cor[0]); g.addColorStop(1, cor[1] || cor[0]); x.fillStyle = g; x.fillRect(X, y, w, h);
@@ -774,22 +777,45 @@ async function desenhaAlbum(D, vs, ano) {
   x.textAlign = "right"; x.fillText("acervo-carnaval.pages.dev", W - MX, H - 56); x.textAlign = "left";
   return new Promise(ok => cv.toBlob(ok, "image/jpeg", .92));
 }
+/* baixar imagem num toque. No Android e no computador o arquivo é salvo direto; no iPhone nenhum site pode gravar
+   nas Fotos sozinho: o caminho mais curto é a janela do sistema, que traz "Salvar Imagem" */
+const EH_IOS = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+const podeEnviar = file => !!(file && navigator.canShare && navigator.canShare({ files: [file] }));
+async function baixaImagem(file, bt) {
+  if (EH_IOS && podeEnviar(file)) { try { await navigator.share({ files: [file] }); } catch (er) { /* cancelado */ } return; }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(file); a.download = file.name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 8000);
+  if (bt && !bt.dataset.rot) { bt.dataset.rot = bt.innerHTML; bt.textContent = "Baixada"; setTimeout(() => { bt.innerHTML = bt.dataset.rot; delete bt.dataset.rot; }, 2200); }
+}
+const imgBotoes = () => `<div class="alb-bts"><button type="button" class="pill solid" data-im-baixa disabled>${ICO_BAIXA} Baixar</button><button type="button" class="pill" data-im-vai disabled>${ICON_SHARE} Compartilhar</button></div>${EH_IOS ? `<p class="im-dica">Na janela que abrir, toque em “Salvar Imagem”.</p>` : ""}`;
+/* pega() devolve { file, texto, titulo } da imagem que está na tela */
+function ligaImagem(cx, pega) {
+  cx.addEventListener("click", async ev => { const b = ev.target.closest("[data-im-baixa],[data-im-vai]"), o = b && pega(); if (!o || !o.file) return;
+    if (b.dataset.imBaixa !== undefined) return baixaImagem(o.file, b);
+    try { await navigator.share({ files: [o.file], ...(o.texto ? { text: o.texto } : {}), ...(o.titulo ? { title: o.titulo } : {}) }); } catch (er) { /* cancelado */ } });
+}
+const liberaImagem = (cx, file) => { cx.querySelector("[data-im-baixa]").disabled = !file; const v = cx.querySelector("[data-im-vai]"); v.disabled = !file; v.hidden = !!file && !podeEnviar(file); };
+/* a imagem pronta, com Baixar e Compartilhar (story, minha escola, palpite, duelo, modo jurado) */
+function janelaImagem(blob, nome, titulo, texto) {
+  const file = new File([blob], nome, { type: blob.type || "image/png" }), url = URL.createObjectURL(blob);
+  const d = albJanela(`<div class="alb-sh"><h3>Imagem pronta</h3><div class="alb-sh-im"><img src="${url}" alt="${esc(titulo || "Imagem para compartilhar")}"></div>${imgBotoes()}</div>`), cx = d.querySelector(".alb-sh");
+  liberaImagem(cx, file); ligaImagem(cx, () => ({ file, texto, titulo })); d.addEventListener("close", () => URL.revokeObjectURL(url), { once: true });
+}
 /* janela de compartilhar: prévia da imagem; a escolha entre o ano aberto e todos os desfiles */
 async function albCompartilha(D, ano) {
-  const todos = albVistos(D).sort((p, q) => anoNum(q.a) - anoNum(p.a) || p.slug.localeCompare(q.slug)), doAno = ano ? D.anos[ano].filter(s => viDe(s, ano).has(ano)).map(slug => ({ slug, a: ano })) : [];
+  const todos = albVistos(D).sort((p, q) => anoNum(q.a) - anoNum(p.a) || p.slug.localeCompare(q.slug)), doAno = ano ? albOrdem(D, D.anos[ano], ano).filter(s => viDe(s, ano).has(ano)).map(slug => ({ slug, a: ano })) : [];
   let qual = doAno.length ? "ano" : "todos", url = "";
-  const d = albJanela(`<div class="alb-sh"><h3>Compartilhar</h3>${doAno.length && todos.length > doAno.length ? `<div class="alb-abas id-abas">${[["ano", `Carnaval ${anoNum(ano)}`], ["todos", "Todos que eu vi"]].map(([k, t]) => `<a href="#" role="button" data-sh="${k}">${t}</a>`).join("")}</div>` : ""}<div class="alb-sh-im"></div><div class="alb-bts"><button type="button" class="pill solid" data-sh-vai disabled>Compartilhar</button><a class="pill" data-sh-baixa download="meu-album-de-carnavais.jpg">Baixar</a></div></div>`);
-  let file = null; const cx = d.querySelector(".alb-sh"), bt = cx.querySelector("[data-sh-vai]"), bx = cx.querySelector("[data-sh-baixa]");
-  const monta = async () => { const q = qual; bt.disabled = true; cx.querySelectorAll("[data-sh]").forEach(b => { b.classList.toggle("on", b.dataset.sh === q); b.setAttribute("aria-pressed", b.dataset.sh === q); });
+  const d = albJanela(`<div class="alb-sh"><h3>Compartilhar</h3>${doAno.length && todos.length > doAno.length ? `<div class="alb-abas id-abas">${[["ano", `Carnaval ${anoNum(ano)}`], ["todos", "Todos que eu vi"]].map(([k, t]) => `<a href="#" role="button" data-sh="${k}">${t}</a>`).join("")}</div>` : ""}<div class="alb-sh-im"></div>${imgBotoes()}</div>`);
+  let file = null; const cx = d.querySelector(".alb-sh");
+  const monta = async () => { const q = qual; file = null; liberaImagem(cx, null); cx.querySelectorAll("[data-sh]").forEach(b => { b.classList.toggle("on", b.dataset.sh === q); b.setAttribute("aria-pressed", b.dataset.sh === q); });
     cx.querySelector(".alb-sh-im").innerHTML = "<span>Montando a imagem…</span>";
     const blob = await desenhaAlbum(D, q === "ano" ? doAno : todos, q === "ano" ? ano : null).catch(() => null); if (q !== qual || !cx.isConnected) return;
     if (!blob) { cx.querySelector(".alb-sh-im").innerHTML = "<span>Não foi possível montar a imagem. Tente de novo.</span>"; return; }
-    if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob); file = new File([blob], "meu-album-de-carnavais.jpg", { type: "image/jpeg" }); bx.href = url;
-    cx.querySelector(".alb-sh-im").innerHTML = `<img src="${url}" alt="Imagem com os desfiles que você viu">`; bt.disabled = false; bt.hidden = !(navigator.canShare && navigator.canShare({ files: [file] })); };
+    if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob); file = new File([blob], "meu-album-de-carnavais.jpg", { type: "image/jpeg" });
+    cx.querySelector(".alb-sh-im").innerHTML = `<img src="${url}" alt="Imagem com os desfiles que você viu">`; liberaImagem(cx, file); };
   cx.addEventListener("click", async ev => { const b = ev.target.closest("[data-sh]");
     if (b) { ev.preventDefault(); ev.stopPropagation(); if (b.dataset.sh !== qual) { qual = b.dataset.sh; monta(); } }
-    else if (ev.target.closest("[data-sh-vai]") && file) { try { await navigator.share({ files: [file], text: "Os carnavais que eu já vi. Monte o seu álbum: https://acervo-carnaval.pages.dev/#/album" }); } catch (er) { /* cancelado */ } }
-    else if (ev.target.closest("[data-sh-baixa]")) ev.stopPropagation(); });
+  });
+  ligaImagem(cx, () => ({ file, texto: "Os carnavais que eu já vi. Monte o seu álbum: https://acervo-carnaval.pages.dev/#/album" }));
   monta();
 }
 /* janela do álbum: figurinha ampliada ou detalhe do selo */
@@ -1109,10 +1135,9 @@ async function renderMinha(acao) {
   app.onclick = async ev => {
     const sh = ev.target.closest("[data-minha-share]");
     if (sh) { const rot = sh.innerHTML; sh.disabled = true; sh.textContent = "Gerando o post…";
-      try { const blob = await desenhaMinha(info), nome = `minha-escola-${slug}.png`, file = new File([blob], nome, { type: "image/png" });
+      try { const blob = await desenhaMinha(info), nome = `minha-escola-${slug}.png`;
         const txt = `Minha escola do coração é a ${H.n} ♥ Monte a página da sua: ${location.origin}${location.pathname}#/minha-escola`;
-        if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text: txt, title: `Minha escola: ${H.n}` }); } catch (er) {} }
-        else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+        janelaImagem(blob, nome, `Minha escola: ${H.n}`, txt);
       } catch (er) { console.error(er); }
       sh.disabled = false; sh.innerHTML = rot; return; }
     const b = ev.target.closest("[data-vi]"); if (!b) return;
@@ -1634,18 +1659,19 @@ async function renderPalpite(cid, cod) {
     const file = blob ? new File([blob], nomeArq, { type: "image/png" }) : null;
     if (blob) img.src = URL.createObjectURL(blob);
     const enc = encodeURIComponent;
-    const podeArq = file && navigator.canShare && navigator.canShare({ files: [file] });
+    const podeArq = podeEnviar(file);
     redes.innerHTML = `
-      ${podeArq ? `<button type="button" class="pill solid" data-a="nativo">${ICON_SHARE} Compartilhar imagem</button>` : ""}
-      ${blob ? `<a class="pill" href="${img.src}" download="${nomeArq}">Baixar imagem</a>` : ""}
+      ${blob ? `<button type="button" class="pill solid" data-a="baixar">${ICO_BAIXA} Baixar</button>` : ""}
+      ${podeArq ? `<button type="button" class="pill" data-a="nativo">${ICON_SHARE} Compartilhar</button>` : ""}
       <a class="pill" target="_blank" rel="noopener" href="https://wa.me/?text=${enc(texto + " " + url)}">WhatsApp</a>
       <a class="pill" target="_blank" rel="noopener" href="https://twitter.com/intent/tweet?text=${enc(texto)}&url=${enc(url)}">X</a>
       <a class="pill" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${enc(url)}">Facebook</a>
       <a class="pill" target="_blank" rel="noopener" href="https://t.me/share/url?url=${enc(url)}&text=${enc(texto)}">Telegram</a>
       <button type="button" class="pill" data-a="copiar">Copiar link</button>
-      <p class="muted small palp-nota">${podeArq ? "No Instagram, use “Compartilhar imagem” e escolha Stories." : "Para o Instagram, baixe a imagem e publique nos Stories."}</p>`;
+      <p class="muted small palp-nota">${podeArq ? "No Instagram, use “Compartilhar” e escolha Stories." : "Para o Instagram, baixe a imagem e publique nos Stories."}</p>`;
     redes.onclick = async e => {
       const a = e.target.closest("[data-a]"); if (!a) return;
+      if (a.dataset.a === "baixar") baixaImagem(file, a);
       if (a.dataset.a === "nativo") { try { await navigator.share({ files: [file], title: "Meu palpite 2027", text: `${texto} ${url}` }); } catch (er) { /* cancelado */ } }
       if (a.dataset.a === "copiar") { try { await navigator.clipboard.writeText(url); a.textContent = "Link copiado"; } catch (er) { prompt("Copie o link:", url); } }
     };
@@ -1653,6 +1679,7 @@ async function renderPalpite(cid, cod) {
   window.scrollTo(0, 0);
 }
 const ICON_SHARE = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7.5 7.5L12 3l4.5 4.5"/><path d="M5 12v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>`;
+const ICO_BAIXA = `<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.500l5 5 5-5M5 20h14"/></svg>`;
 
 /* imagem 1080×1920 (formato Stories), no visual do site: fundo creme, serpentinas, escudos sem moldura */
 async function desenhaPalpite(cfg, st, porSlug, fotos) {
@@ -2314,9 +2341,7 @@ async function renderJurado(verParcial) {
       const ba = ev.target.closest("[data-parc-arte]"); if (!ba) return;
       const rot = ba.textContent; ba.disabled = true; ba.textContent = "Gerando…";
       desenhaParcial(linhas.filter(r => r.n), year, escudo, quesitos.length).then(async blob => {
-        const nome = `minha-classificacao-${year}.png`, file = new File([blob], nome, { type: "image/png" });
-        if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: "Minha classificação" }); } catch (er) { /* cancelado */ } }
-        else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+        janelaImagem(blob, `minha-classificacao-${year}.png`, "Minha classificação");
       }).catch(er => console.error(er)).finally(() => { ba.disabled = false; ba.textContent = rot; }); };
     window.scrollTo(0, 0); return;
   }
@@ -2556,10 +2581,9 @@ async function renderDuelo(p1, p2, p3) {
     const es = ev.target.closest("[data-dp]");
     if (es) { const [lado, k] = es.dataset.dp.split("|"); lado === "a" ? vai(k, B) : vai(A, k); return; }
     const sh = ev.target.closest("[data-duelo-share]"); if (!sh || !blob) return;
-    const nome = `duelo-${D.a.s}-x-${D.b.s}.png`, file = new File([blob], nome, { type: "image/png" });
+    const nome = `duelo-${D.a.s}-x-${D.b.s}.png`;
     const txt = `${D.a.curto} x ${D.b.curto}: qual é a maior? Monte o seu duelo: ${location.origin}${location.pathname}#/duelo/${A}/${B}`;
-    if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], text: txt, title: "Duelo de escolas" }); } catch (er) {} }
-    else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); } };
+    janelaImagem(blob, nome, "Duelo de escolas", txt); };
   if (!D) return;
   blob = await desenhaDuelo(D).catch(er => { console.error(er); return null; });
   const img = app.querySelector(".duelo-arte img"), car = app.querySelector(".duelo-carrega");
@@ -3199,9 +3223,7 @@ app.addEventListener("click", async ev => {
   const { e, slug, chave } = storyAtual, rot = b.textContent; b.disabled = true; b.textContent = "Gerando…";
   try {
     const blob = await desenhaStory(e, slug, chave), nome = `${slug}-${anoNum(chave)}-story.png`;
-    const file = new File([blob], nome, { type: "image/png" });
-    if (navigator.canShare && navigator.canShare({ files: [file] })) { try { await navigator.share({ files: [file], title: `${e.nome} ${anoNum(chave)}` }); } catch (er) { /* cancelado */ } }
-    else { const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = nome; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); }
+    janelaImagem(blob, nome, `${e.nome} ${anoNum(chave)}`);
   } catch (er) { console.error(er); }
   b.disabled = false; b.textContent = rot;
 });
