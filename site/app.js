@@ -559,35 +559,27 @@ async function albumInicio() {
     : `<span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span>`;
   box.querySelector(".alb-mini").innerHTML = albLeque(D, vs, 3);
 }
-/* dois livros: um para cada carnaval, com capa e emblema próprios */
+/* dois álbuns: um para cada carnaval, com cor e emblema próprios */
 const ALB_LIVRO = { rj: { nome: "Rio de Janeiro", do: "do Rio", cor: "#1f4796", ico: "sapucai", pre: ["", "ouro-"] }, sp: { nome: "São Paulo", do: "de São Paulo", cor: "#a3241d", ico: "anhembi", pre: ["sp-", "sp-a1-"] } };
 const albCid = a => SPde(a) ? "sp" : "rj";
 function albCapa(D, cid, tag, attr) {
   const L = ALB_LIVRO[cid], n = albVistos(D).filter(v => albCid(v.a) === cid).length, tot = Object.keys(D.anos).filter(a => albCid(a) === cid).reduce((s, a) => s + D.anos[a].length, 0);
   return `<${tag} class="alb-capa" ${attr} style="--capa:${L.cor}"><span class="alb-fio"><small>Meu álbum</small><svg viewBox="6 10 52 42" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${SELO_DESENHO[L.ico]}</g></svg><strong>${L.nome}</strong><em>${n.toLocaleString("pt-BR")} de ${tot.toLocaleString("pt-BR")} figurinhas</em><i class="alb-bar"><i style="width:${n ? Math.max(3, n / tot * 100) : 0}%"></i></i></span></${tag}>`;
 }
-/* a folha gira em torno da lombada: frente com a página que sai, verso com a que entra */
-function viraFolha(livro, velha, nova, sentido) {
-  livro.querySelectorAll(".vf,.vf-fixa").forEach(x => x.remove());
-  if (matchMedia("(prefers-reduced-motion:reduce)").matches || !livro.animate) return;
-  const duas = matchMedia("(min-width:900px)").matches, W = livro.clientWidth, H = Math.max(nova.offsetHeight, 300);
-  const copia = (f, metade) => { const c = f.cloneNode(true); c.classList.add("vf-c"); c.style.width = `${W}px`; if (metade) c.style.left = `${-W / 2}px`; c.querySelectorAll("img").forEach(i => { i.loading = "eager"; }); return c; };
-  const vf = document.createElement("div"), fr = document.createElement("div"), vs = document.createElement("div"); vf.className = "vf"; fr.className = "vf-f"; vs.className = "vf-f vf-v"; vf.setAttribute("aria-hidden", "true"); vf.style.height = `${H}px`; vf.append(fr, vs);
-  const op = { duration: duas ? 780 : 560, easing: "cubic-bezier(.45,.05,.3,1)", fill: "both" };
-  let fixa = null, anim;
-  if (duas) {
-    const ida = sentido > 0, dir = ida ? velha : nova, esq = ida ? nova : velha;  /* frente = metade direita; verso = metade esquerda */
-    fr.append(copia(dir, true)); vs.append(copia(esq, false));
-    fixa = document.createElement("div"); fixa.className = `vf-fixa ${ida ? "e" : "d"}`; fixa.setAttribute("aria-hidden", "true"); fixa.style.height = `${H}px`; fixa.append(copia(velha, !ida)); livro.append(fixa);
-    vf.classList.add("meia"); livro.append(vf);
-    anim = vf.animate(ida ? [{ transform: "rotateY(0)" }, { transform: "rotateY(-180deg)" }] : [{ transform: "rotateY(-180deg)" }, { transform: "rotateY(0)" }], op);
-  } else {
-    fr.append(copia(sentido > 0 ? velha : nova, false)); livro.append(vf);
-    if (sentido < 0) { fixa = document.createElement("div"); fixa.className = "vf-fixa"; fixa.setAttribute("aria-hidden", "true"); fixa.style.height = `${H}px`; fixa.append(copia(velha, false)); livro.insertBefore(fixa, vf); }
-    anim = vf.animate(sentido > 0 ? [{ transform: "rotateY(0)" }, { transform: "rotateY(-105deg)" }] : [{ transform: "rotateY(-105deg)" }, { transform: "rotateY(0)" }], op);
-  }
-  const fim = () => { vf.remove(); if (fixa) fixa.remove(); }; anim.onfinish = fim; anim.oncancel = fim;
+/* pôster do ano: a campeã no quadro grande e as outras em fileiras sempre cheias (60 colunas; por: quadros por fileira) */
+function posterVaos(n, por) {
+  const grande = n >= 5 && n - 1 >= 2 * (por - 2), v = [];
+  let l = n;
+  if (grande) { v.push(120 / por); for (let i = 0; i < 2 * (por - 2); i++) v.push(60 / por); l -= v.length; }
+  const cheias = Math.floor(l / por), sobra = l % por, junta = sobra && sobra < por / 2 && cheias;  /* sobra pequena divide espaço com a fileira de cima */
+  const filas = Array(junta ? cheias - 1 : cheias).fill(por);
+  if (junta) { const t = por + sobra; filas.push(Math.ceil(t / 2), Math.floor(t / 2)); } else if (sobra) filas.push(sobra);
+  filas.forEach(q => { for (let i = 0; i < q; i++) v.push(60 / q); });
+  const estica = Math.max(1, ...filas.map(q => por / q));
+  return { v, grande, estica, por };
 }
+/* no computador, o número de quadros por fileira que menos estica as artes */
+const posterLargo = n => [6, 5, 4, 3].map(p => posterVaos(n, p)).filter(x => x.grande || n < 5).sort((x, y) => x.estica - y.estica || y.por - x.por)[0] || posterVaos(n, 3);
 /* segurar para colar: o anel (ou a faixa do botão) enche em 0,7 s, o celular vibra e a figurinha entra; mexer o dedo ou rolar cancela */
 const SEGURA_MS = 700;
 function seguraPara(raiz, sel, faz) {
@@ -617,7 +609,7 @@ async function renderAlbum(sub) {
   let a = D.anos[sub] ? sub : D.anos[sessionStorage.getItem(chavePag)] ? sessionStorage.getItem(chavePag) : ultimo(cid === "sp" ? "sp-" : "");
   app.innerHTML = `<div class="alb">
   <div class="crumbs"><a href="#/">Acervo</a> › ${cid ? `<a href="#/album">Meu álbum</a> › ${L.nome}` : "Meu álbum"}</div>
-  <section class="alb-topo"><h1>${cid ? `Álbum ${L.do}` : "Meu álbum"}</h1>${cid ? "" : `<p>Cole os desfiles que você já viu, na avenida ou pela TV.</p>`}</section>
+  <section class="alb-topo"><h1>${cid ? `Álbum ${L.do}` : "Meu álbum"}</h1><button type="button" class="alb-share" data-alb-share aria-label="Compartilhar os desfiles que eu vi" hidden>${ICON_SHARE}</button><p>${cid ? "Segure nas escolas que você viu desfilar." : "Cole os desfiles que você já viu, na avenida ou pela TV."}</p></section>
   <dl class="cv-num alb-num"></dl>
   <nav class="alb-abas" aria-label="Partes do álbum">${[["", "paginas", "Álbuns"], ["/figurinhas", "figurinhas", "Coladas"], ["/selos", "selos", "Selos"]].map(([h, k, t]) => `<a href="#/album${h}"${k === aba ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
   <div class="alb-corpo"></div>
@@ -626,6 +618,7 @@ async function renderAlbum(sub) {
   const topo = async () => {
     const vs = albVistos(D).filter(v => !cid || albCid(v.a) === cid), S = await calculaSelos(); if (!app.contains(corpo)) return;
     const el = app.querySelector(".alb-num"), novo = [["Desfiles", vs.length], ["Carnavais", new Set(vs.map(v => v.a)).size], ["Escolas", new Set(vs.map(v => (SPde(v.a) ? "sp|" : "") + v.slug)).size], cid ? ["Completos", Object.keys(D.anos).filter(x => albCid(x) === cid && vistosDe(x) === D.anos[x].length).length] : ["Selos", `${S.filter(x => x.n >= x.meta).length}<small>/${S.length}</small>`]];
+    app.querySelector("[data-alb-share]").hidden = !albVistos(D).length;
     el.innerHTML = novo.map(([t, n]) => `<div><dt>${t}</dt><dd>${n}</dd></div>`).join("");
   };
   const vistosDe = x => D.anos[x].filter(s => viDe(s, x).has(x)).length;
@@ -639,25 +632,26 @@ async function renderAlbum(sub) {
       <div class="alb-anos">${Array.from({ length: 10 }, (_, k) => d + k).map(x => { if (!tem.has(x)) return `<span>${x}</span>`; const n = vistosDe(p + x), t = D.anos[p + x].length;
         return `<button type="button" data-alb-ano="${p + x}" aria-pressed="${p + x === a}" class="${n === t ? "cheio" : ""}" style="--p:${(n / t * 100).toFixed(0)}%" aria-label="${x}: ${n} de ${t}">${x}</button>`; }).join("")}</div>`;
   };
-  const conta = () => { const n = vistosDe(a), t = D.anos[a].length, el = corpo.querySelector(".alb-pag-h"); if (!el) return;
-    el.querySelector("p").innerHTML = n === t ? `<b>Página completa!</b> ${t} de ${t}` : n ? `<b>${n}</b> de ${t} figurinhas` : "Segure nas escolas que você viu desfilar";
+  const conta = () => { const n = vistosDe(a), t = D.anos[a].length, el = corpo.querySelector(".pt"); if (!el) return;
+    el.querySelector("[role=status]").textContent = n === t ? "Página completa!" : `${n} de ${t} coladas`; el.classList.toggle("cheio", n === t);
     el.querySelector(".alb-bar i").style.width = `${n / t * 100}%`; corpo.querySelector("[data-alb-todas]").hidden = n === t; };
-  /* folha do carnaval; no computador o livro abre em duas páginas, no celular é uma de cada vez */
+  /* o pôster do carnaval */
   const pagina = async sentido => {
-    const pedido = a, idx = await getJSON(`data/${a}/index.json`).catch(() => null); if (pedido !== a || !corpo.isConnected) return;
+    const pedido = a, [idx, cl] = await Promise.all([getJSON(`data/${a}/index.json`).catch(() => null), getJSON(`data/${a}/classificacao.json`).catch(() => ({}))]); if (pedido !== a || !corpo.isConnected) return;
     const ordem = idx ? idx.noites.flatMap(n => n.escolas) : [], nomes = Object.fromEntries(ordem.map(e => [e.slug, e.nome]));
-    const slugs = ordem.length ? ordem.map(e => e.slug).filter(s => D.anos[a].includes(s)) : D.anos[a];
-    const p = albPre(a), c = ALB_COMP.find(x => x[0] === p), livro = corpo.querySelector(".livro"), velha = livro.querySelector(".folha");
-    const anosC = chaves.filter(x => albPre(x) === p).sort(), k = anosC.indexOf(a), meio = Math.ceil(slugs.length / 6) * 3;  /* fileiras de três sempre cheias na primeira página */
-    const lado = (l, de) => `<div class="fgs">${l.map((s, i) => albFig(D, s, a, viDe(s, a).has(a), nomes[s], "", de + i + 1)).join("")}</div>`;
-    const nova = document.createElement("section"); nova.className = "folha alb-pag";
-    nova.innerHTML = `<div class="fl fl-e"><div class="alb-pag-h"><div><small>${c[1]} · ${c[2]}</small><h2>Carnaval ${anoNum(a)}</h2><p role="status"></p></div><button type="button" class="pill" data-alb-escolhe>Trocar ano</button><i class="alb-bar"><i></i></i></div>${lado(slugs.slice(0, meio), 0)}</div>
-      <div class="fl fl-d">${lado(slugs.slice(meio), meio)}<p class="fl-pe"><button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a></p></div>`;
-    livro.style.setProperty("--capa", L.cor);
-    corpo.querySelector(".alb-vira").innerHTML = [[anosC[k - 1], -1], [anosC[k + 1], 1]].map(([x, s]) => `<button type="button" data-alb-ano="${x || ""}"${x ? "" : " disabled"}>${x ? (s < 0 ? `‹ ${anoNum(x)}` : `${anoNum(x)} ›`) : s < 0 ? "Início" : "Fim"}</button>`).join("");
-    if (velha) velha.replaceWith(nova); else livro.append(nova);
+    const slugs = ordem.length ? ordem.map(e => e.slug).filter(s => D.anos[a].includes(s)) : D.anos[a].slice();
+    const campea = s => { const h = D.linha(s, a); return !!(h && h.c); }, k0 = slugs.findIndex(campea); if (k0 > 0) slugs.unshift(...slugs.splice(k0, 1));
+    const p = albPre(a), c = ALB_COMP.find(x => x[0] === p), quadro = corpo.querySelector(".pt-cx"), velha = quadro.querySelector(".pt");
+    const anosC = chaves.filter(x => albPre(x) === p).sort(), k = anosC.indexOf(a), M = posterVaos(slugs.length, 3), G = posterLargo(slugs.length);
+    const nova = document.createElement("section"); nova.className = "pt alb-pag"; nova.style.cssText = `--capa:${L.cor};--pm:${M.por};--pg:${G.por}`;
+    nova.innerHTML = `<header><h2>${anoNum(a)}</h2><span>Carnaval ${L.do}<br>${c[2]}</span></header>
+      <div class="pt-g"><div class="pt-m">${slugs.map((s, i) => `<div class="pt-q${i ? "" : ` g1${M.grande ? " gm" : ""}${G.grande ? " gg" : ""}`}" style="--m:${M.v[i]};--g:${G.v[i]}">${albFig(D, s, a, viDe(s, a).has(a), nomes[s])}${campea(s) ? `<i class="pt-c" title="Campeã">${ICO_TROFEU}<span>Campeã</span></i>` : ""}</div>`).join("")}</div></div>
+      <i class="alb-bar"><i></i></i><footer><span role="status"></span><span>Acervo Carnaval</span></footer>`;
+    corpo.querySelector(".alb-vira").innerHTML = [[anosC[k - 1], -1], [anosC[k + 1], 1]].map(([x, s]) => `<button type="button" data-alb-ano="${x || ""}"${x ? "" : " disabled"}>${x ? (s < 0 ? `‹ ${anoNum(x)}` : `${anoNum(x)} ›`) : s < 0 ? "Início" : "Fim"}</button>`).join(`<button type="button" data-alb-escolhe>Trocar ano</button>`);
+    corpo.querySelector(".pt-pe").innerHTML = `<button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a>`;
+    if (velha) velha.replaceWith(nova); else quadro.append(nova);
     conta();
-    if (sentido && velha) viraFolha(livro, velha, nova, sentido);
+    if (sentido && nova.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) nova.animate([{ transform: `translateX(${sentido > 0 ? 36 : -36}px)`, opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2,.7,.3,1)" });
   };
   const vai = x => { if (!D.anos[x] || x === a) return; const s = albPre(x) === albPre(a) ? anoNum(x) - anoNum(a) : 1; a = x; sessionStorage.setItem(chavePag, a); nav(); pagina(s); };
   /* aba Coladas: todas as figurinhas da pessoa, por década */
@@ -671,17 +665,14 @@ async function renderAlbum(sub) {
   const selos = async () => { const h = await selosHTML(); if (corpo.isConnected) corpo.innerHTML = (m && m.s ? "" : `<a class="alb-dica" href="#/minha-escola"><b>Escolha a sua escola</b><span>E libere os selos que são só dela →</span></a>`) + h; };
   const estante = () => { corpo.innerHTML = `<div class="estante">${["rj", "sp"].map(c => albCapa(D, c, "a", `href="#/album/${c}"`)).join("")}</div>`; };
   if (aba === "paginas" && !cid) estante();
-  else if (aba === "paginas") { const abre = sub === cid;
-    corpo.innerHTML = `<div class="livro-cx"><div class="livro">${abre ? albCapa(D, cid, "div", 'aria-hidden="true"') : ""}</div><div class="alb-vira"></div></div><div class="alb-nav"></div><a class="alb-dica" href="#/album/${cid === "rj" ? "sp" : "rj"}"><b>Álbum ${ALB_LIVRO[cid === "rj" ? "sp" : "rj"].do}</b><span>Abrir o outro livro →</span></a>`;
+  else if (aba === "paginas") {
+    corpo.innerHTML = `<div class="pt-cx"></div><div class="alb-vira"></div><p class="pt-pe"></p><div class="alb-nav"></div><a class="alb-dica" href="#/album/${cid === "rj" ? "sp" : "rj"}"><b>Álbum ${ALB_LIVRO[cid === "rj" ? "sp" : "rj"].do}</b><span>Abrir o outro álbum →</span></a>`;
     nav(); await pagina();
-    /* a capa abre sozinha assim que a página está pronta */
-    const capa = corpo.querySelector(".alb-capa");
-    if (capa) { if (capa.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) capa.animate([{ transform: "rotateY(0)" }, { transform: "rotateY(-118deg)", opacity: 1, offset: .85 }, { transform: "rotateY(-135deg)", opacity: 0 }], { duration: 1000, delay: 350, easing: "cubic-bezier(.5,.05,.3,1)", fill: "both" }).onfinish = () => capa.remove(); else capa.remove(); }
-    /* arrastar para o lado vira a folha */
-    const lv = corpo.querySelector(".livro"); let x0 = null, y0 = 0;
+    /* arrastar para o lado troca o ano */
+    const lv = corpo.querySelector(".pt-cx"); let x0 = null, y0 = 0;
     lv.addEventListener("touchstart", ev => { x0 = ev.touches.length === 1 ? ev.touches[0].clientX : null; y0 = ev.touches[0].clientY; }, { passive: true });
-    lv.addEventListener("touchend", ev => { if (x0 == null || lv.querySelector(".alb-capa")) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
-      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2.2) { const b = corpo.querySelectorAll(".alb-vira button")[dx < 0 ? 1 : 0]; if (b && !b.disabled) vai(b.dataset.albAno); } }, { passive: true }); }
+    lv.addEventListener("touchend", ev => { if (x0 == null) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2.2) { const b = corpo.querySelectorAll(".alb-vira [data-alb-ano]")[dx < 0 ? 1 : 0]; if (b && !b.disabled) vai(b.dataset.albAno); } }, { passive: true }); }
   else if (aba === "figurinhas") coladas(); else await selos();
   await topo();
   /* chamada depois de qualquer marcação: nova figurinha entra com o gesto de colar */
@@ -695,9 +686,10 @@ async function renderAlbum(sub) {
   };
   app.onclick = async ev => {
     const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on), [data-alb-todas]");
+    if (ev.target.closest("[data-alb-share]")) return albCompartilha(D, cid && aba === "paginas" ? a : null);
     if (cp) { const k = cp.dataset.albComp, igual = k + anoNum(a); vai(D.anos[igual] ? igual : ultimo(k)); }
     else if (ev.target.closest("[data-alb-escolhe]")) corpo.querySelector(".alb-nav").scrollIntoView({ behavior: "smooth", block: "start" });
-    else if (an && an.dataset.albAno) { vai(an.dataset.albAno); const lv = corpo.querySelector(".livro-cx"); if (!("fica" in an.dataset) && lv.getBoundingClientRect().top < 0) lv.scrollIntoView({ block: "start" }); }
+    else if (an && an.dataset.albAno) { vai(an.dataset.albAno); const lv = corpo.querySelector(".pt-cx"); if (!("fica" in an.dataset) && lv.getBoundingClientRect().top < 0) lv.scrollIntoView({ block: "start" }); }
     /* toque rápido não cola: só avisa; teclado e leitor de tela (clique sem ponteiro) colam direto */
     else if (f) { if (ev.detail === 0) await cola(f); else dicaSegura(f); }
   };
@@ -709,6 +701,66 @@ async function renderAlbum(sub) {
   };
   seguraPara(corpo, ".alb-pag .fg:not(.on), [data-alb-todas]", cola);
   window.scrollTo(0, 0);
+}
+/* imagem 1080×1920 com os desfiles que a pessoa viu: a arte do enredo ou, quando não há, as cores e o escudo da escola */
+async function desenhaAlbum(D, vs, ano) {
+  const W = 1080, H = 1920, MX = 48, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
+  const SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(['800 80px "J reto"', "800 80px Fraunces", "600 40px Inter", "500 30px Inter"].map(f => document.fonts.load(f, "J Aa").catch(() => {})));
+  const L = vs.slice(0, 60), N = L.length, carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
+  const im = await Promise.all(L.map(async v => { const o = (D.imgs[v.a] || {})[v.slug] || {}, arte = await carrega(N > 9 ? o.capaM || o.capa : o.capa); return arte ? { arte } : { esc: await carrega(D.escudo(v.slug, v.a)) }; }));
+  x.fillStyle = "#16140f"; x.fillRect(0, 0, W, H);
+  /* título */
+  const cid = ano && ALB_LIVRO[albCid(ano)], c = ano && ALB_COMP.find(q => q[0] === albPre(ano)), carn = new Set(vs.map(v => v.a)).size;
+  x.fillStyle = "#f4f0e6"; x.textBaseline = "alphabetic";
+  if (ano) { x.font = `800 210px ${SER}`; x.fillText(anoNum(ano), MX - 6, 286); x.textAlign = "right"; x.font = `500 38px ${SAN}`; x.fillStyle = "#c9c2b2"; x.fillText(`Carnaval ${cid.do}`, W - MX, 236); x.fillText(c[2], W - MX, 286); x.textAlign = "left"; }
+  else { x.font = `800 104px ${SER}`; x.fillText("Carnavais que", MX, 190); x.fillText("eu já vi", MX, 300); }
+  x.font = `600 36px ${SAN}`; x.fillStyle = "#e3b341";
+  const pl = (n, u, p) => `${n.toLocaleString("pt-BR")} ${n === 1 ? u : p}`;
+  x.fillText(ano ? (N === D.anos[ano].length ? `Vi todos os ${N} desfiles` : `Vi ${N} de ${D.anos[ano].length} desfiles`) : `${pl(vs.length, "desfile", "desfiles")} · ${pl(carn, "carnaval", "carnavais")}`, MX, 366);
+  /* mosaico: fileiras sempre cheias, com o número de fileiras que menos corta as artes */
+  const y0 = 410, AH = H - 230 - y0, AW = W - 2 * MX, gap = N > 24 ? 8 : 12;
+  let best = null;
+  for (let f = 1; f <= N; f++) { const h = Math.min((AH - gap * (f - 1)) / f, AW * 1.34), m = N / f, w = (AW - gap * (m - 1)) / m, e = Math.abs(Math.log(w / h / .75)); if (!best || e < best.e) best = { f, h, e }; }
+  const base = Math.floor(N / best.f), extra = N % best.f, tot = best.h * best.f + gap * (best.f - 1); let k = 0, y = y0 + Math.max(0, (AH - tot) / 2);
+  for (let f = 0; f < best.f; f++) {
+    const q = base + (f >= best.f - extra ? 1 : 0), w = (AW - gap * (q - 1)) / q, h = best.h;
+    for (let i = 0; i < q; i++, k++) {
+      const v = L[k], o = im[k], X = MX + i * (w + gap), cor = coresDe(v.slug, (D.H(v.slug, v.a) || {}).co), nome = D.nome(v.slug, v.a);
+      x.save(); x.beginPath(); x.roundRect(X, y, w, h, Math.min(16, w * .07)); x.clip();
+      if (o.arte) { const z = Math.max(w / o.arte.width, h / o.arte.height), iw = o.arte.width * z, ih = o.arte.height * z; x.drawImage(o.arte, X + (w - iw) / 2, y + (h - ih) * (h < ih ? .3 : .5), iw, ih); }
+      else { const g = x.createLinearGradient(X, y, X + w * .6, y + h); g.addColorStop(0, cor[0]); g.addColorStop(.62, cor[0]); g.addColorStop(.625, cor[1] || cor[0]); g.addColorStop(1, cor[1] || cor[0]); x.fillStyle = g; x.fillRect(X, y, w, h);
+        const R = Math.min(w, h) * .36, cy = y + h * .43; x.fillStyle = "#fff"; x.beginPath(); x.arc(X + w / 2, cy, R, 0, 7); x.fill();
+        if (o.esc) { const z = Math.min(R * 1.5 / o.esc.width, R * 1.5 / o.esc.height); x.drawImage(o.esc, X + w / 2 - o.esc.width * z / 2, cy - o.esc.height * z / 2, o.esc.width * z, o.esc.height * z); } }
+      /* nome (e ano) da escola */
+      const fs = Math.max(15, Math.min(34, w * .092)), pad = w * .06, g2 = x.createLinearGradient(0, y + h * .55, 0, y + h); g2.addColorStop(0, "rgba(0,0,0,0)"); g2.addColorStop(1, "rgba(0,0,0,.82)"); x.fillStyle = g2; x.fillRect(X, y + h * .55, w, h * .45);
+      x.fillStyle = "#fff"; x.font = `600 ${fs}px ${SAN}`; const lin = [""]; `${nome}${ano ? "" : ` ${anoNum(v.a)}`}`.split(" ").forEach(p => { const t = lin[lin.length - 1]; if (t && x.measureText(`${t} ${p}`).width > w - 2 * pad) lin.push(p); else lin[lin.length - 1] = t ? `${t} ${p}` : p; });
+      lin.slice(0, 3).forEach((t, j, l) => x.fillText(t, X + pad, y + h - pad - (l.length - 1 - j) * fs * 1.16, w - 2 * pad)); x.restore();
+    }
+    y += best.h + gap;
+  }
+  /* rodapé */
+  x.fillStyle = "#f4f0e6"; x.font = `700 44px ${SER}`; x.fillText("Acervo Carnaval", MX, H - 104); x.font = `500 32px ${SAN}`; x.fillStyle = "#c9c2b2"; x.fillText(vs.length > N ? `e mais ${vs.length - N}` : "Monte o seu álbum", MX, H - 56);
+  x.textAlign = "right"; x.fillText("acervo-carnaval.pages.dev", W - MX, H - 56); x.textAlign = "left";
+  return new Promise(ok => cv.toBlob(ok, "image/jpeg", .92));
+}
+/* janela de compartilhar: prévia da imagem; a escolha entre o ano aberto e todos os desfiles */
+async function albCompartilha(D, ano) {
+  const todos = albVistos(D).sort((p, q) => anoNum(q.a) - anoNum(p.a) || p.slug.localeCompare(q.slug)), doAno = ano ? D.anos[ano].filter(s => viDe(s, ano).has(ano)).map(slug => ({ slug, a: ano })) : [];
+  let qual = doAno.length ? "ano" : "todos", url = "";
+  const d = albJanela(`<div class="alb-sh"><h3>Compartilhar</h3>${doAno.length && todos.length > doAno.length ? `<div class="alb-abas id-abas">${[["ano", `Carnaval ${anoNum(ano)}`], ["todos", "Todos que eu vi"]].map(([k, t]) => `<a href="#" role="button" data-sh="${k}">${t}</a>`).join("")}</div>` : ""}<div class="alb-sh-im"></div><div class="alb-bts"><button type="button" class="pill solid" data-sh-vai disabled>Compartilhar</button><a class="pill" data-sh-baixa download="meu-album-de-carnavais.jpg">Baixar</a></div></div>`);
+  let file = null; const cx = d.querySelector(".alb-sh"), bt = cx.querySelector("[data-sh-vai]"), bx = cx.querySelector("[data-sh-baixa]");
+  const monta = async () => { const q = qual; bt.disabled = true; cx.querySelectorAll("[data-sh]").forEach(b => { b.classList.toggle("on", b.dataset.sh === q); b.setAttribute("aria-pressed", b.dataset.sh === q); });
+    cx.querySelector(".alb-sh-im").innerHTML = "<span>Montando a imagem…</span>";
+    const blob = await desenhaAlbum(D, q === "ano" ? doAno : todos, q === "ano" ? ano : null).catch(() => null); if (q !== qual || !cx.isConnected) return;
+    if (!blob) { cx.querySelector(".alb-sh-im").innerHTML = "<span>Não foi possível montar a imagem. Tente de novo.</span>"; return; }
+    if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob); file = new File([blob], "meu-album-de-carnavais.jpg", { type: "image/jpeg" }); bx.href = url;
+    cx.querySelector(".alb-sh-im").innerHTML = `<img src="${url}" alt="Imagem com os desfiles que você viu">`; bt.disabled = false; bt.hidden = !(navigator.canShare && navigator.canShare({ files: [file] })); };
+  cx.addEventListener("click", async ev => { const b = ev.target.closest("[data-sh]");
+    if (b) { ev.preventDefault(); ev.stopPropagation(); if (b.dataset.sh !== qual) { qual = b.dataset.sh; monta(); } }
+    else if (ev.target.closest("[data-sh-vai]") && file) { try { await navigator.share({ files: [file], text: "Os carnavais que eu já vi. Monte o seu álbum: https://acervo-carnaval.pages.dev/#/album" }); } catch (er) { /* cancelado */ } }
+    else if (ev.target.closest("[data-sh-baixa]")) ev.stopPropagation(); });
+  monta();
 }
 /* janela do álbum: figurinha ampliada ou detalhe do selo */
 function albJanela(html) {

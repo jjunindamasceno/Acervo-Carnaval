@@ -1337,9 +1337,6 @@ html,body{overflow-x:clip}
 .alb-anos button.cheio{background:#c8102e;border-color:#c8102e;color:#fff}
 .alb-anos button[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink) inset}
 /* página do carnaval */
-.alb-pag-h h2{white-space:nowrap}
-.alb-pag-h{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 12px;margin-bottom:18px}
-.alb-pag-h h2{font-family:var(--serif);font-size:clamp(1.35rem,6.2vw,1.7rem);line-height:1.1;margin:2px 0 4px}.alb-pag-h small{color:var(--muted);font-size:.78rem}.alb-pag-h p{margin:0;font-size:.88rem;color:var(--muted)}.alb-pag-h p b{color:var(--ink)}
 .alb-bar{grid-column:1/-1;height:4px;border-radius:4px;background:var(--line);overflow:hidden;margin-top:8px}.alb-bar i{display:block;height:100%;width:0;background:#c8102e;border-radius:4px;transition:width .45s}
 .fgs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 12px}
 .fgs-p{margin-top:14px}
@@ -1360,29 +1357,39 @@ html,body{overflow-x:clip}
 .fg.cola{animation:fgCola .5s cubic-bezier(.25,1.4,.45,1) backwards}.fg.cola .fg-c::after{animation:fgBrilho .8s .35s ease-out}
 @keyframes fgCola{0%{transform:translateY(-26px) scale(1.35);opacity:0}60%{transform:scale(.96);opacity:1}100%{transform:none}}
 @keyframes fgBrilho{to{transform:translateX(110%)}}
-/* o livro: capa dura por baixo, folhas por cima, lombada à esquerda (celular) ou no meio (computador) */
-.livro-cx{position:relative;margin-bottom:22px;scroll-margin-top:calc(130px + env(safe-area-inset-top))}.alb-nav{scroll-margin-top:calc(130px + env(safe-area-inset-top))}
-.livro{position:relative;perspective:1900px;padding:7px 9px 9px 7px;border-radius:8px 14px 14px 8px;background:linear-gradient(90deg,rgba(0,0,0,.3),transparent 12px),var(--capa,#1f4796);box-shadow:0 10px 30px rgba(30,24,12,.22);transition:background-color .4s}
-.folha,.vf-f{background:linear-gradient(90deg,rgba(40,30,10,.13),rgba(40,30,10,.03) 16px,transparent 34px),var(--paper)}
-.folha{position:relative;border-radius:3px 9px 9px 3px;padding:18px 14px 12px 20px;box-shadow:2px 0 0 -1px var(--paper),3px 0 0 -1px var(--line),5px 1px 0 -1px var(--paper),6px 1px 0 -1px var(--line)}
-.fl-d{margin-top:18px}
-.fl-pe{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:20px 0 0}.fl-pe>*{display:grid;place-items:center;min-height:42px;border:1px solid var(--line);border-radius:99px;background:none;font-size:.82rem;font-weight:600;text-decoration:none;text-align:center;line-height:1.2}
-.fl-pe [hidden]+a{grid-column:1/-1}
-.vf,.vf-fixa{position:absolute;top:7px;left:7px;right:9px;overflow:hidden;border-radius:3px 9px 9px 3px;pointer-events:none}
-.vf{transform-origin:0 50%;transform-style:preserve-3d;overflow:visible;z-index:5}.vf-fixa{z-index:4}
-.vf-f{position:absolute;inset:0;overflow:hidden;backface-visibility:hidden;border-radius:3px 9px 9px 3px;box-shadow:0 0 22px rgba(30,24,12,.25)}
-.vf-v{transform:rotateY(180deg)}.vf-c{position:absolute!important;top:0;left:0;margin:0}.vf-c .cola{animation:none}
-.alb-vira{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.alb-vira button{min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-weight:600;font-variant-numeric:tabular-nums}.alb-vira button:disabled{opacity:.4;font-weight:400;cursor:default}
-/* capa: a mesma na estante (dois livros) e em cima da folha, quando o livro abre */
-.alb-capa{color:#fff;text-decoration:none;border-radius:6px 12px 12px 6px;padding:10px;background:linear-gradient(90deg,rgba(0,0,0,.34) 0 8px,rgba(255,255,255,.14) 9px 11px,transparent 22px),var(--capa);display:block;box-shadow:0 8px 24px rgba(30,24,12,.26)}
-.alb-fio{height:100%;margin-left:12px;border:1px solid rgba(255,255,255,.35);border-radius:5px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:14px 8px;text-align:center}
-.alb-capa small{font-size:.76rem;opacity:.85}.alb-capa svg{width:min(62%,150px);height:auto}
-.alb-capa strong{font-family:var(--serif);font-size:clamp(1.35rem,6vw,2rem);line-height:1.05;letter-spacing:-.01em}
-.alb-capa em{font-style:normal;font-size:.74rem;opacity:.85;font-variant-numeric:tabular-nums}.alb-capa .alb-bar{width:62%;margin:2px 0 0;background:rgba(255,255,255,.25)}.alb-capa .alb-bar i{background:#fff}
-.livro .alb-capa{position:absolute;inset:0;z-index:10;transform-origin:0 50%}.livro .alb-fio{max-height:560px}
-.estante{display:grid;grid-template-columns:1fr 1fr;gap:16px;max-width:640px;margin:6px auto 0;perspective:1400px}
-.estante .alb-capa{aspect-ratio:3/4.4;transform-origin:0 50%;transition:transform .35s,box-shadow .35s}
-@media (hover:hover){.estante .alb-capa:hover{transform:rotateY(-14deg);box-shadow:12px 12px 28px rgba(30,24,12,.28)}}.estante .alb-capa:active{transform:rotateY(-18deg)}
+/* o pôster do ano: mosaico escuro, com a campeã no quadro grande */
+.pt-cx{scroll-margin-top:calc(130px + env(safe-area-inset-top));touch-action:pan-y}.alb-nav{margin-top:26px;scroll-margin-top:calc(130px + env(safe-area-inset-top))}
+.pt{background:#16140f;color:#f4f0e6;border-radius:20px;padding:20px 12px 16px;border-top:4px solid var(--capa)}
+:root[data-tema=escuro] .pt{background:#1d1a14;box-shadow:0 0 0 1px rgba(255,255,255,.07)}
+.pt header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:0 5px 14px}.pt h2{font-family:var(--serif);font-size:clamp(3rem,14vw,5rem);line-height:.82;letter-spacing:-.03em;margin:0}.pt header span{font-size:.84rem;line-height:1.35;text-align:right;color:#c9c2b2}
+.pt-g{container-type:inline-size;margin:0 -1px}.pt-m{display:grid;grid-template-columns:repeat(60,1fr);grid-auto-rows:calc(100cqw / var(--pm) * 1.334)}
+.pt-q{position:relative;grid-column:span var(--m);min-width:0}.pt-q.gm{grid-row:span 2}
+.pt .fg{position:absolute;inset:2.5px;display:block;text-align:left}.pt .fg-c,.pt .fg.on .fg-c{height:100%;aspect-ratio:auto;border:1.5px solid transparent;border-radius:6px;background:#262219;box-shadow:none}.pt .fg.on .fg-c{border-width:0}.pt .fg.segura .fg-c{border-color:#f0c13c}
+.pt .fg-c::after{content:none!important}.pt .fg.on .fg-c>img{border-radius:0;object-position:50% 25%}
+.pt .fg-sem{padding-bottom:14%}.pt .fg:not(.on) .fg-sem{filter:grayscale(1) contrast(1.35);opacity:.34}.pt .fg.on .fg-sem{border-radius:0}.pt .fg-sem img,.pt .fg.on .fg-sem img{width:auto;height:62%;max-width:70%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:50%;padding:10%;box-shadow:none}.pt .fg-sem em{color:#fff}
+.pt .fg.segura .fg-sem{filter:none;opacity:1}
+.pt .fg b{position:absolute;left:0;right:0;bottom:0;padding:22px 7px 7px;color:#fff;font-size:.68rem;line-height:1.18;border-radius:0 0 6px 6px;background:linear-gradient(transparent,rgba(0,0,0,.78));pointer-events:none}
+.pt .fg:not(.on) b{background:none;color:#b3ac9c;text-align:center;font-weight:500}
+.pt-q.gm .fg b{font-family:var(--serif);font-size:1.12rem;padding:44px 12px 12px;font-weight:700}
+.pt-c{position:absolute;top:8px;left:8px;display:flex;align-items:center;gap:5px;padding:4px 9px 4px 6px;border-radius:99px;background:rgba(15,13,9,.72);color:#f0c13c;font:600 .7rem/1 var(--sans);pointer-events:none}.pt-c svg{width:15px;height:15px}.pt-q:not(.g1) .pt-c{padding:4px}.pt-q:not(.g1) .pt-c span{display:none}
+.pt .alb-bar{display:block;margin:14px 5px 0;height:3px;background:rgba(255,255,255,.13)}.pt .alb-bar i{background:#e3b341}
+.pt footer{display:flex;justify-content:space-between;gap:12px;padding:12px 5px 0;font-size:.8rem;color:#c9c2b2}.pt.cheio footer [role=status]{color:#f0c13c;font-weight:600}
+.pt-pe{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 0}.pt-pe>*{display:grid;place-items:center;min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-size:.88rem;font-weight:600;text-decoration:none;text-align:center}.pt-pe [hidden]{display:none}.pt-pe [hidden]+a{grid-column:1/-1}
+@media (min-width:700px){.pt{padding:28px 22px 20px}.pt-m{grid-auto-rows:calc(100cqw / var(--pg) * 1.334)}.pt-q{grid-column:span var(--g)}.pt-q.gm{grid-row:auto}.pt-q.gg{grid-row:span 2}.pt .fg b{font-size:.84rem;padding:30px 11px 11px}.pt-q.gg .fg b{font-family:var(--serif);font-weight:700;font-size:1.7rem;padding:60px 18px 18px}.pt header span{font-size:1rem}}
+@media (hover:hover){.pt .fg.on:hover .fg-c{transform:none}.pt .fg.on .fg-c>img{transition:transform .4s}.pt .fg.on:hover .fg-c>img{transform:scale(1.04)}}
+/* compartilhar o álbum */
+.alb-topo{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:12px}.alb-topo p{grid-column:1/-1}.alb-topo h1{margin:0 0 8px}
+.alb-share{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--paper);display:grid;place-items:center}.alb-share[hidden]{display:none}.alb-share svg{width:21px;height:21px}
+.alb-sh-im{display:grid;place-items:center;min-height:min(52vh,440px);margin:12px 0 0;color:var(--muted);font-size:.9rem}.alb-sh-im img{max-height:min(52vh,440px);max-width:100%;border-radius:14px;box-shadow:0 6px 20px rgba(30,24,12,.22)}.alb-sh .alb-abas{position:static;margin:12px 0 0}.alb-sh [hidden]{display:none}
+.alb-vira{display:grid;grid-template-columns:1fr 1.2fr 1fr;gap:8px;margin-top:12px}.alb-vira button{min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-weight:600;font-variant-numeric:tabular-nums}.alb-vira button:disabled{opacity:.4;font-weight:400;cursor:default}
+/* os dois álbuns: pôsteres na cor de cada carnaval */
+.estante{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:640px;margin:6px auto 0}
+.alb-capa{aspect-ratio:3/4.2;color:#fff;text-decoration:none;border-radius:20px;background:radial-gradient(120% 80% at 50% 0,color-mix(in srgb,var(--capa) 82%,#fff),var(--capa) 60%);transition:transform .25s,box-shadow .25s}
+.alb-fio{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:16px 10px;text-align:center}
+.alb-capa small{font-size:.78rem;opacity:.85}.alb-capa svg{width:min(66%,160px);height:auto}
+.alb-capa strong{font-family:var(--serif);font-size:clamp(1.4rem,6.4vw,2.1rem);line-height:1.05;letter-spacing:-.01em}
+.alb-capa em{font-style:normal;font-size:.76rem;opacity:.85;font-variant-numeric:tabular-nums}.alb-capa .alb-bar{width:62%;margin:2px 0 0;background:rgba(255,255,255,.25)}.alb-capa .alb-bar i{background:#fff}
+@media (hover:hover){.alb-capa:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,24,12,.22)}}.alb-capa:active{transform:scale(.98)}
 .alb-cid{border-top:3px solid var(--capa);padding-top:14px;margin-top:34px}.alb-cid:first-child{margin-top:0}.alb-cid h2{font-family:var(--serif);font-size:1.6rem;margin:0}.alb-cid h2 small{font:600 .8rem var(--sans);color:var(--muted);margin-left:6px}.alb-cid h3{font-size:.95rem;margin:20px 0 0;color:var(--muted);font-weight:600}
 .alb-nota{font-size:.8rem;color:var(--muted);text-align:center;margin:26px 0 0}
 .alb-dica{display:flex;flex-direction:column;gap:2px;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:18px}.alb-dica span{font-size:.85rem;color:var(--muted)}
@@ -1398,12 +1405,8 @@ html,body{overflow-x:clip}
 .alb-sl>svg{width:112px;height:112px;display:block;margin:4px auto 8px}.alb-sl .sl-bar{width:70%;height:6px;margin:12px auto 6px}
 .alb-sl .selo-itens{justify-content:center;max-height:36vh;overflow:auto;margin-top:8px}.alb-sl .selo-dica{margin-top:16px}
 .alb-conf{position:fixed;left:50%;bottom:26%;z-index:90;pointer-events:none}.alb-conf i{position:absolute;width:8px;height:8px;border-radius:2px}
-@media (min-width:700px){.alb-anos{grid-template-columns:repeat(10,1fr)}.fgs{grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:24px 18px}.fgs-p{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}.alb-pag-h h2{font-size:2.1rem}.sls{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}}
+@media (min-width:700px){.alb-anos{grid-template-columns:repeat(10,1fr)}.fgs{grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:24px 18px}.fgs-p{grid-template-columns:repeat(auto-fill,minmax(104px,1fr))}.sls{grid-template-columns:repeat(auto-fill,minmax(124px,1fr))}}
 @media (prefers-reduced-motion:reduce){.fg.cola,.fg.cola .fg-c::after{animation:none}}
-@media (min-width:900px){.livro{border-radius:12px;padding:9px 11px 11px;background:var(--capa,#1f4796)}.folha{display:grid;grid-template-columns:1fr 1fr;padding:0;border-radius:6px;background:linear-gradient(90deg,transparent calc(50% - 40px),rgba(40,30,10,.05) calc(50% - 16px),rgba(40,30,10,.2) 50%,rgba(40,30,10,.05) calc(50% + 16px),transparent calc(50% + 40px)),var(--paper)}
-.fl{padding:28px 30px 24px;margin:0}.fl-d{display:flex;flex-direction:column}.fl-pe{margin-top:auto;padding-top:24px}.fl .fgs{grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:20px 16px}
-.vf,.vf-fixa{top:9px;left:11px;right:11px}.vf.meia{left:50%;right:11px}.vf-fixa.e{right:50%}.vf-fixa.d{left:50%}.vf-f{border-radius:6px}
-}
 /* ---------- ranking de idade das escolas ---------- */
 .tit-ficha dd a{text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}
 .id-abas{position:static;grid-template-columns:1fr 1fr;margin:14px 0 10px}
@@ -1412,7 +1415,6 @@ html,body{overflow-x:clip}
 .ids .r-row.eu{background:color-mix(in oklch,var(--sc1) 11%,var(--paper))}
 /* ---------- segurar para colar ---------- */
 .alb-pag .fg,[data-alb-todas]{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:pan-y}.alb-pag .fg img{-webkit-user-drag:none;pointer-events:none}
-.livro{touch-action:pan-y}
 .fg.segura .fg-c{border-color:#d6a419;border-style:solid}
 /* faixa dourada, igual para todas as escolas */
 .fg.segura .fg-c::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,214,102,.75),rgba(214,164,25,.6));border-top:3px solid #f0c13c;animation:segSobe .58s .12s linear both}.fg.segura .fg-sem{z-index:1}
