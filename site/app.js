@@ -634,12 +634,12 @@ async function renderAlbum(sub) {
   };
   const selos = async () => { const h = await selosHTML(); if (corpo.isConnected) corpo.innerHTML = (m && m.s ? "" : `<a class="alb-dica" href="#/minha-escola"><b>Escolha a sua escola</b><span>E libere os selos que são só dela →</span></a>`) + h; };
   if (aba === "paginas") { const fechado = !D.anos[sub] && !albAberto, vs = albVistos(D).length;
-    corpo.innerHTML = `<div class="livro-cx${fechado ? " fechado" : ""}"><div class="livro">${fechado ? `<button type="button" class="capa" data-alb-abre><span class="capa-fio"><small>Acervo Carnaval</small><strong>Álbum de<br>carnavais</strong>${albLeque(D, albVistos(D), 3)}<em>${vs ? `${vs} figurinha${vs === 1 ? "" : "s"} colada${vs === 1 ? "" : "s"}` : "Pronto para a primeira figurinha"}</em><b>Abrir o álbum</b></span></button>` : ""}</div><div class="alb-vira"></div></div><div class="alb-nav"></div>`;
+    corpo.innerHTML = `<div class="livro-cx${fechado ? " fechado" : ""}"><div class="livro">${fechado ? `<button type="button" class="alb-capa" data-alb-abre><span class="alb-fio"><small>Acervo Carnaval</small><strong>Álbum de<br>carnavais</strong>${albLeque(D, albVistos(D), 3)}<em>${vs ? `${vs} figurinha${vs === 1 ? "" : "s"} colada${vs === 1 ? "" : "s"}` : "Pronto para a primeira figurinha"}</em><b>Abrir o álbum</b></span></button>` : ""}</div><div class="alb-vira"></div></div><div class="alb-nav"></div>`;
     nav(); await pagina();
     /* arrastar para o lado vira a folha */
     const lv = corpo.querySelector(".livro"); let x0 = null, y0 = 0;
     lv.addEventListener("touchstart", ev => { x0 = ev.touches.length === 1 ? ev.touches[0].clientX : null; y0 = ev.touches[0].clientY; }, { passive: true });
-    lv.addEventListener("touchend", ev => { if (x0 == null || lv.querySelector(".capa")) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
+    lv.addEventListener("touchend", ev => { if (x0 == null || lv.querySelector(".alb-capa")) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
       if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.8) { const b = corpo.querySelectorAll(".alb-vira button")[dx < 0 ? 1 : 0]; if (b && !b.disabled) vai(b.dataset.albAno); } }, { passive: true }); }
   else if (aba === "figurinhas") coladas(); else await selos();
   await topo();
@@ -2746,7 +2746,7 @@ async function renderSchool(slug, tab, item) {
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
-          <div class="actions acoes-topo">${pdfLink(e, e.paginaInicial, "Livro").replace("Página na ", '<span class="pg">Página na </span>')}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Visto" : "Já vi?"}</span></button>`; })() : ""}${assistirHTML(e, year)}</div>
+          <div class="actions acoes-topo">${pdfLink(e, e.paginaInicial, "Livro").replace(/Página n[ao] /, '<span class="pg">$&</span>')}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Visto" : "Já vi?"}</span></button>`; })() : ""}${assistirHTML(e, year)}</div>
         </div>
         ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.pavilhao ? `<span class="logo-disco"><img class="logo bandeira" src="${esc(e.fotos.pavilhaoM || e.fotos.pavilhao)}" data-full="${esc(e.fotos.pavilhao)}" alt="Pavilhão da ${esc(e.nome)} em ${anoNum(year)}" data-zoom data-cap="Pavilhão da ${esc(e.nome)}, Carnaval ${anoNum(year)}"></span>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
       </div>${stripe(cores)}</section>

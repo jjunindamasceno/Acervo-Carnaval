@@ -1375,11 +1375,11 @@ html,body{overflow-x:clip}
 .vf-v{transform:rotateY(180deg)}.vf-c{position:absolute!important;top:0;left:0;margin:0}.vf-c .cola{animation:none}
 .alb-vira{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}.alb-vira button{min-height:44px;border:1px solid var(--line);border-radius:12px;background:var(--paper);font-weight:600;font-variant-numeric:tabular-nums}.alb-vira button:disabled{opacity:.4;font-weight:400;cursor:default}
 /* capa */
-.capa{position:absolute;inset:0;z-index:10;border:0;padding:14px;color:#fff;border-radius:8px 14px 14px 8px;transform-origin:0 50%;background:linear-gradient(90deg,rgba(0,0,0,.34) 0 10px,rgba(255,255,255,.12) 11px 13px,transparent 26px),var(--capa,#1f4796);display:block;backface-visibility:visible;box-shadow:0 10px 30px rgba(30,24,12,.25)}
-.capa-fio{height:100%;margin-left:12px;border:1px solid rgba(255,255,255,.35);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:18px}
-.capa small{letter-spacing:.16em;text-transform:uppercase;font-size:.7rem;opacity:.8}.capa strong{font-family:var(--serif);font-size:clamp(2rem,9vw,3rem);line-height:1.04;letter-spacing:-.02em}
-.capa em{font-style:normal;font-size:.88rem;opacity:.85}.capa b{background:#fff;color:#16140f;border-radius:99px;padding:11px 22px;font-size:.92rem}
-.capa .leque{height:128px;overflow:visible}.capa .leque i.vz{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
+.alb-capa{position:absolute;inset:0;z-index:10;border:0;padding:14px;color:#fff;border-radius:8px 14px 14px 8px;transform-origin:0 50%;background:linear-gradient(90deg,rgba(0,0,0,.34) 0 10px,rgba(255,255,255,.12) 11px 13px,transparent 26px),var(--capa,#1f4796);display:block;backface-visibility:visible;box-shadow:0 10px 30px rgba(30,24,12,.25)}
+.alb-fio{height:100%;margin-left:12px;border:1px solid rgba(255,255,255,.35);border-radius:6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:18px}
+.alb-capa small{letter-spacing:.16em;text-transform:uppercase;font-size:.7rem;opacity:.8}.alb-capa strong{font-family:var(--serif);font-size:clamp(2rem,9vw,3rem);line-height:1.04;letter-spacing:-.02em}
+.alb-capa em{font-style:normal;font-size:.88rem;opacity:.85}.alb-capa b{background:#fff;color:#16140f;border-radius:99px;padding:11px 22px;font-size:.92rem}
+.alb-capa .leque{height:128px;overflow:visible}.alb-capa .leque i.vz{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
 .fechado .livro{height:min(62vh,470px);overflow:hidden}.fechado .folha{height:100%;overflow:hidden}.fechado .alb-vira,.fechado+.alb-nav{display:none}
 .alb-nota{font-size:.8rem;color:var(--muted);text-align:center;margin:26px 0 0}
 .alb-dica{display:flex;flex-direction:column;gap:2px;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:18px}.alb-dica span{font-size:.85rem;color:var(--muted)}
