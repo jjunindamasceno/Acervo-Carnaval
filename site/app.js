@@ -509,15 +509,18 @@ const SELO_BORDA = "M32 3l6.5 6.2 8.9-1.2 2.6 8.6 8 4.1-2.2 8.7 4.2 7.9-6.9 5.6-
 const seloSVG = x => x.n >= x.meta ? ICO_SELO(x.cor, true, x.ico)
   : `<svg class="sl-vaga" viewBox="0 0 64 64" width="68" height="68" aria-hidden="true"><path class="sl-borda" d="${SELO_BORDA}"/><g>${SELO_DESENHO[x.ico] || SELO_DESENHO.foliao}</g></svg>`;
 const seloBt = x => `<button type="button" class="sl${x.n >= x.meta ? " ok" : ""}" data-selo="${x.id}" style="--sc:${x.cor}">${seloSVG(x)}<b>${x.nome}</b>${x.n >= x.meta ? `<small>Conquistado</small>` : `<i class="sl-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${x.n} de ${x.meta}</small>`}</button>`;
+/* selos separados por carnaval; em cada grupo, os conquistados primeiro e depois os mais perto de sair */
+const seloGrupo = id => /^rj\d|^bolha$/.test(id) ? "rj" : /^sp\d|^bolha-sp$/.test(id) ? "sp" : /^(explorador|maratona|pontes)$/.test(id) ? "geral" : "escola";
 async function selosHTML() {
-  const S = await calculaSelos(), ok = S.filter(x => x.n >= x.meta), falta = S.filter(x => x.n < x.meta).sort((a, b) => b.n / b.meta - a.n / a.meta);
-  return `${ok.length ? `<h2 class="hc-tit">Conquistados <small>${ok.length} de ${S.length}</small></h2><div class="sls">${ok.map(seloBt).join("")}</div>` : ""}
-  <h2 class="hc-tit">${falta.length ? `Faltam <small>${falta.length} selo${falta.length === 1 ? "" : "s"}, do mais perto ao mais longe</small>` : "Coleção completa!"}</h2><div class="sls">${falta.map(seloBt).join("")}</div>`;
+  const S = await calculaSelos(), m = minhaEscola();
+  return [["escola", m && m.n ? esc(m.n) : "Minha escola"], ["rj", "Rio de Janeiro"], ["sp", "São Paulo"], ["geral", "Rio e São Paulo"]].map(([g, t]) => {
+    const l = S.filter(x => seloGrupo(x.id) === g).sort((a, b) => (b.n >= b.meta) - (a.n >= a.meta) || b.n / b.meta - a.n / a.meta); if (!l.length) return "";
+    return `<h2 class="hc-tit">${t} <small>${l.filter(x => x.n >= x.meta).length} de ${l.length}</small></h2><div class="sls">${l.map(seloBt).join("")}</div>`; }).join("");
 }
 /* ---------- Meu álbum de carnavais: uma página por carnaval, um espaço por escola ---------- */
 const ALB_COMP = [["", "Rio", "Grupo Especial"], ["ouro-", "Rio", "Série Ouro"], ["sp-", "São Paulo", "Grupo Especial"], ["sp-a1-", "São Paulo", "Acesso 1"]];
 const albPre = a => String(a).replace(/\d{4}$/, "");
-let albBase = null, albAberto = false;
+let albBase = null;
 async function albDados() {
   if (albBase) return albBase;
   const [rj, sp, imgs] = await Promise.all([getJSON("data/historico-rj.json"), getJSON("data/historico-sp.json"), getJSON("data/imagens.json")]);
@@ -549,8 +552,13 @@ async function albumInicio() {
     : `<span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span>`;
   box.querySelector(".alb-mini").innerHTML = albLeque(D, vs, 3);
 }
-/* cor da capa de cada divisão */
-const ALB_COR = { "": "#1f4796", "ouro-": "#a8761a", "sp-": "#a3241d", "sp-a1-": "#1f6f5c" };
+/* dois livros: um para cada carnaval, com capa e emblema próprios */
+const ALB_LIVRO = { rj: { nome: "Rio de Janeiro", do: "do Rio", cor: "#1f4796", ico: "sapucai", pre: ["", "ouro-"] }, sp: { nome: "São Paulo", do: "de São Paulo", cor: "#a3241d", ico: "anhembi", pre: ["sp-", "sp-a1-"] } };
+const albCid = a => SPde(a) ? "sp" : "rj";
+function albCapa(D, cid, tag, attr) {
+  const L = ALB_LIVRO[cid], n = albVistos(D).filter(v => albCid(v.a) === cid).length, tot = Object.keys(D.anos).filter(a => albCid(a) === cid).reduce((s, a) => s + D.anos[a].length, 0);
+  return `<${tag} class="alb-capa" ${attr} style="--capa:${L.cor}"><span class="alb-fio"><small>Meu álbum</small><svg viewBox="6 10 52 42" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${SELO_DESENHO[L.ico]}</g></svg><strong>${L.nome}</strong><em>${n.toLocaleString("pt-BR")} de ${tot.toLocaleString("pt-BR")} figurinhas</em><i class="alb-bar"><i style="width:${n ? Math.max(3, n / tot * 100) : 0}%"></i></i></span></${tag}>`;
+}
 /* a folha gira em torno da lombada: frente com a página que sai, verso com a que entra */
 function viraFolha(livro, velha, nova, sentido) {
   livro.querySelectorAll(".vf,.vf-fixa").forEach(x => x.remove());
@@ -577,20 +585,21 @@ async function renderAlbum(sub) {
   clearSchoolColors(); document.title = "Meu álbum de carnavais · Acervo Carnaval";
   const D = await albDados(), chaves = Object.keys(D.anos);
   const aba = sub === "selos" || sub === "figurinhas" ? sub : "paginas";
+  const cid = sub === "rj" || sub === "sp" ? sub : D.anos[sub] ? albCid(sub) : null, L = ALB_LIVRO[cid], chavePag = `aa.albPag.${cid}`;
   const ultimo = p => chaves.filter(a => albPre(a) === p).sort().pop();
   const m = minhaEscola();
-  let a = D.anos[sub] ? sub : D.anos[sessionStorage.getItem("aa.albPag")] ? sessionStorage.getItem("aa.albPag") : ultimo(m && m.sp ? "sp-" : "");
+  let a = D.anos[sub] ? sub : D.anos[sessionStorage.getItem(chavePag)] ? sessionStorage.getItem(chavePag) : ultimo(cid === "sp" ? "sp-" : "");
   app.innerHTML = `<div class="alb">
-  <div class="crumbs"><a href="#/">Acervo</a> › Meu álbum</div>
-  <section class="alb-topo"><h1>Meu álbum</h1><p>Cole os desfiles que você já viu, na avenida ou pela TV.</p></section>
+  <div class="crumbs"><a href="#/">Acervo</a> › ${cid ? `<a href="#/album">Meu álbum</a> › ${L.nome}` : "Meu álbum"}</div>
+  <section class="alb-topo"><h1>${cid ? `Álbum ${L.do}` : "Meu álbum"}</h1>${cid ? "" : `<p>Cole os desfiles que você já viu, na avenida ou pela TV.</p>`}</section>
   <dl class="cv-num alb-num"></dl>
-  <nav class="alb-abas" aria-label="Partes do álbum">${[["", "paginas", "Álbum"], ["/figurinhas", "figurinhas", "Coladas"], ["/selos", "selos", "Selos"]].map(([h, k, t]) => `<a href="#/album${h}"${k === aba ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
+  <nav class="alb-abas" aria-label="Partes do álbum">${[["", "paginas", "Álbuns"], ["/figurinhas", "figurinhas", "Coladas"], ["/selos", "selos", "Selos"]].map(([h, k, t]) => `<a href="#/album${h}"${k === aba ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
   <div class="alb-corpo"></div>
   <p class="alb-nota">Seu álbum fica guardado só neste aparelho. <a href="#/meus-dados">Salvar uma cópia</a></p></div>`;
   const corpo = app.querySelector(".alb-corpo");
   const topo = async () => {
-    const vs = albVistos(D), S = await calculaSelos(); if (!app.contains(corpo)) return;
-    const el = app.querySelector(".alb-num"), novo = [["Desfiles", vs.length], ["Carnavais", new Set(vs.map(v => v.a)).size], ["Escolas", new Set(vs.map(v => (SPde(v.a) ? "sp|" : "") + v.slug)).size], ["Selos", `${S.filter(x => x.n >= x.meta).length}<small>/${S.length}</small>`]];
+    const vs = albVistos(D).filter(v => !cid || albCid(v.a) === cid), S = await calculaSelos(); if (!app.contains(corpo)) return;
+    const el = app.querySelector(".alb-num"), novo = [["Desfiles", vs.length], ["Carnavais", new Set(vs.map(v => v.a)).size], ["Escolas", new Set(vs.map(v => (SPde(v.a) ? "sp|" : "") + v.slug)).size], cid ? ["Completos", Object.keys(D.anos).filter(x => albCid(x) === cid && vistosDe(x) === D.anos[x].length).length] : ["Selos", `${S.filter(x => x.n >= x.meta).length}<small>/${S.length}</small>`]];
     el.innerHTML = novo.map(([t, n]) => `<div><dt>${t}</dt><dd>${n}</dd></div>`).join("");
   };
   const vistosDe = x => D.anos[x].filter(s => viDe(s, x).has(x)).length;
@@ -599,7 +608,7 @@ async function renderAlbum(sub) {
     const p = albPre(a), anosC = chaves.filter(x => albPre(x) === p).map(x => +anoNum(x)), d = Math.floor(anoNum(a) / 10) * 10, tem = new Set(anosC);
     const decs = [...new Set(anosC.map(x => Math.floor(x / 10) * 10))].sort((x, y) => x - y), i = decs.indexOf(d);
     corpo.querySelector(".alb-nav").innerHTML = `
-      <div class="alb-comps">${ALB_COMP.map(([k, c, n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}"><small>${c}</small>${n}</button>`).join("")}</div>
+      <div class="alb-comps">${ALB_COMP.filter(x => L.pre.includes(x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}">${n}</button>`).join("")}</div>
       <div class="alb-dec"><button type="button" data-alb-ano="${i > 0 ? p + Math.max(...anosC.filter(x => x < d)) : ""}" ${i > 0 ? "" : "disabled"} data-fica aria-label="Década anterior">‹</button><b>Anos ${d < 2000 ? String(d).slice(2) : d}</b><button type="button" data-alb-ano="${i < decs.length - 1 ? p + Math.min(...anosC.filter(x => x >= d + 10)) : ""}" ${i < decs.length - 1 ? "" : "disabled"} data-fica aria-label="Próxima década">›</button></div>
       <div class="alb-anos">${Array.from({ length: 10 }, (_, k) => d + k).map(x => { if (!tem.has(x)) return `<span>${x}</span>`; const n = vistosDe(p + x), t = D.anos[p + x].length;
         return `<button type="button" data-alb-ano="${p + x}" aria-pressed="${p + x === a}" class="${n === t ? "cheio" : ""}" style="--p:${(n / t * 100).toFixed(0)}%" aria-label="${x}: ${n} de ${t}">${x}</button>`; }).join("")}</div>`;
@@ -618,24 +627,30 @@ async function renderAlbum(sub) {
     const nova = document.createElement("section"); nova.className = "folha alb-pag";
     nova.innerHTML = `<div class="fl fl-e"><div class="alb-pag-h"><div><small>${c[1]} · ${c[2]}</small><h2>Carnaval ${anoNum(a)}</h2><p role="status"></p></div><button type="button" class="pill" data-alb-escolhe>Trocar ano</button><i class="alb-bar"><i></i></i></div>${lado(slugs.slice(0, meio), 0)}</div>
       <div class="fl fl-d">${lado(slugs.slice(meio), meio)}<p class="fl-pe"><button type="button" data-alb-todas>Vi todos deste ano</button><a href="#/${a}">Ver no acervo</a></p></div>`;
-    livro.style.setProperty("--capa", ALB_COR[p]);
+    livro.style.setProperty("--capa", L.cor);
     corpo.querySelector(".alb-vira").innerHTML = [[anosC[k - 1], -1], [anosC[k + 1], 1]].map(([x, s]) => `<button type="button" data-alb-ano="${x || ""}"${x ? "" : " disabled"}>${x ? (s < 0 ? `‹ ${anoNum(x)}` : `${anoNum(x)} ›`) : s < 0 ? "Início" : "Fim"}</button>`).join("");
     if (velha) velha.replaceWith(nova); else livro.append(nova);
     conta();
     if (sentido && velha) viraFolha(livro, velha, nova, sentido);
   };
-  const vai = x => { if (!D.anos[x] || x === a) return; const s = albPre(x) === albPre(a) ? anoNum(x) - anoNum(a) : 1; a = x; sessionStorage.setItem("aa.albPag", a); nav(); pagina(s); };
+  const vai = x => { if (!D.anos[x] || x === a) return; const s = albPre(x) === albPre(a) ? anoNum(x) - anoNum(a) : 1; a = x; sessionStorage.setItem(chavePag, a); nav(); pagina(s); };
   /* aba Coladas: todas as figurinhas da pessoa, por década */
   const coladas = () => {
-    const vs = albVistos(D).sort((x, y) => anoNum(y.a) - anoNum(x.a) || D.nome(x.slug, x.a).localeCompare(D.nome(y.slug, y.a))), g = {};
-    vs.forEach(v => (g[Math.floor(anoNum(v.a) / 10) * 10] ||= []).push(v));
-    corpo.innerHTML = vs.length ? Object.keys(g).sort((x, y) => y - x).map(d => `<h2 class="hc-tit">Anos ${d < 2000 ? d.slice(2) : d} <small>${g[d].length} figurinha${g[d].length === 1 ? "" : "s"}</small></h2><div class="fgs fgs-p">${g[d].map(v => albFig(D, v.slug, v.a, true, `${D.nome(v.slug, v.a)} ${anoNum(v.a)}`)).join("")}</div>`).join("")
-      : `<div class="alb-vazio"><b>Nenhuma figurinha ainda</b><p>Abra uma página do álbum e toque nas escolas que você viu desfilar.</p><a class="pill solid" href="#/album">Abrir as páginas</a></div>`;
+    const vs = albVistos(D).sort((x, y) => anoNum(y.a) - anoNum(x.a) || D.nome(x.slug, x.a).localeCompare(D.nome(y.slug, y.a)));
+    corpo.innerHTML = vs.length ? ["rj", "sp"].map(c => { const l = vs.filter(v => albCid(v.a) === c), g = {}; if (!l.length) return "";
+      l.forEach(v => (g[Math.floor(anoNum(v.a) / 10) * 10] ||= []).push(v));
+      return `<section class="alb-cid" style="--capa:${ALB_LIVRO[c].cor}"><h2>${ALB_LIVRO[c].nome} <small>${l.length} figurinha${l.length === 1 ? "" : "s"}</small></h2>${Object.keys(g).sort((x, y) => y - x).map(d => `<h3>Anos ${d < 2000 ? d.slice(2) : d}</h3><div class="fgs fgs-p">${g[d].map(v => albFig(D, v.slug, v.a, true, `${D.nome(v.slug, v.a)} ${anoNum(v.a)}`)).join("")}</div>`).join("")}</section>`; }).join("")
+      : `<div class="alb-vazio"><b>Nenhuma figurinha ainda</b><p>Abra um dos álbuns e toque nas escolas que você viu desfilar.</p><a class="pill solid" href="#/album">Ver os álbuns</a></div>`;
   };
   const selos = async () => { const h = await selosHTML(); if (corpo.isConnected) corpo.innerHTML = (m && m.s ? "" : `<a class="alb-dica" href="#/minha-escola"><b>Escolha a sua escola</b><span>E libere os selos que são só dela →</span></a>`) + h; };
-  if (aba === "paginas") { const fechado = !D.anos[sub] && !albAberto, vs = albVistos(D).length;
-    corpo.innerHTML = `<div class="livro-cx${fechado ? " fechado" : ""}"><div class="livro">${fechado ? `<button type="button" class="alb-capa" data-alb-abre><span class="alb-fio"><small>Acervo Carnaval</small><strong>Álbum de<br>carnavais</strong>${albLeque(D, albVistos(D), 3)}<em>${vs ? `${vs} figurinha${vs === 1 ? "" : "s"} colada${vs === 1 ? "" : "s"}` : "Pronto para a primeira figurinha"}</em><b>Abrir o álbum</b></span></button>` : ""}</div><div class="alb-vira"></div></div><div class="alb-nav"></div>`;
+  const estante = () => { corpo.innerHTML = `<div class="estante">${["rj", "sp"].map(c => albCapa(D, c, "a", `href="#/album/${c}"`)).join("")}</div>`; };
+  if (aba === "paginas" && !cid) estante();
+  else if (aba === "paginas") { const abre = sub === cid;
+    corpo.innerHTML = `<div class="livro-cx"><div class="livro">${abre ? albCapa(D, cid, "div", 'aria-hidden="true"') : ""}</div><div class="alb-vira"></div></div><div class="alb-nav"></div><a class="alb-dica" href="#/album/${cid === "rj" ? "sp" : "rj"}"><b>Álbum ${ALB_LIVRO[cid === "rj" ? "sp" : "rj"].do}</b><span>Abrir o outro livro →</span></a>`;
     nav(); await pagina();
+    /* a capa abre sozinha assim que a página está pronta */
+    const capa = corpo.querySelector(".alb-capa");
+    if (capa) { if (capa.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) capa.animate([{ transform: "rotateY(0)" }, { transform: "rotateY(-118deg)", opacity: 1, offset: .85 }, { transform: "rotateY(-135deg)", opacity: 0 }], { duration: 1000, delay: 350, easing: "cubic-bezier(.5,.05,.3,1)", fill: "both" }).onfinish = () => capa.remove(); else capa.remove(); }
     /* arrastar para o lado vira a folha */
     const lv = corpo.querySelector(".livro"); let x0 = null, y0 = 0;
     lv.addEventListener("touchstart", ev => { x0 = ev.touches.length === 1 ? ev.touches[0].clientX : null; y0 = ev.touches[0].clientY; }, { passive: true });
@@ -646,16 +661,13 @@ async function renderAlbum(sub) {
   /* chamada depois de qualquer marcação: nova figurinha entra com o gesto de colar */
   window.__pintaSelos = async (slug, x) => {
     if (!corpo.isConnected) return;
-    if (aba === "selos") await selos(); else if (aba === "figurinhas") coladas();
+    if (aba === "selos") await selos(); else if (aba === "figurinhas") coladas(); else if (!cid) estante();
     else { const b = slug && x === a && corpo.querySelector(`[data-fig="${slug}|${x}"]`);
       if (b) { const on = viDe(slug, x).has(x), foco = document.activeElement === b, t = document.createElement("template"); t.innerHTML = albFig(D, slug, x, on, b.querySelector("b").textContent, on ? "cola" : "", b.dataset.n); const novo = t.content.firstElementChild; b.replaceWith(novo); if (foco) novo.focus({ preventScroll: true }); }
       nav(); conta(); }
     await topo();
   };
   app.onclick = async ev => {
-    const capa = ev.target.closest("[data-alb-abre]");
-    if (capa) { albAberto = true; const cx = corpo.querySelector(".livro-cx"), fim = () => capa.remove(); cx.classList.remove("fechado"); capa.disabled = true;
-      if (capa.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) capa.animate([{ transform: "rotateY(0)" }, { transform: "rotateY(-118deg)", opacity: 1, offset: .85 }, { transform: "rotateY(-135deg)", opacity: 0 }], { duration: 950, easing: "cubic-bezier(.5,.05,.3,1)", fill: "forwards" }).onfinish = fim; else fim(); return; }
     const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on)");
     if (cp) { const k = cp.dataset.albComp, igual = k + anoNum(a); vai(D.anos[igual] ? igual : ultimo(k)); }
     else if (ev.target.closest("[data-alb-escolhe]")) corpo.querySelector(".alb-nav").scrollIntoView({ behavior: "smooth", block: "start" });
@@ -687,7 +699,7 @@ async function abreSelo(id) {
   const ok = x.n >= x.meta, l = ok ? [] : x.itens.slice().sort((p, q) => q.ano - p.ano), umaSo = new Set(l.map(i => i.slug)).size === 1, d0 = $("#albDlg"), rol = d0 && d0.open && d0.querySelector(".selo-itens") ? d0.querySelector(".selo-itens").scrollTop : 0;
   const d = albJanela(`<div class="alb-sl" data-id="${id}" style="--sc:${x.cor}">${seloSVG(x)}<h3>${x.nome}</h3><p>${x.desc}</p>
     <i class="sl-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${ok ? "Selo conquistado!" : `${x.n} de ${x.meta}`}</small>
-    ${l.length ? `<p class="selo-dica">Toque nos que você já viu:</p><div class="selo-itens">${l.map(i => `<button type="button" data-vi-sel="${esc(i.slug)}|${esc(i.a)}" aria-pressed="${viDe(i.slug, i.a).has(i.a)}">${umaSo ? "" : `${esc(D.nome(i.slug, i.a))} `}<small>${anoNum(i.a)}${umaSo && compIdx(i.a) ? " · acesso" : ""}</small></button>`).join("")}</div>` : ok ? "" : `<div class="alb-bts"><a class="pill solid" href="#/album">Colar figurinhas</a></div>`}</div>`);
+    ${l.length ? `<p class="selo-dica">Toque nos que você já viu:</p><div class="selo-itens">${l.map(i => `<button type="button" data-vi-sel="${esc(i.slug)}|${esc(i.a)}" aria-pressed="${viDe(i.slug, i.a).has(i.a)}">${umaSo ? "" : `${esc(D.nome(i.slug, i.a))} `}<small>${anoNum(i.a)}${umaSo && compIdx(i.a) ? " · acesso" : ""}</small></button>`).join("")}</div>` : ok ? "" : `<div class="alb-bts"><a class="pill solid" href="#/album${seloGrupo(id) === "sp" || id !== "bolha" && seloGrupo(id) === "escola" && (minhaEscola() || {}).sp ? "/sp" : seloGrupo(id) === "geral" ? "" : "/rj"}">Colar figurinhas</a></div>`}</div>`);
   if (rol) d.querySelector(".selo-itens").scrollTop = rol;
 }
 document.addEventListener("click", async ev => {
