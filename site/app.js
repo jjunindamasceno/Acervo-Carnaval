@@ -637,7 +637,7 @@ async function renderAlbum(sub) {
     const at = tr.querySelector("[aria-current]"), alvo = at.offsetLeft + at.offsetWidth / 2 - tr.clientWidth / 2;
     if (Math.abs(tr.scrollLeft - alvo) > 3) { const perto = tr.dataset.ok && Math.abs(tr.scrollLeft - alvo) < 900 && !matchMedia("(prefers-reduced-motion:reduce)").matches; calada = Date.now() + (perto ? 700 : 200); tr.scrollTo({ left: alvo, behavior: perto ? "smooth" : "instant" }); }
     tr.dataset.ok = 1;
-    const l = [...tr.children], k = l.indexOf(at); box.querySelector("[data-p='-1']").disabled = !k; box.querySelector("[data-p='1']").disabled = k === l.length - 1;
+    const l = [...tr.children], k = l.indexOf(at); box.querySelector("[data-passo='-1']").disabled = !k; box.querySelector("[data-passo='1']").disabled = k === l.length - 1;
   };
   const passo = d => { const b = corpo.querySelector(".alb-anos [aria-current]"), v = b && (d < 0 ? b.previousElementSibling : b.nextElementSibling); if (v) vai(v.dataset.albAno); };
   const ligaBarra = () => {
@@ -682,7 +682,7 @@ async function renderAlbum(sub) {
   const estante = () => { corpo.innerHTML = `<div class="estante">${["rj", "sp"].map(c => albCapa(D, c, "a", `href="#/album/${c}"`)).join("")}</div>`; };
   if (aba === "paginas" && !cid) estante();
   else if (aba === "paginas") {
-    corpo.innerHTML = `<div class="pt-cx"></div><nav class="alb-anos" aria-label="Anos"><button type="button" data-p="-1" aria-label="Ano anterior">‹</button><div></div><button type="button" data-p="1" aria-label="Próximo ano">›</button></nav><p class="pt-pe"></p>`;
+    corpo.innerHTML = `<div class="pt-cx"></div><nav class="alb-anos" aria-label="Anos"><button type="button" data-passo="-1" aria-label="Ano anterior">‹</button><div></div><button type="button" data-passo="1" aria-label="Próximo ano">›</button></nav><p class="pt-pe"></p>`;
     ligaBarra();
     nav(); await pagina();
     /* arrastar para o lado troca o ano */
@@ -705,7 +705,7 @@ async function renderAlbum(sub) {
     const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on), [data-alb-todas]");
     if (ev.target.closest("[data-alb-share]")) return albCompartilha(D, cid && aba === "paginas" ? a : null);
     if (cp) { const k = cp.dataset.albComp, igual = k + anoNum(a); vai(D.anos[igual] ? igual : ultimo(k)); }
-    else if (ev.target.closest("[data-p]")) passo(+ev.target.closest("[data-p]").dataset.p);
+    else if (ev.target.closest("[data-passo]")) passo(+ev.target.closest("[data-passo]").dataset.passo);
     else if (an) vai(an.dataset.albAno);
     /* toque rápido não cola: só avisa; teclado e leitor de tela (clique sem ponteiro) colam direto */
     else if (f) { if (ev.detail === 0) await cola(f); else dicaSegura(f); }
