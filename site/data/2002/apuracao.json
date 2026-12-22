@@ -1,5 +1,5 @@
 {
- "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2002\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo.",
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2002\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo. Nota de Unidos do Viradouro em Conjunto corrigida pelo mapa do Galeria do Samba (https://galeriadosamba.com.br/carnaval/2002/notas/), com o qual a soma fecha com o resultado oficial.",
  "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2002",
  "mapaNome": "Wikipédia, mapa de notas",
  "quesitos": [
@@ -396,7 +396,7 @@
      10.0
     ],
     [
-     9.5,
+     9.8,
      9.4,
      10.0,
      9.5
@@ -437,7 +437,7 @@
     39.7,
     39.4,
     39.3,
-    38.4,
+    38.7,
     38.6,
     38.7,
     40.0,
@@ -449,8 +449,7 @@
    "posicao": 5,
    "extras": [
     0.0
-   ],
-   "ajuste": 0.3
+   ]
   },
   "salgueiro": {
    "notas": [
@@ -1211,5 +1210,100 @@
   "Penalizações"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos do Viradouro. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "julgadores": [
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Ilclemar Nunes",
+    "Tito Canha",
+    "Beatriz Badejo",
+    "Vera Aragão"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Aníbal La Valle",
+    "Rafael David",
+    "Mário Cardoso",
+    "João Vlamir"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Dulce Tupy",
+    "Carla Roberto",
+    "Suelly Stambowsky",
+    "Sônia Gallo"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Lúcia Ribas",
+    "Ana Bernacchi",
+    "Maurício Salgueiro",
+    "Amaury Chaves"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Regina Gomes de Oliveira",
+    "Sulamita Trzcina",
+    "Ricardo Rizzo",
+    "Wilson Martinês"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Orpheu Silva Souza",
+    "Luiz Antônio Araújo",
+    "Clécio Quesado",
+    "Liana Toledo"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Luiz Eduardo Resende",
+    "Otoniel Serra",
+    "Carlos Pousa",
+    "Marília Ferolla"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Célia Souto",
+    "Nilton da Silva",
+    "José Carlos Costa",
+    "Helenice Brito"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Nely Fragoso",
+    "Eri Galvão",
+    "Rui Maurity",
+    "Sidney Lobo"
+   ]
+  ],
+  [
+   "Bateria",
+   [
+    "Cláudio Luiz Matheus",
+    "Ivan Paulo",
+    "Luiz Carlos Reis",
+    "Mário Jorge Bruno"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/2002/notas/"
+ ]
 }

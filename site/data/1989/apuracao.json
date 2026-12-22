@@ -1382,5 +1382,91 @@
   "Dispersão"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para São Clemente. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para São Clemente. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Téo Lima",
+    "Cláudio Luiz Matheus",
+    "Luiz Carlos Torquato Neto"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Hilton Prado",
+    "Eri Galvão",
+    "João Máximo"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Glaucemira Maximiniana",
+    "Djanira Rosário",
+    "Walter Lopes de Carvalho"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Luiz Eduardo Resende",
+    "Joel Rufino dos Santos",
+    "Cláudio Cunha"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Regina Gomes de Oliveira",
+    "Mário Cardoso",
+    "Pedro Ângelo"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Rogério Fróes",
+    "Sebastião José de Oliveira",
+    "Pedro Arídio"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Paulo Coelho",
+    "Marcelo Silva",
+    "Suely Stambovsky"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Orlando Miranda de Carvalho",
+    "Aníbal Sa Valle",
+    "Maria Elisa Proença"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Beatriz Ribeiro Badejo",
+    "Ilclemar Nunes",
+    "Carlos Wilson"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Henrique M. de Carvalho",
+    "Ricardo Rizzo",
+    "Lula Vieira"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1989/notas/"
+ ]
 }

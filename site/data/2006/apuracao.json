@@ -1211,5 +1211,101 @@
   "Penalizações"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Mocidade Independente de Padre Miguel. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Mocidade Independente de Padre Miguel. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Cláudio Luiz Matheus",
+    "Jorge Simas",
+    "Geraldo Vesper",
+    "William Jr."
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Luiz Antônio Araújo",
+    "Clécio Quesado",
+    "Liana Barcelos",
+    "Orpheu de Souza"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Tito Canha",
+    "Mirene Silva Militão",
+    "Ilclemar Nunes",
+    "Beatriz Badejo"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Daisy Guimarães",
+    "Lula Vieira",
+    "Jayme Darriba",
+    "Wilson Martinez"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Nilton Rodrigues",
+    "José Roberto Brandão",
+    "Célia Souto",
+    "Benvindo Siqueira"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "João Vlamir",
+    "Paulo César Moratto",
+    "Raphael David",
+    "Maria Luiza Noronha"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Luiz Eduardo Resende",
+    "Carlos Pousa",
+    "Salete Lisboa",
+    "Regina Lima"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Drica Lucena",
+    "Irene Orazen",
+    "Ricardo Cavalcanti",
+    "Regina Oliva"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Sergio Martinolli",
+    "Cris Moura",
+    "Luis Carlos Correa",
+    "Helenise Guimarães"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Rui Maurity",
+    "Eri Galvão",
+    "Marta Macedo",
+    "Marcelo Rodrigues"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/2006/notas/"
+ ]
 }

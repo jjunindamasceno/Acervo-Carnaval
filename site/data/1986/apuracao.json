@@ -1027,5 +1027,81 @@
   "Início de desfile"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para União da Ilha do Governador, Acadêmicos do Salgueiro. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para União da Ilha do Governador, Acadêmicos do Salgueiro. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Sócrates",
+    "Sérgio Ricardo"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Iara Vargas",
+    "Caribé da Rocha"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Edialeda Nascimento",
+    "Milton Gonçalves"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Leon Hirshman",
+    "Maria Luíza Libranti"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Fernando Bicudo",
+    "Paulo Casé"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Alan Caruso",
+    "Alberto Chaves"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Fernanda Colagrossi",
+    "Maria Helena Guinle"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Frederico de Moraes",
+    "Ângela Gutierrez"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Berta Rosanova",
+    "Lélia Gonzalez"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Adriano de Aquino",
+    "Tereza Gugerlian"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1986/notas/"
+ ]
 }

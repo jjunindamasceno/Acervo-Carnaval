@@ -1,5 +1,5 @@
 {
- "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1993\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo.",
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1993\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo. Nota de Beija-Flor de Nilópolis em Comissão de Frente corrigida pelo mapa do Galeria do Samba (https://galeriadosamba.com.br/carnaval/1993/notas/), com o qual a soma fecha com o resultado oficial.",
  "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1993",
  "mapaNome": "Wikipédia, mapa de notas",
  "quesitos": [
@@ -230,7 +230,7 @@
     [
      10.0,
      9.0,
-     8.5
+     9.5
     ],
     [
      10.0,
@@ -247,7 +247,7 @@
     29.5,
     29.0,
     29.0,
-    27.5,
+    28.5,
     30.0
    ],
    "penalidade": 0.0,
@@ -255,8 +255,7 @@
    "posicao": 3,
    "extras": [
     1.0
-   ],
-   "ajuste": 1.0
+   ]
   },
   "mocidade": {
    "notas": [
@@ -1072,5 +1071,91 @@
   "Bonificações"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Portela, Beija-Flor de Nilópolis. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Portela. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Luiz Carlos Reis",
+    "Cláudio Luiz Matheus",
+    "Ivan Paulo"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Fernanda de Tolda",
+    "Dulce Tupy",
+    "Eri Galvão"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Rivaldo Santos",
+    "Joãosinho Athayde",
+    "Denira Rosário"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Lula Vieira",
+    "Joel Rufino dos Santos",
+    "Carlos Pousa"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Pedro Arídio",
+    "Sebastião José de Oliveira",
+    "Thilmar Jorge Barqueiro"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Heloísa Marques",
+    "Ricardo Rizzo",
+    "Aderbal Freire Júnior"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Amaury Sebastião Chaves",
+    "Adriana Filardis",
+    "Ana Bernacchi"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Leda Bastos",
+    "Catarina Guedes",
+    "Suely Stambovsky"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Orlando Miranda de Carvalho",
+    "Raphael David dos Santos",
+    "Aníbal La Valle"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Ilclemar Nunes",
+    "Tito Canha",
+    "Roberto Roney"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1993/notas/"
+ ]
 }

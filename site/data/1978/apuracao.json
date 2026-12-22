@@ -637,5 +637,73 @@
   "Cronometragem"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para União da Ilha do Governador. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para União da Ilha do Governador. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Mario Bruno Manzolillo",
+    "Geraldinho Carneiro"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Ari Vasconcelos",
+    "Lourival Faissal"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "George André",
+    "Newton Cavalcanti"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Ana Maria King",
+    "Sônia Estrela"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Armando Nesi"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Bráulio Pedroso",
+    "Paulo César Sarraceni"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Ferdy Carneiro",
+    "José Paixão"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Adilson Prado",
+    "Germano Blum"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Luís Lima",
+    "Alberto Reis"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1978/notas/"
+ ]
 }

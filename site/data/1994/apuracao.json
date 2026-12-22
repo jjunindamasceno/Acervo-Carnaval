@@ -1235,5 +1235,91 @@
   "Penalizações"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos da Ponte, Império Serrano. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos da Ponte, Império Serrano. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Tito Canha",
+    "Irene Orazen",
+    "Emanuel Brasil"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Lola Salles",
+    "Raphael David dos Santos",
+    "Cláudia Costa"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Helô Amado",
+    "Glória Pires Rabelo",
+    "Elisabeth Nahid"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Fernando A. Santos",
+    "Adriana Ferreira",
+    "Maurício Salgueiro"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Marilena Abirached",
+    "Ricardo Rizzo",
+    "José Renato Sales"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "J. Flávio de Barros",
+    "Bárbara Heliodora",
+    "Renato Ferrari"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Lula Vieira",
+    "André Lázaro",
+    "Carlos Pousa"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Luiz Felipe Ferreira",
+    "Joãozinho Ataíde",
+    "Orlei Gonçalves"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Rui Maurity",
+    "Joel Rufino dos Santos",
+    "Eri Galvão"
+   ]
+  ],
+  [
+   "Bateria",
+   [
+    "Téo Lima",
+    "Tom da Bahia",
+    "Sérgio Coelho"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1994/notas/"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1992\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo.",
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1992\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo. Nota de Caprichosos de Pilares em Fantasias corrigida pelo mapa do Galeria do Samba (https://galeriadosamba.com.br/carnaval/1992/notas/), com o qual a soma fecha com o resultado oficial.",
  "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1992",
  "mapaNome": "Wikipédia, mapa de notas",
  "quesitos": [
@@ -811,7 +811,7 @@
     [
      9.5,
      9.5,
-     9.5
+     8.5
     ],
     [
      9.5,
@@ -832,7 +832,7 @@
     29.0,
     27.5,
     26.5,
-    28.5,
+    27.5,
     27.0,
     26.5
    ],
@@ -842,8 +842,7 @@
    "extras": [
     1.0,
     0.0
-   ],
-   "ajuste": -1.0
+   ]
   },
   "vila-isabel": {
    "notas": [
@@ -1160,5 +1159,90 @@
   "Penalizações"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Caprichosos de Pilares. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Cláudio Luiz Matheus",
+    "Luiz Carlos Reis",
+    "Téo Lima"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Dulce Tupy",
+    "Fernanda de Tolda",
+    "Rui Maurity"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Hélio Capucchi",
+    "Benvindo Siqueira",
+    "Denira Rosário"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Otoniel Serra",
+    "Ana Bernacchi",
+    "Carlos Pousa"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Pedro Arídio",
+    "Sebastião José de Oliveira",
+    "José Reginaldo Bastos"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Mário Cardoso",
+    "Regina Gomes de Oliveira",
+    "Aderbal Freire Júnior"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Amaury Sebastião Chaves",
+    "Henrique M. de Carvalho",
+    "Juciê Mendes"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Leda Bastos",
+    "Nancy Serves",
+    "Suely Stambovsky"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Orlando Miranda",
+    "Mirian Glória de Castro",
+    "Maria Elisa Proença"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Ilclemar Nunes",
+    "Marly Leal",
+    "Roberto Roney"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1992/notas/"
+ ]
 }

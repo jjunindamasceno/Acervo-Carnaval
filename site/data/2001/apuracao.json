@@ -1,5 +1,5 @@
 {
- "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2001\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo.",
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2001\" (mapa de notas por julgador, seção Grupo Especial); totais conferidos com a classificação do acervo. Nota de Caprichosos de Pilares em Samba-Enredo corrigida pelo mapa do Galeria do Samba (https://galeriadosamba.com.br/carnaval/2001/notas/), com o qual a soma fecha com o resultado oficial.",
  "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2001",
  "mapaNome": "Wikipédia, mapa de notas",
  "quesitos": [
@@ -880,7 +880,7 @@
     [
      9.5,
      9.0,
-     10.0
+     8.5
     ],
     [
      10.0,
@@ -897,7 +897,7 @@
     28.5,
     27.5,
     26.5,
-    28.5,
+    27.0,
     28.5
    ],
    "penalidade": 0.0,
@@ -905,8 +905,7 @@
    "posicao": 12,
    "extras": [
     0.0
-   ],
-   "ajuste": -1.5
+   ]
   },
   "uniao-da-ilha": {
    "notas": [
@@ -1073,5 +1072,91 @@
   "Penalizações"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Portela, Caprichosos de Pilares, Acadêmicos do Grande Rio. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Acadêmicos do Grande Rio, Portela. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Marly Leal",
+    "Vera Sanches Aragão",
+    "Ana Quevedo"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Aníbal La Valle",
+    "Maysa Chebabi",
+    "Mário Cardoso"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Sônia Gallo",
+    "Márcia Barroso do Amaral",
+    "Nina Rita de Souza Farah"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Vera Beatriz Saver Rupp",
+    "Rogério Kato",
+    "José Eduardo Walsh Ferreira"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Gérson de Arruda Ribeiro",
+    "Áurea Regina de Oliveira Coelho",
+    "Harnson Silveira"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Aderbal Freire Filho",
+    "Guilherme Fiúza",
+    "Eurico Antônio Calvente"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Otoniel Serra",
+    "Marília Reis Ferolla",
+    "Sandro Resende Mussi"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Carlos César Cardoso",
+    "Elenice Fernandes de Britto",
+    "Roberto Horcades"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Rui Maurity",
+    "Sidney Lobo Vianna",
+    "Fred Góes"
+   ]
+  ],
+  [
+   "Bateria",
+   [
+    "Mário Jorge Bruno",
+    "Luis Carlos Torquato Reis",
+    "Maestro Ivan Paulo"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/2001/notas/"
+ ]
 }

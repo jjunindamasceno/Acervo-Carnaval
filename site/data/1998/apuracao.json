@@ -1191,5 +1191,101 @@
   "porto-da-pedra": "Unidos do Porto da Pedra"
  },
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Tradição. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Tradição. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Angêla Cristina Diniz Bonisolo",
+    "Elizabeth Placereani",
+    "Luiz Felipe Ferreira",
+    "Rita de Cássia Costa",
+    "Vera Maria Aragão"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Naun Moisés Ajhaenblat",
+    "Larissa Cardoso Peres Elias",
+    "Fernando de Almeida",
+    "Maria Elisa Proença",
+    "Marcus Antônio Mendes de Miranda"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Cláudia Bertoche",
+    "Maria Magdalena Bicalho",
+    "Lúcia Reis",
+    "Lilian Mussi Nascimento",
+    "Marta Maria Leal"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Marco Antônio Khair",
+    "Marli Crespo",
+    "Maria do Carmo Ferreira",
+    "Jaime Vieira Sampaio",
+    "Gláucia Miscow"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "José de Jesus Louzeiro",
+    "Mario Bruno Manzolillo",
+    "Carlos Eduardo Novaes",
+    "Antônio Idaló Neto",
+    "Cezar Teixeira Honorato"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Cid Maurício Coeli",
+    "Luís Eduardo Lima",
+    "Jaqueline Campos",
+    "Miriam Magalhães Rocha",
+    "Maurren Drummond"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Miguel José Gonçalves",
+    "Roberto Horcades",
+    "Mariza Estrella Fonseca",
+    "José Renato Baptista",
+    "Luiz Ramos de Oliveira"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Sidney Lobo",
+    "Antônio S. Mendonça",
+    "Antônio Cyro da Costa",
+    "Olney S. Cunha",
+    "Marcílio Rodrigues"
+   ]
+  ],
+  [
+   "Bateria",
+   [
+    "Ricardo Barbieri Durão",
+    "Roberto Scarambone",
+    "Wilson das Neves",
+    "Luiz Antônio Paiva",
+    "Manoel Mello"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1998/notas/"
+ ]
 }

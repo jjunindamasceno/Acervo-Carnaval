@@ -519,5 +519,65 @@
   "Cronometragem"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Estação Primeira de Mangueira. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Estação Primeira de Mangueira. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "julgadores": [
+  [
+   "Bateria",
+   [
+    "Jonas Travassos"
+   ]
+  ],
+  [
+   "Harmonia",
+   [
+    "Adhemar Nóbrega"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Lourival Faissal"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Marilene Ballardi"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "Nelly Laporte"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Adelson Prado"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Neuza Fernandes"
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Germano Blum"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "Sátiro Marques"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/1979/notas/"
+ ]
 }

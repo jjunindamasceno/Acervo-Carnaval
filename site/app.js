@@ -1525,7 +1525,7 @@ function resultadoHTML(ap0, idx, fotos) {
     return [lo];
   };
   const extenso = ["", "uma", "duas", "três", "quatro", "cinco"];
-  const legenda = ap0.soTotais ? "Cada coluna traz a soma das notas do quesito; a fonte não publica a nota de cada julgador." : regra === "soma" ? `Neste ano ${nj === 2 ? "as duas" : `todas as ${extenso[nj]}`} notas de cada quesito eram somadas, sem descarte.`
+  const legenda = ap0.soTotais ? "Cada coluna traz a soma das notas do quesito; a fonte não publica a nota de cada julgador." : regra === "soma" && nj === 1 ? "Neste ano cada quesito teve um único julgador, e as notas eram somadas sem descarte." : regra === "soma" ? `Neste ano ${nj === 2 ? "as duas" : `todas as ${extenso[nj]}`} notas de cada quesito eram somadas, sem descarte.`
     : regra === "descarte2" ? `<span class="desc-ex">9,8</span> notas descartadas: em cada quesito, a maior e a menor das ${extenso[nj]} notas saem e as outras três são somadas.`
     : `<span class="desc-ex">9,8</span> nota descartada: em cada quesito, a menor das ${extenso[nj]} notas sai e as outras são somadas. Quando há notas iguais, só uma delas é descartada.`;
   const fmtNota = (v) => Number.isInteger(v) ? String(v) : v.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
@@ -1549,7 +1549,12 @@ function resultadoHTML(ap0, idx, fotos) {
       <summary><span class="sub-tit"><strong>Tabela</strong><span>${ap0.soTotais ? "Soma de cada quesito, por escola" : `As ${nNotas} notas de cada escola`}</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
       <div class="sub-corpo">${tabela}</div>
     </details>
-    ${ap.porDia ? "" : `<h3 class="sub-h">Gráfico</h3>
+    ${ap0.julgadores ? `<details class="sub">
+      <summary><span class="sub-tit"><strong>Julgadores</strong><span>Quem julgou cada quesito</span></span><span class="sub-chev" aria-hidden="true"></span></summary>
+      <div class="sub-corpo"><dl class="julg">${ap0.julgadores.map(([q, ns]) => `<div><dt>${esc(q)}</dt><dd>${ns.map(esc).join(", ")}</dd></div>`).join("")}</dl>
+      <p class="notas-leg">Nomes: <a href="${esc(ap0.julgadoresFonte[1])}" target="_blank" rel="noopener">${esc(ap0.julgadoresFonte[0])}</a>.</p></div>
+    </details>` : ""}
+    ${ap0.semOrdem ? `<p class="notas-leg">Sem gráfico: a fonte não informa a ordem em que os quesitos foram lidos.</p>` : ap.porDia ? "" : `<h3 class="sub-h">Gráfico</h3>
     <p class="small-lead">Posição de cada escola depois de cada quesito lido, na ordem da leitura. Toque numa escola para destacar a trajetória dela.</p>
     <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${nq}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
     <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>

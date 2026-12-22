@@ -1,5 +1,5 @@
 {
- "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2015\" (mapa de notas por julgador, seção Serie A); totais conferidos com a classificação do acervo.",
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2015\" (mapa de notas por julgador, seção Serie A); totais conferidos com a classificação do acervo. Nota de Em Cima da Hora em Harmonia corrigida pelo mapa do Galeria do Samba (https://galeriadosamba.com.br/carnaval/2015/notas/), com o qual a soma fecha com o resultado oficial.",
  "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2015",
  "mapaNome": "Wikipédia, mapa de notas",
  "quesitos": [
@@ -1193,7 +1193,7 @@
    "notas": [
     [
      9.8,
-     9.8,
+     9.6,
      9.7,
      9.7
     ],
@@ -1253,7 +1253,7 @@
     ]
    ],
    "totais": [
-    29.3,
+    29.2,
     29.4,
     28.3,
     28.8,
@@ -1269,8 +1269,7 @@
    "posicao": 15,
    "extras": [
     -1.6
-   ],
-   "ajuste": -0.1
+   ]
   }
  },
  "nomes": {
@@ -1294,5 +1293,100 @@
   "Penalizações"
  ],
  "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Em Cima da Hora. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "julgadores": [
+  [
+   "Harmonia",
+   [
+    "Edvan Moraes",
+    "Ruy de Oliveira",
+    "Monique Aragão",
+    "Sidnei Martins Dantas"
+   ]
+  ],
+  [
+   "Mestre-Sala e Porta-Bandeira",
+   [
+    "Paulo Rodrigues",
+    "Vera Aragão",
+    "Ilclemar Nunes",
+    "Paula Isnard de Maracajá"
+   ]
+  ],
+  [
+   "Enredo",
+   [
+    "Mônica da Costa",
+    "Pérsio Gomyde Brasil",
+    "Flávio Freire Xavier",
+    "Valmir Aleixo Ferreira"
+   ]
+  ],
+  [
+   "Evolução",
+   [
+    "José Cristino Vieira dos Reis",
+    "Kátia Verônica Andrade",
+    "Ana Ferreira",
+    "Paulo Melgaço"
+   ]
+  ],
+  [
+   "Fantasias",
+   [
+    "Patrícia Vieira Carneiro",
+    "Irene Orazen",
+    "Ana Cristina M. Peixoto",
+    "Fernanda Donetto Guedes"
+   ]
+  ],
+  [
+   "Samba-Enredo",
+   [
+    "Lilia Gutman Paranhos",
+    "André Gimenes",
+    "Mária Amélia Martins",
+    "Marcelo Rodrigues"
+   ]
+  ],
+  [
+   "Bateria",
+   [
+    "Sérgio Naidin",
+    "David Bispo",
+    "Nelson Pestana",
+    "Luís Carlos \"Meu Bom\""
+   ]
+  ],
+  [
+   "Comissão de Frente",
+   [
+    "Zé Helou",
+    "Rafaela Riveiro Ribeiro",
+    "Pedro Augusto de Souza Pires",
+    "Toni Rodrigues"
+   ]
+  ],
+  [
+   "Conjunto",
+   [
+    "Levi Cintra",
+    "Malu Cotrim",
+    "Wilson Martinez",
+    "Luiz Strauss"
+   ]
+  ],
+  [
+   "Alegorias e Adereços",
+   [
+    "José Maurício Tavares",
+    "José Antonio Rodrigues",
+    "Liana Brazil",
+    "Rebeca Kaiser"
+   ]
+  ]
+ ],
+ "julgadoresFonte": [
+  "Galeria do Samba",
+  "https://galeriadosamba.com.br/carnaval/2015/notas/"
+ ]
 }

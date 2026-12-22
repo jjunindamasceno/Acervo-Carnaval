@@ -1303,3 +1303,4 @@ html,body{overflow-x:clip}
 .ins-cx .pill{width:100%;justify-content:center;min-height:46px}
 /* no celular, "Página na Wikipédia" vira só "Wikipédia" para caber no botão */
 @media (max-width:420px){.acoes-topo .pg{display:none}}
+.julg{margin:0;display:grid;gap:.7rem}.julg dt{font-weight:600;font-size:.85rem}.julg dd{margin:.1rem 0 0;font-size:.9rem;line-height:1.45;opacity:.85}

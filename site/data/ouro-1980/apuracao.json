@@ -1,0 +1,599 @@
+{
+ "_fonte": "Notas: Galeria do Samba, \"Carnaval de 1980 - Notas\" (Grupo 1B); totais conferidos com a classificação do acervo.",
+ "mapa": "https://galeriadosamba.com.br/carnaval/1980/notas/",
+ "mapaNome": "Galeria do Samba, mapa de notas",
+ "quesitos": [
+  "Alegorias e Adereços",
+  "Bateria",
+  "Conjunto",
+  "Enredo",
+  "Evolução",
+  "Fantasias",
+  "Harmonia",
+  "Samba-Enredo"
+ ],
+ "curtos": [
+  "Alegorias",
+  "Bateria",
+  "Conjunto",
+  "Enredo",
+  "Evolução",
+  "Fantasias",
+  "Harmonia",
+  "Samba"
+ ],
+ "desempate": [
+  7,
+  6,
+  5,
+  4,
+  3,
+  2,
+  1,
+  0
+ ],
+ "jurados": 1,
+ "regra": "soma",
+ "extras": [
+  "Concentração e Início de Desfile",
+  "Cronometragem"
+ ],
+ "escolas": {
+  "unidos-da-tijuca": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     9.0
+    ],
+    [
+     21.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    9.0,
+    21.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 95.0,
+   "posicao": 1,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "arranco": {
+   "notas": [
+    [
+     4.0
+    ],
+    [
+     10.0
+    ],
+    [
+     20.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     9.0
+    ]
+   ],
+   "totais": [
+    4.0,
+    10.0,
+    20.0,
+    9.0,
+    10.0,
+    10.0,
+    8.0,
+    9.0
+   ],
+   "penalidade": 0.0,
+   "total": 90.0,
+   "posicao": 2,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "lins-imperial": {
+   "notas": [
+    [
+     3.0
+    ],
+    [
+     10.0
+    ],
+    [
+     17.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ]
+   ],
+   "totais": [
+    3.0,
+    10.0,
+    17.0,
+    10.0,
+    8.0,
+    10.0,
+    10.0,
+    9.0
+   ],
+   "penalidade": 0.0,
+   "total": 87.0,
+   "posicao": 3,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "imperio-da-tijuca": {
+   "notas": [
+    [
+     3.0
+    ],
+    [
+     9.0
+    ],
+    [
+     17.0
+    ],
+    [
+     10.0
+    ],
+    [
+     6.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ]
+   ],
+   "totais": [
+    3.0,
+    9.0,
+    17.0,
+    10.0,
+    6.0,
+    10.0,
+    9.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 84.0,
+   "posicao": 4,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "arrastao-de-cascadura": {
+   "notas": [
+    [
+     4.0
+    ],
+    [
+     9.0
+    ],
+    [
+     16.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     10.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    4.0,
+    9.0,
+    16.0,
+    9.0,
+    10.0,
+    9.0,
+    10.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 84.0,
+   "posicao": 4,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "caprichosos-de-pilares": {
+   "notas": [
+    [
+     5.0
+    ],
+    [
+     10.0
+    ],
+    [
+     16.0
+    ],
+    [
+     9.0
+    ],
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    5.0,
+    10.0,
+    16.0,
+    9.0,
+    9.0,
+    8.0,
+    7.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 81.0,
+   "posicao": 5,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-de-bangu": {
+   "notas": [
+    [
+     4.0
+    ],
+    [
+     8.0
+    ],
+    [
+     15.0
+    ],
+    [
+     9.0
+    ],
+    [
+     8.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ]
+   ],
+   "totais": [
+    4.0,
+    8.0,
+    15.0,
+    9.0,
+    8.0,
+    10.0,
+    8.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 80.0,
+   "posicao": 6,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-do-cabucu": {
+   "notas": [
+    [
+     3.0
+    ],
+    [
+     9.0
+    ],
+    [
+     15.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    3.0,
+    9.0,
+    15.0,
+    10.0,
+    8.0,
+    8.0,
+    8.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 78.0,
+   "posicao": 7,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "imperio-do-maranga": {
+   "notas": [
+    [
+     2.0
+    ],
+    [
+     10.0
+    ],
+    [
+     14.0
+    ],
+    [
+     10.0
+    ],
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     8.0
+    ]
+   ],
+   "totais": [
+    2.0,
+    10.0,
+    14.0,
+    10.0,
+    9.0,
+    7.0,
+    8.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 78.0,
+   "posicao": 7,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-de-lucas": {
+   "notas": [
+    [
+     4.0
+    ],
+    [
+     8.0
+    ],
+    [
+     15.0
+    ],
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     10.0
+    ],
+    [
+     8.0
+    ],
+    [
+     6.0
+    ]
+   ],
+   "totais": [
+    4.0,
+    8.0,
+    15.0,
+    9.0,
+    7.0,
+    10.0,
+    8.0,
+    6.0
+   ],
+   "penalidade": 0.0,
+   "total": 77.0,
+   "posicao": 8,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "sao-clemente": {
+   "notas": [
+    [
+     3.0
+    ],
+    [
+     7.0
+    ],
+    [
+     13.0
+    ],
+    [
+     9.0
+    ],
+    [
+     9.0
+    ],
+    [
+     7.0
+    ],
+    [
+     9.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    3.0,
+    7.0,
+    13.0,
+    9.0,
+    9.0,
+    7.0,
+    9.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 74.0,
+   "posicao": 9,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-da-ponte": {
+   "notas": [
+    [
+     2.0
+    ],
+    [
+     10.0
+    ],
+    [
+     11.0
+    ],
+    [
+     10.0
+    ],
+    [
+     7.0
+    ],
+    [
+     8.0
+    ],
+    [
+     7.0
+    ],
+    [
+     7.0
+    ]
+   ],
+   "totais": [
+    2.0,
+    10.0,
+    11.0,
+    10.0,
+    7.0,
+    8.0,
+    7.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 72.0,
+   "posicao": 10,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  }
+ },
+ "nomes": {
+  "unidos-da-tijuca": "Unidos da Tijuca",
+  "arranco": "Arranco",
+  "lins-imperial": "Lins Imperial",
+  "imperio-da-tijuca": "Império da Tijuca",
+  "arrastao-de-cascadura": "Arrastão de Cascadura",
+  "caprichosos-de-pilares": "Caprichosos de Pilares",
+  "unidos-de-bangu": "Unidos de Bangu",
+  "unidos-do-cabucu": "Unidos do Cabuçu",
+  "imperio-do-maranga": "Império do Marangá",
+  "unidos-de-lucas": "Unidos de Lucas",
+  "sao-clemente": "São Clemente",
+  "unidos-da-ponte": "Unidos da Ponte"
+ },
+ "rebaixadas": [],
+ "semOrdem": true
+}
