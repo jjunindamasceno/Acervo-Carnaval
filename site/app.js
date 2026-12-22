@@ -349,7 +349,7 @@ async function renderLanding(anos) {
   </section>
   ${cd}
   <button type="button" class="busca-ini" onclick="document.getElementById('searchBtn').click()">${ICO_LUPA}<span>Busque escola, enredo, ano ou samba…</span></button>
-  <section class="hoje" hidden></section>
+  <section class="hoje-hist" hidden></section>
   ${cartaoInstalar()}
   ${ult}
   <h2 class="label inicio-sec">Explore</h2>
@@ -522,7 +522,7 @@ function toastSelo(x) {
 calculaSelos().then(S => { selosAntes = new Set(S.filter(x => x.n >= x.meta).map(x => x.id)); }).catch(() => {});
 /* ---------- hoje na história do carnaval ---------- */
 async function hojeNaHistoria() {
-  const box = document.querySelector(".hoje"); if (!box) return;
+  const box = document.querySelector(".hoje-hist"); if (!box) return;
   const h = await getJSON("data/hoje.json").catch(() => null); if (!h) return;
   const agora = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
   const md = d => `${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
