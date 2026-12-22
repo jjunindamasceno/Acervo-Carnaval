@@ -118,6 +118,7 @@ async function route() {
     else if (parts[0] === "carnavalesco" || parts[0] === "presidente" || parts[0] === "interprete") await (parts[1] ? renderPessoa(parts[0], parts[1], parts[2], parts[3] === "sp") : renderPessoas(parts[0]));
     else if (parts[0] === "estatisticas") await renderEstatisticas();
     else if (parts[0] === "duelo") await renderDuelo(parts[1], parts[2], parts[3]);
+    else if (parts[0] === "album") await renderAlbum(parts[1]);
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
     else if (parts[0] === "meus-dados") { await renderLanding(anos); const b = document.querySelector(".foot-dados"); if (b) { b.open = true; b.scrollIntoView(); } }
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
@@ -140,10 +141,10 @@ async function route() {
   if (yVolta) requestAnimationFrame(() => window.scrollTo(0, yVolta));
   setTimeout(() => { roteando = false; document.documentElement.style.scrollBehavior = ""; }, 400);
 }
-document.addEventListener("click", async ev => {  /* selos: marcar pelo próprio selo ou pelo álbum da Minha escola */
-  const b = ev.target.closest(".minha-selos [data-vi-sel], .minha-album [data-vi]"); if (!b) return;
-  if (b.dataset.viSel) { const [sl, a] = b.dataset.viSel.split("|"); b.setAttribute("aria-pressed", viMarca(sl, a)); }
-  await avisaSelos(); if (window.__pintaSelos) window.__pintaSelos();
+document.addEventListener("click", async ev => {  /* marcar pela janela do selo ou pelos anos da Minha escola */
+  const b = ev.target.closest("[data-vi-sel], .minha-album [data-vi]"); if (!b) return;
+  let sl, a; if (b.dataset.viSel) { [sl, a] = b.dataset.viSel.split("|"); viMarca(sl, a); const x = b.closest("[data-id]"); if (x) await abreSelo(x.dataset.id); }
+  if (window.__pintaSelos) await window.__pintaSelos(sl, a); await avisaSelos();
 });
 document.addEventListener("click", ev => {
   const b = ev.target.closest("[data-vi-des]"); if (!b) return;
@@ -383,6 +384,13 @@ async function renderLanding(anos) {
       <span class="arrow" aria-hidden="true">→</span>
     </div>`).join("")}
   </section>
+  <h2 class="label inicio-sec acad-sec">Coleção</h2>
+  <section class="cidades academia-entrada album-entrada">
+    <a class="cidade-row" href="#/album" style="--cc:#c8102e">
+      <span class="cid-txt"><span class="cid-nome">Meu álbum</span><span class="cid-comps"><span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span></span></span>
+      <span class="alb-mini"></span>
+    </a>
+  </section>
   <h2 class="label inicio-sec acad-sec">Pesquisa</h2>
   <section class="cidades academia-entrada">
     <a class="cidade-row" href="#/academia" style="--cc:#6b4fa0">
@@ -392,7 +400,7 @@ async function renderLanding(anos) {
     </a>
   </section>`;
   window.scrollTo(0, 0);
-  hojeNaHistoria().catch(() => {});
+  hojeNaHistoria().catch(() => {}); albumInicio().catch(() => {});
 }
 
 /* ---------- Minha escola: a página do torcedor (a escolha fica guardada só neste aparelho) ---------- */
@@ -420,7 +428,7 @@ async function calculaSelos() {
   const campeas = (T, pre) => Object.entries(T.escolas || {}).flatMap(([slug, l]) => l.map(t => ({ slug, a: `${pre}${t.ano}`, ano: +t.ano })));
   const cRJ = campeas(tit, ""), cSP = campeas(titSp, "sp-");
   const S = [];
-  const add = (id, nome, desc, itens, meta, cor, ico) => { const n = itens.filter(i => tem(i.slug, i.a)).length; S.push({ id, nome, desc, itens, meta: meta || itens.length, n: Math.min(n, meta || itens.length), cor, ico }); };
+  const add = (id, nome, desc, lista, meta, cor, ico) => { const itens = lista.filter((i, k) => lista.findIndex(j => j.slug === i.slug && j.a === i.a) === k); const n = itens.filter(i => tem(i.slug, i.a)).length; S.push({ id, nome, desc, itens, meta: meta || itens.length, n: Math.min(n, meta || itens.length), cor, ico }); };
   /* da sua escola */
   const m = minhaEscola();
   if (m && m.s) {
@@ -496,27 +504,217 @@ const SELO_DESENHO = {
   ponte: `<path d="M11 46c0-9 2.6-13 5.5-13s5.5 4 5.5 13M42 46c1.2-8 3.6-12 5.5-12s4.3 4 5.5 12"/><path d="M9 46h46" opacity=".8"/><path d="M20 26l9-3 4-7 2.4-.5-1.6 6.3 7.7-2.6 2-2.7 1.6.2-.8 3.8-11 6.2-1.3 6.5-2.2.5.1-5.6z" fill="#fff"/><path d="M18 31c4 3 8 4 13 3" stroke-dasharray="2 2.4" opacity=".75"/>`,
 };
 const ICO_SELO = (cor, ok, ico) => `<svg viewBox="0 0 64 64" width="68" height="68" aria-hidden="true"><path d="M32 3l6.5 6.2 8.9-1.2 2.6 8.6 8 4.1-2.2 8.7 4.2 7.9-6.9 5.6-.8 9-9 .7-5.3 7.3L32 60l-8-4.1-5.3-7.3-9-.7-.8-9L2 33.3l4.2-7.9L4 16.7l8-4.1 2.6-8.6 8.9 1.2z" fill="${ok ? cor : "#cfc9bd"}"/><circle cx="32" cy="31.5" r="23.5" fill="none" stroke="#fff" stroke-width="1.2" opacity=".55" stroke-dasharray="1.5 2.5"/><g fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="${ok ? 1 : .8}">${SELO_DESENHO[ico] || SELO_DESENHO.foliao}</g>${ok ? "" : `<g transform="translate(44 44)"><circle r="8.5" fill="#8f897d" stroke="#fff" stroke-width="1.5"/><path d="M-3 -1v-2a3 3 0 016 0v2m-4.8 0h9.6v6h-9.6z" transform="translate(-1.8 0)" fill="none" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></g>`}</svg>`;
+/* selo do álbum: colorido quando conquistado; vaga pontilhada quando falta */
+const SELO_BORDA = "M32 3l6.5 6.2 8.9-1.2 2.6 8.6 8 4.1-2.2 8.7 4.2 7.9-6.9 5.6-.8 9-9 .7-5.3 7.3L32 60l-8-4.1-5.3-7.3-9-.7-.8-9L2 33.3l4.2-7.9L4 16.7l8-4.1 2.6-8.6 8.9 1.2z";
+const seloSVG = x => x.n >= x.meta ? ICO_SELO(x.cor, true, x.ico)
+  : `<svg class="sl-vaga" viewBox="0 0 64 64" width="68" height="68" aria-hidden="true"><path class="sl-borda" d="${SELO_BORDA}"/><g>${SELO_DESENHO[x.ico] || SELO_DESENHO.foliao}</g></svg>`;
+const seloBt = x => `<button type="button" class="sl${x.n >= x.meta ? " ok" : ""}" data-selo="${x.id}" style="--sc:${x.cor}">${seloSVG(x)}<b>${x.nome}</b>${x.n >= x.meta ? `<small>Conquistado</small>` : `<i class="sl-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${x.n} de ${x.meta}</small>`}</button>`;
 async function selosHTML() {
-  const S = await calculaSelos(), feitos = S.filter(x => x.n >= x.meta).length;
-  const nomes = await getJSON("data/hoje.json").then(h => h.n).catch(() => ({}));
-  return `<h2 class="hc-tit">Meus selos <small>${feitos} de ${S.length}</small></h2>
-  <div class="selos">${S.map(x => { const ok = x.n >= x.meta;
-    const falta = x.itens.length && !ok && x.itens.length <= 40 ? x.itens.slice().sort((p, q) => q.ano - p.ano) : [];
-    return `<details class="selo${ok ? " ok" : ""}" style="--sc:${x.cor}"><summary>${ICO_SELO(x.cor, ok, x.ico)}<b>${x.nome}</b><span>${x.desc}</span>
-      <i class="selo-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${x.n} de ${x.meta}</small></summary>
-      ${falta.length ? `<div class="selo-itens">${falta.map(i => { const v = viDe(i.slug, i.a).has(i.a);
-        return `<button type="button" data-vi-sel="${esc(i.slug)}|${esc(i.a)}" aria-pressed="${v}">${esc(nomes[i.slug + (i.a.startsWith("sp") ? "|sp" : "")] || i.slug)} <small>${anoNum(i.a)}</small></button>`; }).join("")}</div><p class="selo-dica">Toque para marcar o que você já viu.</p>` : ""}</details>`; }).join("")}</div>`;
+  const S = await calculaSelos(), ok = S.filter(x => x.n >= x.meta), falta = S.filter(x => x.n < x.meta).sort((a, b) => b.n / b.meta - a.n / a.meta);
+  return `${ok.length ? `<h2 class="hc-tit">Conquistados <small>${ok.length} de ${S.length}</small></h2><div class="sls">${ok.map(seloBt).join("")}</div>` : ""}
+  <h2 class="hc-tit">${falta.length ? `Faltam <small>${falta.length} selo${falta.length === 1 ? "" : "s"}, do mais perto ao mais longe</small>` : "Coleção completa!"}</h2><div class="sls">${falta.map(seloBt).join("")}</div>`;
+}
+/* ---------- Meu álbum de carnavais: uma página por carnaval, um espaço por escola ---------- */
+const ALB_COMP = [["", "Rio", "Grupo Especial"], ["ouro-", "Rio", "Série Ouro"], ["sp-", "São Paulo", "Grupo Especial"], ["sp-a1-", "São Paulo", "Acesso 1"]];
+const albPre = a => String(a).replace(/\d{4}$/, "");
+let albBase = null, albAberto = false;
+async function albDados() {
+  if (albBase) return albBase;
+  const [rj, sp, imgs] = await Promise.all([getJSON("data/historico-rj.json"), getJSON("data/historico-sp.json"), getJSON("data/imagens.json")]);
+  const anos = {}, ult = {};
+  [rj, sp].forEach((H, SP) => Object.entries(H).forEach(([slug, h]) => h.l.forEach(r => { if (!r.pv && RX_CHAVE.test(r.a)) (anos[r.a] ||= []).push(slug); })));
+  Object.keys(imgs).filter(a => RX_CHAVE.test(a)).sort((a, b) => anoNum(a) - anoNum(b)).forEach(a => Object.entries(imgs[a]).forEach(([s, v]) => { if (v && v.escudo) ult[(SPde(a) ? "sp|" : "") + s] = v.escudo; }));
+  const H = (slug, a) => (SPde(a) ? sp : rj)[slug];
+  return albBase = { anos, imgs, H, linha: (slug, a) => { const h = H(slug, a); return h && h.l.find(r => r.a === a); },
+    nome: (slug, a) => (H(slug, a) || {}).n || slug, escudo: (slug, a) => ((imgs[a] || {})[slug] || {}).escudo || ult[(SPde(a) ? "sp|" : "") + slug] || "" };
+}
+/* desfiles marcados que o acervo conhece (ignora chaves antigas) */
+const albVistos = D => todosVistos().filter(v => D.linha(v.slug, v.a));
+const albGiro = (slug, a) => { let h = 7; for (const c of slug + a) h = (h * 31 + c.charCodeAt(0)) % 997; return ((h % 41) / 10 - 2).toFixed(1); };
+function albFig(D, slug, a, colada, legenda, extra = "", num = "") {
+  const im = (D.imgs[a] || {})[slug] || {}, h = D.H(slug, a) || {}, c = coresDe(slug, h.co), esc0 = D.escudo(slug, a), nome = D.nome(slug, a);
+  const arte = im.capaM || im.capa;
+  const dentro = colada && arte ? `<img src="${esc(arte)}" alt="" loading="lazy" decoding="async">`
+    : `<span class="fg-sem">${esc0 ? `<img src="${esc(esc0)}" alt="" loading="lazy" decoding="async">` : `<em>${esc(nome.slice(0, 1))}</em>`}</span>`;
+  return `<button type="button" class="fg${colada ? " on" : ""}${arte ? "" : " fg-esc"} ${extra}" data-fig="${esc(slug)}|${esc(a)}" data-n="${num}" style="--r:${albGiro(slug, a)}deg;--k0:${c[0]};--k1:${c[1] || c[0]}" aria-label="${colada ? "Ver figurinha" : "Colar figurinha"}: ${esc(nome)} ${anoNum(a)}"><span class="fg-c"${num ? ` data-n="${num}"` : ""}>${dentro}</span><b>${esc(legenda || nome)}</b></button>`;
+}
+/* leque com as últimas figurinhas (página do álbum e página inicial) */
+const albLeque = (D, vs, n) => { const l = vs.slice(-n); while (l.length < n) l.unshift(null);
+  return `<span class="leque" aria-hidden="true">${l.map((v, i) => { const im = v && (D.imgs[v.a] || {})[v.slug] || {}, arte = im.capaM || im.capa, e = v && D.escudo(v.slug, v.a), c = v ? coresDe(v.slug, (D.H(v.slug, v.a) || {}).co) : [];
+    return `<i class="${v ? "" : "vz"}" style="--i:${i - (n - 1) / 2};${v ? `--k0:${c[0]};--k1:${c[1] || c[0]}` : ""}">${arte ? `<img src="${esc(arte)}" alt="">` : e ? `<img class="e" src="${esc(e)}" alt="">` : ""}</i>`; }).join("")}</span>`; };
+async function albumInicio() {
+  const box = document.querySelector(".album-entrada"); if (!box) return;
+  const [D, S] = await Promise.all([albDados(), calculaSelos()]), vs = albVistos(D), ok = S.filter(x => x.n >= x.meta).length;
+  box.querySelector(".cid-comps").innerHTML = vs.length ? `<span class="cid-comp"><i></i>${vs.length} desfile${vs.length === 1 ? "" : "s"} colado${vs.length === 1 ? "" : "s"}</span><span class="cid-comp"><i></i>${ok} de ${S.length} selos</span>`
+    : `<span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span>`;
+  box.querySelector(".alb-mini").innerHTML = albLeque(D, vs, 3);
+}
+/* cor da capa de cada divisão */
+const ALB_COR = { "": "#1f4796", "ouro-": "#a8761a", "sp-": "#a3241d", "sp-a1-": "#1f6f5c" };
+/* a folha gira em torno da lombada: frente com a página que sai, verso com a que entra */
+function viraFolha(livro, velha, nova, sentido) {
+  livro.querySelectorAll(".vf,.vf-fixa").forEach(x => x.remove());
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches || !livro.animate) return;
+  const duas = matchMedia("(min-width:900px)").matches, W = livro.clientWidth, H = Math.max(nova.offsetHeight, 300);
+  const copia = (f, metade) => { const c = f.cloneNode(true); c.classList.add("vf-c"); c.style.width = `${W}px`; if (metade) c.style.left = `${-W / 2}px`; c.querySelectorAll("img").forEach(i => { i.loading = "eager"; }); return c; };
+  const vf = document.createElement("div"), fr = document.createElement("div"), vs = document.createElement("div"); vf.className = "vf"; fr.className = "vf-f"; vs.className = "vf-f vf-v"; vf.setAttribute("aria-hidden", "true"); vf.style.height = `${H}px`; vf.append(fr, vs);
+  const op = { duration: duas ? 780 : 560, easing: "cubic-bezier(.45,.05,.3,1)", fill: "both" };
+  let fixa = null, anim;
+  if (duas) {
+    const ida = sentido > 0, dir = ida ? velha : nova, esq = ida ? nova : velha;  /* frente = metade direita; verso = metade esquerda */
+    fr.append(copia(dir, true)); vs.append(copia(esq, false));
+    fixa = document.createElement("div"); fixa.className = `vf-fixa ${ida ? "e" : "d"}`; fixa.setAttribute("aria-hidden", "true"); fixa.style.height = `${H}px`; fixa.append(copia(velha, !ida)); livro.append(fixa);
+    vf.classList.add("meia"); livro.append(vf);
+    anim = vf.animate(ida ? [{ transform: "rotateY(0)" }, { transform: "rotateY(-180deg)" }] : [{ transform: "rotateY(-180deg)" }, { transform: "rotateY(0)" }], op);
+  } else {
+    fr.append(copia(sentido > 0 ? velha : nova, false)); livro.append(vf);
+    if (sentido < 0) { fixa = document.createElement("div"); fixa.className = "vf-fixa"; fixa.setAttribute("aria-hidden", "true"); fixa.style.height = `${H}px`; fixa.append(copia(velha, false)); livro.insertBefore(fixa, vf); }
+    anim = vf.animate(sentido > 0 ? [{ transform: "rotateY(0)" }, { transform: "rotateY(-105deg)" }] : [{ transform: "rotateY(-105deg)" }, { transform: "rotateY(0)" }], op);
+  }
+  const fim = () => { vf.remove(); if (fixa) fixa.remove(); }; anim.onfinish = fim; anim.oncancel = fim;
+}
+async function renderAlbum(sub) {
+  clearSchoolColors(); document.title = "Meu álbum de carnavais · Acervo Carnaval";
+  const D = await albDados(), chaves = Object.keys(D.anos);
+  const aba = sub === "selos" || sub === "figurinhas" ? sub : "paginas";
+  const ultimo = p => chaves.filter(a => albPre(a) === p).sort().pop();
+  const m = minhaEscola();
+  let a = D.anos[sub] ? sub : D.anos[sessionStorage.getItem("aa.albPag")] ? sessionStorage.getItem("aa.albPag") : ultimo(m && m.sp ? "sp-" : "");
+  app.innerHTML = `<div class="alb">
+  <div class="crumbs"><a href="#/">Acervo</a> › Meu álbum</div>
+  <section class="alb-topo"><h1>Meu álbum</h1><p>Cole os desfiles que você já viu, na avenida ou pela TV.</p></section>
+  <dl class="cv-num alb-num"></dl>
+  <nav class="alb-abas" aria-label="Partes do álbum">${[["", "paginas", "Álbum"], ["/figurinhas", "figurinhas", "Coladas"], ["/selos", "selos", "Selos"]].map(([h, k, t]) => `<a href="#/album${h}"${k === aba ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
+  <div class="alb-corpo"></div>
+  <p class="alb-nota">Seu álbum fica guardado só neste aparelho. <a href="#/meus-dados">Salvar uma cópia</a></p></div>`;
+  const corpo = app.querySelector(".alb-corpo");
+  const topo = async () => {
+    const vs = albVistos(D), S = await calculaSelos(); if (!app.contains(corpo)) return;
+    const el = app.querySelector(".alb-num"), novo = [["Desfiles", vs.length], ["Carnavais", new Set(vs.map(v => v.a)).size], ["Escolas", new Set(vs.map(v => (SPde(v.a) ? "sp|" : "") + v.slug)).size], ["Selos", `${S.filter(x => x.n >= x.meta).length}<small>/${S.length}</small>`]];
+    el.innerHTML = novo.map(([t, n]) => `<div><dt>${t}</dt><dd>${n}</dd></div>`).join("");
+  };
+  const vistosDe = x => D.anos[x].filter(s => viDe(s, x).has(x)).length;
+  /* aba Páginas: divisão, década, ano e a página do carnaval */
+  const nav = () => {
+    const p = albPre(a), anosC = chaves.filter(x => albPre(x) === p).map(x => +anoNum(x)), d = Math.floor(anoNum(a) / 10) * 10, tem = new Set(anosC);
+    const decs = [...new Set(anosC.map(x => Math.floor(x / 10) * 10))].sort((x, y) => x - y), i = decs.indexOf(d);
+    corpo.querySelector(".alb-nav").innerHTML = `
+      <div class="alb-comps">${ALB_COMP.map(([k, c, n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}"><small>${c}</small>${n}</button>`).join("")}</div>
+      <div class="alb-dec"><button type="button" data-alb-ano="${i > 0 ? p + Math.max(...anosC.filter(x => x < d)) : ""}" ${i > 0 ? "" : "disabled"} data-fica aria-label="Década anterior">‹</button><b>Anos ${d < 2000 ? String(d).slice(2) : d}</b><button type="button" data-alb-ano="${i < decs.length - 1 ? p + Math.min(...anosC.filter(x => x >= d + 10)) : ""}" ${i < decs.length - 1 ? "" : "disabled"} data-fica aria-label="Próxima década">›</button></div>
+      <div class="alb-anos">${Array.from({ length: 10 }, (_, k) => d + k).map(x => { if (!tem.has(x)) return `<span>${x}</span>`; const n = vistosDe(p + x), t = D.anos[p + x].length;
+        return `<button type="button" data-alb-ano="${p + x}" aria-pressed="${p + x === a}" class="${n === t ? "cheio" : ""}" style="--p:${(n / t * 100).toFixed(0)}%" aria-label="${x}: ${n} de ${t}">${x}</button>`; }).join("")}</div>`;
+  };
+  const conta = () => { const n = vistosDe(a), t = D.anos[a].length, el = corpo.querySelector(".alb-pag-h"); if (!el) return;
+    el.querySelector("p").innerHTML = n === t ? `<b>Página completa!</b> ${t} de ${t}` : n ? `<b>${n}</b> de ${t} figurinhas` : "Toque nas escolas que você viu desfilar";
+    el.querySelector(".alb-bar i").style.width = `${n / t * 100}%`; corpo.querySelector("[data-alb-todas]").hidden = n === t; };
+  /* folha do carnaval; no computador o livro abre em duas páginas, no celular é uma de cada vez */
+  const pagina = async sentido => {
+    const pedido = a, idx = await getJSON(`data/${a}/index.json`).catch(() => null); if (pedido !== a || !corpo.isConnected) return;
+    const ordem = idx ? idx.noites.flatMap(n => n.escolas) : [], nomes = Object.fromEntries(ordem.map(e => [e.slug, e.nome]));
+    const slugs = ordem.length ? ordem.map(e => e.slug).filter(s => D.anos[a].includes(s)) : D.anos[a];
+    const p = albPre(a), c = ALB_COMP.find(x => x[0] === p), livro = corpo.querySelector(".livro"), velha = livro.querySelector(".folha");
+    const anosC = chaves.filter(x => albPre(x) === p).sort(), k = anosC.indexOf(a), meio = Math.ceil(slugs.length / 6) * 3;  /* fileiras de três sempre cheias na primeira página */
+    const lado = (l, de) => `<div class="fgs">${l.map((s, i) => albFig(D, s, a, viDe(s, a).has(a), nomes[s], "", de + i + 1)).join("")}</div>`;
+    const nova = document.createElement("section"); nova.className = "folha alb-pag";
+    nova.innerHTML = `<div class="fl fl-e"><div class="alb-pag-h"><div><small>${c[1]} · ${c[2]}</small><h2>Carnaval ${anoNum(a)}</h2><p role="status"></p></div><button type="button" class="pill" data-alb-escolhe>Trocar ano</button><i class="alb-bar"><i></i></i></div>${lado(slugs.slice(0, meio), 0)}</div>
+      <div class="fl fl-d">${lado(slugs.slice(meio), meio)}<p class="fl-pe"><button type="button" data-alb-todas>Vi todos deste ano</button><a href="#/${a}">Ver no acervo</a></p></div>`;
+    livro.style.setProperty("--capa", ALB_COR[p]);
+    corpo.querySelector(".alb-vira").innerHTML = [[anosC[k - 1], -1], [anosC[k + 1], 1]].map(([x, s]) => `<button type="button" data-alb-ano="${x || ""}"${x ? "" : " disabled"}>${x ? (s < 0 ? `‹ ${anoNum(x)}` : `${anoNum(x)} ›`) : s < 0 ? "Início" : "Fim"}</button>`).join("");
+    if (velha) velha.replaceWith(nova); else livro.append(nova);
+    conta();
+    if (sentido && velha) viraFolha(livro, velha, nova, sentido);
+  };
+  const vai = x => { if (!D.anos[x] || x === a) return; const s = albPre(x) === albPre(a) ? anoNum(x) - anoNum(a) : 1; a = x; sessionStorage.setItem("aa.albPag", a); nav(); pagina(s); };
+  /* aba Coladas: todas as figurinhas da pessoa, por década */
+  const coladas = () => {
+    const vs = albVistos(D).sort((x, y) => anoNum(y.a) - anoNum(x.a) || D.nome(x.slug, x.a).localeCompare(D.nome(y.slug, y.a))), g = {};
+    vs.forEach(v => (g[Math.floor(anoNum(v.a) / 10) * 10] ||= []).push(v));
+    corpo.innerHTML = vs.length ? Object.keys(g).sort((x, y) => y - x).map(d => `<h2 class="hc-tit">Anos ${d < 2000 ? d.slice(2) : d} <small>${g[d].length} figurinha${g[d].length === 1 ? "" : "s"}</small></h2><div class="fgs fgs-p">${g[d].map(v => albFig(D, v.slug, v.a, true, `${D.nome(v.slug, v.a)} ${anoNum(v.a)}`)).join("")}</div>`).join("")
+      : `<div class="alb-vazio"><b>Nenhuma figurinha ainda</b><p>Abra uma página do álbum e toque nas escolas que você viu desfilar.</p><a class="pill solid" href="#/album">Abrir as páginas</a></div>`;
+  };
+  const selos = async () => { const h = await selosHTML(); if (corpo.isConnected) corpo.innerHTML = (m && m.s ? "" : `<a class="alb-dica" href="#/minha-escola"><b>Escolha a sua escola</b><span>E libere os selos que são só dela →</span></a>`) + h; };
+  if (aba === "paginas") { const fechado = !D.anos[sub] && !albAberto, vs = albVistos(D).length;
+    corpo.innerHTML = `<div class="livro-cx${fechado ? " fechado" : ""}"><div class="livro">${fechado ? `<button type="button" class="capa" data-alb-abre><span class="capa-fio"><small>Acervo Carnaval</small><strong>Álbum de<br>carnavais</strong>${albLeque(D, albVistos(D), 3)}<em>${vs ? `${vs} figurinha${vs === 1 ? "" : "s"} colada${vs === 1 ? "" : "s"}` : "Pronto para a primeira figurinha"}</em><b>Abrir o álbum</b></span></button>` : ""}</div><div class="alb-vira"></div></div><div class="alb-nav"></div>`;
+    nav(); await pagina();
+    /* arrastar para o lado vira a folha */
+    const lv = corpo.querySelector(".livro"); let x0 = null, y0 = 0;
+    lv.addEventListener("touchstart", ev => { x0 = ev.touches.length === 1 ? ev.touches[0].clientX : null; y0 = ev.touches[0].clientY; }, { passive: true });
+    lv.addEventListener("touchend", ev => { if (x0 == null || lv.querySelector(".capa")) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
+      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.8) { const b = corpo.querySelectorAll(".alb-vira button")[dx < 0 ? 1 : 0]; if (b && !b.disabled) vai(b.dataset.albAno); } }, { passive: true }); }
+  else if (aba === "figurinhas") coladas(); else await selos();
+  await topo();
+  /* chamada depois de qualquer marcação: nova figurinha entra com o gesto de colar */
+  window.__pintaSelos = async (slug, x) => {
+    if (!corpo.isConnected) return;
+    if (aba === "selos") await selos(); else if (aba === "figurinhas") coladas();
+    else { const b = slug && x === a && corpo.querySelector(`[data-fig="${slug}|${x}"]`);
+      if (b) { const on = viDe(slug, x).has(x), foco = document.activeElement === b, t = document.createElement("template"); t.innerHTML = albFig(D, slug, x, on, b.querySelector("b").textContent, on ? "cola" : "", b.dataset.n); const novo = t.content.firstElementChild; b.replaceWith(novo); if (foco) novo.focus({ preventScroll: true }); }
+      nav(); conta(); }
+    await topo();
+  };
+  app.onclick = async ev => {
+    const capa = ev.target.closest("[data-alb-abre]");
+    if (capa) { albAberto = true; const cx = corpo.querySelector(".livro-cx"), fim = () => capa.remove(); cx.classList.remove("fechado"); capa.disabled = true;
+      if (capa.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) capa.animate([{ transform: "rotateY(0)" }, { transform: "rotateY(-118deg)", opacity: 1, offset: .85 }, { transform: "rotateY(-135deg)", opacity: 0 }], { duration: 950, easing: "cubic-bezier(.5,.05,.3,1)", fill: "forwards" }).onfinish = fim; else fim(); return; }
+    const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on)");
+    if (cp) { const k = cp.dataset.albComp, igual = k + anoNum(a); vai(D.anos[igual] ? igual : ultimo(k)); }
+    else if (ev.target.closest("[data-alb-escolhe]")) corpo.querySelector(".alb-nav").scrollIntoView({ behavior: "smooth", block: "start" });
+    else if (an && an.dataset.albAno) { vai(an.dataset.albAno); const lv = corpo.querySelector(".livro-cx"); if (!("fica" in an.dataset) && lv.getBoundingClientRect().top < 0) lv.scrollIntoView({ block: "start" }); }
+    else if (f) { const [s, x] = f.dataset.fig.split("|"); viMarca(s, x); await window.__pintaSelos(s, x); await avisaSelos(); if (vistosDe(x) === D.anos[x].length) confeteja(); }
+    else if (ev.target.closest("[data-alb-todas]")) {
+      const novas = D.anos[a].filter(s => !viDe(s, a).has(a)), x = a; novas.forEach(s => viMarca(s, x));
+      let k = 0; corpo.querySelectorAll(".fg:not(.on)").forEach(b => { const [s] = b.dataset.fig.split("|"), t = document.createElement("template"); t.innerHTML = albFig(D, s, x, true, b.querySelector("b").textContent, "cola", b.dataset.n); const n = t.content.firstElementChild; n.style.animationDelay = `${k++ * 45}ms`; b.replaceWith(n); });
+      nav(); conta(); await topo(); await avisaSelos(); confeteja();
+    }
+  };
+  window.scrollTo(0, 0);
+}
+/* janela do álbum: figurinha ampliada ou detalhe do selo */
+function albJanela(html) {
+  let d = $("#albDlg");
+  if (!d) { d = document.createElement("dialog"); d.id = "albDlg"; d.className = "dlg alb-dlg"; document.body.appendChild(d);
+    d.addEventListener("click", ev => { if (ev.target === d || ev.target.closest("[data-fecha]") || ev.target.closest("a")) d.close(); }); }
+  d.innerHTML = `<button type="button" class="alb-x" data-fecha aria-label="Fechar">×</button>${html}`; if (!d.open) d.showModal(); return d;
+}
+async function abreFigurinha(slug, a) {
+  const D = await albDados(), r = D.linha(slug, a) || {}, c = ALB_COMP.find(x => x[0] === albPre(a));
+  albJanela(`<div class="alb-fg">${albFig(D, slug, a, true, " ").replace("<button type=\"button\"", "<div").replace("</button>", "</div>").replace(/ data-fig="[^"]*"/, "").replace(/ aria-label="[^"]*"/, "")}
+    <small>${c[1]} · ${c[2]} · ${anoNum(a)}</small><h3>${esc(D.nome(slug, a))}</h3>${r.e ? `<p>${esc(r.e)}</p>` : ""}${r.c ? `<p class="alb-camp">${ICO_TROFEU} Campeã</p>` : r.p ? `<p>${r.p}º lugar</p>` : ""}
+    <div class="alb-bts"><a class="pill solid" href="#/${a}/${slug}">Ver desfile</a><button type="button" class="pill" data-fig-tira="${esc(slug)}|${esc(a)}">Tirar do álbum</button></div></div>`);
+}
+async function abreSelo(id) {
+  const [S, D] = await Promise.all([calculaSelos(), albDados()]), x = S.find(s => s.id === id); if (!x) return;
+  const ok = x.n >= x.meta, l = ok ? [] : x.itens.slice().sort((p, q) => q.ano - p.ano), umaSo = new Set(l.map(i => i.slug)).size === 1, d0 = $("#albDlg"), rol = d0 && d0.open && d0.querySelector(".selo-itens") ? d0.querySelector(".selo-itens").scrollTop : 0;
+  const d = albJanela(`<div class="alb-sl" data-id="${id}" style="--sc:${x.cor}">${seloSVG(x)}<h3>${x.nome}</h3><p>${x.desc}</p>
+    <i class="sl-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${ok ? "Selo conquistado!" : `${x.n} de ${x.meta}`}</small>
+    ${l.length ? `<p class="selo-dica">Toque nos que você já viu:</p><div class="selo-itens">${l.map(i => `<button type="button" data-vi-sel="${esc(i.slug)}|${esc(i.a)}" aria-pressed="${viDe(i.slug, i.a).has(i.a)}">${umaSo ? "" : `${esc(D.nome(i.slug, i.a))} `}<small>${anoNum(i.a)}${umaSo && compIdx(i.a) ? " · acesso" : ""}</small></button>`).join("")}</div>` : ok ? "" : `<div class="alb-bts"><a class="pill solid" href="#/album">Colar figurinhas</a></div>`}</div>`);
+  if (rol) d.querySelector(".selo-itens").scrollTop = rol;
+}
+document.addEventListener("click", async ev => {
+  const s = ev.target.closest("[data-selo]"); if (s) return abreSelo(s.dataset.selo);
+  const f = ev.target.closest(".fg.on[data-fig]"); if (f) return abreFigurinha(...f.dataset.fig.split("|"));
+  const t = ev.target.closest("[data-fig-tira]");
+  if (t) { const [sl, a] = t.dataset.figTira.split("|"); if (viDe(sl, a).has(a)) viMarca(sl, a); $("#albDlg").close(); if (window.__pintaSelos) await window.__pintaSelos(sl, a); await avisaSelos(); }
+});
+/* confete curto: página completa ou selo novo */
+function confeteja(cor) {
+  if (matchMedia("(prefers-reduced-motion:reduce)").matches || !document.body.animate) return;
+  const cs = [cor || "#c8102e", "#d6a419", "#2457c5", "#0e8a4f", "#d6457a"], cx = document.createElement("div"); cx.className = "alb-conf"; cx.setAttribute("aria-hidden", "true"); (document.querySelector("dialog[open]") || document.body).append(cx);
+  for (let i = 0; i < 46; i++) { const p = document.createElement("i"), x = (Math.random() - .5) * innerWidth * .95, y = -innerHeight * (.25 + Math.random() * .4); p.style.background = cs[i % cs.length]; if (i % 3) p.style.borderRadius = "50%"; cx.append(p);
+    p.animate([{ transform: "translate(0,0)", opacity: 1 }, { transform: `translate(${x * .8}px,${y}px) rotate(${Math.random() * 500}deg)`, opacity: 1, offset: .4, easing: "ease-in" }, { transform: `translate(${x}px,${innerHeight * .25}px) rotate(${Math.random() * 1000}deg)`, opacity: 0 }], { duration: 1500 + Math.random() * 900, easing: "cubic-bezier(.15,.8,.4,1)", fill: "forwards" }); }
+  setTimeout(() => cx.remove(), 2600);
 }
 let selosAntes = null;
 async function avisaSelos() {
   const S = await calculaSelos(), ok = new Set(S.filter(x => x.n >= x.meta).map(x => x.id));
-  if (selosAntes) { const novo = S.find(x => ok.has(x.id) && !selosAntes.has(x.id)); if (novo) toastSelo(novo); }
+  if (selosAntes) { const novo = S.find(x => ok.has(x.id) && !selosAntes.has(x.id)); if (novo) { toastSelo(novo); confeteja(novo.cor); } }
   selosAntes = ok;
 }
 function toastSelo(x) {
   const t = document.createElement("div"); t.className = "selo-toast"; t.setAttribute("role", "status");
   t.innerHTML = `${ICO_SELO(x.cor, true, x.ico)}<div><small>Selo conquistado!</small><b>${x.nome}</b></div>`;
-  document.body.append(t); requestAnimationFrame(() => t.classList.add("on"));
+  /* a janela aberta fica por cima da página: o aviso entra dentro dela */
+  (document.querySelector("dialog[open]") || document.body).append(t); requestAnimationFrame(() => t.classList.add("on"));
   setTimeout(() => { t.classList.remove("on"); setTimeout(() => t.remove(), 500); }, 3600);
 }
 calculaSelos().then(S => { selosAntes = new Set(S.filter(x => x.n >= x.meta).map(x => x.id)); }).catch(() => {});
@@ -777,12 +975,13 @@ async function renderMinha(acao) {
   <h2 class="hc-tit">Meu álbum</h2>
   <p class="small-lead minha-vi-conta">Marque os desfiles que você viu, na avenida ou pela TV. <b>${vi.size}</b> de ${feitos.length}.</p>
   <div class="minha-album">${Object.keys(dec).sort((a, b) => b - a).map(k => `<div class="ma-dec"><span>${k}</span><div>${dec[k].slice().reverse().map(r => `<button type="button" data-vi="${r.a}" aria-pressed="${vi.has(r.a)}" title="${esc(r.e || "")}">${anoNum(r.a)}${compIdx(r.a) ? "<small>A</small>" : ""}${r.c ? `<i aria-label="campeã">★</i>` : ""}</button>`).join("")}</div></div>`).join("")}</div>
+  <a class="alb-dica" href="#/album"><b>Meu álbum de carnavais</b><span>Figurinhas de todas as escolas e os selos →</span></a>
   </div>
   <div class="minha-selos"></div>`;
   const svg = app.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = app.querySelector(".tj-wrap"); if (w) w.scrollLeft = w.scrollWidth; }
   const info = { n: H.n, cores: c, fundo, sobre, escudo, SP, titulos: titulos.length, ultTit: titulos[0] && titulos[0].ano, carnavais: feitos.length, prox, campeas: titulos.slice(0, 6).map(t => t.ano) };
-  const pintaSelos = async () => { const el = app.querySelector(".minha-selos"); if (!el) return; const abertos = [...el.querySelectorAll("details[open]")].map(d => d.style.cssText);
-    el.innerHTML = await selosHTML(); el.querySelectorAll("details").forEach(d => { if (abertos.includes(d.style.cssText)) d.open = true; }); };
+  const pintaSelos = async () => { const el = app.querySelector(".minha-selos"); if (!el) return; el.innerHTML = await selosHTML();
+    const v = viDe(slug, SP ? "sp" : ""); app.querySelectorAll(".minha-album [data-vi]").forEach(b => b.setAttribute("aria-pressed", v.has(b.dataset.vi))); app.querySelector(".minha-vi-conta b").textContent = v.size; };
   pintaSelos(); window.__pintaSelos = pintaSelos;
   app.onclick = async ev => {
     const sh = ev.target.closest("[data-minha-share]");
@@ -794,8 +993,7 @@ async function renderMinha(acao) {
       } catch (er) { console.error(er); }
       sh.disabled = false; sh.innerHTML = rot; return; }
     const b = ev.target.closest("[data-vi]"); if (!b) return;
-    const a = b.dataset.vi; vi.has(a) ? vi.delete(a) : vi.add(a); b.setAttribute("aria-pressed", vi.has(a));
-    localStorage.setItem(chaveVi, JSON.stringify([...vi])); guardaFirme(); app.querySelector(".minha-vi-conta b").textContent = vi.size; };
+    b.setAttribute("aria-pressed", viMarca(slug, b.dataset.vi)); };
   window.scrollTo(0, 0);
 }
 const ICO_CORACAO = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 4.4 2.5h1.6c.8-1.3 2.3-2.5 4.4-2.5 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>`;
@@ -3375,7 +3573,7 @@ function escudosTema(raiz) {
   const dk = document.documentElement.dataset.tema === "escuro";
   const imgs = raiz.tagName === "IMG" ? [raiz] : raiz.querySelectorAll ? raiz.querySelectorAll("img") : [];
   imgs.forEach(i => { const o = i.dataset.orig || i.getAttribute("src");
-    const c = ESCUDO_CLARO[o]; if (!c || i.closest(".sub-escudos")) return; /* nas bolinhas brancas fica o escudo preto */
+    const c = ESCUDO_CLARO[o]; if (!c || i.closest(".sub-escudos,.fg.on,.leque")) return; /* nas bolinhas brancas fica o escudo preto */
     i.dataset.orig = o; const n = dk ? c : o; if (i.getAttribute("src") !== n) i.setAttribute("src", n); });
 }
 new MutationObserver(ms => ms.forEach(m => m.addedNodes.forEach(n => n.nodeType === 1 && escudosTema(n)))).observe(document.body, { childList: true, subtree: true });
