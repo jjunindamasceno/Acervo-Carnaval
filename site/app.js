@@ -429,42 +429,41 @@ async function calculaSelos() {
   const campeas = (T, pre) => Object.entries(T.escolas || {}).flatMap(([slug, l]) => l.map(t => ({ slug, a: `${pre}${t.ano}`, ano: +t.ano })));
   const cRJ = campeas(tit, ""), cSP = campeas(titSp, "sp-");
   const S = [];
-  const add = (id, nome, desc, lista, meta, cor, ico) => { const itens = lista.filter((i, k) => lista.findIndex(j => j.slug === i.slug && j.a === i.a) === k); const n = itens.filter(i => tem(i.slug, i.a)).length; S.push({ id, nome, desc, itens, meta: meta || itens.length, n: Math.min(n, meta || itens.length), cor, ico }); };
+  /* metas pensadas para o que dá para assistir: nada exige desfile sem gravação nem coleção completa; Rio e São Paulo têm os mesmos selos, com as mesmas metas */
+  const poe = (id, nome, desc, itens, meta, n, cor, ico) => S.push({ id, nome, desc, itens, meta, n: Math.min(n, meta), cor, ico });
+  const add = (id, nome, desc, lista, meta, cor, ico) => { const itens = lista.filter((i, k) => lista.findIndex(j => j.slug === i.slug && j.a === i.a) === k); poe(id, nome, desc, itens, Math.min(meta, itens.length), itens.filter(i => tem(i.slug, i.a)).length, cor, ico); };
   /* da sua escola */
   const m = minhaEscola();
   if (m && m.s) {
     const H = (await getJSON(`data/historico-${m.sp ? "sp" : "rj"}.json`).catch(() => ({})))[m.s];
     const feitos = H ? H.l.filter(r => !r.pv && /^(sp-)?(a1-|ouro-)?\d{4}$/.test(r.a)) : [];
-    const itens = feitos.map(r => ({ slug: m.s, a: r.a, ano: +anoNum(r.a) }));
+    const itens = feitos.map(r => ({ slug: m.s, a: r.a, ano: +anoNum(r.a) })), rec = itens.filter(i => i.ano >= 1990);
     const nome = esc(m.n || "sua escola");
-    add("primeiro", "Passista", `O primeiro passo: marque 1 desfile da ${nome}`, itens, 1, "#c8102e", "passista");
-    add("fiel", "Ritmista", `10 carnavais da ${nome}`, itens, Math.min(10, itens.length), "#2457c5", "surdo");
-    if (itens.length > 25) add("carteirinha", "Velha Guarda", `25 carnavais da ${nome}`, itens, 25, "#7b3fa0", "velha");
-    const tits = (m.sp ? cSP : cRJ).filter(c => c.slug === m.s);
-    if (tits.length) add("estrelas", "Casal de Bandeira", `Mestre-sala e porta-bandeira: todos os títulos da ${nome}`, tits, 0, "#d6a419", "casal");
+    if (itens.length) add("primeiro", "Passista", `O primeiro passo: 1 desfile da ${nome}`, itens, 1, "#c8102e", "passista");
+    if (itens.length > 4) add("fiel", "Ritmista", `5 desfiles da ${nome}`, itens, 5, "#2457c5", "surdo");
     const ano0 = m.sp ? 1991 : 1984, samb = itens.filter(i => i.ano >= ano0 && !compIdx(i.a));
-    if (samb.length > 3) add("sambodromo", m.sp ? "Arco do Anhembi" : "Arcos da Sapucaí", `Todos os desfiles da ${nome} no Grupo Especial ${m.sp ? "no Anhembi, desde 1991" : "no Sambódromo, desde 1984"}`, samb, 0, "#0e8a4f", m.sp ? "anhembi" : "sapucai");
-    add("historia", "Griô", `Guardião da memória: todos os ${itens.length} carnavais da ${nome} no acervo`, itens, 0, "#16140f", "grio");
+    if (samb.length > 7) add("sambodromo", m.sp ? "Arco do Anhembi" : "Arcos da Sapucaí", `8 desfiles da ${nome} no Grupo Especial ${m.sp ? "no Anhembi, de 1991 para cá" : "no Sambódromo, de 1984 para cá"}`, samb, 8, "#0e8a4f", m.sp ? "anhembi" : "sapucai");
+    const tits = (m.sp ? cSP : cRJ).filter(c => c.slug === m.s && c.ano >= 1980), nt = Math.min(3, tits.length);
+    if (nt) add("estrelas", "Casal de Bandeira", nt === 1 ? `O desfile campeão da ${nome} de ${tits[0].ano}` : `${nt} desfiles campeões da ${nome}, de 1980 para cá`, tits, 3, "#d6a419", "casal");
+    const decs = new Set(rec.map(i => Math.floor(i.ano / 10)));
+    if (decs.size > 1) poe("historia", "Griô", `Guardião da memória: 1 desfile da ${nome} em cada década, dos anos 90 até hoje`, rec, decs.size, new Set(rec.filter(i => tem(i.slug, i.a)).map(i => Math.floor(i.ano / 10))).size, "#16140f", "grio");
+    if (rec.length > 19) add("carteirinha", "Velha Guarda", `15 desfiles da ${nome}`, itens, 15, "#7b3fa0", "velha");
   }
-  /* campeãs de cada década (Rio, Grupo Especial) */
-  [1980, 1990, 2000, 2010, 2020].forEach((d, i) => {
-    const itens = cRJ.filter(c => c.ano >= d && c.ano < d + 10 && c.ano <= ANO_ATUAL);
-    const [nm, ic] = [["Ala das Baianas", "baiana"], ["Tamborim de Ouro", "tamborim"], ["Cuíca", "cuica"], ["Destaque", "destaque"], ["Mestre de Bateria", "apito"]][i];
-    if (itens.length) add(`rj${d}`, nm, `Campeãs dos anos ${String(d).slice(2)}: todas as do Rio de ${d} a ${Math.min(d + 9, ANO_ATUAL)}`, itens, 0, ["#e05a9a", "#2457c5", "#0e8a4f", "#d6a419", "#c8102e"][i], ic);
+  /* um conjunto igual para cada carnaval: campeãs por década, escolas diferentes e a bolha */
+  [["rj", cRJ, "do Rio", "da Série Ouro", ["Mestre de Bateria", "apito"], ["Destaque", "destaque"], ["Cuíca", "cuica"], ["Ala das Baianas", "baiana"], ["Pavilhão Carioca", "pavilhao"], "Bolha Carioca"],
+   ["sp", cSP, "de São Paulo", "do Acesso", ["Pandeiro", "pandeiro"], ["Agogô", "agogo"], ["Caixa de Guerra", "caixa"], ["Samba de Bumbo", "bumbo"], ["Estandarte Paulista", "estandarte"], "Bolha Paulista"]].forEach(([c, T, de, acesso, d20, d10, d00, d90, div, bolha]) => {
+    const sp = c === "sp", meus = vistos.filter(v => SPde(v.a) === sp), cores = sp ? ["#1f6f5c", "#b5541c", "#a3241d", "#0b5394", "#2f7d32", "#b0306a"] : ["#c8102e", "#d6a419", "#0e8a4f", "#e05a9a", "#1f4796", "#0f8fa3"];
+    [[2020, 3, d20], [2010, 5, d10], [2000, 4, d00], [1990, 3, d90]].forEach(([d, meta, [nm, ic]], i) => {
+      const itens = T.filter(x => x.ano >= d && x.ano < d + 10 && x.ano <= ANO_ATUAL); if (!itens.length) return;
+      add(`${c}${d}`, nm, `${meta} campeã${meta > 1 ? "s" : ""} ${de} dos anos ${d < 2000 ? String(d).slice(2) : d}`, itens, meta, cores[i], ic); });
+    poe(`${c}-escolas`, div[0], `Desfiles de 8 escolas ${de} diferentes`, [], 8, new Set(meus.map(v => v.slug)).size, cores[4], div[1]);
+    poe(sp ? "bolha-sp" : "bolha", bolha, `Coisa de quem vive o carnaval ${de} o ano todo: 5 desfiles ${acesso} ou de antes de 1990`, [], 5, meus.filter(v => compIdx(v.a) || +anoNum(v.a) < 1990).length, cores[5], "bolha");
   });
-  const spRec = cSP.filter(c => c.ano >= 2010 && c.ano <= ANO_ATUAL);
-  if (spRec.length) add("sp2010", "Estandarte Paulista", "Todas as campeãs de São Paulo desde 2010", spRec, 0, "#1f6f5c", "estandarte");
-  /* explorador */
-  const escolas = new Set(vistos.map(v => v.slug));
-  S.push({ id: "explorador", nome: "Folião", desc: "Desfiles de 10 escolas diferentes", itens: [], meta: 10, n: Math.min(escolas.size, 10), cor: "#6b4fa0", ico: "foliao" });
-  S.push({ id: "maratona", nome: "Puxador", desc: "50 desfiles marcados: fôlego de quem canta a avenida inteira", itens: [], meta: 50, n: Math.min(vistos.length, 50), cor: "#b5541c", ico: "microfone" });
-  const cid = new Set(vistos.map(v => v.a.startsWith("sp") ? "sp" : "rj"));
-  /* da bolha: quem vive carnaval o ano todo conhece o acesso e os desfiles antigos (um selo para cada estado) */
-  const bolhaRJ = vistos.filter(v => /^ouro-/.test(v.a) || /^\d{4}$/.test(v.a) && +v.a < 1970).length;
-  const bolhaSP = vistos.filter(v => /^sp-a1-/.test(v.a) || /^sp-\d{4}$/.test(v.a) && +anoNum(v.a) < 1991).length;
-  S.push({ id: "bolha", nome: "Bolha Carioca", desc: "Coisa de quem vive o carnaval do Rio o ano todo: 10 desfiles da Série Ouro ou de antes de 1970", itens: [], meta: 10, n: Math.min(bolhaRJ, 10), cor: "#0f8fa3", ico: "bolha" });
-  S.push({ id: "bolha-sp", nome: "Bolha Paulista", desc: "Coisa de quem vive o carnaval de São Paulo o ano todo: 10 desfiles do Acesso ou de antes do Anhembi (1991)", itens: [], meta: 10, n: Math.min(bolhaSP, 10), cor: "#b0306a", ico: "bolha" });
-  S.push({ id: "pontes", nome: "Ponte Aérea", desc: "Desfiles no Rio e em São Paulo", itens: [], meta: 2, n: cid.size, cor: "#0b5394", ico: "ponte" });
+  /* dos dois carnavais juntos */
+  const nas = sp => vistos.filter(v => SPde(v.a) === sp).length;
+  poe("pontes", "Ponte Aérea", "Pelo menos 1 desfile no Rio e 1 em São Paulo", [], 2, Math.min(1, nas(true)) + Math.min(1, nas(false)), "#0b5394", "ponte");
+  poe("explorador", "Folião", "10 desfiles, 5 do Rio e 5 de São Paulo", [], 10, Math.min(5, nas(true)) + Math.min(5, nas(false)), "#6b4fa0", "foliao");
+  poe("maratona", "Puxador", "30 desfiles, de qualquer carnaval: fôlego de quem canta a avenida inteira", [], 30, vistos.length, "#b5541c", "microfone");
   return S;
 }
 /* desenhos dos selos (traço branco, caixa 64×64, centro em 32,32) */
@@ -487,8 +486,6 @@ const SELO_DESENHO = {
   grio: `<path d="M16 42c5-2.5 11-2.5 16 0 5-2.5 11-2.5 16 0V28c-5-2.5-11-2.5-16 0-5-2.5-11-2.5-16 0zM32 28v14"/><path d="M20 32c3-1 6-1 8 0M20 36c3-1 6-1 8 0M36 32c2-1 5-1 8 0" opacity=".7"/><path d="M38.5 21V12.5l5 1.5"/><ellipse cx="36.7" cy="21.4" rx="2.2" ry="1.7" fill="#fff"/>`,
   /* baiana: torço, braços na cintura e a saia rodada com renda */
   baiana: `<path d="M28.3 17.5c0-3 7.4-3 7.4 0" stroke-width="3"/><circle cx="32" cy="20" r="2.6" fill="#fff"/><path d="M32 23v6M32 25l-4 2.5 3 2M32 25l4 2.5-3 2"/><path d="M29 29.5c-5 3-9 8-11 14h28c-2-6-6-11-11-14z"/><path d="M18 43.5q2.3 2.4 4.7 0 2.3 2.4 4.7 0 2.3 2.4 4.6 0 2.3 2.4 4.7 0 2.3 2.4 4.7 0 2.3 2.4 4.6 0"/>`,
-  /* tamborim e baqueta */
-  tamborim: `<circle cx="29" cy="35" r="10"/><circle cx="29" cy="35" r="7" opacity=".55"/><path d="M33 13.5l11 18"/><path d="M34.5 12.5l-3 1.8 1 1.6 3-1.8z" fill="#fff"/><path d="M45 25c1.5 1 2.5 2.5 3 4.5M47.5 21.5c2.3 1.6 3.6 4 4 6.8" opacity=".7"/>`,
   /* cuíca, com o som saindo */
   cuica: `<ellipse cx="22" cy="32" rx="3.4" ry="10"/><path d="M22 22h17M22 42h17M39 22c2 0 3.4 4.5 3.4 10S41 42 39 42"/><path d="M22 32h12" opacity=".7"/><path d="M46 27c1.6 1.4 2.4 3 2.4 5s-.8 3.6-2.4 5M50 23.5c2.7 2.3 4 5.2 4 8.5s-1.3 6.2-4 8.5" opacity=".75"/>`,
   /* destaque: o grande resplendor de plumas */
@@ -497,6 +494,16 @@ const SELO_DESENHO = {
   apito: `<circle cx="37" cy="35" r="7"/><path d="M31 29.6L17 26.5v6.4l13.4 2.8" /><path d="M33.5 30.5c1-1.4 2.2-2 3.5-2" opacity=".7"/><path d="M44 35c4 0 6-3 5.5-8s-5-9-11-9" stroke-dasharray="2 2.4"/><path d="M13 20.5l3 3M11 26h3.5M13 31.5l2.6-2" opacity=".75"/>`,
   /* estandarte com o emblema e as franjas */
   estandarte: `<path d="M19 13h26M32 10v3"/><path d="M21 13h22v20l-11 9-11-9z"/><circle cx="32" cy="24" r="4.5" fill="#fff" fill-opacity=".35"/><path d="M32 21.2l.9 1.9 2 .3-1.5 1.4.4 2-1.8-1-1.8 1 .4-2-1.5-1.4 2-.3z" fill="#fff"/><path d="M24 35.5v4M28 38.8v4M36 38.8v4M40 35.5v4" opacity=".8"/>`,
+  /* pavilhão ao vento */
+  pavilhao: `<path d="M19 11v40"/><circle cx="19" cy="10.5" r="1.8" fill="#fff"/><path d="M19 15c6-3.5 11 3.5 17 1s7-2 10-1.5v19c-3-.5-4-1-10 1.5s-11-4.5-17-1z" fill="#fff" fill-opacity=".22"/><circle cx="32.5" cy="25" r="4.6"/><path d="M32.5 22.4l.8 1.7 1.8.2-1.3 1.3.3 1.8-1.6-.9-1.6.9.3-1.8-1.3-1.3 1.8-.2z" fill="#fff" stroke-width="1"/>`,
+  /* pandeiro com as platinelas */
+  pandeiro: `<circle cx="32" cy="31" r="14.5"/><circle cx="32" cy="31" r="10" fill="#fff" fill-opacity=".2"/><g stroke-width="2.6"><path d="M29.8 18.8h4.4M29.8 43.2h4.4M19.8 28.8v4.4M44.2 28.8v4.4"/><path d="M22 23.8l2.6-3M39.4 41.4l2.6-3M42 23.8l-2.6-3M24.6 41.4l-2.6-3"/></g>`,
+  /* agogô: duas campânulas presas pela haste */
+  agogo: `<path d="M24.5 17.5L18 35.5c2 2.4 9.500 4 13.500 2.600L30 18.500z" fill="#fff" fill-opacity=".2"/><path d="M40 23l-3.500 13.500c1.800 1.800 7.300 2.200 10 .5L45 23.500z" fill="#fff" fill-opacity=".2"/><path d="M27.300 17.800C27.500 10 42 11 42.500 23"/><path d="M50 45L35 47.500" stroke-width="2.600"/>`,
+  /* caixa de guerra: tambor raso, afinadores e as duas baquetas cruzadas */
+  caixa: `<ellipse cx="32" cy="32" rx="14" ry="4.600"/><path d="M18 32v8.500c0 2.500 6.300 4.600 14 4.600s14-2.100 14-4.600V32"/><path d="M23.500 36.300v7.500M32 37v8M40.500 36.300v7.500" opacity=".75"/><path d="M19 15l17 15.500M45 15L28 30.500"/><circle cx="37" cy="31.300" r="1.600" fill="#fff"/><circle cx="27" cy="31.300" r="1.600" fill="#fff"/>`,
+  /* bumbo do samba rural paulista (Pirapora), de lado, com a maçaneta */
+  bumbo: `<circle cx="28" cy="34" r="13"/><circle cx="28" cy="34" r="9.500" fill="#fff" fill-opacity=".18"/><path d="M34 22.500l9.500 2.500c3 6 3 12 0 18L34 45.500" opacity=".85"/><path d="M29.500 32.500L43 15"/><circle cx="29" cy="33.200" r="3" fill="#fff"/>`,
   /* folião: máscara, confete e serpentina */
   foliao: `<path d="M16 26c5-3 11-3 16 0 5-3 11-3 16 0-.5 7-4 11-9 11-3 0-5-1.5-7-4-2 2.5-4 4-7 4-5 0-8.5-4-9-11z"/><ellipse cx="25" cy="29.5" rx="3.4" ry="2.2" fill="#fff" fill-opacity=".85"/><ellipse cx="39" cy="29.5" rx="3.4" ry="2.2" fill="#fff" fill-opacity=".85"/><path d="M48 26c3-3 1-7 4-9" /><path d="M14 43c3 0 3 4 6 4s3-4 6-4 3 4 6 4" opacity=".8"/><circle cx="44" cy="44" r="1.3" fill="#fff"/><circle cx="20" cy="16" r="1.3" fill="#fff"/><circle cx="48" cy="38" r="1.1" fill="#fff"/>`,
   /* puxador: o microfone do samba-enredo */
@@ -511,7 +518,7 @@ const seloSVG = x => x.n >= x.meta ? ICO_SELO(x.cor, true, x.ico)
   : `<svg class="sl-vaga" viewBox="0 0 64 64" width="68" height="68" aria-hidden="true"><path class="sl-borda" d="${SELO_BORDA}"/><g>${SELO_DESENHO[x.ico] || SELO_DESENHO.foliao}</g></svg>`;
 const seloBt = x => `<button type="button" class="sl${x.n >= x.meta ? " ok" : ""}" data-selo="${x.id}" style="--sc:${x.cor}">${seloSVG(x)}<b>${x.nome}</b>${x.n >= x.meta ? `<small>Conquistado</small>` : `<i class="sl-bar"><i style="width:${(x.n / x.meta * 100).toFixed(0)}%"></i></i><small>${x.n} de ${x.meta}</small>`}</button>`;
 /* selos separados por carnaval; em cada grupo, os conquistados primeiro e depois os mais perto de sair */
-const seloGrupo = id => /^rj\d|^bolha$/.test(id) ? "rj" : /^sp\d|^bolha-sp$/.test(id) ? "sp" : /^(explorador|maratona|pontes)$/.test(id) ? "geral" : "escola";
+const seloGrupo = id => /^rj|^bolha$/.test(id) ? "rj" : /^sp|^bolha-sp$/.test(id) ? "sp" : /^(explorador|maratona|pontes)$/.test(id) ? "geral" : "escola";
 async function selosHTML() {
   const S = await calculaSelos(), m = minhaEscola();
   return [["escola", m && m.n ? esc(m.n) : "Minha escola"], ["rj", "Rio de Janeiro"], ["sp", "São Paulo"], ["geral", "Rio e São Paulo"]].map(([g, t]) => {
@@ -582,6 +589,25 @@ function viraFolha(livro, velha, nova, sentido) {
   }
   const fim = () => { vf.remove(); if (fixa) fixa.remove(); }; anim.onfinish = fim; anim.oncancel = fim;
 }
+/* segurar para colar: o anel (ou a faixa do botão) enche em 0,7 s, o celular vibra e a figurinha entra; mexer o dedo ou rolar cancela */
+const SEGURA_MS = 700;
+function seguraPara(raiz, sel, faz) {
+  let b = null, tm = 0, x0 = 0, y0 = 0, engole = 0;
+  const solta = () => { clearTimeout(tm); if (b) b.classList.remove("segura"); b = null; };
+  raiz.addEventListener("pointerdown", ev => { solta(); const el = ev.target.closest(sel); if (!el || ev.button) return; b = el; x0 = ev.clientX; y0 = ev.clientY;
+    b.classList.add("segura");
+    tm = setTimeout(() => { const alvo = b; solta(); engole = Date.now(); if (navigator.vibrate) navigator.vibrate(45); faz(alvo); }, SEGURA_MS); });
+  raiz.addEventListener("pointermove", ev => { if (b && Math.hypot(ev.clientX - x0, ev.clientY - y0) > 10) solta(); });
+  ["pointerup", "pointercancel", "pointerleave"].forEach(e => raiz.addEventListener(e, solta));
+  raiz.addEventListener("contextmenu", ev => { if (ev.target.closest(".fg,[data-alb-todas]")) ev.preventDefault(); });
+  /* o toque que colou não pode, ao soltar o dedo, abrir a figurinha */
+  addEventListener("pointerup", () => { if (engole) engole = Date.now(); });
+  raiz.addEventListener("click", ev => { if (engole && Date.now() - engole < 350) { ev.stopPropagation(); ev.preventDefault(); } engole = 0; }, true);
+}
+function dicaSegura(f) {
+  document.querySelectorAll(".alb-dica-seg").forEach(x => x.remove());
+  const d = document.createElement("div"); d.className = "alb-dica-seg"; d.setAttribute("role", "status"); d.textContent = f.dataset.fig ? "Segure a figurinha para colar" : "Segure o botão para colar todas"; document.body.append(d); setTimeout(() => d.remove(), 1700);
+}
 async function renderAlbum(sub) {
   clearSchoolColors(); document.title = "Meu álbum de carnavais · Acervo Carnaval";
   const D = await albDados(), chaves = Object.keys(D.anos);
@@ -615,7 +641,7 @@ async function renderAlbum(sub) {
         return `<button type="button" data-alb-ano="${p + x}" aria-pressed="${p + x === a}" class="${n === t ? "cheio" : ""}" style="--p:${(n / t * 100).toFixed(0)}%" aria-label="${x}: ${n} de ${t}">${x}</button>`; }).join("")}</div>`;
   };
   const conta = () => { const n = vistosDe(a), t = D.anos[a].length, el = corpo.querySelector(".alb-pag-h"); if (!el) return;
-    el.querySelector("p").innerHTML = n === t ? `<b>Página completa!</b> ${t} de ${t}` : n ? `<b>${n}</b> de ${t} figurinhas` : "Toque nas escolas que você viu desfilar";
+    el.querySelector("p").innerHTML = n === t ? `<b>Página completa!</b> ${t} de ${t}` : n ? `<b>${n}</b> de ${t} figurinhas` : "Segure nas escolas que você viu desfilar";
     el.querySelector(".alb-bar i").style.width = `${n / t * 100}%`; corpo.querySelector("[data-alb-todas]").hidden = n === t; };
   /* folha do carnaval; no computador o livro abre em duas páginas, no celular é uma de cada vez */
   const pagina = async sentido => {
@@ -627,7 +653,7 @@ async function renderAlbum(sub) {
     const lado = (l, de) => `<div class="fgs">${l.map((s, i) => albFig(D, s, a, viDe(s, a).has(a), nomes[s], "", de + i + 1)).join("")}</div>`;
     const nova = document.createElement("section"); nova.className = "folha alb-pag";
     nova.innerHTML = `<div class="fl fl-e"><div class="alb-pag-h"><div><small>${c[1]} · ${c[2]}</small><h2>Carnaval ${anoNum(a)}</h2><p role="status"></p></div><button type="button" class="pill" data-alb-escolhe>Trocar ano</button><i class="alb-bar"><i></i></i></div>${lado(slugs.slice(0, meio), 0)}</div>
-      <div class="fl fl-d">${lado(slugs.slice(meio), meio)}<p class="fl-pe"><button type="button" data-alb-todas>Vi todos deste ano</button><a href="#/${a}">Ver no acervo</a></p></div>`;
+      <div class="fl fl-d">${lado(slugs.slice(meio), meio)}<p class="fl-pe"><button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a></p></div>`;
     livro.style.setProperty("--capa", L.cor);
     corpo.querySelector(".alb-vira").innerHTML = [[anosC[k - 1], -1], [anosC[k + 1], 1]].map(([x, s]) => `<button type="button" data-alb-ano="${x || ""}"${x ? "" : " disabled"}>${x ? (s < 0 ? `‹ ${anoNum(x)}` : `${anoNum(x)} ›`) : s < 0 ? "Início" : "Fim"}</button>`).join("");
     if (velha) velha.replaceWith(nova); else livro.append(nova);
@@ -641,7 +667,7 @@ async function renderAlbum(sub) {
     corpo.innerHTML = vs.length ? ["rj", "sp"].map(c => { const l = vs.filter(v => albCid(v.a) === c), g = {}; if (!l.length) return "";
       l.forEach(v => (g[Math.floor(anoNum(v.a) / 10) * 10] ||= []).push(v));
       return `<section class="alb-cid" style="--capa:${ALB_LIVRO[c].cor}"><h2>${ALB_LIVRO[c].nome} <small>${l.length} figurinha${l.length === 1 ? "" : "s"}</small></h2>${Object.keys(g).sort((x, y) => y - x).map(d => `<h3>Anos ${d < 2000 ? d.slice(2) : d}</h3><div class="fgs fgs-p">${g[d].map(v => albFig(D, v.slug, v.a, true, `${D.nome(v.slug, v.a)} ${anoNum(v.a)}`)).join("")}</div>`).join("")}</section>`; }).join("")
-      : `<div class="alb-vazio"><b>Nenhuma figurinha ainda</b><p>Abra um dos álbuns e toque nas escolas que você viu desfilar.</p><a class="pill solid" href="#/album">Ver os álbuns</a></div>`;
+      : `<div class="alb-vazio"><b>Nenhuma figurinha ainda</b><p>Abra um dos álbuns e segure nas escolas que você viu desfilar.</p><a class="pill solid" href="#/album">Ver os álbuns</a></div>`;
   };
   const selos = async () => { const h = await selosHTML(); if (corpo.isConnected) corpo.innerHTML = (m && m.s ? "" : `<a class="alb-dica" href="#/minha-escola"><b>Escolha a sua escola</b><span>E libere os selos que são só dela →</span></a>`) + h; };
   const estante = () => { corpo.innerHTML = `<div class="estante">${["rj", "sp"].map(c => albCapa(D, c, "a", `href="#/album/${c}"`)).join("")}</div>`; };
@@ -656,7 +682,7 @@ async function renderAlbum(sub) {
     const lv = corpo.querySelector(".livro"); let x0 = null, y0 = 0;
     lv.addEventListener("touchstart", ev => { x0 = ev.touches.length === 1 ? ev.touches[0].clientX : null; y0 = ev.touches[0].clientY; }, { passive: true });
     lv.addEventListener("touchend", ev => { if (x0 == null || lv.querySelector(".alb-capa")) return; const dx = ev.changedTouches[0].clientX - x0, dy = ev.changedTouches[0].clientY - y0; x0 = null;
-      if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.8) { const b = corpo.querySelectorAll(".alb-vira button")[dx < 0 ? 1 : 0]; if (b && !b.disabled) vai(b.dataset.albAno); } }, { passive: true }); }
+      if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2.2) { const b = corpo.querySelectorAll(".alb-vira button")[dx < 0 ? 1 : 0]; if (b && !b.disabled) vai(b.dataset.albAno); } }, { passive: true }); }
   else if (aba === "figurinhas") coladas(); else await selos();
   await topo();
   /* chamada depois de qualquer marcação: nova figurinha entra com o gesto de colar */
@@ -669,17 +695,20 @@ async function renderAlbum(sub) {
     await topo();
   };
   app.onclick = async ev => {
-    const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on)");
+    const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on), [data-alb-todas]");
     if (cp) { const k = cp.dataset.albComp, igual = k + anoNum(a); vai(D.anos[igual] ? igual : ultimo(k)); }
     else if (ev.target.closest("[data-alb-escolhe]")) corpo.querySelector(".alb-nav").scrollIntoView({ behavior: "smooth", block: "start" });
     else if (an && an.dataset.albAno) { vai(an.dataset.albAno); const lv = corpo.querySelector(".livro-cx"); if (!("fica" in an.dataset) && lv.getBoundingClientRect().top < 0) lv.scrollIntoView({ block: "start" }); }
-    else if (f) { const [s, x] = f.dataset.fig.split("|"); viMarca(s, x); await window.__pintaSelos(s, x); await avisaSelos(); if (vistosDe(x) === D.anos[x].length) confeteja(); }
-    else if (ev.target.closest("[data-alb-todas]")) {
-      const novas = D.anos[a].filter(s => !viDe(s, a).has(a)), x = a; novas.forEach(s => viMarca(s, x));
-      let k = 0; corpo.querySelectorAll(".fg:not(.on)").forEach(b => { const [s] = b.dataset.fig.split("|"), t = document.createElement("template"); t.innerHTML = albFig(D, s, x, true, b.querySelector("b").textContent, "cola", b.dataset.n); const n = t.content.firstElementChild; n.style.animationDelay = `${k++ * 45}ms`; b.replaceWith(n); });
-      nav(); conta(); await topo(); await avisaSelos(); confeteja();
-    }
+    /* toque rápido não cola: só avisa; teclado e leitor de tela (clique sem ponteiro) colam direto */
+    else if (f) { if (ev.detail === 0) await cola(f); else dicaSegura(f); }
   };
+  const cola = async b => {
+    if (b.dataset.fig) { const [s, x] = b.dataset.fig.split("|"); if (viDe(s, x).has(x)) return; viMarca(s, x); await window.__pintaSelos(s, x); await avisaSelos(); if (vistosDe(x) === D.anos[x].length) confeteja(); return; }
+    const x = a; D.anos[x].filter(s => !viDe(s, x).has(x)).forEach(s => viMarca(s, x));
+    let k = 0; corpo.querySelectorAll(".fg:not(.on)").forEach(b => { const [s] = b.dataset.fig.split("|"), t = document.createElement("template"); t.innerHTML = albFig(D, s, x, true, b.querySelector("b").textContent, "cola", b.dataset.n); const n = t.content.firstElementChild; n.style.animationDelay = `${k++ * 45}ms`; b.replaceWith(n); });
+    nav(); conta(); await topo(); await avisaSelos(); confeteja();
+  };
+  seguraPara(corpo, ".alb-pag .fg:not(.on), [data-alb-todas]", cola);
   window.scrollTo(0, 0);
 }
 /* janela do álbum: figurinha ampliada ou detalhe do selo */
@@ -1794,26 +1823,17 @@ async function renderIdades(cid, eu) {
   const [fund, H, D] = await Promise.all([getJSON("data/fundacao.json"), getJSON(`data/historico-${cid}.json`), albDados()]);
   const F = fund[cid], hoje = new Date(), MES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
   const ultimo = Math.max(...Object.values(H).flatMap(h => h.l.map(r => +anoNum(r.a))));
-  const atual = s => H[s].l.some(r => +anoNum(r.a) === ultimo);
-  const todas = Object.keys(H).filter(s => F[s] && F[s].f).map(s => { const [a, m, d] = F[s].f.split("-").map(Number);
+  /* as duas que se fundiram na Unidos de Lucas em 1966 não têm idade de hoje */
+  const fundidas = new Set(["aprendizes-de-lucas", "unidos-da-capela"]);
+  const todas = Object.keys(H).filter(s => F[s] && F[s].f && !fundidas.has(s)).map(s => { const [a, m, d] = F[s].f.split("-").map(Number);
     return { s, n: H[s].n, f: F[s].f, a, data: `${d}${d === 1 ? "º" : ""} ${MES[m - 1]} ${a}`, idade: hoje.getFullYear() - a - (hoje.getMonth() + 1 < m || hoje.getMonth() + 1 === m && hoje.getDate() < d ? 1 : 0), cor: corLinha(s, H[s].co) }; }).sort((x, y) => x.f < y.f ? -1 : 1);
-  const escura = c => /^#[0-9a-f]{6}$/i.test(c) && lum(c) < .03;
-  let so = !(eu && H[eu] && !atual(eu));
-  const pinta = () => {
-    const l = so ? todas.filter(x => atual(x.s)) : todas, mx = l[0].idade, k = l.findIndex(x => x.s === eu), sem = Object.keys(H).filter(s => atual(s) && !(F[s] && F[s].f)).map(s => H[s].n);
-    let dec = null;
-    app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › ${eu && H[eu] ? `<a href="#/escola/${eu}/${cid}">${esc(H[eu].n)}</a> › ` : ""}Idade das escolas</div>
-    <h1 class="est-tit">Da mais velha à mais nova</h1>
+  const sem = Object.keys(H).filter(s => H[s].l.some(r => +anoNum(r.a) >= ultimo - 3) && !(F[s] && F[s].f)).map(s => H[s].n);
+  app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › ${eu && H[eu] ? `<a href="#/escola/${eu}/${cid}">${esc(H[eu].n)}</a> › ` : ""}Idade das escolas</div>
+    <h1 class="est-tit">Ranking de idade</h1><p class="small-lead">Da escola mais velha à mais nova.</p>
     <nav class="alb-abas id-abas" aria-label="Carnaval">${[["rj", "Rio de Janeiro"], ["sp", "São Paulo"]].map(([c, t]) => `<a href="#/idades/${c}"${c === cid ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
-    <div class="alb-comps id-filtro"><button type="button" data-so="1" aria-pressed="${so}">Carnaval ${ultimo}</button><button type="button" data-so="" aria-pressed="${!so}">Todas do acervo</button></div>
-    ${k >= 0 ? `<button type="button" class="id-eu" data-id-ir style="--sc1:${l[k].cor}"><b>${k + 1}ª</b><span><strong>${esc(l[k].n)}</strong> tem ${l[k].idade} anos e é a ${k === 0 ? "mais velha" : k === l.length - 1 ? "mais nova" : `${k + 1}ª mais velha`} entre ${l.length} escolas</span></button>` : ""}
-    <ol class="ids">${l.map((x, i) => { const d = Math.floor(x.a / 10) * 10, cab = d !== dec ? `<li class="id-dec">Fundadas nos anos ${d < 2000 ? String(d).slice(2) : d}</li>` : ""; dec = d; const e = D.escudo(x.s, cid === "sp" ? "sp-0" : "0");
-      return `${cab}<li><a href="#/escola/${x.s}/${cid}" class="${x.s === eu ? "eu" : ""}" style="--sc1:${x.cor};--w:${(x.idade / mx * 100).toFixed(1)}%;--i:${Math.min(i, 14)}"><i>${i + 1}</i>${e ? `<img src="${esc(e)}" alt="" width="40" height="40" loading="lazy" decoding="async">` : `<span class="est-sem"></span>`}<span class="id-n"><strong>${esc(x.n)}</strong><small>${x.data}</small></span><b>${x.idade}<small> anos</small></b><span class="id-b"><span${escura(x.cor) ? " data-escura" : ""}></span></span></a></li>`; }).join("")}</ol>
-    <p class="fonte">Datas de fundação: Wikipédia. A idade conta os anos completos até hoje.${so && sem.length ? ` Sem data confirmada: ${esc(sem.join(", "))}.` : so ? "" : " Só entram as escolas do acervo com data de fundação confirmada; algumas já não desfilam."}</p>`;
-  };
-  pinta();
-  app.onclick = ev => { const b = ev.target.closest("[data-so]"); if (b) { so = !!b.dataset.so; pinta(); return; }
-    if (ev.target.closest("[data-id-ir]")) app.querySelector(".ids .eu").scrollIntoView({ behavior: "smooth", block: "center" }); };
+    <ol class="ranking ids">${todas.map((x, i) => { const e = D.escudo(x.s, cid === "sp" ? "sp-0" : "0");
+      return `<li><a class="r-row${x.s === eu ? " eu" : ""}" href="#/escola/${x.s}/${cid}" style="--sc1:${x.cor}"><span class="r-pos">${i + 1}º</span>${e ? `<img class="t-escudo" src="${esc(e)}" alt="" loading="lazy" decoding="async">` : `<span class="t-escudo"></span>`}<span class="r-nome"><strong>${esc(x.n)}</strong><span>${x.data}</span></span><span class="id-anos"><b>${x.idade}</b> anos</span></a></li>`; }).join("")}</ol>
+    <p class="fonte">Datas de fundação: Wikipédia. A idade conta os anos completos até hoje, a partir da data que cada escola adota; algumas começaram como bloco ou cordão, como a Portela (1923) e a Vai-Vai (1930). Entram todas as escolas do acervo com data confirmada, de qualquer grupo; algumas já não desfilam.${cid === "rj" ? " Aprendizes de Lucas e Unidos da Capela não aparecem porque se uniram em 1966 e formaram a Unidos de Lucas." : ""}${sem.length ? ` Sem data confirmada: ${esc(sem.join(", "))}.` : ""}</p>`;
   window.scrollTo(0, 0);
 }
 async function renderTitulos(slug, anos, cid) {
