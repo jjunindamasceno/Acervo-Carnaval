@@ -2897,9 +2897,9 @@ function citarHTML(e, page, sec, tipo) {
   } else return "";
   return `<div class="citar"><button type="button" class="citar-abre" aria-expanded="false">Como citar (ABNT)</button><div class="abnt" hidden><p>${html}</p><button class="pill abnt-copia" type="button" data-cita="${esc(txt)}">${ICO_COPIA} <span>Copiar</span></button></div></div>`;
 }
-/* sem sinopse: indica uma reportagem sobre o enredo, dizendo que é reportagem */
-const reportagemHTML = e => { const r = e.web && e.web.reportagem, o = e.web && e.web.original;
-  return (o ? `<div class="colab reportagem"><h3>Este enredo é uma reedição</h3><p>A sinopse do desfile original está no acervo: <a href="#/${esc(o.rota)}/sinopse">${esc(e.nome)} ${esc(o.ano)}</a>. A escola pode adaptar o texto na reedição.</p></div>` : "") + (r ? `<div class="colab reportagem"><h3>A sinopse não foi localizada</h3><p>Para conhecer o enredo, há esta reportagem do ${esc(r.veiculo)} (${esc(r.data)}): <a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>. É texto jornalístico, não o texto oficial da escola.</p></div>` : ""); };
+/* reedição sem sinopse própria: aponta a sinopse do desfile original, no próprio acervo */
+const reedicaoHTML = e => { const o = e.web && e.web.original;
+  return o ? `<div class="colab"><h3>Este enredo é uma reedição</h3><p>A sinopse do desfile original está no acervo: <a href="#/${esc(o.rota)}/sinopse">${esc(e.nome)} ${esc(o.ano)}</a>. A escola pode adaptar o texto na reedição.</p></div>` : ""; };
 function pSinopse(e) {
   /* livro antigo como fonte principal: se a sinopse veio da web e o livro tem o texto do enredo, o livro vem primeiro */
   if (e.livro && e.historico.length && e.sinopse.length && e.web && e.web.fontes && e.web.fontes.sinopse) return `
@@ -2912,7 +2912,7 @@ function pSinopse(e) {
   const hist = e.sinopse.length ? e.historico : [];
   return `
   <div class="sec-head"><h2>${e.web && e.web.tituloSinopse && e.sinopse.length ? esc(e.web.tituloSinopse) : e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto do enredo" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
-  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : (e.web ? reportagemHTML(e) + colabBox(e, "a sinopse") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`)}</div>
+  <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : (e.web ? reedicaoHTML(e) + colabBox(e, "a sinopse") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`)}</div>
   ${sin === e.historico ? autoriaHTML(e) : ""}${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}${sin.length ? citarHTML(e, e.paginas.sinopse || e.paginas.historico, "sinopse", e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto" : "Histórico") : ""}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir histórico")}</div></div>
     <div class="reading" data-read="historico" data-title="Histórico · ${esc(e.nome)}">${toPara(hist, "clickable")}</div>${autoriaHTML(e)}${source(e, e.paginas.historico)}${citarHTML(e, e.paginas.historico, null, "Histórico")}` : ""}`;
