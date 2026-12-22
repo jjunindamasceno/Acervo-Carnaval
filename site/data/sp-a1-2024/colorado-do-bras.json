@@ -1,1 +1,121 @@
-{"nome": "Colorado do Brás", "slug": "colorado-do-bras", "nomeLivro": "Colorado do Brás", "presidente": "Antônio Carlos Borges (Ká)", "cores": ["#c8102e", "#ffffff"], "enredo": "Os encantos da raiz do Mandacaru", "carnavalesco": "Anselmo Brito", "capa": null, "logo": null, "paginaInicial": null, "paginaFinal": null, "paginas": {}, "historico": [], "sinopse": [], "justificativa": [], "pesquisa": [], "roteiro": [], "roteiroTexto": [], "alegorias": [], "fantasias": [], "casais": [], "samba": {"ficha": ["Compositores: Lico Monteiro/ Richard Valença/ Leandro Thomaz/ João Perigo/ Lucas Macedo/ Jefferson Oliveira/ Telmo Augusto/ Felipe Zizou/ Mingauzinho", "Intérprete: Léo do Cavaco"], "autores": "Lico Monteiro/ Richard Valença/ Leandro Thomaz/ João Perigo/ Lucas Macedo/ Jefferson Oliveira/ Telmo Augusto/ Felipe Zizou/ Mingauzinho", "interprete": "Léo do Cavaco", "letra": ["Meu chão rachado, areia de marola", "Repente dessa história", "Semente do meu lugar", "No aperreio de um cabra lusitano", "Maré baixa é oceano", "Soprou o vento de além-mar", "A ambição aportou (ôô)", "Nordestino resistiu (resistiu)", "Raiz forte de mandacaru", "A essência desse meu Brasil", "", "As águas de Oxalá, pra lavar a escadaria", "Na benção do Bonfim, tem santaria", "Banho de cheiro, resistência vem da fé", "A magia nos terreiros de candomblé", "", "Do barro que moldou a criação", "Nasce a arte nas trincheiras do sertão", "Segue a cavalhada, o destino está escrito", "Nos festejos, na congada, abençoa Benedito", "Moça bonita empodera meu repente", "É o ventre dessa gente", "Eta povo encarnado", "Ah! que saudade da fulô da minha terra", "Puxa o fole sanfoneiro no forró da Colorado", "", "Pula fogueira amor, hoje eu tô que tô pegue seu par, vem dançar, viva São João “arraiá” do Brás, bom demais que só minha escola, meu xodó, se “avexe” não."], "notas": [], "justificativa": []}, "ficha": {"profissionais": ["Carnavalesco: Anselmo Brito", "Presidente: Antônio Carlos Borges - \"Ká\"", "Diretor de Carnaval: Jairo Roizen e Karyn Fernandez", "Diretoria de Harmonia: João Daniel", "Mestre de Bateria: Mestre Acerola de Angola", "Intérprete: Léo do Cavaco", "Coreógrafo da Comissão de Frente: Paula Gasparini", "Rainha de Bateria: Camila Prins", "Mestre-Sala: Brunno Mathias", "Porta-bandeira: Jéssica Passos", "Resultado: 2º lugar, 269,5 pontos"]}, "links": {"audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/17/samba/2024/samba.mp3"}, "modelo": "web", "pdf": null, "web": {"escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=15107", "rotulo": "Página na SASP", "fonte": "SASP – Acervo Virtual do Carnaval SP, 2024 (Grupo de Acesso 1) – Colorado do Brás", "fonteLetra": "da página da escola no acervo da SASP (2024)", "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista."}, "noite": "2024-02-11", "noiteNome": "Domingo, 11/02/2024", "ordem": 5}
+{
+ "nome": "Colorado do Brás",
+ "slug": "colorado-do-bras",
+ "nomeLivro": "Colorado do Brás",
+ "presidente": "Antônio Carlos Borges (Ká)",
+ "cores": [
+  "#c8102e",
+  "#ffffff"
+ ],
+ "enredo": "Os encantos da raiz do Mandacaru",
+ "carnavalesco": "Anselmo Brito",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [
+  "Introdução",
+  "Deixe-me apresentar: sou arretado, cabra da peste. Sou a terra onde o chão rachado já foi água, onde a mula não tem cabeça e nem todo santo é tão santo assim.",
+  "Sou o Nordeste, contado por mim mesmo, pelas minhas histórias e pelas histórias do meu povo. Quem não quiser acreditar, eu garanto que convencerei. De conto em conto é que o nordestino se faz contador de histórias. Por aí, lhe chamam de repentista. Leva a sua viola e transforma em poesia aquilo tudo que testemunha nas andanças da vida. Ei, você que está lendo! Este repente vai ser especial, quero lhe mostrar as raízes fortes por trás do espraiar dos galhos nordestinos neste Brasil afora. “Simbora”, moço. Sobe na charrete e “vamo simbora”.",
+  "Sinopse",
+  "Tem gente por aí que tem a coragem de dizer que o Nordeste não é lugar pra ninguém viver. Tá “abirobado”, é? Um mandacaru se firma em lugares que qualquer um duvida.",
+  "Foi nesta exuberante terra que os portugueses iniciaram um processo violento de colonização. Antes de ser Nordeste, esta terra já nasceu tendo que resistir à invasão! Quando eles chegaram, os povos originários que aqui estavam persistiram, lutaram e mantiveram um pedacinho deste lugar. É deste processo que a gente surgiu e se fez, tal qual um Mandacaru, firme, forte, casca grossa, capaz de se adaptar e crescer em qualquer condição, mas com raízes cravadas neste solo.",
+  "“Eita que Cabral errou o seu caminho\nQueria Índia, mas mudou o rumo do seu Barquinho\nEncontrou o Índio, dono desse pedacinho de Terra\nQue só queria paz, jamais a guerra…”",
+  "Antes mesmo da colonização deste Brasil, a gente já tinha resistido a enxurrada, alagamento e até mesmo ao fundo do mar… afinal, contam por aí que o Nordeste já virou mar, muito antes da canção, e que existe, até hoje, um pedacinho da nossa terra escondida por essa imensidão marítima. Seguimos, fortes e firmes.",
+  "“Tem gente por aí que diz que por aqui\nTinha ilha que não existe mais, nem aqui, nem ali\nQue pelas águas ela foi tomada e acabada.\nNem pelos navios ela foi encontrada…”",
+  "Já se perguntou o que torna nossa raiz tão forte? Na maioria das vezes, o nordestino é lembrado pela fé. Mas não é à toa, né? Ô povinho pra ter fé! Aqui tem romaria pra santinha, tem lavagem de escadaria e ainda tem gente que goste de santo do Candomblé. Mas onde já se viu um lugar com tanta fé? A religião do povo nordestino é uma mistura sagrada entre os muitos cultos no Brasil.",
+  "Tem herança da colonização portuguesa, ancestralidade africana, o legado dos indígenas. Talvez seja, no mundo inteirinho, o lugar com maior sincretismo.",
+  "“Tem pajé, tem fé, feitiçaria\nTem candomblé, tem axé, encantaria…\nTem romaria e lavagem de escadaria\nVela acesa, pedido feito e caminho aberto\nAqui a maldade não passa nem perto…”",
+  "“O cantinho da felicidade, está onde a gente quer\nDo nosso jeito, na hora certa, com muita fé\nDançar uma quadrilha ou um arrasta pé\nO nordestino te mostra o jeito que é…”"
+ ],
+ "justificativa": [
+  "Toda raiz de mandacaru é um pedaço de terra nordestina. No carnaval de 2024, a Colorado do Brás se inspira em um dos maiores símbolos do Nordeste para trazer ao sambódromo do Anhembi os encantos deste povo, através de suas próprias histórias.",
+  "O Mandacaru, uma espécie de cacto presente em quase toda a região nordestina – e, praticamente, apenas lá – é símbolo da força dessa gente lutadora, que resiste aos mais diversos percalços e segue, firme e forte, com os pés fincados em suas raízes. São os contos, as histórias verídicas e fictícias que constroem a prosa e a poesia deste Nordeste de tantos personagens, famosos e anônimos em busca de um sonho. Da invasão portuguesa ao Brasil, que chamam de “descobrimento”, até os dias atuais, é a narrativa e o protagonismo deste povo que evidenciam a cultura, a fé, as festas e as tradições nordestinas. Lendas, contos, cantos, festejos, romarias e curiosidades compõem esta história. Mais do que homenagear o Nordeste como território, berço do Brasil, a Colorado do Brás quer honrar seu povo, sua cultura e sua importância."
+ ],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Lico Monteiro/ Richard Valença/ Leandro Thomaz/ João Perigo/ Lucas Macedo/ Jefferson Oliveira/ Telmo Augusto/ Felipe Zizou/ Mingauzinho",
+   "Intérprete: Léo do Cavaco"
+  ],
+  "autores": "Lico Monteiro/ Richard Valença/ Leandro Thomaz/ João Perigo/ Lucas Macedo/ Jefferson Oliveira/ Telmo Augusto/ Felipe Zizou/ Mingauzinho",
+  "interprete": "Léo do Cavaco",
+  "letra": [
+   "Meu chão rachado, areia de marola",
+   "Repente dessa história",
+   "Semente do meu lugar",
+   "No aperreio de um cabra lusitano",
+   "Maré baixa é oceano",
+   "Soprou o vento de além-mar",
+   "A ambição aportou (ôô)",
+   "Nordestino resistiu (resistiu)",
+   "Raiz forte de mandacaru",
+   "A essência desse meu Brasil",
+   "",
+   "As águas de Oxalá, pra lavar a escadaria",
+   "Na benção do Bonfim, tem santaria",
+   "Banho de cheiro, resistência vem da fé",
+   "A magia nos terreiros de candomblé",
+   "",
+   "Do barro que moldou a criação",
+   "Nasce a arte nas trincheiras do sertão",
+   "Segue a cavalhada, o destino está escrito",
+   "Nos festejos, na congada, abençoa Benedito",
+   "Moça bonita empodera meu repente",
+   "É o ventre dessa gente",
+   "Eta povo encarnado",
+   "Ah! que saudade da fulô da minha terra",
+   "Puxa o fole sanfoneiro no forró da Colorado",
+   "",
+   "Pula fogueira amor, hoje eu tô que tô pegue seu par, vem dançar, viva São João “arraiá” do Brás, bom demais que só minha escola, meu xodó, se “avexe” não."
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Carnavalesco: Anselmo Brito",
+   "Presidente: Antônio Carlos Borges - \"Ká\"",
+   "Diretor de Carnaval: Jairo Roizen e Karyn Fernandez",
+   "Diretoria de Harmonia: João Daniel",
+   "Mestre de Bateria: Mestre Acerola de Angola",
+   "Intérprete: Léo do Cavaco",
+   "Coreógrafo da Comissão de Frente: Paula Gasparini",
+   "Rainha de Bateria: Camila Prins",
+   "Mestre-Sala: Brunno Mathias",
+   "Porta-bandeira: Jéssica Passos",
+   "Resultado: 2º lugar, 269,5 pontos"
+  ]
+ },
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/17/samba/2024/samba.mp3"
+ },
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=15107",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 2024 (Grupo de Acesso 1) – Colorado do Brás",
+  "fonteLetra": "da página da escola no acervo da SASP (2024)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "fontes": {
+   "sinopse": "JobelliPhotos, sinopse da Colorado do Brás (2023)"
+  },
+  "links": {
+   "sinopse": "https://www.jobelliphotos.com.br/colorado-do-bras-divulga-sinopse-e-o-regulamento-do-concurso-de-samba-enredo-para-carnaval-2024/"
+  }
+ },
+ "noite": "2024-02-11",
+ "noiteNome": "Domingo, 11/02/2024",
+ "ordem": 5,
+ "_manual": {
+  "sinopse": "JobelliPhotos"
+ }
+}

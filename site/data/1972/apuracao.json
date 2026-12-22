@@ -36,7 +36,8 @@
  "extras": [
   "Cronometragem"
  ],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para Unidos de Padre Miguel, Mocidade Independente de Padre Miguel, Unidos de Lucas, Em Cima da Hora, Império da Tijuca, Estação Primeira de Mangueira, Imperatriz Leopoldinense, Império Serrano, Acadêmicos do Salgueiro. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte. No mapa publicado, as colunas Bateria e Melodia são idênticas em todas as escolas, o que sugere uma coluna repetida por engano na fonte: leia as notas desses dois quesitos com cautela.",
+ "notaAjuste": "Em Unidos de Padre Miguel, Mocidade Independente de Padre Miguel, Unidos de Lucas, Em Cima da Hora, Império da Tijuca, Imperatriz Leopoldinense, Império Serrano, Acadêmicos do Salgueiro, a soma das notas impressas não dá o total impresso no próprio mapa; a diferença está na coluna “Ajuste”. As colunas Bateria e Melodia saíram idênticas no mapa.",
+ "fonteTexto": "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil",
  "nomes": {
   "unidos-de-padre-miguel": "Unidos de Padre Miguel",
   "mocidade": "Mocidade Independente de Padre Miguel",
@@ -51,7 +52,12 @@
   "estacio-de-sa": "Unidos de São Carlos",
   "salgueiro": "Acadêmicos do Salgueiro"
  },
- "rebaixadas": [],
+ "rebaixadas": [
+  "estacio-de-sa",
+  "imperio-da-tijuca",
+  "unidos-de-lucas",
+  "unidos-de-padre-miguel"
+ ],
  "julgadores": [
   [
    "Bateria",
@@ -246,12 +252,11 @@
     5.0
    ],
    "penalidade": 0.0,
-   "total": 62.0,
+   "total": 65.0,
    "posicao": 2,
    "extras": [
     10.0
-   ],
-   "ajuste": -3.0
+   ]
   },
   "portela": {
    "notas": [

@@ -32,7 +32,9 @@
  "extras": [
   "Cronometragem"
  ],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para Unidos do Jacarezinho, Em Cima da Hora, Imperatriz Leopoldinense, Unidos de Vila Isabel. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.",
+ "notaAjuste": "Em Unidos de Vila Isabel, a soma das notas impressas não dá o total impresso no próprio mapa; a diferença está na coluna “Ajuste”.",
+ "fonteTexto": "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil",
+ "nota": "Portela e Imperatriz Leopoldinense empataram com 53 pontos. As notas eram dadas em números inteiros, o que tornava os empates comuns.",
  "nomes": {
   "unidos-do-jacarezinho": "Unidos do Jacarezinho",
   "tupy-de-bras-de-pina": "Tupy de Brás de Pina",
@@ -45,7 +47,10 @@
   "mocidade": "Mocidade Independente de Padre Miguel",
   "imperio-serrano": "Império Serrano"
  },
- "rebaixadas": [],
+ "rebaixadas": [
+  "tupy-de-bras-de-pina",
+  "unidos-do-jacarezinho"
+ ],
  "julgadores": [
   [
    "Bateria",
@@ -367,12 +372,11 @@
     4.0
    ],
    "penalidade": 0.0,
-   "total": 51.0,
+   "total": 53.0,
    "posicao": 5,
    "extras": [
     10.0
-   ],
-   "ajuste": -2.0
+   ]
   },
   "em-cima-da-hora": {
    "notas": [
@@ -420,12 +424,11 @@
     4.0
    ],
    "penalidade": 0.0,
-   "total": 50.0,
+   "total": 49.0,
    "posicao": 6,
    "extras": [
     10.0
-   ],
-   "ajuste": 1.0
+   ]
   },
   "mocidade": {
    "notas": [
@@ -525,12 +528,12 @@
     3.0
    ],
    "penalidade": 0.0,
-   "total": 42.0,
+   "total": 43.0,
    "posicao": 8,
    "extras": [
     10.0
    ],
-   "ajuste": 1.0
+   "ajuste": 2.0
   },
   "tupy-de-bras-de-pina": {
    "notas": [
@@ -630,12 +633,11 @@
     2.0
    ],
    "penalidade": 0.0,
-   "total": 37.0,
+   "total": 38.0,
    "posicao": 10,
    "extras": [
     10.0
-   ],
-   "ajuste": -1.0
+   ]
   }
  }
 }

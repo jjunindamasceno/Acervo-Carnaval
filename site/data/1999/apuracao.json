@@ -937,7 +937,10 @@
   "imperio-serrano": "Império Serrano",
   "sao-clemente": "São Clemente"
  },
- "rebaixadas": [],
+ "rebaixadas": [
+  "imperio-serrano",
+  "sao-clemente"
+ ],
  "julgadores": [
   [
    "Mestre-Sala e Porta-Bandeira",

@@ -293,10 +293,10 @@
    "posicao": 4,
    "extras": [
     10.0,
-    0.0,
+    10.0,
     10.0
    ],
-   "ajuste": 10.0
+   "ajuste": 0.0
   },
   "caprichosos-de-pilares": {
    "notas": [
@@ -358,10 +358,10 @@
    "posicao": 5,
    "extras": [
     10.0,
-    0.0,
+    10.0,
     10.0
    ],
-   "ajuste": 10.0
+   "ajuste": 0.0
   },
   "salgueiro": {
    "notas": [
@@ -807,10 +807,10 @@
    "posicao": 12,
    "extras": [
     10.0,
-    0.0,
+    10.0,
     0.0
    ],
-   "ajuste": 10.0
+   "ajuste": 0.0
   },
   "unidos-do-cabucu": {
    "notas": [
@@ -1092,8 +1092,11 @@
   "Cronometragem",
   "Concentração e início de desfile"
  ],
- "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para União da Ilha do Governador, Caprichosos de Pilares, Portela. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "rebaixadas": [
+  "academicos-de-santa-cruz",
+  "sao-clemente",
+  "em-cima-da-hora"
+ ],
  "julgadores": [
   [
    "Bateria",
@@ -1169,5 +1172,7 @@
  "julgadoresFonte": [
   "Galeria do Samba",
   "https://galeriadosamba.com.br/carnaval/1985/notas/"
- ]
+ ],
+ "conferido": "http://www.sambariocarnaval.com/index.php?sambando=mapa1985",
+ "nota": "Caprichosos de Pilares, Salgueiro e Império Serrano empataram com 214 pontos; Estácio de Sá e Império da Tijuca empataram com 200 pontos. As notas eram dadas em números inteiros, o que tornava os empates comuns."
 }

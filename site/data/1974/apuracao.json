@@ -29,7 +29,11 @@
  "desempate": [],
  "jurados": 1,
  "regra": "soma",
- "notaAjuste": "No mapa, todas as escolas receberam ainda 10 pontos de cronometragem, que não entram no total aqui, como na classificação do Galeria do Samba. A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para Estação Primeira de Mangueira. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.",
+ "extras": [
+  "Cronometragem"
+ ],
+ "fonteTexto": "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil",
+ "nota": "Nenhuma escola caiu: as dez continuaram no Grupo 1 em 1975, que passou a ter doze. Portela e Império Serrano empataram com 103 pontos; Unidos de São Carlos e Unidos de Vila Isabel, com 77. As notas eram dadas em números inteiros, o que tornava os empates comuns.",
  "nomes": {
   "beija-flor": "Beija-Flor de Nilópolis",
   "em-cima-da-hora": "Em Cima da Hora",
@@ -156,8 +160,11 @@
     10.0
    ],
    "penalidade": 0.0,
-   "total": 94.0,
-   "posicao": 1
+   "total": 104.0,
+   "posicao": 1,
+   "extras": [
+    10.0
+   ]
   },
   "portela": {
    "notas": [
@@ -205,8 +212,11 @@
     10.0
    ],
    "penalidade": 0.0,
-   "total": 93.0,
-   "posicao": 2
+   "total": 103.0,
+   "posicao": 2,
+   "extras": [
+    10.0
+   ]
   },
   "imperio-serrano": {
    "notas": [
@@ -254,8 +264,11 @@
     10.0
    ],
    "penalidade": 0.0,
-   "total": 93.0,
-   "posicao": 3
+   "total": 103.0,
+   "posicao": 3,
+   "extras": [
+    10.0
+   ]
   },
   "mangueira": {
    "notas": [
@@ -303,9 +316,11 @@
     10.0
    ],
    "penalidade": 0.0,
-   "total": 92.0,
+   "total": 101.0,
    "posicao": 4,
-   "ajuste": 1.0
+   "extras": [
+    10.0
+   ]
   },
   "mocidade": {
    "notas": [
@@ -353,8 +368,11 @@
     10.0
    ],
    "penalidade": 0.0,
-   "total": 90.0,
-   "posicao": 5
+   "total": 100.0,
+   "posicao": 5,
+   "extras": [
+    10.0
+   ]
   },
   "imperatriz-leopoldinense": {
    "notas": [
@@ -402,8 +420,11 @@
     7.0
    ],
    "penalidade": 0.0,
-   "total": 73.0,
-   "posicao": 6
+   "total": 83.0,
+   "posicao": 6,
+   "extras": [
+    10.0
+   ]
   },
   "beija-flor": {
    "notas": [
@@ -451,8 +472,11 @@
     9.0
    ],
    "penalidade": 0.0,
-   "total": 72.0,
-   "posicao": 7
+   "total": 82.0,
+   "posicao": 7,
+   "extras": [
+    10.0
+   ]
   },
   "em-cima-da-hora": {
    "notas": [
@@ -500,8 +524,11 @@
     7.0
    ],
    "penalidade": 0.0,
-   "total": 68.0,
-   "posicao": 8
+   "total": 78.0,
+   "posicao": 8,
+   "extras": [
+    10.0
+   ]
   },
   "estacio-de-sa": {
    "notas": [
@@ -549,8 +576,11 @@
     7.0
    ],
    "penalidade": 0.0,
-   "total": 67.0,
-   "posicao": 9
+   "total": 77.0,
+   "posicao": 9,
+   "extras": [
+    10.0
+   ]
   },
   "vila-isabel": {
    "notas": [
@@ -598,8 +628,11 @@
     7.0
    ],
    "penalidade": 0.0,
-   "total": 67.0,
-   "posicao": 10
+   "total": 77.0,
+   "posicao": 10,
+   "extras": [
+    10.0
+   ]
   }
  }
 }

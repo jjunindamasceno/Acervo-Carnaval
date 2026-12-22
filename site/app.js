@@ -1915,8 +1915,7 @@ function resultadoHTML(ap0, idx, fotos) {
     <tr>${ap0.soTotais ? "" : ap0.quesitos.map((_, k) => Array.from({ length: njq[k] }, (_, j) => `<th>J${j + 1}</th>`).join("") + `<th class="n-sub">Soma</th>`).join("")}</tr></thead>
     <tbody>${final.map(s => { const e = ap0.escolas[s]; return `<tr><th class="n-esc">${e.posicao}º ${esc(curto(s))}</th>${e.notas.map((ns, q) => { const d = descarte(ns); return ap0.soTotais ? `<td>${fmtPts(e.totais[q])}</td>` : Array.from({ length: njq[q] }, (_, j) => j < ns.length ? `<td${d.includes(j) ? ' class="desc" title="Nota descartada"' : ""}>${fmtNota(ns[j])}</td>` : `<td>–</td>`).join("") + `<td class="n-sub">${fmtPts(e.totais[q])}</td>`; }).join("")}${(ap0.extras || []).map((_, k) => `<td class="n-x">${e.extras && e.extras[k] ? (e.extras[k] > 0 ? "+" : "−") + fmtNota(Math.abs(e.extras[k])) : "0"}</td>`).join("")}${temAjuste ? `<td class="n-x">${e.ajuste ? (e.ajuste > 0 ? "+" : "−") + fmtNota(Math.abs(e.ajuste)) : ""}</td>` : ""}<td class="n-tot"><strong>${fmtPts(e.total)}</strong>${e.penalidade ? `<small title="Penalidade">−${fmtPts(e.penalidade)}</small>` : ""}</td></tr>`; }).join("")}</tbody>
   </table></div>
-  <p class="notas-leg">${legenda}${ap0.extras ? ` Nas colunas ${ap0.extras.map(x => `“${esc(x)}”`).join(", ")}, os pontos somados (+) ou descontados (−) pelo regulamento da época.` : ""} Arraste a tabela para o lado para ver todos os quesitos.</p>
-  ${ap0.notaAjuste ? `<p class="notas-leg">${esc(ap0.notaAjuste)}</p>` : ""}`;
+  <p class="notas-leg">${legenda}${ap0.extras ? ` Nas colunas ${ap0.extras.map(x => `“${esc(x)}”`).join(", ")}, os pontos somados (+) ou descontados (−) pelo regulamento da época.` : ""} Arraste a tabela para o lado para ver todos os quesitos.</p>`;
 
   return `
   <section class="bloco resultado">
@@ -1940,7 +1939,7 @@ function resultadoHTML(ap0, idx, fotos) {
     <div class="bump-wrap"><svg class="bump${estreito ? " estreito" : ""}" viewBox="0 0 ${W} ${H}" data-x0="${X(0)}" data-step="${stepX}" data-nq="${nq}" role="img" aria-label="Evolução das posições durante a apuração"><defs><clipPath id="b-rev"><rect class="b-rev" x="0" y="0" width="${W}" height="${H}"/></clipPath></defs>${grade}${lines}${eixo}</svg></div>
     <div class="bump-status"><span class="bump-etapa" aria-live="off"></span><button type="button" class="pill bump-replay" hidden>${ICO_REPLAY} Ver de novo</button></div>
     <p class="bump-resumo" aria-live="polite"></p>`}
-    <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${ap.mapaNome ? `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">${esc(ap.mapaNome)}</a>${ap.oficial ? `, com totais conferidos na <a href="${esc(ap.oficial)}" target="_blank" rel="noopener">classificação oficial da LIESA</a>` : ", com totais conferidos com a classificação do acervo"}` : `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>`}.</p></details>
+    <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${ap.mapaNome ? `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">${esc(ap.mapaNome)}</a>${ap.fonteTexto ? `, ${esc(ap.fonteTexto)}` : ap.oficial ? `, com totais conferidos na <a href="${esc(ap.oficial)}" target="_blank" rel="noopener">classificação oficial da LIESA</a>` : ap.conferido ? `, conferida com o <a href="${esc(ap.conferido)}" target="_blank" rel="noopener">mapa do livro “Da Candelária à Apoteose”, no Sambario</a>` : ""}` : `<a href="${esc(ap.mapa)}" target="_blank" rel="noopener">LIESA, mapa de notas oficial</a>`}.${ap0.notaAjuste ? ` ${esc(ap0.notaAjuste)}` : ""}</p></details>
   </section>`;
 }
 

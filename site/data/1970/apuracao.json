@@ -32,6 +32,7 @@
  "extras": [
   "Cronometragem"
  ],
+ "fonteTexto": "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil",
  "nomes": {
   "unidos-do-jacarezinho": "Unidos do Jacarezinho",
   "academicos-de-santa-cruz": "Acadêmicos de Santa Cruz",
@@ -44,7 +45,10 @@
   "vila-isabel": "Unidos de Vila Isabel",
   "portela": "Portela"
  },
- "rebaixadas": [],
+ "rebaixadas": [
+  "unidos-do-jacarezinho",
+  "academicos-de-santa-cruz"
+ ],
  "julgadores": [
   [
    "Bateria",

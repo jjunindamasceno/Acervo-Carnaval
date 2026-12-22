@@ -1375,7 +1375,10 @@
  "extras": [
   "Bonificações"
  ],
- "rebaixadas": [],
+ "rebaixadas": [
+  "unidos-do-jacarezinho",
+  "imperio-da-tijuca"
+ ],
  "julgadores": [
   [
    "Bateria",
@@ -1471,5 +1474,6 @@
  "julgadoresFonte": [
   "Galeria do Samba",
   "https://galeriadosamba.com.br/carnaval/1987/notas/"
- ]
+ ],
+ "nota": "Império Serrano e Portela empataram com 221 pontos; Estácio de Sá e Beija-Flor empataram com 219 pontos; Salgueiro e Vila Isabel empataram com 216 pontos; São Clemente e Unidos do Cabuçu empataram com 197 pontos. As notas eram dadas em números inteiros, o que tornava os empates comuns."
 }

@@ -353,14 +353,14 @@
     19.0
    ],
    "penalidade": 0.0,
-   "total": 207.0,
+   "total": 205.0,
    "posicao": 5,
    "extras": [
     5.0,
     5.0,
     5.0
    ],
-   "ajuste": 2.0
+   "ajuste": 0.0
   },
   "salgueiro": {
    "notas": [
@@ -418,14 +418,14 @@
     18.0
    ],
    "penalidade": 0.0,
-   "total": 205.0,
+   "total": 204.0,
    "posicao": 6,
    "extras": [
     5.0,
     5.0,
     5.0
    ],
-   "ajuste": 1.0
+   "ajuste": 0.0
   },
   "mocidade": {
    "notas": [
@@ -1026,8 +1026,9 @@
   "Concentração",
   "Início de desfile"
  ],
- "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para União da Ilha do Governador, Acadêmicos do Salgueiro. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "rebaixadas": [
+  "unidos-da-tijuca"
+ ],
  "julgadores": [
   [
    "Bateria",
@@ -1103,5 +1104,6 @@
  "julgadoresFonte": [
   "Galeria do Samba",
   "https://galeriadosamba.com.br/carnaval/1986/notas/"
- ]
+ ],
+ "conferido": "http://www.sambariocarnaval.com/index.php?sambando=mapa1986"
 }

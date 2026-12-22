@@ -1,1 +1,138 @@
-{"nome": "Lins Imperial", "slug": "lins-imperial", "nomeLivro": "Lins Imperial", "presidente": "Flávio Mello", "cores": ["#0b7a3b", "#e85a9b"], "enredo": "Mussum pra sempris - Traga o mé que hoje com a Lins vai ter muito samba no pé!", "carnavalesco": "Eduardo Gonçalves e Ray Menezes", "capa": null, "logo": null, "paginaInicial": null, "paginaFinal": null, "paginas": {}, "historico": [], "sinopse": [], "justificativa": [], "pesquisa": [], "roteiro": [], "roteiroTexto": [], "alegorias": [], "fantasias": [], "casais": [], "samba": {"ficha": ["Autores: Arlindinho Cruz, Mateus Pranto, Braguinha, Rafael Tinguinha, Lucas Donato, Naldo do Lins, Pezão, Carlinhos Bocão, Marquinhos Mola, Hélcio Colored, Genésio, Antônio da Conceição e Samuel Gasman", "Intérprete: Raphael Tinguinha"], "autores": "Arlindinho Cruz, Mateus Pranto, Braguinha, Rafael Tinguinha, Lucas Donato, Naldo do Lins, Pezão, Carlinhos Bocão, Marquinhos Mola, Hélcio Colored, Genésio, Antônio da Conceição e Samuel Gasman", "interprete": "Raphael Tinguinha", "letra": ["Nêgo menino, “lá no morro”, iluminado", "O seu destino foi um anjo quem guiou", "Descendo a ladeira, Carlinhos", "Por tantos caminhos, a sua estrela brilhou!", "Com reco-reco na mão, o dom de improvisar", "A vida o ensinou a se reinventar", "Talento como o dele ninguém viu igual", "Um bamba partideiro original", "", "No quintal de folhas secas, tocou surdo de primeira...", "Caiu no samba lá no Morro de Mangueira! (bis)", "Onde parecia um céu no chão", "De verde e rosa, tingiu seu coração", "", "Um dia o artista se torna palhaço", "Nos palcos, pela arte é consagrado", "Dos mestres, as lições ele guardou", "Com sua graça o povo cativou", "Mas quis o destino levar seu sorriso", "Deixando o infinito mais bonito", "Mussum...", "Um trapalhão que inspira tanta gente", "Chama que jamais se apagará", "É luz que há de brilhar “pra sempris”!", "", "Desce mais um mé que a Lins vem festejar...", "E a batucada rola até o sol raiar! (bis)", "Valeu, Mussum, valeu! É grande a saudade", "Do filho que orgulha a comunidade!"], "notas": [], "justificativa": [], "fonteLetra": "do site Sambario (sambariocarnaval.com)"}, "ficha": {"profissionais": ["Presidente: Flávio Mello", "Direção de carnaval: Leandro Lima e Ronaldo Abrahão", "Direção de harmonia: Carlson Renato", "Direção de bateria: Mestre Átila", "Rainha de bateria: Bianca Ramos", "1º casal de mestre-sala e porta-bandeira: Manoela Cardoso e Weslen Santos", "2º casal de mestre-sala e porta-bandeira: Manu Brasil e Paulo Roza", "Responsável pela comissão de frente: Carlos Bolacha", "Autor do enredo: Eduardo Gonçalves e Ray Menezes", "Desfile: 1ª escola a desfilar | 21/04/22 | Passarela do Samba", "Resultado: 12ª colocada no Série Ouro (LIERJ) com 268 pontos"]}, "links": {}, "modelo": "web", "pdf": null, "web": {"escola": "https://www.galeriadosamba.com.br/escolas-de-samba/lins-imperial/2022/", "rotulo": "Página no Galeria do Samba", "fonte": "Galeria do Samba, Carnaval de 2022 – Lins Imperial", "fonteLetra": "da página da escola no Galeria do Samba (2022)", "nota": "Dados reunidos pelo acervo Galeria do Samba."}, "noite": "2022-04-21", "noiteNome": "Quinta-feira, 21/04/2022", "ordem": 1, "fontesCampos": {"compositores": {"url": "https://www.sambariocarnaval.com/index.php?sambando=lins2021", "nome": "Sambario / Carnavalesco / Wikipédia", "rotulo": "fonte"}}}
+{
+ "nome": "Lins Imperial",
+ "slug": "lins-imperial",
+ "nomeLivro": "Lins Imperial",
+ "presidente": "Flávio Mello",
+ "cores": [
+  "#0b7a3b",
+  "#e85a9b"
+ ],
+ "enredo": "Mussum pra sempris - Traga o mé que hoje com a Lins vai ter muito samba no pé!",
+ "carnavalesco": "Eduardo Gonçalves e Ray Menezes",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [
+  "(Enredo lançado para o carnaval de 2021, que não aconteceu por causa da pandemia, e levado à avenida em 2022.)",
+  "Texto-mestre, ou sinopsis",
+  "Dizem que, quando o menino, preto retinto, nasceu com cara de quem tem fome aqui no Morro da Cachoeirinha, veio um anjo atrapalhado, desses que vivem se escorregando pelo caminho, desengonçado, que disse: Vai, Carlinhos! Ser estrela na vida! E o garoto foi. Desajeitado, mas foi. Entre cambalhotas, tropeços e acertos, mas foi. Tudo para ele virava espetáculo. Tanto que ele não era apenas um. Carlinhos era vários!",
+  "E o garoto, muito travesso, debandou com tantas pernas por aí, sempre a se aventurar. Não parava num canto. Escorregava daqui. Escorregava dali. Escorregava acolá. Era difícil de segurar Carlinhos! Preto sabido, driblou a miséria, cortou na mão as dificuldades que a vida lhe impusera. De verdade, meu cumpadi, não tinha tempo ruim para ele! Até porque sabia tirar proveito de tudo para viver, por alguns instantes, em céu de brigadeiro! Eita, menino arteiro!",
+  "Um dia, o mé, que bota a gente comovido como o diabo gosta, fez Carlinhos sair perambulando pelo subúrbio carioca. E no meio do caminho do garoto tinha um bloco. Tinha um bloco no meio do caminho do garoto. Era o União da Guanabara, com tanta gente com cara de fome que nem ele, improvisando no visual e na percussão. Foi ali, rapaziada, que o guri da Cachoeirinha viu no samba uma possibilidade de ser estrela na vida. Carlinhos, daí em diante, nunca mais se esqueceria deste dia. Nunquinha! Porque descobriu ser pé de valsa, cortejando feito mestre-sala. Porque descobriu que também era mestre-sala na arte da música de se reinventar, levando jeito para tocar, de forma incomum, um velho reco-reco cavado num gomo de bambu.",
+  "É, o moleque era atrevido! Tão atrevido que não demorou pra como Carlinhos do reco-reco ficar conhecido! Que ironia, né?! Ganhou o apelido de um instrumento que, em suas mãos, virava ouro, deixando de ser considerado da ralé! E logo não tardou para ele mesmo fazer seu reco-reco, com metais, parafusos e mais o que se tinha por perto. Mas a protagonista da parada era a mola. Ela, igualzinha a ele, ora! Que encolhe, estica, parada não fica, balança, mas não cai! Ui, ui, ui, papai!",
+  "Carlinhos, nessa bagaça, embarcou no bonde do samba e conheceu, pelas bandas de uma tal Praça, o Clube dos Baianos, onde deixou de ser um simples frequentador para começar a virar um artista que tira o seu ganhapão tocando. A admiração pelo talento de Carlinhos era tanta que fez com que ele ali mesmo fosse parar num tal de Modernos do Samba, que depois virou Originais. Neste grupo, meu cumpadi, só tinham os de fé, os geniais!",
+  "E o sucesso foi chegando, no sapatinho, como: contando sobre a nêga Tereza, que deixou de pista um malandro, indo dar uma sambadinha lá no morro com outro fulano; tirando sarro da cuíca da vizinha Maria, que adorava um sururu na esquina com o Peru; e entregando que, de tanto glup glup pra lá, glup glup pra cá, acabou acontecendo uma Tragédia no Fundo do Mar!",
+  "Enfim, o rapaz, danado que só, destaque no grupo, foi ganhando mansamente os palcos da vida e do mundo, mundo, vasto mundo.",
+  "Carlinhos, como um bom batedor de pernas que era, também foi dar um rolé em Mangueira, pelas vielas da favela! Ele era gente da gente! Gostava de dar perdido principalmente nas biroscas que tinham no Buraco Quente! Onde vista assim do alto mais parece um céu no chão, pisou miudinhosobre folhas secas e até foi parar no quintal de Dona Neuma! Lá, aprendeu que madeira de dá em doido é jequitibá! A partir de então, do Morro de Mangueira, não queria mais arredar o pé, não!",
+  "O moleque, rapaziada, acabou ainda se apaixonando por uma tal de Primeira Estação! Carlinhos dizia que era um sentimento tão grande que nem cabe explicação! Daí, varava as noites na Cerâmica, fazendo amizade com tantos bambas consagrados. E também não perdia a oportunidade de mostrar na quadra da Velha Manga que entendia do riscado! E escola de samba ensina… Ah, como ensina! Deixou na memória de Carlinhos marcado o Mundo Encantado de Monteiro Lobato e toda poesia e verdade do Reino das Palavras de Carlos Drummond de Andrade! Como dizem, torcer para a Mangueira é o a-a-a-ço! Imagina só: Quanto orgulho o rapaz não tinha de ter participado dos desfiles a esses escritores que deram à Estação Primeira campeonatos?!",
+  "Ah, e sabe quando, mesmo sem querer querendo, você vira de uma família membro e até apelido acaba tendo? Foi justamente isso que aconteceu com Carlinhos! Ele ficou todo prosa, pois agora era filho da Manga Rosa! E embalado pelo som dos tamborins e o rufar do tambor que cortavam a manhã, percebeu que era Mangueira, sim! Pra hoje, pra sempre e até pra Amanhã!",
+  "E pernas pernas pernas. Nas suas andanças, Carlinhos foi até parar nas telas. De um jeito atabalhoado, sempre com a cara assustada e os olhos esbugalhados, caiu nas graças do povo! E ele era realmente muito engraçado! Todos queriam vê-lo de novo e de novo e de novo! Mas ora, ora, quem diria! O rapaz que para ator achava que não levava jeito nenhum, ganhou de Grande Otelo até o apelido de Muçum – peixe escorregadio, difícil de pegar, que se adapta em qualquer lugar! E se não bastasse de aventuras isso tudo, com seus ezis e izis, foi parar na Escolinha do Professor Raimundo!",
+  "É! Mussum era mesmo palhaço, um insociável, que, mesmo abduzido ao Planalto dos Macacos, adorava fazer graça, levando toda gente a morrer de rir, perder o ar de tanto dar gargalhadas!",
+  "É, meus cumpadis, Não tinha jeito, não! O circo tava montado! Nas voltas que o mundo dá, Mussum foi virar um global Trapalhão! E nas poltronas,de casa, dos cinemas, ou de qualquer outra apresentação, o palhaço era aclamado, a grande estrela, a atração!",
+  "Mas quis a vida pregar uma peça no menino que vivia pregando peça nos outros. Carlinhos foi se empirulitar. Só que seu sorriso continuou passeando por aí! Tá em todo lugar! Dando esperança a tantas crianças! Estampando lembranças! Atravessando o tempo para de novo uma pindureta armar! Reivindicando o direito de que ser pretis não é absurdo!",
+  "Reinventando a arte num mundo caduco!",
+  "E segue, meus cumpadis, com seus bordões eternizados, perambulando por aí, o que um anjo atrapalhado disse ao garoto daqui do Morro da Cachoeirinha: Vai, Carlinhos! Ser estrela na vida! Vai, Carlinhos! Ser estrela na vida!",
+  "É, Carlinhos é mesmo uma estrela, sim! Pra sempris em nossos coraçõezis… E fim!",
+  "Carnavalescos:Eduardo Minucci e Raí Menezes.",
+  "Texto, pesquisa e desenvolvimento: Mateus Pranto e Raphael Homem",
+  "Inserções feitas no texto com trechos de “Poema de sete faces” e “No meio do caminho”, de Carlos Drummond de Andrade; de “Sei lá, Mangueira”, de Paulinho da Viola e Hermínio Bello de Carvalho; de “Jequitibá”, de José Ramos e Marcelino Ramos; “O meu guri”, de Chico Buarque de Hollanda.",
+  "Obra consultada",
+  "BARRETO, Juliano. Mussum forévis – samba, mé e Trapalhões. Disponível",
+  "em: <https:/ sambrasil.net/wp-content/uploads/2018/06/Mussumfor%C3%A9vis-Juliano-Barreto.pdf>. Acesso em: 29 jul. 2020."
+ ],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Autores: Arlindinho Cruz, Mateus Pranto, Braguinha, Rafael Tinguinha, Lucas Donato, Naldo do Lins, Pezão, Carlinhos Bocão, Marquinhos Mola, Hélcio Colored, Genésio, Antônio da Conceição e Samuel Gasman",
+   "Intérprete: Raphael Tinguinha"
+  ],
+  "autores": "Arlindinho Cruz, Mateus Pranto, Braguinha, Rafael Tinguinha, Lucas Donato, Naldo do Lins, Pezão, Carlinhos Bocão, Marquinhos Mola, Hélcio Colored, Genésio, Antônio da Conceição e Samuel Gasman",
+  "interprete": "Raphael Tinguinha",
+  "letra": [
+   "Nêgo menino, “lá no morro”, iluminado",
+   "O seu destino foi um anjo quem guiou",
+   "Descendo a ladeira, Carlinhos",
+   "Por tantos caminhos, a sua estrela brilhou!",
+   "Com reco-reco na mão, o dom de improvisar",
+   "A vida o ensinou a se reinventar",
+   "Talento como o dele ninguém viu igual",
+   "Um bamba partideiro original",
+   "",
+   "No quintal de folhas secas, tocou surdo de primeira...",
+   "Caiu no samba lá no Morro de Mangueira! (bis)",
+   "Onde parecia um céu no chão",
+   "De verde e rosa, tingiu seu coração",
+   "",
+   "Um dia o artista se torna palhaço",
+   "Nos palcos, pela arte é consagrado",
+   "Dos mestres, as lições ele guardou",
+   "Com sua graça o povo cativou",
+   "Mas quis o destino levar seu sorriso",
+   "Deixando o infinito mais bonito",
+   "Mussum...",
+   "Um trapalhão que inspira tanta gente",
+   "Chama que jamais se apagará",
+   "É luz que há de brilhar “pra sempris”!",
+   "",
+   "Desce mais um mé que a Lins vem festejar...",
+   "E a batucada rola até o sol raiar! (bis)",
+   "Valeu, Mussum, valeu! É grande a saudade",
+   "Do filho que orgulha a comunidade!"
+  ],
+  "notas": [],
+  "justificativa": [],
+  "fonteLetra": "do site Sambario (sambariocarnaval.com)"
+ },
+ "ficha": {
+  "profissionais": [
+   "Presidente: Flávio Mello",
+   "Direção de carnaval: Leandro Lima e Ronaldo Abrahão",
+   "Direção de harmonia: Carlson Renato",
+   "Direção de bateria: Mestre Átila",
+   "Rainha de bateria: Bianca Ramos",
+   "1º casal de mestre-sala e porta-bandeira: Manoela Cardoso e Weslen Santos",
+   "2º casal de mestre-sala e porta-bandeira: Manu Brasil e Paulo Roza",
+   "Responsável pela comissão de frente: Carlos Bolacha",
+   "Autor do enredo: Eduardo Gonçalves e Ray Menezes",
+   "Desfile: 1ª escola a desfilar | 21/04/22 | Passarela do Samba",
+   "Resultado: 12ª colocada no Série Ouro (LIERJ) com 268 pontos"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.galeriadosamba.com.br/escolas-de-samba/lins-imperial/2022/",
+  "rotulo": "Página no Galeria do Samba",
+  "fonte": "Galeria do Samba, Carnaval de 2022 – Lins Imperial",
+  "fonteLetra": "da página da escola no Galeria do Samba (2022)",
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "Carnavalize, sinopse da Lins Imperial (2020)"
+  },
+  "links": {
+   "sinopse": "https://carnavalize.com/sinopse-lins-imperial-2021-mussum-pra-sempris-traga-o-me-que-hoje-com-a-lins-vai-ter-muito-samba-no-pe/"
+  }
+ },
+ "noite": "2022-04-21",
+ "noiteNome": "Quinta-feira, 21/04/2022",
+ "ordem": 1,
+ "fontesCampos": {
+  "compositores": {
+   "url": "https://www.sambariocarnaval.com/index.php?sambando=lins2021",
+   "nome": "Sambario / Carnavalesco / Wikipédia",
+   "rotulo": "fonte"
+  }
+ },
+ "_manual": {
+  "sinopse": "Carnavalize"
+ }
+}

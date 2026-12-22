@@ -1381,8 +1381,13 @@
   "Cronometragem",
   "Dispersão"
  ],
- "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para São Clemente. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "rebaixadas": [
+  "unidos-da-ponte",
+  "tradicao",
+  "arranco",
+  "unidos-do-jacarezinho"
+ ],
+ "notaAjuste": "Em São Clemente, a soma das notas não dá o total publicado; a diferença está na coluna “Ajuste”.",
  "julgadores": [
   [
    "Bateria",
@@ -1468,5 +1473,6 @@
  "julgadoresFonte": [
   "Galeria do Samba",
   "https://galeriadosamba.com.br/carnaval/1989/notas/"
- ]
+ ],
+ "conferido": "http://www.sambariocarnaval.com/index.php?sambando=mapa1989"
 }

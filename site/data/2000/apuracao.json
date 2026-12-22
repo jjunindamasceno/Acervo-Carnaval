@@ -1024,7 +1024,10 @@
   "vila-isabel": "Unidos de Vila Isabel",
   "porto-da-pedra": "Unidos do Porto da Pedra"
  },
- "rebaixadas": [],
+ "rebaixadas": [
+  "vila-isabel",
+  "porto-da-pedra"
+ ],
  "julgadores": [
   [
    "Mestre-Sala e Porta-Bandeira",

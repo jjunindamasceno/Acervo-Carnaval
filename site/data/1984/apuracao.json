@@ -905,13 +905,13 @@
     11.0
    ],
    "penalidade": 0.0,
-   "total": 143.0,
+   "total": 147.0,
    "posicao": 7,
    "extras": [
     5.0,
     5.0
    ],
-   "ajuste": -4.0
+   "ajuste": 0.0
   }
  },
  "nomes": {
@@ -934,12 +934,16 @@
   "Cronometragem",
   "Concentração e início de desfile"
  ],
- "rebaixadas": [],
+ "rebaixadas": [
+  "unidos-da-ponte",
+  "unidos-da-tijuca"
+ ],
  "porDia": true,
  "campeas": [
   "portela",
   "mangueira"
  ],
  "nota": "Em 1984 cada dia teve julgamento e campeã próprios: Portela no domingo e Mangueira na segunda-feira. Por isso as colocações aparecem em dobro.",
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos da Tijuca. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "conferido": "http://www.sambariocarnaval.com/index.php?sambando=mapa1984",
+ "_nota0": "Em 1984 cada dia teve julgamento e campeã próprios: Portela no domingo e Mangueira na segunda-feira. Por isso as colocações aparecem em dobro."
 }

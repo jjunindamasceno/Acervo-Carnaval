@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Mapas de apuração do Grupo 1 / Grupo Especial (1970–1976 e 1996) transcritos das imagens do Sambario,
 que credita "Da Candelária à Apoteose" (Pérsio Gomyde Brasil) e o site da LIESA. Cada linha é conferida
-pela soma (total impresso no mapa) e comparada com a classificação do acervo. GRAVA=1 grava."""
+pela soma (total impresso no mapa) e o total e a colocação do mapa valem para a classificação. GRAVA=1 grava."""
 import json, os
 D = "site/data/"; G = os.environ.get("GRAVA")
 S = dict(jac="unidos-do-jacarezinho", scr="academicos-de-santa-cruz", moc="mocidade", imp="imperio-serrano", est="estacio-de-sa", imz="imperatriz-leopoldinense", sal="salgueiro", man="mangueira", vil="vila-isabel", por="portela", upm="unidos-de-padre-miguel", tij="imperio-da-tijuca", luc="unidos-de-lucas", ech="em-cima-da-hora", tup="tupy-de-bras-de-pina", bei="beija-flor", ilh="uniao-da-ilha", lin="lins-imperial", gra="grande-rio", cap="caprichosos-de-pilares", vir="viradouro", pon="unidos-da-ponte", ppe="porto-da-pedra", uti="unidos-da-tijuca", tra="tradicao")
@@ -109,32 +109,45 @@ man 10 10 10 10 10 9.5 10 10 10 10 10 10 10 10 10 9 10 10 10 10 9.5 9.5 10 10 10
 }
 FON = 'Notas: mapa de apuração publicado pelo Sambario, que credita o livro "Da Candelária à Apoteose", de Pérsio Gomyde Brasil, e o site da LIESA; transcrito da imagem e conferido linha a linha pela soma.'
 fmt = lambda v: ("%g" % v).replace(".", ",")
+REB = {1970: "jac scr", 1972: "est tij luc upm", 1973: "tup jac", 1976: "lin luc ech tup", 1996: "cap tra tij pon"}
+INT = " As notas eram dadas em números inteiros, o que tornava os empates comuns."
+NOTA = {1971: "Nenhuma escola caiu: as dez continuaram no Grupo 1 em 1972, que passou a ter doze escolas.",
+ 1973: "Portela e Imperatriz Leopoldinense empataram com 53 pontos." + INT,
+ 1974: "Nenhuma escola caiu: as dez continuaram no Grupo 1 em 1975, que passou a ter doze. Portela e Império Serrano empataram com 103 pontos; Unidos de São Carlos e Unidos de Vila Isabel, com 77." + INT,
+ 1975: "Nenhuma escola caiu: as doze continuaram no Grupo 1 em 1976, que passou a ter quatorze. Império Serrano e Mocidade empataram com 105 pontos." + INT,
+ 1976: "Mangueira e Mocidade empataram com 116 pontos; Vila Isabel e Império Serrano, com 105; Imperatriz e União da Ilha, com 93; Unidos de São Carlos e Lins Imperial, com 92." + INT,
+ 1996: "Mangueira e Salgueiro empataram com 297,5 pontos; Unidos da Tijuca e Caprichosos de Pilares, com 283."}
 nm = lambda s, ano: "Estácio de Sá" if s == "estacio-de-sa" and ano == 1996 else N[s]
 for ano, a in A.items():
     n = a.get("n") or [1] * len(a["q"]); nx = len(a["x"]); desc = ano == 1996
-    cl = json.load(open(f"{D}{ano}/classificacao.json")); E = {}; dif = []
+    cl = json.load(open(f"{D}{ano}/classificacao.json")); E = {}; dif = []; gd = []
     for l in a["d"].split("\n"):
         k, r = l.split(" ", 1); v, t = r.split(" ="); v = [float(x) for x in v.split()]; t = float(t); s = S[k]
         assert len(v) == sum(n) + nx, (ano, s, len(v)); i = 0; ns = []
         for m in n: ns.append(v[i:i + m]); i += m
         ex = v[i:]; tot = [sum(x) - (max(x) + min(x) if desc else 0) for x in ns]; soma = sum(tot) + sum(ex)
         if abs(soma - t) > .001: print("  SOMA", ano, s, soma, "mapa", t)
-        of = float(str(cl[s]["pontos"]).replace(",", ".")); 
-        if ano == 1974: soma -= 10; ex = []
+        of = t; gal = float(str(cl[s]["pontos"]).replace(",", "."))
+        if G: cl[s]["pontos"] = fmt(t)
         E[s] = dict(notas=ns, totais=tot, penalidade=0.0, total=of, posicao=cl[s]["pos"])
         if ex: E[s]["extras"] = ex
+        if abs(gal - t) > .001: gd.append((s, gal, t))
         if abs(soma - of) > .001: dif.append((s, of, soma)); E[s]["ajuste"] = round(of - soma, 2)
     assert set(E) == {k for k in cl if not k.startswith("_")}, ano
-    print(ano, len(E), "difere do Galeria:", dif)
+    print(ano, len(E), "Galeria difere do mapa:", gd)
     j = iter(a["j"]); assert len(a["j"]) == sum(n), (ano, len(a["j"]), sum(n))
     o = {"_fonte": FON, "mapa": f"http://www.sambariocarnaval.com/index.php?sambando=mapa{ano}", "mapaNome": "Sambario, mapa de apuração", "quesitos": a["q"], "curtos": [C[q] for q in a["q"]], "desempate": [], "jurados": max(n), "regra": "descarte2" if desc else "soma"}
-    if a["x"] and ano != 1974: o["extras"] = a["x"]
-    notas = []
-    if ano == 1974: notas.append("No mapa, todas as escolas receberam ainda 10 pontos de cronometragem, que não entram no total aqui, como na classificação do Galeria do Samba.")
-    if dif: notas.append("A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para " + ", ".join(nm(s, ano) for s, g, m in dif) + ". A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.")
-    if ano == 1972: notas.append("No mapa publicado, as colunas Bateria e Melodia são idênticas em todas as escolas, o que sugere uma coluna repetida por engano na fonte: leia as notas desses dois quesitos com cautela.")
-    if notas: o["notaAjuste"] = " ".join(notas)
-    o["nomes"] = {s: nm(s, ano) for s in E}; o["rebaixadas"] = []
+    if a["x"]: o["extras"] = a["x"]
+    c = []
+    if dif: c.append("Em " + ", ".join(nm(s, ano) for s, g, m in dif) + ", a soma das notas impressas não dá o total impresso no próprio mapa; a diferença está na coluna “Ajuste”.")
+    if ano == 1972: c.append("As colunas Bateria e Melodia saíram idênticas no mapa.")
+    if c: o["notaAjuste"] = " ".join(c)
+    o["fonteTexto"] = "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil"
+    if ano in NOTA: o["nota"] = NOTA[ano]
+    o["nomes"] = {s: nm(s, ano) for s in E}; o["rebaixadas"] = [S[k] for k in REB.get(ano, "").split()]
     o["julgadores"] = [[q, [next(j) for _ in range(m)]] for q, m in zip(a["q"], n)]; o["julgadoresFonte"] = ["Sambario", o["mapa"]]
     o["escolas"] = dict(sorted(E.items(), key=lambda x: x[1]["posicao"]))
-    if G: json.dump(o, open(f"{D}{ano}/apuracao.json", "w"), ensure_ascii=False, indent=1)
+    if G:
+        cl["_fonte"] = f"Colocação e pontos: mapa de apuração de {ano} publicado pelo Sambario (http://www.sambariocarnaval.com/index.php?sambando=mapa{ano})."
+        json.dump(cl, open(f"{D}{ano}/classificacao.json", "w"), ensure_ascii=False, indent=1)
+        json.dump(o, open(f"{D}{ano}/apuracao.json", "w"), ensure_ascii=False, indent=1)

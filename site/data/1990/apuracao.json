@@ -1279,7 +1279,10 @@
   "Concentração",
   "Diferença não detalhada"
  ],
- "rebaixadas": [],
+ "rebaixadas": [
+  "academicos-de-santa-cruz",
+  "unidos-do-cabucu"
+ ],
  "nota": "Em 1990 cada quesito tinha peso: depois do descarte da menor nota, a soma das outras duas era multiplicada por 3 (por 2 em Comissão de Frente e em Mestre-Sala e Porta-Bandeira). A coluna “Soma” já traz o peso. O resultado oficial de todas as escolas está 5 pontos abaixo da conta do mapa; a fonte não explica essa parcela, que é igual para todas e não muda a classificação.",
  "julgadores": [
   [
@@ -1366,5 +1369,6 @@
  "julgadoresFonte": [
   "Galeria do Samba",
   "https://galeriadosamba.com.br/carnaval/1990/notas/"
- ]
+ ],
+ "_nota0": "Em 1990 cada quesito tinha peso: depois do descarte da menor nota, a soma das outras duas era multiplicada por 3 (por 2 em Comissão de Frente e em Mestre-Sala e Porta-Bandeira). A coluna “Soma” já traz o peso. O resultado oficial de todas as escolas está 5 pontos abaixo da conta do mapa; a fonte não explica essa parcela, que é igual para todas e não muda a classificação."
 }

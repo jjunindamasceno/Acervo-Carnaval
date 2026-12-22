@@ -29,7 +29,9 @@
  "desempate": [],
  "jurados": 5,
  "regra": "descarte2",
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para União da Ilha do Governador, Portela, Unidos da Ponte, Estácio de Sá, Unidos da Tijuca, Unidos de Vila Isabel, Tradição. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.",
+ "notaAjuste": "Em União da Ilha do Governador, Portela, Unidos da Ponte, Estácio de Sá, Unidos da Tijuca, Unidos de Vila Isabel, Tradição, a soma das notas impressas não dá o total impresso no próprio mapa; a diferença está na coluna “Ajuste”.",
+ "fonteTexto": "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil",
+ "nota": "Mangueira e Salgueiro empataram com 297,5 pontos; Unidos da Tijuca e Caprichosos de Pilares, com 283.",
  "nomes": {
   "imperio-da-tijuca": "Império da Tijuca",
   "grande-rio": "Acadêmicos do Grande Rio",
@@ -50,7 +52,12 @@
   "tradicao": "Tradição",
   "mangueira": "Estação Primeira de Mangueira"
  },
- "rebaixadas": [],
+ "rebaixadas": [
+  "caprichosos-de-pilares",
+  "tradicao",
+  "imperio-da-tijuca",
+  "unidos-da-ponte"
+ ],
  "julgadores": [
   [
    "Bateria",

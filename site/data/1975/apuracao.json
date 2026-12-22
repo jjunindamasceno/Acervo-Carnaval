@@ -32,7 +32,8 @@
  "extras": [
   "Cronometragem"
  ],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para Unidos de Lucas, Em Cima da Hora, Beija-Flor de Nilópolis. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.",
+ "fonteTexto": "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil",
+ "nota": "Nenhuma escola caiu: as doze continuaram no Grupo 1 em 1976, que passou a ter quatorze. Império Serrano e Mocidade empataram com 105 pontos. As notas eram dadas em números inteiros, o que tornava os empates comuns.",
  "nomes": {
   "unidos-de-lucas": "Unidos de Lucas",
   "uniao-da-ilha": "União da Ilha do Governador",
@@ -473,12 +474,11 @@
     9.0
    ],
    "penalidade": 0.0,
-   "total": 90.0,
+   "total": 91.0,
    "posicao": 7,
    "extras": [
     10.0
-   ],
-   "ajuste": -1.0
+   ]
   },
   "imperatriz-leopoldinense": {
    "notas": [
@@ -682,12 +682,11 @@
     5.0
    ],
    "penalidade": 0.0,
-   "total": 76.0,
+   "total": 75.0,
    "posicao": 11,
    "extras": [
     10.0
-   ],
-   "ajuste": 1.0
+   ]
   },
   "em-cima-da-hora": {
    "notas": [
@@ -735,12 +734,11 @@
     5.0
    ],
    "penalidade": 0.0,
-   "total": 71.0,
+   "total": 70.0,
    "posicao": 12,
    "extras": [
     10.0
-   ],
-   "ajuste": 1.0
+   ]
   }
  }
 }

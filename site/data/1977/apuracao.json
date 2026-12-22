@@ -41,7 +41,7 @@
   "beija-flor": {
    "notas": [
     [
-     0.0,
+     5.0,
      4.0
     ],
     [
@@ -77,7 +77,7 @@
     ]
    ],
    "totais": [
-    4.0,
+    9.0,
     7.0,
     9.0,
     7.0,
@@ -94,7 +94,7 @@
     5.0,
     5.0
    ],
-   "ajuste": 5.0
+   "ajuste": 0.0
   },
   "portela": {
    "notas": [
@@ -555,7 +555,7 @@
   "estacio-de-sa": {
    "notas": [
     [
-     0.0,
+     5.0,
      5.0
     ],
     [
@@ -567,8 +567,8 @@
      4.0
     ],
     [
-     3.0,
-     3.0
+     4.0,
+     4.0
     ],
     [
      4.0,
@@ -591,10 +591,10 @@
     ]
    ],
    "totais": [
-    5.0,
+    10.0,
     6.0,
     9.0,
-    6.0,
+    8.0,
     7.0,
     7.0,
     6.0,
@@ -608,7 +608,7 @@
     5.0,
     5.0
    ],
-   "ajuste": 7.0
+   "ajuste": 0.0
   },
   "imperio-da-tijuca": {
    "notas": [
@@ -743,6 +743,12 @@
   "Cronometragem",
   "Concentração"
  ],
- "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Beija-Flor de Nilópolis, Estácio de Sá. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+ "rebaixadas": [
+  "imperatriz-leopoldinense",
+  "estacio-de-sa",
+  "imperio-da-tijuca",
+  "unidos-do-cabucu"
+ ],
+ "conferido": "http://www.sambariocarnaval.com/index.php?sambando=mapa1977",
+ "nota": "Portela, União da Ilha e Salgueiro empataram com 85 pontos. As notas eram dadas em números inteiros, o que tornava os empates comuns."
 }

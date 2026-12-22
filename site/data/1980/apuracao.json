@@ -502,7 +502,9 @@
   "imperio-serrano": "Império Serrano",
   "estacio-de-sa": "Estácio de Sá"
  },
- "rebaixadas": [],
+ "rebaixadas": [
+  "estacio-de-sa"
+ ],
  "semOrdem": true,
  "julgadores": [
   [
@@ -562,5 +564,6 @@
   "beija-flor",
   "portela",
   "imperatriz-leopoldinense"
- ]
+ ],
+ "nota": "Beija-Flor, Portela e Imperatriz empataram com 93 pontos; Vila Isabel, Mocidade e União da Ilha empataram com 88 pontos. As notas eram dadas em números inteiros, o que tornava os empates comuns."
 }

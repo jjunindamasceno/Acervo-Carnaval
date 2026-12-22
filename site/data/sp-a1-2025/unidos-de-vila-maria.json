@@ -1,1 +1,121 @@
-{"nome": "Unidos de Vila Maria", "slug": "unidos-de-vila-maria", "nomeLivro": "Unidos de Vila Maria", "presidente": "Adilson José de Souza", "cores": ["#1f4fa8", "#0b7a3b", "#ffffff"], "enredo": "O Planeta Terra clama por socorro: é hora de renovar e preservar!", "carnavalesco": "Eduardo Caetano", "capa": null, "logo": null, "paginaInicial": null, "paginaFinal": null, "paginas": {}, "historico": [], "sinopse": [], "justificativa": [], "pesquisa": [], "roteiro": [], "roteiroTexto": [], "alegorias": [], "fantasias": [], "casais": [], "samba": {"ficha": ["Compositores: Panda (in memoriam)/ Edmilson Silva/ Sandro Neves/ Rick Ramos/ Wilsinho Medieval/ Ferreira de Matos/ Renato William"], "autores": "Panda (in memoriam)/ Edmilson Silva/ Sandro Neves/ Rick Ramos/ Wilsinho Medieval/ Ferreira de Matos/ Renato William", "interprete": "Clayton Reis", "letra": ["É hora de usar a consciência", "Porque tanta resistência", "Tá buscando o próprio fim", "Um refém de sua ignorância", "Pobre filho da ganância, esqueceu de mim", "Pare, pense, se é isso que eu mereço", "Vai pagar o preço por me maltratar", "Tá faltando ar no seu pulmão", "Falta água, falta o pão", "Peço forças para lutar", "", "Vou buscar no tempo, a cura pro mal", "O ensinamento, essencial", "Sabedoria de outras civilizações", "Um legado precioso para novas gerações", "", "Voltei, para recomeçar", "Trago esperança de um mundo bem melhor", "Semear para colher, cuidar pra ter", "Todos os povos conferir", "Nações unidas a sorrir", "Com um verde mais rico, céu azul infinito", "A pureza do ar, rios correndo pro mar", "Em comunhão, humanidade, fauna e flora", "Sou Gaia, mãe natureza exalando amor", "E hoje a vida se renova num cenário de esplendor", "", "Deixe o samba te levar, te seduzir", "Na cadência vem sambar e refletir", "Hoje a vila se agiganta, canta em uma só voz", "A salvação do planeta, depende de nós."], "notas": [], "justificativa": []}, "ficha": {"profissionais": ["Carnavalesco: Eduardo Caetano", "Presidente: Adilson José de Souza", "Mestre-Sala: Kawe Lacorte", "Porta-bandeira: Nathalia Bete", "Resultado: 3º lugar, 269,7 pontos"]}, "links": {"audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/2025/samba.mp3"}, "modelo": "web", "pdf": null, "web": {"escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24487", "rotulo": "Página na SASP", "fonte": "SASP – Acervo Virtual do Carnaval SP, 2025 (Grupo de Acesso 1) – Unidos de Vila Maria", "fonteLetra": "da página da escola no acervo da SASP (2025)", "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.", "semSinopse": "A SASP não traz a sinopse deste enredo."}, "noite": "2025-03-02", "noiteNome": "Domingo, 02/03/2025", "ordem": 4, "_manual": {"samba": true}}
+{
+ "nome": "Unidos de Vila Maria",
+ "slug": "unidos-de-vila-maria",
+ "nomeLivro": "Unidos de Vila Maria",
+ "presidente": "Adilson José de Souza",
+ "cores": [
+  "#1f4fa8",
+  "#0b7a3b",
+  "#ffffff"
+ ],
+ "enredo": "O Planeta Terra clama por socorro: é hora de renovar e preservar!",
+ "carnavalesco": "Eduardo Caetano",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [
+  "Prefácio",
+  "A natureza pede socorro! A poluição do ar e da água, a degradação do solo e a perda de biodiversidade, são problemas ambientais que afetam diretamente a qualidade de vida e a saúde do nosso planeta. As ações praticadas a décadas, prejudicam a capacidade da terra de sustentar a vida humana e animal. Todos os dias a natureza se levanta para uma grande batalha na luta pela sobrevivência. Não podemos mais esperar para tomar medidas. O tempo está passando e o impacto do aquecimento global se torna mais evidente. E seus efeitos são sentidos em todo o mundo.",
+  "Nossa Comunidade, preocupada com a preservação do planeta e as novas gerações, trás para a avenida, esperança e renovação. Pois essas mesmas gerações dependem das ações que tomarmos hoje. Seja protegendo o planeta ou alertando sobre a necessidade do esforço, para recuperar a humanidade.",
+  "Em uma viagem no relógio do tempo, buscaremos alertar sobre os riscos de um futuro sem respeito à natureza, lembrando dos ensinamentos de civilizações ancestrais e apresentando a esperança em um presente com consciência ambiental. Embarque nesta viagem através do tempo, buscar no passado o caminho para a reconstrução do futuro.\nPode aplaudir a Vila Maria chegou!",
+  "1º Setor – O Relógio da Destruição",
+  "O ano é 2200 d.C, a terra caminha a poucos suspiros neste grande caos, como garantir a sobrevivência das próximas gerações. A mudança climática é um dos maiores desafios ambientais enfrentados pelos humanos. Fauna e flora quase não existem mais. As emissões de gases de efeito estufa causadas pelo uso de combustíveis fósseis estão aquecendo o planeta e causando eventos climáticos extremos. A ebulição global implica em um aquecimento mais rápido e dramático, transformando a terra num local quase inóspito para a sobrevivência.",
+  "Na busca de uma solução para criar seu filho num mundo melhor, Gaia, a mãe natureza, encontra estudos de antigas civilizações pré-colombianas que há centenas de anos atrás, já previam a extinção de todos os seres vivos que habitam a terra se o homem não cuidasse e preservasse.",
+  "Já sentindo as mudanças\nFome, seca, devastação\nAssustada com o futuro\nFoi buscar a solução\nE numa cápsula do tempo\nEla se pôs a transportar\nRegulando o relógio\nPara séculos voltar\nFoi buscar na antiguidade\nEm grandes civilizações\nSoluções de novas vidas\nPara a terra renovar",
+  "2º Setor – O Relógio da Esperança",
+  "Assim como os maias, os astecas e os incas já previam a destruição da natureza e dos recursos naturais. Grandes civilizações que tinham seu método de contagem de tempo, de uma forma parecida como temos atualmente, porém baseados nos movimentos do sol e da lua. Povos antigos reconheceram a importância das sementes e plantas para sua alimentação, assim como toda a biodiversidade à sua volta. Ali a vida era saudável, a natureza floria em sua diversidade e tudo estava em seu lugar.",
+  "Povos que tinham força e desenvolvimento, e não é à toa que deixaram herança por onde passaram. Alertaram a humanidade como numa profecia de que tudo que a natureza oferecia, se não cuidasse, poderia acabar.",
+  "No passado bem distante\nSentiu a vida renovar\nEntre palácios e ruínas\nEntendeu que a nobreza\nÉ realmente preservar\nO mundo era só fartura\nComo pode acabar\nRecolheu o que podia\nAjustando o relógio\nPara então recomeçar",
+  "3º Setor – O Relógio da Renovação",
+  "A natureza é fonte inesgotável de saber e vida, como podemos destruir tamanha beleza e perfeição. É preciso dar um basta e assim renovar o ecossistema, performando o novo mundo que irá renascer. Para conseguirmos a felicidade plena, precisamos cultivar emoções positivas, acreditar que a preservação é possível, permitindo que todas as formas de vida tenham o direito a novos ciclos, equilibrando o planeta como uma grande família da mãe natureza.",
+  "A união de todos os países é o caminho para que o relógio da preservação gire ao mesmo tempo, este é o intuito da COP 30, que será realizado no Brasil. A Unidos de Vila Maria levanta a bandeira da preservação, do bem comum, acreditando sim que a renovação é possível para que nosso legado sinta orgulho vendo a biodiversidade por todos os lados, fazendo com que o relógio da natureza voltar ao seu ritmo normal.",
+  "Sementes espalhadas, tudo volta ao seu lugar\nPássaros cantam ao voar\nRios correm para o mar, o verde volta a florescer\nO amor se torna abundante, renovação a todo instante, diferentes formas de vida a nascer\nAssim a mãe toda orgulhosa e feliz viu seu filho crescer.\nE a Vila Mais Famosa, canta a vida para você, mostrando que na pequena grande obra do nascer, crescer e viver, quantas lições, devemos ensinar e aprender!",
+  "Eduardo Caetano (Carnavalesco)"
+ ],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Panda (in memoriam)/ Edmilson Silva/ Sandro Neves/ Rick Ramos/ Wilsinho Medieval/ Ferreira de Matos/ Renato William"
+  ],
+  "autores": "Panda (in memoriam)/ Edmilson Silva/ Sandro Neves/ Rick Ramos/ Wilsinho Medieval/ Ferreira de Matos/ Renato William",
+  "interprete": "Clayton Reis",
+  "letra": [
+   "É hora de usar a consciência",
+   "Porque tanta resistência",
+   "Tá buscando o próprio fim",
+   "Um refém de sua ignorância",
+   "Pobre filho da ganância, esqueceu de mim",
+   "Pare, pense, se é isso que eu mereço",
+   "Vai pagar o preço por me maltratar",
+   "Tá faltando ar no seu pulmão",
+   "Falta água, falta o pão",
+   "Peço forças para lutar",
+   "",
+   "Vou buscar no tempo, a cura pro mal",
+   "O ensinamento, essencial",
+   "Sabedoria de outras civilizações",
+   "Um legado precioso para novas gerações",
+   "",
+   "Voltei, para recomeçar",
+   "Trago esperança de um mundo bem melhor",
+   "Semear para colher, cuidar pra ter",
+   "Todos os povos conferir",
+   "Nações unidas a sorrir",
+   "Com um verde mais rico, céu azul infinito",
+   "A pureza do ar, rios correndo pro mar",
+   "Em comunhão, humanidade, fauna e flora",
+   "Sou Gaia, mãe natureza exalando amor",
+   "E hoje a vida se renova num cenário de esplendor",
+   "",
+   "Deixe o samba te levar, te seduzir",
+   "Na cadência vem sambar e refletir",
+   "Hoje a vila se agiganta, canta em uma só voz",
+   "A salvação do planeta, depende de nós."
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Carnavalesco: Eduardo Caetano",
+   "Presidente: Adilson José de Souza",
+   "Mestre-Sala: Kawe Lacorte",
+   "Porta-bandeira: Nathalia Bete",
+   "Resultado: 3º lugar, 269,7 pontos"
+  ]
+ },
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/8/samba/2025/samba.mp3"
+ },
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24487",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 2025 (Grupo de Acesso 1) – Unidos de Vila Maria",
+  "fonteLetra": "da página da escola no acervo da SASP (2025)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "fontes": {
+   "sinopse": "JobelliPhotos, sinopse da Unidos de Vila Maria (2024)"
+  },
+  "links": {
+   "sinopse": "https://www.jobelliphotos.com.br/vila-maria-apresenta-sinopse-e-explanacao-do-enredo-para-o-carnaval-2025-em-comemoracao-ao-dia-mundial-do-meio-ambiente/"
+  }
+ },
+ "noite": "2025-03-02",
+ "noiteNome": "Domingo, 02/03/2025",
+ "ordem": 4,
+ "_manual": {
+  "samba": true,
+  "sinopse": "JobelliPhotos"
+ }
+}

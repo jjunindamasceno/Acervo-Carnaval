@@ -928,9 +928,9 @@
     29.5
    ],
    "penalidade": 0.0,
-   "total": 289.5,
+   "total": 290.0,
    "posicao": 10,
-   "ajuste": -0.5
+   "ajuste": 0.0
   },
   "uniao-da-ilha": {
    "notas": [
@@ -1666,8 +1666,11 @@
   "sao-clemente": "São Clemente",
   "unidos-da-villa-rica": "Unidos da Villa Rica"
  },
- "rebaixadas": [],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos da Ponte, Caprichosos de Pilares. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte.",
+ "rebaixadas": [
+  "sao-clemente",
+  "unidos-da-villa-rica"
+ ],
+ "notaAjuste": "Em Unidos da Ponte, a soma das notas não dá o total publicado; a diferença está na coluna “Ajuste”.",
  "julgadores": [
   [
    "Mestre-Sala e Porta-Bandeira",
@@ -1773,5 +1776,6 @@
  "julgadoresFonte": [
   "Galeria do Samba",
   "https://galeriadosamba.com.br/carnaval/1995/notas/"
- ]
+ ],
+ "conferido": "http://www.sambariocarnaval.com/index.php?sambando=mapa1995"
 }

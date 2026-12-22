@@ -36,7 +36,9 @@
  "extras": [
   "Cronometragem"
  ],
- "notaAjuste": "A soma das notas publicadas no mapa não fecha com o total registrado no Galeria do Samba para Portela. A diferença aparece na coluna “Ajuste”: pode ser correção não detalhada no mapa ou erro de transcrição na fonte.",
+ "notaAjuste": "Em Portela, a soma das notas impressas não dá o total impresso no próprio mapa; a diferença está na coluna “Ajuste”.",
+ "fonteTexto": "que reproduz o mapa do livro “Da Candelária à Apoteose”, de Pérsio Gomyde Brasil",
+ "nota": "Nenhuma escola caiu: as dez continuaram no Grupo 1 em 1972, que passou a ter doze escolas.",
  "nomes": {
   "unidos-de-padre-miguel": "Unidos de Padre Miguel",
   "imperio-da-tijuca": "Império da Tijuca",

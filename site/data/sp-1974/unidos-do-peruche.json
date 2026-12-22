@@ -15,7 +15,14 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O enredo está dividido em quatro partes representando o bumba-meu-boi, o reisado, a vaquejada e a marujada, procurando acentuar o clima de beleza e simplicidade que caracterizam estas festas. Bumba-meu-boi abre o desfile trazendo sua sátira e crítica ao sistema escravagista, em vigor no periodo colonial. Pastorinhas e Mateus, tribos de índios escravos, boi e burrinhas, palhaço e doutor, rei e rainha seguidos pela ala de baianas. Fechando o quadro a evolução do grupo de pagodeiros.",
+  "A marujada, bailado popular muito antigo que dramatiza as lutas entre portugueses e mouros pelo domínio dos mares. Narradas por humildes pescadores, que lembram os generais, capitães, rei, rainha, favoritas e mouros, ao som de seus pandeiros e violas.",
+  "A vaquejada, folguedo nordestino do ciclo do gado, brincadeira que os vaqueiros improvisam com as novilhas mostrando nas fantasias o colorido dos campos, pastoras com sombrinhas e liras e os destaques \"sol dos campos\" e a \"Embaixatriz\".",
+  "Reisado, espetáculo popular apresentado nas festas de Natal, Ano Novo e no dia de reis, onde os participantes acreditam serem os seguidores dos reis do oriente, que visitaram o menino Jesus. Tocando sanfonas, adufos, pandeiros, pifaros e zabumba, eles percorrem as residências fazendo as louvações e depois dos \"comes e bebes, cantam as \"retiradas\" agradecendo a boa acolhida.",
+  "Completam o desfile os destaques, os reis da Alegria, do Amor e da Paz ao lado de guerreiros embaixadores e violeiros.",
+  "Autores: Júlio César, Alfredo Butina e B. Lobo"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -25,9 +32,47 @@
  "casais": [],
  "samba": {
   "ficha": [],
-  "autores": "",
+  "autores": "Reinaldo Rezende e Ari Pereira dos Santos",
   "interprete": "",
-  "letra": [],
+  "letra": [
+   "Desde o tempo da escravidão",
+   "Bumba meu boi vem divertindo a multidão",
+   "",
+   "Nas fazendas ensolaradas",
+   "E senzalas iluminadas",
+   "O negro cantando dizia",
+   "Ao seu senhor",
+   "Capitão do campo",
+   "Veja que o mundo virou",
+   "Foi ao mato pegar o negro",
+   "Mas o negro lhe amarrou",
+   "",
+   "Ê boi",
+   "Boi, boi, boi, ê boi pintado",
+   "Quem vê a sua cara",
+   "Sai correndo pro outro lado",
+   "",
+   "No Ano Novo",
+   "Tem a Folia de Reis",
+   "Vão chegando embaixadores",
+   "Surpreendendo os moradores",
+   "Dando as felicitações",
+   "",
+   "Cheira o cravo",
+   "Cheira a rosa",
+   "Cheira a flor de maravilha",
+   "Santo Reis na sua casa",
+   "Venham ver que alegria",
+   "",
+   "O boi saiu correndo",
+   "O vaqueiro o derrubou",
+   "É gritada a vaquejada",
+   "Que o mocotó passou",
+   "Vem vindo a madrugada",
+   "E a luta terminou",
+   "É chegada a marujada",
+   "E os mouros batizou"
+  ],
   "notas": [],
   "justificativa": []
  },
@@ -43,9 +88,15 @@
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_de_S%C3%A3o_Paulo_em_1974",
   "rotulo": "Página na Wikipédia",
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 1974\"",
-  "fonteLetra": "",
+  "fonteLetra": "da página da escola no acervo da SASP (1974)",
   "nota": "Ordem, enredo e resultado reunidos pela Wikipédia a partir dos mapas oficiais.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas."
+  "fontes": {
+   "sinopse": "SASP – Acervo Virtual do Carnaval SP, sinopse da Unidos do Peruche (1974)"
+  },
+  "links": {
+   "sinopse": "https://www.carnavalpaulistano.com.br/a_escola_carnaval.asp?rg_carnaval=1119"
+  },
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_samba.asp?rg_carnaval=1119"
  },
  "noite": "1974",
  "noiteNome": "Escolas (em ordem de classificação)",
@@ -61,5 +112,8 @@
    "rotulo": "Wikipédia",
    "nome": "Wikipédia, verbete \"Unidos do Peruche\""
   }
+ },
+ "_manual": {
+  "sinopse": "SASP – Acervo Virtual do Carnaval SP"
  }
 }
