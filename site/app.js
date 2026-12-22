@@ -1804,7 +1804,8 @@ function resultadoHTML(ap0, idx, fotos) {
 
 /* ---------- títulos de uma escola ---------- */
 /* fotos do pavilhão enviadas para escolas sem bandeira no acervo */
-const PAVILHAO_IMG = { "brasil-de-santos": "fotos/acervo/brasil-de-santos/pavilhao.webp", "primeira-do-itaim-paulista": "fotos/acervo/primeira-do-itaim-paulista/pavilhao.webp" };
+const PAVILHAO_IMG = Object.fromEntries(["brasil-de-santos", "primeira-do-itaim-paulista", "independentes-de-cordovil", "unidos-de-campinho", "lavapes", "principe-negro", "imperio-do-cambuci", "cachoeira-imperio-do-samba", "uniao-independente-da-zona-sul"].map(s => [s, `fotos/acervo/${s}/pavilhao.webp`]));
+const PAVILHAO_NOTA = { "imperio-do-cambuci": "Pavilhão (redesenho digital do original)" };
 /* ficha da escola: idade, fundação e madrinha (data/fundacao.json, com fonte); campo sem fonte não aparece */
 function fichaEscola(f, link) {
   if (!f || !(f.f || f.m)) return "";
@@ -1887,7 +1888,7 @@ async function renderTitulos(slug, anos, cid) {
       ${fichaEscola(fund, `#/idades/${SP ? "sp" : "rj"}/${slug}`)}
       ${escolaAtiva(hl) ? `<a class="quadra pill" href="${linkQuadra(info.nome, SP ? "São Paulo" : "Rio de Janeiro")}" target="_blank" rel="noopener">${ICO_PINO} Quadra no mapa</a>` : ""}</div>
     </div>
-    ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" alt="Pavilhão da ${esc(info.nome)}"><figcaption>Pavilhão</figcaption></figure>` : ""}
+    ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" data-zoom data-cap="Pavilhão da ${esc(info.nome)}" alt="Pavilhão da ${esc(info.nome)}"><figcaption>${PAVILHAO_NOTA[slug] || "Pavilhão"}</figcaption></figure>` : ""}
     ${stripe(c)}
   </section>
   ${artes.length ? `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="art">Artes</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>` : `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>`}
