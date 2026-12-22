@@ -1,0 +1,212 @@
+{
+ "ano": 1975,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 3 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1975-02-09",
+   "nome": "Domingo, 09/02/1975",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1975",
+   "escolas": [
+    {
+     "slug": "imperio-lapeano",
+     "nome": "Império Lapeano",
+     "enredo": "Relembrando Velhos Carnavais",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "meninos-la-de-casa",
+     "nome": "Meninos Lá de Casa",
+     "enredo": "Carnaval em Tempo de Nostalgia",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "sandalia-de-prata",
+     "nome": "Sandália de Prata",
+     "enredo": "",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "cachoeira-imperio-do-samba",
+     "nome": "Cachoeira Império do Samba",
+     "enredo": "",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#c8102e",
+      "#0b7a3b",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "primeira-do-itaim-paulista",
+     "nome": "Primeira do Itaim Paulista",
+     "enredo": "Retrato do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Tempos de Pierrot e Colombina",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-da-galvao-bueno",
+     "nome": "Unidos da Galvão Bueno",
+     "enredo": "Sambistas do Passado no Reino das Flores",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "flor-de-maio",
+     "nome": "Flor de Maio",
+     "enredo": "No Reino da Cantoria",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "primeira-de-vila-carolina",
+     "nome": "Primeira de Vila Carolina",
+     "enredo": "As 200 Milhas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-ipiranga",
+     "nome": "Acadêmicos do Ipiranga",
+     "enredo": "Sabará - Terra do Ouro",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "garotos-da-chacara-santo-antonio",
+     "nome": "Garotos da Chácara Santo Antônio",
+     "enredo": "",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-do-bom-retiro",
+     "nome": "Unidos do Bom Retiro",
+     "enredo": "",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "folha-azul-dos-marujos",
+     "nome": "Folha Azul dos Marujos",
+     "enredo": "Exaltação à Marinha de Guerra do Nosso Brasil Gigante",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 15
+    }
+   ]
+  },
+  {
+   "id": "desfile",
+   "nome": "Desfile",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1975",
+   "escolas": [
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Primeira Chegada dos Escravos",
+     "carnavalesco": "",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 1
+    }
+   ]
+  }
+ ]
+}

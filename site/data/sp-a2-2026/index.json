@@ -1,0 +1,140 @@
+{
+ "ano": 2026,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 2",
+ "nota": "Terceira divisão do carnaval paulistano.",
+ "noites": [
+  {
+   "id": "2026-02-07",
+   "nome": "Sábado, 07/02/2026",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2026",
+   "escolas": [
+    {
+     "slug": "amizade-da-zona-leste",
+     "nome": "Amizade da Zona Leste",
+     "enredo": "Xangô e Iansã - O Casal do Dendê no Ilê do Amizade",
+     "carnavalesco": "Rogério Monteiro",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperatriz-da-pauliceia",
+     "nome": "Imperatriz da Paulicéia",
+     "enredo": "Congá, o altar sagrado da minha fé",
+     "carnavalesco": "Leandro Santana, Francis Santos e Fran da Vila",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Axé - Raizes e ritmos da cultura Afro-Baiana",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "x-9-paulistana",
+     "nome": "X-9 Paulistana",
+     "enredo": "Yvy Marã Ei - A Busca Pela Terra Sem Mal",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Meu tambor é ancestral, heranças e riquezas de um povo... um Brasil de festas pretas!",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Oi... Esse Peruche lindo e trigueiro... Terra de samba e pandeiro",
+     "carnavalesco": "Chico Spinosa",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Santo Antônio de Batalha faz de mim batalhador",
+     "carnavalesco": "Ulisses Bará",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Bejiróó, Onipé Doum - Ibeji",
+     "carnavalesco": "Romulo Souza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "Maria Felipa – No Balanço da Maré, a Heroína da Independência",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "primeira-da-cidade-lider",
+     "nome": "Primeira da Cidade Líder",
+     "enredo": "Paulo Barros, o gênio do carnaval",
+     "carnavalesco": "Mauro Xuxa",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

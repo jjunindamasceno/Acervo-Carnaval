@@ -1,0 +1,144 @@
+{
+ "ano": 1993,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 2",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 2 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1993-02-22",
+   "nome": "Segunda-feira, 22/02/1993",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1993",
+   "escolas": [
+    {
+     "slug": "imperio-lapeano",
+     "nome": "Império Lapeano",
+     "enredo": "Nossa Branca de Fé (A Cachaça)",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "malungos",
+     "nome": "Malungos",
+     "enredo": "Yjo de Jacuta - Festa de Xangô",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Salam Aleikom (A Paz Esteja Convosco)",
+     "carnavalesco": "",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Maurício de Souza nos Quadrinhos da Vida",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-guaianases",
+     "nome": "Unidos de Guaianases",
+     "enredo": "O Dia dos Dias",
+     "carnavalesco": "Natalício",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "primeira-do-itaim-paulista",
+     "nome": "Primeira do Itaim Paulista",
+     "enredo": "Sua Majestade o Livro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "cachoeira-imperio-do-samba",
+     "nome": "Cachoeira Império do Samba",
+     "enredo": "É no Pé que se Mostra Como é",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#c8102e",
+      "#0b7a3b",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Palmares, Um Grito de Liberdade",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Do Lundu a Tropicália",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-ipiranga",
+     "nome": "Acadêmicos do Ipiranga",
+     "enredo": "Viva o Rei (Zumbi o Deus da Guerra)",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

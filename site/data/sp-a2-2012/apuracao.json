@@ -1,0 +1,651 @@
+{
+ "_fonte": "Notas: mapa oficial do carnaval de 2012, publicado pela SASP – Sociedade Amantes do Samba Paulista.",
+ "mapa": "http://www.carnavalpaulistano.com.br/conteudo/carnaval/2012/apuracao/3.pdf",
+ "mapaNome": "SASP, mapa oficial de notas",
+ "quesitos": [
+  "Bateria",
+  "Harmonia",
+  "Evolução",
+  "Samba-enredo",
+  "Enredo",
+  "Fantasia",
+  "Alegoria",
+  "Comissão de frente",
+  "Mestre-sala e porta-bandeira"
+ ],
+ "curtos": [
+  "Bateria",
+  "Harmonia",
+  "Evolução",
+  "Samba",
+  "Enredo",
+  "Fantasia",
+  "Alegoria",
+  "Comissão",
+  "MSPB"
+ ],
+ "desempate": [
+  8,
+  7,
+  6,
+  5,
+  4,
+  3,
+  2,
+  1,
+  0
+ ],
+ "jurados": 1,
+ "regra": "soma",
+ "escolas": {
+  "unidos-de-santa-barbara": {
+   "notas": [
+    [
+     29.9
+    ],
+    [
+     29.9
+    ],
+    [
+     29.8
+    ],
+    [
+     29.8
+    ],
+    [
+     30.0
+    ],
+    [
+     29.8
+    ],
+    [
+     30.0
+    ],
+    [
+     30.0
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.9,
+    29.9,
+    29.8,
+    29.8,
+    30.0,
+    29.8,
+    30.0,
+    30.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 259.7,
+   "posicao": 1,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "imperial": {
+   "notas": [
+    [
+     30.0
+    ],
+    [
+     29.5
+    ],
+    [
+     30.0
+    ],
+    [
+     30.0
+    ],
+    [
+     30.0
+    ],
+    [
+     29.6
+    ],
+    [
+     29.9
+    ],
+    [
+     30.0
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    30.0,
+    29.5,
+    30.0,
+    30.0,
+    30.0,
+    29.6,
+    29.9,
+    30.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 259.5,
+   "posicao": 2,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "torcida-jovem": {
+   "notas": [
+    [
+     29.7
+    ],
+    [
+     29.8
+    ],
+    [
+     29.8
+    ],
+    [
+     29.7
+    ],
+    [
+     29.9
+    ],
+    [
+     29.7
+    ],
+    [
+     30.0
+    ],
+    [
+     30.0
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.7,
+    29.8,
+    29.8,
+    29.7,
+    29.9,
+    29.7,
+    30.0,
+    30.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 259.1,
+   "posicao": 3,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "barroca-zona-sul": {
+   "notas": [
+    [
+     29.7
+    ],
+    [
+     29.6
+    ],
+    [
+     29.8
+    ],
+    [
+     29.9
+    ],
+    [
+     29.9
+    ],
+    [
+     29.7
+    ],
+    [
+     29.7
+    ],
+    [
+     29.8
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.7,
+    29.6,
+    29.8,
+    29.9,
+    29.9,
+    29.7,
+    29.7,
+    29.8,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 258.6,
+   "posicao": 4,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "uirapuru-da-mooca": {
+   "notas": [
+    [
+     29.8
+    ],
+    [
+     29.7
+    ],
+    [
+     29.7
+    ],
+    [
+     29.5
+    ],
+    [
+     29.7
+    ],
+    [
+     29.8
+    ],
+    [
+     29.9
+    ],
+    [
+     29.9
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.8,
+    29.7,
+    29.7,
+    29.5,
+    29.7,
+    29.8,
+    29.9,
+    29.9,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 258.5,
+   "posicao": 5,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "prova-de-fogo": {
+   "notas": [
+    [
+     29.9
+    ],
+    [
+     29.5
+    ],
+    [
+     29.6
+    ],
+    [
+     29.5
+    ],
+    [
+     30.0
+    ],
+    [
+     29.5
+    ],
+    [
+     29.5
+    ],
+    [
+     30.0
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.9,
+    29.5,
+    29.6,
+    29.5,
+    30.0,
+    29.5,
+    29.5,
+    30.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 258.0,
+   "posicao": 6,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "mocidade-unida-da-mooca": {
+   "notas": [
+    [
+     29.8
+    ],
+    [
+     29.3
+    ],
+    [
+     29.7
+    ],
+    [
+     29.6
+    ],
+    [
+     29.2
+    ],
+    [
+     30.0
+    ],
+    [
+     29.2
+    ],
+    [
+     30.0
+    ],
+    [
+     19.9
+    ]
+   ],
+   "totais": [
+    29.8,
+    29.3,
+    29.7,
+    29.6,
+    29.2,
+    30.0,
+    29.2,
+    30.0,
+    19.9
+   ],
+   "penalidade": 0.0,
+   "total": 257.2,
+   "posicao": 7,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "dom-bosco-de-itaquera": {
+   "notas": [
+    [
+     29.6
+    ],
+    [
+     29.6
+    ],
+    [
+     29.3
+    ],
+    [
+     29.3
+    ],
+    [
+     30.0
+    ],
+    [
+     29.6
+    ],
+    [
+     29.7
+    ],
+    [
+     30.0
+    ],
+    [
+     19.6
+    ]
+   ],
+   "totais": [
+    29.6,
+    29.6,
+    29.3,
+    29.3,
+    30.0,
+    29.6,
+    29.7,
+    30.0,
+    19.6
+   ],
+   "penalidade": 0.0,
+   "total": 257.2,
+   "posicao": 8,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "t-u-p": {
+   "notas": [
+    [
+     29.8
+    ],
+    [
+     29.6
+    ],
+    [
+     29.4
+    ],
+    [
+     29.5
+    ],
+    [
+     29.4
+    ],
+    [
+     29.3
+    ],
+    [
+     29.2
+    ],
+    [
+     30.0
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.8,
+    29.6,
+    29.4,
+    29.5,
+    29.4,
+    29.3,
+    29.2,
+    30.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 255.4,
+   "posicao": 9,
+   "extras": [
+    -0.8,
+    0.0
+   ]
+  },
+  "flor-da-vila-dalila": {
+   "notas": [
+    [
+     29.9
+    ],
+    [
+     29.5
+    ],
+    [
+     29.1
+    ],
+    [
+     29.4
+    ],
+    [
+     28.9
+    ],
+    [
+     29.6
+    ],
+    [
+     29.2
+    ],
+    [
+     29.6
+    ],
+    [
+     19.8
+    ]
+   ],
+   "totais": [
+    29.9,
+    29.5,
+    29.1,
+    29.4,
+    28.9,
+    29.6,
+    29.2,
+    29.6,
+    19.8
+   ],
+   "penalidade": 0.0,
+   "total": 254.5,
+   "posicao": 10,
+   "extras": [
+    -0.5,
+    0.0
+   ]
+  },
+  "flor-de-liz": {
+   "notas": [
+    [
+     29.6
+    ],
+    [
+     29.5
+    ],
+    [
+     29.3
+    ],
+    [
+     29.5
+    ],
+    [
+     28.9
+    ],
+    [
+     29.1
+    ],
+    [
+     27.9
+    ],
+    [
+     29.9
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.6,
+    29.5,
+    29.3,
+    29.5,
+    28.9,
+    29.1,
+    27.9,
+    29.9,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 254.2,
+   "posicao": 11,
+   "extras": [
+    0.0,
+    0.5
+   ]
+  },
+  "primeira-da-aclimacao": {
+   "notas": [
+    [
+     29.6
+    ],
+    [
+     28.5
+    ],
+    [
+     28.2
+    ],
+    [
+     29.2
+    ],
+    [
+     28.1
+    ],
+    [
+     28.9
+    ],
+    [
+     28.0
+    ],
+    [
+     29.3
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    29.6,
+    28.5,
+    28.2,
+    29.2,
+    28.1,
+    28.9,
+    28.0,
+    29.3,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 229.6,
+   "posicao": 12,
+   "extras": [
+    -20.2,
+    0.0
+   ]
+  }
+ },
+ "nomes": {
+  "unidos-de-santa-barbara": "Unidos de Santa Bárbara",
+  "imperial": "Imperial",
+  "torcida-jovem": "Torcida Jovem",
+  "barroca-zona-sul": "Barroca Zona Sul",
+  "uirapuru-da-mooca": "Uirapuru da Mooca",
+  "prova-de-fogo": "Prova de Fogo",
+  "mocidade-unida-da-mooca": "Mocidade Unida da Mooca",
+  "dom-bosco-de-itaquera": "Dom Bosco",
+  "t-u-p": "T.U.P.",
+  "flor-da-vila-dalila": "Flor da Vila Dalila",
+  "flor-de-liz": "Flor de Liz",
+  "primeira-da-aclimacao": "Primeira da Aclimação"
+ },
+ "rebaixadas": [],
+ "soTotais": true,
+ "motivoTotais": "no documento digitalizado não dá para ler com segurança a nota de cada julgador",
+ "extras": [
+  "Pontos perdidos",
+  "Bonificação"
+ ]
+}

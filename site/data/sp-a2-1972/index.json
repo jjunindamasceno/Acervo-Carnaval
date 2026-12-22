@@ -1,0 +1,140 @@
+{
+ "ano": 1972,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 3 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1972-02-12",
+   "nome": "Sábado, 12/02/1972",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1972",
+   "escolas": [
+    {
+     "slug": "brasil-da-cachoeirinha",
+     "nome": "Brasil da Cachoeirinha",
+     "enredo": "Paulicéia Colonial",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "rosas-de-ouro",
+     "nome": "Rosas de Ouro",
+     "enredo": "Brasil de Ontem, Brasil de Hoje",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85d9e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-bom-retiro",
+     "nome": "Unidos do Bom Retiro",
+     "enredo": "Paraíso de Esplendor",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "falcao-do-morro-itaquerense",
+     "nome": "Falcão do Morro Itaquerense",
+     "enredo": "Brasil, Terra de Reis",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "estrela-brilhante",
+     "nome": "Estrela Brilhante",
+     "enredo": "Combate da Venda Grande",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-peruche",
+     "nome": "Acadêmicos do Peruche",
+     "enredo": "Duas Páginas de Glória",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "folha-azul-dos-marujos",
+     "nome": "Folha Azul dos Marujos",
+     "enredo": "Ceará, Doce Terra de Iracema",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "nene-de-vila-ede",
+     "nome": "Nenê de Vila Ede",
+     "enredo": "Memórias de Um Sargento de Milícias",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "campos-eliseos",
+     "nome": "Campos Elíseos",
+     "enredo": "Ataulfo Alves",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "flor-de-maio",
+     "nome": "Flor de Maio",
+     "enredo": "Uma Pequena Homenagem a um Grande Estado",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "ano": 2001,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2001-02-27",
+   "nome": "Terça-feira, 27/02/2001",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2001/resultado/",
+   "escolas": [
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Uarará, o fruto da vida",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Ousadia de um Homem a Frente do Seu Tempo - Nelson Carneiro",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-vila-kennedy",
+     "nome": "Unidos da Vila Kennedy",
+     "enredo": "Paraíba, o Portal das Américas",
+     "carnavalesco": "Edson Siqueira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "O Canto da Guerreira - Homenagem a Clara Nunes",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Maracanã, 50 anos de emoções",
+     "carnavalesco": "Cláudio de Jesus e Ewerton Domingues",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "A magia da dança",
+     "carnavalesco": "Jorge Mendes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Cabuçu canta e encanta com o canto das sereias",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Oh, Que Saudades que Eu Tenho !",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "E Deus criou a mulher",
+     "carnavalesco": "Luciano Costa",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "folioes-de-botafogo",
+     "nome": "Foliões de Botafogo",
+     "enredo": "Quando 3001 chegar",
+     "carnavalesco": "José Roberto Henzze",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "A Cubango mostra tua raça, Niterói é teu berço, a cidade te abraça",
+     "carnavalesco": "Roberto Reis",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "O Gigante Suburbano - Norte Shopping",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

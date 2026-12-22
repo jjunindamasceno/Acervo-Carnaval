@@ -1,0 +1,163 @@
+{
+ "ano": 1991,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1991-02-12",
+   "nome": "Terça-feira, 12/02/1991",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1991/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-campinho",
+     "nome": "Unidos de Campinho",
+     "enredo": "Dourados sonhos do Axuí",
+     "carnavalesco": "Sérgio Kautzmann e Armando Martins",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Do esplendor da Roma pagã ao despertar da Rocinha",
+     "carnavalesco": "Joãosinho Trinta",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Terra de Santa Cruz, dos abacaxis e dos filhos da fruta",
+     "carnavalesco": "Gil Gouveia",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-de-rocha-miranda",
+     "nome": "União de Rocha Miranda",
+     "enredo": "A coroação de Tia Ciata, mãe da batucada brasileira",
+     "carnavalesco": "Márcio Darion e Sérgio Caput",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "mocidade-unida-da-cidade-de-deus",
+     "nome": "Mocidade Unida da Cidade de Deus",
+     "enredo": "O retrato sincero de um povo",
+     "carnavalesco": "Wanderley Caramba",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Acredite se quiser",
+     "carnavalesco": "Jairo De Souza e Virgílio Bayma",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Elymar, um sonho que virou canção",
+     "carnavalesco": "Beto Maia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "A procura da sorte",
+     "carnavalesco": "Joãozinho de Deus",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Palmas para mim que eu mereço",
+     "carnavalesco": "Jordey de Paula e Oscar Alcântara",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Berço de Estrela",
+     "carnavalesco": "Ananguê",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-de-manguinhos",
+     "nome": "Unidos de Manguinhos",
+     "enredo": "Do sonho do futebol à estrela do carnaval - Neguinho da Beija-Flor",
+     "carnavalesco": "Renato do Nascimento Dias",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Aperta meu pescoço, mas não paro de gritar: sou mais Brasil",
+     "carnavalesco": "Nílson da Cruz Bulhões e Paulo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

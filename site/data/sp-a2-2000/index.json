@@ -1,0 +1,142 @@
+{
+ "ano": 2000,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1A",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1A (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2000-03-06",
+   "nome": "Segunda-feira, 06/03/2000",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2000",
+   "escolas": [
+    {
+     "slug": "brinco-da-marquesa",
+     "nome": "Brinco da Marquesa",
+     "enredo": "De Pé em Pé Caminha a Humanidade",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Que País é Esse?",
+     "carnavalesco": "Augusto de Oliveira",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Icamiabas",
+     "carnavalesco": "Jeronimo Guimarães e Bruno Domingos",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Bexiga 2000: Vai Vai 70 Anos",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "As Amazonas, Guerreiras no Mito, Guerreiras na Vida",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Carnaval, Doce Ilusão da Magia, do Perfume e Fantasia, Também da Redenção",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "raiz-da-zona-sul",
+     "nome": "Raiz da Zona Sul",
+     "enredo": "Mabe do Japão ao Jabaquara - Um Cidadão do Mundo",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Air Vila Maria, Volta ao Mundo em 50 Minutos",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Vida. E Tudo Começou Assim!",
+     "carnavalesco": "Vaníria Nejelschi",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Um Canto de Brasilidade",
+     "carnavalesco": "Hernani Siqueira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

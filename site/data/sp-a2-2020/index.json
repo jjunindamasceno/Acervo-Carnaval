@@ -1,0 +1,164 @@
+{
+ "ano": 2020,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 2",
+ "nota": "Terceira divisão do carnaval paulistano.",
+ "noites": [
+  {
+   "id": "2020-02-24",
+   "nome": "Segunda-feira, 24/02/2020",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2020",
+   "escolas": [
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "No Toque do tambor, crença que o tempo não apaga",
+     "carnavalesco": "Diego Tadeu",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "primeira-da-cidade-lider",
+     "nome": "Primeira da Cidade Líder",
+     "enredo": "O Canto do Engenho Velho",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "Oyá",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#16140f",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "amizade-da-zona-leste",
+     "nome": "Amizade da Zona Leste",
+     "enredo": "Cinco divas estraordinárias no altar do samba do Amizade",
+     "carnavalesco": "Ednei Pedro Mariano",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "O Pão Nosso de cada dia nos dai hoje - Pão vivo, alimento sagrado! Quem dele partilhar, de vida eterna irá gozar!",
+     "carnavalesco": "Delmo Moraes",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "Deuses, lendas, conquistas e riquezas O mar, é preciso preservar para a vida prosperar",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Jair Rodrigues - Prepare o seu coração para as coisas que vou contar",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Ubuntu, por um mundo novo",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "O Grandioso desfile de reis",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "tradicao-albertinense",
+     "nome": "Tradição Albertinense",
+     "enredo": "Toda família tem Tradição",
+     "carnavalesco": "Marco Aramha e Marcyo de Olliveira",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Makeda - A Saga da rainha de Sabá e o trono dos dois mundos",
+     "carnavalesco": "Willian Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "O Importante é que emoções eu vivi",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1360,7 +1360,13 @@ html,body{overflow-x:clip}
 .pt-cx{scroll-margin-top:calc(130px + env(safe-area-inset-top));touch-action:pan-y}
 .pt{background:#16140f;color:#f4f0e6;border-radius:20px;padding:20px 12px 16px;border-top:4px solid var(--capa)}
 :root[data-tema=escuro] .pt{background:#1d1a14;box-shadow:0 0 0 1px rgba(255,255,255,.07)}
-.pt header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:0 5px 14px}.pt h2{font-family:var(--serif);font-size:clamp(3rem,14vw,5rem);line-height:.82;letter-spacing:-.03em;margin:0}.pt header>div{text-align:right;margin-bottom:-6px}.pt header span{font-size:.84rem;color:#c9c2b2}.pt header nav{display:flex;justify-content:flex-end;gap:14px}.pt header button{border:0;border-bottom:2px solid transparent;background:none;padding:7px 0 4px;font-size:.84rem;color:#a49d8d;white-space:nowrap}.pt header [aria-pressed=true]{color:#f4f0e6;font-weight:600;border-color:#e3b341}
+.pt header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;padding:0 5px 14px}.pt h2{font-family:var(--serif);font-size:clamp(3rem,14vw,5rem);line-height:.82;letter-spacing:-.03em;margin:0}.pt header>div{text-align:right;margin-bottom:-6px}.pt header span{font-size:.84rem;color:#c9c2b2}.pt-div{position:relative;display:flex;justify-content:flex-end}
+.pt-div>button{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:4px 0;border:0;background:none;font-size:1rem;font-weight:600;color:#f4f0e6;white-space:nowrap;cursor:pointer}.pt-div>button svg{color:#e3b341;transition:transform .2s}.pt-div>button[aria-expanded=true] svg{transform:rotate(180deg)}
+.pt-lista{position:absolute;top:100%;right:0;z-index:6;min-width:176px;padding:6px;border-radius:14px;background:#2a261d;box-shadow:0 14px 34px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.09)}.pt-lista[hidden]{display:none}
+.pt-lista button{display:block;width:100%;min-height:42px;padding:0 12px;border:0;border-radius:9px;background:none;text-align:left;font-size:.92rem;color:#d8d1c1;cursor:pointer}.pt-lista [aria-current]{color:#f0c13c;font-weight:600}
+@media (hover:hover){.pt-lista button:hover{background:rgba(255,255,255,.07)}}
+.pt-cx.virando{position:relative;perspective:2000px;overflow-x:clip}.virando>.pt{position:relative;z-index:1}.virando>.pt.sai{position:absolute;top:0;left:0;right:0;pointer-events:none}.virando>.pt.folha{z-index:2;transform-origin:0 50%;backface-visibility:hidden;will-change:transform}
+.pt-luz{position:absolute;inset:-4px 0 0;z-index:9;border-radius:20px;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;will-change:opacity}.pt-luz.vira{background:linear-gradient(90deg,rgba(0,0,0,.62),rgba(0,0,0,.2) 55%,rgba(255,255,255,.12) 88%,rgba(0,0,0,.25))}
 .pt-g{container-type:inline-size;margin:0 -1px}.pt-m{display:grid;grid-template-columns:repeat(60,1fr);grid-auto-rows:calc(100cqw / 60 * 1.334)}
 .pt-q{position:relative;grid-column:var(--mi,auto) / span var(--m);grid-row:span var(--mh);min-width:0}
 .pt .fg{position:absolute;inset:2.5px;display:block;text-align:left}.pt .fg-c,.pt .fg.on .fg-c{height:100%;aspect-ratio:auto;border:1.5px solid transparent;border-radius:6px;background:#262219;box-shadow:none}.pt .fg.on .fg-c{border-width:0}.pt .fg.segura .fg-c{border-color:#f0c13c}
@@ -1400,7 +1406,8 @@ html,body{overflow-x:clip}
 @media (prefers-reduced-motion:reduce){.av *{animation:none!important}}
 @media (hover:hover){.alb-capa:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(30,24,12,.22)}}.alb-capa:active{transform:scale(.98)}
 .alb-cid{border-top:3px solid var(--capa);padding-top:14px;margin-top:34px}.alb-cid:first-child{margin-top:0}.alb-cid h2{font-family:var(--serif);font-size:1.6rem;margin:0}.alb-cid h2 small{font:600 .8rem var(--sans);color:var(--muted);margin-left:6px}.alb-cid h3{font-size:.95rem;margin:20px 0 0;color:var(--muted);font-weight:600}
-.alb-nota{font-size:.8rem;color:var(--muted);text-align:center;margin:26px 0 0}
+.alb-topo p{text-wrap:balance}
+.alb-nota{white-space:nowrap;font-size:.8rem;color:var(--muted);text-align:center;margin:26px 0 0}
 .alb-dica{display:flex;flex-direction:column;gap:2px;text-decoration:none;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:18px}.alb-dica span{font-size:.85rem;color:var(--muted)}
 .alb-vazio{text-align:center;padding:44px 20px;border:1.5px dashed var(--line);border-radius:18px}.alb-vazio b{font-family:var(--serif);font-size:1.3rem}.alb-vazio p{color:var(--muted);margin:6px 0 18px}.alb-vazio .pill.solid,.alb-dlg .pill.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 /* janela da figurinha e do selo */

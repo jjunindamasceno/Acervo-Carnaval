@@ -1,0 +1,150 @@
+{
+ "ano": 1988,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo 3 (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1988-02-14",
+   "nome": "Domingo, 14/02/1988",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1988/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Ave Bahia, cheia de graça",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "O amigo da madrugada contra as feras multinacionais",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Festa para Orfeu Negro",
+     "carnavalesco": "Joãozinho de Deus",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Samba-ô",
+     "carnavalesco": "Vando",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Da praia ao futebol, tudo acaba em carnaval",
+     "carnavalesco": "Nelson Ricardo, Mizinho e Markito",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "mocidade-unida-da-cidade-de-deus",
+     "nome": "Mocidade Unida da Cidade de Deus",
+     "enredo": "Arco-íris tem de dar certo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Vendaval da liberdade",
+     "carnavalesco": "Sérgio Kautzman e Armando Martins",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Brasil, Brasília",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Rio que tem piranha, jacaré nada de costas",
+     "carnavalesco": "César D'Azevedo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "Cartas Marcadas",
+     "carnavalesco": "Vander Brito",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Valongo",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    }
+   ]
+  }
+ ]
+}

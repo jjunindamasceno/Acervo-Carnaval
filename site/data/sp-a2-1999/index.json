@@ -1,0 +1,144 @@
+{
+ "ano": 1999,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1A",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1A (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1999-02-15",
+   "nome": "Segunda-feira, 15/02/1999",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1999",
+   "escolas": [
+    {
+     "slug": "unidos-de-sao-miguel",
+     "nome": "Unidos de São Miguel",
+     "enredo": "Os Sete Pecados Capitais",
+     "carnavalesco": "Nestor",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Espia Só a Vila Maria",
+     "carnavalesco": "Marcelo Muller e Edílson Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "Aclimação no Coração, 18 Anos de Emoção",
+     "carnavalesco": "Mendes",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Tatuapé em Quatro Tempos",
+     "carnavalesco": "Edson Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "raiz-da-zona-sul",
+     "nome": "Raiz da Zona Sul",
+     "enredo": "Do Criador à Criação, ao Mundo Mágico das Cores",
+     "carnavalesco": "Giovanni Duprat",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Os Sete Mares da Minha Terra",
+     "carnavalesco": "Hernani Siqueira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Sou do Samba, Sou da Paz",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Feliz em Vê-lo Em Seu Jeitinho Brasileiro",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "A Trajetória de um Vitorioso - Eduardo Basílio",
+     "carnavalesco": "Vicente Trambolho e Mestre Bilé",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "uniao-independente-da-zona-sul",
+     "nome": "União Independente da Zona Sul",
+     "enredo": "Um Tigre Dourado ou... de Papel!",
+     "carnavalesco": "Tito Arantes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

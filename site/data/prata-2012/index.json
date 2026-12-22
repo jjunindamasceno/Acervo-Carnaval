@@ -1,0 +1,152 @@
+{
+ "ano": 2012,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2012-02-21",
+   "nome": "Terça-feira, 21/02/2012",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2012/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "A Vila na magia dos brinquedos",
+     "carnavalesco": "Alexandre Rangel e Raphael Torres",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2012/unidos-da-vila-santa-tereza/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "O pequeno grande rei",
+     "carnavalesco": "Waldecyr Rosas",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "Mistérios e magia no Sereno da noite",
+     "carnavalesco": "Thiago Avhis e Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2012/sereno-de-campo-grande/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Os Saltimbancos",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2012/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Nasceu, balançou, dançou!",
+     "carnavalesco": "Marco Antonio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2012/arranco/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "As cartas não mentem jamais!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade-de-vicente-de-carvalho",
+     "nome": "Mocidade de Vicente de Carvalho",
+     "enredo": "Caruarú, a princesinha do Nordeste!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Ziraldo: páginas da vida de um maluco genial!",
+     "carnavalesco": "Augusto de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2012/tradicao/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "A Caprichosos faz o seu papel... levanta, sacode a poeira e dá a volta por cima!",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2012/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Arte - Um universo fascinante",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2012/unidos-de-padre-miguel/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "Flor de Lis - Símbolo Universal! Hoje se faz presente no nosso Carnaval!",
+     "carnavalesco": "Luiz Cavalcanthé",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2012/dificil-e-o-nome/capa-enredo.webp",
+     "ordem": 11
+    }
+   ]
+  }
+ ]
+}

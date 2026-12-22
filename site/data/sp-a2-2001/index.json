@@ -1,0 +1,143 @@
+{
+ "ano": 2001,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1A",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1A (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2001-02-26",
+   "nome": "Segunda-feira, 26/02/2001",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2001",
+   "escolas": [
+    {
+     "slug": "unidos-de-sao-miguel",
+     "nome": "Unidos de São Miguel",
+     "enredo": "Milênio",
+     "carnavalesco": "Paulo Trindade",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "sao-paulo-zona-sul",
+     "nome": "São Paulo Zona Sul",
+     "enredo": "A Dança das Horas",
+     "carnavalesco": "Tito Arantes",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Brasil - 3 Raças, Um Só Coração!",
+     "carnavalesco": "Giovanni Duprat",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-vale-encantado",
+     "nome": "Unidos do Vale Encantado",
+     "enredo": "Pará - Terra de Encantos e Lendas",
+     "carnavalesco": "Mário Caetano",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Encantos e Magias da Vida",
+     "carnavalesco": "Cristina e Sandra",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "so-vou-se-voce-for",
+     "nome": "Só Vou Se Você For",
+     "enredo": "O Encanto das 7 Rainhas Africanas",
+     "carnavalesco": "Fábio Cavicchio Parra",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Que Rei Sou Eu?",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "A Saga Japonesa no Brasil",
+     "carnavalesco": "Gil Rincon e José Carlos Lisboa",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Sérgio Reis do Tamanho do Brasil",
+     "carnavalesco": "Hilton Gomes",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "12: O Show da Vida",
+     "carnavalesco": "Cláudio Cavalcante - \"Cebola\"",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

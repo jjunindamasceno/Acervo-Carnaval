@@ -1,0 +1,144 @@
+{
+ "ano": 1998,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1A",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1A (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1998-02-23",
+   "nome": "Segunda-feira, 23/02/1998",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1998",
+   "escolas": [
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "O Pincel do Criador... A Ilusão das Cores",
+     "carnavalesco": "Tato e Maria Cristina",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-guaianases",
+     "nome": "Unidos de Guaianases",
+     "enredo": "O Conto do Vigário",
+     "carnavalesco": "Marquinhos J.B.",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Morei, Habitei... Por Este Mundo Passei!",
+     "carnavalesco": "Vicente Trambolho e Mestre Bilé",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-independente-da-vila-prudente",
+     "nome": "União Independente da Vila Prudente",
+     "enredo": "Cassino Brasil",
+     "carnavalesco": "César Moçambique",
+     "cores": [
+      "#f2c200",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-de-casa-verde",
+     "nome": "Império de Casa Verde",
+     "enredo": "No Império Reina o Reisado",
+     "carnavalesco": "Raul Diniz",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "E a Flor Decretou... Façam Seus Jogos",
+     "carnavalesco": "Solano Corrêia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "A Arte Negra na Bahia",
+     "carnavalesco": "Edson Machado",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Viva a Vida em São Caetano do Sul",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Doce Magia Cigana",
+     "carnavalesco": "Gelson",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "raiz-da-zona-sul",
+     "nome": "Raiz da Zona Sul",
+     "enredo": "Eita Ceará Pai D'égua",
+     "carnavalesco": "Augusto de Oliveira",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

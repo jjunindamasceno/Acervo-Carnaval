@@ -1,0 +1,167 @@
+{
+ "ano": 2010,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Rio de Janeiro 1",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo Rio de Janeiro 1 (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2010-02-16",
+   "nome": "Terça-feira, 16/02/2010",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2010/resultado/",
+   "escolas": [
+    {
+     "slug": "mocidade-de-vicente-de-carvalho",
+     "nome": "Mocidade de Vicente de Carvalho",
+     "enredo": "Bonecas. Impossível não se apaixonar por elas...",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2010/mocidade-de-vicente-de-carvalho/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "flor-da-mina-do-andarai",
+     "nome": "Flor da Mina do Andaraí",
+     "enredo": "Vela",
+     "carnavalesco": "Rodrigo Sampaio",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Bendita baderna numa rua chamada felicidade",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2010/arranco/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Da morada da esperança ao grande palco do sambista, somos todos iguais nesta noite, somos todos artistas",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2010/uniao-de-jacarepagua/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Rei Senhor, Rei Zumbi, Rei Nagô! Eu tô aí, tô aí sim Senhor!",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Lendas, mistérios e magias. Não creio, mas... sei lá, né?",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2010/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Do sagrado ao profano... E o Boi, quem diria, foi parar na Freguesia",
+     "carnavalesco": "Sandro Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": "img/prata-2010/boi-da-ilha-do-governador/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "Abracadabra... o circo Sereno chegou!",
+     "carnavalesco": "Pedro Marques e Luiz Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2010/sereno-de-campo-grande/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "No mundo da fantasia... vejo as cores da Alegria",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2010/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Made in Nictheroy",
+     "carnavalesco": "Eduardo Pinho e Roberto Bezerra",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2010/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Folia de Reis",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Jacarezinho.com.br",
+     "carnavalesco": "Alex de Oliveira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2010/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "ano": 2019,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 2",
+ "nota": "Terceira divisão do carnaval paulistano.",
+ "noites": [
+  {
+   "id": "2019-03-04",
+   "nome": "Segunda-feira, 04/03/2019",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2019",
+   "escolas": [
+    {
+     "slug": "primeira-da-cidade-lider",
+     "nome": "Primeira da Cidade Líder",
+     "enredo": "Sou Brasileiro, Vou Festejar!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "amizade-da-zona-leste",
+     "nome": "Amizade da Zona Leste",
+     "enredo": "Abayomi, encontro precioso",
+     "carnavalesco": "Ednei Pedro Mariano",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "No batuque do tambor, nosso samba é raiz e tradição",
+     "carnavalesco": "Pedro Pinotti",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Coragem! Somos Nós que Fazemos a Vida",
+     "carnavalesco": "Murilo Lobo",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "Caiçara",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#16140f",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "tradicao-albertinense",
+     "nome": "Tradição Albertinense",
+     "enredo": "Salve Simpatia",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "Nas profundezas das águas do Rio Amazonas, se esconde o Eldorado Encantado",
+     "carnavalesco": "Ivan Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Òrun Aiyê e o Mensageiro do Mundo",
+     "carnavalesco": "Fábio Gouveia",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Professores, Camisa 12 Orgulhosamente Desfila essa Homenagem à Vocês, Mestres na Arte de Ensinar",
+     "carnavalesco": "Gleuson Pinheiro",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "A Bença minha mãe baiana!",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Paz, Amor e Revolução, a Juventude em Transformação",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Não julgue para não ser julgado. Os humilhados serão exaltados",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

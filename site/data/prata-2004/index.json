@@ -1,0 +1,166 @@
+{
+ "ano": 2004,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2004-02-24",
+   "nome": "Terça-feira, 24/02/2004",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2004/resultado/",
+   "escolas": [
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Uni-Duni-Tê, Brincando, Construí um Mundo Novo pra Você",
+     "carnavalesco": "Severo Luzardo Filho",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Hei de torcer, torcer, torcer... América, 100 anos de Paixão",
+     "carnavalesco": "Edgley Cunha e Ricardo Netto",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "A riqueza da criação em cada canto desse chão",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Odoiá, a poderosa força das águas, o símbolo gerador da vida",
+     "carnavalesco": "Luiz Cavalcanti",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Verdade pra quem viveu, Miragem pra quem não viu, Invasão de Amor e Paz nas Terras do meu Brasil",
+     "carnavalesco": "Míriam Araújo",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "A bela adormecida",
+     "carnavalesco": "Flavinho Policarpo",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Therezinha Monte - A guerreira do samba e seus 20 anos de folia na Cabuçu",
+     "carnavalesco": "Luís Carlos Guimarães",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-da-barra-da-tijuca",
+     "nome": "Acadêmicos da Barra da Tijuca",
+     "enredo": "Luz, câmera e ação, Cacá Diegues na Barra da Tijuca, é pura emoção!",
+     "carnavalesco": "Marcos Arranha e Márcio Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#0b7a3b"
+     ],
+     "capa": "img/prata-2004/academicos-da-barra-da-tijuca/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "A Império da Tijuca é doce, mas não é mole não!",
+     "carnavalesco": "Jack Vasconcellos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Da Pedra Bonita ao resgate social, Itaboraí uma história sem igual",
+     "carnavalesco": "Jairo de Souza",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Unisuam no Mundo Jacaré, Coruja é Rei",
+     "carnavalesco": "Eduardo Minucci",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Maria Augusta, o Sonho nas Estrelas",
+     "carnavalesco": "Amarildo Nunes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

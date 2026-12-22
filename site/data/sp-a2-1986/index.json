@@ -1,0 +1,141 @@
+{
+ "ano": 1986,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 3 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1986-02-08",
+   "nome": "Sábado, 08/02/1986",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1986",
+   "escolas": [
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Influência do Índio",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "alegria-alegria",
+     "nome": "Alegria Alegria",
+     "enredo": "Sai da Frente Que Atrás Vem Gente",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "primeira-de-vila-carolina",
+     "nome": "Primeira de Vila Carolina",
+     "enredo": "Inferno Colorido",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Moribeca, Leva Breca, um Veado Branco Faz um Negro Feliz",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-ipiranga",
+     "nome": "Acadêmicos do Ipiranga",
+     "enredo": "Danças Brasilis",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "levanta-poeira",
+     "nome": "Levanta Poeira",
+     "enredo": "Vem Quente Que Eu Estou Fervendo",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperiais-do-real-parque",
+     "nome": "Imperiais do Real Parque",
+     "enredo": "Quem Vem Para Sambar",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-lapeano",
+     "nome": "Império Lapeano",
+     "enredo": "Sabarabuçu",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "tom-maior",
+     "nome": "Tom Maior",
+     "enredo": "Esta Noite Sonhamos",
+     "carnavalesco": "",
+     "cores": [
+      "#d6a419",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Ah! Que Saudade que eu Tenho",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

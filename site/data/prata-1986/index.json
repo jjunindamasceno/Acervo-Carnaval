@@ -1,0 +1,163 @@
+{
+ "ano": 1986,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2A",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo 2A (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1986-02-09",
+   "nome": "Domingo, 09/02/1986",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1986/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-de-rocha-miranda",
+     "nome": "União de Rocha Miranda",
+     "enredo": "As Festas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Rei senhor, rei Zumbi, rei nagô",
+     "carnavalesco": "Viriato Ferreira, Maria Augusta e Paulino Espírito Santo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "E aí o Homem Entrou na Guerra com a Natureza",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Por um lugar ao sol",
+     "carnavalesco": "Celino Dias, Jerônimo Guimarães e Geraldo Luiz",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-manguinhos",
+     "nome": "Unidos de Manguinhos",
+     "enredo": "Uma viagem maravilhosa no balão mágico ao mundo encantado da criança",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Tá nas Praças",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Mano Décio da Viola, apoteose do samba",
+     "carnavalesco": "Joãozinho de Deus",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "A Procissão dos Navegantes",
+     "carnavalesco": "Departamento Cultural",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "A Festa do Castelo de Xangô",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Cobiças e lendas da Amazônia",
+     "carnavalesco": "Jairo de Souza",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "folioes-de-botafogo",
+     "nome": "Foliões de Botafogo",
+     "enredo": "Brasil, um Sonho Maior",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "A neta de Chiquita Bacana",
+     "carnavalesco": "Billy Acioli",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

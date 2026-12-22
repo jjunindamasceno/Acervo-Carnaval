@@ -1,0 +1,144 @@
+{
+ "ano": 1996,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 2",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 2 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1996-02-19",
+   "nome": "Segunda-feira, 19/02/1996",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1996",
+   "escolas": [
+    {
+     "slug": "unidos-de-vila-maria",
+     "nome": "Unidos de Vila Maria",
+     "enredo": "Jorge Amado - de Piranji à Literatura Brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "brinco-da-marquesa",
+     "nome": "Brinco da Marquesa",
+     "enredo": "Amor Que te Quero Amar",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-independente-da-zona-sul",
+     "nome": "União Independente da Zona Sul",
+     "enredo": "Mil e Uma Noites",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Eu Quero",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-guaianases",
+     "nome": "Unidos de Guaianases",
+     "enredo": "O Homem Descobriu, Viajar Foi Preciso",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Brasil, Majestade do Universo",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Seu Nenê, o Águia da Central",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Qual é o Seu Neste Mundo do Esoterismo",
+     "carnavalesco": "",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-sao-miguel",
+     "nome": "Unidos de São Miguel",
+     "enredo": "Mãe Minha Heroína",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Caiu na Rede é Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

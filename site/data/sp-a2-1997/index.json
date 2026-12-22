@@ -1,0 +1,142 @@
+{
+ "ano": 1997,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 2",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 2 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1997-02-10",
+   "nome": "Segunda-feira, 10/02/1997",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1997",
+   "escolas": [
+    {
+     "slug": "unidos-de-sao-miguel",
+     "nome": "Unidos de São Miguel",
+     "enredo": "O Sertanejo no Reino do Sonho",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Eternas Brincadeiras Infantis",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "raiz-da-zona-sul",
+     "nome": "Raiz da Zona Sul",
+     "enredo": "O Brasil em Dia de Festa",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Lindos Sonhos de Voar",
+     "carnavalesco": "",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Lá Vem o Sapo",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-independente-da-zona-sul",
+     "nome": "União Independente da Zona Sul",
+     "enredo": "Parabéns pra Você",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-guaianases",
+     "nome": "Unidos de Guaianases",
+     "enredo": "Do Milho ao Milhão",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-do-cambuci",
+     "nome": "Império do Cambuci",
+     "enredo": "Na Terra das Artes (Império na Cidade das Artes)",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Astros, Estrelas e Cia.",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Vicente Matheus - Tudo Por Amor",
+     "carnavalesco": "Eduardo dos Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

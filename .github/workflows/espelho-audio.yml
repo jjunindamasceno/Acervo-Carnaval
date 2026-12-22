@@ -33,8 +33,11 @@ jobs:
         run: |
           mkdir -p pub && cd pub
           for t in $(gh release list -R "$GITHUB_REPOSITORY" --limit 50 --json tagName -q '.[].tagName' | grep '^narracoes'); do
-            gh release download "$t" -R "$GITHUB_REPOSITORY" -D . -p '*.mp3' --skip-existing
+            # pelo endereço público de cada arquivo: "gh release download" gasta uma chamada da API por MP3 e estourava o limite por hora
+            id=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$t" -q .id)
+            gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$id/assets?per_page=100" -q '.[].name' | grep '\.mp3$' | sed "s#^#https://github.com/$GITHUB_REPOSITORY/releases/download/$t/#" >> ../lista.txt
           done
+          sort -u ../lista.txt | xargs -P 8 -n 20 sh -c 'for u; do f=$(basename "$u"); [ -s "$f" ] || curl -sfL --retry 5 --retry-delay 3 -o "$f" "$u" || { echo "falhou $f"; exit 255; }; done' _
           ls | wc -l; du -sh .
           # o Cloudflare Pages aceita no máximo 25 MiB por arquivo: recomprime só os maiores (mesma duração, taxa menor)
           sudo apt-get install -y -qq ffmpeg >/dev/null

@@ -1,0 +1,233 @@
+{
+ "ano": 1971,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo 3 (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1971-02-22",
+   "nome": "Segunda-feira, 22/02/1971",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1971/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-da-cidade-de-deus",
+     "nome": "Acadêmicos da Cidade de Deus",
+     "enredo": "Favela em Si",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-cosmos",
+     "nome": "Unidos de Cosmos",
+     "enredo": "Exaltação ao negro brasileiro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "O crepúsculo de um rei negro",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aprendizes-da-gavea",
+     "nome": "Aprendizes da Gávea",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Marco da Colonização",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Origem do Samba",
+     "carnavalesco": "Darcy do Bonfim e Vilela",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-de-campo-grande",
+     "nome": "Império de Campo Grande",
+     "enredo": "Brasil e suas Épocas",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Brasil na primavera",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-da-vila-sao-luis",
+     "nome": "Unidos da Vila São Luís",
+     "enredo": "O Grande Historiador",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-do-uraiti",
+     "nome": "Unidos do Uraiti",
+     "enredo": "Festas tradicionais do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "uniao-do-centenario",
+     "nome": "União do Centenário",
+     "enredo": "Caxias, o Pacificador",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "inferno-verde",
+     "nome": "Inferno Verde",
+     "enredo": "Primavera",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "Descobridor de Diamantes",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "O Sonho de Zé Pereira",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "independentes-do-zumbi",
+     "nome": "Independentes do Zumbi",
+     "enredo": "Homenagem ao Jubileu da FEB",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "O Guarani de José de Alencar",
+     "carnavalesco": "Josafá Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "Pioneiros da Independência do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 18
+    }
+   ]
+  }
+ ]
+}

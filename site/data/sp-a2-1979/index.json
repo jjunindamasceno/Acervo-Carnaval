@@ -1,0 +1,165 @@
+{
+ "ano": 1979,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 3 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1979-02-24",
+   "nome": "Sábado, 24/02/1979",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1979",
+   "escolas": [
+    {
+     "slug": "flor-da-penha",
+     "nome": "Flor da Penha",
+     "enredo": "Os Filhos do Sol Nascente",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-do-tucuruvi",
+     "nome": "Acadêmicos do Tucuruvi",
+     "enredo": "Viagem nas Cores (Cecília Meireles)",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Brasil, Paraíso Original",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "lavapes",
+     "nome": "Lavapés",
+     "enredo": "Bahia e Suas Tradições",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Esse Brás Menino",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "aristocratas-do-tucuruvi",
+     "nome": "Aristocratas do Tucuruvi",
+     "enredo": "O Folclore e o Negro nas Obras de Monteiro Lobato",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "corujas-de-vila-esperanca",
+     "nome": "Corujas de Vila Esperança",
+     "enredo": "Ismael Silva - O Cancioneiro do Estácio de Sá",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "E o Vento Levou",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "primeira-de-vila-carolina",
+     "nome": "Primeira de Vila Carolina",
+     "enredo": "Exaltação à Natureza",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "fio-de-ouro",
+     "nome": "Fio de Ouro",
+     "enredo": "Dorival Caimi, Poeta de São Salvador",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "primeira-do-itaim-paulista",
+     "nome": "Primeira do Itaim Paulista",
+     "enredo": "Aquarela de Ari Barroso",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "Nelson Cavaquinho, Poeta do Povo",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "ano": 1981,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 3 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1981-02-28",
+   "nome": "Sábado, 28/02/1981",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1981",
+   "escolas": [
+    {
+     "slug": "diplomatas-de-sao-miguel",
+     "nome": "Diplomatas de São Miguel",
+     "enredo": "Os Dogons, Raiz da Cultura Afro Brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "estrela-de-prata",
+     "nome": "Estrela de Prata",
+     "enredo": "Chico Rei de Vila Rica",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "primeira-de-vila-carolina",
+     "nome": "Primeira de Vila Carolina",
+     "enredo": "Lenda da Vitória Régia",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "História de um Negro Brasileiro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-tatuape",
+     "nome": "Acadêmicos do Tatuapé",
+     "enredo": "Rosalina, \"a Nossa Costureira\"",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "primeira-do-itaim-paulista",
+     "nome": "Primeira do Itaim Paulista",
+     "enredo": "O Zodíaco",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "falcao-do-morro-itaquerense",
+     "nome": "Falcão do Morro Itaquerense",
+     "enredo": "Lendas da Imaginação de um Povo",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-lapeano",
+     "nome": "Império Lapeano",
+     "enredo": "O Coreto da Folia - \"Moraes Sarmento\"",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "levanta-poeira",
+     "nome": "Levanta Poeira",
+     "enredo": "Mania de Aquarela",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "Imortais do Samba",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "filhotes-da-x-9",
+     "nome": "Filhotes da X-9",
+     "enredo": "Herança de uma Raça",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "fio-de-ouro",
+     "nome": "Fio de Ouro",
+     "enredo": "O Romancista - José de Alencar",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

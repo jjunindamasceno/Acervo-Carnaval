@@ -1,0 +1,335 @@
+{
+ "ano": 2022,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Prata",
+ "nota": "Terceira divisão do carnaval do Rio. As escolas foram divididas em dois desfiles, com apurações separadas; por isso as colocações aparecem em dobro.",
+ "noites": [
+  {
+   "id": "2022-04-29",
+   "nome": "Sexta-feira, 29/04/2022",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/",
+   "escolas": [
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "Amor de Carnaval - O que passou, passou!",
+     "carnavalesco": "Fabio Giampietro e João Victor Marques",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "Se o samba tem mandinga vem da África a nossa ginga!",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Dos encantos do Capibaribe a frevança atual… Pernambuco respira diversidade cultural",
+     "carnavalesco": "Ricardo Paulino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "raca-rubro-negra",
+     "nome": "Raça Rubro-Negra",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Arranco anuncia: Alceu Valença, o rei do frevo e do maracatu",
+     "carnavalesco": "Julio Cesar Farias",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "independentes-de-olaria",
+     "nome": "Independentes de Olaria",
+     "enredo": "Batuque pra Penha",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Jacarepaguá – Fábrica dos Sonhos",
+     "carnavalesco": "Marco Antonio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-da-uva",
+     "nome": "Império da Uva",
+     "enredo": "Andar com fé eu vou!",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#0b7a3b",
+      "#6b3fa0",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-da-diversidade",
+     "nome": "Acadêmicos da Diversidade",
+     "enredo": "Os guardiões indíginas da floresta natural, salve Oxóssi e a preservação ambiental!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "Nobreza na cor soberanas na raça! Rainhas do ventre da humanidade",
+     "carnavalesco": "Cássio Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "botafogo-samba-clube",
+     "nome": "Botafogo Samba Clube",
+     "enredo": "Um apaixonado pela verdade caminhando em tempos de ilusão!",
+     "carnavalesco": "Marcelo Adnet e Ricardo Hessez",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    }
+   ]
+  },
+  {
+   "id": "2022-04-30",
+   "nome": "Sábado, 30/04/2022",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2022/resultado/",
+   "escolas": [
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Ate que enfim... Aroldo Santos!",
+     "carnavalesco": "Deco e André",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Eu sou o samba, a voz do morro sou eu mesmo sim sim senhor - Carnaval e samba a mais bela expressão cultural de uma raça",
+     "carnavalesco": "Marcus Paulo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Caboclo bradou na mata. Hoje é dia de festa, traz axé dos seus irmãos. Viva o povo da floresta!",
+     "carnavalesco": "Juniel Dias",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Circo Brazuca",
+     "carnavalesco": "Bruno de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2022/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "De ventres africanos, os sonhos por liberdade!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Dedé da Portela. Fez da vida poesia e cantou sua alegria em tempo de carnaval!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Obinrin Agbara, a saga das guerreiras",
+     "carnavalesco": "Caaio Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-da-vila-kennedy",
+     "nome": "Unidos da Vila Kennedy",
+     "enredo": "I Have A Dream… E os sonhos de liberdade",
+     "carnavalesco": "Fábio Henriques",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "A revolução pela alegria... uma ópera popular",
+     "carnavalesco": "Renato Figueiredo",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Abayomis, o encontro precioso das Yas",
+     "carnavalesco": "Alan Dias",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "rosa-de-ouro",
+     "nome": "Rosa de Ouro",
+     "enredo": "Coroaci, a Terra do Sol",
+     "carnavalesco": "Cesar Portela, Felipe Saldanha e Cátia Calixto",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-da-abolicao",
+     "nome": "Acadêmicos da Abolição",
+     "enredo": "É samba, é popular. É Alex Escobar!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "uniao-do-parque-acari",
+     "nome": "União do Parque Acari",
+     "enredo": "A Coroa Imperiana nos Braços da Nação Acariense",
+     "carnavalesco": "André Tabuquine",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Ave, Ave! Rainha Senhora da Berlinda",
+     "carnavalesco": "Flávio Lins",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}

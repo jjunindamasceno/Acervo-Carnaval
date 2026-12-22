@@ -1,0 +1,272 @@
+{
+ "ano": 1961,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Desfile Preliminar",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Desfile Preliminar (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1961-02-13",
+   "nome": "Segunda-feira, 13/02/1961",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1961/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-engenho-de-dentro",
+     "nome": "Acadêmicos do Engenho de Dentro",
+     "enredo": "Homenagem à Imprensa Carioca",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "universitaria-de-rocha-miranda",
+     "nome": "Universitária de Rocha Miranda",
+     "enredo": "Riquezas do Brasil gigante",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "paraiso-da-floresta",
+     "nome": "Paraíso da Floresta",
+     "enredo": "Francisco Alves, o Rei da Voz",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-coqueiro",
+     "nome": "Unidos do Coqueiro",
+     "enredo": "Um Pouco de Gonçalves Dias",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "independentes-de-mesquita",
+     "nome": "Independentes de Mesquita",
+     "enredo": "Brasília, Sonho e Realidade",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Rio Sempre Rio",
+     "carnavalesco": "Djalma",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "estacio-de-sa",
+     "nome": "Estácio de Sá",
+     "enredo": "Música, poesia e arte",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Os Inconfidentes",
+     "carnavalesco": "Alcides Fernandes de Castro e Arthur Nunes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Exaltação ao Estado da Guanabara",
+     "carnavalesco": "Carmelita Brasil",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-do-jacare",
+     "nome": "Unidos do Jacaré",
+     "enredo": "Trabalho na Roça",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-de-bonsucesso",
+     "nome": "Acadêmicos de Bonsucesso",
+     "enredo": "D. Pedro II, o Magnânimo",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "imperio-de-campo-grande",
+     "nome": "Império de Campo Grande",
+     "enredo": "Brasil, Terra de Brasões, Berço de Heróis",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "boa-uniao-de-coelho-da-rocha",
+     "nome": "Boa União de Coelho da Rocha",
+     "enredo": "Visconde de Cairu, Economista e Patrono do Comércio",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-do-eden",
+     "nome": "Unidos do Éden",
+     "enredo": "Exaltação a Manuel da Cunha",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Metamorfose carioca",
+     "carnavalesco": "Silvio Pedro",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "unidos-do-jardim",
+     "nome": "Unidos do Jardim",
+     "enredo": "Exaltação ao Marechal Deodoro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "aprendizes-da-gavea",
+     "nome": "Aprendizes da Gávea",
+     "enredo": "Exaltação a Rondon",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "independentes-do-leblon",
+     "nome": "Independentes do Leblon",
+     "enredo": "Musas Inspiradoras",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "independentes-do-zumbi",
+     "nome": "Independentes do Zumbi",
+     "enredo": "José de Alencar e Suas Obras",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "imperatriz-leopoldinense",
+     "nome": "Imperatriz Leopoldinense",
+     "enredo": "Riquezas e maravilhas do Brasil",
+     "carnavalesco": "Amaury Jório",
+     "cores": [
+      "#0b7a3b",
+      "#c9a227",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "unidos-do-morro-azul",
+     "nome": "Unidos do Morro Azul",
+     "enredo": "Conquista das Minas",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 21
+    }
+   ]
+  }
+ ]
+}

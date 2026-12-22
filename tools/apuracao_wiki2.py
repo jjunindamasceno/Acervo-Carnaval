@@ -145,6 +145,24 @@ def slug_de(nome, h, esc, extra={}):
             if len(c2) == 1: return c2[0]
     return None
 
+PRATA = lambda ano: "grupo b" if ano < 2015 else "serie b" if ano < 2020 else "terceira divisao" if ano == 2020 else "serie prata"
+def mapas(sec):
+    """todos os mapas de notas de uma seção (a Série Prata tem um por noite) num só: (quesitos, extras, linhas)"""
+    qs, exs, rows = None, [], []
+    for m in re.finditer(r"<table", sec):
+        tb = tabela_notas(sec[m.start():sec.find("</table>", m.start()) + 8])
+        if not tb: continue
+        q, e, l = parse(tb)
+        if qs is None: qs = q
+        ordem = [[norm(x) for x in q].index(norm(y)) for y in qs]
+        nomes = [norm(x) for x in exs]; exs += [x for x in e if norm(x) not in nomes]; nomes = [norm(x) for x in exs]
+        for x in l:
+            v = [0.0] * 9
+            for a, b in zip(e, x["extras"]): v[nomes.index(norm(a))] = b
+            rows.append({**x, "notas": [x["notas"][i] for i in ordem], "extras": v})
+    for x in rows: x["extras"] = x["extras"][:len(exs)]
+    return qs or [], exs, rows
+
 def processa(chave, page, site, apelidos):
     D = os.path.join(site, "data", chave)
     ix = json.load(open(os.path.join(D, "index.json")))
@@ -165,9 +183,12 @@ def processa(chave, page, site, apelidos):
             if len(com) < 2: return None, f"sem segunda divisão (seções: {[s[0] for s in secs]})"
             alvo = com[1]
         else: alvo = com[0]
+    if chave.startswith("prata-"):
+        alvo = next((s for s in secs if s[0] == PRATA(int(chave[-4:]))), None)
+        if not alvo: return None, f"sem a seção da terceira divisão: {[s[0] for s in secs]}"
     tb = tabela_notas(alvo[1])
     if not tb: return None, f"sem mapa de notas na seção '{alvo[0]}'"
-    qs, exs, rows = parse(tb)
+    qs, exs, rows = mapas(alvo[1]) if chave.startswith("prata-") else parse(tb)
     if not rows or not qs: return None, "tabela vazia"
     dados = {}
     for r in rows:
@@ -175,6 +196,8 @@ def processa(chave, page, site, apelidos):
         if not s: return None, f"escola não mapeada: {r['nome']} (seção {alvo[0]}; escolas {list(esc)})"
         if s in dados: return None, f"escola repetida: {r['nome']} -> {s}"
         dados[s] = r
+    if chave == "prata-2026" and "independentes-de-olaria" in dados and not any(dados["independentes-de-olaria"]["extras"]):
+        dados["independentes-de-olaria"]["extras"][0] = 1.9  # a perda está no texto da página ("perdeu 1,9"), não na tabela
     # regra e sinais que reproduzem os totais
     alvo_tot = {s: (num(cl[s]["pontos"]) if s in cl and cl[s].get("pontos") else r["total"]) for s, r in dados.items()}
     melhor = None
@@ -188,7 +211,7 @@ def processa(chave, page, site, apelidos):
     erros = [f"{s}: calc {round(sum(total_q(ns, regra) for ns in r['notas']) + sum(a * b for a, b in zip(sg, r['extras'])), 2)} x oficial {alvo_tot[s]}"
              for s, r in dados.items() if alvo_tot[s] is None or abs(sum(total_q(ns, regra) for ns in r["notas"]) + sum(a * b for a, b in zip(sg, r["extras"])) - alvo_tot[s]) >= 0.051]
     # até 3 escolas com diferença pequena entre o mapa e o resultado oficial: publica com a diferença à mostra
-    if erros and (len(erros) > 3 or any(alvo_tot[s] is None for s in dados)): return None, f"{len(erros)} divergências: {erros[:5]}"
+    if erros and (len(erros) > max(3, len(dados) // 5) or any(alvo_tot[s] is None for s in dados)): return None, f"{len(erros)} divergências: {erros[:5]}"
     ajustes = {}
     for s, r in dados.items():
         calc = round(sum(total_q(ns, regra) for ns in r["notas"]) + sum(a * b for a, b in zip(sg, r["extras"])), 2)

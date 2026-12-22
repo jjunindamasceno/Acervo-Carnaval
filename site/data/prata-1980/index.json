@@ -1,0 +1,163 @@
+{
+ "ano": 1980,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 2A",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo 2A (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1980-02-17",
+   "nome": "Domingo, 17/02/1980",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1980/resultado/",
+   "escolas": [
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Samba, sinfonia de uma raça",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "grande-rio",
+     "nome": "Acadêmicos do Grande Rio",
+     "enredo": "Místico, mágico e divino",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "folioes-de-botafogo",
+     "nome": "Foliões de Botafogo",
+     "enredo": "A fé e o culto negro no Brasil",
+     "carnavalesco": "Jorge Fontoura",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Carnaval e Glória de Othelo",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-uraiti",
+     "nome": "Unidos do Uraiti",
+     "enredo": "Galanga, o Rei",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "Baile do Ouvidor",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Bahia, Bahia, tradicional Bahia",
+     "carnavalesco": "Diretoria",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Um Domingo na Quinta da Boa Vista",
+     "carnavalesco": "José Lima Galvão",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "independentes-de-cordovil",
+     "nome": "Independentes de Cordovil",
+     "enredo": "Deixa Falar que Depois eu Digo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "E o Morro Desce",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "uniao-de-rocha-miranda",
+     "nome": "União de Rocha Miranda",
+     "enredo": "O Segredo da Noite",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "O garimpo",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

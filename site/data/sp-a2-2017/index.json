@@ -1,0 +1,166 @@
+{
+ "ano": 2017,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2017-02-27",
+   "nome": "Segunda-feira, 27/02/2017",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2017",
+   "escolas": [
+    {
+     "slug": "flor-de-liz",
+     "nome": "Flor de Liz",
+     "enredo": "Encantos, mistérios e magia! Cores - Um universo de realidade !",
+     "carnavalesco": "Augusto Murilo e Henrick Luna",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Sob o céu de lona, um chão de estrelas !",
+     "carnavalesco": "Eduardo Caetano e Raphael Soares",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Sou Milenar!! Sou o Pecado...",
+     "carnavalesco": "Fernando Dias",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "Amazônia, suas belezas naturais e o canto que estremece a floresta - Uirapuru",
+     "carnavalesco": "Toninho do Tatuapé",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Tambores e batuques, festas e tradições no interior paulista",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "Os encantos da noite !",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#16140f",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "tradicao-albertinense",
+     "nome": "Tradição Albertinense",
+     "enredo": "Agora chegou a vez vou cantar, mulher brasileira em primeiro lugar !",
+     "carnavalesco": "Rômulo Camargos",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "No terreiro do Morro, o Canto de Kianda, a sereia de Angola se faz brilhar !",
+     "carnavalesco": "Não Informado",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Da riqueza das águas à multiplicação do amor. A maravilha da pesca",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Puxe o fole sanfoneiro que o show vai começar. Bate palma minha gente, meu Sertão vai desfilar",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Lembranças do meu jardim... Se as Rosas não falam, a Combinados canta anunciando o amanhecer",
+     "carnavalesco": "Léo Santos",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "amizade-da-zona-leste",
+     "nome": "Amizade da Zona Leste",
+     "enredo": "Quem é o culpado?",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

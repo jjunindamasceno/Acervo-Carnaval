@@ -1,0 +1,149 @@
+{
+ "ano": 1972,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo 3 (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1972-02-14",
+   "nome": "Segunda-feira, 14/02/1972",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1972/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Madureira, capital do samba",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "academicos-da-cidade-de-deus",
+     "nome": "Acadêmicos da Cidade de Deus",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-de-campo-grande",
+     "nome": "Império de Campo Grande",
+     "enredo": "Chico Rei",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Festas da Bahia",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "inferno-verde",
+     "nome": "Inferno Verde",
+     "enredo": "Inferno Verde se Transforma em Transamazônica",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-cosmos",
+     "nome": "Unidos de Cosmos",
+     "enredo": "Epopéia carioca",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Iracema, a Virgem Tupã",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "independentes-do-zumbi",
+     "nome": "Independentes do Zumbi",
+     "enredo": "Réquiem ao Sol",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-do-uraiti",
+     "nome": "Unidos do Uraiti",
+     "enredo": "Ataulfo, seu Mito, sua Glória",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "O Cangaceiro",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Agora é Tempo de Pernambuco",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    }
+   ]
+  }
+ ]
+}

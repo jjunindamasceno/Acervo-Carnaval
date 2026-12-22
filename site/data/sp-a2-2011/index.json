@@ -1,0 +1,169 @@
+{
+ "ano": 2011,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2011-03-07",
+   "nome": "Segunda-feira, 07/03/2011",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2011",
+   "escolas": [
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Mamma mia, il Mooca è la nostra terra",
+     "carnavalesco": "Delmo Moraes",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Sou a Base de Alimento Milenar. Sou a Massa que Alimenta a Massa e a Bebida que Festeja a Alegria, Muito Prazer Sou o Trigo!",
+     "carnavalesco": "Ricardo Reis",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Divinas senhoras, donas da humanidade. Mães...seres de luz que nos guiam rumo à felicidade",
+     "carnavalesco": "Róbson Silva",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Sou de momo, sou da folia. Eu sou o carnaval !!!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Da segregação à inclusão social, Prova de Fogo é refavela neste carnaval",
+     "carnavalesco": "Oziene Furttado",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "O menino de 74",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Uma carta de felicidade",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "De Nilópolis à Aclimação - A cinderela negra que o samba encantou",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "flor-de-liz",
+     "nome": "Flor de Liz",
+     "enredo": "A voz da cidade... 100 anos de Adoniran",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-do-vale-encantado",
+     "nome": "Unidos do Vale Encantado",
+     "enredo": "Grande Otelo",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Embu das artes que magistral ! São Lucas 30 anos trás essa galeria para o carnaval",
+     "carnavalesco": "Diego Tadeu",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Deus perdoa, a natureza castiga ! Protocolo de Kyoto, um alerta pela vida",
+     "carnavalesco": "",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

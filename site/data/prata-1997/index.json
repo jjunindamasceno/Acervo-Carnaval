@@ -1,0 +1,164 @@
+{
+ "ano": 1997,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1997-02-07",
+   "nome": "Sexta-feira, 07/02/1997",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1997/resultado/",
+   "escolas": [
+    {
+     "slug": "mocidade-de-vicente-de-carvalho",
+     "nome": "Mocidade de Vicente de Carvalho",
+     "enredo": "Da caminhada de glórias ao jubileu de ouro",
+     "carnavalesco": "Eduardo Silva",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Galanga no Congo, Chico em terras de Vila Rica",
+     "carnavalesco": "Guilherme Alexandre",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "O samba que virou suco",
+     "carnavalesco": "Sérgio di Tanger",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Tudo isso é Brasil",
+     "carnavalesco": "Eduardo Minucci",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Capela e Aprendizes, o Galo conta a sua história",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Rio de Janeiro a Janeiro, uma sinfonia apoteótica",
+     "carnavalesco": "Alexandre Col e Cid Franco",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Sonhando com a infância, oh! Como é doce ser criança",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "De Bufalo Bill ao cowboy brasileiro, viva o peão boiadeiro",
+     "carnavalesco": "Luis Fernando Abreu",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "canarios-das-laranjeiras",
+     "nome": "Canários das Laranjeiras",
+     "enredo": "Do mundo da emoção à nova era da comunicação",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Cores d'África",
+     "carnavalesco": "Comissão de Universitários",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Oju-Obá, os olhos do rei",
+     "carnavalesco": "Don Chico",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Os pontos de nossos contos",
+     "carnavalesco": "Rosângela e Renato Dias",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "ano": 2017,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2017-02-28",
+   "nome": "Terça-feira, 28/02/2017",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2017/resultado/",
+   "escolas": [
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "A ultima do português, a que nem Camões contaria...",
+     "carnavalesco": "Jean Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/vizinha-faladeira/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Não deu pra mudar o começo, mas vamos mudar o final!",
+     "carnavalesco": "Luiz Fernando Reis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "O dia em que o Jacaré comeu a noite",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2017/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Domingo Menino Dominguinhos",
+     "carnavalesco": "João Vítor Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/unidos-do-cabucu/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Zé Keti, a voz do morro sou eu mesmo sim senhor",
+     "carnavalesco": "Diangelo Fernandes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "O Lago dos Cisnes",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2017/tradicao/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Roberto Ribeiro, o Menino Rei!",
+     "carnavalesco": "André Wonder",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Ilê Axé Opô Afonjá – O Rei está na terra",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2017/leao-de-nova-iguacu/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "favo-de-acari",
+     "nome": "Favo de Acari",
+     "enredo": "O Samba Não Tem Fronteiras, o Favo de Acari Conta a História dos Bambas da Mangueira",
+     "carnavalesco": "Eduardo Junior",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2017/favo-de-acari/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Maria, Nossa Mãe Aparecida: 300 anos de bençãos",
+     "carnavalesco": "Raphael Torres e Alexandre Rangel",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "Bip Bip com enredo \"Bip Bip, um bar a serviço da alegria... Lá onde o samba está em casa!",
+     "carnavalesco": "Saulo Saúde",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/mocidade-unida-do-santa-marta/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "Ora, pois... Hoje o banquete é Real",
+     "carnavalesco": "Ney Fernandes Junior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/arame-de-ricardo/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Onde há fumaça, há fogo!",
+     "carnavalesco": "Guilherme Diniz e Rodrigo Marques",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2017/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 13
+    }
+   ]
+  }
+ ]
+}

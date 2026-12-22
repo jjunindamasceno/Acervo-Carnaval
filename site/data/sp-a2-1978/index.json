@@ -1,0 +1,192 @@
+{
+ "ano": 1978,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 3 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "1978-02-04",
+   "nome": "Sábado, 04/02/1978",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1978",
+   "escolas": [
+    {
+     "slug": "aguia-de-ouro",
+     "nome": "Águia de Ouro",
+     "enredo": "Cem anos de Chorinho",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "aristocratas-do-tucuruvi",
+     "nome": "Aristocratas do Tucuruvi",
+     "enredo": "Quadros da Natureza Brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "Ouro Verde nas Terras do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "cachoeira-imperio-do-samba",
+     "nome": "Cachoeira Império do Samba",
+     "enredo": "Falando de Flores",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#c8102e",
+      "#0b7a3b",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "filhotes-da-x-9",
+     "nome": "Filhotes da X-9",
+     "enredo": "Festas Tradicionais do Rio Grande do Sul",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Sítio do Pica-Pau Amarelo",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-galvao-bueno",
+     "nome": "Unidos da Galvão Bueno",
+     "enredo": "Retrato de um Sambista - Homenagem ao Sambista Pé Rachado",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "garotos-da-chacara-santo-antonio",
+     "nome": "Garotos da Chácara Santo Antônio",
+     "enredo": "Estrela dos Dois Diamantes",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "fio-de-ouro",
+     "nome": "Fio de Ouro",
+     "enredo": "A Soberana Tia Amélia",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "meninos-la-de-casa",
+     "nome": "Meninos Lá de Casa",
+     "enredo": "Os Imortais da Passarela",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "primeira-de-vila-carolina",
+     "nome": "Primeira de Vila Carolina",
+     "enredo": "Paulo Machado de Carvalho, O Marechal da Vitória",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "renascenca-da-lapa",
+     "nome": "Renascença da Lapa",
+     "enredo": "Os Holandeses no Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "A Vitória Régia",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "corujas-de-vila-esperanca",
+     "nome": "Corujas de Vila Esperança",
+     "enredo": "O Gigante a Caminho do Futuro",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}

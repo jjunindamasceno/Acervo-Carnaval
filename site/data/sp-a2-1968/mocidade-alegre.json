@@ -1,0 +1,72 @@
+{
+ "nome": "Mocidade Alegre",
+ "slug": "mocidade-alegre",
+ "nomeLivro": "Mocidade Alegre",
+ "presidente": "Juarez da Cruz",
+ "cores": [
+  "#d0102b",
+  "#0b7a3b"
+ ],
+ "enredo": "Festival Indígena",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Odair Fala Macio e João Dionísio"
+  ],
+  "autores": "Odair Fala Macio e João Dionísio",
+  "interprete": "",
+  "letra": [
+   "Vem ver, vem ver,",
+   "Vem ver minha escola passar,",
+   "Mocidade Alegre",
+   "Vai se apresentar,",
+   "Vem ver",
+   "Abram alas minha gente",
+   "Deixa minha escola passar,",
+   "Que já está na hora",
+   "Da folia começar",
+   "Oba, oba,",
+   "Quem está de fora quer entrar",
+   "Laialaia",
+   "Oba, oba lelé",
+   "É alegria que a Mocidade quer"
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Presidente: Juarez da Cruz",
+   "Mestre de Bateria: Mestre Cabecinha",
+   "Resultado: 5º lugar, 64 pontos"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=301",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1968 (Grupo 3) – Mocidade Alegre",
+  "fonteLetra": "da página da escola no acervo da SASP (1968)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "1968-02-25",
+ "noiteNome": "Domingo, 25/02/1968",
+ "ordem": 5
+}

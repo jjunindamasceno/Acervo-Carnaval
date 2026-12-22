@@ -1,0 +1,54 @@
+{
+ "nome": "Príncipe Negro",
+ "slug": "principe-negro",
+ "nomeLivro": "Príncipe Negro",
+ "presidente": "",
+ "cores": [
+  "#1f4fa8",
+  "#f2c200",
+  "#ffffff"
+ ],
+ "enredo": "",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [],
+  "autores": "",
+  "interprete": "",
+  "letra": [],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Resultado: 2º lugar, 59 pontos"
+  ]
+ },
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=22344",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1969 (Grupo 3) – Príncipe Negro",
+  "fonteLetra": "da página da escola no acervo da SASP (1969)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "desfile",
+ "noiteNome": "Desfile",
+ "ordem": 2
+}

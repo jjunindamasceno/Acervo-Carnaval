@@ -48,7 +48,7 @@ out = {"d": {}, "f": {}, "n": {}}
 hoje_ano = dt.date.today().year
 for f in sorted(glob.glob(os.path.join(D, "*", "index.json"))):
     k = f.split(os.sep)[-2]
-    if not re.fullmatch(r"(sp-a1-|sp-|ouro-)?\d{4}", k): continue
+    if not re.fullmatch(r"(sp-a[12]-|sp-|ouro-|prata-)?\d{4}", k): continue
     ix = json.load(open(f, encoding="utf-8"))
     try: cl = json.load(open(os.path.join(D, k, "classificacao.json"), encoding="utf-8"))
     except Exception: cl = {}

@@ -1,0 +1,192 @@
+{
+ "ano": 2008,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2008-02-05",
+   "nome": "Terça-feira, 05/02/2008",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2008/resultado/",
+   "escolas": [
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "O mundo místico das águas em berço esplêndido, derrama ao Planeta o seu clamor!",
+     "carnavalesco": "Flávio Alberto Campello",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mocidade-de-vicente-de-carvalho",
+     "nome": "Mocidade de Vicente de Carvalho",
+     "enredo": "Brasil, país mulato",
+     "carnavalesco": "Antônio Carlos Cerezzo",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Andanças e folias",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "\"Miquié\" - \"Maca ê\", sou a princesinha do Atlântico, capital Macaé",
+     "carnavalesco": "Wagner de Almeida",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Piauí, filho do Sol do Equador - Teresina, terra do sonho e do amor",
+     "carnavalesco": "Oziene Furtado",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2008/unidos-de-lucas/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Ewe, a cura vem da floresta",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2008/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Chegou o General da banda! Albino Pinheiro, alegria do Rio",
+     "carnavalesco": "Marco Antônio",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Cartola, teu cenário é uma beleza",
+     "carnavalesco": "Eduardo Silva",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Viagem fantástica ao mundo do circo: seja de lona ou social",
+     "carnavalesco": "Ricardo Paulino e Humberto Abrantes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": "img/prata-2008/independente-da-praca-da-bandeira/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "No reino das águas de Olocun",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "O gigante chamado Brasil",
+     "carnavalesco": "Rodrigo Mello e Adilson Pinto",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Vizinha Faladeira no Brasil das maravilhas",
+     "carnavalesco": "Laerte Gullini",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Isto sim é a Tradição!",
+     "carnavalesco": "Orlando Júnior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Gaia, a reação da Mãe Terra - Uma história que deve ser contada de outra maneira",
+     "carnavalesco": "Guilherme Alexandre",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,331 @@
+{
+ "ano": 1966,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo 3",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo 3 (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1966-02-21",
+   "nome": "Segunda-feira, 21/02/1966",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1966/resultado/",
+   "escolas": [
+    {
+     "slug": "independentes-de-mesquita",
+     "nome": "Independentes de Mesquita",
+     "enredo": "Fundação da primeira cidade do Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-manguinhos",
+     "nome": "Unidos de Manguinhos",
+     "enredo": "Homenagem a D. Pedro I ou O grito do Ipiranga",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Osvaldo Cruz, o saneador da cidade",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "aprendizes-da-boca-do-mato",
+     "nome": "Aprendizes da Boca do Mato",
+     "enredo": "Redentores da escravidão no Brasil",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-jacare",
+     "nome": "Unidos do Jacaré",
+     "enredo": "Liberdade da cor",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Viagem pitoresca à história do Brasil",
+     "carnavalesco": "Darcy de Jesus",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "capricho-do-centenario",
+     "nome": "Capricho do Centenário",
+     "enredo": "Os bandeirantes",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "independentes-do-zumbi",
+     "nome": "Independentes do Zumbi",
+     "enredo": "Exaltação à Marinha",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "sai-quem-pode",
+     "nome": "Sai Quem Pode",
+     "enredo": "Abolição da escravatura",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "beija-flor",
+     "nome": "Beija-Flor de Nilópolis",
+     "enredo": "Fatos que culminaram com a Independência do Brasil",
+     "carnavalesco": "Augusto de Almeida",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "cartolinhas-de-caxias",
+     "nome": "Cartolinhas de Caxias",
+     "enredo": "Poetas do Brasil e suas jóias literárias",
+     "carnavalesco": "",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-do-uraiti",
+     "nome": "Unidos do Uraiti",
+     "enredo": "Marquesa de Santos",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Esplendor de uma época: missão artística francesa em 1816",
+     "carnavalesco": "Sebastião Souza de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "unidos-da-vila-sao-luis",
+     "nome": "Unidos da Vila São Luís",
+     "enredo": "Uma só bandeira",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "imperio-do-maranga",
+     "nome": "Império do Marangá",
+     "enredo": "Teatro da ópera dos vivos",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "uniao-de-vaz-lobo",
+     "nome": "União de Vaz Lobo",
+     "enredo": "Exaltação a Cabo Frio",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "O negro na civilização brasileira",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 17
+    },
+    {
+     "slug": "uniao-da-piedade",
+     "nome": "União da Piedade",
+     "enredo": "Arte, ciência e cultura",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 18
+    },
+    {
+     "slug": "unidos-de-nilopolis",
+     "nome": "Unidos de Nilópolis",
+     "enredo": "Marília de Dirceu",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 19
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Das bandeiras ao garimpo",
+     "carnavalesco": "Darcy do Bonfim, Arthur Nunes e Alcides Fernandes de Castro",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 20
+    },
+    {
+     "slug": "unidos-do-eden",
+     "nome": "Unidos do Éden",
+     "enredo": "Epopéia de Pai João",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 21
+    },
+    {
+     "slug": "academicos-do-engenho-de-dentro",
+     "nome": "Acadêmicos do Engenho de Dentro",
+     "enredo": "Costumes e tradições do Rio Grande do Sul",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 22
+    },
+    {
+     "slug": "imperio-de-campo-grande",
+     "nome": "Império de Campo Grande",
+     "enredo": "Entradas e bandeiras",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 23
+    },
+    {
+     "slug": "inferno-verde",
+     "nome": "Inferno Verde",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 24
+    },
+    {
+     "slug": "uniao-da-ilha",
+     "nome": "União da Ilha do Governador",
+     "enredo": "Imagens do Brasil",
+     "carnavalesco": "Djalma",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 25
+    },
+    {
+     "slug": "academicos-de-bonsucesso",
+     "nome": "Acadêmicos de Bonsucesso",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 26
+    }
+   ]
+  }
+ ]
+}

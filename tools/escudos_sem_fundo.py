@@ -9,7 +9,7 @@ SITE = os.path.join(os.path.dirname(__file__), '..', 'site')
 # bandeiras retangulares e casos em que o recorte estraga o desenho (pomba branca, texto serrilhado)
 FICA = {'academicos-do-ipiranga', 'flor-da-vila-dalila', 'imperio-lapeano', 'lavapes', 'paulistano-da-gloria',
         'primeira-da-aclimacao', 'unidos-da-capela', 'imperio-do-cambuci', 'aprendizes-de-lucas',
-        'inocentes-de-belford-roxo', 'academicos-da-rocinha'}
+        'inocentes-de-belford-roxo', 'academicos-da-rocinha', 'academicos-da-barra-da-tijuca'}
 # recortes já feitos com cuidado (miolo das letras incluído) em fotos/palpite/
 PRONTOS = {'uniao-de-marica', 'beija-flor', 'paraiso-do-tuiuti', 'vila-isabel', 'mocidade', 'unidos-da-tijuca', 'salgueiro',
            'imperatriz-leopoldinense', 'portela', 'viradouro', 'grande-rio', 'mangueira', 'gavioes-da-fiel'}

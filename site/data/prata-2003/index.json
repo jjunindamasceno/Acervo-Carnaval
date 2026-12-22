@@ -1,0 +1,165 @@
+{
+ "ano": 2003,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2003-03-04",
+   "nome": "Terça-feira, 04/03/2003",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2003/resultado/",
+   "escolas": [
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "A magia imperial põe a mão na massa e encanta a massa na Sapucaí",
+     "carnavalesco": "Eduardo Silva",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Do Trigo da Terra... Arte do Pão",
+     "carnavalesco": "Marco Antônio",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Jacarezinho roda, roda, roda e avisa: que saudades do Velho Guerreiro - Chacrinha!",
+     "carnavalesco": "Eduardo Gonçalves e Wanyr Júnior",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Saravá! Negritude, Saravá!",
+     "carnavalesco": "Antônio Sérgio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Festa do quilombo na coroação de um rei negro",
+     "carnavalesco": "Oswaldo Luiz e Carlos André Wendos",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Sossego atravessa a baía na Barca da Folia",
+     "carnavalesco": "Carlinhos D'Andrade",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Da Criação a Reconstrução - 90 anos do Mercadão de Madureira",
+     "carnavalesco": "Myrian e José Marcos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-da-barra-da-tijuca",
+     "nome": "Acadêmicos da Barra da Tijuca",
+     "enredo": "É arte e carnaval! A Barra da Tijuca apresenta o Teatro do Oprimido na vida real",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "XVª Região - Nossa vida, nosso progresso, nossa paixão...",
+     "carnavalesco": "Marcelo Portela",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Arré égua! Hoje nós vamos pras comédias!",
+     "carnavalesco": "Ricardo Costa, Wagner Gonçalves e Nelson Ricardo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Segura Marimba, Aroldo Melodia vem aí!",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Todo mundo tem família – A história é a mesma, só muda o endereço",
+     "carnavalesco": "Lilian Rabello",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

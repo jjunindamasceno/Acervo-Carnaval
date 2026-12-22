@@ -1,0 +1,167 @@
+{
+ "ano": 2018,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2018-02-13",
+   "nome": "Terça-feira, 13/02/2018",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2018/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Dos tambores africanos ao bandoneón - Tango um sentimento que se dança",
+     "carnavalesco": "Alexandre Costa, Marcus Vinícius do Val e Lino Sales",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/academicos-de-vigario-geral/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Romance de Xangô: a Dança do Fogo!",
+     "carnavalesco": "Lucas Milato",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "Agbayê - Dos orixás renasce a vida!",
+     "carnavalesco": "Ney Junior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/arame-de-ricardo/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Sabá - soberana da Etiópia, sedutora de Jerusalém",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2018/tradicao/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Uma viagem fantástica por uma cidade em aquarela",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-das-vargens",
+     "nome": "Unidos das Vargens",
+     "enredo": "Na semente de Oxum e Odè… O equilíbrio, a paz e a beleza do amor!",
+     "carnavalesco": "Lane Santana",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/unidos-das-vargens/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Um reinado preto brasileiro",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/unidos-do-cabucu/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "O cântico do poeta pelo amor de Euzébia",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2018/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Zicartola",
+     "carnavalesco": "Flávio Mello, Tiago Ribeiro e Claudio Fontes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2018/lins-imperial/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "O marquês numa viagem pioneira, vê nascer um rei na Vizinha Faladeira!... Paulo Barros, o DNA do Carnaval",
+     "carnavalesco": "Jean Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/vizinha-faladeira/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Deixa Falar: O que é que há? Academia do Samba, hoje sou Estácio de Sá",
+     "carnavalesco": "Guilherme Diniz e Rodrigo Marques",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "O reino está nu!",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2018/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

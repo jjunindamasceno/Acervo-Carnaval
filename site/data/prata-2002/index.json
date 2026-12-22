@@ -1,0 +1,165 @@
+{
+ "ano": 2002,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2002-02-12",
+   "nome": "Terça-feira, 12/02/2002",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2002/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Andar com Fé eu Vou... Brasil, Tua Alma é Barroca",
+     "carnavalesco": "Alaôr Jr. e Roberto Antônio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "O Sonho Dourado de Percy",
+     "carnavalesco": "Oswaldo Luís e André Wendos",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "inocentes-da-baixada",
+     "nome": "Inocentes da Baixada",
+     "enredo": "É carnaval, é tititi, é São João, é Meriti",
+     "carnavalesco": "Agnaldo Correia",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "África, o exuberante paraíso negro",
+     "carnavalesco": "Beto Reis",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Os Cucumbis: a trajetória do samba",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Jacarezinho brincando com Daniel Azulay nos 25 anos da Turma do Lambe-lambe",
+     "carnavalesco": "Eduardo Gonçalves e Wanyr Júnior",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Dos dias de reis aos contos históricos nos 500 anos de Angra",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Se reciclar não vai faltar",
+     "carnavalesco": "Paulo Flores",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "folioes-de-botafogo",
+     "nome": "Foliões de Botafogo",
+     "enredo": "Deus ajuda a quem cedo madruga?",
+     "carnavalesco": "Marcello Portella",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "A poesia anda de bonde e a Em Cima da Hora conta essa linda história",
+     "carnavalesco": "Silvio César",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Nem tudo que reluz é ouro",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Feira de São Cristóvão, o Nordeste também é Aqui",
+     "carnavalesco": "Carlos Louzada",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "ano": 2012,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2012-02-20",
+   "nome": "Segunda-feira, 20/02/2012",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2012",
+   "escolas": [
+    {
+     "slug": "t-u-p",
+     "nome": "T.U.P.",
+     "enredo": "Akuti, Cuty e Acutia: terra de encontros e partidas. Parceiro do desenvolvimento e celeiro da natureza... E a TUP em verso e prosa vem cantar !",
+     "carnavalesco": "Wagner Colzatto",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Na vida do homem e da natureza, a eterna busca de renascimento",
+     "carnavalesco": "Lynno Brandao",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "A fé é a minha bandeira. Sou Santa Barbara, da Pedra Pequena a guerreira, num afro canto de festas e devoção. Com o axé dos orixás vou conquistar seu coração",
+     "carnavalesco": "Anderson Paulino, Jair de Souza, Hugo Passos e Anderson Rodrigues",
+     "cores": [
+      "#16140f",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "Alegria que contagia ! Uirapuru, 35 anos, é só alegria...sorria !",
+     "carnavalesco": "Ricardo Novaes",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "flor-de-liz",
+     "nome": "Flor de Liz",
+     "enredo": "Da ciência à comunhão dos deuses. Fé - o vasto oceano da verdade",
+     "carnavalesco": "Renan Ribeiro e Diego Motta",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Santos camisa 100. Sua bandeira no mastro e a história de um passado e um presente só de glórias !!",
+     "carnavalesco": "Pedro Pinotti",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Da verde flora Aíris ao gigante visionário das Américas. Aricanduva - mito paulistano no coração da Zona Leste",
+     "carnavalesco": "Róbson Silva",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "A Mooca é pura energia",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "O criador, a criação e a criatura",
+     "carnavalesco": "Maria Cristina e Clóvis Manzonini",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Triunfante marrom, Alcione em verde e rosa !",
+     "carnavalesco": "André Machado",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Entre lacos e fitas, a Prova de Fogo é festa nordestina nesse Carnaval",
+     "carnavalesco": "Robson Goulart",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "O planeta em busca da cura - aquecimento global, a consciencia é de todos !",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

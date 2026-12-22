@@ -1,0 +1,167 @@
+{
+ "ano": 2015,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2015-02-16",
+   "nome": "Segunda-feira, 16/02/2015",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2015",
+   "escolas": [
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Brilha estrela da manhã - Inesita Barroso",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "amizade-da-zona-leste",
+     "nome": "Amizade da Zona Leste",
+     "enredo": "Xangô - O Rei da Justiça",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Brincar e sonhar no reino da imaginação, a Mooca revive o passado e o presente do futuro da nação",
+     "carnavalesco": "Rodrigo Cadete",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "Mystikos - Do esplendor da magia aos caminhos encantados desse meu Brasil !",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#16140f",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "Bem vindos do Mercado Municipal - O cartão postal do nosso carnaval",
+     "carnavalesco": "Léo Santos",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Deus aponta a Estrela que vai brilhar !",
+     "carnavalesco": "Eduardo Félix",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Segura o laço que o boi é meu!",
+     "carnavalesco": "Pedro Pinotti",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "A Mooca abre o jogo... E o Uirapuru monta a banca no asfalto",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Joaquim Barbosa a voz do povo, a garra da pantera no tribunal",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Grandes batalhas são para grandes guerreiros !",
+     "carnavalesco": "Diego Tadeu",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Dom Bosco: 200 anos de Amor ao Próximo... Um presente para o Mundo.",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "Estou de volta pro meu aconchego",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

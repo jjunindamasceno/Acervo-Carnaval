@@ -33,7 +33,7 @@ def entradas(ano):
     n = re.search(r"::\.\.\s*GRUPO ", t[m.end():]); s = t[m.start(): m.end() + (n.start() if n else len(t))]
     mapa = re.search(r'href="([^"]+)"[^>]*>\s*Veja o mapa geral de notas', t)
     out = []
-    blocos = re.split(r"(?=\d+º\s*Lugar)", s)[1:] or re.split(r"(?=\d{2}/\d{2}/\d{4})", s)[1:]  # 2011: posição vem como imagem
+    blocos = re.split(r"(?<!\d)(?=\d+º\s*Lugar)", s)[1:] or re.split(r"(?=\d{2}/\d{2}/\d{4})", s)[1:]  # 2011: posição vem como imagem
     for bloco in blocos:
         b = txt(bloco)
         g = lambda rx: next((x for x in (re.search(rx, b) or re.match("(.*)", "")).groups() if x), "").strip() if re.search(rx, b) else ""

@@ -1,0 +1,166 @@
+{
+ "ano": 1994,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1994-02-15",
+   "nome": "Terça-feira, 15/02/1994",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1994/resultado/",
+   "escolas": [
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Nas asas do Tuiuti",
+     "carnavalesco": "Billy Acioli",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Sou rei, sou rainha, na corte da Vizinha",
+     "carnavalesco": "Paulo Barros e Henrique Celibe",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Ah! Que saudades que eu tenho",
+     "carnavalesco": "Cid Franco",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "Olubajé, a festa da libertação",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "tupy-de-bras-de-pina",
+     "nome": "Tupy de Brás de Pina",
+     "enredo": "Sargentelli, hoje o show é na avenida",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-manguinhos",
+     "nome": "Unidos de Manguinhos",
+     "enredo": "Quatzacoat, uma chocante tentação",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-campinho",
+     "nome": "Unidos de Campinho",
+     "enredo": "Anastácia, um grito de liberdade na Sapucaí",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-unida-da-cidade-de-deus",
+     "nome": "Mocidade Unida da Cidade de Deus",
+     "enredo": "Me engana que eu gosto",
+     "carnavalesco": "Carlos Alberto de Jesus",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Tropicália, aquele abraço",
+     "carnavalesco": "Nelson Ricardo Andrade",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "boemios-de-inhauma",
+     "nome": "Boêmios de Inhaúma",
+     "enredo": "Segura o andor Boêmio que vai passar na avenida um samba popular",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Das terras do congo ao reinado da luz",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "De frequência em frequência na cadência do samba",
+     "carnavalesco": "Amarildo Lopes, José Leonídio e Regina Celi",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "ano": 2008,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2008-02-04",
+   "nome": "Segunda-feira, 04/02/2008",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2008",
+   "escolas": [
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Mentes Brilhantes, A Negritude que Fez e Faz a História",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "portela-da-zona-sul",
+     "nome": "Portela da Zona Sul",
+     "enredo": "Em Busca da Tão Sonhada Liberdade",
+     "carnavalesco": "Douglas Amorim",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "flor-de-liz",
+     "nome": "Flor de Liz",
+     "enredo": "Martinho das Vilas, do Brasil e do mundo",
+     "carnavalesco": "Dionísio Schiaranda",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "Guerreiros da Liberdade",
+     "carnavalesco": "Raphael Soares",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Solano Trindade",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Devotos ou Não, Seus Filhos Aqui Estão! Salve Tietê! Salve São Benedito!",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Aqualtune, A Princesa de Palmares",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Catopês do milho verde - De escravo à rei da festa",
+     "carnavalesco": "Lucas Pinto",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Palmares: a república aqui chegou ! Liberdade, democracia e heróis negros em terras brasileiras.",
+     "carnavalesco": "Quim Ferreira",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "120 Anos, A Raça Negra Vem Mostrar o Seu Valor - A Luta Cultural de um Povo",
+     "carnavalesco": "Marcyo de Oliveira e Marcos Aramha",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

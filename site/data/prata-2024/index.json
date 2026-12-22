@@ -1,0 +1,420 @@
+{
+ "ano": 2024,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Prata",
+ "nota": "Terceira divisão do carnaval do Rio. As escolas foram divididas em dois desfiles, com apurações separadas; por isso as colocações aparecem em dobro.",
+ "noites": [
+  {
+   "id": "2024-02-13",
+   "nome": "Terça-feira, 13/02/2024",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2024/resultado/",
+   "escolas": [
+    {
+     "slug": "feitico-carioca",
+     "nome": "Feitiço Carioca",
+     "enredo": "Vai dizer que tá com medo do meu Feitiço?",
+     "carnavalesco": "Jean Rodrigues",
+     "cores": [
+      "#f28c28",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Da brasa do mar à luz de Maricá",
+     "carnavalesco": "Walter Guilherme e Ricardo Paulino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "Sextou # É só sucesso!",
+     "carnavalesco": "Carila Matzenbacher",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "botafogo-samba-clube",
+     "nome": "Botafogo Samba Clube",
+     "enredo": "Taina-Kan: A Estrela Solitária",
+     "carnavalesco": "Allan Barbosa, Ricardo Hessez e Marcelo Adnet",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "As bruxas estão soltas",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Pra não dizer que não falei de flores!",
+     "carnavalesco": "Marcos Paulo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "A floresta do Amazonas",
+     "carnavalesco": "Bruno Rocha, Felipe Santos e Fernando Saol",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Icamiabes",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "O Cais da resistência",
+     "carnavalesco": "André Tabuquine",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "imperio-da-uva",
+     "nome": "Império da Uva",
+     "enredo": "Dos trilhos do passado a um novo tempo: Japeri!",
+     "carnavalesco": "Clébio de Freitas",
+     "cores": [
+      "#0b7a3b",
+      "#6b3fa0",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-barra-da-tijuca",
+     "nome": "Unidos da Barra da Tijuca",
+     "enredo": "Encontros das águas",
+     "carnavalesco": "Plínio Santtos",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Vodun e o Candomblé Jejê",
+     "carnavalesco": "Rodrigo Meiners",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "academicos-de-jacarepagua",
+     "nome": "Acadêmicos de Jacarepaguá",
+     "enredo": "Quem tem sua capa, escapa!",
+     "carnavalesco": "Gheorge Vierrah Giordano, Joe Willians e Rômulo Corleone",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "A cobra vai fumar",
+     "carnavalesco": "Fran Sérgio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "flamanguaca",
+     "nome": "Flamanguaça",
+     "enredo": "Quer apostar?",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "Quando crescer, quero ser criança. O Arame te ensina brincando!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    }
+   ]
+  },
+  {
+   "id": "2024-02-16",
+   "nome": "Sexta-feira, 16/02/2024",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2024/resultado/",
+   "escolas": [
+    {
+     "slug": "tubarao-de-mesquita",
+     "nome": "Tubarão de Mesquita",
+     "enredo": "A água dos nossos rios deságua num rio maior!",
+     "carnavalesco": "Sidney Rocha",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "independentes-de-olaria",
+     "nome": "Independentes de Olaria",
+     "enredo": "Ao som do Chorinho – Vou sorrir... Serei feliz, bem feliz!",
+     "carnavalesco": "Bruno de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-da-abolicao",
+     "nome": "Acadêmicos da Abolição",
+     "enredo": "Axé Ngoma! A festa do batuque ancestral!",
+     "carnavalesco": "Raquel Faria, Livinha Pessoa e Cristiano Prado",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Solange - Da minha, da sua e da nossa Morada do Samba",
+     "carnavalesco": "Caaio Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Ubuntu - Do berço ancentral, um ideal para mudar o mundo",
+     "carnavalesco": "Rodrigo Pacheco",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "forca-jovem",
+     "nome": "Força Jovem",
+     "enredo": "São Januário, a Força de um povo",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Trono negro",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Jovelina, a Pérola Negra do samba",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Rudá - A criação do mundo em um conto de amor",
+     "carnavalesco": "Alexandre Gonçalves e Felipe Midass",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Os pássaros da noite e o segredo das criações!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Festa no Quilombo",
+     "carnavalesco": "Pedro Machado e Paulo Jorge",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "flor-da-mina-do-andarai",
+     "nome": "Flor da Mina do Andaraí",
+     "enredo": "Renascença Clube - Quilombo urbano da resistência negra!",
+     "carnavalesco": "Yuri Nascimento",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Festa de preto!",
+     "carnavalesco": "Amauri Santos e Miro Freitas",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "concentra-imperial",
+     "nome": "Concentra Imperial",
+     "enredo": "Recreio... Sol, mar e folia!",
+     "carnavalesco": "Davi Gbanna",
+     "cores": [
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Na fé dos padroeiros o Rio pede paz!",
+     "carnavalesco": "Flávio Lins",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 15
+    },
+    {
+     "slug": "academicos-do-dende",
+     "nome": "Acadêmicos do Dendê",
+     "enredo": "Na beleza das flores e no brilho das cores... Mulheres guerreiras no nosso Brasil!",
+     "carnavalesco": "Luiz Carlos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "ano": 2025,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 2",
+ "nota": "Terceira divisão do carnaval paulistano.",
+ "noites": [
+  {
+   "id": "2025-02-22",
+   "nome": "Sábado, 22/02/2025",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2025",
+   "escolas": [
+    {
+     "slug": "raizes-do-samba",
+     "nome": "Raízes do Samba",
+     "enredo": "De Quem é a Culpa?",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperatriz-da-pauliceia",
+     "nome": "Imperatriz da Paulicéia",
+     "enredo": "Eu queria que essa fantasia fosse eterna!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "Axé Griot! Carlão do Peruche o Cardeal do Samba",
+     "carnavalesco": "Chico Angelo",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Na Capital do Reggae, Onde a Natureza Canta e o Mundo se Encanta – São Luis do Maranhão!",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "perola-negra",
+     "nome": "Pérola Negra",
+     "enredo": "Exu Mulher",
+     "carnavalesco": "Rodrigo Meiners",
+     "cores": [
+      "#1f4fa8",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "Saravá Umbanda. Uma história de luz, caridade e amor",
+     "carnavalesco": "Ulisses Bará",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Abrakadabra",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "primeira-da-cidade-lider",
+     "nome": "Primeira da Cidade Líder",
+     "enredo": "Àjódún Odé, em seus 40 Anos de axé Pai Tinho celebra Oxóssi",
+     "carnavalesco": "Ewerton Visotto e Cristiano Oliveira",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "brinco-da-marquesa",
+     "nome": "Brinco da Marquesa",
+     "enredo": "A Marquesa na Cidade do Amor – São Paulo!",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Edun Ará Ase Idajo – Força que faz a Justiça",
+     "carnavalesco": "Delmo Moraes",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

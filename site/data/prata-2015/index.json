@@ -1,0 +1,239 @@
+{
+ "ano": 2015,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2015-02-17",
+   "nome": "Terça-feira, 17/02/2015",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2015/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-da-abolicao",
+     "nome": "Acadêmicos da Abolição",
+     "enredo": "E assim se descobriu o Rio de Janeiro do Brasil!",
+     "carnavalesco": "Giovanni Targa e Rondineli Allemand",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/academicos-da-abolicao/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Em busca do destino!",
+     "carnavalesco": "Max Lopes",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-vila-kennedy",
+     "nome": "Unidos da Vila Kennedy",
+     "enredo": "Sassaricando por aí a Vedete escolheu seu paraíso: Piraí",
+     "carnavalesco": "Edson Siqueira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/unidos-da-vila-kennedy/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "O rei da mata pede passagem - São Sebastião, nosso padroeiro. Da Ponte e do Rio de Janeiro",
+     "carnavalesco": "Vinícius Vistmam e Ricardo Paulino",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Pirilampos – Uma lenda Curumim!",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2015/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "favo-de-acari",
+     "nome": "Favo de Acari",
+     "enredo": "Favo de Acari apresenta: Ceasa, 40 anos de história a serviço do povo!",
+     "carnavalesco": "Nelson Costa e Eduardo Júnior",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Da Corte de Obatolá à terra dos Tupinambas!",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Nossa senhora Aparecida – O Milagre!",
+     "carnavalesco": "Jack Vasconcelos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Oh! Que saudades que eu tenho!",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "rosa-de-ouro",
+     "nome": "Rosa de Ouro",
+     "enredo": "Maquiagem: A arte da transformação!",
+     "carnavalesco": "Lino Sales, Alexandre Costa e Marcos Do Val",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "Tá de brincadeira?",
+     "carnavalesco": "Ney Junior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "O dia que o povo tomar a rua será carnaval!",
+     "carnavalesco": "Rafael Gonçalves e Vitor Saraiva",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/mocidade-unida-do-santa-marta/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Nhá Chica: a beata negra e guerreira do Brasil!",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2015/tradicao/capa-enredo.webp",
+     "ordem": 13
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "De azul e branco a Coruja pinta o sete na Avenida!",
+     "carnavalesco": "Amauri Santos e Eduardo Pinho",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/sereno-de-campo-grande/capa-enredo.webp",
+     "ordem": 14
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Aquarela negra de Debret",
+     "carnavalesco": "Marcus Ferreira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/unidos-da-vila-santa-tereza/capa-enredo.webp",
+     "ordem": 15
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Ojuobá: O vencedor se ergue além da dor!",
+     "carnavalesco": "Diangelo Fernandes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Borboleteando nos destinos da vida! O que te desafia te transforma!",
+     "carnavalesco": "Alex Oliveira e Christine Moutinho",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 17
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Banananás - O encontro da Rainha Mariola Banana Pacova do Congo e d’Angola com o Rei Amazônico Ananás Ibá-Cachi, da Corte dos Abacaxis de Serpa",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2015/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 18
+    }
+   ]
+  }
+ ]
+}

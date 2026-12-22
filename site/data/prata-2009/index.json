@@ -1,0 +1,192 @@
+{
+ "ano": 2009,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Rio de Janeiro 1",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo Rio de Janeiro 1 (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2009-02-24",
+   "nome": "Terça-feira, 24/02/2009",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2009/resultado/",
+   "escolas": [
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Heitor dos Prazeres, carioca da gema, um artista de corpo e alma",
+     "carnavalesco": "Marco Antonio, Rodrigo Sampaio e Flávio Campello",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Redescobrindo a história e a cultura do Rio de Janeiro",
+     "carnavalesco": "Ricardo Netto e Ricardo Paulino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "A toda hora rola uma história, com samba e chorinho de Paulinho da Viola",
+     "carnavalesco": "Wagner Almeida",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "O carioca é aquele: espírito, paixão e fé",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2009/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "coracoes-unidos-do-amarelinho",
+     "nome": "Corações Unidos do Amarelinho",
+     "enredo": "O grito de amor e rebeldia de uma pátria livre",
+     "carnavalesco": "Humberto Abrantes",
+     "cores": [
+      "#f2c200",
+      "#c9a227",
+      "#1f4fa8"
+     ],
+     "capa": "img/prata-2009/coracoes-unidos-do-amarelinho/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Saquarema, princesinha da Costa do Sol. De capital do surfe à casa do vôlei",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "Eu fiz tudo pra você não esquecer de mim. “Ta-hí” – Cem anos de Carmem Miranda",
+     "carnavalesco": "Rodrigo Mello, Adilson Pinto e Amarildo de Mello",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Vinho, néctar dos deuses - A celebração da vida",
+     "carnavalesco": "Guilherme Alexandre e Edward Moraes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Lapa: estrela da vida inteira",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2009/lins-imperial/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Ora, pois, pois... tem patimcum bum à vista!",
+     "carnavalesco": "Alex de Oliveira",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2009/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Afoxé é cortejo, é ritual, é festa. Afoxé é Carnaval!",
+     "carnavalesco": "Léo Morais e Sérgio Silva",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2009/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "E foram felizes para sempre... A química perfeita das duplas",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2009/arrastao-de-cascadura/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Abram-se as cortinas! Bravo! 100 anos do Theatro Municipal em cena aberta na Sapucaí",
+     "carnavalesco": "Sandro Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": "img/prata-2009/boi-da-ilha-do-governador/capa-enredo.webp",
+     "ordem": 13
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "O Arranco é todo amor...",
+     "carnavalesco": "Severo Luzardo Filho e Edson Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2009/arranco/capa-enredo.webp",
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}

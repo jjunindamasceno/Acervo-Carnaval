@@ -6,7 +6,7 @@ SITE = sys.argv[1] if len(sys.argv) > 1 else "site"
 D = os.path.join(SITE, "data")
 img = json.load(open(os.path.join(D, "imagens.json")))
 anos = json.load(open(os.path.join(D, "anos.json")))
-def liga(a): return "SP Acesso" if a.startswith("sp-a1-") else "SP Especial" if a.startswith("sp-") else "RJ Série Ouro" if a.startswith("ouro-") else "RJ Especial"
+def liga(a): return "SP Acesso" if a.startswith("sp-a1-") else "Divisões de base" if a.startswith(("prata-", "sp-a2-")) else "SP Especial" if a.startswith("sp-") else "RJ Série Ouro" if a.startswith("ouro-") else "RJ Especial"
 def ano(a): return int(a.split("-")[-1])
 def vazio(v): return not v or (isinstance(v, str) and (not v.strip() or v.strip().lower() in ("-", "—", "não informado", "?")))
 CAMPOS = ["enredo", "carnavalesco", "presidente", "interprete", "compositores", "letra", "sinopse", "escudo/pavilhão", "arte do enredo", "colocação", "pontos", "notas por quesito", "notas por jurado"]

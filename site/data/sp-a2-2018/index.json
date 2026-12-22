@@ -1,0 +1,165 @@
+{
+ "ano": 2018,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 2",
+ "nota": "Terceira divisão do carnaval paulistano.",
+ "noites": [
+  {
+   "id": "2018-02-12",
+   "nome": "Segunda-feira, 12/02/2018",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2018",
+   "escolas": [
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "O Suntuoso voo do Uirapuru pelos reinos das 3 deusas africanas",
+     "carnavalesco": "Babu Energia",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Bem aventurados os homens e mulheres de boa vontade",
+     "carnavalesco": "Flávio Campello",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "brinco-da-marquesa",
+     "nome": "Brinco da Marquesa",
+     "enredo": "A Marquesa e o Ouro Verde",
+     "carnavalesco": "Ednei Pedro Mariano",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Mamonas: Um show de felicidade",
+     "carnavalesco": "Diego Tadeu",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "amizade-da-zona-leste",
+     "nome": "Amizade da Zona Leste",
+     "enredo": "A chave",
+     "carnavalesco": "Comissão de carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "estrela-do-terceiro-milenio",
+     "nome": "Estrela do Terceiro Milênio",
+     "enredo": "Na força da Coruja deixe a lenda te guiar",
+     "carnavalesco": "Murilo Lobo",
+     "cores": [
+      "#1f5aa6",
+      "#c8102e"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "O Corsário elegante: o terror dos sete mares",
+     "carnavalesco": "Pedro Pinotti",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "Pernambuco você é nosso! O baile dos 200 anos da revolução pernambucana o Carnaval do leão coroado Alceu Valença",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#16140f",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Camisa 12 exalta a luta e a consagração: São Jorge, o Santo das 3 religiões",
+     "carnavalesco": "Gleuson Pinheiro",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "A Santissima Trindade de Oyó",
+     "carnavalesco": "André Rodrigues",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "morro-da-casa-verde",
+     "nome": "Morro da Casa Verde",
+     "enredo": "A luta de um povo, a força de uma raça Luiza Mahin, a luz de Daomé",
+     "carnavalesco": "Fabinho Flisch",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "tradicao-albertinense",
+     "nome": "Tradição Albertinense",
+     "enredo": "Das praças aos palcos a Trupe Albertinense apresenta: As mil e uma faces do artista brasileiro",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

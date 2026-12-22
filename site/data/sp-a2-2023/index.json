@@ -1,0 +1,164 @@
+{
+ "ano": 2023,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo de Acesso 2",
+ "nota": "Terceira divisão do carnaval paulistano.",
+ "noites": [
+  {
+   "id": "2023-02-11",
+   "nome": "Sábado, 11/02/2023",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2023",
+   "escolas": [
+    {
+     "slug": "imperatriz-da-pauliceia",
+     "nome": "Imperatriz da Paulicéia",
+     "enredo": "Bem-Vindos à Vila Esperança, o berço do carnaval paulistano!",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "amizade-da-zona-leste",
+     "nome": "Amizade da Zona Leste",
+     "enredo": "Do Zé Pelintra ao Zé ninguém, qual Zé você é?",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "brinco-da-marquesa",
+     "nome": "Brinco da Marquesa",
+     "enredo": "É Festa! No Brasil é alegria o ano inteiro, a Marquesa comemora com você",
+     "carnavalesco": "Carlos Marques",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "primeira-da-cidade-lider",
+     "nome": "Primeira da Cidade Líder",
+     "enredo": "70 anos de uma escola diferente. Lá vem Salgueiro",
+     "carnavalesco": "Ewerton Visotto",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "imperador-do-ipiranga",
+     "nome": "Imperador do Ipiranga",
+     "enredo": "Gratidão, fé e amor... vem sou Imperador!",
+     "carnavalesco": "Willian Pereira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "Amazônia: Terra do Uirapuru – Salve os donos da terra e suas lendas",
+     "carnavalesco": "Toninho",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "leandro-de-itaquera",
+     "nome": "Leandro de Itaquera",
+     "enredo": "Batuque, a Força da Raiz (Reedição de 1992)",
+     "carnavalesco": "Augusto Oliveira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-peruche",
+     "nome": "Unidos do Peruche",
+     "enredo": "A Essência que me seduz",
+     "carnavalesco": "Mauro Xuxa",
+     "cores": [
+      "#d6a419",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-santa-barbara",
+     "nome": "Unidos de Santa Bárbara",
+     "enredo": "Kosi Ewe - Salve as folhas. Sem folhas não tem orixás",
+     "carnavalesco": "Anderson Paulino",
+     "cores": [
+      "#16140f",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Torcida Jovem está presente e canta nas águas de Mãe Iemanjá",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Da inclusão à superação. Todos somos iguais. Sou um Campeão",
+     "carnavalesco": "Delmo Moraes",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Sinfonia Brasileira – Uma aquarela em poesia",
+     "carnavalesco": "Comissão Artistica",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

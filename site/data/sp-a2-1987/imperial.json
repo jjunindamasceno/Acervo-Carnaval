@@ -1,0 +1,84 @@
+{
+ "nome": "Imperial",
+ "slug": "imperial",
+ "nomeLivro": "Imperial",
+ "presidente": "",
+ "cores": [
+  "#0b7a3b",
+  "#c8102e",
+  "#ffffff"
+ ],
+ "enredo": "Quilombola",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [
+   "Compositores: Paulistinha/ divino"
+  ],
+  "autores": "Paulistinha/ divino",
+  "interprete": "",
+  "letra": [
+   "Pega no zabumba ê",
+   "E vem pra roda quilombola",
+   "Maracatucar",
+   "Relembrar sua Aruanda",
+   "Ôôô",
+   "Aqualtune",
+   "A princesa de Palmares",
+   "Convidou",
+   "É noite de festa",
+   "Palmarino vem dançar",
+   "Auê aua",
+   "Tem capoeira",
+   "Tem caxixi e ganzá",
+   "Auê aua, auê aua",
+   "E os negros",
+   "Em tempo de festa",
+   "Nos Palmares",
+   "Relembravam a sua Aruanda",
+   "Tão distante",
+   "Aruanda auê, Aruanda auá",
+   "Benzei esta água de beber",
+   "Benzei esta terra de plantar",
+   "Vem maracatucar",
+   "Maracatucar",
+   "Maracatucar."
+  ],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {
+  "profissionais": [
+   "Resultado: 7º lugar, 62 pontos"
+  ]
+ },
+ "links": {
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/45/samba/1987/samba.mp3"
+ },
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=4505",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1987 (Grupo 3) – Imperial",
+  "fonteLetra": "da página da escola no acervo da SASP (1987)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "1987-03-01",
+ "noiteNome": "Domingo, 01/03/1987",
+ "ordem": 6
+}

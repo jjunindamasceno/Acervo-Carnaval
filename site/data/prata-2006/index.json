@@ -1,0 +1,166 @@
+{
+ "ano": 2006,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2006-02-28",
+   "nome": "Terça-feira, 28/02/2006",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2006/resultado/",
+   "escolas": [
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "O amanhã",
+     "carnavalesco": "Roberto de Oliveira e Letycia Fiuza",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Da cor do pecado",
+     "carnavalesco": "Victor Santos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "O Imperador morava ali, do outro lado do Tuiuti",
+     "carnavalesco": "Marcelo Andrade e Marcos Januário",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "flor-da-mina-do-andarai",
+     "nome": "Flor da Mina do Andaraí",
+     "enredo": "O direito de ir e vir. Da aldeia do Andira-Y, da cadeirinha ao metrô, eu também vou...",
+     "carnavalesco": "Clóvis Costha",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "O sertão vai virar mar, o Velho Chico quem vem avisar",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Arraial do Pavulagem",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Tijuca, cantos, recantos e encantos",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Alô, alô, Intendente! Aquele abraço!",
+     "carnavalesco": "Rodrigo Sampaio",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2006/uniao-de-jacarepagua/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "A lenda das sereias, rainhas do mar",
+     "carnavalesco": "Wany Araújo",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "Olubajé, a festa da libertação",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Lua viajante",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "GLS com a bandeira da alegria, o babado da Curicica no carnaval é só alegria!",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

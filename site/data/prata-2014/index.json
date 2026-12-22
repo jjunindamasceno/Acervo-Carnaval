@@ -1,0 +1,176 @@
+{
+ "ano": 2014,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2014-03-02",
+   "nome": "Domingo, 02/03/2014",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2014/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "Eternamente Bangu",
+     "carnavalesco": "Ney Junior",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Africanidades. Os caminhos da arte de tez negra",
+     "carnavalesco": "Gebran Smera",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2014/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "Pernambucando",
+     "carnavalesco": "Guilherme Alexandre",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Do velho brejo, a Cidade do Amor... Belford Roxo, rumo a um futuro promissor!",
+     "carnavalesco": "Leandro Mourão e Diangelo Fernandes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Aqua Vitae, Ignis Dei! Água da vida, fogo da fé....São Lourenço nosso guia!",
+     "carnavalesco": "Alex Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2014/arranco/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-da-vila-kennedy",
+     "nome": "Unidos da Vila Kennedy",
+     "enredo": "Sob a luz de Tupã, o raiar da criação",
+     "carnavalesco": "Luiz Antônio de Almeida",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/unidos-da-vila-kennedy/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "Bahia: negra alquimia do Brasil",
+     "carnavalesco": "Wagner Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/sereno-de-campo-grande/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "favo-de-acari",
+     "nome": "Favo de Acari",
+     "enredo": "Amebras - 15 anos transformando vidas através da qualificação do profissional do Carnaval",
+     "carnavalesco": "Eduardo Junior",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "Tire sua mordaça do caminho... Que eu quero gritar a minha cor...",
+     "carnavalesco": "Laerte Gulini e Clebson Prates",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/unidos-do-cabucu/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Minha história é você, nossa paixão é por ti: São João de Meriti",
+     "carnavalesco": "Petterson Alves e Ricardo Paulino",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Missicofe, missicofe, dari, dari...",
+     "carnavalesco": "Mauro Leite",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Ururaí",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2014/unidos-da-vila-santa-tereza/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "imperio-rubro-negro",
+     "nome": "Império Rubro-Negro",
+     "enredo": "As vozes da nação!",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#c8102e",
+      "#16140f"
+     ],
+     "capa": "img/prata-2014/imperio-rubro-negro/capa-enredo.webp",
+     "ordem": 13
+    }
+   ]
+  }
+ ]
+}

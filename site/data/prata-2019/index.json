@@ -1,0 +1,154 @@
+{
+ "ano": 2019,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2019-03-05",
+   "nome": "Terça-feira, 05/03/2019",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2019/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Do Galo de Barcelos ao Galo de Ouro. Lucas conta uma história de fé e justiça!",
+     "carnavalesco": "Ney Junior e Cristiano Plácido",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2019/unidos-de-lucas/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "boca-de-siri",
+     "nome": "Siri de Ramos",
+     "enredo": "A soberana ordem dos Barões. Os caminhos te conduzem à Leopoldina",
+     "carnavalesco": "Mateus Medeiros e Monica Cabull",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2019/boca-de-siri/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Malandro é malandro, Bezerra é da Silva",
+     "carnavalesco": "Guto Carrilho",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2019/lins-imperial/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Gira baiana - salve as mães do samba!",
+     "carnavalesco": "Leandro Valente e Adenil Silva",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2019/tradicao/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Eu vi Deus, ela é negra!",
+     "carnavalesco": "André Rodrigues, Roberta Rosa e Leonam Lauro",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2019/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "O primeiro bailarino do carnaval",
+     "carnavalesco": "Bruno Rocha da Silva",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2019/arame-de-ricardo/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "De Catulo à Lampião, bem vindos a terra do cão!",
+     "carnavalesco": "Jean Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2019/vizinha-faladeira/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Matamba, o sonho de uma rainha",
+     "carnavalesco": "Léo Jesus",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2019/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Orlando Baptista: o menino e bola",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2019/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "Nelson Gonçalves - o autorretrato do Rei do Rádio",
+     "carnavalesco": "Renato Figueiredo",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2019/uniao-de-marica/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Mwene Kongo, o reino europeu na África que se tornou folclore no Brasil",
+     "carnavalesco": "Alexandre Costa, Marcus Vinícius do Val e Lino Sales",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2019/academicos-de-vigario-geral/capa-enredo.webp",
+     "ordem": 11
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "ano": 2007,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2007-02-19",
+   "nome": "Segunda-feira, 19/02/2007",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2007",
+   "escolas": [
+    {
+     "slug": "explosao-da-zona-norte",
+     "nome": "Explosão da Zona Norte",
+     "enredo": "Rainha das Frutas, Símbolo do Amor, Origem do Pecado - Sua Divindade, a Maçã",
+     "carnavalesco": "Emerson Branco",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "brinco-da-marquesa",
+     "nome": "Brinco da Marquesa",
+     "enredo": "O grande amor da Arca Sagrada",
+     "carnavalesco": "Tito Arantes",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-lapeano",
+     "nome": "Império Lapeano",
+     "enredo": "Doar e Doar-se Com Muito Amor ao Próximo \"Cruz Vermelha\"",
+     "carnavalesco": "Cícero Carlos da Silva",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "uniao-independente-da-zona-sul",
+     "nome": "União Independente da Zona Sul",
+     "enredo": "Assim um Povo Surgiu, Heróico do Brado Retumbante",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "Negro, o grande ventre que gerou seus filhos, atravessando o mar aqui chegou. No esplendor de uma raça, essa cultura germinou",
+     "carnavalesco": "Eduardo Caetano",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Sou Negro, Sou Paulistano, Sou Cultura",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Mulheres que Fizeram e Fazem a História do Nosso Brasil",
+     "carnavalesco": "Leandro Lopes",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-vale-encantado",
+     "nome": "Unidos do Vale Encantado",
+     "enredo": "Do Oiapoque ao Chuí, Meu Povo Dança e Ainda Sorri",
+     "carnavalesco": "Mário Sérgio Cardoso",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "Entre Lendas e Contos, Uma Viagem Fascinante ao Mundo Mágico da Imaginação",
+     "carnavalesco": "Raphael Soares",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Camisa 12 Traz os Festejos Nordestinos em forma de Poesia",
+     "carnavalesco": "Jair de Souza",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "O Amanhã Como Será? Quem Puder, Responda!",
+     "carnavalesco": "Armando Barbosa",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    }
+   ]
+  }
+ ]
+}

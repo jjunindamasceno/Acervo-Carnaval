@@ -24,6 +24,7 @@ jobs:
           python3 tools/busca.py site
           python3 tools/carnavalescos.py site
           python3 tools/estatisticas.py site
+          python3 tools/junta.py site
       - name: Endereço antigo fora do Google (o site oficial é acervo-carnaval.pages.dev)
         run: |
           # cada página do github.io pede para não ser indexada e aponta para o endereço novo; sem sitemap aqui

@@ -1,0 +1,382 @@
+{
+ "ano": 2026,
+ "competicao": "prata",
+ "fonte": "Wikipédia",
+ "grupo": "Série Prata",
+ "nota": "Terceira divisão do carnaval do Rio. A Acadêmicos de Santa Cruz subiu como campeã; a vice, São Clemente, foi convidada pela Liga RJ em abril de 2026 e também desfila na Série Ouro 2027.",
+ "noites": [
+  {
+   "id": "2026-02-15",
+   "nome": "Domingo, 15/02/2026",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2026",
+   "escolas": [
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "Samba é Minha Cachaça",
+     "carnavalesco": "Carila Matzenbacher",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Cascadura se Diverte nas Culturas Populares do Nordeste",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "tubarao-de-mesquita",
+     "nome": "Tubarão de Mesquita",
+     "enredo": "Berta Ribeiro: Da Praça Onze ao Coração da Floresta",
+     "carnavalesco": "Fran Sérgio",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "A Divina Comédia Brasileira (reedição)",
+     "carnavalesco": "Rodrigo Pacheco",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "As Viagens de Arlindo — Minha Loucura é Ser Artista",
+     "carnavalesco": "Gamba Junior, Gleydson Castro e Braulio Malheiro",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Grande Sertão Negro",
+     "carnavalesco": "Ricardo Paulino e Robson Goulart",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "chatuba-de-mesquita",
+     "nome": "Chatuba de Mesquita",
+     "enredo": "Benedita do Povo",
+     "carnavalesco": "Thales Porto",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "A voz que vem do mar é ancestral",
+     "carnavalesco": "Leandro Mourão e Vitor Mourão",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "O povo escreve sua história em um sublime pergaminho",
+     "carnavalesco": "Lucas Lopes",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "independentes-de-olaria",
+     "nome": "Independentes de Olaria",
+     "enredo": "O balanço do cabra que embolou o som e no compasso da mistura fez um Brasil pandeiro",
+     "carnavalesco": "Ariel Portes e Ester Domingos",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "A Menina do Sertão Que Virou Estrela de TV",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Macacu - No caminho das águas cristalinas, reflete a alma da criação",
+     "carnavalesco": "Agnaldo Corrêa e Edcley Cunha",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Quingombô: Entre Dois Mundos",
+     "carnavalesco": "Ney Junior",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "O Menino Sonhador do Sertão",
+     "carnavalesco": "André Tabuquine",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 14
+    }
+   ]
+  },
+  {
+   "id": "2026-02-16",
+   "nome": "Segunda-feira, 16/02/2026",
+   "pdf": null,
+   "pagina": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2026",
+   "escolas": [
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "O Intrépido Santo Guerreiro (reedição)",
+     "carnavalesco": "Jorge Knnawer",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "flamanguaca",
+     "nome": "Flamanguaça",
+     "enredo": "Ecos de Sortilegios",
+     "carnavalesco": "Chico Angelo",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "feitico-carioca",
+     "nome": "Feitiço Carioca",
+     "enredo": "Meu Malvado do Fundo do Coração",
+     "carnavalesco": "Jean Rodrigues",
+     "cores": [
+      "#f28c28",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "boca-de-siri",
+     "nome": "Siri de Ramos",
+     "enredo": "Joias do Axé",
+     "carnavalesco": "Alexandre Costa, Lino Salles e Marcos do Val",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-da-abolicao",
+     "nome": "Acadêmicos da Abolição",
+     "enredo": "Chão é Gente: Cultivar, Cultuar e Colher Ancestralidade",
+     "carnavalesco": "Thayssa Menezes, Pedro Duque, Julianna Lemos e Artur Pascoa",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-de-nova-iguacu",
+     "nome": "Império de Nova Iguaçu",
+     "enredo": "Kupapa Unsaba - Morada Ancestral",
+     "carnavalesco": "Larissa Pereira e Marco Antônio Falleiros",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "sao-clemente",
+     "nome": "São Clemente",
+     "enredo": "Na Tamarineira, é Pagode, é Carioca, é São Clemente",
+     "carnavalesco": "Carlos Eduardo (Cadu)",
+     "cores": [
+      "#f2c200",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-dende",
+     "nome": "Acadêmicos do Dendê",
+     "enredo": "No Carnaval dos 7 Mares, vai dar Zebra!",
+     "carnavalesco": "Pablo Azevedo e Renato Vieitas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Santa Rosa: Negro, moderno, plural",
+     "carnavalesco": "Leo Jesus",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Vila Santa Tereza não marca bobeira e festeja os 65 anos do Cacique de Ramos",
+     "carnavalesco": "Caio Araújo e Eduardo Gonçalves",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Alafiou! Caminhos abertos para a vitória",
+     "carnavalesco": "Plínio Santtos",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Brasil de Mil Faces em Um Só Coração",
+     "carnavalesco": "Comissão de Carnaval ( Lane Santana , Rodrigo Bonan, Márcio Pessoah e Maria Clara Vianna)",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "alegria-do-vilar",
+     "nome": "Alegria do Vilar",
+     "enredo": "Regido e guiado pelas lâminas do rei da justiça",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#f2c200",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Maria Felipa",
+     "carnavalesco": "Flávio Lins e Juninho",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 14
+    },
+    {
+     "slug": "imperio-da-uva",
+     "nome": "Império da Uva",
+     "enredo": "Nos Caminhos da Fé, o Meu Sonho Anunciou… Salve Nossa Senhora Aparecida, a Mãe Preta do Brasil!",
+     "carnavalesco": "Biu de Oliveira e Thales Monnerat",
+     "cores": [
+      "#0b7a3b",
+      "#6b3fa0",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 15
+    }
+   ]
+  }
+ ]
+}

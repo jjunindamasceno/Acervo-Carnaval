@@ -1,0 +1,191 @@
+{
+ "ano": 2007,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2007-02-20",
+   "nome": "Terça-feira, 20/02/2007",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2007/resultado/",
+   "escolas": [
+    {
+     "slug": "flor-da-mina-do-andarai",
+     "nome": "Flor da Mina do Andaraí",
+     "enredo": "O grande estadista do Brasil - João Maria José Francisco Xavier de Paula Luis Antônio Domingos Rafael de Bragança",
+     "carnavalesco": "Clóvis Costha e Marcello Portella",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "unidos-de-padre-miguel",
+     "nome": "Unidos de Padre Miguel",
+     "enredo": "Unidos pelos caminhos da fé, desbravando os carnavais",
+     "carnavalesco": "Edson Pereira",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Chá: elixir da vida, herança milenar de aroma, arte e cultura",
+     "carnavalesco": "Wagner de Almeida e Jorge Mendes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Alô, Alô, Se liga! Tem Boi na linha",
+     "carnavalesco": "Paulo Cavalcanti",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Vamos falar de amor",
+     "carnavalesco": "Marcelo Andrade",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "É carnaval! A Coruja manda avisar.... Deu Águia, viva a Portela!",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Chatô - A fanfarra do homem mais sério e engraçado do Brasil",
+     "carnavalesco": "Wagner Gonçalves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2007/inocentes-de-belford-roxo/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Circo, samba e futebol: a expressão de um povo",
+     "carnavalesco": "Jairo de Souza",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "Rio das Ostras, a pérola brasileira",
+     "carnavalesco": "Fernando Álvarez",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Chico Mendes, o arauto da natureza",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2007/lins-imperial/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Oduduya - a volta ao templo da criação",
+     "carnavalesco": "Jorge Caribé",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Negro não humilha e nem se humilha a ninguém, todas as raças já foram escravas também",
+     "carnavalesco": "Marco Antônio e Guilherme Alexandre",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Ecoa um grito de liberdade nos Quilombos da Baixada",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 13
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Brazil SA... é a pátria que nos pariu!",
+     "carnavalesco": "Flávio Alberto Campello",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2007/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}

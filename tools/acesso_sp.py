@@ -48,7 +48,7 @@ def qual_slug(nome):
     return c[0] if len(c) == 1 else slugify(n)
 
 def blocos(s):
-    b = re.split(r"(?=\d+º\s*Lugar|Descl\.)", s)[1:]
+    b = re.split(r"(?<!\d)(?=\d+º\s*Lugar|Descl\.)", s)[1:]
     return b or re.split(r"(?=\b\d{2}/\d{2}/\d{4}\b)", s)[1:]  # 2011: posição vem como imagem
 
 def num(p):
@@ -66,18 +66,21 @@ for ano in range(A0, A1 + 1):
     grupo = titulo(gnome.replace("GRUPO", "Grupo").strip()) if gnome.isupper() else gnome
     grupo = re.sub(r"\bDe\b", "de", grupo.title())
     ent = []
+    # posição "99º" na SASP quer dizer sem classificação; "10º" não pode ser partido ao meio
     for bloco in blocos(s):
         b = M.txt(bloco)
         g = lambda rx: (re.search(rx, b).group(1).strip() if re.search(rx, b) else "")
         nome = g(r"Ordem\s*:\s*\d+\s+(.+?)\s+Enredo:") or g(r"\d{2}/\d{2}/\d{4}\s+(.+?)\s+Enredo:")
-        if not nome: continue
+        if not nome or re.search(r"escola (de samba )?não desfilou", b, re.I): continue
         idm = re.search(r"a_escola_carnaval_dados\.asp\?rg_carnaval=(\d+)", bloco)
         just = re.search(r'href="([^"]+justificativa[^"]*\.pdf)"', bloco, re.I)
         carn = g(r"Carnavalesco:\s*(.+?)\s+(?:[\d.,]+\s+pontos|pontua|\[)")
-        ent.append({"pos": int(g(r"^(\d+)º") or 0), "descl": b.startswith("Descl"), "data": g(r"(\d{2}/\d{2}/\d{4})"), "ordem": int(g(r"Ordem\s*:\s*(\d+)") or 0),
-                    "nome": nome, "enredo": g(r"Enredo:\s*(.+?)\s+Carnavalesco:"), "carnavalesco": "" if re.search(r"não dispon|não consta", carn, re.I) else carn,
+        ent.append({"pos": int(g(r"^(\d+)º") or 0) % 99, "descl": b.startswith("Descl"), "data": g(r"(\d{2}/\d{2}/\d{4})"), "ordem": int(g(r"Ordem\s*:\s*(\d+)") or 0),
+                    "nome": nome, "enredo": re.sub(r"^n[ãa]o (dispon[íi]vel|consta).*", "", g(r"Enredo:\s*(.+?)\s+Carnavalesco:"), flags=re.I), "carnavalesco": "" if re.search(r"não dispon|não consta", carn, re.I) else carn,
                     "pontos": g(r"([\d.,]+)\s+pontos"), "id": idm.group(1) if idm else None, "just": just.group(1) if just else None})
     if not ent: print(ano, grupo, "sem escolas"); continue
+    if ano == 2011 and not any(x["pos"] for x in ent) and all(x["pontos"] for x in ent):  # a posição vem como imagem; a lista já está na ordem da classificação
+        for i, x in enumerate(ent, 1): x["pos"] = i
     previa = all(not x["pos"] for x in ent) and not any(x["pontos"] for x in ent)
     key = f"sp-a1-{ano}"; dd = os.path.join(D, key); os.makedirs(dd, exist_ok=True)
     pag = f"{BASE}a_carnaval.asp?rg_carnaval={ano}"
@@ -128,7 +131,12 @@ for ano in range(A0, A1 + 1):
                     inter = M.fmt_nome(F.get("Intérprete", ""))
                     e["samba"] = {"ficha": [z for z in [f"Compositores: {M.fmt_nome(det['compositores'])}" if det["compositores"] else "", f"Intérprete: {inter}" if inter else ""] if z],
                                   "autores": M.fmt_nome(det["compositores"]), "interprete": inter, "letra": det["letra"], "notas": [], "justificativa": []}; nl += 1
-                if det["sinopse"]: e["sinopse"] = det["sinopse"]; ns += 1
+                if det["sinopse"]:
+                    sin = [p for i, p in enumerate(det["sinopse"]) if not (i < 3 and re.fullmatch(r"O Gr[êe]mio Recreativo|Carnavalescos?|Sinopse( do enredo)?|Autor(es|a|as)?: *N[ãa]o Informado", p.strip(), re.I))]
+                    autor = next((p for p in sin[:2] if re.match(r"(Autor(es|a|as)?|Carnavalescos?):", p) and len(p) < 160), None)  # crédito vai para a ficha
+                    if autor and len(sin) > 1:
+                        sin.remove(autor); e["ficha"].setdefault("profissionais", []).append("Autoria da sinopse: " + autor.split(":", 1)[1].strip())
+                    e["sinopse"] = sin; ns += bool(sin)
                 if det["mp3"]: e["links"]["audioSasp"] = det["mp3"][0] if det["mp3"][0].startswith("http") else BASE + det["mp3"][0].lstrip("/")
             if not e["sinopse"]: e["web"]["semSinopse"] = "A SASP não traz a sinopse deste enredo."
             if x["pos"] and not previa:

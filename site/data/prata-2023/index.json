@@ -1,0 +1,421 @@
+{
+ "ano": 2023,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Prata",
+ "nota": "Terceira divisão do carnaval do Rio. As escolas foram divididas em dois desfiles, com apurações separadas; por isso as colocações aparecem em dobro.",
+ "noites": [
+  {
+   "id": "2023-02-24",
+   "nome": "Sexta-feira, 24/02/2023",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2023/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "É ela... a maravilhosa Rainha do Samba",
+     "carnavalesco": "Fran Sérgio",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2023/unidos-de-lucas/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "uniao-do-parque-acari",
+     "nome": "União do Parque Acari",
+     "enredo": "Uma Doce Ilusão no Mundo da Imaginação",
+     "carnavalesco": "André Tabuquine",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Santa Teresa, rogai por nós!",
+     "carnavalesco": "Caaio Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/unidos-da-vila-santa-tereza/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "raca-rubro-negra",
+     "nome": "Raça Rubro-Negra",
+     "enredo": "Raízes de uma raça",
+     "carnavalesco": "Jorge Knnawer e Rafael Victor",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": "img/prata-2023/raca-rubro-negra/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-da-abolicao",
+     "nome": "Acadêmicos da Abolição",
+     "enredo": "Bato tambor, logo existo\". Luiz Antonio Simas - a essência e resistência da rua",
+     "carnavalesco": "Vladimir Oliveira Rocha, Léo Torres e Raquel da Silva Farial",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-da-abolicao/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-de-jacarepagua",
+     "nome": "Acadêmicos de Jacarepaguá",
+     "enredo": "De Maria a Marias",
+     "carnavalesco": "Yuri Martins",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-de-jacarepagua/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-do-peixe",
+     "nome": "Acadêmicos do Peixe",
+     "enredo": "Preto de berço, espoliação branca",
+     "carnavalesco": "Marco Antonio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-do-peixe/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "As borboletas encantadas da bela Oyá",
+     "carnavalesco": "Marcus Paulo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Alô alô, algodão doce pra vocês!",
+     "carnavalesco": "Flávio Lins",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2023/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "caprichosos-de-pilares",
+     "nome": "Caprichosos de Pilares",
+     "enredo": "Gosto que me enrosco. Caprichosamente vamos reviver",
+     "carnavalesco": "Leo Jesus",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/caprichosos-de-pilares/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "Eu sigo nordestino",
+     "carnavalesco": "Renato Figueiredo",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2023/uniao-de-marica/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Orlando Orfei - O circo que vive em mim",
+     "carnavalesco": "Cahê Rodrigues e Lucas Pinto",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2023/leao-de-nova-iguacu/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Pindorama, da utopia das visões gerais do paraíso ao progresso da Terra Brasilis",
+     "carnavalesco": "Ricardo Paulino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": "img/prata-2023/independente-da-praca-da-bandeira/capa-enredo.webp",
+     "ordem": 13
+    },
+    {
+     "slug": "rosa-de-ouro",
+     "nome": "Rosa de Ouro",
+     "enredo": "Inhame, a raiz do fundamento que me faz feliz! Sou popo, sou ouro, sou Costa do Marfim no Carnaval do Rio",
+     "carnavalesco": "Cátia Calixto, Luis Otávio e Aninha Malandro",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2023/rosa-de-ouro/capa-enredo.webp",
+     "ordem": 14
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Santa é minha Cruz. É luz da preservação. O meu canto é flecha certeira, para findar o pranto da devastação!",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 15
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "O bem, Amado Jorge",
+     "carnavalesco": "Fábio Ricardo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 16
+    }
+   ]
+  },
+  {
+   "id": "2023-02-25",
+   "nome": "Sábado, 25/02/2023",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2023/resultado/",
+   "escolas": [
+    {
+     "slug": "flor-da-mina-do-andarai",
+     "nome": "Flor da Mina do Andaraí",
+     "enredo": "Obá Xirê",
+     "carnavalesco": "Robson Goulart e Paulo 10",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": "img/prata-2023/flor-da-mina-do-andarai/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "botafogo-samba-clube",
+     "nome": "Botafogo Samba Clube",
+     "enredo": "Pelos trilhos da história: Engenho de Dentro de lutas, batuques e glórias",
+     "carnavalesco": "Marcelo Adnet e Márcio Puluker",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/botafogo-samba-clube/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Pedro Scooby - Amante desse mar de gente da Curicica!",
+     "carnavalesco": "Alan Dias e Marco Antônio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "O Afro-Brasil reluzente de Nei Lopes",
+     "carnavalesco": "Plinio Santtos",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "As três princesas turcas no Reino de Pindorama",
+     "carnavalesco": "Thiago Avis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/sereno-de-campo-grande/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "Da Baixada para o Brasil, André Ceciliano! Nas estações do progresso pela união de um povo",
+     "carnavalesco": "Guto Carrilho",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/arame-de-ricardo/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "Cangaceiras - Mulé di resistência e coragem, nem o cangaço assutou, quando o sertão virou mar, o Morro da Santa sambou",
+     "carnavalesco": "Miro Freitas",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/mocidade-unida-do-santa-marta/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-da-uva",
+     "nome": "Império da Uva",
+     "enredo": "Laroyê, rainha das Marias",
+     "carnavalesco": "Amauri Santos",
+     "cores": [
+      "#0b7a3b",
+      "#6b3fa0",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/imperio-da-uva/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-dende",
+     "nome": "Acadêmicos do Dendê",
+     "enredo": "Gosto que me enrosco!",
+     "carnavalesco": "Léo Jesus",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-do-dende/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "forca-jovem",
+     "nome": "Força Jovem",
+     "enredo": "Rodeia, rodeia... rodeia, meu Pai Santana, rodeia",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/forca-jovem/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-da-diversidade",
+     "nome": "Acadêmicos da Diversidade",
+     "enredo": "Umbanda - Diversidade é paz, amor e caridade!",
+     "carnavalesco": "Carlos Eduardo",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": "img/prata-2023/academicos-da-diversidade/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Fruto da África no Brasil de fé: Candomblé",
+     "carnavalesco": "Rodrigo Marques e Guilherme Diniz",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Dorival Caymmi, o mar e o tempo nas areias de Copacabana",
+     "carnavalesco": "Marco Antônio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 13
+    },
+    {
+     "slug": "independentes-de-olaria",
+     "nome": "Independentes de Olaria",
+     "enredo": "Merìndílógún - A fala dos ancestrais",
+     "carnavalesco": "Alex Carvalho e Caio Cidrini",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/independentes-de-olaria/capa-enredo.webp",
+     "ordem": 14
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Sou caipira peregrino pirapora",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2023/arrastao-de-cascadura/capa-enredo.webp",
+     "ordem": 15
+    },
+    {
+     "slug": "unidos-de-sao-cristovao",
+     "nome": "Unidos de São Cristóvao",
+     "enredo": "Enredo não registrado",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 16
+    }
+   ]
+  }
+ ]
+}

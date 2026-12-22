@@ -1,0 +1,142 @@
+{
+ "ano": 2004,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1A",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1A (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2004-02-23",
+   "nome": "Segunda-feira, 23/02/2004",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2004",
+   "escolas": [
+    {
+     "slug": "brinco-da-marquesa",
+     "nome": "Brinco da Marquesa",
+     "enredo": "Brinco da Marquesa no Palácio das Ilusões entre Plumas, Paetês e Comemorações",
+     "carnavalesco": "André Machado e Mestre Batucada",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperatriz-da-pauliceia",
+     "nome": "Imperatriz da Paulicéia",
+     "enredo": "Rio Tietê e Sua Influência Nesses 450 Anos da Cidade de São Paulo",
+     "carnavalesco": "Erivelto Coelho",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "unidos-do-vale-encantado",
+     "nome": "Unidos do Vale Encantado",
+     "enredo": "São Paulo 450 Anos",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "passo-de-ouro",
+     "nome": "Passo de Ouro",
+     "enredo": "A Máquina do Tempo, Ainda Há Muito Tempo de Amar e Preservar",
+     "carnavalesco": "Ricardo Reis",
+     "cores": [
+      "#f2c200",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-independente-da-zona-sul",
+     "nome": "União Independente da Zona Sul",
+     "enredo": "Em uma Viagem de Emoção, Campos de Jordão Parabeniza São Paulo",
+     "carnavalesco": "Lina Duarte",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "flor-da-vila-dalila",
+     "nome": "Flor da Vila Dalila",
+     "enredo": "Do Lado Direito da Rua Direita",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "flor-de-liz",
+     "nome": "Flor de Liz",
+     "enredo": "Essa Gente Paulistana",
+     "carnavalesco": "Anselmo Brito",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "combinados-de-sapopemba",
+     "nome": "Combinados de Sapopemba",
+     "enredo": "Soy Latino Americano – Soy Loco por ti São Paulo Capital do Mercosul",
+     "carnavalesco": "Pedro Alexandre - \"Magoo\"",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "tradicao-da-zona-leste",
+     "nome": "Tradição da Zona Leste",
+     "enredo": "São Paulo de Todos os Tempos",
+     "carnavalesco": "Márcio",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "primeira-da-aclimacao",
+     "nome": "Primeira da Aclimação",
+     "enredo": "São Paulo 450 Anos: A Primeira da Aclimação Vem Homenageando Seu Carnaval",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

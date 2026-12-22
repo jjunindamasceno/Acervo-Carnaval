@@ -1,0 +1,167 @@
+{
+ "ano": 1999,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "1999-02-16",
+   "nome": "Terça-feira, 16/02/1999",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/1999/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "500 Anos de Brasil, o que Caminha Viu e não Viu",
+     "carnavalesco": "Mauro Quintaes",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "A Saga de Kananciuê na Aurora do Mundo Carajá",
+     "carnavalesco": "Guilherme Alexandre",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "inocentes-de-belford-roxo",
+     "nome": "Inocentes de Belford Roxo",
+     "enredo": "Viva a Baixada, longos passos do progresso rumo ao terceiro milênio",
+     "carnavalesco": "Luiz Marques",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "No palco da alegria, sou o rei nesta folia",
+     "carnavalesco": "Virgilia Bayma",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "1999, fim de século. Recordar é viver",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "As Quatro Damas Negras",
+     "carnavalesco": "Flávio Rodrigues",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "canarios-das-laranjeiras",
+     "nome": "Canários das Laranjeiras",
+     "enredo": "Bar Luiz, 112 Anos de Boemia Feliz",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Numa fuga alucinada entre piolhos e galinhas, veio até uma rainha",
+     "carnavalesco": "Paulo Barros",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Sou Vizinha delirando a passarela, é Paulínia na Sapucaí",
+     "carnavalesco": "Guina Nascimento e Carlos Mazzarella",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-de-vigario-geral",
+     "nome": "Acadêmicos de Vigário Geral",
+     "enredo": "Vigário, um sonho de liberdade",
+     "carnavalesco": "Cahê Rodrigues",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "De Cabral a Zito, Salve Caxias",
+     "carnavalesco": "Arialdo Vilaça Russo",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "paraiso-do-tuiuti",
+     "nome": "Paraíso do Tuiuti",
+     "enredo": "Uma delícia glacial no país do carnaval",
+     "carnavalesco": "Paulo Menezes",
+     "cores": [
+      "#1f4fa8",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

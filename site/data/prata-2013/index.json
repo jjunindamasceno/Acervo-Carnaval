@@ -1,0 +1,177 @@
+{
+ "ano": 2013,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2013-02-10",
+   "nome": "Domingo, 10/02/2013",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2013/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Livros de história infantil - páginas recheadas de fantasias, sonhos e imaginações. Uma viagem na Intendente Magalhães",
+     "carnavalesco": "Luiz Cavalcanthé",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2013/unidos-de-lucas/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-praca-seca",
+     "nome": "Império da Praça Seca",
+     "enredo": "Valei-me Jorge!",
+     "carnavalesco": "Ney Junior e Rodrigo Almeida",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2013/imperio-da-praca-seca/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "rosa-de-ouro",
+     "nome": "Rosa de Ouro",
+     "enredo": "Sou Rosa, sou de Ouro!",
+     "carnavalesco": "Alexandre Costa, Lino Sales e Marcus do Val",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Boca de cena",
+     "carnavalesco": "Severo Luzardo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2013/arranco/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Além do espelho, João Nogueira de todos os sambas",
+     "carnavalesco": "Marco Antonio",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2013/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "Rio de Janeiro, o filme",
+     "carnavalesco": "Wagner Almeida",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2013/dificil-e-o-nome/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Em busca da felicidade",
+     "carnavalesco": "Regis Kammura",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "África, o esplendor das máscaras. Magia, encanto e sedução na festa da folia!",
+     "carnavalesco": "Santana Hofstatter e Mônica Barbatto",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "favo-de-acari",
+     "nome": "Favo de Acari",
+     "enredo": "Muito prazer! Sou Acari em verde, rosa e ouro. E a Favo faz a festa na Intendente!",
+     "carnavalesco": "Humberto Abrantes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "mocidade-de-vicente-de-carvalho",
+     "nome": "Mocidade de Vicente de Carvalho",
+     "enredo": "Cora, coração, Coralina",
+     "carnavalesco": "Jorge Knawer",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-vila-kennedy",
+     "nome": "Unidos da Vila Kennedy",
+     "enredo": "Brincadeiras de criança",
+     "carnavalesco": "Wenderson Silva",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2013/unidos-da-vila-kennedy/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "É carnaval!",
+     "carnavalesco": "Ricardo Paulino",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "De Luiza D’Oyá a Carmem Miranda. O que é que a baiana tem?",
+     "carnavalesco": "Paula Vannier",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2013/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 13
+    }
+   ]
+  }
+ ]
+}

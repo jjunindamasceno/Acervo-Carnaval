@@ -1,0 +1,214 @@
+{
+ "ano": 2016,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo B (hoje, a Série Prata).",
+ "noites": [
+  {
+   "id": "2016-02-09",
+   "nome": "Terça-feira, 09/02/2016",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2016/resultado/",
+   "escolas": [
+    {
+     "slug": "unidos-das-vargens",
+     "nome": "Unidos das Vargens",
+     "enredo": "A fala da favela para o mundo",
+     "carnavalesco": "Thiago Avis",
+     "cores": [
+      "#c8102e",
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/unidos-das-vargens/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Pelo Engenho de Dentro, de amores eu me Arranco!",
+     "carnavalesco": "Julio Cesar Farias",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2016/arranco/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "Santa Marta conta historia encantada dos brinquedos!",
+     "carnavalesco": "Marco Aranha e Marcyo de Olliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/mocidade-unida-do-santa-marta/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "Pas de Dance. Hoje tem festa no arraia!",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2016/leao-de-nova-iguacu/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Unidos de Lucas, 50 anos de glórias... Parabéns aos bambas e a força do samba!",
+     "carnavalesco": "Eduardo Pinho",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2016/unidos-de-lucas/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Na rota das especiarias: O leva e traz de cheiros, as surpresas da nova terra!",
+     "carnavalesco": "Raphael Torres e Alexandre Rangel",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-do-cabucu",
+     "nome": "Unidos do Cabuçu",
+     "enredo": "A festa é nossa e ninguém tasca! São 70 anos de Xou da Cabuçu no mundo mágico do carnaval!",
+     "carnavalesco": "Edson Siqueira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/unidos-do-cabucu/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Aha, Uhu! É festa do Jacarezinho: 50 anos de cultura, arte e alegria de uma comunidade!",
+     "carnavalesco": "Eduardo Gonçalves",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2016/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "No sassarico das vedetes, do brotinho e da madame; Sassaricando no meu Rio, levo a vida no Arame!",
+     "carnavalesco": "Ney Junior",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/arame-de-ricardo/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "academicos-do-sossego",
+     "nome": "Acadêmicos do Sossego",
+     "enredo": "O circo do menino passarinho",
+     "carnavalesco": "Gabriel Haddad e Leonardo Bora",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/academicos-do-sossego/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "unidos-da-ponte",
+     "nome": "Unidos da Ponte",
+     "enredo": "Africanidades - Do continente negro à pequena África... Nossa identidade cultural!",
+     "carnavalesco": "André Wonder",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/unidos-da-ponte/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Salve, Rainha!",
+     "carnavalesco": "Diangelo Fernandes",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "unidos-de-bangu",
+     "nome": "Unidos de Bangu",
+     "enredo": "60 anos de glórias. A Estrela Guia Bangu rumo à vitória!",
+     "carnavalesco": "Marco Antônio Falleiros",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/unidos-de-bangu/capa-enredo.webp",
+     "ordem": 13
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Clementina, cade você?",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2016/tradicao/capa-enredo.webp",
+     "ordem": 14
+    },
+    {
+     "slug": "coracoes-unidos-do-favo-de-acari",
+     "nome": "Corações Unidos do Favo de Acari",
+     "enredo": "Os Deuses do Olimpo rasgam o céu do Rio de Janeiro na festa do esporte para brincar no Carnaval",
+     "carnavalesco": "Robson Goulart",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": "img/prata-2016/coracoes-unidos-do-favo-de-acari/capa-enredo.webp",
+     "ordem": 15
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "De grão em grão a galinha enche o papo!",
+     "carnavalesco": "Rodrigo Almeida",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2016/uniao-de-jacarepagua/capa-enredo.webp",
+     "ordem": 16
+    }
+   ]
+  }
+ ]
+}

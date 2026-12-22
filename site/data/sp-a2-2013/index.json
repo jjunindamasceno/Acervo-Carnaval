@@ -1,0 +1,166 @@
+{
+ "ano": 2013,
+ "cidade": "sp",
+ "competicao": "a2",
+ "fonte": "SASP – Acervo Virtual do Carnaval SP",
+ "grupo": "Grupo 1",
+ "nota": "Terceira divisão do carnaval paulistano, então chamada Grupo 1 (hoje, o Acesso 2).",
+ "noites": [
+  {
+   "id": "2013-02-11",
+   "nome": "Segunda-feira, 11/02/2013",
+   "pdf": null,
+   "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=2013",
+   "escolas": [
+    {
+     "slug": "dom-bosco-de-itaquera",
+     "nome": "Dom Bosco",
+     "enredo": "Dom Bosco traz os casais pra avenida. Casando o samba com a fascinação...por onde for, quero ser seu par !",
+     "carnavalesco": "Róbson Silva",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "colorado-do-bras",
+     "nome": "Colorado do Brás",
+     "enredo": "O trabalho enobrece o homem...lutas, direitos e conquistas de um povo vencedor",
+     "carnavalesco": "Danilo Dantas",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "camisa-12",
+     "nome": "Camisa 12",
+     "enredo": "Deus, salve salve o Nordeste do Brasil... seu povo e sua gente!",
+     "carnavalesco": "Ricardo Reis",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "t-u-p",
+     "nome": "T.U.P.",
+     "enredo": "Das assombradas lendas às festas populares...viva o Nordeste !",
+     "carnavalesco": "",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uirapuru-da-mooca",
+     "nome": "Uirapuru da Mooca",
+     "enredo": "Eu sou da Mooca com muito orgulho e ao som da bateria a Mooca é carnaval",
+     "carnavalesco": "Lincoln Lee",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "torcida-jovem",
+     "nome": "Torcida Jovem",
+     "enredo": "Sinfonia das cores em aquarela",
+     "carnavalesco": "Pedro Pinotti",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-de-sao-lucas",
+     "nome": "Unidos de São Lucas",
+     "enredo": "O astro-rei anuncia: é festa do zodíaco nessa folia !",
+     "carnavalesco": "Diego Tadeu",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperial",
+     "nome": "Imperial",
+     "enredo": "Fé na vida, fé no homem, fé no que virá! Entre realidade, magia e feitiçaria com qual você ficaria?",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "mocidade-unida-da-mooca",
+     "nome": "Mocidade Unida da Mooca",
+     "enredo": "Gas: A chama que faz sua vida melhor é a energia que mudará o caminho das novas gerações !",
+     "carnavalesco": "Igor Carneiro",
+     "cores": [
+      "#d7262e",
+      "#0b8a2e"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "tradicao-albertinense",
+     "nome": "Tradição Albertinense",
+     "enredo": "Rei é rei onde chega... foi assim, hoje eu sei... que nasceu Chico-Rei, rei da África e das Minas Gerais!",
+     "carnavalesco": "Rômulo Camargos Fernandes",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "prova-de-fogo",
+     "nome": "Prova de Fogo",
+     "enredo": "Prova de Fogo está em festa no quilombo de Pirituba !",
+     "carnavalesco": "Robson Goulart",
+     "cores": [
+      "#c8102e",
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "barroca-zona-sul",
+     "nome": "Barroca Zona Sul",
+     "enredo": "No caminho do progresso, Yababa Kuara, templo dos quilombos, Jabaquara, raízes de um povo guerreiro",
+     "carnavalesco": "Hernane Siqueira",
+     "cores": [
+      "#e2468f",
+      "#1e7a3c"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}

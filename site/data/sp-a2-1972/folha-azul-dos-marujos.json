@@ -1,0 +1,50 @@
+{
+ "nome": "Folha Azul dos Marujos",
+ "slug": "folha-azul-dos-marujos",
+ "nomeLivro": "Folha Azul dos Marujos",
+ "presidente": "",
+ "cores": [
+  "#1f4fa8",
+  "#ffffff",
+  "#f2c200"
+ ],
+ "enredo": "Ceará, Doce Terra de Iracema",
+ "carnavalesco": "",
+ "capa": null,
+ "logo": null,
+ "paginaInicial": null,
+ "paginaFinal": null,
+ "paginas": {},
+ "historico": [],
+ "sinopse": [],
+ "justificativa": [],
+ "pesquisa": [],
+ "roteiro": [],
+ "roteiroTexto": [],
+ "alegorias": [],
+ "fantasias": [],
+ "casais": [],
+ "samba": {
+  "ficha": [],
+  "autores": "",
+  "interprete": "",
+  "letra": [],
+  "notas": [],
+  "justificativa": []
+ },
+ "ficha": {},
+ "links": {},
+ "modelo": "web",
+ "pdf": null,
+ "web": {
+  "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=7805",
+  "rotulo": "Página na SASP",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 1972 (Grupo 3) – Folha Azul dos Marujos",
+  "fonteLetra": "da página da escola no acervo da SASP (1972)",
+  "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
+  "semSinopse": "A SASP não traz a sinopse deste enredo."
+ },
+ "noite": "1972-02-12",
+ "noiteNome": "Sábado, 12/02/1972",
+ "ordem": 7
+}

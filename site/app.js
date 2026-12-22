@@ -18,6 +18,11 @@ const getJSON = async (url) => {
     .catch(err => { cache.delete(url); throw err; }));
   return cache.get(url);
 };
+/* Série Prata e Acesso 2 são publicados com um arquivo por carnaval (tools/junta.py), não um por escola */
+const getDesfile = async (y, slug) => {
+  if (/^(prata|sp-a2)-/.test(y)) { const j = await getJSON(`data/${y}/desfiles.json`).catch(() => null); if (j && j[slug]) return j[slug]; }
+  return getJSON(`data/${y}/${slug}.json`);
+};
 let year = localStorage.getItem("aa.year") || null;
 
 /* cores dos pavilhões (fonte: Wikipédia / identidade das agremiações) */
@@ -209,7 +214,7 @@ document.addEventListener("pointerdown", ev => {
   if (y === "carnavalesco" || y === "presidente" || y === "interprete") { getJSON(PESSOAS[y].arq).catch(() => {}); return; }
   if (!RX_CHAVE.test(y || "")) return;
   if (y) getJSON(`data/${y}/index.json`).catch(() => {});
-  if (y && slug) getJSON(`data/${y}/${slug}.json`).catch(() => {});
+  if (y && slug) getDesfile(y, slug).catch(() => {});
 }, { passive: true });
 
 /* ---------- contagem regressiva: datas das noites nos index.json, dia contado no horário de Brasília ---------- */
@@ -279,17 +284,17 @@ const SERPENTINA = `<svg class="serpentina" viewBox="0 0 600 120" preserveAspect
 /* cidades e competições do acervo; novas competições (Série Ouro, Acesso…) entram em "competicoes" */
 const CIDADES = [
   /* ok: true quando a competição já tem carnavais no acervo; as demais aparecem como "em breve" */
-  { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", ok: true, prefixo: "" }, { nome: "Série Ouro", ok: true, prefixo: "ouro-", desde: "2ª divisão" }] },
-  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial", ok: true, prefixo: "sp-" }, { nome: "Acesso 1", ok: true, prefixo: "sp-a1-", desde: "2ª divisão" }] },
+  { slug: "rj", nome: "Rio de Janeiro", cor: "#1f56b8", competicoes: [{ nome: "Grupo Especial", ok: true, prefixo: "" }, { nome: "Série Ouro", ok: true, prefixo: "ouro-", desde: "2ª divisão" }, { nome: "Série Prata", ok: true, prefixo: "prata-", desde: "3ª divisão" }] },
+  { slug: "sp", nome: "São Paulo", cor: "#b3261e", competicoes: [{ nome: "Grupo Especial", ok: true, prefixo: "sp-" }, { nome: "Acesso 1", ok: true, prefixo: "sp-a1-", desde: "2ª divisão" }, { nome: "Acesso 2", ok: true, prefixo: "sp-a2-", desde: "3ª divisão" }] },
 ];
-/* chaves de ano (pasta data/<chave>): RJ Grupo Especial "AAAA", Série Ouro "ouro-AAAA";
-   SP Grupo Especial "sp-AAAA", Acesso 1 "sp-a1-AAAA" */
+/* chaves de ano (pasta data/<chave>): RJ Grupo Especial "AAAA", Série Ouro "ouro-AAAA", Série Prata "prata-AAAA";
+   SP Grupo Especial "sp-AAAA", Acesso 1 e 2 "sp-a1-AAAA", "sp-a2-AAAA" */
 const cidadeDe = a => String(a).startsWith("sp-") ? CIDADES[1] : CIDADES[0];
 const cidadeDoAno = () => cidadeDe(year);
-const compIdx = a => /^(ouro-|sp-a1-)/.test(String(a)) ? 1 : 0;
+const compIdx = a => { const m = /^(ouro|prata|sp-a(\d))-/.exec(String(a)); return !m ? 0 : m[2] ? +m[2] : m[1] === "ouro" ? 1 : 2; };
 const compDe = a => cidadeDe(a).competicoes[compIdx(a)];
-const anoNum = a => String(a).replace(/^(sp-)?(a1-|ouro-)?/, "");
-const RX_CHAVE = /^(sp-(a1-)?|ouro-)?\d{4}$/;
+const anoNum = a => String(a).replace(/^(sp-)?(a\d-|ouro-|prata-)?/, "");
+const RX_CHAVE = /^(sp-(a[12]-)?|ouro-|prata-)?\d{4}$/;
 /* trilha: Acervo › Cidade › [competição de acesso] › ano */
 const trilhaAno = (a, link = true) => `<a href="#/">Acervo</a> › <a href="#/${cidadeDe(a).slug}">${cidadeDe(a).nome}</a> › ${compIdx(a) ? `${esc(compDe(a).nome)} › ` : ""}${link ? `<a href="#/${a}">${anoNum(a)}</a>` : anoNum(a)}`;
 
@@ -438,7 +443,7 @@ async function calculaSelos() {
   const m = minhaEscola();
   if (m && m.s) {
     const H = (await getJSON(`data/historico-${m.sp ? "sp" : "rj"}.json`).catch(() => ({})))[m.s];
-    const feitos = H ? H.l.filter(r => !r.pv && /^(sp-)?(a1-|ouro-)?\d{4}$/.test(r.a)) : [];
+    const feitos = H ? H.l.filter(r => !r.pv && RX_CHAVE.test(r.a)) : [];
     const itens = feitos.map(r => ({ slug: m.s, a: r.a, ano: +anoNum(r.a) })), rec = itens.filter(i => i.ano >= 1990);
     const nome = esc(m.n || "sua escola");
     if (itens.length) add("primeiro", "Passista", `O primeiro passo: 1 desfile da ${nome}`, itens, 1, "#c8102e", "passista");
@@ -452,8 +457,8 @@ async function calculaSelos() {
     if (rec.length > 19) add("carteirinha", "Velha Guarda", `15 desfiles da ${nome}`, itens, 15, "#7b3fa0", "velha");
   }
   /* um conjunto igual para cada carnaval: campeãs por década, escolas diferentes e a bolha */
-  [["rj", cRJ, "do Rio", "da Série Ouro", ["Mestre de Bateria", "apito"], ["Destaque", "destaque"], ["Cuíca", "cuica"], ["Ala das Baianas", "baiana"], ["Pavilhão Carioca", "pavilhao"], "Bolha Carioca"],
-   ["sp", cSP, "de São Paulo", "do Acesso", ["Pandeiro", "pandeiro"], ["Agogô", "agogo"], ["Caixa de Guerra", "caixa"], ["Samba de Bumbo", "bumbo"], ["Estandarte Paulista", "estandarte"], "Bolha Paulista"]].forEach(([c, T, de, acesso, d20, d10, d00, d90, div, bolha]) => {
+  [["rj", cRJ, "do Rio", "nas divisões de acesso", ["Mestre de Bateria", "apito"], ["Destaque", "destaque"], ["Cuíca", "cuica"], ["Ala das Baianas", "baiana"], ["Pavilhão Carioca", "pavilhao"], "Bolha Carioca"],
+   ["sp", cSP, "de São Paulo", "nas divisões de acesso", ["Pandeiro", "pandeiro"], ["Agogô", "agogo"], ["Caixa de Guerra", "caixa"], ["Samba de Bumbo", "bumbo"], ["Estandarte Paulista", "estandarte"], "Bolha Paulista"]].forEach(([c, T, de, acesso, d20, d10, d00, d90, div, bolha]) => {
     const sp = c === "sp", meus = vistos.filter(v => SPde(v.a) === sp), cores = sp ? ["#1f6f5c", "#b5541c", "#a3241d", "#0b5394", "#2f7d32", "#b0306a"] : ["#c8102e", "#d6a419", "#0e8a4f", "#e05a9a", "#1f4796", "#0f8fa3"];
     [[2020, 3, d20], [2010, 5, d10], [2000, 4, d00], [1990, 3, d90]].forEach(([d, meta, [nm, ic]], i) => {
       const itens = T.filter(x => x.ano >= d && x.ano < d + 10 && x.ano <= ANO_ATUAL); if (!itens.length) return;
@@ -545,7 +550,7 @@ async function selosHTML() {
     return `<h2 class="hc-tit">${t} <small>${l.filter(x => x.n >= x.meta).length} de ${l.length}</small></h2><div class="sls">${l.map(seloBt).join("")}</div>`; }).join("");
 }
 /* ---------- Meu álbum de carnavais: uma página por carnaval, um espaço por escola ---------- */
-const ALB_COMP = [["", "Rio", "Grupo Especial"], ["ouro-", "Rio", "Série Ouro"], ["sp-", "São Paulo", "Grupo Especial"], ["sp-a1-", "São Paulo", "Acesso 1"]];
+const ALB_COMP = [["", "Rio", "Grupo Especial"], ["ouro-", "Rio", "Série Ouro"], ["prata-", "Rio", "Série Prata"], ["sp-", "São Paulo", "Grupo Especial"], ["sp-a1-", "São Paulo", "Acesso 1"], ["sp-a2-", "São Paulo", "Acesso 2"]];
 const albPre = a => String(a).replace(/\d{4}$/, "");
 let albBase = null;
 async function albDados() {
@@ -577,7 +582,7 @@ async function albumInicio() {
     : `<span class="cid-comp"><i></i>Cole os desfiles que você já viu e ganhe selos</span>`;
 }
 /* dois álbuns: um para cada carnaval, com cor e emblema próprios */
-const ALB_LIVRO = { rj: { nome: "Rio de Janeiro", uf: "RJ", cor: "#1f4796", ico: "sapucai", pre: ["", "ouro-"] }, sp: { nome: "São Paulo", uf: "SP", cor: "#a3241d", ico: "anhembi", pre: ["sp-", "sp-a1-"] } };
+const ALB_LIVRO = { rj: { nome: "Rio de Janeiro", uf: "RJ", cor: "#1f4796", ico: "sapucai", pre: ["", "ouro-", "prata-"] }, sp: { nome: "São Paulo", uf: "SP", cor: "#a3241d", ico: "anhembi", pre: ["sp-", "sp-a1-", "sp-a2-"] } };
 /* as avenidas, desenhadas sobre fotos: o arco da Apoteose (Rio) e os postes curvos do Anhembi (São Paulo) */
 const ARCO_APOTEOSE = "M150 196C153.4 196.4 164.1 196.7 170.7 198.3C177.3 199.8 183.2 201.8 189.5 205.4C195.7 209 202.2 214.1 208.3 219.7C214.4 225.3 220.7 232.5 226.1 238.9C231.6 245.2 235.9 251 241.2 257.7C246.5 264.4 252.6 272.1 258.1 279.1C263.6 286.1 270.2 294.6 274.1 299.8C278 305 280.3 308.5 281.6 310.3L268.8 310.3C267.9 308.8 266.8 306.5 263.2 301.3C259.6 296 251.9 285.6 247.2 278.7C242.5 271.8 239.2 266.1 235 259.9C230.7 253.7 226 246.9 221.8 241.5C217.6 236.1 213.9 231.7 209.8 227.6C205.6 223.5 201.6 219.5 197 217.1C192.4 214.6 186.5 213.2 182.3 212.9C178.2 212.6 175.3 214 172.2 215.2C169.1 216.3 166.3 217.7 163.9 219.7C161.5 221.7 159.6 224.3 157.9 227.2C156.2 230.2 154.9 232.5 153.9 237.4C153 242.2 152.5 248.2 152.1 256.2C151.6 264.1 151.3 280.4 151.1 285.3L148.9 285.3C148.7 280.4 148.4 264.1 147.9 256.2C147.5 248.2 147 242.2 146.1 237.4C145.1 232.5 143.8 230.2 142.1 227.2C140.4 224.3 138.5 221.7 136.1 219.7C133.7 217.7 130.9 216.3 127.8 215.2C124.7 214 121.8 212.6 117.7 212.9C113.5 213.2 107.6 214.6 103 217.1C98.4 219.5 94.4 223.5 90.2 227.6C86.1 231.7 82.4 236.1 78.2 241.5C74 246.9 69.3 253.7 65 259.9C60.8 266.1 57.5 271.8 52.8 278.7C48.1 285.6 40.4 296 36.8 301.3C33.2 306.5 32.1 308.8 31.2 310.3L18.4 310.3C19.7 308.5 22 305 25.9 299.8C29.8 294.6 36.4 286.1 41.9 279.1C47.4 272.1 53.5 264.4 58.8 257.7C64.1 251 68.4 245.2 73.9 238.9C79.3 232.5 85.6 225.3 91.7 219.7C97.8 214.1 104.3 209 110.5 205.4C116.8 201.8 122.7 199.8 129.3 198.3C135.9 196.7 146.6 196.4 150 196z";
 const ARCO_ESPESSURA = "M150 196C153.4 196.4 164.1 196.7 170.7 198.3C177.3 199.8 183.2 201.8 189.5 205.4C195.7 209 202.2 214.1 208.3 219.7C214.4 225.3 220.7 232.5 226.1 238.9C231.6 245.2 235.9 251 241.2 257.7C246.5 264.4 252.6 272.1 258.1 279.1C263.6 286.1 270.2 294.6 274.1 299.8C278 305 280.3 308.5 281.6 310.3L279.7 310.7C278.3 308.9 275.3 305 271.3 299.8C267.2 294.5 260.8 286.1 255.3 279.1C249.8 272.1 243.6 264.4 238.4 257.7C233.1 251 229 245 223.7 238.9C218.4 232.7 212.3 225.9 206.4 220.8C200.5 215.7 194.5 211.5 188.5 208.4C182.6 205.3 177.1 203.3 170.7 202C164.3 200.7 153.4 200.8 150 200.5C146.6 200.8 135.7 200.7 129.3 202C122.9 203.3 117.4 205.3 111.5 208.4C105.5 211.5 99.5 215.7 93.6 220.8C87.7 225.9 81.6 232.7 76.3 238.9C71 245 66.9 251 61.6 257.7C56.4 264.4 50.2 272.1 44.7 279.1C39.2 286.1 32.8 294.5 28.7 299.8C24.7 305 21.7 308.9 20.3 310.7L18.4 310.3C19.7 308.5 22 305 25.9 299.8C29.8 294.6 36.4 286.1 41.9 279.1C47.4 272.1 53.5 264.4 58.8 257.7C64.1 251 68.4 245.2 73.9 238.9C79.3 232.5 85.6 225.3 91.7 219.7C97.8 214.1 104.3 209 110.5 205.4C116.8 201.8 122.7 199.8 129.3 198.3C135.9 196.7 146.6 196.4 150 196z";
@@ -635,6 +640,22 @@ function dicaSegura(f) {
   document.querySelectorAll(".alb-dica-seg").forEach(x => x.remove());
   const d = document.createElement("div"); d.className = "alb-dica-seg"; d.setAttribute("role", "status"); d.textContent = f.dataset.fig ? "Segure a figurinha para colar" : "Segure o botão para colar todas"; document.body.append(d); setTimeout(() => d.remove(), 1700);
 }
+/* folha de livro: para a frente, a folha atual vira presa na borda esquerda e mostra a seguinte por baixo;
+   para trás, a anterior volta e cobre a atual. Só transform e opacity, para não pesar no celular. */
+function viraFolha(quadro, velha, nova, sentido) {
+  const frente = sentido > 0, folha = frente ? velha : nova, base = frente ? nova : velha, t = quadro.getBoundingClientRect().top;
+  velha.classList.add("sai"); velha.classList.remove("alb-pag"); velha.setAttribute("aria-hidden", "true"); velha.inert = true;
+  quadro.prepend(nova); quadro.classList.add("virando");
+  quadro.style.perspectiveOrigin = `50% ${Math.round(innerHeight / 2 - t)}px`;  /* o ponto de vista fica no meio da tela, não no meio da folha */
+  [folha, base].forEach((x, i) => { const v = document.createElement("i"); v.className = i ? "pt-luz" : "pt-luz vira"; x.append(v); });
+  folha.classList.add("folha");
+  const o = { duration: 640, easing: "cubic-bezier(.45,.05,.3,1)", direction: frente ? "normal" : "reverse", fill: "both" };
+  if (!frente) o.easing = "cubic-bezier(.7,0,.55,.95)";
+  const an = [folha.animate([{ transform: "rotateY(0)" }, { transform: "rotateY(-92deg)" }], o),
+    folha.querySelector(".pt-luz").animate([{ opacity: 0 }, { opacity: 1 }], o), base.querySelector(".pt-luz").animate([{ opacity: 1 }, { opacity: 0 }], o)];
+  const fim = () => { velha.remove(); nova.classList.remove("folha"); nova.querySelectorAll(".pt-luz").forEach(x => x.remove()); an.forEach(x => x.cancel()); if (quadro.querySelectorAll(".pt").length < 2) quadro.classList.remove("virando"); };
+  an[0].finished.then(fim, () => {}); setTimeout(() => { if (velha.isConnected) fim(); }, 1200);
+}
 async function renderAlbum(sub) {
   clearSchoolColors(); document.title = "Meu álbum de carnavais · Acervo Carnaval";
   const D = await albDados(), chaves = Object.keys(D.anos);
@@ -649,7 +670,7 @@ async function renderAlbum(sub) {
   ${cid ? "" : `<dl class="cv-num alb-num"></dl>`}
   <nav class="alb-abas" aria-label="Partes do álbum">${[["", "paginas", "Álbuns"], ["/figurinhas", "figurinhas", "Coladas"], ["/selos", "selos", "Selos"]].map(([h, k, t]) => `<a href="#/album${h}"${k === aba ? ` class="on" aria-current="page"` : ""}>${t}</a>`).join("")}</nav>
   <div class="alb-corpo"></div>
-  <p class="alb-nota"${cid ? " hidden" : ""}>Seu álbum fica guardado só neste aparelho. <a href="#/meus-dados">Salvar uma cópia</a></p></div>`;
+  <p class="alb-nota"${cid ? " hidden" : ""}>Guardado só neste aparelho · <a href="#/meus-dados">Salvar cópia</a></p></div>`;
   const corpo = app.querySelector(".alb-corpo");
   const topo = async () => {
     const vs = albVistos(D), S = await calculaSelos(); if (!app.contains(corpo)) return;
@@ -691,13 +712,15 @@ async function renderAlbum(sub) {
     const p = albPre(a), quadro = corpo.querySelector(".pt-cx"), velha = quadro.querySelector(".pt");
     const M = posterMelhor(slugs.length, ks, ks === 3 || ks > 4 ? [4] : [3]), G = posterMelhor(slugs.length, ks, ks > 3 ? [6] : [6, 5, 4, 3]);
     const nova = document.createElement("section"); nova.className = "pt alb-pag"; nova.style.cssText = `--capa:${L.cor}`;
-    nova.innerHTML = `<header><h2>${anoNum(a)}</h2><div><span>Carnaval ${L.uf}</span><nav aria-label="Divisão">${ALB_COMP.filter(x => L.pre.includes(x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}" aria-pressed="${k === p}">${n}</button>`).join("")}</nav></div></header>
+    nova.innerHTML = `<header><h2>${anoNum(a)}</h2><div><div class="pt-div"><button type="button" data-alb-lista aria-haspopup="true" aria-expanded="false" aria-label="Trocar de série: ${ALB_COMP.find(x => x[0] === p)[2]}">${ALB_COMP.find(x => x[0] === p)[2]}<svg viewBox="0 0 12 8" width="12" height="8" aria-hidden="true"><path d="M1.5 1.5 6 6l4.5-4.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="pt-lista" hidden>${ALB_COMP.filter(x => L.pre.includes(x[0]) && chaves.some(c => albPre(c) === x[0])).map(([k, , n]) => `<button type="button" data-alb-comp="${k}"${k === p ? ` aria-current="true"` : ""}>${n}</button>`).join("")}</div></div></div></header>
       <div class="pt-g"><div class="pt-m">${slugs.map((s, i) => `<div class="pt-q${i < M.k && M.v[i][0] >= 30 ? " gm" : ""}${i < G.k && G.v[i][0] >= 20 ? " gg" : ""}${M.v[i][1] < 20 ? " mn" : ""}" style="--m:${M.v[i][0]};--mh:${M.v[i][1]};--g:${G.v[i][0]};--gh:${G.v[i][1]}${M.off && i === M.off[0] ? `;--mi:${M.off[1]}` : ""}">${albFig(D, s, a, viDe(s, a).has(a), nomes[s])}${campea(s) ? `<i class="pt-c" title="Campeã">${ICO_TROFEU}<span>Campeã</span></i>` : lugar(s) ? `<i class="pt-n" title="${lugar(s)}º lugar">${lugar(s)}º</i>` : ""}</div>`).join("")}</div></div>
       <i class="alb-bar"><i></i></i><footer><span role="status"></span><span>Acervo Carnaval</span></footer>`;
     corpo.querySelector(".pt-pe").innerHTML = `<button type="button" data-alb-todas>Segure: vi todos</button><a href="#/${a}">Ver no acervo</a><a href="#/album/${cid === "rj" ? "sp" : "rj"}">Álbum ${cid === "rj" ? "SP" : "RJ"}</a>`;
-    if (velha) velha.replaceWith(nova); else quadro.append(nova);
-    conta();
-    if (sentido && nova.animate && !matchMedia("(prefers-reduced-motion:reduce)").matches) nova.animate([{ transform: `translateX(${sentido > 0 ? 36 : -36}px)`, opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 320, easing: "cubic-bezier(.2,.7,.3,1)" });
+    /* as figuras da folha nova são carregadas antes da virada, para ela não abrir em branco (espera curta) */
+    if (velha && sentido) { await Promise.race([Promise.all([...nova.querySelectorAll("img")].slice(0, 14).map(i => { i.loading = "eager"; return i.decode().catch(() => {}); })), new Promise(r => setTimeout(r, 350))]); if (pedido !== a || !corpo.isConnected) return; }
+    quadro.querySelectorAll(".pt").forEach(x => { if (x !== velha) x.remove(); });
+    if (!velha || !sentido || !nova.animate || matchMedia("(prefers-reduced-motion:reduce)").matches) { if (velha) velha.replaceWith(nova); else quadro.append(nova); conta(); return; }
+    viraFolha(quadro, velha, nova, sentido); conta();
   };
   const vai = x => { if (!D.anos[x] || x === a) return; const s = albPre(x) === albPre(a) ? anoNum(x) - anoNum(a) : 1; a = x; sessionStorage.setItem(chavePag, a); nav(); pagina(s); const cx = corpo.querySelector(".pt-cx"); if (cx.getBoundingClientRect().top < 0) cx.scrollIntoView({ block: "start" }); };
   /* aba Coladas: todas as figurinhas da pessoa, por década */
@@ -734,6 +757,10 @@ async function renderAlbum(sub) {
   app.onclick = async ev => {
     const cp = ev.target.closest("[data-alb-comp]"), an = ev.target.closest("[data-alb-ano]"), f = ev.target.closest(".alb-pag .fg:not(.on), [data-alb-todas]");
     if (ev.target.closest("[data-alb-share]")) return albCompartilha(D, cid && aba === "paginas" ? a : null);
+    const seta = ev.target.closest("[data-alb-lista]"), lista = app.querySelector(".pt-lista:not([hidden])");
+    if (lista) { lista.hidden = true; lista.previousElementSibling.setAttribute("aria-expanded", "false"); }
+    if (seta) { if (!lista) { seta.nextElementSibling.hidden = false; seta.setAttribute("aria-expanded", "true"); } return; }
+    if (cp && cp.hasAttribute("aria-current")) return;
     if (cp) { const k = cp.dataset.albComp, igual = k + anoNum(a); vai(D.anos[igual] ? igual : ultimo(k)); }
     else if (ev.target.closest("[data-passo]")) passo(+ev.target.closest("[data-passo]").dataset.passo);
     else if (an) vai(an.dataset.albAno);
@@ -914,7 +941,7 @@ async function hojeNaHistoria() {
     (h.d[k] || []).forEach(([a, s, pos, enr, ano]) => {
       const sua = (s + (a.startsWith("sp") ? "|sp" : "")) === minha, anos = agora.getFullYear() - ano;
       if (anos <= 0 || !(pos === 1 || sua)) return;
-      const div = /^sp-a1-/.test(a) ? " (Acesso, SP)" : /^ouro-/.test(a) ? " (acesso)" : a.startsWith("sp") ? " (SP)" : "";
+      const div = compIdx(a) ? ` (${compDe(a).nome}${SPde(a) ? ", SP" : ""})` : SPde(a) ? " (SP)" : "";
       out.push({ p: (sua ? 90 : 0) + (pos === 1 ? (compIdx(a) ? 10 : 25) : 0) + (anos % 25 === 0 ? 15 : anos % 10 === 0 ? 8 : 0), anos, dia,
         html: `${sua ? "A sua " : "A "}<a href="#/${a}/${s}">${esc(nome(s, a))}</a> desfilava${enr ? ` “${esc(enr)}”` : ""}${pos === 1 ? ` e seria campeã${div}` : pos ? ` e terminaria em ${pos}º lugar${div}` : div}`, tipo: pos === 1 ? "Campeã" : "Sua escola" });
     });
@@ -1464,7 +1491,7 @@ async function renderYear(sim) {
   <section class="year-head">
     <div class="crumbs">${trilhaAno(year, false)}</div>
     <h1>Carnaval ${anoNum(year)}${compIdx(year) ? ` <span class="h1-comp">${esc(compDe(year).nome)}</span>` : ""}</h1>
-    ${compIdx(year) && !/^Segunda divisão/.test(idx.nota || "") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
+    ${compIdx(year) === 1 && !/^Segunda divisão/.test(idx.nota || "") ? `<p class="lead">Segunda divisão do carnaval ${String(year).startsWith("sp-") ? "paulistano" : "carioca"}.</p>` : ""}
     ${cdAno && /^Em breve\.?$/.test(idx.nota || "") ? cdAno : idx.nota ? `<p class="ano-nota">${esc(idx.nota)}</p>` : cdAno}
   </section>
   <div class="cta-par">${!temRes ? `<a class="palp-cta jr-cta" href="#/${year}/jurado"><span class="k">Seja jurado</span><strong>Dê a sua nota a cada quesito e justifique, como os julgadores oficiais</strong><span>E compartilhe seu ranking final →</span></a>` : ""}
@@ -1899,21 +1926,21 @@ function resultadoHTML(ap0, idx, fotos) {
   const regra = ap.regra || "descarte", nj = ap.jurados || 4;
   const ex0 = Object.values(ap0.escolas)[0], njq = ap0.quesitos.map((_, q) => Math.max(...Object.values(ap0.escolas).map(e => e.notas[q].length)));
   const nNotas = njq.reduce((a, b) => a + b, 0);
-  const descarte = (ns) => {
-    if (regra === "soma") return [];
+  const descarte = (ns, q) => {
+    if (regra === "soma" || (ap.semDescarte || []).includes(q)) return [];
     const lo = ns.indexOf(Math.min(...ns));
     if (regra === "descarte2") { const hi = ns.findIndex((v, i) => i !== lo && v === Math.max(...ns)); return [lo, hi]; }
     return [lo];
   };
   const extenso = ["", "uma", "duas", "três", "quatro", "cinco"];
-  const legenda = ap0.soTotais ? "Cada coluna traz a soma das notas do quesito; a fonte não publica a nota de cada julgador." : regra === "soma" && nj === 1 ? "Neste ano cada quesito teve um único julgador, e as notas eram somadas sem descarte." : regra === "soma" ? `Neste ano ${nj === 2 ? "as duas" : `todas as ${extenso[nj]}`} notas de cada quesito eram somadas, sem descarte.`
+  const legenda = ap0.soTotais ? `Cada coluna traz a soma das notas do quesito; ${ap0.motivoTotais || "a fonte não publica a nota de cada julgador"}.` : regra === "soma" && nj === 1 ? "Neste ano cada quesito teve um único julgador, e as notas eram somadas sem descarte." : regra === "soma" ? `Neste ano ${nj === 2 ? "as duas" : `todas as ${extenso[nj]}`} notas de cada quesito eram somadas, sem descarte.`
     : regra === "descarte2" ? `<span class="desc-ex">9,8</span> notas descartadas: em cada quesito, a maior e a menor das ${extenso[nj]} notas saem e as outras três são somadas.`
-    : `<span class="desc-ex">9,8</span> nota descartada: em cada quesito, a menor das ${extenso[nj]} notas sai e as outras são somadas. Quando há notas iguais, só uma delas é descartada.`;
+    : `<span class="desc-ex">9,8</span> nota descartada: em cada quesito, a menor das ${extenso[nj]} notas sai e as outras são somadas. Quando há notas iguais, só uma delas é descartada.${ap0.semDescarte ? " Nos quesitos com três julgadores, todas as notas somam." : ""}`;
   const fmtNota = (v) => Number.isInteger(v) ? String(v) : v.toLocaleString("pt-BR", { maximumFractionDigits: 2 });
   const tabela = `<div class="notas-wrap"><table class="notas">
     <thead><tr><th rowspan="2" class="n-esc">Escola</th>${ap0.quesitos.map((q, k) => `<th ${ap0.soTotais ? 'rowspan="2"' : `colspan="${njq[k] + 1}"`} class="n-q">${esc(q)}</th>`).join("")}${(ap0.extras || []).map(x => `<th rowspan="2" class="n-x">${esc(x)}</th>`).join("")}${temAjuste ? `<th rowspan="2" class="n-x">Ajuste</th>` : ""}<th rowspan="2" class="n-tot">Total</th></tr>
     <tr>${ap0.soTotais ? "" : ap0.quesitos.map((_, k) => Array.from({ length: njq[k] }, (_, j) => `<th>J${j + 1}</th>`).join("") + `<th class="n-sub">Soma</th>`).join("")}</tr></thead>
-    <tbody>${final.map(s => { const e = ap0.escolas[s]; return `<tr><th class="n-esc">${e.posicao}º ${esc(curto(s))}</th>${e.notas.map((ns, q) => { const d = descarte(ns); return ap0.soTotais ? `<td>${fmtPts(e.totais[q])}</td>` : Array.from({ length: njq[q] }, (_, j) => j < ns.length ? `<td${d.includes(j) ? ' class="desc" title="Nota descartada"' : ""}>${fmtNota(ns[j])}</td>` : `<td>–</td>`).join("") + `<td class="n-sub">${fmtPts(e.totais[q])}</td>`; }).join("")}${(ap0.extras || []).map((_, k) => `<td class="n-x">${e.extras && e.extras[k] ? (e.extras[k] > 0 ? "+" : "−") + fmtNota(Math.abs(e.extras[k])) : "0"}</td>`).join("")}${temAjuste ? `<td class="n-x">${e.ajuste ? (e.ajuste > 0 ? "+" : "−") + fmtNota(Math.abs(e.ajuste)) : ""}</td>` : ""}<td class="n-tot"><strong>${fmtPts(e.total)}</strong>${e.penalidade ? `<small title="Penalidade">−${fmtPts(e.penalidade)}</small>` : ""}</td></tr>`; }).join("")}</tbody>
+    <tbody>${final.map(s => { const e = ap0.escolas[s]; return `<tr><th class="n-esc">${e.posicao}º ${esc(curto(s))}</th>${e.notas.map((ns, q) => { const d = descarte(ns, q); return ap0.soTotais ? `<td>${fmtPts(e.totais[q])}</td>` : Array.from({ length: njq[q] }, (_, j) => j < ns.length ? `<td${d.includes(j) ? ' class="desc" title="Nota descartada"' : ""}>${fmtNota(ns[j])}</td>` : `<td>–</td>`).join("") + `<td class="n-sub">${fmtPts(e.totais[q])}</td>`; }).join("")}${(ap0.extras || []).map((_, k) => `<td class="n-x">${e.extras && e.extras[k] ? (e.extras[k] > 0 ? "+" : "−") + fmtNota(Math.abs(e.extras[k])) : "0"}</td>`).join("")}${temAjuste ? `<td class="n-x">${e.ajuste ? (e.ajuste > 0 ? "+" : "−") + fmtNota(Math.abs(e.ajuste)) : ""}</td>` : ""}<td class="n-tot"><strong>${fmtPts(e.total)}</strong>${e.penalidade ? `<small title="Penalidade">−${fmtPts(e.penalidade)}</small>` : ""}</td></tr>`; }).join("")}</tbody>
   </table></div>
   <p class="notas-leg">${legenda}${ap0.extras ? ` Nas colunas ${ap0.extras.map(x => `“${esc(x)}”`).join(", ")}, os pontos somados (+) ou descontados (−) pelo regulamento da época.` : ""} Arraste a tabela para o lado para ver todos os quesitos.</p>`;
 
@@ -2059,10 +2086,10 @@ const QNORM = [[/comiss/, "Comissão de Frente"], [/bateria/, "Bateria"], [/mest
   [/harmon/, "Harmonia"], [/fantasi/, "Fantasias"], [/samba|melodia|letra/, "Samba-enredo"], [/enredo/, "Enredo"], [/evolu/, "Evolução"], [/conjunto/, "Conjunto"]];
 const normQ = q => { const n = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); const m = QNORM.find(([r]) => r.test(n)); return m ? m[1] : q; };
 function trajetoriaSVG(hl, cor) {
-  const l = hl.filter(r => r.p && !r.pv).map(r => ({ ano: +anoNum(r.a), p: r.p, ac: compIdx(r.a) === 1, c: r.c, r: r.r, e: r.e, a: r.a, slug: r.slug })).sort((x, y) => x.ano - y.ano || x.ac - y.ac);
+  const l = hl.filter(r => r.p && !r.pv).map(r => ({ ano: +anoNum(r.a), p: r.p, nv: compIdx(r.a), c: r.c, r: r.r, e: r.e, a: r.a, slug: r.slug })).sort((x, y) => x.ano - y.ano || x.nv - y.nv);
   if (l.length < 3) return "";
-  /* escola que só desfilou no acesso: as posições do acesso usam a escala inteira */
-  const soAc = l.every(r => r.ac); if (soAc) l.forEach(r => { r.ac = false; r.soAc = true; });
+  /* a divisão mais alta que a escola já disputou usa a escala inteira; as de baixo viram colunas baixas e listradas */
+  const topoNv = Math.min(...l.map(r => r.nv)), nomeTopo = compDe(l.find(r => r.nv === topoNv).a).nome; l.forEach(r => { r.ac = r.nv > topoNv; });
   /* um ano com especial e acesso (não deveria acontecer) fica só com o especial */
   const cols = l.filter((r, i) => !(i && l[i - 1].ano === r.ano));
   const temAc = cols.some(r => r.ac);
@@ -2077,7 +2104,7 @@ function trajetoriaSVG(hl, cor) {
   const barras = cols.map((r, i) => {
     const y = Yt(r), h = base - y, cls = r.c ? "camp" : r.r ? "reb" : r.ac ? "ac" : "";
     const atraso = Math.min(n - 1 - i, 16) * 35; /* a animação começa pelos anos mais recentes, que aparecem primeiro */
-    const tit = `${r.ano}${r.ac ? " · acesso" : ""}: ${r.p}º${r.c ? " · campeã" : ""}${r.r ? " · rebaixada" : ""}${r.e ? ` · ${esc(r.e)}` : ""}`;
+    const tit = `${r.ano}${r.nv ? ` · ${compDe(r.a).nome}` : ""}: ${r.p}º${r.c ? " · campeã" : ""}${r.r ? " · rebaixada" : ""}${r.e ? ` · ${esc(r.e)}` : ""}`;
     return `<a href="#/${r.a}/${r.slug || ""}" style="--d:${atraso}ms"><title>${tit}</title>
       <rect class="tb-b ${cls}" x="${X(i)}" y="${y.toFixed(1)}" width="${cw}" height="${(h + cw).toFixed(1)}" rx="${cw / 2}"/>
       ${r.c ? `<text class="tb-est" x="${X(i) + cw / 2}" y="${(y - 6).toFixed(1)}">★</text>` : ""}
@@ -2098,10 +2125,10 @@ function trajetoriaSVG(hl, cor) {
     <defs><pattern id="tbListra" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--soft)"/><rect width="3" height="6" fill="${cor}" opacity=".45"/></pattern></defs>
     ${decs}${barras}<path class="tb-l" d="${liso}"/><path class="tb-l tr" d="${trac}"/>${dots}${nums}</svg></div></div>
   <ul class="tj-legl">
-    <li><span class="lg-k"><span class="lg" style="background:${cor}"></span>Cor da escola</span> Grupo Especial</li>
+    <li><span class="lg-k"><span class="lg" style="background:${cor}"></span>Cor da escola</span> ${esc(nomeTopo)}</li>
     <li><span class="lg-k"><span class="lg camp"></span>Dourada</span> campeã</li>
     ${cols.some(r => r.r) ? `<li><span class="lg-k"><span class="lg reb"></span>Cinza</span> rebaixada</li>` : ""}
-    ${temAc ? `<li><span class="lg-k"><span class="lg ac"></span>Listrada</span> divisão de acesso</li>` : ""}</ul>`;
+    ${temAc ? `<li><span class="lg-k"><span class="lg ac"></span>Listrada</span> ${esc([...new Set(cols.filter(r => r.ac).sort((x, y) => x.nv - y.nv).map(r => compDe(r.a).nome))].join(", ").replace(/, ([^,]*)$/, " ou $1"))}</li>` : ""}</ul>`;
 }
 async function raioXHTML(slug, SP, anos, cor) {
   const chaves = anos.filter(a => (SP ? /^sp-\d{4}$/ : /^\d{4}$/).test(a)).sort((x, y) => anoNum(y) - anoNum(x));
@@ -2649,11 +2676,11 @@ const SPde = a => String(a).startsWith("sp-");
 /* todos os carnavais da escola no acervo (data/historico-<cidade>.json, gerado por tools/historico.py) */
 function historicoHTML(slug, l, cor, anos) {
   if (!l.length) return "";
-  const acesso = l.filter(r => r.c && compIdx(r.a) === 1 && !r.pv);
+  const acesso = l.filter(r => r.c && compIdx(r.a) && !r.pv);
   const ord = l.slice().sort((x, y) => anoNum(y.a) - anoNum(x.a) || compIdx(x.a) - compIdx(y.a));
   const dec = {};
   ord.forEach(r => (dec[Math.floor(anoNum(r.a) / 10) * 10] ||= []).push(r));
-  const nEsp = l.filter(r => compIdx(r.a) === 0 && !r.pv).length, nAc = l.filter(r => compIdx(r.a) === 1 && !r.pv).length;
+  const porDiv = cidadeDe(l[0].a).competicoes.map((c, i) => [i ? `${/^Série/.test(c.nome) ? "na" : "no"} ${c.nome}` : "no Grupo Especial", l.filter(r => compIdx(r.a) === i && !r.pv).length]).filter(x => x[1]);
   const linha = r => {
     const comp = compDe(r.a).nome; /* sempre o nome atual da divisão (Grupo Especial, Série Ouro, Acesso 1), não o da época */
     const pos = r.pv ? `<span class="hc-pos hc-pv">em breve</span>` : r.p ? `<span class="hc-pos${r.c ? " hc-camp" : ""}${r.r ? " hc-reb" : ""}">${r.p}º</span>` : `<span class="hc-pos hc-sem">–</span>`;
@@ -2665,11 +2692,11 @@ function historicoHTML(slug, l, cor, anos) {
     </li>`;
   };
   return `${acesso.length ? `<h2 class="hc-tit">Títulos no acesso</h2>
-  <p class="small-lead">Campeonatos ${SPde(acesso[0].a) ? "do" : "da"} ${esc(compDe(acesso[0].a).nome)} e das divisões equivalentes de cada época, que valem a subida ao Grupo Especial.</p>
+  <p class="small-lead">Campeonatos nas divisões abaixo do Grupo Especial, com o nome atual de cada uma.</p>
   <ol class="titulos">${acesso.sort((x, y) => anoNum(y.a) - anoNum(x.a)).map(r => `<li style="--sc1:${cor}"><span class="tit-trofeu">${ICO_TROFEU}</span><span class="tit-ano">${anoNum(r.a)}</span>
     <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(compDe(r.a).nome)}${r.pt ? ` · ${esc(r.pt)} pontos` : ""}</span></span></li>`).join("")}</ol>` : ""}
   <h2 class="hc-tit">Todos os carnavais no acervo</h2>
-  <p class="small-lead">${nEsp} ${nEsp === 1 ? "desfile" : "desfiles"} no Grupo Especial${nAc ? ` e ${nAc} na divisão de acesso` : ""}, com colocação e pontos quando a apuração está no acervo.</p>
+  <p class="small-lead">${porDiv.length ? porDiv.map(([t, n], i) => `${n}${i ? "" : n === 1 ? " desfile" : " desfiles"} ${t}`).join(", ").replace(/, ([^,]*)$/, " e $1") : "Nenhum desfile ainda"}, com colocação e pontos quando a apuração está no acervo.</p>
   <div class="hc" style="--sc1:${cor}">${Object.keys(dec).sort((a, b) => b - a).map((d, i) => `<details class="hc-dec"${i === 0 ? " open" : ""}><summary><span>Anos ${d}</span><span class="hc-n">${dec[d].length}</span></summary><ol class="hc-lista">${dec[d].map(linha).join("")}</ol></details>`).join("")}</div>`;
 }
 
@@ -2904,7 +2931,7 @@ function versosLetra(letra) {
 async function renderSchool(slug, tab, item) {
   if (!GLOBOPLAY) GLOBOPLAY = await getJSON("data/globoplay.json").catch(() => ({}));
   const [e, links, imgs, audio, jurados, ix, classif, escK] = await Promise.all([
-    getJSON(`data/${year}/${slug}.json`), getJSON("data/links.json"), getJSON("data/imagens.json"),
+    getDesfile(year, slug), getJSON("data/links.json"), getJSON("data/imagens.json"),
     getJSON(`data/${year}/audio.json`).catch(() => ({})),
     getJSON(`data/${year}/jurados.json`).catch(() => null),
     getJSON(`data/${year}/index.json`),
@@ -3075,7 +3102,7 @@ async function renderPessoa(tipo, s, fEsc, fSp) {
   </section>
   ${titEsp.length ? `<h2 class="hc-tit">Títulos no Grupo Especial</h2><ol class="titulos cv-tit">${titEsp.map(r => `<li><span class="tit-trofeu">${ICO_TROFEU}</span><span class="tit-ano">${anoNum(r.a)}</span>
     <span class="tit-txt"><span class="tit-enredo">${r.e ? `<a href="#/${r.a}/${r.slug}">${esc(r.e)}</a>` : `<span class="tit-sem">Enredo não registrado</span>`}</span><span class="tit-nota">${esc(r.escola)}${cidades.length > 1 ? ` · ${cidadeDe(r.a).nome}` : ""}${nomeCom(r).length ? ` · com ${nomeCom(r).join(", ").replace(/, ([^,]*)$/, " e $1")}` : ""}</span></span></li>`).join("")}</ol>` : ""}
-  ${titAc.length ? `<p class="small-lead cv-ac">${plural(titAc.length, "título", "títulos")} na divisão de acesso: ${titAc.map(r => `<a href="#/${r.a}/${r.slug}">${esc(r.escola)}, ${anoNum(r.a)}</a>`).join(" · ")}.</p>` : ""}
+  ${titAc.length ? `<p class="small-lead cv-ac">${plural(titAc.length, "título", "títulos")} nas divisões de acesso: ${titAc.map(r => `<a href="#/${r.a}/${r.slug}">${esc(r.escola)}, ${anoNum(r.a)}</a>`).join(" · ")}.</p>` : ""}
   ${filtro ? "" : `<h2 class="hc-tit">Escolas</h2>
   <ul class="cv-chips cv-dupla">${escolas.map(e => `<li><a href="${linkEsc(e)}" aria-label="${e.n} ${e.n === 1 ? "carnaval" : "carnavais"} de ${esc(v.n)} na ${esc(e.nome)}">${esc(e.nome)}<span class="cv-n">${e.n}${e.t ? ` · ${e.t} ${e.t === 1 ? "título" : "títulos"}` : ""}</span></a></li>`).join("")}</ul>`}
   ${parceiros.length ? `<h2 class="hc-tit">${T.parceria}</h2>
@@ -3741,7 +3768,7 @@ async function buildIndex() {
   const idx = await getJSON(`data/${year}/index.json`);
   const all = [];
   for (const n of idx.noites) for (const s of n.escolas) {
-    const e = await getJSON(`data/${year}/${s.slug}.json`);
+    const e = await getDesfile(year, s.slug);
     all.push({ t: `${e.nome}${e.enredo ? ` — ${e.enredo}` : ""}`, sub: "Escola", href: `#/${year}/${e.slug}`, x: `${e.nome} ${e.enredo} ${e.carnavalesco}` });
     e.fantasias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alas/alas-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));
     e.alegorias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alegorias/alegorias-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));

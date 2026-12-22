@@ -24,7 +24,7 @@ CLARO = {"fotos/palpite/viradouro.webp": "fotos/palpite/viradouro-claro.webp", "
 # cores de escolas sem desfile no acervo (do pavilhão)
 CORES_EXTRA = {"brasil-de-santos": ["#f2c200", "#1f7a3a", "#1d3f8f"], "garotos-do-itaim": ["#3b5a87", "#ffffff"]}
 out = {}
-for cid, tit, hist, rx in (("rj", "titulos.json", "historico-rj.json", r"^(ouro-)?\d{4}$"), ("sp", "titulos-sp.json", "historico-sp.json", r"^sp-(a1-)?\d{4}$")):
+for cid, tit, hist, rx in (("rj", "titulos.json", "historico-rj.json", r"^(ouro-|prata-)?\d{4}$"), ("sp", "titulos-sp.json", "historico-sp.json", r"^sp-(a[12]-)?\d{4}$")):
     T, H = ld(tit), ld(hist)
     chaves = sorted((a for a in anos if re.match(rx, a)), key=num, reverse=True)
     l = []

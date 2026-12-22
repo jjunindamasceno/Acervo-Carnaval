@@ -85,7 +85,7 @@ def escolas():
     ult = {}
     for a in anos:
         pref = re.sub(r"\d{4}$", "", a)
-        if pref in ("", "ouro-", "sp-", "sp-a1-"):
+        if pref in ("", "ouro-", "prata-", "sp-", "sp-a1-", "sp-a2-"):
             ult[pref] = a
     out = {}
     for pref, a in ult.items():

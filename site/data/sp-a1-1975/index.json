@@ -13,18 +13,6 @@
    "pagina": "https://www.carnavalpaulistano.com.br/a_carnaval.asp?rg_carnaval=1975",
    "escolas": [
     {
-     "slug": "imperador-do-ipiranga",
-     "nome": "Imperador do Ipiranga",
-     "enredo": "A Escola de Samba Não Desfilou",
-     "carnavalesco": "",
-     "cores": [
-      "#1f4fa8",
-      "#ffffff"
-     ],
-     "capa": null,
-     "ordem": 1
-    },
-    {
      "slug": "tom-maior",
      "nome": "Tom Maior",
      "enredo": "Pirulito que Bate-Bate na Cabeça de um Sonhador",
@@ -61,18 +49,6 @@
      ],
      "capa": null,
      "ordem": 4
-    },
-    {
-     "slug": "academicos-do-peruche",
-     "nome": "Acadêmicos do Peruche",
-     "enredo": "A Escola de Samba Não Desfilou",
-     "carnavalesco": "",
-     "cores": [
-      "#8a8a8a",
-      "#d9d9d9"
-     ],
-     "capa": null,
-     "ordem": 5
     },
     {
      "slug": "academicos-do-tatuape",
@@ -114,7 +90,7 @@
     {
      "slug": "falcao-do-morro-itaquerense",
      "nome": "Falcão do Morro Itaquerense",
-     "enredo": "não disponível",
+     "enredo": "",
      "carnavalesco": "",
      "cores": [
       "#c8102e",

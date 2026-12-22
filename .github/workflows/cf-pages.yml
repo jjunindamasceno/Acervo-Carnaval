@@ -50,6 +50,7 @@ jobs:
           python3 tools/busca.py site
           python3 tools/carnavalescos.py site
           python3 tools/estatisticas.py site
+          python3 tools/junta.py site
           printf '/audio/*\n  Access-Control-Allow-Origin: *\n/*.mp3\n  Content-Type: audio/mpeg\n' > site/_headers
           echo "arquivos: $(find site -type f | wc -l)"
       - name: Publicar

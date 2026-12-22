@@ -1,0 +1,403 @@
+{
+ "ano": 2025,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Série Prata",
+ "nota": "Terceira divisão do carnaval do Rio.",
+ "noites": [
+  {
+   "id": "2025-03-02",
+   "nome": "Domingo, 02/03/2025",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/",
+   "escolas": [
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "No Sertão, Se Onde Tem Sereno, Tem Corujas, Onde Existem Profetas… Tem Chuvas",
+     "carnavalesco": "Thiago Avis",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "Aqualtune: A Inspiração Forjada em Pele Preta",
+     "carnavalesco": "Rodrigo Pacheco",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/renascer-de-jacarepagua/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "feitico-carioca",
+     "nome": "Feitiço Carioca",
+     "enredo": "Griot – Memórias da Carne",
+     "carnavalesco": "Jean Rodrigues",
+     "cores": [
+      "#f28c28",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-barra-da-tijuca",
+     "nome": "Unidos da Barra da Tijuca",
+     "enredo": "Sapucaí – Uma Viagem em Quatro Tempos",
+     "carnavalesco": "Plínio Santtos",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "Asas: Sonho de Muitos, Privilégio de Poucos, Tecnologia de Todos",
+     "carnavalesco": "Rodrigo Meiners",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "As Lambanças de Dois Cabras da Peste, o Testamento, Alguns Tostões e o Livramento da Compadecida",
+     "carnavalesco": "Bruno Rocha, Felipe Santos e Fernando Saol",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2025/unidos-de-lucas/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Teatro Experimental do Negro: Arte, Cultura e Resistência",
+     "carnavalesco": "Sandro Gomes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "Ajeum: Alimento de Corpo e Alma",
+     "carnavalesco": "Artur Paschoa",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "chatuba-de-mesquita",
+     "nome": "Chatuba de Mesquita",
+     "enredo": "Funk-se Quem Quiser",
+     "carnavalesco": "Ricardo Ferreira e Edinaldo Souza (Puff)",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "independente-da-praca-da-bandeira",
+     "nome": "Independente da Praça da Bandeira",
+     "enredo": "Sinfonia Poética Daqueles Que Não Se Deixaram Calar",
+     "carnavalesco": "Walter Guilherme e Ricardo Paulino",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 10
+    }
+   ]
+  },
+  {
+   "id": "2025-03-03",
+   "nome": "Segunda-feira, 03/03/2025",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/",
+   "escolas": [
+    {
+     "slug": "independentes-de-olaria",
+     "nome": "Independentes de Olaria",
+     "enredo": "Vagalume: O Lumiar do Rio Negro",
+     "carnavalesco": "Bruno de Oliveira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "flor-da-mina-do-andarai",
+     "nome": "Flor da Mina do Andaraí",
+     "enredo": "Vento Que Venta Lá, Venta Cá. Salve o Caboclo Ventania",
+     "carnavalesco": "Yuri Nascimento",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "imperio-de-nova-iguacu",
+     "nome": "Império de Nova Iguaçu",
+     "enredo": "O Paraíso Noçokem",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": "img/prata-2025/imperio-de-nova-iguacu/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "flamanguaca",
+     "nome": "Flamanguaça",
+     "enredo": "Coletivo Gazela Negra – O Quilombo Contra o Racismo",
+     "carnavalesco": "Amarildo de Mello",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "Ijexá",
+     "carnavalesco": "Alexandre Gonçalves e Felipe Midass",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "academicos-de-santa-cruz",
+     "nome": "Acadêmicos de Santa Cruz",
+     "enredo": "Os Sagrados Altares Tupiniquins",
+     "carnavalesco": "Cid Carvalho",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/academicos-de-santa-cruz/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Carnaval Para Gringo Ver",
+     "carnavalesco": "André Tabuquine",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/vizinha-faladeira/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "O Menor Espetáculo da Terra",
+     "carnavalesco": "Marcos Paulo",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/academicos-da-rocinha/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "leao-de-nova-iguacu",
+     "nome": "Leão de Nova Iguaçu",
+     "enredo": "O Grande Obá",
+     "carnavalesco": "Amauri Santos e Miro Freitas",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2025/leao-de-nova-iguacu/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "alegria-de-copacabana",
+     "nome": "Alegria de Copacabana",
+     "enredo": "Carnaval, a Alegria de Copacabana",
+     "carnavalesco": "Paulo Machado e Pedro Machado",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/alegria-de-copacabana/capa-enredo.webp",
+     "ordem": 10
+    }
+   ]
+  },
+  {
+   "id": "2025-03-04",
+   "nome": "Terça-feira, 04/03/2025",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2025/resultado/",
+   "escolas": [
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Arrepia Boi da Ilha",
+     "carnavalesco": "Cahe Rodrigues e Ramon Erbiste",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "imperio-da-uva",
+     "nome": "Império da Uva",
+     "enredo": "Abayomis – Boneca Preta do Brasil!… Da Ancestral Referência à Resistência Atual!",
+     "carnavalesco": "Clébio de Freitas",
+     "cores": [
+      "#0b7a3b",
+      "#6b3fa0",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "tubarao-de-mesquita",
+     "nome": "Tubarão de Mesquita",
+     "enredo": "Repense, Reflita, Recicla, Vem na Onda da Sustentabilidade com a Tubarão de Mesquita",
+     "carnavalesco": "Sidney Rocha",
+     "cores": [
+      "#8a8a8a",
+      "#d9d9d9"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "academicos-da-abolicao",
+     "nome": "Acadêmicos da Abolição",
+     "enredo": "Os Reis da Rua",
+     "carnavalesco": "Raquel Faria, Livinha Pessoa e Cristiano Prado",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "alegria-do-vilar",
+     "nome": "Alegria do Vilar",
+     "enredo": "Zé Lourenço: do caldeirão da fé à semeadura da vida",
+     "carnavalesco": "Plínio Santtos",
+     "cores": [
+      "#c8102e",
+      "#f2c200",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Eureka! E Fez-se a Luz!",
+     "carnavalesco": "Flávio Lins",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2025/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "concentra-imperial",
+     "nome": "Concentra Imperial",
+     "enredo": "Quem Me Guia!",
+     "carnavalesco": "Davi Gbanna",
+     "cores": [
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Ebó, Oferendas Para os Deuses",
+     "carnavalesco": "Júnior Pernambucano",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/imperio-da-tijuca/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Àyàn, o Espírito dos Tambores",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/academicos-do-cubango/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "Salve Vovó Maria Joanna Rezadeira! Salve o Jongo da Serrinha! Saravá, Saravá, Saravá!",
+     "carnavalesco": "Caaio Araújo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2025/unidos-da-vila-santa-tereza/capa-enredo.webp",
+     "ordem": 10
+    }
+   ]
+  }
+ ]
+}

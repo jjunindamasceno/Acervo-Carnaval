@@ -23,7 +23,7 @@ DIAS = ["Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-
 def baixa(url, path):
     if os.path.exists(path) and os.path.getsize(path) > 500: return path
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (projeto acadêmico Acervo Carnaval)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "AcervoCarnavalBot/1.0 (projeto academico sem fins lucrativos)"})
         r = urllib.request.urlopen(req, timeout=60)
         if "image" not in r.headers.get("Content-Type", ""): return None
         open(path, "wb").write(r.read()); time.sleep(1); return path
@@ -33,7 +33,7 @@ def baixa(url, path):
 def pagina(url, path):
     if os.path.exists(path) and os.path.getsize(path) > 2000: return open(path, encoding="utf-8", errors="ignore").read()
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (projeto acadêmico Acervo Carnaval)"})
+        req = urllib.request.Request(url, headers={"User-Agent": "AcervoCarnavalBot/1.0 (projeto academico sem fins lucrativos)"})
         h = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "ignore"); open(path, "w").write(h); time.sleep(1); return h
     except Exception: return ""
 

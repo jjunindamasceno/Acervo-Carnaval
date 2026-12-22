@@ -1,0 +1,347 @@
+{
+ "ano": 2020,
+ "competicao": "prata",
+ "fonte": "Galeria do Samba",
+ "grupo": "Grupo Especial da Intendente e Grupo B",
+ "nota": "Terceira divisão do carnaval do Rio, então chamada Grupo Especial da Intendente e Grupo B (hoje, a Série Prata). Foram dois desfiles, com apurações separadas: o Grupo Especial da Intendente (LIESB) e o Grupo B (LIVRES). As campeãs dos dois subiram.",
+ "noites": [
+  {
+   "id": "2020-02-24",
+   "nome": "Segunda-feira, 24/02/2020",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/",
+   "escolas": [
+    {
+     "slug": "independentes-de-olaria",
+     "nome": "Independentes de Olaria",
+     "enredo": "O acólito do Rei - As memórias do Padre Perereca",
+     "carnavalesco": "Marcos Januário",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/independentes-de-olaria/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "passa-regua",
+     "nome": "Passa Régua",
+     "enredo": "Porque sou homem das ruas, filho da noite estrelada",
+     "carnavalesco": "Laerte Gulini",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/passa-regua/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "arranco",
+     "nome": "Arranco",
+     "enredo": "Gueledés, retrato da alma",
+     "carnavalesco": "Júlio Cesar Farias e Luana Rios",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2020/arranco/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-villa-rica",
+     "nome": "Unidos da Villa Rica",
+     "enredo": "Muito prazer, eu sou o samba",
+     "carnavalesco": "Juniel Dias",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200"
+     ],
+     "capa": "img/prata-2020/unidos-da-villa-rica/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "Essa noite vou te deixar no... Sereno",
+     "carnavalesco": "Marcello Portella",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/sereno-de-campo-grande/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "dificil-e-o-nome",
+     "nome": "Difícil é o Nome",
+     "enredo": "As vozes das divindades na proteção dos Ogans",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/dificil-e-o-nome/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "No Saçarico da Intendente, a Vila canta Rosa",
+     "carnavalesco": "Caaio Araujo",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/unidos-da-vila-santa-tereza/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "unidos-do-jacarezinho",
+     "nome": "Unidos do Jacarezinho",
+     "enredo": "Do professor ao sucessor, brilha o passado e o presente Azul e Branco",
+     "carnavalesco": "Flávio Lins",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2020/unidos-do-jacarezinho/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "botafogo-samba-clube",
+     "nome": "Botafogo Samba Clube",
+     "enredo": "Seria injusto não falar de você, Beth Carvalho. Esse é o Botafogo que eu gosto!",
+     "carnavalesco": "Davi Gbanna",
+     "cores": [
+      "#16140f",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/botafogo-samba-clube/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "unidos-da-vila-kennedy",
+     "nome": "Unidos da Vila Kennedy",
+     "enredo": "Um rei à Bangu",
+     "carnavalesco": "Sylvio Cunha",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/unidos-da-vila-kennedy/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "flor-da-mina-do-andarai",
+     "nome": "Flor da Mina do Andaraí",
+     "enredo": "O clamor de Mandela",
+     "carnavalesco": "Fábio Henriques",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#0b7a3b"
+     ],
+     "capa": "img/prata-2020/flor-da-mina-do-andarai/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "uniao-de-jacarepagua",
+     "nome": "União de Jacarepaguá",
+     "enredo": "A brasilidade feita à mão",
+     "carnavalesco": "Lucas Lopes",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/uniao-de-jacarepagua/capa-enredo.webp",
+     "ordem": 12
+    }
+   ]
+  },
+  {
+   "id": "2020-02-25",
+   "nome": "Terça-feira, 25/02/2020",
+   "pdf": null,
+   "pagina": "https://www.galeriadosamba.com.br/carnaval/2020/resultado/",
+   "escolas": [
+    {
+     "slug": "academicos-do-jardim-bangu",
+     "nome": "Acadêmicos do Jardim Bangu",
+     "enredo": "Da mãe África ao filhos do Brasil, a força ancestral que atravessa gerações",
+     "carnavalesco": "Ismael Costa e André Araújo",
+     "cores": [
+      "#0b7a3b",
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/academicos-do-jardim-bangu/capa-enredo.webp",
+     "ordem": 1
+    },
+    {
+     "slug": "arame-de-ricardo",
+     "nome": "Arame de Ricardo",
+     "enredo": "Sou eu quem faz você sambar",
+     "carnavalesco": "Fábio Giampietro",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/arame-de-ricardo/capa-enredo.webp",
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-do-parque-acari",
+     "nome": "União do Parque Acari",
+     "enredo": "No início a criação, o Céu, a Terra e o Mar, com isso a junção cada um com seu par. Viva o amor!",
+     "carnavalesco": "Comissão de Carnaval",
+     "cores": [
+      "#f2c200",
+      "#ffffff",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2020/uniao-do-parque-acari/capa-enredo.webp",
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "O Big Bang Tupiniquim explode na Intendente",
+     "carnavalesco": "Sid Camillo e Walter Guilherme",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2020/unidos-de-lucas/capa-enredo.webp",
+     "ordem": 4
+    },
+    {
+     "slug": "uniao-de-marica",
+     "nome": "União de Maricá",
+     "enredo": "Nos tempos idos",
+     "carnavalesco": "Renato Figueiredo",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2020/uniao-de-marica/capa-enredo.webp",
+     "ordem": 5
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Mãe Gentil, seus filhos clamam por ti!",
+     "carnavalesco": "Adenil Silva",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": "img/prata-2020/tradicao/capa-enredo.webp",
+     "ordem": 6
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Fulô de Maria",
+     "carnavalesco": "Renato Esteves",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/uniao-do-parque-curicica/capa-enredo.webp",
+     "ordem": 7
+    },
+    {
+     "slug": "boca-de-siri",
+     "nome": "Siri de Ramos",
+     "enredo": "Ganga Zumbi, a dinastia de um guerreiro",
+     "carnavalesco": "Mateus Medeiros e Monica Cabull",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/boca-de-siri/capa-enredo.webp",
+     "ordem": 8
+    },
+    {
+     "slug": "em-cima-da-hora",
+     "nome": "Em Cima da Hora",
+     "enredo": "Malandro, o rei da boêmia e o rei da ralé",
+     "carnavalesco": "Marco Antonio Falleiros e Lucas Milato",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/em-cima-da-hora/capa-enredo.webp",
+     "ordem": 9
+    },
+    {
+     "slug": "vizinha-faladeira",
+     "nome": "Vizinha Faladeira",
+     "enredo": "Aqui ou acolá esse é meu lugar!",
+     "carnavalesco": "Guto Carrilho",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/vizinha-faladeira/capa-enredo.webp",
+     "ordem": 10
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "De Roliúde ao Sertão: Luz, câmera e ação!",
+     "carnavalesco": "Leo Jesus",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/academicos-do-engenho-da-rainha/capa-enredo.webp",
+     "ordem": 11
+    },
+    {
+     "slug": "alegria-da-zona-sul",
+     "nome": "Alegria da Zona Sul",
+     "enredo": "Ypanema",
+     "carnavalesco": "André Tabuquine Lane Santana",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/alegria-da-zona-sul/capa-enredo.webp",
+     "ordem": 12
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Pinah, a soberana",
+     "carnavalesco": "Eduardo Minucci e Raí Menezes",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": "img/prata-2020/lins-imperial/capa-enredo.webp",
+     "ordem": 13
+    },
+    {
+     "slug": "imperio-da-uva",
+     "nome": "Império da Uva",
+     "enredo": "Darcy Ribeiro - O homem muito além do seu tempo",
+     "carnavalesco": "Sílvio César Ribeiro",
+     "cores": [
+      "#0b7a3b",
+      "#6b3fa0",
+      "#ffffff"
+     ],
+     "capa": "img/prata-2020/imperio-da-uva/capa-enredo.webp",
+     "ordem": 14
+    }
+   ]
+  }
+ ]
+}
