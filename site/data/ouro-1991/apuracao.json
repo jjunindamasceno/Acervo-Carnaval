@@ -1,0 +1,873 @@
+{
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1991\" (mapa de notas); totais conferidos com a classificação do acervo.",
+ "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1991",
+ "mapaNome": "Wikipédia, mapa de notas",
+ "quesitos": [
+  "Bateria",
+  "Samba-Enredo",
+  "Harmonia",
+  "Evolução",
+  "Enredo",
+  "Conjunto",
+  "Alegorias e Adereços",
+  "Fantasias",
+  "Comissão de Frente",
+  "Mestre-Sala e Porta-Bandeira"
+ ],
+ "curtos": [
+  "Bateria",
+  "Samba",
+  "Harmonia",
+  "Evolução",
+  "Enredo",
+  "Conjunto",
+  "Alegorias",
+  "Fantasias",
+  "Comissão",
+  "MS & PB"
+ ],
+ "desempate": [],
+ "jurados": 3,
+ "regra": "descarte2",
+ "escolas": {
+  "tradicao": {
+   "notas": [
+    [
+     8.0,
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     7.0,
+     7.0
+    ],
+    [
+     6.0,
+     8.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0,
+     9.0
+    ],
+    [
+     9.0,
+     8.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0,
+     7.0
+    ],
+    [
+     7.0,
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0,
+     8.0
+    ],
+    [
+     10.0,
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     8.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    7.0,
+    8.0,
+    10.0,
+    9.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 119.0,
+   "posicao": 1,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "leao-de-nova-iguacu": {
+   "notas": [
+    [
+     10.0,
+     10.0,
+     10.0
+    ],
+    [
+     6.0,
+     8.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0,
+     6.0
+    ],
+    [
+     6.0,
+     6.0,
+     7.0
+    ],
+    [
+     10.0,
+     10.0,
+     6.0
+    ],
+    [
+     10.0,
+     6.0,
+     9.0
+    ],
+    [
+     10.0,
+     6.0,
+     10.0
+    ],
+    [
+     6.0,
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0,
+     6.0
+    ],
+    [
+     10.0,
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    8.0,
+    10.0,
+    6.0,
+    10.0,
+    9.0,
+    10.0,
+    10.0,
+    10.0,
+    10.0
+   ],
+   "penalidade": 0.0,
+   "total": 118.0,
+   "posicao": 2,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "unidos-do-jacarezinho": {
+   "notas": [
+    [
+     8.0,
+     9.0,
+     10.0
+    ],
+    [
+     8.0,
+     8.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     9.0,
+     10.0
+    ],
+    [
+     7.0,
+     7.0,
+     9.0
+    ],
+    [
+     8.0,
+     9.0,
+     8.0
+    ],
+    [
+     8.0,
+     9.0,
+     9.0
+    ],
+    [
+     7.0,
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     9.0,
+     9.0
+    ],
+    [
+     7.0,
+     7.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    8.0,
+    8.0,
+    9.0,
+    7.0,
+    8.0,
+    9.0,
+    8.0,
+    9.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 107.0,
+   "posicao": 3,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "unidos-do-cabucu": {
+   "notas": [
+    [
+     9.0,
+     7.0,
+     10.0
+    ],
+    [
+     8.0,
+     7.0,
+     7.0
+    ],
+    [
+     8.0,
+     7.0,
+     6.0
+    ],
+    [
+     6.0,
+     6.0,
+     7.0
+    ],
+    [
+     8.0,
+     8.0,
+     7.0
+    ],
+    [
+     8.0,
+     6.0,
+     8.0
+    ],
+    [
+     9.0,
+     7.0,
+     10.0
+    ],
+    [
+     6.0,
+     8.0,
+     9.0
+    ],
+    [
+     9.0,
+     8.0,
+     6.0
+    ],
+    [
+     8.0,
+     7.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    7.0,
+    7.0,
+    6.0,
+    8.0,
+    8.0,
+    9.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 103.0,
+   "posicao": 4,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "unidos-de-lucas": {
+   "notas": [
+    [
+     9.0,
+     8.0,
+     10.0
+    ],
+    [
+     9.0,
+     9.0,
+     9.0
+    ],
+    [
+     7.0,
+     8.0,
+     7.0
+    ],
+    [
+     6.0,
+     8.0,
+     7.0
+    ],
+    [
+     8.0,
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0,
+     8.0
+    ],
+    [
+     7.0,
+     6.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     7.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    9.0,
+    7.0,
+    7.0,
+    8.0,
+    8.0,
+    7.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 102.0,
+   "posicao": 5,
+   "extras": [
+    20.0,
+    -2.0,
+    5
+   ]
+  },
+  "academicos-do-engenho-da-rainha": {
+   "notas": [
+    [
+     10.0,
+     9.0,
+     10.0
+    ],
+    [
+     7.0,
+     10.0,
+     10.0
+    ],
+    [
+     6.0,
+     6.0,
+     8.0
+    ],
+    [
+     8.0,
+     7.0,
+     6.0
+    ],
+    [
+     7.0,
+     7.0,
+     7.0
+    ],
+    [
+     8.0,
+     8.0,
+     7.0
+    ],
+    [
+     5.0,
+     5.0,
+     8.0
+    ],
+    [
+     8.0,
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0,
+     8.0
+    ],
+    [
+     9.0,
+     6.0,
+     7.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    10.0,
+    6.0,
+    7.0,
+    7.0,
+    8.0,
+    5.0,
+    8.0,
+    8.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 101.0,
+   "posicao": 6,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "arranco": {
+   "notas": [
+    [
+     10.0,
+     8.0,
+     10.0
+    ],
+    [
+     8.0,
+     8.0,
+     8.0
+    ],
+    [
+     6.0,
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     10.0,
+     7.0
+    ],
+    [
+     7.0,
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     9.0,
+     7.0
+    ],
+    [
+     6.0,
+     6.0,
+     7.0
+    ],
+    [
+     7.0,
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     7.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    8.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    6.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 101.0,
+   "posicao": 7,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "imperio-da-tijuca": {
+   "notas": [
+    [
+     8.0,
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     7.0,
+     6.0
+    ],
+    [
+     7.0,
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     7.0,
+     8.0
+    ],
+    [
+     7.0,
+     6.0,
+     8.0
+    ],
+    [
+     7.0,
+     8.0,
+     8.0
+    ],
+    [
+     10.0,
+     8.0,
+     8.0
+    ],
+    [
+     9.0,
+     7.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    8.0,
+    8.0,
+    8.0,
+    7.0,
+    7.0,
+    7.0,
+    7.0,
+    8.0,
+    8.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 101.0,
+   "posicao": 8,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "unidos-da-ponte": {
+   "notas": [
+    [
+     10.0,
+     7.0,
+     10.0
+    ],
+    [
+     8.0,
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     9.0,
+     7.0
+    ],
+    [
+     6.0,
+     5.0,
+     7.0
+    ],
+    [
+     8.0,
+     9.0,
+     6.0
+    ],
+    [
+     7.0,
+     6.0,
+     8.0
+    ],
+    [
+     7.0,
+     7.0,
+     8.0
+    ],
+    [
+     6.0,
+     7.0,
+     7.0
+    ],
+    [
+     8.0,
+     10.0,
+     6.0
+    ],
+    [
+     8.0,
+     7.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    10.0,
+    7.0,
+    7.0,
+    6.0,
+    8.0,
+    7.0,
+    7.0,
+    7.0,
+    8.0,
+    8.0
+   ],
+   "penalidade": 0.0,
+   "total": 100.0,
+   "posicao": 9,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "independentes-de-cordovil": {
+   "notas": [
+    [
+     8.0,
+     7.0,
+     9.0
+    ],
+    [
+     8.0,
+     9.0,
+     9.0
+    ],
+    [
+     6.0,
+     7.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0,
+     5.0
+    ],
+    [
+     7.0,
+     6.0,
+     6.0
+    ],
+    [
+     7.0,
+     6.0,
+     8.0
+    ],
+    [
+     7.0,
+     6.0,
+     6.0
+    ],
+    [
+     5.0,
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     7.0,
+     7.0
+    ],
+    [
+     9.0,
+     7.0,
+     7.0
+    ]
+   ],
+   "totais": [
+    8.0,
+    9.0,
+    7.0,
+    8.0,
+    6.0,
+    7.0,
+    6.0,
+    7.0,
+    7.0,
+    7.0
+   ],
+   "penalidade": 0.0,
+   "total": 97.0,
+   "posicao": 10,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  },
+  "paraiso-do-tuiuti": {
+   "notas": [
+    [
+     9.0,
+     7.0,
+     9.0
+    ],
+    [
+     7.0,
+     10.0,
+     10.0
+    ],
+    [
+     7.0,
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     7.0,
+     5.0
+    ],
+    [
+     7.0,
+     6.0,
+     6.0
+    ],
+    [
+     7.0,
+     6.0,
+     7.0
+    ],
+    [
+     5.0,
+     5.0,
+     8.0
+    ],
+    [
+     5.0,
+     7.0,
+     7.0
+    ],
+    [
+     7.0,
+     8.0,
+     7.0
+    ],
+    [
+     6.0,
+     5.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    9.0,
+    10.0,
+    7.0,
+    7.0,
+    6.0,
+    7.0,
+    5.0,
+    7.0,
+    7.0,
+    6.0
+   ],
+   "penalidade": 0.0,
+   "total": 96.0,
+   "posicao": 11,
+   "extras": [
+    20.0,
+    0.0,
+    5
+   ]
+  }
+ },
+ "nomes": {
+  "tradicao": "Tradição",
+  "leao-de-nova-iguacu": "Leão de Nova Iguaçu",
+  "unidos-do-jacarezinho": "Unidos do Jacarezinho",
+  "unidos-do-cabucu": "Unidos do Cabuçu",
+  "unidos-de-lucas": "Unidos de Lucas",
+  "academicos-do-engenho-da-rainha": "Acadêmicos do Engenho da Rainha",
+  "arranco": "Arranco",
+  "imperio-da-tijuca": "Império da Tijuca",
+  "unidos-da-ponte": "Unidos da Ponte",
+  "independentes-de-cordovil": "Independentes de Cordovil",
+  "paraiso-do-tuiuti": "Paraíso do Tuiuti"
+ },
+ "extras": [
+  "Bonificações",
+  "Penalizações",
+  "Diferença entre fontes"
+ ],
+ "rebaixadas": [],
+ "desempateTexto": {
+  "academicos-do-engenho-da-rainha": "Bateria e Samba-Enredo",
+  "arranco": "Bateria e Samba-Enredo",
+  "imperio-da-tijuca": "Bateria"
+ },
+ "nota": "A Galeria do Samba, usada na classificação do acervo, registra 5 pontos a mais do que o mapa da Wikipédia para todas as escolas. A diferença é igual para todas e não muda a classificação."
+}

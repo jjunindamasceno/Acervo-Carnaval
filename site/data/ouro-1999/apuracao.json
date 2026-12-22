@@ -1,0 +1,594 @@
+{
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1999\" (mapa de notas); totais conferidos com a classificação do acervo.",
+ "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1999",
+ "mapaNome": "Wikipédia, mapa de notas",
+ "quesitos": [
+  "Mestre-Sala e Porta-Bandeira",
+  "Comissão de Frente",
+  "Fantasias",
+  "Alegorias e Adereços",
+  "Enredo",
+  "Evolução",
+  "Harmonia",
+  "Samba-Enredo",
+  "Bateria"
+ ],
+ "curtos": [
+  "MS & PB",
+  "Comissão",
+  "Fantasias",
+  "Alegorias",
+  "Enredo",
+  "Evolução",
+  "Harmonia",
+  "Samba",
+  "Bateria"
+ ],
+ "desempate": [],
+ "jurados": 1,
+ "regra": "soma",
+ "escolas": {
+  "unidos-da-tijuca": {
+   "notas": [
+    [
+     20.0
+    ],
+    [
+     20.0
+    ],
+    [
+     20.0
+    ],
+    [
+     20.0
+    ],
+    [
+     20.0
+    ],
+    [
+     20.0
+    ],
+    [
+     20.0
+    ],
+    [
+     20.0
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 180.0,
+   "posicao": 1,
+   "extras": [
+    0.0
+   ]
+  },
+  "porto-da-pedra": {
+   "notas": [
+    [
+     20.0
+    ],
+    [
+     19.0
+    ],
+    [
+     19.0
+    ],
+    [
+     19.5
+    ],
+    [
+     19.5
+    ],
+    [
+     19.0
+    ],
+    [
+     19.0
+    ],
+    [
+     18.0
+    ],
+    [
+     19.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    19.0,
+    19.0,
+    19.5,
+    19.5,
+    19.0,
+    19.0,
+    18.0,
+    19.0
+   ],
+   "penalidade": 0.0,
+   "total": 172.0,
+   "posicao": 2,
+   "extras": [
+    0.0
+   ]
+  },
+  "estacio-de-sa": {
+   "notas": [
+    [
+     18.0
+    ],
+    [
+     17.5
+    ],
+    [
+     18.0
+    ],
+    [
+     16.5
+    ],
+    [
+     18.5
+    ],
+    [
+     19.0
+    ],
+    [
+     19.5
+    ],
+    [
+     19.0
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    18.0,
+    17.5,
+    18.0,
+    16.5,
+    18.5,
+    19.0,
+    19.5,
+    19.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 166.0,
+   "posicao": 3,
+   "extras": [
+    0.0
+   ]
+  },
+  "academicos-de-santa-cruz": {
+   "notas": [
+    [
+     19.0
+    ],
+    [
+     16.0
+    ],
+    [
+     17.5
+    ],
+    [
+     18.0
+    ],
+    [
+     16.0
+    ],
+    [
+     18.5
+    ],
+    [
+     18.5
+    ],
+    [
+     18.5
+    ],
+    [
+     20.0
+    ]
+   ],
+   "totais": [
+    19.0,
+    16.0,
+    17.5,
+    18.0,
+    16.0,
+    18.5,
+    18.5,
+    18.5,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 162.0,
+   "posicao": 4,
+   "extras": [
+    0.0
+   ]
+  },
+  "unidos-do-jacarezinho": {
+   "notas": [
+    [
+     18.5
+    ],
+    [
+     17.5
+    ],
+    [
+     16.0
+    ],
+    [
+     16.5
+    ],
+    [
+     16.0
+    ],
+    [
+     18.0
+    ],
+    [
+     18.5
+    ],
+    [
+     17.0
+    ],
+    [
+     18.0
+    ]
+   ],
+   "totais": [
+    18.5,
+    17.5,
+    16.0,
+    16.5,
+    16.0,
+    18.0,
+    18.5,
+    17.0,
+    18.0
+   ],
+   "penalidade": 0.0,
+   "total": 155.5,
+   "posicao": 5,
+   "extras": [
+    0.0
+   ],
+   "ajuste": -0.5
+  },
+  "em-cima-da-hora": {
+   "notas": [
+    [
+     18.0
+    ],
+    [
+     16.5
+    ],
+    [
+     16.0
+    ],
+    [
+     15.5
+    ],
+    [
+     16.0
+    ],
+    [
+     18.0
+    ],
+    [
+     18.0
+    ],
+    [
+     18.0
+    ],
+    [
+     18.0
+    ]
+   ],
+   "totais": [
+    18.0,
+    16.5,
+    16.0,
+    15.5,
+    16.0,
+    18.0,
+    18.0,
+    18.0,
+    18.0
+   ],
+   "penalidade": 0.0,
+   "total": 152.0,
+   "posicao": 6,
+   "extras": [
+    -2.0
+   ]
+  },
+  "unidos-do-cabucu": {
+   "notas": [
+    [
+     18.5
+    ],
+    [
+     16.5
+    ],
+    [
+     14.5
+    ],
+    [
+     15.0
+    ],
+    [
+     15.0
+    ],
+    [
+     16.0
+    ],
+    [
+     17.5
+    ],
+    [
+     18.0
+    ],
+    [
+     18.0
+    ]
+   ],
+   "totais": [
+    18.5,
+    16.5,
+    14.5,
+    15.0,
+    15.0,
+    16.0,
+    17.5,
+    18.0,
+    18.0
+   ],
+   "penalidade": 0.0,
+   "total": 149.0,
+   "posicao": 7,
+   "extras": [
+    0.0
+   ]
+  },
+  "academicos-do-cubango": {
+   "notas": [
+    [
+     18.0
+    ],
+    [
+     17.5
+    ],
+    [
+     15.0
+    ],
+    [
+     16.0
+    ],
+    [
+     14.5
+    ],
+    [
+     15.5
+    ],
+    [
+     16.0
+    ],
+    [
+     16.0
+    ],
+    [
+     16.0
+    ]
+   ],
+   "totais": [
+    18.0,
+    17.5,
+    15.0,
+    16.0,
+    14.5,
+    15.5,
+    16.0,
+    16.0,
+    16.0
+   ],
+   "penalidade": 0.0,
+   "total": 144.0,
+   "posicao": 8,
+   "extras": [
+    0.0
+   ],
+   "ajuste": -0.5
+  },
+  "imperio-da-tijuca": {
+   "notas": [
+    [
+     18.5
+    ],
+    [
+     17.0
+    ],
+    [
+     15.5
+    ],
+    [
+     14.0
+    ],
+    [
+     14.0
+    ],
+    [
+     15.5
+    ],
+    [
+     16.0
+    ],
+    [
+     15.0
+    ],
+    [
+     17.0
+    ]
+   ],
+   "totais": [
+    18.5,
+    17.0,
+    15.5,
+    14.0,
+    14.0,
+    15.5,
+    16.0,
+    15.0,
+    17.0
+   ],
+   "penalidade": 0.0,
+   "total": 142.0,
+   "posicao": 9,
+   "extras": [
+    0.0
+   ],
+   "ajuste": -0.5
+  },
+  "unidos-da-ponte": {
+   "notas": [
+    [
+     18.0
+    ],
+    [
+     17.5
+    ],
+    [
+     15.5
+    ],
+    [
+     14.5
+    ],
+    [
+     14.0
+    ],
+    [
+     14.5
+    ],
+    [
+     16.0
+    ],
+    [
+     15.5
+    ],
+    [
+     16.0
+    ]
+   ],
+   "totais": [
+    18.0,
+    17.5,
+    15.5,
+    14.5,
+    14.0,
+    14.5,
+    16.0,
+    15.5,
+    16.0
+   ],
+   "penalidade": 0.0,
+   "total": 141.5,
+   "posicao": 10,
+   "extras": [
+    0.0
+   ]
+  },
+  "unidos-da-villa-rica": {
+   "notas": [
+    [
+     16.5
+    ],
+    [
+     16.0
+    ],
+    [
+     14.0
+    ],
+    [
+     14.0
+    ],
+    [
+     15.0
+    ],
+    [
+     15.0
+    ],
+    [
+     16.0
+    ],
+    [
+     15.0
+    ],
+    [
+     16.5
+    ]
+   ],
+   "totais": [
+    16.5,
+    16.0,
+    14.0,
+    14.0,
+    15.0,
+    15.0,
+    16.0,
+    15.0,
+    16.5
+   ],
+   "penalidade": 0.0,
+   "total": 136.0,
+   "posicao": 11,
+   "extras": [
+    -2.0
+   ]
+  }
+ },
+ "nomes": {
+  "unidos-da-tijuca": "Unidos da Tijuca",
+  "porto-da-pedra": "Unidos do Porto da Pedra",
+  "estacio-de-sa": "Estácio de Sá",
+  "academicos-de-santa-cruz": "Acadêmicos de Santa Cruz",
+  "unidos-do-jacarezinho": "Unidos do Jacarezinho",
+  "em-cima-da-hora": "Em Cima da Hora",
+  "unidos-do-cabucu": "Unidos do Cabuçu",
+  "academicos-do-cubango": "Acadêmicos do Cubango",
+  "imperio-da-tijuca": "Império da Tijuca",
+  "unidos-da-ponte": "Unidos da Ponte",
+  "unidos-da-villa-rica": "Unidos da Villa Rica"
+ },
+ "soTotais": true,
+ "maximos": [
+  20,
+  20,
+  20,
+  20,
+  20,
+  20,
+  20,
+  20,
+  20
+ ],
+ "extras": [
+  "Penalizações"
+ ],
+ "rebaixadas": [],
+ "nota": "A fonte só publica a soma de cada quesito, sem a nota de cada julgador.",
+ "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos do Jacarezinho, Império da Tijuca, Acadêmicos do Cubango. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
+}

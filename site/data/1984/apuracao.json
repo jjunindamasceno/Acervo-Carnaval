@@ -1,5 +1,5 @@
 {
- "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1984\" (mapa de notas por julgador, seção Grupo 1 A); totais conferidos com a classificação do acervo.",
+ "_fonte": "Notas: Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 1984\" (mapa de notas); totais conferidos com a classificação do acervo.",
  "mapa": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_1984",
  "mapaNome": "Wikipédia, mapa de notas",
  "quesitos": [
@@ -26,21 +26,73 @@
   "MS & PB",
   "Alegorias"
  ],
- "desempate": [
-  9,
-  8,
-  7,
-  6,
-  5,
-  4,
-  3,
-  2,
-  1,
-  0
- ],
+ "desempate": [],
  "jurados": 2,
  "regra": "soma",
  "escolas": {
+  "mangueira": {
+   "notas": [
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ]
+   ],
+   "totais": [
+    20.0,
+    20.0,
+    20.0,
+    20.0,
+    19.0,
+    20.0,
+    20.0,
+    19.0,
+    20.0,
+    20.0
+   ],
+   "penalidade": 0.0,
+   "total": 208.0,
+   "posicao": 1,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
   "portela": {
    "notas": [
     [
@@ -167,6 +219,69 @@
     5.0
    ]
   },
+  "mocidade": {
+   "notas": [
+    [
+     5.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     10.0,
+     9.0
+    ]
+   ],
+   "totais": [
+    15.0,
+    20.0,
+    20.0,
+    19.0,
+    19.0,
+    20.0,
+    20.0,
+    20.0,
+    19.0,
+    19.0
+   ],
+   "penalidade": 0.0,
+   "total": 201.0,
+   "posicao": 2,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
   "caprichosos-de-pilares": {
    "notas": [
     [
@@ -221,6 +336,69 @@
     20.0,
     19.0,
     18.0
+   ],
+   "penalidade": 0.0,
+   "total": 193.0,
+   "posicao": 3,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "beija-flor": {
+   "notas": [
+    [
+     8.0,
+     10.0
+    ],
+    [
+     9.0,
+     6.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     8.0,
+     10.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     9.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    18.0,
+    15.0,
+    20.0,
+    20.0,
+    18.0,
+    18.0,
+    18.0,
+    19.0,
+    20.0,
+    17.0
    ],
    "penalidade": 0.0,
    "total": 193.0,
@@ -293,6 +471,69 @@
     5.0
    ]
   },
+  "imperatriz-leopoldinense": {
+   "notas": [
+    [
+     10.0,
+     9.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     8.0,
+     10.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     8.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    19.0,
+    19.0,
+    18.0,
+    19.0,
+    16.0,
+    16.0,
+    16.0,
+    20.0,
+    20.0,
+    16.0
+   ],
+   "penalidade": 0.0,
+   "total": 189.0,
+   "posicao": 4,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
   "uniao-da-ilha": {
    "notas": [
     [
@@ -356,6 +597,132 @@
     5.0
    ]
   },
+  "vila-isabel": {
+   "notas": [
+    [
+     8.0,
+     8.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     6.0,
+     9.0
+    ],
+    [
+     8.0,
+     9.0
+    ],
+    [
+     9.0,
+     8.0
+    ],
+    [
+     9.0,
+     10.0
+    ],
+    [
+     10.0,
+     10.0
+    ],
+    [
+     7.0,
+     8.0
+    ]
+   ],
+   "totais": [
+    16.0,
+    19.0,
+    16.0,
+    19.0,
+    15.0,
+    17.0,
+    17.0,
+    19.0,
+    20.0,
+    15.0
+   ],
+   "penalidade": 0.0,
+   "total": 183.0,
+   "posicao": 5,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "estacio-de-sa": {
+   "notas": [
+    [
+     8.0,
+     8.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     9.0,
+     8.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     10.0,
+     8.0
+    ],
+    [
+     8.0,
+     8.0
+    ],
+    [
+     5.0,
+     8.0
+    ],
+    [
+     10.0,
+     9.0
+    ],
+    [
+     7.0,
+     7.0
+    ]
+   ],
+   "totais": [
+    16.0,
+    18.0,
+    18.0,
+    17.0,
+    14.0,
+    18.0,
+    16.0,
+    13.0,
+    19.0,
+    14.0
+   ],
+   "penalidade": 0.0,
+   "total": 173.0,
+   "posicao": 6,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
   "imperio-da-tijuca": {
    "notas": [
     [
@@ -414,6 +781,69 @@
    "penalidade": 0.0,
    "total": 157.0,
    "posicao": 6,
+   "extras": [
+    5.0,
+    5.0
+   ]
+  },
+  "unidos-da-ponte": {
+   "notas": [
+    [
+     7.0,
+     10.0
+    ],
+    [
+     9.0,
+     6.0
+    ],
+    [
+     7.0,
+     8.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     6.0,
+     8.0
+    ],
+    [
+     7.0,
+     7.0
+    ],
+    [
+     8.0,
+     7.0
+    ],
+    [
+     8.0,
+     10.0
+    ],
+    [
+     9.0,
+     9.0
+    ],
+    [
+     7.0,
+     7.0
+    ]
+   ],
+   "totais": [
+    17.0,
+    15.0,
+    15.0,
+    18.0,
+    14.0,
+    14.0,
+    15.0,
+    18.0,
+    18.0,
+    14.0
+   ],
+   "penalidade": 0.0,
+   "total": 168.0,
+   "posicao": 7,
    "extras": [
     5.0,
     5.0
@@ -485,12 +915,19 @@
   }
  },
  "nomes": {
+  "mangueira": "Estação Primeira de Mangueira",
   "portela": "Portela",
   "imperio-serrano": "Império Serrano",
+  "mocidade": "Mocidade Independente de Padre Miguel",
   "caprichosos-de-pilares": "Caprichosos de Pilares",
+  "beija-flor": "Beija-Flor de Nilópolis",
   "salgueiro": "Acadêmicos do Salgueiro",
+  "imperatriz-leopoldinense": "Imperatriz Leopoldinense",
   "uniao-da-ilha": "União da Ilha do Governador",
+  "vila-isabel": "Unidos de Vila Isabel",
+  "estacio-de-sa": "Estácio de Sá",
   "imperio-da-tijuca": "Império da Tijuca",
+  "unidos-da-ponte": "Unidos da Ponte",
   "unidos-da-tijuca": "Unidos da Tijuca"
  },
  "extras": [
@@ -498,5 +935,11 @@
   "Concentração e início de desfile"
  ],
  "rebaixadas": [],
+ "porDia": true,
+ "campeas": [
+  "portela",
+  "mangueira"
+ ],
+ "nota": "Em 1984 cada dia teve julgamento e campeã próprios: Portela no domingo e Mangueira na segunda-feira. Por isso as colocações aparecem em dobro.",
  "notaAjuste": "A soma das notas publicadas no mapa não fecha com o resultado oficial para Unidos da Tijuca. A diferença aparece na coluna “Ajuste”: pode ser penalidade ou correção não detalhada no mapa, ou erro de transcrição na fonte."
 }
