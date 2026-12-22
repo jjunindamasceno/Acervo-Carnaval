@@ -1,7 +1,198 @@
 {
- "_fonte": "Liga RJ; endereço divulgado pelo Galeria do Samba, “Liga-RJ divulga as justificativas dos jurados da Série Ouro”",
- "pagina": "https://ligarj.com.br/justificacarnaval2025ligarj/",
- "paginaNome": "Justificativas no site da Liga RJ",
- "_nota": "A Liga RJ divulgou as justificativas dos julgadores deste ano em página própria. O acervo ainda não conseguiu conferir os arquivos um a um; o botão leva à página oficial.",
- "quesitos": []
+ "_fonte": "Liga RJ – Justificativas dos julgadores, página “Memória 2025”",
+ "entidade": "Liga RJ",
+ "pagina": "https://ligarj.com.br/memoria/2025",
+ "paginaNome": "Memória 2025 no site da Liga RJ",
+ "_nota": "A página em que a Liga RJ divulgou as justificativas de 2025 saiu do ar. O site atual da liga publica os nomes dos julgadores de cada quesito, mas ainda sem os arquivos.",
+ "quesitos": [
+  {
+   "nome": "Comissão de Frente",
+   "jurados": [
+    {
+     "nome": "Simone de Alencar",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Fernando Gomes",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Luciano Arruda",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Flávio Freire Xavier",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Bateria",
+   "jurados": [
+    {
+     "nome": "Fernanda Gonçalves",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Paulo Cesar Correa",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Jorge Luiz Gomes",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Ricardo Oliveira",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Mestre-Sala e Porta-Bandeira",
+   "jurados": [
+    {
+     "nome": "Marta Lopes Duarte",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Simone de Lima Machado",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Elizeu de Miranda Correa",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Thiago Willian Lima",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Alegorias e Adereços",
+   "jurados": [
+    {
+     "nome": "Camila Mendonça",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Sérvolo Jorge Alves",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Renato Costa",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Ana Maria Bottoni",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Harmonia",
+   "jurados": [
+    {
+     "nome": "Cristina Alves",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Jorge Antônio Carvalho",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Alexandre Magalhães",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Paulo Roberto Fidelis",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Fantasias",
+   "jurados": [
+    {
+     "nome": "Izabella Nobre",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Luciano Moreira",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Adrian Silveira Nunes",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Anderson Ferreira",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Enredo",
+   "jurados": [
+    {
+     "nome": "Ana Aparecida Ribeiro",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Clécia dos Reis Oliveira",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Cláudia Quelhas",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Fabrício Herberth",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Evolução",
+   "jurados": [
+    {
+     "nome": "Leandro Ferreira",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Matheus Abreu",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Jaqueline Rodrigues",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Talita Veloso",
+     "indisponivel": "np"
+    }
+   ]
+  },
+  {
+   "nome": "Samba-Enredo",
+   "jurados": [
+    {
+     "nome": "Jair Silva",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Vinicius Cesar",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Bárbara Siqueira",
+     "indisponivel": "np"
+    },
+    {
+     "nome": "Renato Vazquez",
+     "indisponivel": "np"
+    }
+   ]
+  }
+ ]
 }

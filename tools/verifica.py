@@ -73,8 +73,9 @@ def urls_dos_dados(site):
     onde = {}
     def anda(o, f):
         if isinstance(o, dict):
+            if o.get("indisponivel"): return  # já aparece no site como fora do ar
             for k, v in o.items():
-                if k != "pesquisa": anda(v, f)
+                if k not in ("pesquisa", "arquivosOriginais"): anda(v, f)
         elif isinstance(o, list):
             for v in o: anda(v, f)
         elif isinstance(o, str) and re.fullmatch(r"https?://\S+", o.strip()):
@@ -89,6 +90,9 @@ def testa(u):
         req = urllib.request.Request(u, method=metodo, headers={"User-Agent": UA, **({"Range": "bytes=0-1023"} if metodo == "GET" else {})})
         try:
             with urllib.request.urlopen(req, timeout=12) as r:
+                if urlsplit(u).path.lower().endswith(".pdf") and "text/html" in (r.headers.get("Content-Type") or ""):
+                    if metodo == "HEAD": continue
+                    return "não é PDF"  # o endereço responde, mas com uma página (arquivo retirado ou domínio com outro dono)
                 return r.status
         except urllib.error.HTTPError as e:
             if metodo == "HEAD" and e.code in (400, 403, 405, 406, 429, 500, 501, 503): continue
@@ -112,8 +116,8 @@ def verifica_links(site, por_site=3):
     with cf.ThreadPoolExecutor(max_workers=24) as ex:
         for u, st in ex.map(um, sorted(onde)):
             res[u] = st
-    quebrados = [(u, s) for u, s in res.items() if s in (404, 410, "dns")]
-    avisos = [(u, s) for u, s in res.items() if s not in (404, 410, "dns") and not (isinstance(s, int) and s < 400)]
+    quebrados = [(u, s) for u, s in res.items() if s in (404, 410, "dns", "não é PDF")]
+    avisos = [(u, s) for u, s in res.items() if s not in (404, 410, "dns", "não é PDF") and not (isinstance(s, int) and s < 400)]
     return onde, res, quebrados, avisos
 
 

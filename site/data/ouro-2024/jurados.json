@@ -1,0 +1,990 @@
+{
+ "_fonte": "Liga RJ – Justificativas dos julgadores, página “Memória 2024”",
+ "entidade": "Liga RJ",
+ "pagina": "https://ligarj.com.br/memoria/2024",
+ "paginaNome": "Memória 2024 no site da Liga RJ",
+ "umaPagina": true,
+ "quesitos": [
+  {
+   "nome": "Comissão de Frente",
+   "jurados": [
+    {
+     "nome": "Simone Alencar",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO1_SIMONE_ALENCAR.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Fernando Gomes",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO2-FERNANDO_GOMES.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Fabio Canejo",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO3-FABIO_CANEJO.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Flavio Xavier",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/COMISSAO-MODULO4-FLAVIO_XAVIER.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Bateria",
+   "jurados": [
+    {
+     "nome": "Paulo Cesar Correa",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO1-PAULO_CESAR_CORREA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Ricardo Oliveira",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO2-RICARDO_OLIVEIRA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Rodrigo Braz",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO3-RODRIGO_BRAZ.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Jorge Gomes",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/BATERIA-MODULO4-JORGE_GOMES.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Mestre-Sala e Porta-Bandeira",
+   "jurados": [
+    {
+     "nome": "Thiago Williams",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO1-THIAGO_WILLIAMS.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Simone de Lima",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO2-SIMONE_DE_LIMA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Martha Lopes",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO3-MARTHA_LOPES.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Elizeu Miranda",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/MSPB-MODULO4-ELIZEU_MIRANDA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Alegorias e Adereços",
+   "jurados": [
+    {
+     "nome": "Camila Alves",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO1_CAMILA_ALVES.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Renato Costa",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO2-RENATO_COSTA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Servolo Jorge",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO3_SERVOLO_JORGE.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Ana Maria Carvalho",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ALEGORIAS-MODULO4-ANA_MARIA_CARVALHO.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Harmonia",
+   "jurados": [
+    {
+     "nome": "Alexandre Magalhães",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA_MODULO1_ALEXANDRE_MAGALHAES.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Jair Luiz",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO2-JAIR_LUIZ.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Jorge Carvalho",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO3-JORGE_CARVALHO.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Paulo Roberto",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/HARMONIA-MODULO4-PAULO_ROBERTO.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Fantasias",
+   "jurados": [
+    {
+     "nome": "Anderson Ferreira",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO1-ANDERSON_FERREIRA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Luciano Moreira",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO2-LUCIANO_MOREIRA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Adrian Silveira",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO3-FANTASIA-ADRIAN_SILVEIRA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Izabela",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/FANTASIA-MODULO4-FANTASIA-IZABELA_C.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Enredo",
+   "jurados": [
+    {
+     "nome": "Ana Aparecida Ribeiro",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO_MODULO1-ANA_APARECIDA_RIBEIRO.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Clecia dos Reis",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO2-CLECIA_DOS_REIS.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Talita Cerqueira",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO3-TALITA_CERQUEIRA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Fabricio Silva",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/ENREDO-MODULO4-FABRICIO_SILVA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Evolução",
+   "jurados": [
+    {
+     "nome": "Roberto Araújo",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO1-ROBERTO_ARAUJO.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Jaqueline Rodrigues",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO2-JAQUELINE_RODRIGUES.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Karina Silva",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO3-KARINA_SILVA.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Matheus Vicente",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/EVOLUCAO-MODULO4-MATHEUS_VICENTE.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "nome": "Samba-Enredo",
+   "jurados": [
+    {
+     "nome": "Barbara Passos",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO1-BARBARA_PASSOS.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Vinicius Cesar",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO2-VINICIUS_CESAR.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Renato Vasquez",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO3-RENATO_VASQUEZ.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    },
+    {
+     "nome": "Fernanda Gonçalves",
+     "pdf": "https://cms.ligarj.com.br/wp-content/uploads/2026/07/SAMBAENREDO-MODULO4-FERNANDA_GONCALVES.pdf",
+     "paginas": [
+      [
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      [
+       13,
+       14,
+       15,
+       16,
+       17,
+       18,
+       19,
+       20
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

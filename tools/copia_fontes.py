@@ -89,6 +89,7 @@ def wayback(u):
     return None
 
 
+PERDIDOS = {"lierj.com.br", "www.lierj.com.br"}  # domínio extinto da Lierj, hoje um blog alheio que responde 200 a qualquer endereço
 man, ult = {}, {}
 ANT = os.path.join(os.path.dirname(__file__), "..", "docs", "copias", f"{LOTE}.json")
 antes = json.load(open(ANT)) if os.path.exists(ANT) else {}
@@ -109,6 +110,7 @@ for i, u in enumerate(urls, 1):
     try:
         res = baixa(u, 2 if seguidas.get(host, 0) else 4); seguidas[host] = 0
         if not res[1].strip(): res = None; reg.update(status="vazio", erro="o site devolve um arquivo vazio")
+        elif host in PERDIDOS and not valido(u, res[1]): res = None; reg.update(status="vazio", erro="o domínio mudou de dono e já não serve o arquivo")
     except urllib.error.HTTPError as e:
         reg.update(status=e.code, erro=str(e.reason))
         if e.code in TRANSIT: seguidas[host] = seguidas.get(host, 0) + 1

@@ -3056,21 +3056,21 @@ function pJurados(e) {
   if (!J.quesitos.length) return `
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
   <p class="lead small-lead">${esc(J._nota)}</p>
-  <div class="actions-row"><a class="pill" href="${esc(J.pagina)}" target="_blank" rel="noopener">${ICON.doc} ${esc(J.paginaNome)}</a></div>
+  ${J.pagina ? `<div class="actions-row"><a class="pill" href="${esc(J.pagina)}" target="_blank" rel="noopener">${ICON.doc} ${esc(J.paginaNome)}</a></div>` : ""}
   <p class="source">Fonte: ${esc(J._fonte)}.</p>`;
-  const par = Math.floor((e.ordem - 1) / 2);
+  const par = J.umaPagina ? e.ordem - 1 : Math.floor((e.ordem - 1) / 2), semArq = J.quesitos.every(q => q.jurados.every(j => j.indisponivel));
   return `
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
-  <p class="lead small-lead">As justificativas são manuscritas pelos julgadores e publicadas pela ${esc(J.entidade || "LIESA")}. ${J.quesitos.some(q => q.jurados.some(j => j.paginas)) ? "Cada botão abre o PDF oficial do jurado direto na página desta escola." : "Cada botão abre o PDF oficial do jurado, com as justificativas de todas as escolas na ordem dos desfiles."}${J.quesitos.reduce((n, q) => n + q.jurados.length, 0) < 20 ? " A LIESA só disponibiliza parte das justificativas deste ano." : ""}${J.quesitos.some(q => q.jurados.some(j => j.indisponivel)) ? ` ${J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0)} arquivos deste ano estão ${J.quesitos.some(q => q.jurados.some(j => j.indisponivel === "404")) ? "fora do ar" : "vazios"} no próprio site da ${esc(J.entidade || "LIESA")} e aparecem desativados.` : ""}${J._nota ? ` ${esc(J._nota)}` : ""}</p>
+  <p class="lead small-lead">${semArq && J._nota ? esc(J._nota) : `As justificativas são manuscritas pelos julgadores e publicadas pela ${esc(J.entidade || "LIESA")}. ${J.quesitos.some(q => q.jurados.some(j => j.paginas)) ? "Cada botão abre o PDF oficial do jurado direto na página desta escola." : "Cada botão abre o PDF oficial do jurado, com as justificativas de todas as escolas na ordem dos desfiles."}${J.quesitos.reduce((n, q) => n + q.jurados.length, 0) < 20 ? " A LIESA só disponibiliza parte das justificativas deste ano." : ""}${J.quesitos.some(q => q.jurados.some(j => j.indisponivel)) ? ` ${J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0)} arquivos deste ano estão ${J.quesitos.some(q => q.jurados.some(j => j.indisponivel === "404")) ? "fora do ar" : "vazios"} no próprio site da ${esc(J.entidade || "LIESA")} e aparecem desativados.` : ""}${J._nota ? ` ${esc(J._nota)}` : ""}`}</p>
   <div class="quesitos">
     ${J.quesitos.map(q => `
     <section class="quesito">
       <h3>${esc(q.nome)}</h3>
       <div class="jurados">
-        ${q.jurados.map((j, k) => j.indisponivel ? `<div class="jurado indisp" title="${j.indisponivel === "404" ? "O arquivo saiu do ar" : "O arquivo publicado pela LIESA está vazio"}">
+        ${q.jurados.map((j, k) => j.indisponivel ? `<div class="jurado indisp" title="${j.indisponivel === "np" ? "A liga não publicou o arquivo" : j.indisponivel === "404" ? "O arquivo saiu do ar" : "O arquivo publicado pela LIESA está vazio"}">
           <span class="j-k">Jurado ${k + 1}</span>
           <strong>${esc(j.nome)}</strong>
-          <span class="j-go">${j.indisponivel === "404" ? "Fora do ar no site oficial" : "Arquivo vazio no site da LIESA"}</span>
+          <span class="j-go">${j.indisponivel === "np" ? "Sem arquivo no site da liga" : j.indisponivel === "404" ? "Fora do ar no site oficial" : "Arquivo vazio no site da LIESA"}</span>
         </div>` : `<a class="jurado" href="${j.pdf}${j.paginas ? `#page=${j.paginas[e.noiteIdx][par]}` : ""}" target="_blank" rel="noopener">
           <span class="j-k">Jurado ${k + 1}</span>
           <strong>${esc(j.nome)}</strong>
@@ -3083,7 +3083,7 @@ function pJurados(e) {
     ${J.mapa ? `<a class="pill" href="${J.mapa}" target="_blank" rel="noopener">${ICON.doc} Mapa geral de notas</a>` : ""}
     <a class="pill" href="${J.pagina}" target="_blank" rel="noopener">${esc(J.paginaNome || "Página oficial da LIESA")}</a>
   </div>
-  <p class="source">Fonte: ${esc(J.entidade || "LIESA")} – Justificativas dos julgadores, Carnaval ${anoNum(year)}. Os PDFs abrem no site oficial da ${esc(J.entidade || "LIESA")}.${J.paginaNome ? " Endereços reunidos pelo CARNAVALESCO." : ""}</p>`;
+  <p class="source">Fonte: ${esc(J.entidade || "LIESA")} – Justificativas dos julgadores, Carnaval ${anoNum(year)}. ${semArq ? "" : `Os PDFs abrem no site oficial da ${esc(J.entidade || "LIESA")}.`}${/CARNAVALESCO/.test(J._fonte || "") ? " Endereços reunidos pelo CARNAVALESCO." : ""}</p>`;
 }
 function pPesquisa(e) {
   return `
