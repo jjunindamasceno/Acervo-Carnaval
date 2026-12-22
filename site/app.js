@@ -84,13 +84,11 @@ const toPara = (arr, cls = "") => arr.map((p, i) => { const v = verbetes(p);
 const rotuloFonte = (u, fb) => /wikipedia\.org/.test(u || "") ? "Página na Wikipédia" : /ligasp\.com\.br/.test(u || "") ? "Página na Liga-SP" : /galeriadosamba/.test(u || "") ? "Página no Galeria do Samba" : /liesa\.org\.br/.test(u || "") ? "Página na LIESA" : fb;
 /* livro antigo escaneado (1993–2006): a seção tirada dele tem página; o resto continua vindo da fonte web */
 const livroUrl = (e, page) => e.livro.url && /web\.archive\.org/.test(e.livro.url) ? `${e.livro.url}#page=${page}` : (e.livro.url || e.livro.drive);
-const pdfLink = (esc_, page, label = "PDF original") => esc_.livro && page && (esc_.livro.url || esc_.livro.drive) ? `<a class="pill" href="${livroUrl(esc_, page)}" target="_blank" rel="noopener">${ICON.doc} Livro original · p. ${page}</a>` : esc_.web ? `<a class="pill" href="${esc_.web.atual || esc_.web.escola}" target="_blank" rel="noopener">${ICON.doc} ${rotuloFonte(esc_.web.atual || esc_.web.escola, esc_.web.rotulo || "Página na LIESA")}</a>` :
-  `<a class="pill" href="${esc_.pdf}#page=${page || esc_.paginaInicial}" target="_blank" rel="noopener">${ICON.doc} ${label}${page ? ` · p. ${page}` : ""}</a>`;
 /* a fonte fica recolhida: só a palavra "Fonte"; o toque abre o detalhe */
 const fonteDobra = html => `<details class="fonte-d"><summary>Fonte</summary><p class="source">${html}</p></details>`;
 const source = (e, page, sec) => e.livro && page && !(e.web && sec && e.web.fontes && e.web.fontes[sec]) ?
   `<details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(e.livro.editor || "LIESA")}, <em>${esc(e.livro.titulo || `Livro Abre-Alas ${anoNum(year)}`)}</em>, ${esc(e.nome)}, p. ${page} ${e.livro.digital ? "do PDF" : "do volume escaneado"}. ${esc(e.livro.nota || "")}${e.livro.url || e.livro.drive ? ` <a href="${livroUrl(e, page)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p></details>` : e.web && sec && e.web.fontes && e.web.fontes[sec] ?
-  `<details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(e.web.fontes[sec])}.${e.web.links && e.web.links[sec] ? ` <a href="${esc(e.web.links[sec])}" target="_blank" rel="noopener">Abrir original</a>.` : ""}</p></details>` : e.web ?
+  `<details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(e.web.fontes[sec])}.${e.web.links && e.web.links[sec] ? ` <a href="${esc(e.web.links[sec])}" target="_blank" rel="noopener">Abrir original</a>.` : e.web.atual || e.web.escola ? ` <a href="${esc(e.web.atual || e.web.escola)}" target="_blank" rel="noopener">${rotuloFonte(e.web.atual || e.web.escola, esc(e.web.rotulo || "Página do desfile"))}</a>.` : ""}</p></details>` : e.web ?
   `<details class="fonte-d"><summary>Fonte</summary><p class="source">${e.web.fonte ? esc(e.web.fonte) : `LIESA, <em>Memória – Outros Carnavais ${anoNum(year)}</em>, página da ${esc(e.nomeLivro)}`}. ${esc(e.web.nota || "")} <a href="${e.web.atual || e.web.escola}" target="_blank" rel="noopener">Abrir original</a>.</p></details>` :
   `<details class="fonte-d"><summary>Fonte</summary><p class="source">LIESA, <em>Livro Abre-Alas ${anoNum(year)}</em> – ${esc(e.noiteNome)}, ${esc(e.nomeLivro)}${page ? `, p. ${page} do PDF` : ""}. <a href="${e.pdf}#page=${page || e.paginaInicial}" target="_blank" rel="noopener">Abrir original</a> · <a href="${copiaIA(e.pdf)}#page=${page || e.paginaInicial}" target="_blank" rel="noopener" title="Se o site da LIESA estiver fora do ar">cópia no Internet Archive</a>.</p></details>`;
 /* cópia de segurança do PDF no Internet Archive (Wayback Machine): "2id_" abre a captura mais recente, com o arquivo original */
@@ -2890,7 +2888,7 @@ async function renderSchool(slug, tab, item) {
             ${e.samba.interprete ? `<div><dt>Intérprete</dt><dd>${linkPessoa(e.samba.interprete.replace(/\s*\((participa[çc][ãa]o especial|int[ée]rprete|cantor|puxador)[^)]*\)/gi, ""), "interprete")}${fonteCampo(e, "interprete")}</dd></div>` : ""}
             ${escolaAtiva(((hist || {})[slug] || {}).l) ? `<div><dt>Quadra</dt><dd><a class="quadra" href="${linkQuadra(e.nome, cidadeDoAno().nome)}" target="_blank" rel="noopener">${ICO_PINO} Ver no mapa</a></dd></div>` : ""}
           </dl>
-          <div class="actions acoes-topo">${pdfLink(e, e.paginaInicial, "Livro").replace(/Página n[ao] /, '<span class="pg">$&</span>')}${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Visto" : "Já vi?"}</span></button>`; })() : ""}${assistirHTML(e, year)}</div>
+          <div class="actions acoes-topo">${+anoNum(year) <= ANO_ATUAL && temResultadoAno(year) ? (() => { const v = viDe(slug, year).has(year); return `<button type="button" class="pill vi-des" data-vi-des aria-pressed="${v}">${ICO_OLHO}<span>${v ? "Visto" : "Já vi?"}</span></button>`; })() : ""}${assistirHTML(e, year)}</div>
         </div>
         ${e.fotos.capa ? `<figure class="capa"><img src="${esc(e.fotos.capaM || e.fotos.capa)}" data-full="${esc(e.fotos.capa)}" alt="Arte do enredo “${esc(e.enredo)}”" data-zoom data-cap="${esc(e.enredo)}"></figure>` : e.fotos.pavilhao ? `<span class="logo-disco"><img class="logo bandeira" src="${esc(e.fotos.pavilhaoM || e.fotos.pavilhao)}" data-full="${esc(e.fotos.pavilhao)}" alt="Pavilhão da ${esc(e.nome)} em ${anoNum(year)}" data-zoom data-cap="Pavilhão da ${esc(e.nome)}, Carnaval ${anoNum(year)}"></span>` : e.fotos.escudo ? escudoTopo(e.fotos.escudo, e.nome, escK[e.fotos.escudo], c1) : ""}
       </div>${stripe(cores)}</section>
@@ -3331,7 +3329,7 @@ function pSamba(e) {
   const q = encodeURIComponent(`${e.nome} samba enredo ${anoNum(year)}`);
   const yt = e.links.youtube, sp = e.links.spotify;
   return `
-  <div class="sec-head"><h2>Samba-enredo</h2>${pdfLink(e, e.paginas.samba)}</div>
+  <div class="sec-head"><h2>Samba-enredo</h2></div>
   <div class="samba-wrap">
     <div>
       <div class="lyrics">${s.letra.length ? versosLetra(s.letra).map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>${!s.letra.length && e.web ? colabBox(e, "a letra do samba") : ""}${s.letra.length >= 4 && !s.letra.some(l => !l.trim() || l.includes("\n")) ? `<p class="estrofe-pede">As fontes deste samba não marcam a divisão em estrofes. Conhece a divisão certa? <a href="${linkEnvio(e)}" target="_blank" rel="noopener">Sugira aqui</a>.</p>` : ""}
@@ -3368,13 +3366,13 @@ function pRoteiroTexto(e) {
     else { par = par ? (par.endsWith("-") ? par.slice(0, -1) : par + " ") + t : t; if (/[.!?:]$/.test(t)) fecha(); } });
   fecha();
   return `
-  <div class="sec-head"><h2>Roteiro do desfile</h2>${pdfLink(e, e.paginas.roteiro)}</div>
+  <div class="sec-head"><h2>Roteiro do desfile</h2></div>
   <div class="prose rt-txt">${out.join("")}</div>
   ${source(e, e.paginas.roteiro)}`;
 }
 function pRoteiro(e) {
   return `
-  <div class="sec-head"><h2>Roteiro do desfile</h2>${pdfLink(e, e.paginas.roteiro)}</div>
+  <div class="sec-head"><h2>Roteiro do desfile</h2></div>
   <p class="muted">Pranchas do roteiro como aparecem no livro. Toque para ampliar. A resolução é a do PDF distribuído pela LIESA.</p>
   <div class="gallery">${e.roteiro.map((im, i) => `<figure data-zoom-fig><img loading="lazy" src="${im.src}" alt="Roteiro, prancha ${i + 1}" data-zoom data-cap="Roteiro – prancha ${i + 1}"><figcaption>Prancha ${i + 1}</figcaption></figure>`).join("") || `<p class="empty">Sem pranchas identificadas.</p>`}</div>
   ${source(e, e.paginas.roteiro)}`;
@@ -3383,7 +3381,7 @@ function pFicha(e) {
   const f = e.ficha;
   const box = (t, lines) => lines && lines.length ? `<div class="ficha"><h3>${t}</h3><pre>${esc(lines.join("\n"))}</pre></div>` : "";
   return `
-  <div class="sec-head"><h2>Ficha técnica</h2>${pdfLink(e, e.paginas.bateria)}</div>
+  <div class="sec-head"><h2>Ficha técnica</h2></div>
   <div class="ficha-grid">${box("Bateria", f.bateria)}${box("Harmonia", f.harmonia)}${box("Evolução", f.evolucao)}${box("Conjunto", f.conjunto)}${box("Comissão de frente", f.comissao)}${box("Mestre-sala e porta-bandeira", f.casais)}${box("Informações complementares", f.complementares)}${box("Profissionais da escola", f.profissionais)}</div>
   ${source(e, e.paginas.bateria, "ficha")}`;
 }
@@ -3429,7 +3427,7 @@ function pJurados(e) {
 }
 function pPesquisa(e) {
   return `
-  <div class="sec-head"><h2>Pesquisa e referências</h2>${e.web && e.web.fontes && e.web.fontes.pesquisa ? "" : pdfLink(e, e.paginas.pesquisa)}</div>
+  <div class="sec-head"><h2>Pesquisa e referências</h2></div>
   <div class="ficha"><pre>${esc(e.pesquisa.join("\n")) || "—"}</pre></div>
   ${source(e, e.paginas.pesquisa, "pesquisa")}`;
 }

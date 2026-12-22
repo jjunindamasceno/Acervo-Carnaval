@@ -1308,7 +1308,7 @@ html,body{overflow-x:clip}
 .ins-pi{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:color-mix(in oklch,#2457c5 14%,var(--paper));color:var(--ink)}
 .ins-cx .pill{width:100%;justify-content:center;min-height:46px}
 /* no celular, "Página na Wikipédia" vira só "Wikipédia" para caber no botão */
-@media (max-width:420px){.acoes-topo .pg{display:none}}
+.acoes-topo:empty{display:none}
 .julg{margin:0;display:grid;gap:.7rem}.julg dt{font-weight:600;font-size:.85rem}.julg dd{margin:.1rem 0 0;font-size:.9rem;line-height:1.45;opacity:.85}
 /* ---------- Meu álbum de carnavais ---------- */
 .alb-topo{margin:12px 0 16px}
