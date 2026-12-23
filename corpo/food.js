@@ -92,20 +92,22 @@ export const FOODS=R.split('\n').map((l,id)=>{const[n,a,k,p,u,g,t,c,w]=l.split('
 const KEYS=FOODS.flatMap(f=>[...f.a,norm(f.n)].map(a=>[a,f])).sort((a,b)=>b[0].length-a[0].length);
 const one=w=>w.replace(/aes\b/g,'ao').replace(/oes\b/g,'ao').replace(/([aeiou])s\b/g,'$1');
 // Lê "arroz, feijão e 2 ovos" e devolve os alimentos conhecidos e o que não reconheceu.
-export function parse(txt){
+export function parse(txt,my=[]){
+  const keys=[...my.map(f=>[norm(f.n),f]).sort((a,b)=>b[0].length-a[0].length),...KEYS];
   const got=[],miss=[];
   for(const raw of txt.split(/[,;\n+]|\s(?:e|com)\s/i)){let s=one(norm(raw).replace(/^\d+\s*/,''));if(!s)continue;let hit=0;
-    for(const[a,f]of KEYS){const k=one(a),re=new RegExp('(^| )'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'( |$)');if(re.test(s)){hit=1;s=s.replace(re,' # ');if(!got.includes(f))got.push(f)}}
+    for(const[a,f]of keys){const k=one(a),re=new RegExp('(^| )'+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'( |$)');if(re.test(s)){hit=1;s=s.replace(re,' # ');if(!got.includes(f))got.push(f)}}
     if(!hit)miss.push(raw.trim())}
   return{got,miss}}
 const word=(u,n)=>n<=1?u:u.replace(/^(\S+?)(l|r|m)?(?= |$)/,(m,a,e)=>e==='r'?a+'res':e==='m'?a+'ns':e==='l'?a+'is':a+'s').replace(/ (cheia|rasa|média|médio|pequeno|pequena|grossa|picada)\b/g,' $1s');
-export const say=(f,n)=>`${n===.5?'meia':n%1?Math.floor(n)+' e meia':n} ${word(f.u,n)}`.replace(/^meia (unidade|colher|concha|fatia|xícara|dose|ponta|lata)/,'meia $1').replace(/^meia (?=bife|filé|pedaço|copo|pegador|punhado|quadradinho)/,'meio ').replace(/e meia (?=bifes|filés|pedaços|copos|pegadores|punhados|quadradinhos)/,'e meio ');
+export const say=(f,n)=>`${n===.5?'meia':n%1?Math.floor(n)+' e meia':n} ${word(f.u,n)}`.replace(/^meia (unidade|colher|concha|fatia|xícara|dose|ponta|lata)/,'meia $1').replace(/^meia (?=bife|filé|pedaço|copo|pote|pegador|punhado|quadradinho)/,'meio ').replace(/e meia (?=bifes|filés|pedaços|copos|potes|pegadores|punhados|quadradinhos)/,'e meio ');
 // Teto por refeição, em medidas, para o que é fácil exagerar.
 const MAX={'Arroz branco':8,'Arroz integral':8,'Macarrão':3,'Purê de batata':4,'Mandioca':5,'Farofa':2,'Farinha de mandioca':2,'Tapioca':4,'Cuscuz de milho':6,'Polenta ou angu':5,'Pão francês':1,'Pão integral':3,'Pão de forma':2,'Aveia':4,'Granola':3,'Ovo':3,'Ovo frito':2,'Queijo branco':3,'Queijo amarelo':2,'Presunto ou peito de peru':3,'Leite':1,'Iogurte natural':1,'Whey':3,'Carne gorda ou churrasco':2,'Feijoada':1};
 /* Monta o prato: metade do que importa é proteína suficiente e muita verdura; o resto cabe nas calorias da refeição. */
+export const stepOf=f=>/unidade|fatia/.test(f.u)||/^Ovo/.test(f.n)?1:'pel'.includes(f.t)?.5:1;
 export function plate(foods,kcal,prot){
   const by=t=>foods.filter(f=>f.t===t),out=new Map(),put=(f,g)=>out.set(f,Math.max(0,g));
-  const step=f=>/unidade|fatia/.test(f.u)||/^Ovo/.test(f.n)?1:'pel'.includes(f.t)?.5:1,cap=f=>MAX[f.n]??99;
+  const step=stepOf,cap=f=>MAX[f.n]??99;
   by('v').forEach(f=>put(f,(by('v').length>1?80:120)));by('f').slice(0,1).forEach(f=>put(f,f.g));by('f').slice(1).forEach(f=>put(f,0));
   by('g').forEach((f,i)=>put(f,i?0:f.g*(f.k<200?2:1)));by('x').forEach(f=>put(f,f.c==='a'?f.g:0));by('z').forEach(f=>put(f,f.g));
   const sum=(k='k')=>[...out].reduce((s,[f,g])=>s+g*f[k]/100,0);
@@ -117,3 +119,8 @@ export function plate(foods,kcal,prot){
   // o arredondamento não pode estourar a refeição: corta primeiro da energia
   for(let i=0;i<20&&rows.reduce((s,r)=>s+r.k,0)>kcal*1.08;i++){const r=rows.filter(r=>r.f.t==='e'&&r.n>1).sort((a,b)=>b.k-a.k)[0]||rows.filter(r=>r.f.t==='p'&&r.n>1).sort((a,b)=>b.k-a.k)[0];if(!r)break;r.n-=step(r.f);r.g=r.n*r.f.g;r.k=r.g*r.f.k/100;r.p=r.g*r.f.p/100}
   return{rows,k:rows.reduce((s,r)=>s+r.k,0),p:rows.reduce((s,r)=>s+r.p,0),noP:!P.length&&!L.length,noV:!by('v').length}}
+
+// Alimento cadastrado pela pessoa: a cor sai do papel e da concentração de proteína e calorias.
+export function custom({n,u,g,k,p,t}){
+  const c=t==='x'?'r':t==='v'||t==='f'||t==='l'?'b':t==='p'?(p*4/Math.max(k,1)>=.28?'b':'a'):t==='e'?(k<=130?'b':'a'):'a';
+  return{n,u,g,k,p,t,c,my:1,a:[norm(n)],w:{b:'Cadastrado por você.',a:'Cadastrado por você. Fácil de passar da conta.',r:'Cadastrado por você como doce, fritura ou ultraprocessado.'}[c]}}
