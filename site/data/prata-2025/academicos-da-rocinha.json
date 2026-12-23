@@ -16,9 +16,25 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
- "justificativa": [],
- "pesquisa": [],
+ "sinopse": [
+  "Respeitável público!\nÀ frente, o grilo falante anunciou:\nPreparem suas lupas, óculos ou binóculos\nHoje tem alegria, o menor circo da terra chegou!",
+  "Num canteirinho, bem no alto da Rocinha\nUma linha pequenina coloria o matagal\nIluminada e bastante barulhenta\nEra linda a caravana que chegava no local",
+  "Uma trupe irreverente animando toda a gente\nDespertando a emoção\nO louva-a-deus que é um grande ilusionista\nProvoca borboletas na barriga\nCom seu truque de transformação\nE vem chegando o besouro que é uma fera\nA abelha amazona e o domador zangão",
+  "Estripulias, travessura e palhaçada\nA joaninha enfeitada alegrando a multidão\nEstica a corda que o piolho vem na boa\nSe equilibrando entre as folhas\nPra plateia delirar",
+  "Rufam os tambores das cigarras barulhentas\nA banda toca mais lenta pois a tensão está no ar\nMas fique calmo, não se afobe, que a cigana mariposa garantiu\na nossa noite vai ser espetacular",
+  "Os malabares em umas centenas de patas se equilibram\nE a minhoca contorcionista pronta para impressionar\nTem a aranha que esticou a sua teia\nCosturando na clareira nossa lona ao luar",
+  "Tucandeira cospe fogo minha gente\nA lagarta atira farpa na perfeita precisão\nSe esconde o bicho imitando a natureza\nO piolho se equilibra e mantém nossa atenção\nOs vagalumes coloridos pirilampos\nSe espalhando pelo campo mais parece um céu no chão",
+  "Chegou a hora de encerrar com alegria\nEssa nossa fantasia, faz de conta que é real\nNão fique triste, vou partir, seguir em frente\nDeixar outro canteiro contente com minha trupe surreal",
+  "Quem sabe um dia eu não volto na Rocinha\nPara contar a todo mundo que nosso circo virou carnaval\nEm revoada abro as asas e vou embora porque já passou da hora e eu já vou me despedir\nAlço voo, não demoro, já é hora\nNovo destino, rumo agora, “lá vou eu, Sapucaí!”"
+ ],
+ "justificativa": [
+  "Para o carnaval de 2025, o G.R.E.S. Acadêmicos da Rocinha apresentará o enredo “O Menor Espetáculo da Terra”, uma grande homenagem ao mágico mundo do Circo e seus fascinantes personagens. Se os cortejos de cores e formas da Sapucaí ganhou a alcunha de “maior espetáculo da terra”, nada mais justo que a Borboleta encantada guiar um passeio no “menor” palco da folia: a Intendente Magalhães! Uma delirante caravana circense de pequenos animais tomará conta desse palco popular, enchendo de cores e alegrias o coração dos sambistas do estimado público presente.",
+  "A narrativa encontra inspiração na vontade de trazer novamente a veia irreverente, ousada e jovem que a agremiação apresentou nos maiores desfiles de sua trajetória. Por isso, a personagem principal do nosso enredo não poderia ser outra senão a borboleta, símbolo estampado do pavilhão tricolor da Rocinha, que aparecerá no nosso desfile de forma mágica e com seu devido destaque.",
+  "O circo é uma das artes milenares e vibrantes feitas pelo ser-humano. No centro do picadeiro estão encantos e ilusões, que surpreendem crianças e adultos. Esse rico e conhecido universo será apresentado de uma maneira lúdica e divertida, trazendo novas versões desses artistas que habitam o imaginário popular. Serão divertidos e diferentes insetos e invertebrados que se apresentarão nesse palco encantado. Tomada por essa esfuziante euforia, a nossa Borboleta encantada pisará na Avenida da Intendente Magalhães deixando-a ainda mais colorida, vibrante e entusiasmada."
+ ],
+ "pesquisa": [
+  "Allan Barbosa e Ricardo Hessez"
+ ],
  "roteiro": [],
  "roteiroTexto": [],
  "alegorias": [],
@@ -47,7 +63,17 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2025 – Acadêmicos da Rocinha",
   "fonteLetra": "da página da escola no Galeria do Samba (2025)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "texto da escola publicado em imagem pelo blog Samba na Intendente, “Confira a Sinopse e o Cronograma da Disputa de Samba da Rocinha”, 9 maio 2024; transcrição do acervo",
+   "justificativa": "texto da escola publicado em imagem pelo blog Samba na Intendente, “Confira a Sinopse e o Cronograma da Disputa de Samba da Rocinha”, 9 maio 2024; transcrição do acervo",
+   "pesquisa": "texto da escola publicado em imagem pelo blog Samba na Intendente, “Confira a Sinopse e o Cronograma da Disputa de Samba da Rocinha”, 9 maio 2024; transcrição do acervo"
+  },
+  "links": {
+   "sinopse": "https://sambanaintendente.blog/2024/05/09/confira-a-sinopse-e-o-cronograma-da-disputa-de-samba-da-rocinha/",
+   "justificativa": "https://sambanaintendente.blog/2024/05/09/confira-a-sinopse-e-o-cronograma-da-disputa-de-samba-da-rocinha/",
+   "pesquisa": "https://sambanaintendente.blog/2024/05/09/confira-a-sinopse-e-o-cronograma-da-disputa-de-samba-da-rocinha/"
+  }
  },
  "noite": "2025-03-03",
  "noiteNome": "Segunda-feira, 03/03/2025",

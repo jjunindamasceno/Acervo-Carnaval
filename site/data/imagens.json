@@ -3504,7 +3504,9 @@
  },
  "sp-2022": {
   "academicos-do-tucuruvi": {
-   "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp"
+   "escudo": "fotos/acervo/academicos-do-tucuruvi/escudo.webp",
+   "capa": "img/sp-2022/academicos-do-tucuruvi/capa.webp",
+   "capaM": "img/sp-2022/academicos-do-tucuruvi/capa.m.webp"
   },
   "colorado-do-bras": {
    "escudo": "fotos/acervo/colorado-do-bras/escudo-circulo.webp"
@@ -3517,7 +3519,9 @@
    "capaM": "img/sp-2022/mancha-verde/capa.m.webp"
   },
   "tom-maior": {
-   "escudo": "fotos/acervo/tom-maior/escudo.webp"
+   "escudo": "fotos/acervo/tom-maior/escudo.webp",
+   "capa": "img/sp-2022/tom-maior/capa.webp",
+   "capaM": "img/sp-2022/tom-maior/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo-circulo.webp",
@@ -3527,7 +3531,9 @@
    "capaM": "img/sp-2022/unidos-de-vila-maria/capa.m.webp"
   },
   "academicos-do-tatuape": {
-   "escudo": "fotos/acervo/academicos-do-tatuape/escudo-nitido.webp"
+   "escudo": "fotos/acervo/academicos-do-tatuape/escudo-nitido.webp",
+   "capa": "img/sp-2022/academicos-do-tatuape/capa.webp",
+   "capaM": "img/sp-2022/academicos-do-tatuape/capa.m.webp"
   },
   "dragoes-da-real": {
    "escudo": "fotos/acervo/dragoes-da-real/escudo.webp",
@@ -3537,19 +3543,26 @@
    "capaM": "img/sp-2022/dragoes-da-real/capa.m.webp"
   },
   "vai-vai": {
-   "escudo": "fotos/acervo/vai-vai/escudo-circulo.webp"
+   "escudo": "fotos/acervo/vai-vai/escudo-circulo.webp",
+   "capa": "img/sp-2022/vai-vai/capa.webp",
+   "capaM": "img/sp-2022/vai-vai/capa.m.webp"
   },
   "gavioes-da-fiel": {
-   "escudo": "fotos/palpite/gavioes-da-fiel.webp"
+   "escudo": "fotos/palpite/gavioes-da-fiel.webp",
+   "capa": "img/sp-2022/gavioes-da-fiel/capa.webp",
+   "capaM": "img/sp-2022/gavioes-da-fiel/capa.m.webp"
   },
   "mocidade-alegre": {
-   "escudo": "fotos/acervo/mocidade-alegre/escudo.webp"
+   "escudo": "fotos/acervo/mocidade-alegre/escudo.webp",
+   "capa": "img/sp-2022/mocidade-alegre/capa.webp"
   },
   "aguia-de-ouro": {
    "escudo": "fotos/acervo/aguia-de-ouro/escudo-circulo.webp"
   },
   "barroca-zona-sul": {
-   "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp"
+   "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp",
+   "capa": "img/sp-2022/barroca-zona-sul/capa.webp",
+   "capaM": "img/sp-2022/barroca-zona-sul/capa.m.webp"
   },
   "rosas-de-ouro": {
    "escudo": "fotos/acervo/rosas-de-ouro/escudo-nitido.webp",
@@ -8996,7 +9009,9 @@
  },
  "sp-a1-2018": {
   "barroca-zona-sul": {
-   "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp"
+   "escudo": "fotos/acervo/barroca-zona-sul/escudo.webp",
+   "capa": "img/sp-a1-2018/barroca-zona-sul/capa.webp",
+   "capaM": "img/sp-a1-2018/barroca-zona-sul/capa.m.webp"
   },
   "leandro-de-itaquera": {
    "escudo": "fotos/acervo/leandro-de-itaquera/escudo-circulo.webp",
@@ -9020,12 +9035,16 @@
    "escudo": "fotos/acervo/perola-negra/escudo-circulo.webp"
   },
   "imperador-do-ipiranga": {
-   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp",
+   "capa": "img/sp-a1-2018/imperador-do-ipiranga/capa.webp",
+   "capaM": "img/sp-a1-2018/imperador-do-ipiranga/capa.m.webp"
   }
  },
  "sp-a1-2019": {
   "mocidade-unida-da-mooca": {
-   "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo-nitido.webp"
+   "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo-nitido.webp",
+   "capa": "img/sp-a1-2019/mocidade-unida-da-mooca/capa.webp",
+   "capaM": "img/sp-a1-2019/mocidade-unida-da-mooca/capa.m.webp"
   },
   "independente-tricolor": {
    "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
@@ -9112,16 +9131,24 @@
  },
  "sp-a1-2022": {
   "morro-da-casa-verde": {
-   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp"
+   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp",
+   "capa": "img/sp-a1-2022/morro-da-casa-verde/capa.webp",
+   "capaM": "img/sp-a1-2022/morro-da-casa-verde/capa.m.webp"
   },
   "camisa-verde-e-branco": {
-   "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp"
+   "escudo": "fotos/acervo/camisa-verde-e-branco/escudo.webp",
+   "capa": "img/sp-a1-2022/camisa-verde-e-branco/capa.webp",
+   "capaM": "img/sp-a1-2022/camisa-verde-e-branco/capa.m.webp"
   },
   "mocidade-unida-da-mooca": {
-   "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo-nitido.webp"
+   "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo-nitido.webp",
+   "capa": "img/sp-a1-2022/mocidade-unida-da-mooca/capa.webp",
+   "capaM": "img/sp-a1-2022/mocidade-unida-da-mooca/capa.m.webp"
   },
   "independente-tricolor": {
-   "escudo": "fotos/acervo/independente-tricolor/escudo.webp"
+   "escudo": "fotos/acervo/independente-tricolor/escudo.webp",
+   "capa": "img/sp-a1-2022/independente-tricolor/capa.webp",
+   "capaM": "img/sp-a1-2022/independente-tricolor/capa.m.webp"
   },
   "estrela-do-terceiro-milenio": {
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo-circulo.webp",
@@ -9145,7 +9172,9 @@
    "capaM": "img/sp-a1-2022/leandro-de-itaquera/capa.m.webp"
   },
   "perola-negra": {
-   "escudo": "fotos/acervo/perola-negra/escudo-circulo.webp"
+   "escudo": "fotos/acervo/perola-negra/escudo-circulo.webp",
+   "capa": "img/sp-a1-2022/perola-negra/capa.webp",
+   "capaM": "img/sp-a1-2022/perola-negra/capa.m.webp"
   }
  },
  "sp-a1-2023": {
@@ -9232,7 +9261,9 @@
    "capaM": "img/sp-a1-2024/perola-negra/capa.m.webp"
   },
   "colorado-do-bras": {
-   "escudo": "fotos/acervo/colorado-do-bras/escudo-circulo.webp"
+   "escudo": "fotos/acervo/colorado-do-bras/escudo-circulo.webp",
+   "capa": "img/sp-a1-2024/colorado-do-bras/capa.webp",
+   "capaM": "img/sp-a1-2024/colorado-do-bras/capa.m.webp"
   },
   "unidos-de-vila-maria": {
    "escudo": "fotos/acervo/unidos-de-vila-maria/escudo-circulo.webp",
@@ -9248,7 +9279,9 @@
    "capaLink": "https://srzd.com/blog/carnaval/sao-paulo/conheca-enredos-grupo-de-acesso-1-sao-paulo-carnaval-2024/"
   },
   "mocidade-unida-da-mooca": {
-   "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo-nitido.webp"
+   "escudo": "fotos/acervo/mocidade-unida-da-mooca/escudo-nitido.webp",
+   "capa": "img/sp-a1-2024/mocidade-unida-da-mooca/capa.webp",
+   "capaM": "img/sp-a1-2024/mocidade-unida-da-mooca/capa.m.webp"
   }
  },
  "sp-a1-2025": {
@@ -14646,7 +14679,8 @@
  },
  "sp-a2-2018": {
   "uirapuru-da-mooca": {
-   "escudo": "fotos/acervo/uirapuru-da-mooca/escudo-circulo.webp"
+   "escudo": "fotos/acervo/uirapuru-da-mooca/escudo-circulo.webp",
+   "capa": "img/sp-a2-2018/uirapuru-da-mooca/capa.webp"
   },
   "dom-bosco-de-itaquera": {
    "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp"
@@ -14676,7 +14710,9 @@
    "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp"
   },
   "amizade-da-zona-leste": {
-   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp"
+   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp",
+   "capa": "img/sp-a2-2018/amizade-da-zona-leste/capa.webp",
+   "capaM": "img/sp-a2-2018/amizade-da-zona-leste/capa.m.webp"
   },
   "tradicao-albertinense": {
    "escudo": "fotos/acervo/tradicao-albertinense/escudo-circulo.webp"
@@ -14693,7 +14729,9 @@
    "escudo": "fotos/acervo/estrela-do-terceiro-milenio/escudo-circulo.webp"
   },
   "unidos-de-santa-barbara": {
-   "escudo": "fotos/acervo/unidos-de-santa-barbara/escudo-circulo.webp"
+   "escudo": "fotos/acervo/unidos-de-santa-barbara/escudo-circulo.webp",
+   "capa": "img/sp-a2-2019/unidos-de-santa-barbara/capa.webp",
+   "capaM": "img/sp-a2-2019/unidos-de-santa-barbara/capa.m.webp"
   },
   "uirapuru-da-mooca": {
    "escudo": "fotos/acervo/uirapuru-da-mooca/escudo-circulo.webp"
@@ -14710,10 +14748,14 @@
    "capaFonte": "Arte do enredo 2019 · acervo SASP"
   },
   "dom-bosco-de-itaquera": {
-   "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp"
+   "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp",
+   "capa": "img/sp-a2-2019/dom-bosco-de-itaquera/capa.webp",
+   "capaM": "img/sp-a2-2019/dom-bosco-de-itaquera/capa.m.webp"
   },
   "morro-da-casa-verde": {
-   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp"
+   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp",
+   "capa": "img/sp-a2-2019/morro-da-casa-verde/capa.webp",
+   "capaM": "img/sp-a2-2019/morro-da-casa-verde/capa.m.webp"
   },
   "amizade-da-zona-leste": {
    "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp"
@@ -14765,42 +14807,57 @@
    "escudo": "fotos/acervo/brinco-da-marquesa/escudo.webp"
   },
   "camisa-12": {
-   "escudo": "fotos/acervo/camisa-12/escudo.webp"
+   "escudo": "fotos/acervo/camisa-12/escudo.webp",
+   "capa": "img/sp-a2-2022/camisa-12/capa.webp",
+   "capaM": "img/sp-a2-2022/camisa-12/capa.m.webp"
   },
   "uirapuru-da-mooca": {
    "escudo": "fotos/acervo/uirapuru-da-mooca/escudo-circulo.webp"
   },
   "primeira-da-cidade-lider": {
-   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp"
+   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp",
+   "capa": "img/sp-a2-2022/primeira-da-cidade-lider/capa.webp",
+   "capaM": "img/sp-a2-2022/primeira-da-cidade-lider/capa.m.webp"
   },
   "unidos-de-santa-barbara": {
    "escudo": "fotos/acervo/unidos-de-santa-barbara/escudo-circulo.webp"
   },
   "torcida-jovem": {
-   "escudo": "fotos/acervo/torcida-jovem/escudo-circulo.webp"
+   "escudo": "fotos/acervo/torcida-jovem/escudo-circulo.webp",
+   "capa": "img/sp-a2-2022/torcida-jovem/capa.webp",
+   "capaM": "img/sp-a2-2022/torcida-jovem/capa.m.webp"
   },
   "nene-de-vila-matilde": {
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp"
   },
   "unidos-do-peruche": {
-   "escudo": "fotos/acervo/unidos-do-peruche/escudo-sf.webp"
+   "escudo": "fotos/acervo/unidos-do-peruche/escudo-sf.webp",
+   "capa": "img/sp-a2-2022/unidos-do-peruche/capa.webp",
+   "capaM": "img/sp-a2-2022/unidos-do-peruche/capa.m.webp"
   },
   "imperador-do-ipiranga": {
-   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp",
+   "capa": "img/sp-a2-2022/imperador-do-ipiranga/capa.webp",
+   "capaM": "img/sp-a2-2022/imperador-do-ipiranga/capa.m.webp"
   },
   "dom-bosco-de-itaquera": {
-   "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp"
+   "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp",
+   "capa": "img/sp-a2-2022/dom-bosco-de-itaquera/capa.webp",
+   "capaM": "img/sp-a2-2022/dom-bosco-de-itaquera/capa.m.webp"
   },
   "amizade-da-zona-leste": {
    "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp"
   },
   "tradicao-albertinense": {
-   "escudo": "fotos/acervo/tradicao-albertinense/escudo-circulo.webp"
+   "escudo": "fotos/acervo/tradicao-albertinense/escudo-circulo.webp",
+   "capa": "img/sp-a2-2022/tradicao-albertinense/capa.webp",
+   "capaM": "img/sp-a2-2022/tradicao-albertinense/capa.m.webp"
   }
  },
  "sp-a2-2023": {
   "imperatriz-da-pauliceia": {
-   "escudo": "fotos/acervo/imperatriz-da-pauliceia/escudo-circulo.webp"
+   "escudo": "fotos/acervo/imperatriz-da-pauliceia/escudo-circulo.webp",
+   "capa": "img/sp-a2-2023/imperatriz-da-pauliceia/capa.webp"
   },
   "brinco-da-marquesa": {
    "escudo": "fotos/acervo/brinco-da-marquesa/escudo.webp"
@@ -14838,27 +14895,36 @@
    "escudo": "fotos/acervo/camisa-12/escudo.webp"
   },
   "dom-bosco-de-itaquera": {
-   "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp"
+   "escudo": "fotos/acervo/dom-bosco-de-itaquera/escudo.webp",
+   "capa": "img/sp-a2-2023/dom-bosco-de-itaquera/capa.webp",
+   "capaM": "img/sp-a2-2023/dom-bosco-de-itaquera/capa.m.webp"
   },
   "amizade-da-zona-leste": {
-   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp"
+   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp",
+   "capa": "img/sp-a2-2023/amizade-da-zona-leste/capa.webp"
   }
  },
  "sp-a2-2024": {
   "unidos-de-sao-miguel": {
-   "escudo": "fotos/acervo/unidos-de-sao-miguel/escudo.webp"
+   "escudo": "fotos/acervo/unidos-de-sao-miguel/escudo.webp",
+   "capa": "img/sp-a2-2024/unidos-de-sao-miguel/capa.webp",
+   "capaM": "img/sp-a2-2024/unidos-de-sao-miguel/capa.m.webp"
   },
   "unidos-de-sao-lucas": {
    "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo-circulo.webp"
   },
   "imperatriz-da-pauliceia": {
-   "escudo": "fotos/acervo/imperatriz-da-pauliceia/escudo-circulo.webp"
+   "escudo": "fotos/acervo/imperatriz-da-pauliceia/escudo-circulo.webp",
+   "capa": "img/sp-a2-2024/imperatriz-da-pauliceia/capa.webp",
+   "capaM": "img/sp-a2-2024/imperatriz-da-pauliceia/capa.m.webp"
   },
   "uirapuru-da-mooca": {
    "escudo": "fotos/acervo/uirapuru-da-mooca/escudo-circulo.webp"
   },
   "x-9-paulistana": {
-   "escudo": "fotos/acervo/x-9-paulistana/escudo-circulo.webp"
+   "escudo": "fotos/acervo/x-9-paulistana/escudo-circulo.webp",
+   "capa": "img/sp-a2-2024/x-9-paulistana/capa.webp",
+   "capaM": "img/sp-a2-2024/x-9-paulistana/capa.m.webp"
   },
   "camisa-12": {
    "escudo": "fotos/acervo/camisa-12/escudo.webp",
@@ -14867,19 +14933,28 @@
    "capaM": "img/sp-a2-2024/camisa-12/capa-enredo.m.webp"
   },
   "primeira-da-cidade-lider": {
-   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp"
+   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp",
+   "capa": "img/sp-a2-2024/primeira-da-cidade-lider/capa.webp",
+   "capaM": "img/sp-a2-2024/primeira-da-cidade-lider/capa.m.webp"
   },
   "imperador-do-ipiranga": {
-   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp",
+   "capa": "img/sp-a2-2024/imperador-do-ipiranga/capa.webp",
+   "capaM": "img/sp-a2-2024/imperador-do-ipiranga/capa.m.webp"
   },
   "morro-da-casa-verde": {
-   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp"
+   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp",
+   "capa": "img/sp-a2-2024/morro-da-casa-verde/capa.webp"
   },
   "unidos-do-peruche": {
-   "escudo": "fotos/acervo/unidos-do-peruche/escudo-sf.webp"
+   "escudo": "fotos/acervo/unidos-do-peruche/escudo-sf.webp",
+   "capa": "img/sp-a2-2024/unidos-do-peruche/capa.webp",
+   "capaM": "img/sp-a2-2024/unidos-do-peruche/capa.m.webp"
   },
   "amizade-da-zona-leste": {
-   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp"
+   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp",
+   "capa": "img/sp-a2-2024/amizade-da-zona-leste/capa.webp",
+   "capaM": "img/sp-a2-2024/amizade-da-zona-leste/capa.m.webp"
   }
  },
  "sp-a2-2025": {
@@ -14899,22 +14974,32 @@
    "escudo": "fotos/acervo/torcida-jovem/escudo-circulo.webp"
   },
   "perola-negra": {
-   "escudo": "fotos/acervo/perola-negra/escudo-circulo.webp"
+   "escudo": "fotos/acervo/perola-negra/escudo-circulo.webp",
+   "capa": "img/sp-a2-2025/perola-negra/capa.webp",
+   "capaM": "img/sp-a2-2025/perola-negra/capa.m.webp"
   },
   "morro-da-casa-verde": {
-   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp"
+   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp",
+   "capa": "img/sp-a2-2025/morro-da-casa-verde/capa.webp",
+   "capaM": "img/sp-a2-2025/morro-da-casa-verde/capa.m.webp"
   },
   "imperador-do-ipiranga": {
-   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp",
+   "capa": "img/sp-a2-2025/imperador-do-ipiranga/capa.webp",
+   "capaM": "img/sp-a2-2025/imperador-do-ipiranga/capa.m.webp"
   },
   "primeira-da-cidade-lider": {
-   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp"
+   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp",
+   "capa": "img/sp-a2-2025/primeira-da-cidade-lider/capa.webp",
+   "capaM": "img/sp-a2-2025/primeira-da-cidade-lider/capa.m.webp"
   },
   "brinco-da-marquesa": {
    "escudo": "fotos/acervo/brinco-da-marquesa/escudo.webp"
   },
   "camisa-12": {
-   "escudo": "fotos/acervo/camisa-12/escudo.webp"
+   "escudo": "fotos/acervo/camisa-12/escudo.webp",
+   "capa": "img/sp-a2-2025/camisa-12/capa.webp",
+   "capaM": "img/sp-a2-2025/camisa-12/capa.m.webp"
   },
   "raizes-do-samba": {
    "escudo": "fotos/acervo/raizes-do-samba/escudo-circulo.webp"
@@ -14928,7 +15013,9 @@
    "capaM": "img/sp-a2-2026/imperatriz-da-pauliceia/capa-enredo.m.webp"
   },
   "torcida-jovem": {
-   "escudo": "fotos/acervo/torcida-jovem/escudo-circulo.webp"
+   "escudo": "fotos/acervo/torcida-jovem/escudo-circulo.webp",
+   "capa": "img/sp-a2-2026/torcida-jovem/capa.webp",
+   "capaM": "img/sp-a2-2026/torcida-jovem/capa.m.webp"
   },
   "x-9-paulistana": {
    "escudo": "fotos/acervo/x-9-paulistana/escudo-circulo.webp",
@@ -14949,19 +15036,29 @@
    "capaM": "img/sp-a2-2026/unidos-do-peruche/capa-enredo.m.webp"
   },
   "morro-da-casa-verde": {
-   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp"
+   "escudo": "fotos/acervo/morro-da-casa-verde/escudo-circulo.webp",
+   "capa": "img/sp-a2-2026/morro-da-casa-verde/capa.webp",
+   "capaM": "img/sp-a2-2026/morro-da-casa-verde/capa.m.webp"
   },
   "imperador-do-ipiranga": {
-   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp",
+   "capa": "img/sp-a2-2026/imperador-do-ipiranga/capa.webp",
+   "capaM": "img/sp-a2-2026/imperador-do-ipiranga/capa.m.webp"
   },
   "uirapuru-da-mooca": {
-   "escudo": "fotos/acervo/uirapuru-da-mooca/escudo-circulo.webp"
+   "escudo": "fotos/acervo/uirapuru-da-mooca/escudo-circulo.webp",
+   "capa": "img/sp-a2-2026/uirapuru-da-mooca/capa.webp",
+   "capaM": "img/sp-a2-2026/uirapuru-da-mooca/capa.m.webp"
   },
   "primeira-da-cidade-lider": {
-   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp"
+   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp",
+   "capa": "img/sp-a2-2026/primeira-da-cidade-lider/capa.webp",
+   "capaM": "img/sp-a2-2026/primeira-da-cidade-lider/capa.m.webp"
   },
   "amizade-da-zona-leste": {
-   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp"
+   "escudo": "fotos/acervo/amizade-da-zona-leste/escudo-circulo.webp",
+   "capa": "img/sp-a2-2026/amizade-da-zona-leste/capa.webp",
+   "capaM": "img/sp-a2-2026/amizade-da-zona-leste/capa.m.webp"
   }
  },
  "sp-a2-2027": {
@@ -14972,13 +15069,19 @@
    "escudo": "fotos/acervo/brinco-da-marquesa/escudo.webp"
   },
   "unidos-do-peruche": {
-   "escudo": "fotos/acervo/unidos-do-peruche/escudo-sf.webp"
+   "escudo": "fotos/acervo/unidos-do-peruche/escudo-sf.webp",
+   "capa": "img/sp-a2-2027/unidos-do-peruche/capa.webp",
+   "capaM": "img/sp-a2-2027/unidos-do-peruche/capa.m.webp"
   },
   "imperatriz-da-pauliceia": {
-   "escudo": "fotos/acervo/imperatriz-da-pauliceia/escudo-circulo.webp"
+   "escudo": "fotos/acervo/imperatriz-da-pauliceia/escudo-circulo.webp",
+   "capa": "img/sp-a2-2027/imperatriz-da-pauliceia/capa.webp",
+   "capaM": "img/sp-a2-2027/imperatriz-da-pauliceia/capa.m.webp"
   },
   "imperador-do-ipiranga": {
-   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp"
+   "escudo": "fotos/acervo/imperador-do-ipiranga/escudo-sf.webp",
+   "capa": "img/sp-a2-2027/imperador-do-ipiranga/capa.webp",
+   "capaM": "img/sp-a2-2027/imperador-do-ipiranga/capa.m.webp"
   },
   "nene-de-vila-matilde": {
    "escudo": "fotos/acervo/nene-de-vila-matilde/escudo.webp",
@@ -14987,13 +15090,17 @@
    "capaM": "img/sp-a2-2027/nene-de-vila-matilde/capa-enredo.m.webp"
   },
   "unidos-de-sao-lucas": {
-   "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo-circulo.webp"
+   "escudo": "fotos/acervo/unidos-de-sao-lucas/escudo-circulo.webp",
+   "capa": "img/sp-a2-2027/unidos-de-sao-lucas/capa.webp",
+   "capaM": "img/sp-a2-2027/unidos-de-sao-lucas/capa.m.webp"
   },
   "torcida-jovem": {
    "escudo": "fotos/acervo/torcida-jovem/escudo-circulo.webp"
   },
   "primeira-da-cidade-lider": {
-   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp"
+   "escudo": "fotos/acervo/primeira-da-cidade-lider/escudo.webp",
+   "capa": "img/sp-a2-2027/primeira-da-cidade-lider/capa.webp",
+   "capaM": "img/sp-a2-2027/primeira-da-cidade-lider/capa.m.webp"
   },
   "camisa-12": {
    "escudo": "fotos/acervo/camisa-12/escudo.webp"
@@ -18516,10 +18623,14 @@
  },
  "prata-2027": {
   "unidos-de-lucas": {
-   "escudo": "fotos/acervo/unidos-de-lucas/escudo-sf.webp"
+   "escudo": "fotos/acervo/unidos-de-lucas/escudo-sf.webp",
+   "capa": "img/prata-2027/unidos-de-lucas/capa.webp",
+   "capaM": "img/prata-2027/unidos-de-lucas/capa.m.webp"
   },
   "rosa-de-ouro": {
-   "escudo": "fotos/acervo/rosa-de-ouro/escudo-circulo.webp"
+   "escudo": "fotos/acervo/rosa-de-ouro/escudo-circulo.webp",
+   "capa": "img/prata-2027/rosa-de-ouro/capa.webp",
+   "capaM": "img/prata-2027/rosa-de-ouro/capa.m.webp"
   },
   "uniao-do-parque-curicica": {
    "escudo": "fotos/acervo/uniao-do-parque-curicica/escudo-circulo.webp",
@@ -18537,7 +18648,9 @@
    "capaM": "img/prata-2027/arrastao-de-cascadura/capa.m.webp"
   },
   "renascer-de-jacarepagua": {
-   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo-circulo.webp"
+   "escudo": "fotos/acervo/renascer-de-jacarepagua/escudo-circulo.webp",
+   "capa": "img/prata-2027/renascer-de-jacarepagua/capa.webp",
+   "capaM": "img/prata-2027/renascer-de-jacarepagua/capa.m.webp"
   },
   "independentes-de-olaria": {
    "escudo": "fotos/acervo/independentes-de-olaria/escudo-circulo.webp",
@@ -18566,7 +18679,9 @@
    "escudo": "fotos/acervo/imperio-da-tijuca/escudo-sf.webp"
   },
   "mocidade-unida-do-santa-marta": {
-   "escudo": "fotos/acervo/mocidade-unida-do-santa-marta/escudo-sf.webp"
+   "escudo": "fotos/acervo/mocidade-unida-do-santa-marta/escudo-sf.webp",
+   "capa": "img/prata-2027/mocidade-unida-do-santa-marta/capa.webp",
+   "capaM": "img/prata-2027/mocidade-unida-do-santa-marta/capa.m.webp"
   },
   "boi-da-ilha-do-governador": {
    "escudo": "fotos/acervo/boi-da-ilha-do-governador/escudo-circulo.webp",

@@ -287,10 +287,12 @@
    "Iaiá, pintou uma Lua lá no terreiro",
    "Para o velho partideiro versar",
    "Um papo que cabe na escala de fá",
+   "",
    "Ai ai ai ai auê ai ai ai ai auê",
    "Quem faz a xepa, não dispensa o que comer",
    "Ai ai ai ai auê ai ai ai ai auê",
    "Paticumbum, bota a miséria pra correr",
+   "",
    "Ah! Meu bom juiz",
    "Quem me dera se houvesse um decreto",
    "Pra levar em cana o infeliz",
@@ -299,11 +301,13 @@
    "De quem rompe a alvorada pra aturar a burguesia",
    "Conhece, mas desconhece o dia a dia",
    "De quem rompe a madrugada no afã da boemia",
+   "",
    "Quem me guia é Santo Antônio de Categeró",
    "Quem me guia é Santo Antônio de Categeró",
    "Vem mãe baiana benzer",
    "Pra desatar todo nó",
    "Ver teu filho vencer com um braço só",
+   "",
    "Num mundo musical e suburbano",
    "Passei pela Rua Uranos, versei na tamarineira",
    "Foi quando um sentimento mais sincero",
@@ -318,6 +322,7 @@
    "Mostrando a patente do teu pavilhão",
    "Do samba sou expoente",
    "Pouca coisa não vai me jogar no chão",
+   "",
    "Êêê diz aê! Êêá",
    "Pra pisar no Império Serrano",
    "Tem que ser malandro",
@@ -363,7 +368,8 @@
    "Salve, Beto Sem Braço! Salve Império Serrano!",
    "“Eu sou torto, eu sou direito, enfim eu sou o que sou”"
   ],
-  "fonteLetra": "do Livro Abre-Alas da Série Ouro 2025 (LIGA RJ), p. 493; estrofes como no livro"
+  "fonteLetra": "do Livro Abre-Alas da Série Ouro 2025 (LIGA RJ), p. 493; estrofes como no livro",
+  "estrofesNota": "Divisão em estrofes conforme a letra publicada na página do Carnavalesco."
  },
  "ficha": {
   "profissionais": [
@@ -457,7 +463,9 @@
    "Pessoas Notáveis que desfilam na Agremiação (Artistas, Esportistas, Políticos, etc.)"
   ]
  },
- "links": {},
+ "links": {
+  "youtube": "W625k8bkAfU"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {

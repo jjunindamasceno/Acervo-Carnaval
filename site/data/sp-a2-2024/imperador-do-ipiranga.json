@@ -40,10 +40,12 @@
    "Um “truque”, mágico momento!",
    "Peço ao meu herói para me defender",
    "Tem magia! o caldeirão vai ferver!",
+   "",
    "Sai pra lá, sai pra lá, assombração",
    "É de arrepiar, o bicho-papão!",
    "Vou dar as cartas, ser vencedor",
    "O meu exército é de paz e amor!",
+   "",
    "Vem ver, vem ver…",
    "A alegria coroada!",
    "Viver a vida num conto de fadas!",
@@ -58,7 +60,8 @@
    "Viajando no tempo, eu vou feliz da vida, sou Imperador o Ipiranga hoje faz renascer a criança que existe em você!"
   ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "estrofesNota": "Divisão em estrofes conforme a letra publicada na página da SASP."
  },
  "ficha": {
   "profissionais": [
@@ -76,7 +79,8 @@
   ]
  },
  "links": {
-  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/2024/samba.mp3"
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/12/samba/2024/samba.mp3",
+  "youtube": "3cVRBrN58cU"
  },
  "modelo": "web",
  "pdf": null,

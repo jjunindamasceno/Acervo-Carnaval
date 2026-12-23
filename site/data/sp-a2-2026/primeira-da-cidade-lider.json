@@ -40,10 +40,12 @@
    "Com seu dom divino",
    "Mostrou que de fato nasceu pra brilhar",
    "O palco das emoções é o seu lugar!",
+   "",
    "Para... o mundou parou pra ver",
    "Arrepiou e fez enlouquecer",
    "Carnavais que encantaram o Brasil",
    "O povo aplaudiu",
+   "",
    "Sua trajetória mudou a história",
    "Com talento lutou pra vencer",
    "Momentos marcantes",
@@ -55,13 +57,15 @@
    "Hoje a líder vai te coroar",
    "Eternizar essa história",
    "Que está gravada em seu dna",
+   "",
    "Tem que respeitar esse ser genial",
    "É Paulo Barros, mais que especial",
    "Sua ousadia é o segredo pra vencer",
    "O povo do samba vem agradecer."
   ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "estrofesNota": "Divisão em estrofes conforme a letra publicada na página da SASP."
  },
  "ficha": {
   "profissionais": [
@@ -73,7 +77,8 @@
   ]
  },
  "links": {
-  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/67/samba/2026/samba.mp3"
+  "audioSasp": "http://www.carnavalpaulistano.com.br/conteudo/escola/67/samba/2026/samba.mp3",
+  "youtube": "YqMwxD4DyqM"
  },
  "modelo": "web",
  "pdf": null,
