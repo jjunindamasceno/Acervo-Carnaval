@@ -48,6 +48,7 @@ select,input[type=search]{background:var(--paper);color:var(--ink);border:1px so
 main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:none}
 .site-foot{max-width:var(--maxw);padding:20px clamp(18px,4vw,36px);color:var(--muted)}
 .site-foot a{color:var(--muted)}
+.foot-mapa{margin:10px 0}
 
 /* início */
 .hero{padding:40px 0 8px;max-width:680px}

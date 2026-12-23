@@ -52,7 +52,7 @@ jobs:
           python3 tools/estatisticas.py site
           python3 tools/junta.py site
           printf '/audio/*\n  Access-Control-Allow-Origin: *\n/*.mp3\n  Content-Type: audio/mpeg\n' > site/_headers
-          echo "arquivos: $(find site -type f | wc -l)"
+          N=$(find site -type f | wc -l); echo "arquivos: $N"; [ "$N" -gt 19800 ] && echo "::warning::O site tem $N arquivos; o Cloudflare Pages aceita no máximo 20 mil." || true
       - name: Publicar
         if: env.OK == '1'
         run: npx -y wrangler@3 pages deploy site --project-name "$PROJETO" --branch main --commit-dirty=true

@@ -8,3 +8,5 @@ site/robots.txt
 apuracao/node_modules/
 apuracao/.netlify/
 !site/academia/**/*.pdf
+site/escola/
+site/mapa/
