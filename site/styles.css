@@ -1041,13 +1041,13 @@ main{overflow-wrap:break-word}
   object-fit:contain;filter:none;clip-path:circle(calc(var(--d)/2 - var(--aro)))}
 /* escolas que só têm a bandeira: retângulo maior, todas na mesma largura, com moldura branca e sombra */
 .logo-disco:has(.bandeira){width:auto;aspect-ratio:auto;border-radius:0;background:none;box-shadow:none}
-.school-hero .logo-disco .logo.bandeira{width:240px;aspect-ratio:auto;clip-path:none;border-radius:6px;background:#fff;border:4px solid #fff;
+.school-hero .logo-disco .logo.bandeira{width:240px;aspect-ratio:auto;clip-path:none;border-radius:3px;background:none;border:1px solid rgba(255,255,255,.75);
   box-shadow:0 10px 26px rgba(0,0,0,.35)}
 @media (max-width:760px){.logo-disco{--d:150px;--aro:4px;order:-1}.school-hero .logo-disco .logo.bandeira{width:min(64vw,220px)}}
 .logo-livre,.logo-cartao{justify-self:center;display:grid;place-items:center}
 .school-hero .logo-livre .logo{width:200px;max-width:none;max-height:220px;aspect-ratio:auto;padding:0;background:none;border-radius:0;object-fit:contain;
   filter:drop-shadow(0 6px 10px rgba(0,0,0,.35))}
-.school-hero .logo-cartao .logo{width:200px;max-width:none;aspect-ratio:auto;padding:0;background:#fff;border:4px solid #fff;border-radius:14px;
+.school-hero .logo-cartao .logo{width:200px;max-width:none;aspect-ratio:auto;padding:0;background:none;border:1px solid rgba(255,255,255,.75);border-radius:3px;
   filter:none;box-shadow:0 10px 26px rgba(0,0,0,.35)}
 @media (max-width:760px){.logo-livre,.logo-cartao{order:-1}.school-hero .logo-livre .logo{width:165px;max-height:185px}.school-hero .logo-cartao .logo{width:min(56vw,180px)}}
 .school-hero .logo-livre.contorno .logo{filter:drop-shadow(0 0 .8px #fff) drop-shadow(0 0 .8px #fff) drop-shadow(0 6px 10px rgba(0,0,0,.35))}
@@ -1055,8 +1055,8 @@ main{overflow-wrap:break-word}
 .tit-escudo.largo{width:130px}
 .school-hero .logo-livre .logo.largo{width:230px;max-height:none}
 @media (max-width:760px){.school-hero .logo-livre .logo.largo{width:min(62vw,210px)}}
-.t-escudo.bandeira{width:62px;border-radius:3px;box-shadow:0 2px 6px rgba(0,0,0,.25);background:#fff;padding:2px;box-sizing:border-box}
-.tit-escudo.bandeira{width:124px;border-radius:4px;box-shadow:0 4px 12px rgba(0,0,0,.28);background:#fff;padding:3px;box-sizing:border-box}
+.t-escudo.bandeira{width:62px;height:auto;object-fit:fill;border-radius:2px;box-shadow:none;background:none;border:1px solid rgba(0,0,0,.28);padding:0;box-sizing:border-box}
+.tit-escudo.bandeira{width:124px;height:auto;aspect-ratio:auto;object-fit:fill;border-radius:3px;box-shadow:none;background:none;border:1px solid rgba(0,0,0,.28);padding:0;box-sizing:border-box}
 .jg-tab{overflow-x:auto;margin-top:8px}.jg-tab table{width:100%;border-collapse:collapse;font-size:.84rem;table-layout:fixed}.jg-tab col.k{width:27%}.jg-tab th,.jg-tab td{padding:8px 6px;overflow-wrap:anywhere;hyphens:auto;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}.jg-tab thead th{font-weight:600;color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.04em}.jg-tab tbody th{font-weight:600}
 .player.carregando .player-kicker{animation:pk-pulsa 1s ease-in-out infinite}@keyframes pk-pulsa{50%{opacity:.35}}
 

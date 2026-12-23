@@ -15,7 +15,12 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "(Trechos da sinopse oficial da escola, publicados pelo jornal O Imparcial; o texto completo não foi localizado.)",
+  "Um enredo que pudesse traduzir o fascínio, a magia do Maranhão, através da singela fidalguia de seu povo, da riqueza de seu meio ambiente e da expressiva diversidade de seu patrimônio cultural. Foi esse o nosso propósito, ao conceber e delinear o projeto deste enredo, que se constitui, antes de tudo, num terno afago no corpo dessa cidade cativante, de codinomes aparentemente tão antagônicos como Ilha do Amor, Ilha Rebelde, Cidade dos Azulejos, Athenas Brasileira, Terra das Palmeiras e atualmente Jamaica Brasileira.",
+  "(…)",
+  "O homem e seu meio urbano. A presença da cidade e a imponência de suas formas arquitetônicas, provindas do Império, com o ecletismo, da República e a singeleza de suas moradias populares."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -91,9 +96,14 @@
   "fonte": "Wikipédia, \"Resultados do Carnaval de São Paulo em 2018\"",
   "fonteLetra": "da página da escola no acervo da SASP (2018)",
   "nota": "Ordem, enredo e resultado: Wikipédia; ficha técnica, samba e sinopse (quando há): acervo da SASP – Sociedade Amantes do Samba Paulista.",
-  "semSinopse": "O texto da sinopse não foi disponibilizado pela escola nas fontes consultadas.",
   "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23788",
-  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23788"
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=23788",
+  "fontes": {
+   "sinopse": "Trechos da sinopse oficial da escola em O Imparcial, “Tatuapé busca bicampeonato com enredo sobre o Maranhão”, 1º fev. 2018"
+  },
+  "links": {
+   "sinopse": "https://oimparcial.com.br/noticias/2018/02/tatuape-busca-bicampeonato-com-enredo-sobre-o-maranhao/"
+  }
  },
  "noite": "2018-02-09",
  "noiteNome": "Sexta-feira, 09/02/2018",
