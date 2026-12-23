@@ -3482,7 +3482,7 @@ function pJurados(e) {
   const par = J.umaPagina ? e.ordem - 1 : Math.floor((e.ordem - 1) / 2), semArq = J.quesitos.every(q => q.jurados.every(j => j.indisponivel));
   return `
   <div class="sec-head"><h2>Justificativas dos jurados</h2></div>
-  <p class="lead small-lead">${semArq && J._nota ? esc(J._nota) : `As justificativas são manuscritas pelos julgadores e publicadas pela ${esc(J.entidade || "LIESA")}. ${J.quesitos.some(q => q.jurados.some(j => j.paginas)) ? "Cada botão abre o PDF oficial do jurado direto na página desta escola." : "Cada botão abre o PDF oficial do jurado, com as justificativas de todas as escolas na ordem dos desfiles."}${J.quesitos.reduce((n, q) => n + q.jurados.length, 0) < 20 ? " A LIESA só disponibiliza parte das justificativas deste ano." : ""}${J.quesitos.some(q => q.jurados.some(j => j.indisponivel)) ? ` ${(n => n === 1 ? "Um arquivo deste ano está" : `${n} arquivos deste ano estão`)(J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0))} ${J.quesitos.some(q => q.jurados.some(j => j.indisponivel === "404")) ? "fora do ar" : J.quesitos.reduce((n, q) => n + q.jurados.filter(j => j.indisponivel).length, 0) === 1 ? "vazio" : "vazios"} no próprio site da ${esc(J.entidade || "LIESA")} e aparecem desativados.` : ""}${J._nota ? ` ${esc(J._nota)}` : ""}`}</p>
+  ${semArq ? "" : `<p class="lead small-lead">As justificativas são manuscritas pelos julgadores e publicadas pela ${esc(J.entidade || "LIESA")}.</p>`}
   <div class="quesitos">
     ${J.quesitos.map(q => `
     <section class="quesito">
@@ -3504,7 +3504,7 @@ function pJurados(e) {
     ${J.mapa ? `<a class="pill" href="${J.mapa}" target="_blank" rel="noopener">${ICON.doc} Mapa geral de notas</a>` : ""}
     <a class="pill" href="${J.pagina}" target="_blank" rel="noopener">${esc(J.paginaNome || "Página oficial da LIESA")}</a>
   </div>
-  <details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(J.entidade || "LIESA")} – Justificativas dos julgadores, Carnaval ${anoNum(year)}. ${semArq ? "" : `Os PDFs abrem no site oficial da ${esc(J.entidade || "LIESA")}.`}${/CARNAVALESCO/.test(J._fonte || "") ? " Endereços reunidos pelo CARNAVALESCO." : ""}</p></details>`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="source">${esc(J.entidade || "LIESA")} – Justificativas dos julgadores, Carnaval ${anoNum(year)}. ${J._nota ? esc(J._nota) : semArq ? "" : `Os PDFs abrem no site oficial da ${esc(J.entidade || "LIESA")}.`}${/CARNAVALESCO/.test(J._fonte || "") ? " Endereços reunidos pelo CARNAVALESCO." : ""}</p></details>`;
 }
 function pPesquisa(e) {
   return `

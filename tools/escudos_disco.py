@@ -1,4 +1,5 @@
-"""Ajusta os escudos para o disco branco do topo da página do desfile.
+"""(Depois de rodar este, rode tools/escudos_escolha.py site: ele repõe as escolhas feitas por escola.)
+Ajusta os escudos para o disco branco do topo da página do desfile.
 
 1. Corta margens vazias (transparentes ou de fundo liso) de cada escudo,
    para que a imagem real ocupe o espaço todo nas listas e no disco.

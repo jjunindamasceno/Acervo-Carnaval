@@ -8,14 +8,14 @@ SLUGS = """academicos-da-barra-da-tijuca academicos-do-dende academicos-do-tatua
 inocentes-da-baixada leandro-de-itaquera mocidade-unida-da-mooca torcida-jovem uirapuru-da-mooca uniao-da-ilha
 flor-de-maio unidos-de-vila-maria x-9-paulistana arrastao-de-cascadura independente-da-praca-da-bandeira mocidade-de-vicente-de-carvalho""".split()
 
-def circulo(arq, sai, lado=480):
+def circulo(arq, sai, lado=480, folga=1.07):
     m = Image.open(arq).convert("RGBA"); b = Image.new("RGBA", m.size, "white"); b.alpha_composite(m); b = b.convert("RGB")
     a = np.array(b); tinta = a.min(2) < 236
     ys, xs = np.nonzero(tinta); b = b.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); tinta = tinta[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
     ys, xs = np.nonzero(tinta); w, h = b.size; cx, cy = w / 2, h / 2
     for _ in range(400):  # menor círculo que contém o desenho (aproximação iterativa)
         d = np.hypot(xs - cx, ys - cy); i = d.argmax(); cx += (xs[i] - cx) * .01; cy += (ys[i] - cy) * .01
-    r = np.hypot(xs - cx, ys - cy).max() * 1.07; f = lado / (2 * r)
+    r = np.hypot(xs - cx, ys - cy).max() * folga; f = lado / (2 * r)
     q = Image.new("RGB", (lado, lado), "white"); q.paste(b.resize((max(1, round(w * f)), max(1, round(h * f))), Image.LANCZOS), (round(lado / 2 - cx * f), round(lado / 2 - cy * f)))
     k = Image.new("L", (lado * 4, lado * 4), 0); ImageDraw.Draw(k).ellipse((2, 2, lado * 4 - 3, lado * 4 - 3), fill=255)
     q.putalpha(k.resize((lado, lado), Image.LANCZOS)); q.save(sai, quality=90)
