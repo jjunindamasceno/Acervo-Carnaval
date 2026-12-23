@@ -3473,7 +3473,7 @@ const LOGO_YT = `<svg class="ic logo-srv" viewBox="0 0 28 20" aria-hidden="true"
 const LOGO_SP = `<svg class="ic logo-srv" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1DB954"/><path d="M6.2 9.2c3.9-1.1 8.3-.8 11.7 1.1M6.8 12.4c3.2-.9 6.8-.6 9.6.9M7.4 15.4c2.5-.7 5.2-.5 7.3.7" fill="none" stroke="#000" stroke-width="1.6" stroke-linecap="round"/></svg>`;
 const LOGO_GP = `<svg class="ic logo-srv" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="gpg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff2d55"/><stop offset="1" stop-color="#ff8a00"/></linearGradient></defs><circle cx="12" cy="12" r="12" fill="url(#gpg)"/><path d="M9.6 7.4v9.2l7.2-4.6z" fill="#fff"/></svg>`;
 function pSamba(e) {
-  const s = e.samba;
+  const s = { ficha: [], letra: [], notas: [], justificativa: [], ...e.samba };
   const q = encodeURIComponent(`${e.nome} samba enredo ${anoNum(year)}`);
   const yt = e.links.youtube, sp = e.links.spotify;
   return `

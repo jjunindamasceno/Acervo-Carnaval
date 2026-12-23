@@ -34,6 +34,11 @@ def verifica_dados(site):
         for s in slugs:
             if not os.path.exists(os.path.join(pasta, f"{s}.json")):
                 prob.append(f"`{ano}`: falta `{s}.json`")
+            else:
+                try: sa = carrega(os.path.join(pasta, f"{s}.json")).get("samba") or {}
+                except Exception as e: prob.append(f"`{ano}/{s}.json` não abre: {e}"); continue
+                falta = [k for k in ("ficha", "letra", "notas", "justificativa") if k not in sa]
+                if falta: prob.append(f"`{ano}/{s}.json`: samba sem {', '.join(falta)}")
         for arq, chave in (("classificacao.json", None), ("apuracao.json", "escolas")):
             p = os.path.join(pasta, arq)
             if not os.path.exists(p): continue

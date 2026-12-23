@@ -1,0 +1,322 @@
+{
+ "ano": 2027,
+ "competicao": "prata",
+ "fonte": "Apoteose.com / Superliga",
+ "grupo": "Série Prata",
+ "nota": "Em breve.",
+ "previa": true,
+ "noites": [
+  {
+   "id": "2027-02-12",
+   "nome": "Sexta-feira, 12/02/2027",
+   "pdf": null,
+   "pagina": "https://apoteose.com/carnaval-2027/ordem-dos-desfiles/",
+   "escolas": [
+    {
+     "slug": "unidos-de-lucas",
+     "nome": "Unidos de Lucas",
+     "enredo": "Bem no Compasso, o Galo Entoa a Mais Bela Melodia do Estácio!",
+     "carnavalesco": "Lucas Lopes",
+     "cores": [
+      "#c8102e",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "rosa-de-ouro",
+     "nome": "Rosa de Ouro",
+     "enredo": "Salve Jorge: na Força do Santo Guerreiro, a Fé Conduz o Rosa de Ouro",
+     "carnavalesco": "Cátia Calixto",
+     "cores": [
+      "#1f4fa8",
+      "#f2c200",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "uniao-do-parque-curicica",
+     "nome": "União do Parque Curicica",
+     "enredo": "Nzinga Mbandi: Uma Guerreira em Pele de Rainha, a Dona do Trono da Matamba",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "unidos-da-vila-santa-tereza",
+     "nome": "Unidos da Vila Santa Tereza",
+     "enredo": "João de Camargo: O Preto Velho de Luz de Sorocaba",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "arrastao-de-cascadura",
+     "nome": "Arrastão de Cascadura",
+     "enredo": "Macumba",
+     "carnavalesco": "Maicon William",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "renascer-de-jacarepagua",
+     "nome": "Renascer de Jacarepaguá",
+     "enredo": "A Renascer Será a Voz Dessas Mulheres… Que Nunca Mais Serão Silenciadas",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "independentes-de-olaria",
+     "nome": "Independentes de Olaria",
+     "enredo": "Corta a Fita, Acende a Marquise! O Filme Continua em Olaria",
+     "carnavalesco": "Raphael Ladeira",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "leao-da-zona-oeste",
+     "nome": "Leão da Zona Oeste",
+     "enredo": "Alma Cigana: O Rugir do Destino",
+     "carnavalesco": "",
+     "cores": [
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "sereno-de-campo-grande",
+     "nome": "Sereno de Campo Grande",
+     "enredo": "De Okaranti a Campo Grande: A História do Velho Oeste Carioca",
+     "carnavalesco": "",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "tradicao",
+     "nome": "Tradição",
+     "enredo": "Saravá, Velha Guarda: A Espinha Dorsal do Samba",
+     "carnavalesco": "Leandro Valente",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff",
+      "#c9a227"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "tubarao-de-mesquita",
+     "nome": "Tubarão de Mesquita",
+     "enredo": "Santa Luzia: Fé, Luz e Devoção",
+     "carnavalesco": "",
+     "cores": [
+      "#16140f",
+      "#ffffff",
+      "#d6a419"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "academicos-do-engenho-da-rainha",
+     "nome": "Acadêmicos do Engenho da Rainha",
+     "enredo": "O Fio d’Água do Quilombo",
+     "carnavalesco": "Levi Cintra",
+     "cores": [
+      "#c8102e",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  },
+  {
+   "id": "2027-02-13",
+   "nome": "Sábado, 13/02/2027",
+   "pdf": null,
+   "pagina": "https://apoteose.com/carnaval-2027/ordem-dos-desfiles/",
+   "escolas": [
+    {
+     "slug": "imperio-da-tijuca",
+     "nome": "Império da Tijuca",
+     "enredo": "Anastácia",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 1
+    },
+    {
+     "slug": "mocidade-unida-do-santa-marta",
+     "nome": "Mocidade Unida do Santa Marta",
+     "enredo": "Quando o Rei Pisou no Morro, a Favela Virou Pop: Somos Donos da Nossa História",
+     "carnavalesco": "Carila Matzenbacher",
+     "cores": [
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 2
+    },
+    {
+     "slug": "boi-da-ilha-do-governador",
+     "nome": "Boi da Ilha do Governador",
+     "enredo": "Na Voz do Povo, um Canto Chamado Elymar",
+     "carnavalesco": "Leandro Mourão e Vitor Mourão",
+     "cores": [
+      "#c8102e",
+      "#ffffff",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 3
+    },
+    {
+     "slug": "flamanguaca",
+     "nome": "Flamanguaça",
+     "enredo": "A Andança do Cabra Manguaceiro pelo Nordeste Festeiro",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#16140f"
+     ],
+     "capa": null,
+     "ordem": 4
+    },
+    {
+     "slug": "unidos-de-cosmos",
+     "nome": "Unidos de Cosmos",
+     "enredo": "Zé Pilintra do Catimbó: O Mestre Curandeiro, Amigo e Protetor",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 5
+    },
+    {
+     "slug": "imperio-da-uva",
+     "nome": "Império da Uva",
+     "enredo": "Cuida do Mar pra Mim: Um Mergulho na Busca por um Amanhã",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#6b3fa0",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 6
+    },
+    {
+     "slug": "academicos-da-rocinha",
+     "nome": "Acadêmicos da Rocinha",
+     "enredo": "Sou Império, Sou Unidos e Jovem, a Borboleta a Caminho da Glória",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 7
+    },
+    {
+     "slug": "academicos-do-cubango",
+     "nome": "Acadêmicos do Cubango",
+     "enredo": "Da Lama Nasce a Vida, da Terra Brota a Cura: A Cubango Canta a Realeza da Tia Preta",
+     "carnavalesco": "",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 8
+    },
+    {
+     "slug": "academicos-da-abolicao",
+     "nome": "Acadêmicos da Abolição",
+     "enredo": "Sikán: A Voz da Abolição Que Não Se Cala",
+     "carnavalesco": "Plínio Santtos",
+     "cores": [
+      "#0b7a3b",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 9
+    },
+    {
+     "slug": "alegria-do-vilar",
+     "nome": "Alegria do Vilar",
+     "enredo": "Um Conto de Fábulas",
+     "carnavalesco": "",
+     "cores": [
+      "#c8102e",
+      "#f2c200",
+      "#1f4fa8"
+     ],
+     "capa": null,
+     "ordem": 10
+    },
+    {
+     "slug": "feitico-carioca",
+     "nome": "Feitiço Carioca",
+     "enredo": "A Mãe do Bispo e Até Floriano Sentem Orgulho, Sim, da Broadway Tupiniquim: Cinelândia",
+     "carnavalesco": "Jean Rodrigues",
+     "cores": [
+      "#f28c28",
+      "#1f4fa8",
+      "#ffffff"
+     ],
+     "capa": null,
+     "ordem": 11
+    },
+    {
+     "slug": "lins-imperial",
+     "nome": "Lins Imperial",
+     "enredo": "Lalú de Ouro: Um Rei Coroado na Folia",
+     "carnavalesco": "Agnaldo Corrêa e Lucas Abelha",
+     "cores": [
+      "#0b7a3b",
+      "#e85a9b"
+     ],
+     "capa": null,
+     "ordem": 12
+    }
+   ]
+  }
+ ]
+}
