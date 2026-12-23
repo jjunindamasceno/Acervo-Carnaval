@@ -43,7 +43,7 @@ def arquivos():
 
 MANTER_FUNDO = set()   # (a Rocinha tinha fundo mantido; trocada em 12/2026 pelo escudo redondo recortado da bandeira na Wikipédia)
 FORCAR_DISCO = {"unidos-de-manguinhos", "inocentes-da-baixada"}   # sobras cinzas ou contorno serrilhado no arquivo: o disco esconde
-CARTAO = {"botafogo-samba-clube", "fio-de-ouro"}  # fundo próprio / foto
+CARTAO = {"botafogo-samba-clube", "fio-de-ouro", "pavilhao.webp", "malungos", "estacao-invernada", "escudo-circulo"}  # fundo próprio / foto
 # letreiros com miolo de letra branco opaco: (arquivo, linha a partir da qual fica o letreiro)
 MIOLO_LETRAS = {"fotos/palpite/mangueira.webp": 380}
 

@@ -26,7 +26,7 @@ OUT_DIR = os.environ.get("AUDIO_OUT"); BASE = os.environ.get("AUDIO_BASE")
 def secoes(d):
     sin = d["sinopse"] or d["historico"]
     hist = d["historico"] if d["sinopse"] else []  # histórico só tem botão próprio quando há sinopse
-    return [("sinopse", sin), ("justificativa", d["justificativa"]), ("justSamba", d["samba"]["justificativa"]), ("historico", hist)]
+    return [("sinopse", sin), ("justificativa", d.get("justificativa")), ("justSamba", d["samba"].get("justificativa")), ("historico", hist)]
 
 idx = json.load(open(os.path.join(data_dir, "index.json")))
 for noite in idx["noites"]:
