@@ -15,7 +15,9 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Em 2024, o GRES Renascer de Jacarepaguá contará a filosofia UBUNTU. Um antropólogo visitou um povoado africano. Ele quis conhecer a sua cultura e averiguar quais eram os seus valores fundamentais. Assim que lhe ocorreu uma brincadeira para as crianças. Ele colocou um cesto de frutas perto de uma árvore. E disse o seguinte às crianças: – A primeira que chegar à árvore ficará com o cesto de frutas. Mas, quando o homem deu o sinal para que começasse a corrida em direção ao cesto, as crianças deram as mãos umas as outras e começaram a correr juntas. Ao chegarem ao mesmo tempo todos desfrutaram do prêmio. Eles se sentaram e repartiram as frutas. O antropólogo lhes perguntou por que tinham feito isso, quando somente um poderia ter ficado com todo o cesto. Uma das crianças respondeu: – ‘Ubuntu’.  Como um de nós poderia ficar feliz se o resto estivesse triste? Ubuntu é uma antiga palavra africana que na cultura Zulu e Xhosa significa ‘Sou quem sou porque somos todos nós’. É uma filosofia que consiste em acreditar que cooperando se consegue a harmonia, já que se consegue a felicidade de todos."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -100,7 +102,13 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2024 – Renascer de Jacarepaguá",
   "fonteLetra": "da página da escola no Galeria do Samba (2024)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "texto da escola publicado pelo blog Samba na Intendente, “5ª – Renascer de Jacarepaguá / Série Prata / Carnaval 2024”, 14 jan. 2024"
+  },
+  "links": {
+   "sinopse": "https://sambanaintendente.blog/2024/01/14/5a-renascer-de-jacarepagua-serie-prata-carnaval-2024/"
+  }
  },
  "noite": "2024-02-16",
  "noiteNome": "Sexta-feira, 16/02/2024",

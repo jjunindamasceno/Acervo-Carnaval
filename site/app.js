@@ -3549,7 +3549,7 @@ function pRoteiroTexto(e) {
   return `
   <div class="sec-head"><h2>Roteiro do desfile</h2></div>
   <div class="prose rt-txt">${out.join("")}</div>
-  ${source(e, e.paginas.roteiro)}`;
+  ${source(e, e.paginas.roteiro, "roteiro")}`;
 }
 function pRoteiro(e) {
   return `

@@ -14,6 +14,7 @@ import collections, concurrent.futures as cf, glob, json, os, re, sys, threading
 from urllib.parse import urlsplit
 
 UA = "AcervoCarnavalBot/1.0 (projeto academico sem fins lucrativos)"
+NAO_VISITA = ("galeriadosamba.com.br",)  # robots.txt proíbe robôs: o link é conferido só por pessoas
 RX_URL = re.compile(r'https?://[^"\s\\<>]+')
 
 
@@ -84,6 +85,7 @@ def urls_dos_dados(site):
         elif isinstance(o, list):
             for v in o: anda(v, f)
         elif isinstance(o, str) and re.fullmatch(r"https?://\S+", o.strip()):
+            if urlsplit(o.strip()).netloc.endswith(NAO_VISITA): return
             onde.setdefault(o.strip().split("#")[0], os.path.relpath(f, site))
     for f in glob.glob(os.path.join(site, "data", "**", "*.json"), recursive=True):
         anda(json.load(open(f, encoding="utf-8")), f)

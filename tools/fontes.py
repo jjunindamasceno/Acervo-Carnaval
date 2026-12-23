@@ -8,7 +8,8 @@ e o próprio Internet Archive, que já é uma cópia.
 """
 import glob, json, os, re, sys
 
-FORA = ("youtube.com", "youtu.be", "drive.google.com", "docs.google.com", "web.archive.org", "archive.org", "jjunindamasceno.github.io", "acervo-carnaval.pages.dev", "tally.so", "goatcounter.com")
+FORA = ("youtube.com", "youtu.be", "drive.google.com", "docs.google.com", "web.archive.org", "archive.org", "jjunindamasceno.github.io", "acervo-carnaval.pages.dev", "tally.so", "goatcounter.com",
+        "galeriadosamba.com.br")  # robots.txt proíbe robôs (Disallow: /): não copiar nem visitar por rotina
 
 
 def coleta(site):

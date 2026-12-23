@@ -15,7 +15,9 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "O G.R.E.S Acadêmicos do Dendê para o carnaval de 2024 vem levantar a bandeira do Feminismo, das mulheres que foram protagonistas na história do Brasil, enaltecendo as figuras que se destacaram em suas áreas e deixaram seu nome na história. Convidamos você que se iguala ao movimento feminista, e exalta aquelas que deram parte de sua vida para o crescimento do Brasil para junto ao Acadêmicos do Dendê com o enredo, “Na beleza das flores e no brilho das cores, mulheres guerreiras do nosso Brasil” nos juntarmos e darmos esse grito de alerta contra o feminicídio, contra a violência doméstica e falarmos dessas guerreiras do nosso País."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -91,7 +93,13 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2024 – Acadêmicos do Dendê",
   "fonteLetra": "da página da escola no Galeria do Samba (2024)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "texto da escola publicado pelo blog Samba na Intendente, “16ª – Acadêmicos do Dendê / Série Prata / Carnaval 2024”, 17 jan. 2024"
+  },
+  "links": {
+   "sinopse": "https://sambanaintendente.blog/2024/01/17/16a-academicos-do-dende-serie-prata-carnaval-2024/"
+  }
  },
  "noite": "2024-02-16",
  "noiteNome": "Sexta-feira, 16/02/2024",

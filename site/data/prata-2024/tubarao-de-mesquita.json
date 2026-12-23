@@ -16,8 +16,28 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
- "justificativa": [],
+ "sinopse": [
+  "Água como elemento essencial para a vida humana.",
+  "Água, seus caminhos e descaminhos da Baixada Fluminense até desaguar no Rio de Janeiro.",
+  "Simbolismo da água.",
+  "Graciosa água. Urge preservar suas fontes.",
+  "Se é tanta água, cadê a minha? Se água é vida, eu quero viver!",
+  "Os rios da Baixada Fluminense têm importância histórica para a formação da nossa região e da região metropolitana do Rio de Janeiro. Escolher falar sobre os nossos rios e da importância para a formação e crescimento de ambas regiões é para nós baixadenses da Tubarão de Mesquita a oportunidade de mostrar que a Baixada fez e faz história seguindo o curso de suas águas, dos rios que tanto nos alimentam, encantam e nos orgulham pela capacidade de levar em seu leito, ao outro, o bem maior, a água, a vida. Rios que, desde tempos idos, dividem generosamente suas águas com o “irmão maior” – o Rio de Janeiro, mesmo correndo o risco de provocar carência entre seus não menos importantes irmãos baixadenses.",
+  "Contar a história dos nossos rios, da nossa água, não só a que chega até nossas torneiras, ou não, mas também da água e seus simbolismos, da água que precisamos cuidar, preservar para não faltar pelo bem de todos nós, é o que vamos fazer.",
+  "No caminho das águas dos rios da Baixada Fluminense até a chegada à cidade do Rio de Janeiro muito tempo passou, muitos projetos foram pensados, muitas tentativas se sucederam e grandes empreendimentos aconteceram.",
+  "Água distribuída por chafarizes e suas bicas, como o “Mãe D’água” com dezesseis bicas; a construção do Aqueduto do Carioca; o “comércio da água” pelos aguadeiros (cativos e índios); construção da ferrovia Rio D’ouro até a Serra do Mar para facilitar a captação de água em diferentes bacias hidrográficas; a água das cachoeiras do Rio Tinguá levadas ao reservatório Rio D’ouro com a finalidade de abastecer a Corte no segundo reinado; a Bacia do Guandu inaugurando sua primeira ETA (Estação de Tratamento de Água) em Nova Iguaçu; foram algumas das ações que concorreram para o movimento de nossas águas e o deságue no rio maior.",
+  "Dentre tantos rios importantes para a formação da Baixada e a vida na metrópole colonial, o Rio Iguaçu que faz parte da Bacia Iguaçu-Sarapuí, como tantos outros que cortam a Baixada foi caminho para os índios e importante meio para assentamentos dos colonos, por ser navegável e via de acesso a outras regiões.",
+  "O Rio Dona Eugênia que nasce na área de Proteção Ambiental do Gericinó atravessa o tecido urbano de Mesquita e tem trechos em que a natureza ainda está preservada e faz a alegria de muitos mesquitenses.",
+  "Por conta das nossas águas, dos nossos rios temos uma natureza farta, uma joia arquitetônica nas terras de Iguaçu que é o Reservatório Rio D’ouro em um sítio natural coberto pela Mata Atlântica; a Bica da Mulata e Oxum que abre os caminhos para água, levando a vida, esperança e renovação, sempre.",
+  "A água é preciosa. Precisamos assumir nossas responsabilidades em relação ao seu uso e agir para que possamos ter sempre água com qualidade e em quantidade para todos.",
+  "Os rios que cortam a Baixada Fluminense merecem o nosso respeito pois nos dão vida e levam a vida para além das nossas fronteiras."
+ ],
+ "justificativa": [
+  "A escolha do enredo “A água de nossos rios deságua num rio maior” pela Tubarão de Mesquita, vem oportunizar, mostrar que a Baixada Fluminense foi e continua sendo importante não só para nós baixadenses mas também para nossos vizinhos irmãos.",
+  "A história social da Baixada Fluminense e da região metropolitana do Rio de Janeiro vem embalada pelo movimento das águas dos nossos rios que, generosamente rompendo fronteiras sacia a sede do “irmão maior”, o Rio de Janeiro, levando até ele esse precioso líquido, tão importante para a sobrevivência de todos nós.",
+  "Queremos mostrar o quão importante são os nossos rios para a formação e crescimento da Baixada e da cidade do Rio de Janeiro, como os rios que cortam a Baixada Fluminense ao longo da história se movimentam para desaguar no “rio maior” e abastecer a cidade do Rio, tão carente desse líquido vital.",
+  "A Baixada tem belezas naturais, tem força e rios que continuam seu caminho levando vida, esperança e renovação por onde passam."
+ ],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
@@ -92,7 +112,15 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2024 – Tubarão de Mesquita",
   "fonteLetra": "da página da escola no Galeria do Samba (2024)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "justificativa": "texto da escola publicado pelo blog Samba na Intendente, “Tubarão de Mesquita divulgou seu Enredo para o próximo Carnaval”, 20 ago. 2023",
+   "sinopse": "texto da escola publicado pelo blog Samba na Intendente, “Tubarão de Mesquita divulgou seu Enredo para o próximo Carnaval”, 20 ago. 2023"
+  },
+  "links": {
+   "justificativa": "https://sambanaintendente.blog/2023/08/20/tubarao-de-mesquita-divulgou-seu-enredo-para-o-proximo-carnaval/",
+   "sinopse": "https://sambanaintendente.blog/2023/08/20/tubarao-de-mesquita-divulgou-seu-enredo-para-o-proximo-carnaval/"
+  }
  },
  "noite": "2024-02-16",
  "noiteNome": "Sexta-feira, 16/02/2024",
