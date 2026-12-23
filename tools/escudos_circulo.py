@@ -8,11 +8,12 @@ SLUGS = """academicos-da-barra-da-tijuca academicos-do-dende academicos-do-tatua
 inocentes-da-baixada leandro-de-itaquera mocidade-unida-da-mooca torcida-jovem uirapuru-da-mooca uniao-da-ilha
 flor-de-maio unidos-de-vila-maria x-9-paulistana arrastao-de-cascadura independente-da-praca-da-bandeira mocidade-de-vicente-de-carvalho""".split()
 
-def circulo(arq, sai, lado=480, folga=1.07):
+def circulo(arq, sai, lado=640, folga=1.07):
     m = Image.open(arq).convert("RGBA"); b = Image.new("RGBA", m.size, "white"); b.alpha_composite(m); b = b.convert("RGB")
     a = np.array(b); tinta = a.min(2) < 236
     ys, xs = np.nonzero(tinta); b = b.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); tinta = tinta[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
-    ys, xs = np.nonzero(tinta); w, h = b.size; cx, cy = w / 2, h / 2
+    linhas = np.nonzero(tinta.any(1))[0]; w, h = b.size; cx, cy = w / 2, h / 2  # basta a ponta esquerda e a direita de cada linha
+    ys = np.concatenate([linhas, linhas]); xs = np.concatenate([tinta[linhas].argmax(1), w - 1 - tinta[linhas][:, ::-1].argmax(1)])
     for _ in range(400):  # menor círculo que contém o desenho (aproximação iterativa)
         d = np.hypot(xs - cx, ys - cy); i = d.argmax(); cx += (xs[i] - cx) * .01; cy += (ys[i] - cy) * .01
     r = np.hypot(xs - cx, ys - cy).max() * folga; f = lado / (2 * r)

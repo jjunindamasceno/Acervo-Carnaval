@@ -1,0 +1,375 @@
+{
+ "escudos": {
+  "sp/combinados-de-sapopemba": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/falcao-do-morro-itaquerense": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/filhotes-da-x-9": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/fio-de-ouro": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/flor-de-liz": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/flor-de-maio": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/folha-azul-dos-marujos": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/imperial": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/primeira-de-vila-carolina": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/prova-de-fogo": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/unidos-de-guaianases": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/unidos-de-santa-barbara": "Foto do pavilhão · acervo SASP (sasp.com.br)",
+  "sp/unidos-do-vale-encantado": "Foto do pavilhão · acervo SASP (sasp.com.br)"
+ },
+ "pavilhoes": {
+  "rj/beija-flor": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/caprichosos-de-pilares": "LIESA, Livro Abre-Alas 2000, p. 142 do volume escaneado",
+  "rj/grande-rio": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/imperatriz-leopoldinense": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/imperio-serrano": "LIESA, Livro Abre-Alas 1999, p. 186 do volume escaneado",
+  "rj/mangueira": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/mocidade": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/paraiso-do-tuiuti": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/portela": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/porto-da-pedra": "LIESA, Livro Abre-Alas 2000, p. 6 do volume escaneado",
+  "rj/salgueiro": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/sao-clemente": "LIESA, Livro Abre-Alas 1999, p. 6 do volume escaneado",
+  "rj/tradicao": "LIESA, Livro Abre-Alas 2000, p. 172 do volume escaneado",
+  "rj/uniao-da-ilha": "LIESA, Livro Abre-Alas 2000, p. 127 do volume escaneado",
+  "rj/uniao-de-marica": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/unidos-da-tijuca": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/vila-isabel": "LIESA, pavilhão atual (liesa.org.br)",
+  "rj/viradouro": "LIESA, pavilhão atual (liesa.org.br)",
+  "sp/academicos-do-tatuape": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/academicos-do-tucuruvi": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/aguia-de-ouro": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/barroca-zona-sul": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/brinco-da-marquesa": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/camisa-12": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/camisa-verde-e-branco": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/colorado-do-bras": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/dom-bosco-de-itaquera": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/dragoes-da-real": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/explosao-da-zona-norte": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/falcao-do-morro-itaquerense": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/filhotes-da-x-9": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/fio-de-ouro": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/flor-de-liz": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/imperador-do-ipiranga": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/imperatriz-da-pauliceia": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/imperial": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/imperio-de-casa-verde": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/independente-tricolor": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/leandro-de-itaquera": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/mancha-verde": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/mocidade-alegre": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/mocidade-unida-da-mooca": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/morro-da-casa-verde": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/nene-de-vila-matilde": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/passo-de-ouro": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/perola-negra": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/portela-da-zona-sul": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/primeira-da-cidade-lider": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/primeira-de-vila-carolina": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/raizes-de-vila-piaui": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/rosas-de-ouro": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/tom-maior": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/torcida-jovem": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/uirapuru-da-mooca": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/unidos-de-sao-lucas": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/unidos-de-sao-miguel": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/unidos-de-vila-maria": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/unidos-do-peruche": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/vai-vai": "SASP – Sociedade Amantes do Samba Paulista",
+  "sp/x-9-paulistana": "SASP – Sociedade Amantes do Samba Paulista"
+ },
+ "pavilhoes_por_ano": {
+  "1998/beija-flor": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 165 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 165
+   }
+  },
+  "1998/caprichosos-de-pilares": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 9 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 9
+   }
+  },
+  "1998/grande-rio": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 119 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 119
+   }
+  },
+  "1998/imperatriz-leopoldinense": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 89 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 89
+   }
+  },
+  "1998/mangueira": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 43 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 43
+   }
+  },
+  "1998/mocidade": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 189 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 189
+   }
+  },
+  "1998/portela": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 219 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 219
+   }
+  },
+  "1998/porto-da-pedra": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 151 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 151
+   }
+  },
+  "1998/salgueiro": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 51 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 51
+   }
+  },
+  "1998/tradicao": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 9 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 9
+   }
+  },
+  "1998/uniao-da-ilha": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 261 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 261
+   }
+  },
+  "1998/unidos-da-tijuca": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 223 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 223
+   }
+  },
+  "1998/vila-isabel": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 81 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998",
+    "pagina": 81
+   }
+  },
+  "1998/viradouro": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1998, p. 111 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1998A",
+    "pagina": 111
+   }
+  },
+  "1999/beija-flor": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 177 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 177
+   }
+  },
+  "1999/caprichosos-de-pilares": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 77 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 77
+   }
+  },
+  "1999/grande-rio": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 49 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 49
+   }
+  },
+  "1999/imperatriz-leopoldinense": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 233 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 233
+   }
+  },
+  "1999/imperio-serrano": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 186 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 186
+   }
+  },
+  "1999/mangueira": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 107 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 107
+   }
+  },
+  "1999/mocidade": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 137 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 137
+   }
+  },
+  "1999/portela": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 92 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 92
+   }
+  },
+  "1999/salgueiro": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 122 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 122
+   }
+  },
+  "1999/sao-clemente": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 6 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 6
+   }
+  },
+  "1999/tradicao": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 7 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999A",
+    "pagina": 7
+   }
+  },
+  "1999/uniao-da-ilha": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 56 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 56
+   }
+  },
+  "1999/vila-isabel": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 150 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 150
+   }
+  },
+  "1999/viradouro": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 1999, p. 210 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "1999",
+    "pagina": 210
+   }
+  },
+  "2000/beija-flor": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 161 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 161
+   }
+  },
+  "2000/caprichosos-de-pilares": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 142 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 142
+   }
+  },
+  "2000/grande-rio": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 64 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 64
+   }
+  },
+  "2000/imperatriz-leopoldinense": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 103 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 103
+   }
+  },
+  "2000/mangueira": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 49 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 49
+   }
+  },
+  "2000/mocidade": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 206 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 206
+   }
+  },
+  "2000/portela": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 238 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 238
+   }
+  },
+  "2000/porto-da-pedra": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 6 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 6
+   }
+  },
+  "2000/salgueiro": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 75 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 75
+   }
+  },
+  "2000/tradicao": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 172 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 172
+   }
+  },
+  "2000/uniao-da-ilha": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 127 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 127
+   }
+  },
+  "2000/unidos-da-tijuca": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 7 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 7
+   }
+  },
+  "2000/vila-isabel": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 100 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000",
+    "pagina": 100
+   }
+  },
+  "2000/viradouro": {
+   "pavilhaoFonte": "LIESA, Livro Abre-Alas 2000, p. 253 do volume escaneado",
+   "pavilhaoLivro": {
+    "arquivo": "2000A",
+    "pagina": 253
+   }
+  }
+ }
+}
