@@ -321,7 +321,7 @@ async function contagemInicio(anos) {
   /* cada dia leva à noite de desfiles: Rio primeiro, depois São Paulo */
   const noiteDe = t => { for (const k of chaves) { const i = idxs[chaves.indexOf(k)]; const n = i && i.noites.find(n => dataNoite(n) === t); if (n) return [k, n]; } return []; };
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
-  const topo = d0 > 0 ? `<button type="button" class="n" data-cd="${d0}" data-cd-ano="${prox}" data-cd-dia="${dias[0]}" aria-label="${d0} ${d0 === 1 ? "dia" : "dias"}. Compartilhar a contagem">${d0}</button><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
+  const topo = d0 > 0 ? `<button type="button" class="n" data-cd="${d0}" data-cd-ano="${prox}" aria-label="${d0} ${d0 === 1 ? "dia" : "dias"}. Compartilhar a contagem">${d0}</button><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
     : iHoje >= 0 ? `<button type="button" class="n" data-cd="0" data-cd-ano="${prox}" data-cd-n="${iHoje + 1}" aria-label="Hoje. Compartilhar a contagem">Hoje</button><span class="t">${iHoje === 0 ? "<b>É hoje o dia da alegria!</b> 1º dia de carnaval" : `<b>${iHoje + 1}º dia de carnaval</b>`}</span>`
     : `<span class="t"><b>Carnaval em andamento</b></span>`;
   return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="linha">${topo}</div>
@@ -335,49 +335,62 @@ async function contagemInicio(anos) {
 document.addEventListener("click", async ev => { const b = ev.target.closest(".cdg [data-cd]"); if (!b || b.dataset.ocupado) return;
   if (ev.detail) b.blur(); /* toque ou mouse: ao fechar a janela, o número não ganha contorno */
   b.dataset.ocupado = "1"; const d = +b.dataset.cd, ano = b.dataset.cdAno, n = +b.dataset.cdN || 0;
-  const blob = await desenhaContagem({ d, ano, n, dia: +b.dataset.cdDia || 0 }).catch(() => null); delete b.dataset.ocupado; if (!blob) return;
+  const blob = await desenhaContagem({ d, ano, n }).catch(() => null); delete b.dataset.ocupado; if (!blob) return;
   const frase = d > 1 ? `Faltam ${d} dias para o carnaval ${ano}!` : d === 1 ? `Falta 1 dia para o carnaval ${ano}!` : n > 1 ? `${n}º dia do carnaval ${ano}!` : "É hoje o dia da alegria!";
   janelaImagem(blob, `carnaval-${ano}-${d ? `faltam-${d}` : `dia-${n}`}.png`, frase, `${frase} https://acervo-carnaval.pages.dev/`); });
-/* arte da contagem (1080×1920): anoitecer na avenida, com os postes do Anhembi dos lados e o arco da Apoteose no fim da pista */
-async function desenhaContagem({ d, ano, n, dia }) {
-  const W = 1080, H = 1920, CX = W / 2, HZ = 1392, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
-  const SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
-  await Promise.all(["800 80px Fraunces", '800 80px "J reto"', "500 50px Fraunces", "500 30px Inter"].map(z => document.fonts.load(z, "J Aa1").catch(() => {})));
+/* arte da contagem (1080×1920): noite de show, com os canhões de luz virados para o céu atrás do arco da Apoteose e os postes do Anhembi dos lados */
+async function desenhaContagem({ d, ano, n }) {
+  const W = 1080, H = 1920, CX = W / 2, HZ = 1440, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
+  const NUM = '"Cinzel num", Fraunces, Georgia, serif', SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(['700 80px "Cinzel num"', "700 46px Fraunces", "500 46px Fraunces", "500 30px Inter"].map(z => document.fonts.load(z, "Aa1").catch(() => {})));
   const logo = await new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = "icon.svg"; });
   const cor = (g, l) => { l.forEach(([p, c]) => g.addColorStop(p, c)); return g; };
-  /* céu */
-  x.fillStyle = cor(x.createLinearGradient(0, 0, 0, HZ), [[0, "#1c1546"], [.42, "#6a1f63"], [.74, "#c93a4c"], [1, "#f6a945"]]); x.fillRect(0, 0, W, HZ + 2);
-  x.fillStyle = cor(x.createRadialGradient(CX, HZ, 10, CX, HZ, 520), [[0, "rgba(255,226,150,.6)"], [.35, "rgba(255,205,120,.35)"], [1, "rgba(255,190,100,0)"]]); x.fillRect(0, HZ - 520, W, 520);
-  /* confete: fixo (sempre o mesmo desenho) e longe do texto */
-  let sem = 11; const rnd = () => (sem = (sem * 9301 + 49297) % 233280) / 233280, CORES = ["#f2c14e", "#ff8fb3", "#8fc1ff", "#7fe0ad", "#ffffff"];
-  for (let i = 0; i < 96; i++) { const px = rnd() * W, py = rnd() * 1080, r = 5 + rnd() * 8, a = rnd() * 7, c = CORES[i % 5], redondo = i % 3 === 0;
-    if (px > 90 && px < W - 90 && py > 230 && py < 1090) continue;
-    x.save(); x.translate(px, py); x.rotate(a); x.globalAlpha = .9; x.fillStyle = c; x.beginPath(); redondo ? x.arc(0, 0, r * .7, 0, 7) : x.roundRect(-r, -r * .45, r * 2, r * .9, 2); x.fill(); x.restore(); }
-  /* chão e pista */
-  x.fillStyle = cor(x.createLinearGradient(0, HZ, 0, H), [[0, "#5c1c4e"], [1, "#1c1546"]]); x.fillRect(0, HZ, W, H - HZ);
-  x.fillStyle = cor(x.createLinearGradient(0, HZ, 0, H), [[0, "#fff0cf"], [.55, "#efc9a4"], [1, "#d79c93"]]); x.beginPath(); x.moveTo(CX - 118, HZ); x.lineTo(CX + 118, HZ); x.lineTo(CX + 640, H); x.lineTo(CX - 640, H); x.closePath(); x.fill();
+  /* noite */
+  x.fillStyle = cor(x.createLinearGradient(0, 0, 0, H), [[0, "#050817"], [.45, "#0d1440"], [.75, "#2a1a5e"], [1, "#0a0a24"]]); x.fillRect(0, 0, W, H);
+  let sem = 23; const rnd = () => (sem = (sem * 9301 + 49297) % 233280) / 233280;
+  /* feixes: pilhas de cunhas desenhadas numa tela 5× menor e ampliadas; a ampliação deixa a borda macia (o Safari não tem filtro de desfoque) */
+  const K = 5, lz = document.createElement("canvas"); lz.width = W / K; lz.height = HZ / K; const y = lz.getContext("2d"); y.scale(1 / K, 1 / K); y.globalCompositeOperation = "lighter";
+  const feixe = (px, ang, larg, rgb, forca, comp = 1900) => { y.save(); y.translate(px, HZ + 12); y.rotate(ang * Math.PI / 180);
+    y.fillStyle = cor(y.createLinearGradient(0, 0, 0, -comp), [[0, `rgba(${rgb},${forca})`], [.4, `rgba(${rgb},${forca * .62})`], [.8, `rgba(${rgb},${forca * .3})`], [1, `rgba(${rgb},${forca * .1})`]]);
+    for (let i = 1; i <= 6; i++) { const w = larg * i / 6; y.beginPath(); y.moveTo(-4 - w * .03, 0); y.lineTo(-w, -comp); y.lineTo(w, -comp); y.lineTo(4 + w * .03, 0); y.closePath(); y.fill(); } y.restore(); };
+  const OURO = "255,206,110", BRANCO = "214,226,255", ROSA = "255,96,170", AZUL = "80,140,255";
+  [[70, 26, 105, OURO, .12], [70, 8, 90, ROSA, .12], [250, -17, 100, AZUL, .15], [250, 15, 85, BRANCO, .1], [430, -7, 90, OURO, .11]].forEach(([px, a, l, c, f]) => { feixe(px, a, l, c, f); feixe(W - px, -a, l, c, f); });
+  x.save(); x.beginPath(); x.rect(0, 0, W, HZ); x.clip(); x.globalCompositeOperation = "lighter"; x.imageSmoothingEnabled = true; x.imageSmoothingQuality = "high"; x.drawImage(lz, 0, 0, W, HZ);
+  /* clarão no chão, de onde saem as luzes */
+  x.fillStyle = cor(x.createRadialGradient(CX, HZ, 10, CX, HZ, 620), [[0, "rgba(255,196,110,.55)"], [.3, "rgba(230,90,150,.26)"], [1, "rgba(60,60,200,0)"]]); x.fillRect(0, HZ - 620, W, 620);
+  [70, 250, 430, W - 430, W - 250, W - 70].forEach(px => { x.fillStyle = cor(x.createRadialGradient(px, HZ, 1, px, HZ, 70), [[0, "rgba(255,246,220,.95)"], [.2, "rgba(255,225,170,.45)"], [1, "rgba(255,200,140,0)"]]); x.fillRect(px - 70, HZ - 70, 140, 70); });
+  x.restore();
+  /* chuva de papel dourado e prateado: fixa e longe do texto */
+  for (let i = 0; i < 150; i++) { const px = rnd() * W, py = rnd() * 1120, r = 4 + rnd() * 8, a = rnd() * 7, c = ["#ffd97a", "#fff3cf", "#e9b44c", "#ff9ecb", "#a9c8ff"][i % 5];
+    if (px > 70 && px < W - 70 && py > 270) continue;
+    x.save(); x.translate(px, py); x.rotate(a); x.globalAlpha = .55 + rnd() * .45; x.fillStyle = c; x.beginPath(); x.roundRect(-r, -r * .4, r * 2, r * .8, 2); x.fill(); x.restore(); }
+  /* passarela iluminada */
+  x.fillStyle = "#0b0a26"; x.fillRect(0, HZ, W, H - HZ);
+  const pista = new Path2D(`M${CX - 122} ${HZ}H${CX + 122}L${CX + 560} ${H}H${CX - 560}z`);
+  x.fillStyle = cor(x.createLinearGradient(0, HZ, 0, H), [[0, "#ffe2a6"], [.12, "#b9679a"], [.42, "#4a2b80"], [1, "#1a1550"]]); x.fill(pista);
+  x.save(); x.lineWidth = 3; x.strokeStyle = cor(x.createLinearGradient(0, HZ, 0, H), [[0, "#fff0c4"], [1, "rgba(255,206,110,.35)"]]); [-1, 1].forEach(l => { x.beginPath(); x.moveTo(CX + l * 122, HZ); x.lineTo(CX + l * 560, H); x.stroke(); }); x.restore();
   /* arco da Apoteose */
-  x.save(); x.translate(CX, HZ); x.scale(1.45, 1.45); x.translate(-150, -310.3); x.fillStyle = "#fffaf0"; x.fill(new Path2D(ARCO_APOTEOSE)); x.fillStyle = "rgba(150,70,70,.4)"; x.fill(new Path2D(ARCO_ESPESSURA)); x.restore();
-  /* postes do Anhembi, do fundo para a frente */
+  x.save(); x.translate(CX, HZ); x.scale(1.5, 1.5); x.translate(-150, -310.3); x.fillStyle = "#fffaf0"; x.fill(new Path2D(ARCO_APOTEOSE)); x.fillStyle = "rgba(214,150,90,.75)"; x.fill(new Path2D(ARCO_ESPESSURA)); x.restore();
+  /* postes do Anhembi: primeiro as luzes, depois os postes */
   const poste = new Path2D(POSTE_ANHEMBI), pe = new Path2D("M101.700 -34L105.800 -35.800L125 0H120.300z");
-  /* primeiro todas as luzes, depois os postes: a luz de um não apaga o outro */
   const postes = f => [2.75, 4.1].forEach(k => [1, -1].forEach(l => { x.save(); x.translate(CX, HZ + (k - 2.4) * 26); x.scale(l * k, k); f(); x.restore(); }));
-  postes(() => { x.translate(44, -71); x.fillStyle = cor(x.createRadialGradient(0, 0, 1, 0, 0, 26), [[0, "rgba(255,240,190,.9)"], [.35, "rgba(255,226,150,.42)"], [1, "rgba(255,220,140,0)"]]); x.beginPath(); x.arc(0, 0, 26, 0, 7); x.fill(); });
-  postes(() => { x.fillStyle = "#2a1a4a"; x.fill(poste); x.fill(pe); x.translate(44, -71); x.rotate(-.24); x.fillRect(-5, -5.5, 10, 11); x.fillStyle = "#fff6d8"; [[-2.3, -2.6], [2.3, -2.6], [-2.3, 2.6], [2.3, 2.6]].forEach(([a, b]) => { x.beginPath(); x.arc(a, b, 1.8, 0, 7); x.fill(); }); });
+  postes(() => { x.translate(44, -71); x.fillStyle = cor(x.createRadialGradient(0, 0, 1, 0, 0, 26), [[0, "rgba(255,240,200,.8)"], [.35, "rgba(255,226,160,.28)"], [1, "rgba(255,220,140,0)"]]); x.beginPath(); x.arc(0, 0, 26, 0, 7); x.fill(); });
+  postes(() => { x.fillStyle = "#d9cdf0"; x.fill(poste); x.fill(pe); x.translate(44, -71); x.rotate(-.24); x.fillStyle = "#efe6ff"; x.fillRect(-5, -5.5, 10, 11); x.fillStyle = "#ffb938"; [[-2.3, -2.6], [2.3, -2.6], [-2.3, 2.6], [2.3, 2.6]].forEach(([a, b]) => { x.beginPath(); x.arc(a, b, 1.8, 0, 7); x.fill(); }); });
   /* texto */
-  const cabe = (t, tam, max) => { do { x.font = `800 ${tam}px ${SER}`; if (x.measureText(t).width <= max) break; tam -= 4; } while (tam > 60); return tam; };
-  x.textAlign = "center"; x.textBaseline = "alphabetic"; x.fillStyle = "#fff";
   const [cima, meio, baixo] = d > 0 ? [d === 1 ? "Falta" : "Faltam", String(d), `${d === 1 ? "dia" : "dias"} para o carnaval ${ano}`] : n > 1 ? ["", `${n}º dia`, `de carnaval ${ano}`] : ["", "É hoje", "o dia da alegria!"];
-  if (cima) { x.font = `500 76px ${SER}`; x.fillText(cima, CX, 330); }
-  const z = cabe(meio, d > 0 ? 640 : 380, W - 200), m = (x.font = `800 ${z}px ${SER}`, x.measureText(meio)), alto = m.actualBoundingBoxAscent, by = d > 0 ? 390 + alto : 620 + alto / 2;
-  x.fillText(meio, CX + (m.actualBoundingBoxLeft - m.actualBoundingBoxRight) / 2, by);
-  x.font = `500 60px ${SER}`; x.fillText(baixo, CX, by + (d > 0 ? 118 : 150));
-  if (d > 0 && dia) { const t = new Date(dia); x.font = `500 34px ${SAN}`; x.globalAlpha = .82; x.fillText(`Primeiro desfile: ${t.getUTCDate()} de ${["janeiro", "fevereiro", "março"][t.getUTCMonth()] || ""}`, CX, by + 182); x.globalAlpha = 1; }
-  /* rodapé: a marca e o endereço, no centro da pista */
-  x.fillStyle = "#2a1a4a"; x.font = `700 46px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 46px ${SER}`; const wC = x.measureText("Carnaval").width, mx = CX - (84 + wA + wC) / 2, fy = 1706;
+  x.textAlign = "center"; x.textBaseline = "alphabetic";
+  let z = d > 0 ? 620 : 300; do { x.font = `700 ${z}px ${NUM}`; if (x.measureText(meio).width <= W - 170) break; z -= 4; } while (z > 60);
+  const m = x.measureText(meio), alto = m.actualBoundingBoxAscent, by = 680 + alto / 2;
+  x.save(); x.shadowColor = "rgba(5,8,30,.55)"; x.shadowBlur = 50; x.fillStyle = cor(x.createLinearGradient(0, by - alto, 0, by), [[0, "#fffbe9"], [.45, "#ffe3a0"], [1, "#e6a93d"]]);
+  x.fillText(meio, CX + (m.actualBoundingBoxLeft - m.actualBoundingBoxRight) / 2, by); x.restore();
+  x.fillStyle = "#fff"; x.save(); x.shadowColor = "rgba(5,8,30,.6)"; x.shadowBlur = 24;
+  if (cima) { x.font = `700 66px ${NUM}`; x.fillText(cima, CX, by - alto - 74); }
+  x.font = `700 54px ${NUM}`; x.fillText(baixo, CX, by + 124); x.restore();
+  /* rodapé: a marca e o endereço, no centro da passarela */
+  x.font = `700 46px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 46px ${SER}`; const wC = x.measureText("Carnaval").width, mx = CX - (84 + wA + wC) / 2, fy = 1716;
   if (logo) { x.save(); x.beginPath(); x.roundRect(mx, fy, 66, 66, 14); x.clip(); x.drawImage(logo, mx, fy, 66, 66); x.restore(); }
   x.textAlign = "left"; x.font = `700 46px ${SER}`; x.fillText("Acervo", mx + 84, fy + 49); x.font = `500 46px ${SER}`; x.fillText("Carnaval", mx + 84 + wA, fy + 49);
-  x.textAlign = "center"; x.font = `500 32px ${SAN}`; x.fillText("acervo-carnaval.pages.dev", CX, fy + 118);
+  x.textAlign = "center"; x.globalAlpha = .85; x.font = `500 32px ${SAN}`; x.fillText("acervo-carnaval.pages.dev", CX, fy + 118); x.globalAlpha = 1;
   return new Promise(ok => cv.toBlob(ok, "image/png"));
 }
 
