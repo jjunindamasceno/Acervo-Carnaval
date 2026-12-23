@@ -623,6 +623,8 @@ div.palp-slot{cursor:default}
 .cdg .k{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:500}
 .cdg .linha{display:flex;align-items:baseline;gap:12px;margin:0 0 14px}
 .cdg .n{font-family:var(--serif);font-weight:700;font-size:4.6rem;line-height:.9;letter-spacing:-.04em}
+/* o número abre a arte de compartilhar, mas não pode parecer botão */
+.cdg button.n{appearance:none;background:none;border:0;padding:0;margin:0;color:inherit;text-align:left;cursor:default;-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;user-select:none}
 .cdg .t{color:var(--muted);font-size:.98rem;line-height:1.35}
 .cdg .t b{color:var(--ink);font-weight:600}
 .cdg ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(54px,1fr));gap:6px;max-width:520px}
