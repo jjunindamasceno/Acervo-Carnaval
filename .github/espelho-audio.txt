@@ -1,5 +1,18 @@
 endereco=https://acervo-carnaval-audio.pages.dev/
-arquivos=758
-teste=1988-beija-flor-sinopse.mp3 200 content-type: audio/mpeg
-quando=2026-12-22T23:43:13Z
+arquivos=2003
+teste=1935-depois-eu-digo-sinopse.mp3 200 content-type: audio/mpeg
+quando=2026-12-23T00:00:59Z
 --- fim do log da publicação ---
+npm warn deprecated rollup-plugin-inject@3.0.2: This package has been deprecated and is no longer maintained. Please use @rollup/plugin-inject.
+npm warn deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
+✨ Compiled Worker successfully
+Uploading... (1993/2004)
+Uploading... (1997/2004)
+Uploading... (2001/2004)
+Uploading... (2004/2004)
+✨ Success! Uploaded 11 files (1993 already uploaded) (2.62 sec)
+
+✨ Uploading _headers
+✨ Uploading Functions bundle
+🌎 Deploying...
+✨ Deployment complete! Take a peek over at https://c11352d5.acervo-carnaval-audio.pages.dev
