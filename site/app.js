@@ -64,7 +64,13 @@ const fundoTransparente = i => { try { const N = 32, c = document.createElement(
   return t / n > 0.4; } catch (e) { return false; } };
 document.addEventListener("load", ev => { const i = ev.target;
   if (i.tagName === "IMG" && i.matches(".logo,.t-escudo,.tit-escudo") && i.naturalWidth > i.naturalHeight * 1.25)
-    i.classList.add(fundoTransparente(i) ? "largo" : "bandeira"); }, true);
+    i.classList.add(fundoTransparente(i) ? "largo" : "bandeira");
+  if (i.tagName === "IMG" && i.matches(".com-capa .tit-escudo") && fundoTransparente(i) && passaDoCirculo(i)) i.classList.add("solto"); }, true);
+/* logo de formato livre (Mangueira, Portela, Tijuca): encolhe para caber inteira no círculo da capa */
+function passaDoCirculo(i) { try { const N = 48, c = document.createElement("canvas"); c.width = c.height = N; const x = c.getContext("2d"), k = N / Math.max(i.naturalWidth, i.naturalHeight), w = i.naturalWidth * k, h = i.naturalHeight * k;
+  x.drawImage(i, (N - w) / 2, (N - h) / 2, w, h); const d = x.getImageData(0, 0, N, N).data; let n = 0;
+  for (let p = 0; p < N * N; p++) if (d[p * 4 + 3] > 90 && Math.min(d[p * 4], d[p * 4 + 1], d[p * 4 + 2]) < 235 && Math.hypot(p % N + .5 - N / 2, Math.floor(p / N) + .5 - N / 2) > N / 2 + 1) n++;
+  return n > 6; } catch (e) { return false; } }
 /* barrinha ao lado do nome: com duas cores, a principal ocupa 60%; com três ou mais, partes iguais */
 const barraCores = c => c.length < 3 ? `linear-gradient(${c[0]} 0 60%,${c[1] || c[0]} 60%)`
   : `linear-gradient(${c.map((x, i) => `${x} ${(i * 100 / c.length).toFixed(1)}% ${((i + 1) * 100 / c.length).toFixed(1)}%`).join(",")})`;
@@ -1971,8 +1977,6 @@ function resultadoHTML(ap0, idx, fotos) {
 }
 
 /* ---------- títulos de uma escola ---------- */
-/* fotos do pavilhão enviadas para escolas sem bandeira no acervo */
-const PAVILHAO_IMG = Object.fromEntries(["brasil-de-santos", "primeira-do-itaim-paulista", "independentes-de-cordovil", "unidos-de-campinho", "lavapes", "principe-negro", "imperio-do-cambuci", "cachoeira-imperio-do-samba", "uniao-independente-da-zona-sul"].map(s => [s, `fotos/acervo/${s}/pavilhao.webp`]));
 /* ficha da escola: idade, fundação e madrinha (data/fundacao.json, com fonte); campo sem fonte não aparece */
 function fichaEscola(f, link) {
   if (!f || !(f.f || f.m)) return "";
@@ -1980,20 +1984,19 @@ function fichaEscola(f, link) {
   if (f.f) { const [a, m, d] = f.f.split("-").map(Number); let n = hoje.getFullYear() - a;
     if (m && d && (hoje.getMonth() + 1 < m || (hoje.getMonth() + 1 === m && hoje.getDate() < d))) n--;
     idade = m && d ? `${n} ${n === 1 ? "ano" : "anos"}` : `${n - 1} ou ${n} anos`; }
-  const MES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
-  const data = f.f ? (() => { const [a, m, d] = f.f.split("-").map(Number); return d ? `${d}${d === 1 ? "º" : ""} de ${MES[m - 1]} de ${a}` : m ? `${MES[m - 1]} de ${a}` : String(a); })() : "";
+  const data = f.f ? f.f.split("-").reverse().join("/") : "";
   return `<dl class="tit-ficha">${f.f ? `<div><dt>Idade</dt><dd><a href="${link}">${idade}</a></dd></div><div><dt>Fundação</dt><dd><a href="${link}">${data}</a></dd></div>` : ""}${f.m ? `<div><dt>Madrinha</dt><dd>${esc(f.m)}</dd></div>` : ""}</dl>`;
 }
 /* ranking de idade: da escola mais velha à mais nova, com as datas de data/fundacao.json */
 async function renderIdades(cid, eu) {
   cid = cid === "sp" ? "sp" : "rj"; clearSchoolColors(); document.title = "Idade das escolas · Acervo Carnaval";
   const [fund, H, D] = await Promise.all([getJSON("data/fundacao.json"), getJSON(`data/historico-${cid}.json`), albDados()]);
-  const F = fund[cid], hoje = new Date(), MES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+  const F = fund[cid], hoje = new Date();
   const ultimo = Math.max(...Object.values(H).flatMap(h => h.l.map(r => +anoNum(r.a))));
   /* as duas que se fundiram na Unidos de Lucas em 1966 não têm idade de hoje */
   const fundidas = new Set(["aprendizes-de-lucas", "unidos-da-capela"]);
   const todas = Object.keys(H).filter(s => F[s] && F[s].f && !fundidas.has(s)).map(s => { const [a, m, d] = F[s].f.split("-").map(Number);
-    return { s, n: H[s].n, f: F[s].f, a, data: `${d}${d === 1 ? "º" : ""} ${MES[m - 1]} ${a}`, idade: hoje.getFullYear() - a - (hoje.getMonth() + 1 < m || hoje.getMonth() + 1 === m && hoje.getDate() < d ? 1 : 0), cor: corLinha(s, H[s].co) }; }).sort((x, y) => x.f < y.f ? -1 : 1);
+    return { s, n: H[s].n, f: F[s].f, a, data: F[s].f.split("-").reverse().join("/"), idade: hoje.getFullYear() - a - (hoje.getMonth() + 1 < m || hoje.getMonth() + 1 === m && hoje.getDate() < d ? 1 : 0), cor: corLinha(s, H[s].co) }; }).sort((x, y) => x.f < y.f ? -1 : 1);
   const sem = Object.keys(H).filter(s => H[s].l.some(r => +anoNum(r.a) >= ultimo - 3) && !(F[s] && F[s].f)).map(s => H[s].n);
   app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › ${eu && H[eu] ? `<a href="#/escola/${eu}/${cid}">${esc(H[eu].n)}</a> › ` : ""}Idade das escolas</div>
     <h1 class="est-tit">Ranking de idade</h1><p class="small-lead">Da escola mais velha à mais nova.</p>
@@ -2008,7 +2011,8 @@ async function renderTitulos(slug, anos, cid) {
   if (cid === "sp" && !SPde(year)) year = anos.filter(a => /^sp-\d{4}$/.test(a)).filter(a => +anoNum(a) <= new Date().getFullYear()).pop();
   if (cid === "rj" && SPde(year)) year = anos.filter(a => /^\d{4}$/.test(a)).filter(a => +a <= new Date().getFullYear()).pop();
   const SP = cidadeDoAno().slug === "sp";
-  const [tit, imgs, idx, hist, fundAll] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`), getJSON(`data/historico-${SP ? "sp" : "rj"}.json`).catch(() => ({})), getJSON("data/fundacao.json").catch(() => ({}))]);
+  const [tit, imgs, idx, hist, fundAll, pavs] = await Promise.all([getJSON(SP ? "data/titulos-sp.json" : "data/titulos.json"), getJSON("data/imagens.json"), getJSON(`data/${year}/index.json`), getJSON(`data/historico-${SP ? "sp" : "rj"}.json`).catch(() => ({})), getJSON("data/fundacao.json").catch(() => ({})), getJSON("data/pavilhoes.json").catch(() => ({}))]);
+  const pav = ((pavs || {})[SP ? "sp" : "rj"] || {})[slug];
   const fund = ((fundAll || {})[SP ? "sp" : "rj"] || {})[slug];
   let info = idx.noites.flatMap(n => n.escolas).find(e => e.slug === slug);
   const desfilouNoAno = !!info;  /* o link "Enredo de <ano>" só aparece se a escola desfilou no ano escolhido */
@@ -2036,6 +2040,7 @@ async function renderTitulos(slug, anos, cid) {
   }))).filter(Boolean));
   const c = coresDe(slug, info.cores), cor = corLinha(slug, info.cores);
   const escudo = ((imgs[year] || {})[slug] || {}).escudo || Object.keys(imgs).filter(a => RX_CHAVE.test(a) && cidadeDe(a) === cidadeDoAno()).sort((x, y) => anoNum(y) - anoNum(x)).map(a => (imgs[a][slug] || {}).escudo).find(Boolean) || info.escudo;
+  const fontePav = pav && pav.f ? ` Pavilhão: ${esc(pav.f)}.` : "";
   document.title = `${info.nome} · títulos · Acervo Carnaval`;
   clearSchoolColors();
   const nAnos = new Set(lista.map(t => t.ano)).size;
@@ -2046,8 +2051,9 @@ async function renderTitulos(slug, anos, cid) {
     .sort((x, y) => anoNum(y) - anoNum(x) || compIdx(x) - compIdx(y))
     .map(a => { const r = hl.find(h => h.a === a) || {}; return { a, img: imgs[a][slug].capaM || imgs[a][slug].capa, e: r.e, c: r.c || titAnos.has(a) }; });
   app.innerHTML = `
-  <section class="tit-head" style="--sc1:${cor}">
+  <section class="tit-head com-capa${pav ? " com-pav" : ""}${escudo ? "" : " sem-logo"}" style="--sc1:${cor}">
     <div class="crumbs">${trilhaAno(year)} › Títulos</div>
+    <figure class="tit-capa"${pav && pav.t ? ` style="aspect-ratio:${pav.t}"` : ""}>${pav ? `<img src="${esc(pav.i)}" alt="Pavilhão da ${esc(info.nome)}">` : escudo ? `<img class="tit-marca" src="${esc(escudo)}" alt="">` : ""}</figure>
     <div class="tit-id">
       ${escudo ? `<img class="tit-escudo" src="${esc(escudo)}" alt="">` : ""}
       <div><h1>${esc(info.nome)}</h1>
@@ -2055,7 +2061,6 @@ async function renderTitulos(slug, anos, cid) {
       ${fichaEscola(fund, `#/idades/${SP ? "sp" : "rj"}/${slug}`)}
       ${escolaAtiva(hl) ? `<a class="quadra pill" href="${linkQuadra(info.nome, SP ? "São Paulo" : "Rio de Janeiro")}" target="_blank" rel="noopener">${ICO_PINO} Quadra no mapa</a>` : ""}</div>
     </div>
-    ${PAVILHAO_IMG[slug] ? `<figure class="tit-pav"><img loading="lazy" src="${PAVILHAO_IMG[slug]}" alt="Pavilhão da ${esc(info.nome)}"></figure>` : ""}
     ${stripe(c)}
   </section>
   ${artes.length ? `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="art">Artes</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>` : `<div class="vis-sel" role="group" aria-label="Ver"><button type="button" aria-pressed="true" data-vis="tit">Títulos</button><button type="button" aria-pressed="false" data-vis="des">Desempenho</button></div>`}
@@ -2073,7 +2078,7 @@ async function renderTitulos(slug, anos, cid) {
   ${historicoHTML(slug, (hist[slug] || {}).l || [], cor, anos)}
   </div>
   ${desfilouNoAno ? `<p class="tit-links"><a class="pill" href="#/${year}/${slug}">${ICON.doc} Enredo de ${anoNum(year)}</a></p>` : ""}
-  <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${SP ? `<a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.</p></details>` : `<a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.</p></details>`}`;
+  <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${SP ? `<a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval de São Paulo</a>. Os desfiles foram oficializados pela prefeitura em 1968; os títulos anteriores aparecem marcados. Inclui títulos divididos.${fontePav}</p></details>` : `<a href="${esc(tit.fonteUrl)}" target="_blank" rel="noopener">Wikipédia, Lista de campeãs do carnaval do Rio de Janeiro</a>, que se baseia nos acervos Galeria do Samba e Sambario Carnaval. Inclui títulos divididos e anos em que houve mais de um desfile oficial${nAnos !== lista.length ? "; em 1984 a Mangueira venceu o desfile de segunda-feira e o Supercampeonato, que contam como dois títulos" : ""}.${fontePav}</p></details>`}`;
   app.onclick = ev => { const b = ev.target.closest("[data-vis]"); if (!b) return;
     app.querySelectorAll("[data-vis]").forEach(x => x.setAttribute("aria-pressed", x === b));
     ["art", "tit", "des"].forEach(v => { const el = app.querySelector(".vis-" + v); if (el) el.hidden = b.dataset.vis !== v; });
@@ -3893,7 +3898,7 @@ function abreZoom(t, full, cap) {
 }
 document.addEventListener("click", ev => { const t = ev.target;
   /* só na página da escola: topo do desfile e escudo da página de títulos/desempenho */
-  if (t.tagName !== "IMG" || !t.matches(".school-hero [data-zoom], .tit-escudo, .tit-pav img, .tj-esc")) return;
+  if (t.tagName !== "IMG" || !t.matches(".school-hero [data-zoom], .tit-escudo, .com-pav .tit-capa img, .tj-esc")) return;
   const info = escudosZoom && escudosZoom.get(t.getAttribute("src"));
   ev.preventDefault(); ev.stopPropagation();
   abreZoom(t, t.dataset.full || (info && info.full), t.dataset.cap || (info && info.cap)); }, true);
@@ -3916,7 +3921,7 @@ if ("serviceWorker" in navigator && location.protocol !== "file:") {
 
 $("#lightbox").addEventListener("close", () => { const li = $("#lightbox img"); li.onload = null; li.style.minWidth = li.style.width = ""; });
 document.addEventListener("pointerover", ev => { const t = ev.target;
-  if (t.tagName === "IMG" && t.matches(".tit-escudo, .tj-esc")) t.style.cursor = "zoom-in"; });
+  if (t.tagName === "IMG" && t.matches(".tit-escudo, .com-pav .tit-capa img, .tj-esc")) t.style.cursor = "zoom-in"; });
 
 route();
 })();
