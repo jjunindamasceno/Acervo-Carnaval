@@ -1456,11 +1456,14 @@ html,body{overflow-x:clip}
 
 /* abertura do quiz: o cartão do Explore cresce até virar a tela; a página do quiz começa nesta mesma cena */
 .qa{position:fixed;inset:0;z-index:2147483000;background:var(--qa-f);color:var(--qa-t);touch-action:none;overflow:hidden}
-.qa-cena{position:absolute;left:0;right:0;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
-.qa-p{display:block;height:clamp(104px,28vw,150px);width:auto;transform-origin:0 0;will-change:transform}
-.qa-pts{display:flex;gap:10px}.qa-pts i{width:9px;height:9px;border-radius:50%;background:#c2185b}.qa-pts i:nth-child(2){background:#d98a12}.qa-pts i:nth-child(3){background:#17905f}.qa-pts i:nth-child(4){background:#2a6fd6}
-@keyframes qaOnda{0%,60%,100%{transform:none}30%{transform:translateY(-7px)}}
-.qa-onda i{animation:qaOnda 1s ease-in-out infinite}.qa-onda i:nth-child(2){animation-delay:.1s}.qa-onda i:nth-child(3){animation-delay:.2s}.qa-onda i:nth-child(4){animation-delay:.3s}
+.qa-cena{position:absolute;left:0;right:0;top:0;height:100vh;height:100svh;display:grid;place-items:center}
+.qa-d{position:relative;width:min(90vw,440px,64svh);aspect-ratio:300/258}
+.qa-s{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform-origin:50% 30%}
+.qa-s circle{transform-box:fill-box;transform-origin:center}
+.qa-s g:nth-child(1){fill:#c2185b}.qa-s g:nth-child(2){fill:#d98a12}.qa-s g:nth-child(3){fill:#17905f}.qa-s g:nth-child(4){fill:#2a6fd6}
+.qa-p{position:absolute;left:23.7%;top:50%;height:33.7%;width:auto;transform-origin:0 0;will-change:transform}
+@keyframes qaOnda{0%,50%,100%{opacity:1}25%{opacity:.35}}
+.qa-onda g{animation:qaOnda 1.4s ease-in-out .5s infinite}.qa-onda g:nth-child(2){animation-delay:.68s}.qa-onda g:nth-child(3){animation-delay:.86s}.qa-onda g:nth-child(4){animation-delay:1.04s}
 
 /* jejum de títulos (aba Desempenho): barras na horizontal */
 .jj{list-style:none;margin:0;padding:0;display:grid;gap:18px}
