@@ -1,17 +1,6 @@
-// Corpo 3D calculado a partir das medidas: um campo de distância suave vira malha (surface nets).
+// Corpo 3D: malha anatômica do MakeHuman (CC0) deformada até bater com as medidas da fita.
 import * as T from './vendor/three.module.min.js';
-
 const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
-const mix=(a,b,t)=>a+(b-a)*t;
-const smin=(a,b,k)=>{const h=Math.max(k-Math.abs(a-b),0)/k;return Math.min(a,b)-h*h*k/4};
-const smax=(a,b,k)=>-smin(-a,-b,k);
-// Curva suave (Hermite monotônica) por pontos [y, v1, v2, ...] em ordem crescente de y.
-function curve(P){
-  const n=P.length,c=P[0].length-1,M=P.map((p,i)=>Array.from({length:c},(_,j)=>{if(!i||i===n-1)return 0;const a=(p[j+1]-P[i-1][j+1])/(p[0]-P[i-1][0]),b=(P[i+1][j+1]-p[j+1])/(P[i+1][0]-p[0]);return a*b<=0?0:2*a*b/(a+b)}));
-  return y=>{y=clamp(y,P[0][0],P[n-1][0]);let i=0;while(i<n-2&&y>P[i+1][0])i++;const h=P[i+1][0]-P[i][0],t=(y-P[i][0])/h,u=t*t,w=u*t,o=[];
-    for(let j=0;j<c;j++)o.push((2*w-3*u+1)*P[i][j+1]+(w-2*u+t)*h*M[i][j]+(3*u-2*w)*P[i+1][j+1]+(w-u)*h*M[i+1][j]);return o}}
-// semi-eixo lateral de uma elipse com perímetro P e razão profundidade/largura q
-const semi=(P,q)=>P/(Math.PI*(3*(1+q)-Math.sqrt((3+q)*(1+3*q))));
 
 // Preenche o que não foi medido com uma estimativa a partir de altura, peso e sexo.
 export function fill(m,sex,H){
@@ -26,106 +15,94 @@ export function project(m,kg){
   for(const k in r)o[k]=Math.max(m[k]*.6,m[k]-(m.kg-kg)*r[k]);return o;
 }
 
-function field(m,sex,H){
-  const f=sex==='f',belly=Math.max(0,m.abdomen/H-.48),q=clamp(.68+belly*.9,.66,.92);
-  const L=[[.43,m.quadril*.55,.85],[.475,m.quadril*.86,.78],[.515,m.quadril,.72],[.585,m.abdomen,q],[.635,m.cintura,q-.04],[.725,m.torax,.67],[.775,m.torax*.97,.6],[.81,m.torax*.8,.54],[.835,m.torax*.52,.6],[.855,m.pescoco*1.02,.92]]
-    .map(([y,P,k])=>{const a=semi(P,k)*.98;return[y*H,a,a*k]});
-  const at=curve(L),hip=L[2],chest=L[5],top=L[9][0];
-  const back=hip[2]*.92; // as costas ficam planas; o volume extra vai para a frente
-  const zc=(y,b)=>{const t=clamp(1-Math.abs(y/H-.595)/.13,0,1);return Math.max(0,b-back)*.75*t*t*(3-2*t)};
-  const rt=m.coxa/6.283,rc=m.panturrilha/6.283,ra=m.braco/6.283,hipA=hip[1],sh=chest[1];
-  // membros: [altura, x, z, raio]
-  const limb=P=>{P=P.map(p=>[p[0]*H,p[1],p[2],p[3]]).sort((a,b)=>a[0]-b[0]);const c=curve(P),y0=P[0][0],y1=P.at(-1)[0];return(x,y,z)=>{const[cx,cz,r]=c(y),dy=y<y0?y0-y:y>y1?y-y1:0;return(Math.hypot(x-cx,dy,z-cz)-r)*.96}};
-  const lx=Math.max(hipA-rt*1.04,rt*.97+.3),kx=Math.max(lx*.9,rc+1.6);
-  const leg=limb([[.485,lx*.98,-.4,rt*.97],[.43,lx,.3,rt],[.36,mix(lx,kx,.55),.8,rt*.86],[.3,kx,.9,Math.min(rt*.72,rc*1.06)],[.275,kx,.9,rc*.93],[.21,kx+.3,-1,rc],[.13,kx+.2,-1.2,rc*.74],[.06,kx,-1.2,rc*.56],[.03,kx,-1.2,rc*.6]]);
-  const ax=sh+ra*.2,W=[ax+13,.49*H,2.6];
-  const arm=limb([[.79,ax,-.6,ra*1.16],[.755,ax+1.2,-.6,ra*1.16],[.7,ax+3.6,-.6,ra*1.02],[.635,ax+6.6,-.7,ra*.82],[.59,ax+8.6,-.2,ra*.86],[.53,ax+11.2,1.4,ra*.64],[.49,W[0],W[2],ra*.5]]);
-  const seg=(x,y,z,A,B)=>{const dx=B[0]-A[0],dy=B[1]-A[1],dz=B[2]-A[2],px=x-A[0],py=y-A[1],pz=z-A[2];
-    const h=clamp((px*dx+py*dy+pz*dz)/(dx*dx+dy*dy+dz*dz),0,1);return Math.hypot(px-dx*h,py-dy*h,pz-dz*h)-mix(A[3],B[3],h)};
-  const ell=(x,y,z,c,r)=>{const X=(x-c[0])/r[0],Y=(y-c[1])/r[1],Z=(z-c[2])/r[2],k=Math.hypot(X,Y,Z);return (k-1)*Math.min(r[0],r[1],r[2])};
-  const rn=m.pescoco/6.283,hd=H*.01,foot=[[kx,.022*H,-3,3.3],[kx+2,.013*H,13,2.7]];
-  const trap=[[0,.862*H,-1.6,rn*.72],[ax*.9,.808*H,-1.2,ra*.8]];
-  const F=(x0,y,z)=>{
-    const x=Math.abs(x0);let d;
-    { const [a,b]=at(y),z1=z-zc(y,b),n=2.35,k=(Math.abs(x/a)**n+Math.abs(z1/b)**n)**(1/n),r=Math.hypot(x,z1);
-      d=r<.01?-b:r*(1-1/k);d=smax(smax(d,L[0][0]-y,12),y-top,2); }
-    d=smin(d,leg(x,y,z),8);
-    d=smin(d,seg(x,y,z,[0,.83*H,-.8,rn*1.02],[0,.89*H,.6,rn*.94]),4);
-    d=smin(d,seg(x,y,z,trap[0],trap[1]),6);
-    d=smin(d,arm(x,y,z),mix(1.5,5,clamp((y/H-.67)/.08,0,1)));
-    d=smin(d,ell(x,y,z,[lx*.92,.497*H,-hip[2]*.5],[hipA*.5,H*.05,hip[2]*.56]),5);
-    d=smin(d,f?ell(x,y,z,[sh*.46,.715*H,chest[2]*.72],[sh*.4,H*.034,chest[2]*.5]):ell(x,y,z,[sh*.42,.742*H,chest[2]*.55],[sh*.46,H*.034,chest[2]*.5]),5);
-    d=smin(d,seg(x,y,z,foot[0],foot[1]),3);
-    d=smin(d,ell(x,y,z,[W[0]+1.4,W[1]-7,W[2]+1],[2.3,8.5,4]),3);
-    d=smin(d,ell(x,y,z,[0,H-hd*6.4,0],[hd*4.5,hd*6.4,hd*5.6]),1);
-    d=smin(d,ell(x,y,z,[0,H*.893,2.2],[hd*3.5,hd*3.6,hd*4]),3);
-    d=smin(d,ell(x,y,z,[hd*4.5,H*.93,-.4],[.7,2.6,1.5]),.8);
-    return smin(d,ell(x,y,z,[0,H*.925,hd*5.3],[1,2.2,1.5]),1.6);
-  };
-  F.arm=(x,y,z)=>arm(Math.abs(x),y,z);return F;
+const cache={};
+async function load(sex){
+  return cache[sex]??=(async()=>{
+    const r=await fetch(`model/${sex}.bin`);if(!r.ok)throw Error('modelo '+r.status);
+    const buf=await new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(),n=new DataView(buf).getUint32(0,true);
+    const h=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,4,n))),o=4+n,get=(C,[p,l])=>new C(buf.slice(o+p,o+p+l*C.BYTES_PER_ELEMENT));
+    const pos=Float32Array.from(get(Int16Array,h.pos),v=>v*h.scale); // cm
+    const M={};for(const m of h.morphs)M[m.k]={i:get(Uint16Array,m.i),d:Float32Array.from(get(Int16Array,m.d),v=>v*h.scale)};
+    const parts=h.parts.map(p=>({k:p.k,s:get(Uint16Array,p.s),uv:get(Float32Array,p.uv),t:get(Uint16Array,p.t)}));
+    // laços da fita métrica já projetados no plano, com o efeito de cada variação
+    const at=Object.fromEntries(Object.entries(M).map(([k,m])=>[k,new Map(Array.from(m.i,(v,j)=>[v,j*3]))]));
+    const loops={};for(const[k,l]of Object.entries(h.loops)){
+      const pr=f=>{const o=new Float32Array(l.a.length*2);l.a.forEach((a,i)=>{const b=l.b[i],t=l.t[i],p=f(a),q=f(b);for(let c=0;c<3;c++){const x=p[c]*(1-t)+q[c]*t;o[i*2]+=x*l.u[c];o[i*2+1]+=x*l.v[c]}});return o};
+      loops[k]={b:pr(v=>[pos[v*3],pos[v*3+1],pos[v*3+2]]),m:Object.fromEntries(Object.entries(M).map(([q,m])=>[q,pr(v=>{const j=at[q].get(v);return j===undefined?[0,0,0]:[m.d[j],m.d[j+1],m.d[j+2]]})]))}}
+    let hi=0,lo=0;const sk=parts[0].s;for(const v of sk){if(pos[v*3+1]>pos[hi*3+1])hi=v;if(pos[v*3+1]<pos[lo*3+1])lo=v}
+    const dy=Object.fromEntries(Object.entries(M).map(([q,m])=>{const g=v=>{const j=at[q].get(v);return j===undefined?0:m.d[j+1]};return[q,g(hi)-g(lo)]}));
+    return{pos,M,parts,loops,H:pos[hi*3+1]-pos[lo*3+1],dy,mask:get(Uint8Array,h.mask)};
+  })().catch(e=>{delete cache[sex];throw e});
 }
-
-function mesh(F,H,maxX,maxZ){
-  const s=H/140,nx=Math.ceil(maxX*2/s)+3,ny=Math.ceil(H/s)+7,nz=Math.ceil(maxZ*2/s)+3,ox=-(nx-1)*s/2,oy=-3*s,oz=-(nz-1)*s/2;
-  const g=new Float32Array(nx*ny*nz),id=(i,j,k)=>i+nx*(j+ny*k);
-  for(let k=0;k<nz;k++)for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)g[id(i,j,k)]=F(ox+i*s,oy+j*s,oz+k*s);
-  const V=[],map=new Int32Array(g.length).fill(-1),I=[],step=[1,nx,nx*ny];
-  for(let k=0;k<nz-1;k++)for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){
-    const b=id(i,j,k);let n=0,X=0,Y=0,Z=0;
-    for(let e=0;e<3;e++)for(let u=0;u<2;u++)for(let v=0;v<2;v++){
-      const p=[0,0,0];p[(e+1)%3]=u;p[(e+2)%3]=v;const a=b+p[0]+p[1]*nx+p[2]*nx*ny,A=g[a],B=g[a+step[e]];
-      if((A<0)!==(B<0)){p[e]=A/(A-B);X+=p[0];Y+=p[1];Z+=p[2];n++}}
-    if(n){map[b]=V.length/3;V.push(ox+(i+X/n)*s,oy+(j+Y/n)*s,oz+(k+Z/n)*s)}
-  }
-  for(let k=1;k<nz-1;k++)for(let j=1;j<ny-1;j++)for(let i=1;i<nx-1;i++){
-    const b=id(i,j,k);
-    for(let e=0;e<3;e++){const A=g[b]<0,B=g[b+step[e]]<0;if(A===B)continue;
-      const u=step[(e+1)%3],v=step[(e+2)%3],q=[map[b],map[b-u],map[b-u-v],map[b-v]];if(!A)q.reverse();
-      I.push(q[0],q[1],q[2],q[0],q[2],q[3])}
-  }
-  const N=new Float32Array(V.length),h=.35;
-  for(let i=0;i<V.length;i+=3){const x=V[i],y=V[i+1],z=V[i+2];let a=F(x+h,y,z)-F(x-h,y,z),b=F(x,y+h,z)-F(x,y-h,z),c=F(x,y,z+h)-F(x,y,z-h);const l=Math.hypot(a,b,c)||1;N[i]=a/l;N[i+1]=b/l;N[i+2]=c/l}
-  const G=new T.BufferGeometry();G.setAttribute('position',new T.Float32BufferAttribute(V,3));G.setAttribute('normal',new T.BufferAttribute(N,3));G.setIndex(I);return G;
+function hull(p){ // perímetro do contorno convexo: é o que a fita mede
+  const q=[];for(let i=0;i<p.length;i+=2)q.push([p[i],p[i+1]]);q.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);
+  const half=a=>{const h=[];for(const c of a){while(h.length>1){const x=h[h.length-2],y=h[h.length-1];if((y[0]-x[0])*(c[1]-x[1])-(y[1]-x[1])*(c[0]-x[0])>0)break;h.pop()}h.push(c)}h.pop();return h};
+  const h=half(q).concat(half(q.reverse()));let s=0;h.forEach((a,i)=>{const b=h[(i+1)%h.length];s+=Math.hypot(a[0]-b[0],a[1]-b[1])});return s}
+const PAIR={pescoco:'neck',torax:'bust',cintura:'waist',abdomen:'belly',quadril:'hips',coxa:'thigh',panturrilha:'calf',braco:'upperarm'};
+const coefs=x=>{const c={arms:clamp(x.w*.9,0,1)};for(const k in x)if(x[k])c[k+(x[k]>0?'+':'-')]=Math.abs(x[k]);return c};
+function fit(D,m,H){
+  const x={w:0,neck:0,bust:0,waist:0,belly:0,hips:0,thigh:0,calf:0,upperarm:0};
+  const size=k=>{const c=coefs(x),l=D.loops[k],p=l.b.slice();let h=D.H;for(const q in c){const d=l.m[q],w=c[q];h+=D.dy[q]*w;for(let i=0;i<p.length;i++)p[i]+=d[i]*w}return hull(p)*H/h};
+  let best=1e9,bw=0;for(let w=-1;w<=1.5;w+=.05){x.w=w;let e=0;for(const k in PAIR){const r=size(k)/m[k]-1;e+=r*r*(k==='abdomen'||k==='cintura'?2:1)}if(e<best){best=e;bw=w}}x.w=bw;
+  for(let n=0;n<7;n++)for(const k in PAIR){const v=PAIR[k],x0=x[v],a=size(k),e=m[k]-a;if(Math.abs(e)<.15)continue;x[v]=x0+(e>0?.12:-.12);const g=(size(k)-a)/(e>0?.12:-.12);x[v]=g>.2?clamp(x0+clamp(e/g,-.6,.6)*.85,v==='belly'?-1.2:-1.4,v==='belly'?3:1.8):x0}
+  x.err=Object.fromEntries(Object.keys(PAIR).map(k=>[k,+(size(k)-m[k]).toFixed(1)]));return x;
 }
+function shape(D,x,H,arms){
+  const{err,...y}=x,c=coefs(y);if(arms!==undefined)c.arms=arms;const p=D.pos.slice();let h=D.H;
+  for(const q in c){const{i,d}=D.M[q],w=c[q];h+=D.dy[q]*w;for(let j=0;j<i.length;j++){const v=i[j]*3;p[v]+=d[j*3]*w;p[v+1]+=d[j*3+1]*w;p[v+2]+=d[j*3+2]*w}}
+  const s=H/h;let lo=1e9;for(const v of D.parts[0].s)lo=Math.min(lo,p[v*3+1]);for(let i=0;i<p.length;i+=3){p[i]*=s;p[i+1]=(p[i+1]-lo)*s;p[i+2]*=s}return p}
+function normals(D,p){const n=new Float32Array(p.length);
+  for(const{s,t}of D.parts)for(let i=0;i<t.length;i+=3){const a=s[t[i]]*3,b=s[t[i+1]]*3,c=s[t[i+2]]*3,ux=p[b]-p[a],uy=p[b+1]-p[a+1],uz=p[b+2]-p[a+2],vx=p[c]-p[a],vy=p[c+1]-p[a+1],vz=p[c+2]-p[a+2],X=uy*vz-uz*vy,Y=uz*vx-ux*vz,Z=ux*vy-uy*vx;for(const q of[a,b,c]){n[q]+=X;n[q+1]+=Y;n[q+2]+=Z}}
+  for(let i=0;i<n.length;i+=3){const l=Math.hypot(n[i],n[i+1],n[i+2])||1;n[i]/=l;n[i+1]/=l;n[i+2]/=l}return n}
 
-// heat = {abdomen,quadril,coxa,torax,braco} de 0 a 1
-function paint(G,H,heat,F){
-  const p=G.attributes.position,c=new Float32Array(p.count*3),base=new T.Color('#c9b8aa'),lo=new T.Color('#f0b24a'),hi=new T.Color('#d63a24'),t=new T.Color();
-  const bump=(y,c,w)=>Math.exp(-(((y-c)/w)**2));
-  for(let i=0;i<p.count;i++){const x=Math.abs(p.getX(i))/H,y=p.getY(i)/H,z=p.getZ(i)/H,front=clamp(.6+z*7,.3,1);let v=0;
-    if(heat){const w=clamp(1-(F.arm(p.getX(i),p.getY(i),p.getZ(i))-.2)/2.5,0,1)*(y>.8?0:1);
-      const body=Math.max(heat.abdomen*bump(y,.585,.085)*front*(1-clamp((x-.06)/.16,0,.6)),heat.quadril*bump(y,.505,.06)*(1.2-front*.55),heat.coxa*bump(y,.425,.07)*.75,heat.torax*bump(y,.735,.05)*front*.6);
-      v=mix(body,heat.braco*bump(y,.715,.06)*.7,w)}
-    t.copy(base);if(v>0){const w=clamp(v,0,1);t.lerp(w<.4?lo:lo.clone().lerp(hi,(w-.4)/.6),w*w*(3-2*w)*.45+w*.55)}
-    c[i*3]=t.r;c[i*3+1]=t.g;c[i*3+2]=t.b}
-  G.setAttribute('color',new T.BufferAttribute(c,3));
+function blur(D,h,n){const{s,t}=D.parts[0],a=new Float32Array(h.length),c=new Float32Array(h.length);
+  while(n--){a.fill(0);c.fill(0);for(let i=0;i<t.length;i+=3){const x=s[t[i]],y=s[t[i+1]],z=s[t[i+2]],m=h[x]+h[y]+h[z];for(const v of[x,y,z]){a[v]+=m;c[v]+=3}}for(let i=0;i<h.length;i++)if(c[i])h[i]=a[i]/c[i]}}
+
+const tex={},loader=new T.TextureLoader();
+const map=u=>tex[u]??=loader.loadAsync('model/'+u+'.webp').then(t=>{t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t});
+async function materials(sex,tone){
+  const[skin,eye,brow,hair]=await Promise.all([`skin-${sex}${tone}`,'eye','brow','hair-'+sex].map(map));
+  const S=new T.MeshPhysicalMaterial({map:skin,roughness:.56,sheen:.35,sheenRoughness:.5,sheenColor:new T.Color('#d98b70')});
+  // gordura: tinge a pele conforme os centímetros a mais naquele ponto
+  S.onBeforeCompile=s=>{s.vertexShader='attribute float heat;varying float vH;\n'+s.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\nvH=heat;');
+    s.fragmentShader='varying float vH;\n'+s.fragmentShader.replace('#include <map_fragment>','#include <map_fragment>\nfloat ha=smoothstep(0.,1.,vH);diffuseColor.rgb=mix(diffuseColor.rgb,vec3(.9,.1,.045)*(.4+dot(diffuseColor.rgb,vec3(.62))),ha*.7);')};
+  return{skin:S,cloth:new T.MeshStandardMaterial({color:'#2b3036',roughness:.9,side:T.DoubleSide,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-3}),eye:new T.MeshStandardMaterial({map:eye,roughness:.2,alphaTest:.3}),
+    brow:new T.MeshStandardMaterial({map:brow,transparent:true,depthWrite:false,roughness:1,polygonOffset:true,polygonOffsetFactor:-2}),hair:new T.MeshStandardMaterial({map:hair,alphaTest:.35,side:T.DoubleSide,roughness:.75,color:'#8a7568'})};
 }
 
 export class Body{
   constructor(el){
-    this.el=el;this.r=new T.WebGLRenderer({antialias:true,alpha:true});this.r.setPixelRatio(Math.min(2,devicePixelRatio));el.append(this.r.domElement);
-    this.s=new T.Scene();this.c=new T.PerspectiveCamera(24,1,1,2000);
-    this.s.add(new T.HemisphereLight('#ffffff','#8d8078',1.5));
-    const k=new T.DirectionalLight('#fff4e8',2.6);k.position.set(-120,220,190);const b=new T.DirectionalLight('#dbe6ff',1.3);b.position.set(160,90,-160);this.s.add(k,b);
-    this.g=new T.Group();this.s.add(this.g);this.rot=-.5;let px=null;
-    const cv=this.r.domElement;cv.style.touchAction='pan-y';
+    this.el=el;const r=this.r=new T.WebGLRenderer({antialias:true,alpha:true});r.setPixelRatio(Math.min(2.5,Math.max(1.5,devicePixelRatio)));r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.12;el.append(r.domElement);
+    this.s=new T.Scene();this.c=new T.PerspectiveCamera(22,1,10,3000);
+    this.s.add(new T.HemisphereLight('#f6f4ff','#9a6f5c',1.25));
+    for(const[c,i,x,y,z]of[['#fff1e2',2.7,-150,230,190],['#e6eeff',.9,190,120,140],['#ffffff',1.9,60,190,-220]]){const l=new T.DirectionalLight(c,i);l.position.set(x,y,z);this.s.add(l)}
+    this.g=new T.Group();this.s.add(this.g);this.rot=-.45;let px=null;
+    const cv=r.domElement;cv.style.touchAction='pan-y';
     cv.onpointerdown=e=>{px=e.clientX;cv.setPointerCapture(e.pointerId)};
     cv.onpointermove=e=>{if(px===null)return;this.turn((e.clientX-px)*.011);px=e.clientX};
     cv.onpointerup=cv.onpointercancel=()=>px=null;
+    const k=document.createElement('canvas');k.width=k.height=128;const x=k.getContext('2d'),gr=x.createRadialGradient(64,64,4,64,64,64);gr.addColorStop(0,'rgba(0,0,0,.42)');gr.addColorStop(.5,'rgba(0,0,0,.14)');gr.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=gr;x.fillRect(0,0,128,128);this.sh=new T.CanvasTexture(k);
     this.ro=new ResizeObserver(()=>this.size());this.ro.observe(el);
   }
   turn(d){this.rot+=d;this.draw()}
   face(a){this.rot=a;this.draw()}
   size(){const w=this.el.clientWidth,h=this.el.clientHeight;if(!w||!h)return;this.r.setSize(w,h);this.c.aspect=w/h;this.c.updateProjectionMatrix();this.draw()}
-  // items: [{m,heat}] — um ou dois corpos lado a lado
-  set(items,sex,H){
-    for(const o of [...this.g.children]){o.geometry.dispose();o.material.dispose();this.g.remove(o)}
-    const mat=()=>new T.MeshStandardMaterial({vertexColors:true,roughness:.72,metalness:0});
-    items.forEach((it,i)=>{const F=field(it.m,sex,H),w=semi(it.m.torax,.68)+it.m.braco/6.283+26,G=mesh(F,H,w,Math.max(26,it.m.abdomen/5));paint(G,H,it.heat,F);
-      const o=new T.Mesh(G,mat());o.position.x=items.length>1?(i?1:-1)*H*.27:0;this.g.add(o)});
+  // items: [{m, lean}] — medidas do corpo e as do mesmo corpo com pouca gordura (ou null para não colorir)
+  async set(items,sex,H,tone=1){
+    const[D,M]=await Promise.all([load(sex),materials(sex,tone)]);if(this.dead)return;this.mats=M;this.fits=[];
+    items.forEach((it,n)=>{
+      const x=fit(D,it.m,H),arms=clamp(x.w*.9,0,1),p=shape(D,x,H),N=normals(D,p),heat=new Float32Array(p.length/3);this.fits.push(x);
+      if(it.lean){const q=shape(D,fit(D,it.lean,H),H,arms);for(let i=0;i<heat.length;i++){const j=i*3;if(D.mask[i])heat[i]=clamp(((p[j]-q[j])*N[j]+(p[j+1]-q[j+1])*N[j+1]+(p[j+2]-q[j+2])*N[j+2]-.3)/7,0,1)*D.mask[i]/255}}
+      if(it.lean)blur(D,heat,10);
+      const o=new T.Group();
+      for(const{k,s,uv,t}of D.parts){const G=new T.BufferGeometry(),A=new Float32Array(s.length*3),B=new Float32Array(s.length*3),C=new Float32Array(s.length);
+        s.forEach((v,i)=>{for(let c=0;c<3;c++){A[i*3+c]=p[v*3+c];B[i*3+c]=N[v*3+c]}C[i]=heat[v]});
+        G.setAttribute('position',new T.BufferAttribute(A,3));G.setAttribute('normal',new T.BufferAttribute(B,3));G.setAttribute('uv',new T.BufferAttribute(uv,2));if(k==='skin')G.setAttribute('heat',new T.BufferAttribute(C,1));G.setIndex(new T.BufferAttribute(t,1));o.add(new T.Mesh(G,M[k]))}
+      const f=new T.Mesh(new T.PlaneGeometry(95,70),new T.MeshBasicMaterial({map:this.sh,transparent:true,depthWrite:false}));f.rotation.x=-Math.PI/2;f.position.y=.1;o.add(f);
+      o.position.x=items.length>1?(n?1:-1)*H*.25:0;this.g.add(o)});
     this.H=H;this.n=items.length;this.size();
   }
-  draw(){if(!this.H)return;const wide=this.n>1?this.H*1.12:this.H*.62,t=Math.tan(this.c.fov*Math.PI/360),d=Math.max(this.H*1.06/2/t,wide/2/t/this.c.aspect);
-    this.c.position.set(0,this.H*.53,d);this.c.lookAt(0,this.H*.5,0);this.g.children.forEach(o=>o.rotation.y=this.rot);this.r.render(this.s,this.c)}
-  dispose(){this.ro.disconnect();this.g.children.forEach(o=>{o.geometry.dispose();o.material.dispose()});this.r.dispose();this.r.forceContextLoss()}
+  draw(){if(!this.H)return;const wide=this.H*(this.n>1?1:.6),t=Math.tan(this.c.fov*Math.PI/360),d=Math.max(this.H*1.07/2/t,wide/2/t/this.c.aspect);
+    this.c.position.set(0,this.H*.55,d);this.c.lookAt(0,this.H*.495,0);this.g.children.forEach(o=>o.rotation.y=this.rot);this.r.render(this.s,this.c)}
+  dispose(){this.dead=1;this.ro.disconnect();this.g.traverse(o=>o.geometry?.dispose());for(const k in this.mats)this.mats[k].dispose();this.r.dispose();this.r.forceContextLoss()}
 }

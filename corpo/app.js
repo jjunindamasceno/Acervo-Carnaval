@@ -1,9 +1,10 @@
 import {EX,DAYS,FOCUS,DIETS,PHOTO} from './data.js';
+import {parse,say,plate} from './food.js';
 import {MUSCLES} from './muscles.js';
 
 /* ---------- estado: tudo fica só neste aparelho ---------- */
 const KEY='medida1';
-const blank=()=>({p:{},log:[],focus:'barriga',sets:{},done:{},water:{},sleep:{},bloat:{},med:{c:{},x:{},doses:[]},diet:'brasileira',swap:{},ate:{}});
+const blank=()=>({p:{},log:[],focus:'barriga',sets:{},done:{},water:{},sleep:{},bloat:{},med:{c:{},x:{},doses:[]},diet:'brasileira',have:{},meal:null,swap:{},ate:{}});
 let S=blank();try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{toast('Não foi possível salvar neste navegador.')}};
 const $=(q,r=document)=>r.querySelector(q),main=$('#main');
@@ -37,8 +38,6 @@ function energy(){
   const ref=Math.min(kg,27*(p.h/100)**2),prot=ref*(p.kidney||p.preg||p.age<18?.9:1.6),fatg=kcal*.28/9;
   return{b,tdee,kcal,hold,prot,fatg,carb:(kcal-prot*4-fatg*9)/4};
 }
-const heatOf=(m,p)=>{const f=p.sex==='f',bf=fat(m,p)?.v??(1.2*m.kg/(p.h/100)**2+.23*p.age-(f?5.4:16.2)),g=clamp((bf-(f?20:11))/(f?22:21),0,1);
-  return{abdomen:clamp(((m.abdomen||m.cintura||p.h*.5)/p.h-.43)/.2,0,1),quadril:g*(f?1:.65),coxa:g*(f?.95:.5),torax:g*.7,braco:g*.6}};
 const secs=v=>`${Math.floor(v/60)}:${String(v%60).padStart(2,'0')}`;
 function plan(i){
   const f=FOCUS[S.focus],d=DAYS[i];let ex=[...d.ex];if(f.cut)ex.splice(3,1);
@@ -114,7 +113,7 @@ V.corpo=()=>{
   return head('Meu corpo',ok?`Medidas de ${br(m.d)}, altura ${nf(p.h)} cm.`:'Este é um corpo de exemplo. Coloque suas medidas para ver o seu.')+
   `<div class="cols"><div>${opts.length>1?seg('cmp',opts,ui.cmp):''}<div class="body"><div class="names" id="names"></div><div class="stage" id="stage" role="img" aria-label="Modelo 3D do corpo feito com as medidas"></div></div>
   <div class="row sp"><div class="row"><button data-act="face" data-v="0">Frente</button><button data-act="face" data-v="-1.57">Lado</button><button data-act="face" data-v="3.14">Costas</button></div><button data-act="heat" aria-pressed="${ui.heat}">${ui.heat?'Ocultar gordura':'Mostrar gordura'}</button></div>
-  ${ui.heat?'<p class="scale" style="margin-top:12px">menos <i></i> mais gordura estimada</p>':''}<p><small>Arraste para girar. O formato segue suas circunferências; as cores são uma estimativa, não um exame. ${ui.cmp==='goal'?'O corpo da meta é uma projeção média: ninguém escolhe de onde a gordura sai primeiro.':''}</small></p></div>
+  ${ui.heat?'<p class="scale" style="margin-top:12px">menos <i></i> mais gordura estimada</p>':''}<div class="row" style="margin-top:12px"><small>Tom de pele</small>${seg('tone',[[0,'Claro'],[1,'Médio'],[2,'Escuro']],S.tone??1)}</div><p><small>Arraste para girar. O corpo é ajustado às suas circunferências; o rosto é genérico e as cores são estimativa, não exame. ${ui.cmp==='goal'?'O corpo da meta é uma projeção média: ninguém escolhe de onde a gordura sai primeiro.':''}</small></p></div>
   <div><a class="btn main" href="#dados">${ok?'Registrar novas medidas':'Colocar minhas medidas'}</a>
   <div class="fig"><div><b>${nf(m.kg)} kg</b><span>peso${ok&&S.log.length>1?`, ${m.kg-first.kg>0?'+':''}${nf(m.kg-first.kg)} kg desde ${br(first.d)}`:''}</span></div><div><b>${nf(I)}</b><span>IMC: ${I<18.5?'abaixo do peso':I<25?'faixa de referência':I<30?'sobrepeso':'obesidade'}</span></div>
   ${f?`<div><b>${nf(f.v,0)}%</b><span>gordura estimada por ${f.by}</span></div><div><b>${nf(m.kg*(1-f.v/100))} kg</b><span>massa magra estimada</span></div>`:''}${r?`<div><b>${nf(r,2)}</b><span>cintura ÷ altura: ${r<.5?'risco menor':r<.6?'risco aumentado':'risco alto'}</span></div>`:''}</div>
@@ -127,12 +126,13 @@ let B=null;
 async function draw3d(){
   const el=$('#stage');if(!el)return;
   try{
-    const M=await import('./body3d.js');if(!el.isConnected)return;B?.dispose();B=new M.Body(el);
-    const ok=ready(),p=ok?S.p:{sex:'m',h:175,age:35},m=ok?last():SAMPLE,mk=(x,d=x)=>({m:M.fill(x,p.sex,p.h),heat:ui.heat?heatOf(d,p):null}),now=mk(m);
+    const M=await import('./body3d.js');if(!el.isConnected)return;B?.dispose();const b=B=new M.Body(el);
+    const ok=ready(),p=ok?S.p:{sex:'m',h:175,age:35},m=ok?last():SAMPLE;
+    const mk=x=>{const q=M.fill(x,p.sex,p.h),bf=fat(x,p)?.v??fat(q,p)?.v??25,lean=p.sex==='f'?20:11;return{m:q,lean:ui.heat&&bf>lean?M.project(q,x.kg*(1-bf/100)/(1-lean/100)):null}},now=mk(m);
     let items=[now],names=[];
     if(ui.cmp==='first'&&S.log.length>1){items=[mk(S.log[0]),now];names=[`${nf(S.log[0].kg)} kg`,`${nf(m.kg)} kg`]}
-    if(ui.cmp==='goal'){const g=ok?p.goal:76;if(g){const q=M.project(now.m,g);items=[now,mk(q)];names=[`${nf(m.kg)} kg`,`meta ${nf(g)} kg`]}}
-    $('#names').innerHTML=names.map(n=>`<span>${n}</span>`).join('');B.set(items,p.sex,p.h);
+    if(ui.cmp==='goal'){const g=ok?p.goal:76;if(g){items=[now,mk(M.project(now.m,g))];names=[`${nf(m.kg)} kg`,`meta ${nf(g)} kg`]}}
+    $('#names').innerHTML=names.map(n=>`<span>${n}</span>`).join('');await b.set(items,p.sex,p.h,S.tone??1);el.classList.add('on');if(location.hostname==='localhost')window.__fits=b.fits;
   }catch(e){console.error(e);el.innerHTML='<p style="padding:24px">Este navegador não conseguiu abrir o modelo 3D.</p>'}
 }
 
@@ -157,13 +157,28 @@ function menu(){
   let kc=0,pt=0;meals.forEach(m=>{m.k=0;m.it=m.it.map(([n,g,k,pr,t])=>{const q=t==='f'?g:Math.round(g*(t==='p'?p:c)/5)*5;m.k+=q*k/100;pt+=q*pr/100;return[n,q]});kc+=m.k});
   return{E,meals,kc,pt};
 }
+const MEALS=[['cafe','Café',.22],['almoco','Almoço',.34],['lanche','Lanche',.14],['jantar','Jantar',.3]];
+const COR={b:['Bom para o objetivo','var(--ok)'],a:['Bom, mas ruim em excesso','var(--warn)'],r:['Atrapalha o objetivo','var(--hot)']};
+const mealNow=()=>{const h=new Date().getHours();return S.meal?.d===day()&&S.meal.h===h?S.meal.k:h<10?'cafe':h<15?'almoco':h<18?'lanche':'jantar'};
+function eat(){
+  const E=energy(),k=mealNow(),M=MEALS.find(m=>m[0]===k),txt=S.have[k]||'',{got,miss}=parse(txt),R=plate(got,E.kcal*M[2],E.prot*M[2]);
+  const ord={b:0,a:1,r:2},rows=[...R.rows].sort((x,y)=>ord[x.f.c]-ord[y.f.c]);
+  const tip=[];if(got.length){if(R.noP)tip.push('Falta proteína. Se tiver, junte ovo, frango, carne, atum ou queijo branco.');if(R.noV&&(k==='almoco'||k==='jantar'))tip.push('Falta verdura ou legume. Qualquer um serve e enche o prato com poucas calorias.');if(!R.noP&&R.p<E.prot*M[2]*.65)tip.push('A proteína ficou baixa; compense na próxima refeição.');if(R.k<E.kcal*M[2]*.75)tip.push('O prato ficou abaixo da referência. Se continuar com fome, junte outro alimento verde da lista.')}
+  return`<h2>O que tenho para comer</h2>${seg('meal',MEALS.map(m=>[m[0],m[1]]),k)}
+  <form id="feat" style="margin-top:14px"><label for="have">Escreva os alimentos separados por vírgula</label><textarea id="have" name="t" rows="2" placeholder="arroz, feijão, ovo, tomate" autocomplete="off">${esc(txt)}</textarea><div class="row" style="margin-top:10px"><button class="main">Montar meu prato</button>${txt?'<button type="button" class="link" data-act="clearmeal">Limpar</button>':''}</div></form>
+  ${miss.length?`<div class="note"><p>Não reconheci: <b>${miss.map(esc).join(', ')}</b>. Tente um nome mais simples.</p></div>`:''}
+  ${got.length?`<ul class="list foods">${rows.map(({f,n,g,k})=>`<li><i style="background:${f.c==='a'?'var(--yel)':COR[f.c][1]}" title="${COR[f.c][0]}"></i><div><div class="row sp"><h3>${f.n}</h3><small style="color:${COR[f.c][1]};font-weight:600">${COR[f.c][0]}</small></div><p class="qt">${n?say(f,n):f.t==='x'?'Melhor deixar de fora':'Não precisa neste prato'}</p><small>${n?`cerca de ${nf(g,0)} g, ${nf(k,0)} kcal. `:f.t==='x'?`Se fizer questão: ${say(f,1)}, ${nf(f.g*f.k/100,0)} kcal, e não todo dia. `:'Já há outro alimento com a mesma função. '}${f.w}</small></div></li>`).join('')}</ul>
+  <p style="margin-top:14px"><b>Prato: ${nf(R.k,0)} kcal e ${nf(R.p,0)} g de proteína.</b> <span class="mut">Referência para esta refeição: ${nf(E.kcal*M[2],0)} kcal e ${nf(E.prot*M[2],0)} g.</span></p>${tip.length?`<div class="note"><ul>${tip.map(t=>`<li>${t}</li>`).join('')}</ul></div>`:''}
+  <p><small>A colher é a de sopa comum, e o peso é o do alimento pronto. São medidas aproximadas. A cor olha o papel do alimento no seu objetivo: nenhum alimento sozinho engorda ou emagrece.</small></p>`:''}`;
+}
 V.dieta=()=>{
   if(!ready())return head('Dieta')+`<div class="note"><p>Suas porções são calculadas por peso, altura, idade e rotina.</p><a class="btn main" href="#dados">Colocar minhas medidas</a></div>`;
   const{E,meals,kc,pt}=menu(),A=S.ate[day()]||{};
   return head(E.hold?'Comer bem, sem cortar calorias':`Cerca de ${nf(Math.round(E.kcal/50)*50,0)} kcal por dia`,E.hold?(S.p.preg?'Na gravidez e na amamentação, só faça restrição com orientação médica.':S.p.age<18?'Antes dos 18 anos, dieta para emagrecer precisa de acompanhamento profissional.':'Seu IMC não pede déficit de calorias. O caminho para firmar o abdômen é treino e proteína.'):`Seu gasto estimado é ${nf(Math.round(E.tdee/50)*50,0)} kcal. A diferença tende a dar por volta de ${nf((E.tdee-E.kcal)*7/7700)} kg por semana no começo.`)+
   `<div class="fig"><div><b>${nf(E.prot,0)} g</b><span>proteína</span></div><div><b>${nf(E.carb,0)} g</b><span>carboidrato</span></div><div><b>${nf(E.fatg,0)} g</b><span>gordura</span></div></div>
   ${S.p.kidney?'<div class="note alert"><p>Você marcou doença nos rins, no coração ou no fígado. Leve este plano ao médico ou nutricionista antes de seguir.</p></div>':''}
-  ${seg('diet',Object.entries(DIETS).map(([k,d])=>[k,d.n]),S.diet)}<p class="mut" style="margin-top:12px">${DIETS[S.diet].x}</p>
+  ${eat()}
+  <h2>Sem ideia? Cardápio pronto</h2>${seg('diet',Object.entries(DIETS).map(([k,d])=>[k,d.n]),S.diet)}<p class="mut" style="margin-top:12px">${DIETS[S.diet].x}</p>
   <ul class="list">${meals.map(m=>`<li><div class="row sp"><label class="ck" style="padding:0"><input type="checkbox" id="ate${m.i}" data-chg="ate" data-v="${m.i}" ${A[m.i]?'checked':''}><b>${m.n}</b></label><button data-act="swap" data-v="${m.i}">Trocar</button></div><p style="margin:8px 0 0 34px">${m.it.map(([n,q])=>`${n} <span class="mut">${q} g</span>`).join('<br>')}</p><small style="margin-left:34px">${nf(m.k,0)} kcal</small></li>`).join('')}</ul>
   <p style="margin-top:12px"><small>Este cardápio soma ${nf(kc,0)} kcal e ${nf(pt,0)} g de proteína, com pesos de alimentos prontos e valores médios. Troque os itens se tiver alergia ou intolerância.</small></p>
   <h2>O que mais pesa no resultado</h2><ul><li>Bebida alcoólica, refrigerante e suco somam calorias sem dar saciedade.</li><li>Proteína em todas as refeições ajuda a segurar a fome e o músculo. ${src('https://doi.org/10.1136/bjsports-2017-097608','Uma meta-análise')} encontrou ganho até cerca de 1,6 g por kg.</li><li>Nenhum estilo de dieta queima gordura da barriga por si só. Funciona o que você consegue manter.</li><li>Se o peso médio não mudar em três semanas, reduza um pouco as porções de arroz, pão e óleo.</li></ul>
@@ -244,7 +259,7 @@ function show(){const r=$('#rest'),l=Math.ceil((end-Date.now())/1000);
 const setOf=(id,i)=>((S.sets[day()]??={})[id]??=[])[i]??={};
 const KEEP=Symbol('sem redesenhar');
 const A={
-  day:v=>ui.day=+v,cmp:v=>ui.cmp=v,heat:()=>ui.heat=!ui.heat,face:v=>{B?.face(+v);return KEEP},
+  day:v=>ui.day=+v,cmp:v=>ui.cmp=v,tone:v=>S.tone=+v,meal:v=>S.meal={k:v,d:day(),h:new Date().getHours()},clearmeal:()=>{S.have[mealNow()]=''},heat:()=>ui.heat=!ui.heat,face:v=>{B?.face(+v);return KEEP},
   water:v=>{(S.water[day()]??=[]).push(+v);toast(`${v} ml registrados`)},unwater:()=>S.water[day()]?.pop(),
   finish:()=>{S.done[day()]?delete S.done[day()]:(S.done[day()]=1,toast('Treino registrado'))},
   set:(v,b)=>{const s=setOf(b.dataset.id,b.dataset.i),i=b.dataset.i;s.ok=!s.ok;if(s.ok){for(const[k,q]of[['kg','#kg'],['r','#r']]){const e=$(q+i);const n=num(e.value||e.placeholder);if(n!==undefined)s[k]=n}timer(+b.dataset.rest)}},
@@ -270,6 +285,7 @@ document.addEventListener('submit',e=>{
     const o={};for(const k in v)if(!['sex','act','preg','kidney'].includes(k)&&v[k].toString().trim()){o[k]=num(v[k]);const[a,b]=LIM[k]||[2,90];if(o[k]===undefined||o[k]<a||o[k]>b)return bad(k,`Use um valor entre ${a} e ${b}.`)}
     const mg=18.5*(o.h/100)**2;if(o.goal&&o.goal<mg)return bad('goal',`Para sua altura, a meta mínima saudável é ${Math.ceil(mg)} kg.`);
     const{age,h,goal,...m}=o;S.p={sex:v.sex,act:+v.act,preg:!!v.preg,kidney:!!v.kidney,age,h,goal};S.log=[...S.log.filter(l=>l.d!==day()),{d:day(),...m}].sort((a,b)=>a.d<b.d?-1:1);save();toast('Medidas salvas');location.hash='corpo';return}
+  if(f.id==='feat'){S.have[mealNow()]=v.t.trim();save();document.activeElement?.blur();render();return}
   if(f.id==='fsono')S.sleep[day(ago(ui.sleep))]=v;
   if(f.id==='finch'){const t={};['sal','gas','leite','feijao','preso','perna'].forEach(k=>v[k]&&(t[k]=1));S.bloat[day()]={n:+v.n,cm:num(v.cm),cn:num(v.cn),t}}
   if(f.id==='fmed'){S.med.doses.push(v);S.med.doses.sort((a,b)=>a.d<b.d?-1:1)}
