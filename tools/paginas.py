@@ -161,7 +161,7 @@ for k, l in desfiles.items():
     pri = lista[0]["npos"] == 1
     desc = corta(f"Escolas, enredos, sambas{' e classificação' if pri else ''} do {g} {de} em {ano}. "
                  + (f"Campeã: {lista[0]['nome']}. " if pri else "") + "Desfilaram: " * pri + ", ".join(v["nome"] for v in lista) + ".", 200)
-    urls.append(grava(f"d/{k}", f"Carnaval {ano}: {g} {de}", desc, "og.jpg", f"#/{k}", corpo, trilha((nome_ano(k), f"d/{k}/"))))
+    urls.append(grava(f"d/{k}", f"Carnaval {ano}: {g} {de}", desc, "og.jpg?v=2", f"#/{k}", corpo, trilha((nome_ano(k), f"d/{k}/"))))
 
 # uma página por escola, com todos os desfiles
 for (cd, slug) in sorted(com_pagina):
@@ -227,7 +227,7 @@ for w in ac["trabalhos"]:
 <meta property="og:title" content="{esc(w['titulo'])}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{URL}og.jpg">
+<meta property="og:image" content="{URL}og.jpg?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script>if(!location.hash)history.replaceState(null,"",document.baseURI+{json.dumps(rota)});</script>"""
