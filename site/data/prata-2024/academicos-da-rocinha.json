@@ -25,12 +25,54 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
+  "ficha": [
+   "Intérprete: Dodô Ananias"
+  ],
   "autores": "",
-  "interprete": "",
-  "letra": [],
+  "interprete": "Dodô Ananias",
+  "letra": [
+   "Floresceu",
+   "No jardim, a poesia",
+   "Fez feliz o meu cantar",
+   "E ser um rei nessa folia",
+   "Sou a Borboleta, eu sou",
+   "No despertar de um novo dia",
+   "",
+   "Apesar da discriminação",
+   "Em versos, vou mostrar",
+   "Minha Rocinha, tão florida",
+   "Exalando amor",
+   "Nessa passarela, em flor",
+   "Na brincadeira de roda",
+   "Apareceu a margarida",
+   "Realizando os meus sonhos",
+   "Colorindo a minha vida",
+   "",
+   "No meu jardim",
+   "Cravos, rosas, beija-flor",
+   "Minha linda jardineira",
+   "Vem regar o nosso amor",
+   "Vem amar a noite",
+   "Linda dama, meu amor",
+   "Minha flor de laranjeira",
+   "Que fascinação",
+   "Te conheço pelo nome",
+   "Tá na boca do leão",
+   "Na flor da idade",
+   "Vou gozando a vida",
+   "Vitória-régia, mocidade",
+   "Em profusão",
+   "Hoje eu quero é cantar",
+   "Extravasar, curtir",
+   "A princesinha na Sapucaí",
+   "",
+   "Eu vou sambar com a mente sã",
+   "E ver brilhar a flor do amanhã"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "da publicação do blog Samba na Intendente, “15ª – Acadêmicos da Rocinha / Série Prata / Carnaval 2024”, 30 jan. 2024",
+  "linkLetra": "https://sambanaintendente.blog/2024/01/30/15a-academicos-da-rocinha-serie-prata-carnaval-2024/"
  },
  "ficha": {
   "profissionais": [
@@ -39,7 +81,9 @@
    "Resultado: 11ª colocada no Série Prata (SUPERLIGA) com 268 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audio": "https://sambanaintendente.blog/wp-content/uploads/2024/01/Pra-Nao-Dizer-Que-Nao-Falei-das-Flores.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {

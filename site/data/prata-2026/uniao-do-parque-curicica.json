@@ -16,7 +16,12 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Em 2026, a União do Parque Curicica levará à avenida a vida e a obra de Arlindo Oliveira, artista que transformou os desafios da mente em cores, formas e histórias. Interno da Colônia Juliano Moreira desde 1966 e integrante do Ateliê Gaia, Arlindo transformou cada obstáculo em criação, mostrando que a arte é resistência, memória e liberdade.",
+  "O enredo surge poucos meses após sua partida, em novembro de 2024, uma semana após sua última exposição no Corredor Cultural da PUC-Rio, e nos convida a refletir sobre a sociedade, a cultura e o poder transformador da arte. A obra de Arlindo atravessa fronteiras, dialoga com a luta antimanicomial, celebra conquistas na Saúde Mental e valoriza os subúrbios do Rio de Janeiro, onde raízes e memórias se encontram.",
+  "Venha viver a emoção da avenida! Celebre a coragem, a sensibilidade e a criatividade de Arlindo Oliveira, um artista que mostrou que a loucura pode ser arte, e que a arte pode ser liberdade.",
+  "“As Viagens de Arlindo — Minha Loucura é Ser Artista”: resistência, emoção e memória em forma de desfile!"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -43,7 +48,13 @@
  "web": {
   "escola": "https://pt.wikipedia.org/wiki/Resultados_do_Carnaval_do_Rio_de_Janeiro_em_2026",
   "rotulo": "Resultados do Carnaval 2026 na Wikipédia",
-  "fonte": "Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2026\""
+  "fonte": "Wikipédia, \"Resultados do Carnaval do Rio de Janeiro em 2026\"",
+  "fontes": {
+   "sinopse": "texto da escola publicado pelo blog Samba na Intendente, “União do Parque Curicica anunciou seu Enredo para o próximo Carnaval”, 3 set. 2025"
+  },
+  "links": {
+   "sinopse": "https://sambanaintendente.blog/2025/09/03/uniao-do-parque-curicica-anunciou-seu-enredo-para-o-proximo-carnaval/"
+  }
  },
  "noite": "2026-02-15",
  "noiteNome": "Domingo, 15/02/2026",

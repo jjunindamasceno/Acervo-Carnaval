@@ -3495,17 +3495,20 @@ function pSamba(e) {
   const s = { ficha: [], letra: [], notas: [], justificativa: [], ...e.samba };
   const q = encodeURIComponent(`${e.nome} samba enredo ${anoNum(year)}`);
   const yt = e.links.youtube, sp = e.links.spotify;
+  const mp3 = String(e.links.audio || e.links.audioSasp || "").replace(/^http:/, "https:");
+  const fonteMp3 = mp3 && !yt ? ` Áudio da <a href="${esc(mp3)}" target="_blank" rel="noopener">gravação publicada ${/sambanaintendente/.test(mp3) ? "pelo blog Samba na Intendente" : /carnavalpaulistano|sasp/.test(mp3) ? "pela SASP" : "pela fonte"}</a>.` : "";
   return `
   <div class="sec-head"><h2>Samba-enredo</h2></div>
   <div class="samba-wrap">
     <div>
       <div class="lyrics">${s.letra.length ? versosLetra(s.letra).map(l => l.trim() ? `<span class="v">${esc(l)}</span>` : `<span class="gap"></span>`).join("") : `<span class="empty">${e.web ? "Letra não disponível nas fontes consultadas." : "Letra não identificada. Consulte o PDF."}</span>`}</div>${!s.letra.length && e.web ? colabBox(e, "a letra do samba") : ""}${s.letra.length >= 4 && !s.letra.some(l => !l.trim() || l.includes("\n")) ? `<p class="estrofe-pede">As fontes deste samba não marcam a divisão em estrofes. Conhece a divisão certa? <a href="${linkEnvio(e)}" target="_blank" rel="noopener">Sugira aqui</a>.</p>` : ""}
-      ${!s.letra.length ? "" : s.fonteLetra ? `<details class="fonte-d"><summary>Fonte</summary><p class="source">Letra transcrita ${esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}</p></details>` : `<details class="fonte-d"><summary>Fonte</summary><p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}</p></details>`}
+      ${!s.letra.length ? "" : s.fonteLetra ? `<details class="fonte-d"><summary>Fonte</summary><p class="source">Letra transcrita ${s.linkLetra ? `<a href="${esc(s.linkLetra)}" target="_blank" rel="noopener">${esc(s.fonteLetra)}</a>` : esc(s.fonteLetra)}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}${fonteMp3}</p></details>` : `<details class="fonte-d"><summary>Fonte</summary><p class="source">Letra transcrita ${e.web ? (e.web.fonteLetra || `da página da escola na memória da LIESA (${anoNum(year)})`) : `do Livro Abre-Alas ${anoNum(year)} (LIESA)`}. Direitos autorais dos compositores; reprodução para fins de estudo, com citação da fonte.${s.estrofesFonte ? ` Divisão em estrofes conforme a <a href="${esc(s.estrofesFonte)}" target="_blank" rel="noopener">letra no Vagalume</a>.` : ""}${s.estrofesNota ? ` ${esc(s.estrofesNota)}` : ""}${fonteMp3}</p></details>`}
     </div>
     <div>
       <div class="listen-box">
         <h3>Ouvir o samba</h3>
         ${yt ? `<div class="embed"><iframe src="https://www.youtube-nocookie.com/embed/${esc(yt)}" height="215" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy" title="Samba no YouTube"></iframe></div>` : ""}
+        ${mp3 && !yt ? `<audio class="samba-mp3" controls preload="none" src="${esc(mp3)}" aria-label="Gravação do samba da ${esc(e.nome)}"></audio>` : ""}
         ${sp ? `<div class="embed"><iframe src="https://open.spotify.com/embed/${esc(sp)}" height="152" allow="encrypted-media" loading="lazy" title="Samba no Spotify"></iframe></div>` : ""}
         <div class="actions">
           <a class="pill" href="${yt ? `https://www.youtube.com/watch?v=${esc(yt)}` : `https://www.youtube.com/results?search_query=${q}`}" target="_blank" rel="noopener">${LOGO_YT} YouTube</a>

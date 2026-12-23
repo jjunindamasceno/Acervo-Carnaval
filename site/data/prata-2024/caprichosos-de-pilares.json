@@ -24,12 +24,51 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
+  "ficha": [
+   "Intérprete: Maderson Carvalho"
+  ],
   "autores": "",
-  "interprete": "",
-  "letra": [],
+  "interprete": "Maderson Carvalho",
+  "letra": [
+   "Tem show de alegria na pista",
+   "Recado que mexe com a gente",
+   "Irreverente",
+   "É hora do bicho pegar",
+   "Misteriosa criatura",
+   "Enredo do meu carnaval",
+   "O axé que me segura",
+   "Na luta do bem contra o mal",
+   "",
+   "No paraíso, jardim abençoado",
+   "Mas o fruto proibido",
+   "Levou Adão e Eva ao pecado",
+   "",
+   "Na mitologia iorubá",
+   "O arco-íris ligou o céu à Terra",
+   "Oxumaré, a divindade",
+   "A harmonia entre o homem e o orixá",
+   "Eras, novas civilizações",
+   "Onde reis e rainhas",
+   "Alimentavam ilusões",
+   "Encanto que a natureza emoldura",
+   "Vive a serpente encantada",
+   "Nas profundezas das ruas",
+   "Pilares, minha raiz, minha paixão",
+   "Na Cadência Venenosa",
+   "Haja coração!",
+   "",
+   "A Caprichosos bota pra quebrar",
+   "Ginga debochada",
+   "Pra fazer você sambar",
+   "Virando o jogo",
+   "Pondo as cartas na mesa",
+   "Pode ter certeza",
+   "A cobra vai fumar!"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "da publicação do blog Samba na Intendente, “13ª – Caprichosos de Pilares / Série Prata / Carnaval 2024”, 30 jan. 2024",
+  "linkLetra": "https://sambanaintendente.blog/2024/01/30/13a-caprichosos-de-pilares-serie-prata-carnaval-2024/"
  },
  "ficha": {
   "profissionais": [
@@ -45,7 +84,9 @@
    "Resultado: 14ª colocada no Série Prata (SUPERLIGA) com 266 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audio": "https://sambanaintendente.blog/wp-content/uploads/2024/01/A-Cobra-Vai-Fumar.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {

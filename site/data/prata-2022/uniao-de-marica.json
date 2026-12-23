@@ -16,9 +16,19 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "“Sorria, companheiro! Alegria, companheira!\nChegou Maricá! Chegou Maricá! [Mauro Alemão]\nEvoé!\nVenha, em União… junto ao povo de Maricá!\nMande a tristeza ir embora.\nÉ hora de fazer da alegria o nosso ideal,\nonde a vida é o picadeiro e a arte se faz aplaudir,\nem cores e fantasias,",
+  "feito ópera popular,\nno derradeiro palco triunfal.\nEntenda a alegria como um instrumento de transformação.\nPermita-se alegrar-se!\nVamos brincar, viver… Fazer do hoje o dia mais feliz.\nFazer do amanhã, a continuação, o bis.\nEnxergue um raio de esperança, como uma rosa a desabrochar,\nou um jovem – de todas as idades – pela vida lutar.",
+  "Pois a alegria do corpo é o esquecimento da dor… É cura! É amor!\nAlegria… um feliz e mágico sentimento,\npara ver raiar um novo dia…\nE vencer e dançar e cantar\na música da humanidade,\nLivre, justa, capaz.\nA despeito de tudo, subvertendo o sistema,\nem revolução sagaz.",
+  "Alegria é também manifestação,\nfruto de uma imaginação.\nPorém, não é ilusão: é um recurso do povo,\num ato de resistência!\nO maior potencial de uma nação.\nDesafiando os que querem a volta da tristeza de muitos,\npara manter os privilégios de poucos.\nA alegria traz consigo a esperança de um mundo melhor.",
+  "Seu retrato é rua pulsante… seja no “asfalto” ou na favela,\né cultura popular, gente feliz!\nTem arte negra em romaria\nSe vestindo em fantasia, exaltando sua raiz.\nÉ pura energia! Tem frevo, carnaval, tem maracatu,\nTem festejo pros santos, feito oração brincante.\nÉ renovação de fé!\nAlegria compartilhada é alegria multiplicada!",
+  "Feito resenha, com chopp gelado e muita conversa, sem ser fiada.\nE eu tenho tanta alegria… abafada, adiada…\nà espera para que, com os meus,\npoder cantar, fantasiar, sambar… sair por aí…\nColocar nos rostos, sempre um sorriso novo,\nCair na folia, contagiar o meu povo.\nTô me guardando, pra quando o carnaval chegar.\nE quando ele chegar…",
+  "Vamos revolucionar pela alegria…\nEvoé, Maricá!"
+ ],
  "justificativa": [],
- "pesquisa": [],
+ "pesquisa": [
+  "Autor: Renato Figueiredo"
+ ],
  "roteiro": [],
  "roteiroTexto": [],
  "alegorias": [],
@@ -30,9 +40,41 @@
   ],
   "autores": "",
   "interprete": "Matheus Gaúcho",
-  "letra": [],
+  "letra": [
+   "Canta, encanta, minha “União de Maricá”!",
+   "Podem aplaudir nossa “ópera popular”",
+   "Com a “arte” à flor da pele",
+   "Hei de “alegrar” seu coração",
+   "Cores, sons e fantasias",
+   "“Folia”, que saudade, folia!..",
+   "Teu sobrenome é “emoção”",
+   "Minha escola é um “espetáculo”",
+   "Logo no “primeiro ato” vai te seduzir",
+   "Quando a “cortina” da avenida se abrir",
+   "",
+   "Libertadora é a “alegria”",
+   "Dessa energia você pede bis",
+   "Vamos viver tudo que há pra viver",
+   "“Sem medo de ser feliz”",
+   "",
+   "Sou brasileiro, sou forte",
+   "Não me contento com a minha “sorte”",
+   "Em “romaria” ao desfilar",
+   "Minha esperança, na “favela” e no “asfalto” está",
+   "“Brincante” e presente no “amém” ou no “axé”",
+   "Nunca perco a minha “fé”",
+   "Bota a “cerveja” pra gelar, deixa a “resenha” fluir",
+   "Desse sonho só acordo na Sapucaí",
+   "",
+   "Se todo poder emana do povo",
+   "Vem sambar comigo de novo",
+   "Minha alegria vai te revolucionar",
+   "Chegou, Maricá!"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "da publicação do blog Samba na Intendente, “Carnaval 2022 – União de Maricá / Série Prata”, 7 nov. 2021",
+  "linkLetra": "https://sambanaintendente.blog/2021/11/07/carnaval-2022-uniao-de-marica-serie-prata/"
  },
  "ficha": {
   "profissionais": [
@@ -46,7 +88,9 @@
    "Resultado: 3ª colocada no Série Prata (SUPERLIGA) com 269 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audio": "https://sambanaintendente.blog/wp-content/uploads/2022/03/Samba-Uniao-de-Marica-2022.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
@@ -54,7 +98,15 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2022 – União de Maricá",
   "fonteLetra": "da página da escola no Galeria do Samba (2022)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "texto da escola publicado pelo blog Samba na Intendente, “Confira a Sinopse da União de Maricá”, 14 ago. 2021",
+   "pesquisa": "texto da escola publicado pelo blog Samba na Intendente, “Confira a Sinopse da União de Maricá”, 14 ago. 2021"
+  },
+  "links": {
+   "sinopse": "https://sambanaintendente.blog/2021/08/14/confira-a-sinopse-da-uniao-de-marica-2/",
+   "pesquisa": "https://sambanaintendente.blog/2021/08/14/confira-a-sinopse-da-uniao-de-marica-2/"
+  }
  },
  "noite": "2022-04-30",
  "noiteNome": "Sábado, 30/04/2022",

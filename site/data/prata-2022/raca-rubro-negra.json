@@ -8,7 +8,7 @@
   "#16140f"
  ],
  "enredo": "Enredo não registrado",
- "carnavalesco": "",
+ "carnavalesco": "Jorge Knnawer",
  "capa": null,
  "logo": null,
  "paginaInicial": null,
@@ -24,12 +24,57 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
+  "ficha": [
+   "Intérprete: Pingo Sargento e Rafael Santos"
+  ],
   "autores": "",
-  "interprete": "",
-  "letra": [],
+  "interprete": "Pingo Sargento e Rafael Santos",
+  "letra": [
+   "Vejam essa maravilha de cenário",
+   "É um episódio relicário",
+   "Que o artista, num sonho genial",
+   "Escolheu para este carnaval",
+   "E o asfalto como passarela",
+   "Será a tela",
+   "Do Brasil em forma de aquarela",
+   "Passeando pelas cercanias do Amazonas",
+   "Conheci vastos seringais",
+   "No Pará, a ilha de Marajó",
+   "E a velha cabana do Timbó",
+   "Caminhando ainda um pouco mais",
+   "Deparei com lindos coqueirais",
+   "Estava no Ceará, terra de Irapuã",
+   "De Iracema e Tupã",
+   "Fiquei radiante de alegria",
+   "Quando cheguei na Bahia",
+   "Bahia de Castro Alves, do acarajé",
+   "Das noites de magia, do Candomblé",
+   "Depois de atravessar as matas do Ipu",
+   "Assisti em Pernambuco",
+   "A festa do frevo e do maracatu",
+   "Brasília tem o seu destaque",
+   "Na arte, na beleza, arquitetura",
+   "Feitiço de garoa pela serra",
+   "São Paulo engrandece a nossa terra",
+   "Do leste, por todo o Centro-Oeste",
+   "Tudo é belo e tem lindo matiz",
+   "E o Rio dos sambas e batucadas",
+   "Dos malandros e mulatas",
+   "De requebros febris",
+   "Brasil, estas nossas verdes matas",
+   "Cachoeiras e cascatas de colorido sutil",
+   "E este lindo céu azul de anil",
+   "Emolduram, aquarelam meu Brasil",
+   "",
+   "Lá, lararará",
+   "Lá, lararará",
+   "Lá, lararará",
+   "Lá, lararará"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "da publicação do blog Samba na Intendente, “Carnaval 2022 – Raça Rubro-Negra / Série Prata”, 2 dez. 2021",
+  "linkLetra": "https://sambanaintendente.blog/2021/12/02/carnaval-2022-nacao-rubro-negra-serie-prata/"
  },
  "ficha": {
   "profissionais": [
@@ -37,7 +82,9 @@
    "Resultado: 9ª colocada no Série Prata (SUPERLIGA) com 264 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audio": "https://sambanaintendente.blog/wp-content/uploads/2021/12/4-Raca-Rubro-Negra-Aquarela-Brasileira.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {

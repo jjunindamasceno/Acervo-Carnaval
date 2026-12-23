@@ -16,7 +16,10 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Sou conhecido pelo nome popular de um santo devido à rua que passa aqui, sou um monumento erguido com o amor e a determinação de um povo, uma colina histórica, um gigante de concreto criado para derrotar o preconceito. Sou a Força Jovem daqueles que já não são tão jovens, encantando corações infantis e permanecendo imortal. Sou palco da política nacional e das festas carnavalescas, motivo de orgulho para aqueles que cantam. Represento o operário, o português, o preto, o multicor, o nordestino, o comerciante, o maior. Sou uma manifestação arquitetônica adornada com azulejos portugueses, parte de uma resposta histórica que ressoa até os dias atuais. Sou o Estádio de São Januário, sou o Estádio do Club de Regatas Vasco da Gama!",
+  "“O Vasco é a caneta que escreve a história”"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -25,12 +28,43 @@
  "fantasias": [],
  "casais": [],
  "samba": {
-  "ficha": [],
+  "ficha": [
+   "Intérprete: Serginho do Porto e Dudah"
+  ],
   "autores": "",
-  "interprete": "",
-  "letra": [],
+  "interprete": "Serginho do Porto e Dudah",
+  "letra": [
+   "Sou eu sou eu, o gigante da colina",
+   "Sou da barreira e ninguém vai me calar",
+   "Sou resistência São Januário eu sou,",
+   "O caldeirão que faz o povo delirar",
+   "",
+   "Vou navegar na contra mão da história",
+   "Sem preconceito e tormentas pra viver",
+   "O horizonte é esperança pro amanhecer",
+   "Meu sonho hoje é realidade",
+   "Orgulho e devoção",
+   "Me tornei o castelo de glórias",
+   "De lindas trajetórias",
+   "Um marco de amor e união",
+   "",
+   "Fui palco da história desse meu país",
+   "Vi desfiles fascinantes e o samba na raiz",
+   "",
+   "Tantas emoções",
+   "De um grande amor infinito",
+   "O sentimento não para",
+   "Vasco da Gama meu primeiro amigo",
+   "Es minha paixão meu campeão de terra mar",
+   "No expresso da vitoria sua estrela eu vi brilhar",
+   "Enquanto existi um coração infantil",
+   "Teu nome será imortal",
+   "Contra tudo e contra todos"
+  ],
   "notas": [],
-  "justificativa": []
+  "justificativa": [],
+  "fonteLetra": "da publicação do blog Samba na Intendente, “6ª – Força Jovem / Série Prata / Carnaval 2024”, 14 jan. 2024",
+  "linkLetra": "https://sambanaintendente.blog/2024/01/14/6a-forca-jovem-serie-prata-carnaval-2024/"
  },
  "ficha": {
   "profissionais": [
@@ -42,7 +76,9 @@
    "Resultado: 16ª colocada no Série Prata (SUPERLIGA) com 257 pontos"
   ]
  },
- "links": {},
+ "links": {
+  "audio": "https://sambanaintendente.blog/wp-content/uploads/2024/01/Sao-Januario-a-Forca-de-um-Povo.mp3"
+ },
  "modelo": "web",
  "pdf": null,
  "web": {
@@ -50,7 +86,13 @@
   "rotulo": "Página no Galeria do Samba",
   "fonte": "Galeria do Samba, Carnaval de 2024 – Força Jovem",
   "fonteLetra": "da página da escola no Galeria do Samba (2024)",
-  "nota": "Dados reunidos pelo acervo Galeria do Samba."
+  "nota": "Dados reunidos pelo acervo Galeria do Samba.",
+  "fontes": {
+   "sinopse": "texto da escola publicado pelo blog Samba na Intendente, “GRES Força Jovem sucede a União Cruzmaltina e apresenta seu Enredo para 2024”, 30 set. 2023 (introdução do enredo)"
+  },
+  "links": {
+   "sinopse": "https://sambanaintendente.blog/2023/09/30/gres-forca-jovem-sucede-a-uniao-cruzmaltina-e-apresenta-seu-enredo-para-2024/"
+  }
  },
  "noite": "2024-02-16",
  "noiteNome": "Sexta-feira, 16/02/2024",
