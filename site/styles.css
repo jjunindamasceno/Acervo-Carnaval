@@ -1,8 +1,9 @@
 /* Abre-Alas Digital — visual minimalista; cada escola recebe as cores do pavilhão (--c1, --c2, --c3). */
 /* só as letras J e j vêm da Literata (SIL OFL): o J e o j da Fraunces têm gancho */
 @font-face{font-family:"J reto";src:url(fonts/j-reto.woff2?v=3) format("woff2");unicode-range:U+004A,U+006A;font-weight:100 900;font-display:swap}
-/* Cinzel (SIL Open Font License): só os sinais usados na arte da contagem */
-@font-face{font-family:"Cinzel num";src:url(fonts/cinzel-num.woff2) format("woff2");font-weight:700;font-display:swap}
+/* Outfit (SIL Open Font License): só os sinais usados na arte da contagem */
+@font-face{font-family:"Outfit num";src:url(fonts/outfit-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Outfit num";src:url(fonts/outfit-700.woff2) format("woff2");font-weight:700;font-display:swap}
 :root{
   --bco:#d3cdc0; --bg:#f7f5f0; --paper:#ffffff; --ink:#16140f; --muted:#6f6a60; --line:#e4dfd4; --soft:#efebe3;
   --c1:#16140f; --c2:#16140f; --on-c1:#fff;

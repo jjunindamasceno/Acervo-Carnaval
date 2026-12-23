@@ -310,6 +310,7 @@ function lembretesHTML(chaves, idxs, prox) {
   return `<div class="cd-lembrete"><p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><b>Lembretes no calendário</b></p>
     <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" data-ics>${n}<small>${estreia(k)}</small></a>`).join("")}</div></div>`;
 }
+let cdCidades = [];
 /* bloco da tela inicial: conta até o primeiro desfile do Grupo Especial (Rio e São Paulo); as datas das outras divisões ficam só nas páginas delas */
 async function contagemInicio(anos) {
   const prox = Math.max(...anos.map(a => +String(a).slice(-4)));
@@ -318,11 +319,15 @@ async function contagemInicio(anos) {
   const dias = [...new Set(idxs.flatMap(i => i ? i.noites.map(dataNoite) : []).filter(t => t != null))].sort((a, b) => a - b);
   if (!dias.length || diasAte(dias[dias.length - 1]) < 0) return "";
   const d0 = diasAte(dias[0]), iHoje = dias.findIndex(t => diasAte(t) === 0);
+  /* cada cidade tem a sua contagem, para a arte de compartilhar: dias até a primeira noite dela ou, no carnaval, qual é a noite de hoje */
+  cdCidades = [["rj", "Rio de Janeiro", String(prox)], ["sp", "São Paulo", `sp-${prox}`]].flatMap(([id, nome, k]) => { const i = idxs[chaves.indexOf(k)];
+    const ts = i ? [...new Set(i.noites.map(dataNoite).filter(t => t != null))].sort((a, b) => a - b) : []; if (!ts.length) return [];
+    const d = diasAte(ts[0]), n = ts.findIndex(t => diasAte(t) === 0) + 1; return d > 0 || n ? [{ id, nome, ano: prox, d: Math.max(d, 0), n }] : []; });
   /* cada dia leva à noite de desfiles: Rio primeiro, depois São Paulo */
   const noiteDe = t => { for (const k of chaves) { const i = idxs[chaves.indexOf(k)]; const n = i && i.noites.find(n => dataNoite(n) === t); if (n) return [k, n]; } return []; };
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
-  const topo = d0 > 0 ? `<button type="button" class="n" data-cd="${d0}" data-cd-ano="${prox}" aria-label="${d0} ${d0 === 1 ? "dia" : "dias"}. Compartilhar a contagem">${d0}</button><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
-    : iHoje >= 0 ? `<button type="button" class="n" data-cd="0" data-cd-ano="${prox}" data-cd-n="${iHoje + 1}" aria-label="Hoje. Compartilhar a contagem">Hoje</button><span class="t">${iHoje === 0 ? "<b>É hoje o dia da alegria!</b> 1º dia de carnaval" : `<b>${iHoje + 1}º dia de carnaval</b>`}</span>`
+  const topo = d0 > 0 ? `<button type="button" class="n" data-cd aria-label="${d0} ${d0 === 1 ? "dia" : "dias"}. Compartilhar a contagem">${d0}</button><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
+    : iHoje >= 0 ? `<button type="button" class="n" data-cd aria-label="Hoje. Compartilhar a contagem">Hoje</button><span class="t">${iHoje === 0 ? "<b>É hoje o dia da alegria!</b> 1º dia de carnaval" : `<b>${iHoje + 1}º dia de carnaval</b>`}</span>`
     : `<span class="t"><b>Carnaval em andamento</b></span>`;
   return `<section class="cdg" aria-label="Contagem regressiva para o carnaval ${prox}"><div class="linha">${topo}</div>
     <ol>${dias.map(t => { const x = new Date(t), d = diasAte(t), [k, n] = noiteDe(t);
@@ -332,60 +337,62 @@ async function contagemInicio(anos) {
 }
 
 /* tocar no número da contagem abre a arte do dia para compartilhar (sem nenhum sinal visual no número, a pedido) */
-document.addEventListener("click", async ev => { const b = ev.target.closest(".cdg [data-cd]"); if (!b || b.dataset.ocupado) return;
+document.addEventListener("click", ev => { const b = ev.target.closest(".cdg [data-cd]"); if (!b || !cdCidades.length) return;
   if (ev.detail) b.blur(); /* toque ou mouse: ao fechar a janela, o número não ganha contorno */
-  b.dataset.ocupado = "1"; const d = +b.dataset.cd, ano = b.dataset.cdAno, n = +b.dataset.cdN || 0;
-  const blob = await desenhaContagem({ d, ano, n }).catch(() => null); delete b.dataset.ocupado; if (!blob) return;
-  const frase = d > 1 ? `Faltam ${d} dias para o carnaval ${ano}!` : d === 1 ? `Falta 1 dia para o carnaval ${ano}!` : n > 1 ? `${n}º dia do carnaval ${ano}!` : "É hoje o dia da alegria!";
-  janelaImagem(blob, `carnaval-${ano}-${d ? `faltam-${d}` : `dia-${n}`}.png`, frase, `${frase} https://acervo-carnaval.pages.dev/`); });
-/* arte da contagem (1080×1920): noite de show, com os canhões de luz virados para o céu atrás do arco da Apoteose e os postes do Anhembi dos lados */
-async function desenhaContagem({ d, ano, n }) {
+  janelaContagem(cdCidades); });
+/* uma arte para o Rio e outra para São Paulo: datas e símbolos diferentes; abre na cidade que desfila primeiro */
+function janelaContagem(cids) {
+  const pronta = {}; let qual = cids.reduce((m, c) => c.d < m.d ? c : m).id, vale = null;
+  const dl = albJanela(`<div class="alb-sh"><h3>Compartilhar</h3>${cids.length > 1 ? `<div class="alb-abas id-abas">${cids.map(c => `<a href="#" role="button" data-cid="${c.id}">${c.nome}</a>`).join("")}</div>` : ""}<div class="alb-sh-im"></div>${imgBotoes()}</div>`), cx = dl.querySelector(".alb-sh"), im = cx.querySelector(".alb-sh-im");
+  const frase = c => `${c.d > 1 ? `Faltam ${c.d} dias para o carnaval ${c.ano}` : c.d === 1 ? `Falta 1 dia para o carnaval ${c.ano}` : c.n > 1 ? `${c.n}º dia de desfiles do carnaval ${c.ano}` : "É hoje o dia da alegria"} ${c.id === "rj" ? "no Rio de Janeiro" : "em São Paulo"}!`;
+  const monta = async () => { const q = qual, c = cids.find(c => c.id === q); vale = null; if (!pronta[q]) { liberaImagem(cx, null); if (!im.firstChild) im.innerHTML = "<span>Montando a imagem…</span>"; }
+    cx.querySelectorAll("[data-cid]").forEach(b => { const on = b.dataset.cid === q; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); });
+    if (!pronta[q]) { const blob = await desenhaContagem(c).catch(() => null); if (blob && cx.isConnected) pronta[q] = pronta[q] || { url: URL.createObjectURL(blob), file: new File([blob], `carnaval-${c.ano}-${q}-${c.d ? `faltam-${c.d}` : `dia-${c.n}`}.png`, { type: "image/png" }), titulo: frase(c), texto: `${frase(c)} https://acervo-carnaval.pages.dev/` }; }
+    if (q !== qual || !cx.isConnected) return;
+    if (!pronta[q]) { im.innerHTML = "<span>Não foi possível montar a imagem. Tente de novo.</span>"; return; }
+    vale = pronta[q]; im.innerHTML = `<img src="${vale.url}" alt="${esc(vale.titulo)}">`; liberaImagem(cx, vale.file); };
+  cx.addEventListener("click", ev => { const b = ev.target.closest("[data-cid]"); if (!b) return; ev.preventDefault(); ev.stopPropagation(); /* a janela fecha com clique em link */ if (b.dataset.cid !== qual) { qual = b.dataset.cid; monta(); } });
+  ligaImagem(cx, () => vale); dl.addEventListener("close", () => Object.values(pronta).forEach(o => URL.revokeObjectURL(o.url)), { once: true }); monta();
+}
+/* arte da contagem (1080×1920): noite de festa com papel picado; no Rio, o arco da Apoteose no fim da pista; em São Paulo, os postes do Anhembi dos dois lados */
+async function desenhaContagem({ id, nome, d, ano, n }) {
+  const RIO = id === "rj";
   const W = 1080, H = 1920, CX = W / 2, HZ = 1440, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
-  const NUM = '"Cinzel num", Fraunces, Georgia, serif', SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
-  await Promise.all(['700 80px "Cinzel num"', "700 46px Fraunces", "500 46px Fraunces", "500 30px Inter"].map(z => document.fonts.load(z, "Aa1").catch(() => {})));
+  const NUM = '"Outfit num", Inter, system-ui, sans-serif', SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif";
+  await Promise.all(['700 80px "Outfit num"', '500 60px "Outfit num"', "700 46px Fraunces", "500 46px Fraunces", "500 30px Inter"].map(z => document.fonts.load(z, "Aa1").catch(() => {})));
   const logo = await new Promise(ok => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = "icon.svg"; });
   const cor = (g, l) => { l.forEach(([p, c]) => g.addColorStop(p, c)); return g; };
   /* noite */
-  x.fillStyle = cor(x.createLinearGradient(0, 0, 0, H), [[0, "#050817"], [.45, "#0d1440"], [.75, "#2a1a5e"], [1, "#0a0a24"]]); x.fillRect(0, 0, W, H);
+  x.fillStyle = cor(x.createLinearGradient(0, 0, 0, H), RIO ? [[0, "#050817"], [.45, "#0d1440"], [.75, "#2a1a5e"], [1, "#0a0a24"]] : [[0, "#0d0410"], [.45, "#2a0a2c"], [.75, "#5a1238"], [1, "#160613"]]); x.fillRect(0, 0, W, H);
   let sem = 23; const rnd = () => (sem = (sem * 9301 + 49297) % 233280) / 233280;
-  /* feixes: pilhas de cunhas desenhadas numa tela 5× menor e ampliadas; a ampliação deixa a borda macia (o Safari não tem filtro de desfoque) */
-  const K = 5, lz = document.createElement("canvas"); lz.width = W / K; lz.height = HZ / K; const y = lz.getContext("2d"); y.scale(1 / K, 1 / K); y.globalCompositeOperation = "lighter";
-  const feixe = (px, ang, larg, rgb, forca, comp = 1900) => { y.save(); y.translate(px, HZ + 12); y.rotate(ang * Math.PI / 180);
-    y.fillStyle = cor(y.createLinearGradient(0, 0, 0, -comp), [[0, `rgba(${rgb},${forca})`], [.4, `rgba(${rgb},${forca * .62})`], [.8, `rgba(${rgb},${forca * .3})`], [1, `rgba(${rgb},${forca * .1})`]]);
-    for (let i = 1; i <= 6; i++) { const w = larg * i / 6; y.beginPath(); y.moveTo(-4 - w * .03, 0); y.lineTo(-w, -comp); y.lineTo(w, -comp); y.lineTo(4 + w * .03, 0); y.closePath(); y.fill(); } y.restore(); };
-  const OURO = "255,206,110", BRANCO = "214,226,255", ROSA = "255,96,170", AZUL = "80,140,255";
-  [[70, 26, 105, OURO, .12], [70, 8, 90, ROSA, .12], [250, -17, 100, AZUL, .15], [250, 15, 85, BRANCO, .1], [430, -7, 90, OURO, .11]].forEach(([px, a, l, c, f]) => { feixe(px, a, l, c, f); feixe(W - px, -a, l, c, f); });
-  x.save(); x.beginPath(); x.rect(0, 0, W, HZ); x.clip(); x.globalCompositeOperation = "lighter"; x.imageSmoothingEnabled = true; x.imageSmoothingQuality = "high"; x.drawImage(lz, 0, 0, W, HZ);
-  /* clarão no chão, de onde saem as luzes */
-  x.fillStyle = cor(x.createRadialGradient(CX, HZ, 10, CX, HZ, 620), [[0, "rgba(255,196,110,.55)"], [.3, "rgba(230,90,150,.26)"], [1, "rgba(60,60,200,0)"]]); x.fillRect(0, HZ - 620, W, 620);
-  [70, 250, 430, W - 430, W - 250, W - 70].forEach(px => { x.fillStyle = cor(x.createRadialGradient(px, HZ, 1, px, HZ, 70), [[0, "rgba(255,246,220,.95)"], [.2, "rgba(255,225,170,.45)"], [1, "rgba(255,200,140,0)"]]); x.fillRect(px - 70, HZ - 70, 140, 70); });
-  x.restore();
+  /* clarão da festa, atrás do sambódromo */
+  x.save(); x.beginPath(); x.rect(0, 0, W, HZ); x.clip(); x.globalCompositeOperation = "lighter"; x.translate(CX, HZ); x.scale(1, .8);
+  x.fillStyle = cor(x.createRadialGradient(0, 0, 10, 0, 0, 800), RIO ? [[0, "rgba(255,196,110,.62)"], [.25, "rgba(236,96,150,.36)"], [.6, "rgba(90,70,220,.16)"], [1, "rgba(60,60,200,0)"]] : [[0, "rgba(255,196,110,.62)"], [.25, "rgba(244,84,70,.38)"], [.6, "rgba(190,30,80,.18)"], [1, "rgba(160,20,70,0)"]]); x.fillRect(-CX, -800, W, 800); x.restore();
   /* chuva de papel dourado e prateado: fixa e longe do texto */
-  for (let i = 0; i < 150; i++) { const px = rnd() * W, py = rnd() * 1120, r = 4 + rnd() * 8, a = rnd() * 7, c = ["#ffd97a", "#fff3cf", "#e9b44c", "#ff9ecb", "#a9c8ff"][i % 5];
+  for (let i = 0; i < 210; i++) { const px = rnd() * W, py = rnd() * 1180, r = 4 + rnd() * 8, a = rnd() * 7, c = ["#ffd97a", "#fff3cf", "#e9b44c", "#ff9ecb", "#a9c8ff"][i % 5];
     if (px > 70 && px < W - 70 && py > 270) continue;
     x.save(); x.translate(px, py); x.rotate(a); x.globalAlpha = .55 + rnd() * .45; x.fillStyle = c; x.beginPath(); x.roundRect(-r, -r * .4, r * 2, r * .8, 2); x.fill(); x.restore(); }
   /* passarela iluminada */
-  x.fillStyle = "#0b0a26"; x.fillRect(0, HZ, W, H - HZ);
+  x.fillStyle = RIO ? "#0b0a26" : "#180714"; x.fillRect(0, HZ, W, H - HZ);
   const pista = new Path2D(`M${CX - 122} ${HZ}H${CX + 122}L${CX + 560} ${H}H${CX - 560}z`);
-  x.fillStyle = cor(x.createLinearGradient(0, HZ, 0, H), [[0, "#ffe2a6"], [.12, "#b9679a"], [.42, "#4a2b80"], [1, "#1a1550"]]); x.fill(pista);
+  x.fillStyle = cor(x.createLinearGradient(0, HZ, 0, H), RIO ? [[0, "#ffe2a6"], [.12, "#b9679a"], [.42, "#4a2b80"], [1, "#1a1550"]] : [[0, "#ffe2a6"], [.12, "#d9694f"], [.42, "#8a1f45"], [1, "#3a0d2b"]]); x.fill(pista);
   x.save(); x.lineWidth = 3; x.strokeStyle = cor(x.createLinearGradient(0, HZ, 0, H), [[0, "#fff0c4"], [1, "rgba(255,206,110,.35)"]]); [-1, 1].forEach(l => { x.beginPath(); x.moveTo(CX + l * 122, HZ); x.lineTo(CX + l * 560, H); x.stroke(); }); x.restore();
-  /* arco da Apoteose */
-  x.save(); x.translate(CX, HZ); x.scale(1.5, 1.5); x.translate(-150, -310.3); x.fillStyle = "#fffaf0"; x.fill(new Path2D(ARCO_APOTEOSE)); x.fillStyle = "rgba(214,150,90,.75)"; x.fill(new Path2D(ARCO_ESPESSURA)); x.restore();
-  /* postes do Anhembi: primeiro as luzes, depois os postes */
-  const poste = new Path2D(POSTE_ANHEMBI), pe = new Path2D("M101.700 -34L105.800 -35.800L125 0H120.300z");
-  const postes = f => [2.75, 4.1].forEach(k => [1, -1].forEach(l => { x.save(); x.translate(CX, HZ + (k - 2.4) * 26); x.scale(l * k, k); f(); x.restore(); }));
-  postes(() => { x.translate(44, -71); x.fillStyle = cor(x.createRadialGradient(0, 0, 1, 0, 0, 26), [[0, "rgba(255,240,200,.8)"], [.35, "rgba(255,226,160,.28)"], [1, "rgba(255,220,140,0)"]]); x.beginPath(); x.arc(0, 0, 26, 0, 7); x.fill(); });
-  postes(() => { x.fillStyle = "#d9cdf0"; x.fill(poste); x.fill(pe); x.translate(44, -71); x.rotate(-.24); x.fillStyle = "#efe6ff"; x.fillRect(-5, -5.5, 10, 11); x.fillStyle = "#ffb938"; [[-2.3, -2.6], [2.3, -2.6], [-2.3, 2.6], [2.3, 2.6]].forEach(([a, b]) => { x.beginPath(); x.arc(a, b, 1.8, 0, 7); x.fill(); }); });
+  if (RIO) { x.save(); x.translate(CX, HZ); x.scale(2.25, 2.25); x.translate(-150, -310.3); x.fillStyle = "#fffaf0"; x.fill(new Path2D(ARCO_APOTEOSE)); x.fillStyle = "rgba(214,150,90,.75)"; x.fill(new Path2D(ARCO_ESPESSURA)); x.restore(); }
+  else { /* do fundo para a frente; primeiro as luzes, depois os postes */
+    const poste = new Path2D(POSTE_ANHEMBI), pe = new Path2D("M101.700 -34L105.800 -35.800L125 0H120.300z");
+    const postes = f => [1.35, 1.95, 2.85, 4.15].forEach(k => [1, -1].forEach(l => { x.save(); x.translate(CX, HZ + k * 11); x.scale(l * k, k); f(); x.restore(); }));
+    postes(() => { x.translate(44, -71); x.fillStyle = cor(x.createRadialGradient(0, 0, 1, 0, 0, 26), [[0, "rgba(255,240,200,.8)"], [.35, "rgba(255,226,160,.28)"], [1, "rgba(255,220,140,0)"]]); x.beginPath(); x.arc(0, 0, 26, 0, 7); x.fill(); });
+    postes(() => { x.fillStyle = "#f3e4e6"; x.fill(poste); x.fill(pe); x.translate(44, -71); x.rotate(-.24); x.fillStyle = "#fff6f2"; x.fillRect(-5, -5.5, 10, 11); x.fillStyle = "#ffb12e"; [[-2.3, -2.6], [2.3, -2.6], [-2.3, 2.6], [2.3, 2.6]].forEach(([a, b]) => { x.beginPath(); x.arc(a, b, 1.8, 0, 7); x.fill(); }); }); }
   /* texto */
-  const [cima, meio, baixo] = d > 0 ? [d === 1 ? "Falta" : "Faltam", String(d), `${d === 1 ? "dia" : "dias"} para o carnaval ${ano}`] : n > 1 ? ["", `${n}º dia`, `de carnaval ${ano}`] : ["", "É hoje", "o dia da alegria!"];
+  const [cima, meio, baixo] = d > 0 ? [d === 1 ? "Falta" : "Faltam", String(d), `${d === 1 ? "dia" : "dias"} para o carnaval ${ano}`] : n > 1 ? ["", `${n}º dia`, `de desfiles ${ano}`] : ["", "É hoje", "o dia da alegria!"];
   x.textAlign = "center"; x.textBaseline = "alphabetic";
   let z = d > 0 ? 620 : 300; do { x.font = `700 ${z}px ${NUM}`; if (x.measureText(meio).width <= W - 170) break; z -= 4; } while (z > 60);
-  const m = x.measureText(meio), alto = m.actualBoundingBoxAscent, by = 680 + alto / 2;
+  const m = x.measureText(meio), alto = m.actualBoundingBoxAscent, by = 650 + alto / 2, yb = by + (d > 0 || n > 1 ? 118 : 162);
   x.save(); x.shadowColor = "rgba(5,8,30,.55)"; x.shadowBlur = 50; x.fillStyle = cor(x.createLinearGradient(0, by - alto, 0, by), [[0, "#fffbe9"], [.45, "#ffe3a0"], [1, "#e6a93d"]]);
   x.fillText(meio, CX + (m.actualBoundingBoxLeft - m.actualBoundingBoxRight) / 2, by); x.restore();
   x.fillStyle = "#fff"; x.save(); x.shadowColor = "rgba(5,8,30,.6)"; x.shadowBlur = 24;
-  if (cima) { x.font = `700 66px ${NUM}`; x.fillText(cima, CX, by - alto - 74); }
-  x.font = `700 54px ${NUM}`; x.fillText(baixo, CX, by + 124); x.restore();
+  if (cima) { x.font = `500 68px ${NUM}`; x.fillText(cima, CX, by - alto - 74); }
+  x.font = `500 62px ${NUM}`; x.fillText(baixo, CX, yb); x.font = `700 62px ${NUM}`; x.fillStyle = "#ffd98a"; x.fillText(nome, CX, yb + 82); x.restore(); x.fillStyle = "#fff";
   /* rodapé: a marca e o endereço, no centro da passarela */
   x.font = `700 46px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 46px ${SER}`; const wC = x.measureText("Carnaval").width, mx = CX - (84 + wA + wC) / 2, fy = 1716;
   if (logo) { x.save(); x.beginPath(); x.roundRect(mx, fy, 66, 66, 14); x.clip(); x.drawImage(logo, mx, fy, 66, 66); x.restore(); }
