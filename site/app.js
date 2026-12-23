@@ -310,17 +310,16 @@ function lembretesHTML(chaves, idxs, prox) {
   return `<div class="cd-lembrete"><p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><b>Lembretes no calendário</b></p>
     <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" data-ics>${n}<small>${estreia(k)}</small></a>`).join("")}</div></div>`;
 }
-/* bloco da tela inicial: conta até o primeiro desfile do próximo carnaval cadastrado (todas as divisões das duas cidades) */
+/* bloco da tela inicial: conta até o primeiro desfile do Grupo Especial (Rio e São Paulo); as datas das outras divisões ficam só nas páginas delas */
 async function contagemInicio(anos) {
   const prox = Math.max(...anos.map(a => +String(a).slice(-4)));
-  const chaves = anos.filter(a => String(a).endsWith(String(prox)));
+  const chaves = [String(prox), `sp-${prox}`].filter(k => anos.some(a => String(a) === k));
   const idxs = await Promise.all(chaves.map(k => getJSON(`data/${k}/index.json`).catch(() => null)));
   const dias = [...new Set(idxs.flatMap(i => i ? i.noites.map(dataNoite) : []).filter(t => t != null))].sort((a, b) => a - b);
   if (!dias.length || diasAte(dias[dias.length - 1]) < 0) return "";
   const d0 = diasAte(dias[0]), iHoje = dias.findIndex(t => diasAte(t) === 0);
-  /* cada dia leva à noite de desfiles: Grupo Especial do Rio primeiro, depois o de São Paulo, depois as outras divisões */
-  const ordem = [String(prox), `sp-${prox}`, ...chaves.filter(k => k !== String(prox) && k !== `sp-${prox}`)];
-  const noiteDe = t => { for (const k of ordem) { const i = idxs[chaves.indexOf(k)]; const n = i && i.noites.find(n => dataNoite(n) === t); if (n) return [k, n]; } return []; };
+  /* cada dia leva à noite de desfiles: Rio primeiro, depois São Paulo */
+  const noiteDe = t => { for (const k of chaves) { const i = idxs[chaves.indexOf(k)]; const n = i && i.noites.find(n => dataNoite(n) === t); if (n) return [k, n]; } return []; };
   const SEM = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"], MES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
   const topo = d0 > 0 ? `<span class="n">${d0}</span><span class="t">${d0 === 1 ? "dia" : "dias"} para o carnaval ${prox}</span>`
     : iHoje >= 0 ? `<span class="n">Hoje</span><span class="t">${iHoje === 0 ? "<b>É hoje o dia da alegria!</b> 1º dia de carnaval" : `<b>${iHoje + 1}º dia de carnaval</b>`}</span>`
