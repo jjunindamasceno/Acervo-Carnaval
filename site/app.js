@@ -417,7 +417,7 @@ const ICO_OLHO = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" st
 const viChave = (slug, a) => `aa.vi.${slug}${String(a).startsWith("sp") ? "/sp" : ""}`;
 const viDe = (slug, a) => { try { return new Set(JSON.parse(localStorage.getItem(viChave(slug, a)) || "[]")); } catch (e) { return new Set(); } };
 function viMarca(slug, a) { const v = viDe(slug, a); v.has(a) ? v.delete(a) : v.add(a); localStorage.setItem(viChave(slug, a), JSON.stringify([...v])); guardaFirme(); return v.has(a); }
-const temResultadoAno = a => /^\d|^(sp|ouro)-/.test(a);
+const temResultadoAno = a => /^\d|^(sp|ouro|prata)-/.test(a);
 /* desfiles em que a pessoa desfilou: aa.desfilei = ["<escola>|<carnaval>", …] */
 const desfilei = () => { try { return JSON.parse(localStorage.getItem("aa.desfilei") || "[]"); } catch (e) { return []; } };
 /* todos os desfiles marcados, de todas as escolas: [{slug, a}] */
@@ -1032,7 +1032,7 @@ function meusDadosHTML() {
   /* simulação de jurado: uma chave por carnaval (ex.: aa.jurado.2027, aa.jurado.sp-2027) */
   const jur = chaves.filter(k => k.startsWith("aa.jurado.")).map(k => { const a = k.slice(10); let n = 0;
     try { Object.values(JSON.parse(localStorage.getItem(k)) || {}).forEach(qs => Object.values(qs || {}).forEach(v => { if (v && v.nota != null && v.nota !== "") n++; })); } catch (e) {}
-    return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
+    return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : a.startsWith("prata") ? " (Série Prata)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
   const palp = chaves.some(k => k.startsWith("aa.palpite"));
   const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor.</p>
@@ -3396,7 +3396,7 @@ function reflow(lines) {
 function assistirHTML(e, ano) {
   if (+anoNum(ano) > ANO_ATUAL || +anoNum(ano) < 1970 || !temResultadoAno(ano)) return "";
   const gp = ((GLOBOPLAY || {})[ano] || {})[e.slug];
-  const liga = /^sp/.test(ano) ? "São Paulo" : /^ouro/.test(ano) ? "Série Ouro" : "Rio";
+  const liga = /^sp/.test(ano) ? "São Paulo" : /^ouro/.test(ano) ? "Série Ouro" : /^prata/.test(ano) ? "Série Prata" : "Rio";
   const q = encodeURIComponent(`desfile completo ${e.nome} ${anoNum(ano)} carnaval ${liga === "Rio" ? "" : liga}`.trim());
   return `${gp ? `<a class="pill" href="${esc(gp)}" target="_blank" rel="noopener" title="Desfile completo no Globoplay (grátis com cadastro)">${LOGO_GP} Globoplay</a>` : `<a class="pill" href="https://www.youtube.com/results?search_query=${q}" target="_blank" rel="noopener" title="Procura o desfile completo no YouTube">${LOGO_YT} YouTube</a>`}`;
 }
