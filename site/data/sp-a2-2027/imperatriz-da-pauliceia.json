@@ -2,7 +2,7 @@
  "nome": "Imperatriz da Paulicéia",
  "slug": "imperatriz-da-pauliceia",
  "nomeLivro": "Imperatriz da Paulicéia",
- "presidente": "",
+ "presidente": "Maralice Lazarini",
  "cores": [
   "#1f4fa8",
   "#ffffff"
@@ -28,7 +28,7 @@
    "Compositores: Gui Cruz/ Rafael Falanga/ Marçal/ Imperial/ Portuga/ Clayton Reis/ Luizão/ Luciano Rosa/ Reinaldo Marques/ Willian Tadeu/ Vitor Gabriel"
   ],
   "autores": "Gui Cruz/ Rafael Falanga/ Marçal/ Imperial/ Portuga/ Clayton Reis/ Luizão/ Luciano Rosa/ Reinaldo Marques/ Willian Tadeu/ Vitor Gabriel",
-  "interprete": "",
+  "interprete": "Pixulé e Gui Cruz",
   "letra": [
    "O samba se curvou à poesia",
    "E fez minha São Paulo renascer",
@@ -40,11 +40,13 @@
    "É banzo que nego tem",
    "Do Orun, canta o poeta",
    "Quem avisa é o baliza",
+   "",
    "Chama paulistinha, chama ideval",
    "E o dom que é imortal, pra coroar a ideia",
    "Desse encontro, um samba nascerá",
    "Pro povo se emocionar",
    "Desvairar a pauliceia",
+   "",
    "Era de manhã",
    "Narainã chegou...",
    "Vem a realeza de Aruanda",
@@ -54,6 +56,7 @@
    "E hoje vem meu samba coroar",
    "Derrama todo axé na avenida",
    "Espanta intriga e deixa o povo vadiar",
+   "",
    "É preto o tambor da consagração",
    "Caneta de ouro em mais um refrão",
    "Um verso, um acorde e a negra raiz",
@@ -64,7 +67,9 @@
  },
  "ficha": {
   "profissionais": [
-   "Carnavalesco: Leandro Santana, Francis e Fran da Vila"
+   "Carnavalesco: Leandro Santana, Francis e Fran da Vila",
+   "Presidente: Maralice Lazarini",
+   "Intérprete: Pixulé e Gui Cruz"
   ]
  },
  "links": {
@@ -76,7 +81,7 @@
  "web": {
   "escola": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24695",
   "rotulo": "Página na SASP",
-  "fonte": "SASP – Acervo Virtual do Carnaval SP, 2027 (Grupo de Acesso 2) – Imperatriz da Paulicéia",
+  "fonte": "SASP – Acervo Virtual do Carnaval SP, 2027 (Grupo de Acesso 2) – Imperatriz da Paulicéia; Carnavalesco (31/8/2026)",
   "fonteLetra": "da página da escola no acervo da SASP (2027)",
   "nota": "Dados do acervo da SASP – Sociedade Amantes do Samba Paulista.",
   "previa": true,

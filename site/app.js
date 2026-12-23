@@ -460,7 +460,7 @@ async function renderLanding(anos) {
   <section class="cidades academia-entrada">
     <a class="cidade-row" href="#/academia" style="--cc:#6b4fa0">
       <span class="cid-txt"><span class="cid-nome">Academia</span>
-        <span class="cid-comps"><span class="cid-comp"><i></i>Teses, dissertações e TCCs sobre carnaval</span></span></span>
+        <span class="cid-comps"><span class="cid-comp"><i></i>Teses, TCCs, artigos e livros gratuitos</span></span></span>
       <span class="arrow" aria-hidden="true">→</span>
     </a>
   </section>`;
@@ -1369,14 +1369,14 @@ async function renderAcademia() {
   clearSchoolColors();
   const REG = { Sudeste: ["RJ", "SP", "MG", "ES"], Sul: ["RS", "SC", "PR"], Nordeste: ["BA", "SE", "AL", "PE", "PB", "RN", "CE", "PI", "MA"], Norte: ["PA", "AM", "AP", "RR", "RO", "AC", "TO"], "Centro-Oeste": ["DF", "GO", "MT", "MS"] };
   const regiao = uf => Object.keys(REG).find(r => REG[r].includes(uf)) || "Outras";
-  const temas = [...new Set(ac.trabalhos.map(w => w.tema))].sort((a, b) => a.localeCompare(b, "pt"));
+  const temas = [...new Set([...ac.trabalhos, ...(ac.livros || [])].map(w => w.tema))].sort((a, b) => a.localeCompare(b, "pt"));
   const item = w => `
         <li><a href="#/academia/${w.id}">
           <span class="acad-tema">${esc(w.tema)}</span>
           <span class="acad-tit">${esc(w.titulo)}</span>
-          <span class="acad-meta">${[w.nivel === "A" ? w.revista : w.curso, w.nivel === "G" ? "TCC" : "", w.autor, w.ano].filter(Boolean).map(esc).join(" · ")}</span>
+          <span class="acad-meta">${[w.nivel === "A" ? w.revista : w.curso, w.nivel === "G" ? "TCC" : "", w.autor, w.nivel === "L" ? w.editora : "", w.ano].filter(Boolean).map(esc).join(" · ")}</span>
         </a></li>`;
-  const porUni = {};
+  const porUni = {}, livros = ac.livros || [], tudo = [...livros, ...ac.trabalhos];
   const artigos = ac.trabalhos.filter(w => w.nivel === "A").sort((a, b) => b.ano - a.ano || a.titulo.localeCompare(b.titulo, "pt"));
   ac.trabalhos.forEach(w => { if (w.nivel !== "A") (porUni[w.uni] ||= []).push(w); });
   const porReg = {};
@@ -1386,8 +1386,8 @@ async function renderAcademia() {
   <section class="year-head cidade-head" style="--cc:${COR_ACAD}">
     <div class="crumbs"><a href="#/">Acervo</a> › Academia</div>
     <h1>Academia</h1>
-    <p class="lead">Teses, dissertações${ac.trabalhos.some(w => w.nivel === "G") ? ", trabalhos de conclusão de curso" : ""}${artigos.length ? " e artigos" : ""} sobre escolas de samba e carnaval, com crédito aos autores, cursos e universidades. Cada ficha leva ao trabalho no repositório oficial.</p>
-    <p class="acad-conta">${ac.trabalhos.length} trabalhos · ${Object.keys(porUni).length} instituições</p>
+    <p class="lead">Teses, dissertações${ac.trabalhos.some(w => w.nivel === "G") ? ", trabalhos de conclusão de curso" : ""}${artigos.length ? " e artigos" : ""} sobre escolas de samba e carnaval, com crédito aos autores, cursos e universidades, e livros de leitura gratuita. Cada ficha leva ao texto na página oficial.</p>
+    <p class="acad-conta">${ac.trabalhos.length} trabalhos · ${Object.keys(porUni).length} instituições${livros.length ? ` · ${livros.length} livros gratuitos` : ""}</p>
     <div class="cid-barra"></div>
   </section>
   <nav class="acad-temas" aria-label="Filtrar por tema">
@@ -1395,6 +1395,12 @@ async function renderAcademia() {
     ${temas.map(t => `<button type="button" class="chip" data-t="${esc(t)}">${esc(t)}</button>`).join("")}
   </nav>
   <section class="bloco acad-unis">
+    ${livros.length ? `<h2 class="label acad-reg">Biblioteca</h2>
+    <details class="sub uni">
+      <summary><span class="uni-sigla">Livros</span><span class="uni-nome">De graça, no site oficial de cada editora</span><span class="uni-n">${livros.length}</span><span class="sub-chev" aria-hidden="true"></span></summary>
+      <ol class="acad-lista">${livros.map(item).join("")}
+      </ol>
+    </details>` : ""}
     ${ordReg.map(r => `
     <h2 class="label acad-reg">${r}</h2>
     ${porReg[r].sort((a, b) => porUni[b].length - porUni[a].length || ac.universidades[a].sigla.localeCompare(ac.universidades[b].sigla)).map(u => { const U = ac.universidades[u]; return `
@@ -1423,7 +1429,7 @@ async function renderAcademia() {
     nav.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b));
     const t = b.dataset.t;
     unisEl.hidden = !!t; filtro.hidden = !t;
-    if (t) filtro.querySelector("ol").innerHTML = ac.trabalhos.filter(w => w.tema === t).map(w => item(w.nivel === "A" ? w : { ...w, curso: [ac.universidades[w.uni].sigla, w.curso].filter(Boolean).join(" · ") })).join("");
+    if (t) filtro.querySelector("ol").innerHTML = tudo.filter(w => w.tema === t).map(w => item(w.nivel === "A" || w.nivel === "L" ? w : { ...w, curso: [ac.universidades[w.uni].sigla, w.curso].filter(Boolean).join(" · ") })).join("");
   });
   window.scrollTo(0, 0);
 }
@@ -1436,6 +1442,10 @@ function abntDe(w, U) {
     return { html: `${esc(w.autorAbnt)}. ${esc(tit)}. <strong>${esc(w.revista)}</strong>${esc(vol)}, ${w.ano}. Disponível em: ${esc(w.url)}.`,
              txt: `${w.autorAbnt}. ${tit}. ${w.revista}${vol}, ${w.ano}. Disponível em: ${w.url}.` };
   }
+  if (w.nivel === "L") {
+    const fim = `${w.edicao ? `${w.edicao} ` : ""}${w.cidade}: ${w.editora}, ${w.ano}.${w.paginas ? ` ${w.paginas} p.` : ""}${w.isbn ? ` ISBN ${w.isbn}.` : ""} Disponível em: ${w.url}.`;
+    return { html: `${esc(w.autorAbnt)}. <strong>${esc(t2.length ? t1.trim() : w.titulo)}</strong>${t2.length ? ": " + esc(t2.join(":").trim()) : ""}. ${esc(fim)}`, txt: `${w.autorAbnt}. ${tit}. ${fim}` };
+  }
   const curso = !w.curso || /^(Faculdade|Instituto|CPDOC|Escola|Centro|Departamento)/.test(w.curso) ? "" : ` em ${w.curso.replace(/\s*\(.*\)$/, "")}`;
   return { html: `${esc(w.autorAbnt)}. <strong>${esc(t2.length ? t1.trim() : w.titulo)}</strong>${t2.length ? ": " + esc(t2.join(":").trim()) : ""}. ${w.ano}. ${TIPO_ABNT[w.nivel] || "Dissertação"} (${nivelCurso(w)}${esc(curso)}) – ${esc(U.nome)}, ${esc(U.cidade)}, ${w.ano}. Disponível em: ${esc(w.url)}.`,
            txt: `${w.autorAbnt}. ${tit}. ${w.ano}. ${TIPO_ABNT[w.nivel] || "Dissertação"} (${nivelCurso(w)}${curso}) – ${U.nome}, ${U.cidade}, ${w.ano}. Disponível em: ${w.url}.` };
@@ -1443,9 +1453,9 @@ function abntDe(w, U) {
 
 async function renderFicha(id) {
   const [ac, idx] = await Promise.all([getJSON("data/academia.json"), getJSON(`data/${year}/index.json`).catch(() => null)]);
-  const w = ac.trabalhos.find(t => t.id === id);
+  const w = ac.trabalhos.find(t => t.id === id) || (ac.livros || []).find(t => t.id === id);
   if (!w) throw new Error("trabalho não encontrado");
-  const art = w.nivel === "A", U = art ? { sigla: w.revista, nome: w.revista } : ac.universidades[w.uni];
+  const livro = w.nivel === "L", art = w.nivel === "A", U = livro ? { sigla: "Biblioteca" } : art ? { sigla: w.revista, nome: w.revista } : ac.universidades[w.uni];
   const escolas = idx ? idx.noites.flatMap(n => n.escolas) : [];
   const ligadas = w.escolas.map(s => escolas.find(e => e.slug === s)).filter(Boolean);
   const ref = abntDe(w, U);
@@ -1465,18 +1475,19 @@ async function renderFicha(id) {
       ${linha("Autoria", esc(w.autor))}
       ${linha("Orientação", w.orientador ? esc(w.orientador) : "")}
       ${art ? linha("Revista", esc(w.revista + (w.volume ? `, ${w.volume}` : ""))) : ""}
-      ${art ? "" : linha("Curso / programa", [nivelCurso(w), w.curso].filter(Boolean).map(esc).join(" · "))}
-      ${art ? "" : linha("Universidade", `${esc(U.nome)} (${esc(U.sigla)})`)}
+      ${livro ? linha("Editora", esc(`${w.editora}, ${w.cidade}`)) + linha("Edição", w.edicao ? esc(w.edicao) : "") + linha("Páginas", w.paginas) + linha("ISBN", w.isbn ? esc(w.isbn) : "") + linha("Licença", w.licenca ? esc(w.licenca) : "") : ""}
+      ${art || livro ? "" : linha("Curso / programa", [nivelCurso(w), w.curso].filter(Boolean).map(esc).join(" · "))}
+      ${art || livro ? "" : linha("Universidade", `${esc(U.nome)} (${esc(U.sigla)})`)}
       ${linha("Ano", w.ano)}
       ${w.palavras ? linha("Palavras-chave", esc(w.palavras.join(" · "))) : ""}
       ${ligadas.length ? linha("Escolas citadas", ligadas.map(e => `<a href="#/escola/${e.slug}">${esc(e.nome)}</a>`).join(", ")) : ""}
     </div>
-    ${w.resumo.length ? `<h2 class="label ficha-label">Resumo</h2>
+    ${w.resumo.length ? `<h2 class="label ficha-label">${livro ? "Sobre o livro" : "Resumo"}</h2>
     <div class="reading ficha-resumo">${w.resumo.map(p => `<p>${esc(p)}</p>`).join("")}</div>` : `<p class="ficha-semres">${w.soRegistro === "capes" ? "Os dados completos estão na página do trabalho na Plataforma Sucupira (CAPES)." : w.soRegistro ? "Só o registro bibliográfico foi localizado; o texto completo não está on-line nas bases consultadas." : `O resumo está disponível ${art ? "na página da revista" : "no repositório da instituição"}.`}</p>`}
-    ${w.emBreve ? `<p class="ficha-semres">O texto completo entra aqui em breve.</p>` : `<p class="ficha-acoes"><a class="pill solid-acad" href="${esc(w.pdf || w.url)}" target="_blank" rel="noopener">${w.soRegistro === "capes" ? "Ver na Plataforma Sucupira (CAPES)" : w.soRegistro ? "Ver o registro no Oasisbr" : art ? "Ler o artigo completo" : "Ler o trabalho completo"} ${ICO_EXT}</a></p>`}
+    ${w.emBreve ? `<p class="ficha-semres">O texto completo entra aqui em breve.</p>` : `<p class="ficha-acoes"><a class="pill solid-acad" href="${esc(w.pdf || w.leitura || w.url)}" target="_blank" rel="noopener">${livro ? "Ler o livro de graça" : w.soRegistro === "capes" ? "Ver na Plataforma Sucupira (CAPES)" : w.soRegistro ? "Ver o registro no Oasisbr" : art ? "Ler o artigo completo" : "Ler o trabalho completo"} ${ICO_EXT}</a></p>`}
     <h2 class="label ficha-label">Como citar (ABNT)</h2>
     <div class="abnt"><p>${ref.html}</p><button class="pill abnt-copia" type="button">${ICO_COPIA} <span>Copiar</span></button></div>
-    <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${w.enviado ? `${w.pdf ? "Resumo, dados e texto completo" : "Resumo e dados"} enviados ao acervo por quem escreveu o trabalho` : `${w.soRegistro ? "Dados bibliográficos" : `Resumo e dados reproduzidos ${art ? "da revista" : `do repositório da ${esc(U.sigla)}`}, conferidos`} ${/oasisbr/.test(w.bdtd) ? `no <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Oasisbr (IBICT)</a>` : `na <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Biblioteca Digital Brasileira de Teses e Dissertações (IBICT)</a>`}`}. Todos os direitos pertencem ${/ e |;/.test(w.autor) ? "aos autores" : "a quem escreveu"}.</p></details>
+    <details class="fonte-d"><summary>Fonte</summary><p class="fonte">${livro ? `Livro disponibilizado gratuitamente em <a href="${esc(w.url)}" target="_blank" rel="noopener">página oficial</a>. O acervo não hospeda o arquivo: o botão abre o site da editora ou da instituição. Todos os direitos pertencem aos autores e à editora.</p></details>` : `${w.enviado ? `${w.pdf ? "Resumo, dados e texto completo" : "Resumo e dados"} enviados ao acervo por quem escreveu o trabalho` : `${w.soRegistro ? "Dados bibliográficos" : `Resumo e dados reproduzidos ${art ? "da revista" : `do repositório da ${esc(U.sigla)}`}, conferidos`} ${/oasisbr/.test(w.bdtd) ? `no <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Oasisbr (IBICT)</a>` : `na <a href="${esc(w.bdtd)}" target="_blank" rel="noopener">Biblioteca Digital Brasileira de Teses e Dissertações (IBICT)</a>`}`}. Todos os direitos pertencem ${/ e |;/.test(w.autor) ? "aos autores" : "a quem escreveu"}.</p></details>`}
   </section>`;
   const bt = app.querySelector(".abnt-copia");
   bt.addEventListener("click", async () => {

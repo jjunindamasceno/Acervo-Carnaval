@@ -3,7 +3,10 @@
  "slug": "unidos-da-piedade",
  "nomeLivro": "Unidos da Piedade",
  "presidente": "",
- "cores": ["#8a8a8a","#d9d9d9"],
+ "cores": [
+  "#8a8a8a",
+  "#d9d9d9"
+ ],
  "enredo": "Noite de núpcias",
  "carnavalesco": "",
  "capa": null,
@@ -37,6 +40,7 @@
    "Dom Pedro II e o Duque D'Orleans",
    "Dois grandes chefes imperiais",
    "Lara-lara-lara-lará....",
+   "",
    "II",
    "Engalana-se o Palácio das Pombas",
    "Ao receber este nobre casal",
@@ -47,6 +51,7 @@
    "Sob o som de clarins",
    "Na escada é aclamada no Palácio Imperial",
    "Lara-lara-lara-lará....",
+   "",
    "III",
    "Luis Felipe Marta Fernando Gastão D'Orleans",
    "E a sereníssima Isabel Cristina",
