@@ -1453,3 +1453,11 @@ html,body{overflow-x:clip}
 .com-pav .tit-escudo.bandeira{display:none}.com-pav .tit-id:has(.tit-escudo.bandeira){margin-top:16px}
 .com-capa .tit-escudo.largo{width:92px}.com-capa .tit-escudo.solto{padding:12px;border-radius:0;background:radial-gradient(circle closest-side,#fff 98.5%,transparent)}
 .com-capa.sem-logo:not(.com-pav) .tit-capa{height:56px}
+
+/* abertura do quiz: o cartão do Explore cresce até virar a tela; a página do quiz começa nesta mesma cena */
+.qa{position:fixed;inset:0;z-index:2147483000;background:var(--qa-f);color:var(--qa-t);touch-action:none;overflow:hidden}
+.qa-cena{position:absolute;left:0;right:0;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}
+.qa-p{display:block;height:clamp(104px,28vw,150px);width:auto;transform-origin:0 0;will-change:transform}
+.qa-pts{display:flex;gap:10px}.qa-pts i{width:9px;height:9px;border-radius:50%;background:#c2185b}.qa-pts i:nth-child(2){background:#d98a12}.qa-pts i:nth-child(3){background:#17905f}.qa-pts i:nth-child(4){background:#2a6fd6}
+@keyframes qaOnda{0%,60%,100%{transform:none}30%{transform:translateY(-7px)}}
+.qa-onda i{animation:qaOnda 1s ease-in-out infinite}.qa-onda i:nth-child(2){animation-delay:.1s}.qa-onda i:nth-child(3){animation-delay:.2s}.qa-onda i:nth-child(4){animation-delay:.3s}

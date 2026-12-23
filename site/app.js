@@ -244,6 +244,36 @@ document.addEventListener("click", ev => { const a = ev.target.closest("a[data-i
   /* iOS antigo, sem x-safari: entrega ao app Calendário pelo endereço webcal */
   const t = setTimeout(() => { if (!document.hidden) location.href = a.href.replace(/^https?:/, "webcal:"); }, 1200);
   document.addEventListener("visibilitychange", () => clearTimeout(t), { once: true }); });
+/* abertura do quiz: o cartão cresce até ocupar a tela, a palavra "Quiz" vai para o centro e a página do quiz
+   (que começa nessa mesma cena) leva a palavra até o título. O quiz já vai sendo baixado enquanto isso. */
+const QUIZ_CENA = `<div class="qa-cena"><svg class="qa-p" viewBox="0 -1956 4471 2466" aria-hidden="true"><path fill="currentColor" d="M791 -1435Q955 -1435 1088 -1381Q1221 -1327 1316 -1228Q1411 -1128 1462 -992Q1512 -856 1512 -691Q1512 -534 1462 -401Q1411 -268 1317 -170Q1223 -72 1091 -18Q959 37 797 37Q635 37 502 -17Q370 -71 276 -170Q181 -270 130 -406Q79 -543 79 -708Q79 -864 130 -997Q180 -1130 274 -1228Q367 -1327 498 -1381Q630 -1435 791 -1435ZM1195 -513Q1195 -646 1170 -768Q1146 -889 1102 -992Q1058 -1094 999 -1170Q940 -1246 870 -1288Q801 -1331 726 -1331Q628 -1331 554 -1278Q481 -1225 441 -1126Q401 -1026 401 -886Q401 -753 426 -631Q450 -509 494 -406Q538 -303 596 -226Q655 -150 724 -108Q794 -66 868 -66Q968 -66 1042 -119Q1115 -172 1155 -272Q1195 -372 1195 -513ZM825 -346Q818 -375 825 -396Q832 -416 857 -422Q883 -429 898 -415Q914 -401 922 -373Q963 -242 1009 -155Q1055 -68 1109 -17Q1163 34 1228 56Q1292 77 1369 77Q1417 77 1442 68Q1466 60 1482 50Q1499 39 1520 34Q1535 30 1543 38Q1551 46 1551 62Q1551 72 1547 86Q1543 99 1535 116L1489 211Q1475 242 1450 256Q1424 269 1376 269Q1287 269 1207 235Q1127 201 1056 128Q986 54 928 -63Q870 -180 825 -346ZM2399 -144V-193L2390 -197V-733Q2390 -758 2382 -770Q2375 -781 2358 -784L2305 -788Q2287 -792 2279 -801Q2271 -810 2271 -824Q2271 -840 2280 -850Q2290 -861 2317 -870L2503 -938Q2541 -952 2564 -958Q2588 -965 2608 -965Q2639 -965 2656 -948Q2672 -930 2672 -901V-160Q2672 -129 2680 -114Q2689 -100 2707 -94L2745 -84Q2764 -78 2773 -68Q2782 -57 2782 -41Q2782 -22 2769 -11Q2756 0 2727 0H2526Q2472 0 2436 -40Q2399 -81 2399 -144ZM1760 -278V-733Q1760 -758 1752 -770Q1744 -781 1727 -784L1674 -788Q1656 -792 1648 -801Q1640 -810 1640 -824Q1640 -840 1650 -850Q1660 -861 1686 -870L1873 -938Q1912 -953 1935 -959Q1958 -965 1975 -965Q2008 -965 2024 -948Q2041 -930 2041 -901V-319Q2041 -231 2083 -188Q2125 -144 2197 -144Q2241 -144 2291 -166Q2341 -187 2394 -232L2434 -267L2480 -220L2441 -185Q2315 -69 2221 -22Q2127 25 2044 25Q1916 25 1838 -58Q1760 -140 1760 -278ZM3324 -902V-160Q3324 -129 3332 -114Q3341 -100 3359 -94L3397 -84Q3416 -78 3425 -68Q3434 -57 3434 -41Q3434 -22 3421 -11Q3408 0 3379 0H2985Q2957 0 2944 -11Q2931 -22 2931 -41Q2931 -56 2940 -66Q2949 -77 2968 -84L3007 -94Q3025 -101 3034 -115Q3042 -129 3042 -160V-733Q3042 -759 3034 -770Q3027 -781 3010 -784L2957 -788Q2939 -792 2931 -801Q2923 -810 2923 -824Q2923 -841 2932 -851Q2942 -861 2969 -871L3155 -939Q3194 -953 3218 -959Q3241 -965 3257 -965Q3291 -965 3308 -948Q3324 -930 3324 -902ZM3161 -1118Q3081 -1118 3032 -1160Q2984 -1201 2984 -1268Q2984 -1335 3032 -1376Q3081 -1416 3161 -1416Q3242 -1416 3290 -1376Q3339 -1335 3339 -1268Q3339 -1201 3290 -1160Q3242 -1118 3161 -1118ZM4381 -824 3829 -36 3787 -87H4061Q4116 -87 4152 -99Q4189 -111 4220 -144Q4250 -177 4287 -240L4329 -315Q4342 -337 4358 -344Q4374 -350 4392 -347Q4412 -344 4420 -330Q4429 -315 4424 -292L4366 -22Q4359 5 4347 16Q4335 28 4316 28Q4293 28 4270 14Q4246 0 4198 0H3617Q3576 0 3559 -12Q3542 -23 3542 -44Q3542 -60 3550 -78Q3557 -96 3576 -123L4126 -907L4171 -859H3896Q3848 -859 3816 -849Q3784 -839 3758 -812Q3731 -784 3703 -733L3664 -661Q3653 -641 3638 -634Q3623 -627 3603 -631Q3584 -636 3574 -652Q3565 -667 3571 -692L3619 -922Q3624 -950 3636 -962Q3649 -974 3670 -974Q3693 -974 3716 -960Q3739 -947 3786 -947H4340Q4381 -947 4398 -936Q4415 -925 4415 -903Q4415 -888 4408 -870Q4400 -851 4381 -824Z"/></svg><span class="qa-pts"><i></i><i></i><i></i><i></i></span></div>`;
+let quizAdiantado = false;
+const adiantaQuiz = () => { if (quizAdiantado) return; quizAdiantado = true;
+  ["quiz/", "quiz/config.js", "quiz/perguntas.js"].forEach(u => fetch(u).catch(() => {})); };
+const cartaoQuiz = ev => ev.target.closest && ev.target.closest(".explore a[href='quiz/']");
+document.addEventListener("pointerdown", ev => { if (cartaoQuiz(ev)) adiantaQuiz(); }, { passive: true });
+document.addEventListener("click", ev => {
+  const a = cartaoQuiz(ev);
+  if (!a || ev.defaultPrevented || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+  if (!document.body.animate || matchMedia("(prefers-reduced-motion:reduce)").matches) return;
+  ev.preventDefault(); if (document.querySelector(".qa")) return;
+  adiantaQuiz();
+  const dk = (localStorage.getItem("qc-tema") || document.documentElement.dataset.tema) === "escuro", cs = getComputedStyle(a);
+  const fundo = dk ? "#121110" : "#f7f5f0", tinta = dk ? "#f1ede4" : "#16140f";
+  const q = document.createElement("div"); q.className = "qa"; q.setAttribute("role", "status"); q.setAttribute("aria-label", "Abrindo o quiz");
+  q.style.setProperty("--qa-f", fundo); q.style.setProperty("--qa-t", tinta); q.innerHTML = QUIZ_CENA; document.body.append(q);
+  const c = a.getBoundingClientRect(), r = document.createRange(); r.selectNodeContents(a.querySelector("b"));
+  const de = r.getBoundingClientRect(), p = q.querySelector(".qa-p"), para = p.getBoundingClientRect(), W = q.clientWidth, H = q.clientHeight;
+  const o = { duration: 460, easing: "cubic-bezier(.5,0,.15,1)", fill: "both" };
+  q.animate([{ clipPath: `inset(${c.top}px ${W - c.right}px ${H - c.bottom}px ${c.left}px round 14px)`, backgroundColor: cs.backgroundColor }, { clipPath: "inset(0px 0px 0px 0px round 0px)", backgroundColor: fundo }], o);
+  p.animate([{ transform: `translate(${de.left - para.left}px,${de.top - para.top}px) scale(${de.height / para.height})`, color: cs.color }, { transform: "none", color: tinta }], o);
+  q.querySelectorAll(".qa-pts i").forEach((i, n) => i.animate([{ transform: "scale(0)" }, { transform: "scale(1.25)", offset: .7 }, { transform: "scale(1)" }], { duration: 220, delay: 200 + n * 50, easing: "ease-out", fill: "backwards" }));
+  setTimeout(() => { try { sessionStorage.setItem("qz-abre", Date.now()); } catch {} location.href = a.href; }, 470);
+  setTimeout(() => q.querySelector(".qa-pts").classList.add("qa-onda"), 900);   /* internet lenta: os pontos mostram que está carregando */
+  setTimeout(() => q.remove(), 12000);
+});
+/* voltando do quiz pelo botão do navegador, a página guardada não pode reaparecer coberta */
+window.addEventListener("pageshow", ev => { if (ev.persisted) document.querySelectorAll(".qa").forEach(q => q.remove()); });
 /* dia da contagem regressiva: guarda a noite para a página do ano abri-la */
 document.addEventListener("click", ev => { const a = ev.target.closest(".cdg a[data-noite]"); if (a) sessionStorage.setItem("aa.noite", a.dataset.noite); });
 /* lembretes no calendário: a pessoa escolhe a cidade (arquivos gerados por tools/lembretes.py) */
