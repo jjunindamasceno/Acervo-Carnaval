@@ -100,18 +100,22 @@ for k in sorted(os.listdir(os.path.join(SITE, "data"))):
             if carn: partes.append(f"Carnavalesco(s): {carn}")
             desc = corta(". ".join(partes) + ". " + (sin[0] if sin else "Enredo, sinopse, samba-enredo, alas, alegorias e notas, com a fonte original."), 200)
             im = (imgs.get(k) or {}).get(slug) or {}
-            foto = im.get("capaM") or im.get("capa") or im.get("escudo") or "icon-512.png"
+            foto = im.get("capaM") or im.get("capa") or im.get("escudo") or "og.jpg?v=2"
             out = os.path.join(SITE, "d", k, slug)
             os.makedirs(out, exist_ok=True)
             # prévia do WhatsApp: JPEG pequeno (alguns apps não mostram WebP)
-            if Image and foto != "icon-512.png":
+            if Image and not foto.startswith("og.jpg"):
                 try:
                     # a mesma imagem (ex.: escudo da escola) serve a vários desfiles: um JPEG só, para poupar arquivos
                     if foto not in og:
                         rel = "d/og/" + re.sub(r"[^a-z0-9]+", "-", os.path.splitext(foto)[0].lower()) + ".jpg"
                         os.makedirs(os.path.join(SITE, "d/og"), exist_ok=True)
                         with Image.open(os.path.join(SITE, foto)) as im0:
-                            im0 = im0.convert("RGB"); im0.thumbnail((520, 520))
+                            im0 = im0.convert("RGBA"); im0.thumbnail((520, 520))
+                            if im0.getextrema()[3][0] < 255:   # escudo com fundo transparente: fundo branco e folga (sem isso o JPEG sai preto)
+                                f = Image.new("RGBA", (600, 600), "white"); im0.thumbnail((480, 480))
+                                f.alpha_composite(im0, ((600 - im0.width) // 2, (600 - im0.height) // 2)); im0 = f
+                            im0 = im0.convert("RGB")
                             im0.save(os.path.join(SITE, rel), "JPEG", quality=74, optimize=True)
                         og[foto] = rel
                     foto = og[foto]
