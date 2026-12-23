@@ -2,13 +2,13 @@
 /* só as letras J e j vêm da Literata (SIL OFL): o J e o j da Fraunces têm gancho */
 @font-face{font-family:"J reto";src:url(fonts/j-reto.woff2?v=3) format("woff2");unicode-range:U+004A,U+006A;font-weight:100 900;font-display:swap}
 :root{
-  --bg:#f7f5f0; --paper:#ffffff; --ink:#16140f; --muted:#6f6a60; --line:#e4dfd4; --soft:#efebe3;
+  --bco:#d3cdc0; --bg:#f7f5f0; --paper:#ffffff; --ink:#16140f; --muted:#6f6a60; --line:#e4dfd4; --soft:#efebe3;
   --c1:#16140f; --c2:#16140f; --on-c1:#fff;
   --serif:"J reto","Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
   --maxw:1080px; --r:14px;
 }
 /* tema noturno */
-:root[data-tema=escuro]{--bg:#121110;--paper:#1a1917;--ink:#f1ede4;--muted:#a19b8f;--line:#2c2a26;--soft:#22201d}
+:root[data-tema=escuro]{--bco:#fff;--bg:#121110;--paper:#1a1917;--ink:#f1ede4;--muted:#a19b8f;--line:#2c2a26;--soft:#22201d}
 /* tema leitura: fundo amarelado, contraste suave */
 :root[data-tema=leitura]{--bg:#f3ead6;--paper:#faf4e4;--ink:#352c20;--muted:#756650;--line:#e2d4b5;--soft:#ebdfc3}
 :root[data-tema=escuro]{color-scheme:dark}
@@ -1300,7 +1300,7 @@ html,body{overflow-x:clip}
 .actions.acoes-topo>*{width:100%;min-width:0;justify-content:center;text-align:center;box-sizing:border-box;min-height:42px;margin:0;padding:7px 10px;font-size:.84rem;line-height:1.2}
 @media (min-width:760px){.actions.acoes-topo{grid-template-columns:repeat(auto-fit,minmax(0,1fr))}.actions.acoes-topo>*{font-size:.88rem}}
 
-.tit-ficha{display:flex;flex-wrap:wrap;gap:4px 18px;margin:8px 0 2px;font-size:.92rem}
+.tit-ficha{display:grid;justify-items:start;gap:4px;margin:10px 0 2px;font-size:.92rem;text-align:left}
 .tit-ficha div{display:flex;gap:6px;align-items:baseline}
 .tit-ficha dt{color:var(--muted);font-weight:600}
 .tit-ficha dt::after{content:":"}
@@ -1461,3 +1461,15 @@ html,body{overflow-x:clip}
 .qa-pts{display:flex;gap:10px}.qa-pts i{width:9px;height:9px;border-radius:50%;background:#c2185b}.qa-pts i:nth-child(2){background:#d98a12}.qa-pts i:nth-child(3){background:#17905f}.qa-pts i:nth-child(4){background:#2a6fd6}
 @keyframes qaOnda{0%,60%,100%{transform:none}30%{transform:translateY(-7px)}}
 .qa-onda i{animation:qaOnda 1s ease-in-out infinite}.qa-onda i:nth-child(2){animation-delay:.1s}.qa-onda i:nth-child(3){animation-delay:.2s}.qa-onda i:nth-child(4){animation-delay:.3s}
+
+/* jejum de títulos (aba Desempenho): barras na horizontal */
+.jj{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.jj li{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:6px 12px}
+.jj-q{font-size:.92rem;font-weight:600}.jj b{font-family:var(--serif);font-size:1.12rem;white-space:nowrap}
+.jj-tr{grid-column:1/-1;height:14px;background:color-mix(in srgb,var(--ink) 9%,var(--paper));border-radius:99px;overflow:hidden}
+.jj-b{display:block;height:100%;width:0;border-radius:99px;background:color-mix(in srgb,var(--sc1) 42%,var(--paper));transition:width .9s cubic-bezier(.2,.8,.2,1)}
+.jj .hj .jj-b{background:var(--sc1);transition-delay:.12s}.jj.on .jj-b{width:var(--w)}
+.jj small{grid-column:1/-1;color:var(--muted);font-size:.8rem}
+.jj+.tj-leg{margin:16px 0 0}
+@media (prefers-reduced-motion:reduce){.jj-b{transition:none}}
+[data-tema=escuro] .tit-head.preta .tit-id h1{color:var(--ink)}

@@ -72,13 +72,17 @@ function passaDoCirculo(i) { try { const N = 48, c = document.createElement("can
   for (let p = 0; p < N * N; p++) if (d[p * 4 + 3] > 90 && Math.min(d[p * 4], d[p * 4 + 1], d[p * 4 + 2]) < 235 && Math.hypot(p % N + .5 - N / 2, Math.floor(p / N) + .5 - N / 2) > N / 2 + 1) n++;
   return n > 6; } catch (e) { return false; } }
 /* barrinha ao lado do nome: com duas cores, a principal ocupa 60%; com três ou mais, partes iguais */
-const barraCores = c => c.length < 3 ? `linear-gradient(${c[0]} 0 60%,${c[1] || c[0]} 60%)`
-  : `linear-gradient(${c.map((x, i) => `${x} ${(i * 100 / c.length).toFixed(1)}% ${((i + 1) * 100 / c.length).toFixed(1)}%`).join(",")})`;
 const lum = (h) => { const n = parseInt(h.slice(1), 16); const f = (v) => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }; return .2126 * f(n >> 16) + .7152 * f((n >> 8) & 255) + .0722 * f(n & 255); };
+/* faixas de cor: o preto vira branco no tema escuro; o branco ganha um cinza claro no tema claro (e vira preto quando a escola é só preta e branca) */
+const corFaixa = (x, cores) => lum(x) < .012 ? "var(--ink)" : lum(x) > .85 ? (cores.every(y => lum(y) < .012 || lum(y) > .85) ? "var(--ink)" : "var(--bco)") : x;
+const barraCores = l => { const c = l.map(x => corFaixa(x, l)); return c.length < 3 ? `linear-gradient(${c[0]} 0 60%,${c[1] || c[0]} 60%)`
+  : `linear-gradient(${c.map((x, i) => `${x} ${(i * 100 / c.length).toFixed(1)}% ${((i + 1) * 100 / c.length).toFixed(1)}%`).join(",")})`; };
+/* barras e linhas dos gráficos: escola preta usa a cor do texto (preta no tema claro, branca no escuro) */
+const corBarra = (slug, cores) => { const c = corLinha(slug, cores); return lum(c) < .012 ? "var(--ink)" : c; };
 const DESTAQUE = { "rosas-de-ouro": "#f4b8cf" }; /* cor de destaque ao passar o cursor, quando difere da principal (Rosas de Ouro: rosa-bebê do escudo) */
 const LETRA_DESTAQUE = { "rosas-de-ouro": "#1f4fa8" }; /* cor da letra sobre o destaque */
 const coresDe = (slug, fallback) => PAVILHAO[slug] || fallback || ["#8a8a8a", "#d9d9d9"];
-const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${c}"></span>`).join("")}</div>`;
+const stripe = (cores) => `<div class="stripe" aria-hidden="true">${cores.map(c => `<span class="${lum(c) > .8 ? "light" : ""}" style="background:${corFaixa(c, cores)}"></span>`).join("")}</div>`;
 
 /* ---------- utilidades de texto ---------- */
 const isSub = (p) => p.length < 70 && !p.includes("\n") && !/[.!?;,…]$/.test(p) && !/^[—–-]/.test(p);
@@ -1856,7 +1860,7 @@ function classifSimplesHTML(cl, idx, fotos) {
     <h2 class="bloco-tit">Classificação final</h2>
     <ol class="ranking">
     ${lista.map(([s, c]) => { const info = escolas[s] || { nome: c.nome || s }, esc1 = (fotos[s] || {}).escudo;
-      return `<li><a class="r-row" href="#/escola/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
+      return `<li><a class="r-row" href="#/escola/${s}" data-bump="${s}" style="--sc1:${corBarra(s, info.cores)}">
       <span class="r-pos">${c.pos}º</span>
       ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
       <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${c.pontos ? `${esc(c.pontos)} pontos` : ""}${c.obs ? `${c.pontos ? " · " : ""}${esc(c.obs)}` : ""}${c.desempate ? ` · desempate em ${esc(c.desempate)}` : ""}</span></span>
@@ -1920,7 +1924,7 @@ function resultadoHTML(ap0, idx, fotos) {
     const e = ap.escolas[s], esc1 = (fotos[s] || {}).escudo, info = escolas[s] || { nome: s };
     const marca = (i === 0 || (ap.campeas || []).includes(s)) ? `<span class="r-marca champ" title="Campeã">${ICO_TROFEU}<span class="sr">Campeã</span></span>`
       : rebaixadas.includes(s) ? `<span class="r-marca down" title="Rebaixada">${ICO_DESCE}<span class="sr">Rebaixada</span></span>` : `<span class="r-marca"></span>`;
-    return `<li><a class="r-row" href="#/escola/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
+    return `<li><a class="r-row" href="#/escola/${s}" data-bump="${s}" style="--sc1:${corBarra(s, info.cores)}">
       <span class="r-pos">${e.posicao}º</span>
       ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
       <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${fmtPts(e.total)} pontos${(ap.campeas || []).includes(s) ? (ap.porDia ? " · campeã do dia" : " · campeã (título dividido)") : desempate(s)}${rebaixadas.includes(s) ? " · rebaixada" : ""}</span></span>
@@ -1936,7 +1940,7 @@ function resultadoHTML(ap0, idx, fotos) {
   const stepX = (W - padL - padR) / (nq - 1);
   const X = (k) => padL + k * stepX, Y = (p) => padT + (p - 1) * rowH;
   const lines = final.map(s => {
-    const info = escolas[s] || {}, cor = corLinha(s, info.cores), esc1 = (fotos[s] || {}).escudo;
+    const info = escolas[s] || {}, cor = corBarra(s, info.cores), esc1 = (fotos[s] || {}).escudo;
     const pts = et.map((e, k) => [X(k), Y(e.pos[s])]);
     const d = pts.map((p, k) => (k ? "L" : "M") + p[0].toFixed(1) + " " + p[1].toFixed(1)).join(" ");
     const dots = et.map((e, k) => `<circle cx="${X(k).toFixed(1)}" cy="${Y(e.pos[s])}" r="3.4"><title>${esc(info.nome)} · depois de ${esc(nomeQ(k))}: ${e.pos[s]}º, ${fmtPts(e.pts[s])} pts</title></circle>`).join("");
@@ -2027,7 +2031,7 @@ async function renderIdades(cid, eu) {
   /* as duas que se fundiram na Unidos de Lucas em 1966 não têm idade de hoje */
   const fundidas = new Set(["aprendizes-de-lucas", "unidos-da-capela"]);
   const todas = Object.keys(H).filter(s => F[s] && F[s].f && !fundidas.has(s)).map(s => { const [a, m, d] = F[s].f.split("-").map(Number);
-    return { s, n: H[s].n, f: F[s].f, a, data: F[s].f.split("-").reverse().join("/"), idade: hoje.getFullYear() - a - (hoje.getMonth() + 1 < m || hoje.getMonth() + 1 === m && hoje.getDate() < d ? 1 : 0), cor: corLinha(s, H[s].co) }; }).sort((x, y) => x.f < y.f ? -1 : 1);
+    return { s, n: H[s].n, f: F[s].f, a, data: F[s].f.split("-").reverse().join("/"), idade: hoje.getFullYear() - a - (hoje.getMonth() + 1 < m || hoje.getMonth() + 1 === m && hoje.getDate() < d ? 1 : 0), cor: corBarra(s, H[s].co) }; }).sort((x, y) => x.f < y.f ? -1 : 1);
   const sem = Object.keys(H).filter(s => H[s].l.some(r => +anoNum(r.a) >= ultimo - 3) && !(F[s] && F[s].f)).map(s => H[s].n);
   app.innerHTML = `<div class="crumbs" style="margin:22px 0 6px"><a href="#/">Acervo</a> › ${eu && H[eu] ? `<a href="#/escola/${eu}/${cid}">${esc(H[eu].n)}</a> › ` : ""}Idade das escolas</div>
     <h1 class="est-tit">Ranking de idade</h1><p class="small-lead">Da escola mais velha à mais nova.</p>
@@ -2081,7 +2085,7 @@ async function renderTitulos(slug, anos, cid) {
     .sort((x, y) => anoNum(y) - anoNum(x) || compIdx(x) - compIdx(y))
     .map(a => { const r = hl.find(h => h.a === a) || {}; return { a, img: imgs[a][slug].capaM || imgs[a][slug].capa, e: r.e, c: r.c || titAnos.has(a) }; });
   app.innerHTML = `
-  <section class="tit-head com-capa${pav ? " com-pav" : ""}${escudo ? "" : " sem-logo"}" style="--sc1:${cor}">
+  <section class="tit-head com-capa${pav ? " com-pav" : ""}${escudo ? "" : " sem-logo"}${lum(cor) < .012 ? " preta" : ""}" style="--sc1:${cor}">
     <div class="crumbs">${trilhaAno(year)} › Títulos</div>
     <figure class="tit-capa"${pav && pav.t ? ` style="aspect-ratio:${pav.t}"` : ""}>${pav ? `<img src="${esc(pav.i)}" alt="Pavilhão da ${esc(info.nome)}">` : escudo ? `<img class="tit-marca" src="${esc(escudo)}" alt="">` : ""}</figure>
     <div class="tit-id">
@@ -2112,7 +2116,7 @@ async function renderTitulos(slug, anos, cid) {
   app.onclick = ev => { const b = ev.target.closest("[data-vis]"); if (!b) return;
     app.querySelectorAll("[data-vis]").forEach(x => x.setAttribute("aria-pressed", x === b));
     ["art", "tit", "des"].forEach(v => { const el = app.querySelector(".vis-" + v); if (el) el.hidden = b.dataset.vis !== v; });
-    if (b.dataset.vis === "des") ligarDesempenho(slug, SP, anos, hl, cor, escudo); };
+    if (b.dataset.vis === "des") ligarDesempenho(slug, SP, anos, hl, corBarra(slug, info.cores), escudo, tit); };
   window.scrollTo(0, 0);
 }
 
@@ -2196,12 +2200,40 @@ async function raioXHTML(slug, SP, anos, cor) {
     ${top.length ? `<ul class="rx-anos">${top.map(([a, p]) => `<li><a href="#/${a}/${slug}">${anoNum(a)}</a><span>−${pts(p)} ${p === 10 ? "ponto" : "pontos"}</span></li>`).join("")}</ul>` : `<p class="rx-anos vazio">Não perdeu nenhum décimo neste quesito.</p>`}</details></li>`; }).join("")}</ol>
   <p class="tj-leg">Somas já com o descarte de notas de cada ano.</p>`;
 }
-async function ligarDesempenho(slug, SP, anos, hl, cor, escudo) {
+/* jejum: anos de um título ao seguinte na primeira divisão; o atual vai do último título ao último carnaval já disputado */
+function jejumHTML(titulos, ult, hl, cor) {
+  const l = [...new Set(titulos.map(t => t.ano))].sort((a, b) => a - b), ativa = escolaAtiva(hl);
+  const estreia = Math.min(...hl.filter(r => !r.pv && !compIdx(r.a)).map(r => +anoNum(r.a)));
+  const anosTxt = n => `${n} ${n === 1 ? "ano" : "anos"}`, linhas = [];
+  let maior = null, nota = "";
+  for (let i = 1; i < l.length; i++) if (!maior || l[i] - l[i - 1] >= maior.n) maior = { n: l[i] - l[i - 1], de: l[i - 1], ate: l[i] };
+  if (maior && maior.n < 2) maior = null;
+  if (!l.length) {
+    if (!ativa || !isFinite(estreia) || ult - estreia < 1) return "";
+    linhas.push({ q: "Em busca do 1º título", n: ult - estreia, s: `desde a estreia na primeira divisão, em ${estreia}`, hj: 1 });
+  } else {
+    const fim = l[l.length - 1], agora = ult - fim, espera = isFinite(estreia) ? l[0] - estreia : 0;
+    if (maior) linhas.push({ q: "Maior jejum", n: maior.n, s: `de ${maior.de} a ${maior.ate}` });
+    if (espera >= 10) linhas.push({ q: "Espera pelo 1º título", n: espera, s: `da estreia na primeira divisão, em ${estreia}, a ${l[0]}` });
+    if (ativa) {
+      linhas.push({ q: "Jejum atual", n: agora, s: agora ? `desde o título de ${fim}` : `campeã de ${fim}`, hj: 1 });
+      if (agora && maior && agora >= maior.n) nota = agora === maior.n ? "O jejum atual já iguala o maior da história da escola." : "O jejum atual é o maior da história da escola.";
+    }
+    if (!linhas.some(r => r.n)) return "";
+  }
+  const mx = Math.max(...linhas.map(r => r.n));
+  return `<section class="caixa jj-caixa" style="--sc1:${cor}"><h3>Jejum de títulos</h3><p class="small-lead">Anos sem ser campeã da primeira divisão.</p>
+    <ul class="jj">${linhas.map(r => `<li class="${r.hj ? "hj" : ""}"><span class="jj-q">${r.q}</span><b>${anosTxt(r.n)}</b>
+      <span class="jj-tr"><span class="jj-b" style="--w:${r.n ? Math.max(r.n / mx * 100, 3).toFixed(1) : 0}%"></span></span><small>${r.s}</small></li>`).join("")}</ul>${nota ? `<p class="tj-leg">${nota}</p>` : ""}</section>`;
+}
+async function ligarDesempenho(slug, SP, anos, hl, cor, escudo, tit) {
   const caixa = app.querySelector(".vis-des"); if (!caixa || caixa.dataset.ok) return; caixa.dataset.ok = 1;
   const tj = trajetoriaSVG(hl.map(r => ({ ...r, slug })), cor);
   caixa.innerHTML = `${tj ? `<section class="caixa tj-caixa"><div class="tj-cab"><div><h3>Trajetória</h3><p class="small-lead">Colocação em cada carnaval do acervo.</p></div>${escudo ? `<img class="tj-esc" src="${esc(escudo)}" alt="">` : ""}</div>${tj}</section>` : ""}
+    ${jejumHTML(tit.escolas[slug] || [], Math.max(...Object.values(tit.escolas).flat().map(t => t.ano)), hl, cor)}
     <section class="caixa"><h3>Raio-x dos quesitos</h3><div class="rx-corpo"><p class="small-lead">Carregando as apurações…</p></div></section>`;
   const svg = caixa.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = caixa.querySelector(".tj-wrap"); w.scrollLeft = w.scrollWidth; }
+  requestAnimationFrame(() => requestAnimationFrame(() => caixa.querySelector(".jj")?.classList.add("on")));
   const rx = await raioXHTML(slug, SP, anos, cor);
   const corpo = caixa.querySelector(".rx-corpo");
   if (!rx) corpo.closest(".caixa").remove(); else { corpo.innerHTML = rx; requestAnimationFrame(() => corpo.querySelector(".rx")?.classList.add("on")); }
@@ -2415,7 +2447,7 @@ async function renderJurado(verParcial) {
     <nav class="jg-abas"><a href="#/${year}/jurado">Dar notas</a><a class="on" href="#/${year}/jurado/parcial">Minha parcial</a></nav>
     ${comNota ? `<section class="caixa jr-parc"><h3>Sua classificação</h3>
       <p class="small-lead">Ranking ordenado pelas suas notas.</p>
-      <ol class="jr-rank">${linhas.map((r, i) => { const c = corLinha(r.e.slug, r.e.cores), o = oficial && oficial[r.e.slug];
+      <ol class="jr-rank">${linhas.map((r, i) => { const c = corBarra(r.e.slug, r.e.cores), o = oficial && oficial[r.e.slug];
         return `<li style="--sc1:${c};--i:${i}"><details><summary>
           <span class="jr-pos">${r.pos ? `${r.pos}º` : "–"}</span>${escudo(r.e.slug) ? `<img src="${esc(escudo(r.e.slug))}" alt="" loading="lazy">` : `<span class="jr-sem"></span>`}
           <span class="jr-nm"><b>${esc(curto(r.e))}</b><small>${!r.n ? "sem notas ainda" : r.n < quesitos.length ? `parcial: ${r.n} de ${quesitos.length} quesitos` : "todos os quesitos"}${o && o.pos ? ` · oficial: ${o.pos}º` : ""}</small></span>
@@ -2846,7 +2878,7 @@ function aoVivoHTML(av, idx, fotos, sim) {
     const pts = ult ? Math.round((ult.pts[s] - (pen[s] || 0)) * 100) / 100 : null;
     const d = ult && ant ? ant.pos[s] - ult.pos[s] : 0;
     const seta = d > 0 ? `<span class="av-d sobe" title="Subiu ${d}">▲${d}</span>` : d < 0 ? `<span class="av-d desce" title="Caiu ${-d}">▼${-d}</span>` : `<span class="av-d"></span>`;
-    return `<li><a class="r-row" href="#/${year}/${s}" data-bump="${s}" style="--sc1:${corLinha(s, info.cores)}">
+    return `<li><a class="r-row" href="#/${year}/${s}" data-bump="${s}" style="--sc1:${corBarra(s, info.cores)}">
       <span class="r-pos">${ult ? `${i + 1}º` : "–"}</span>
       ${esc1 ? `<img class="t-escudo" src="${esc(esc1)}" alt="" loading="lazy">` : `<span class="t-escudo"></span>`}
       <span class="r-nome"><strong>${esc(info.nome)}</strong><span>${pts != null ? `${fmtPts(pts)} pontos` : `${ordemDesfile[s] % 100}ª a desfilar`}${pen[s] ? ` · −${fmtPts(pen[s])} de penalidade` : ""}${st.parcial ? (st.atual[s] ? ` · <b class="av-q">${esc((av.curtos || av.quesitos)[st.lidos])}: ${st.atual[s].completa ? fmtPts(st.atual[s].soma) : "lendo…"}</b>` : "") : ""}</span></span>
@@ -2862,7 +2894,7 @@ function aoVivoHTML(av, idx, fotos, sim) {
     const stepX = (W - padL - padR) / (nq - 1), X = (k) => padL + k * stepX, Y = (p) => padT + (p - 1) * rowH;
     const rh = estreito ? 9 : 11;
     const lines = ordem.map(s => {
-      const info = escolas[s] || {}, cor = corLinha(s, info.cores), esc1 = (fotos[s] || {}).escudo;
+      const info = escolas[s] || {}, cor = corBarra(s, info.cores), esc1 = (fotos[s] || {}).escudo;
       const d = et.map((e, k) => (k ? "L" : "M") + X(k).toFixed(1) + " " + Y(e.pos[s])).join(" ");
       const dots = et.map((e, k) => `<circle cx="${X(k).toFixed(1)}" cy="${Y(e.pos[s])}" r="3.4"><title>${esc(info.nome)} · depois de ${esc(av.quesitos[k])}: ${e.pos[s]}º, ${fmtPts(e.pts[s])} pts</title></circle>`).join("");
       const pf = ult.pos[s];
