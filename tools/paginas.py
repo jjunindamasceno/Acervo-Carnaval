@@ -136,7 +136,7 @@ for k, l in desfiles.items():
         for p in v["sin"]:
             if tam > 3000: break
             texto.append(p); tam += len(p)
-        letra = "<br>".join(esc(x) for x in (sb.get("letra") or []) if isinstance(x, str))
+        letra = "<br>".join(esc(x).replace("\n", "<br>") for x in (sb.get("letra") or []) if isinstance(x, str))
         viz = [("Desfile anterior", ed[i - 1])] if i else []
         if i + 1 < len(ed): viz.append(("Desfile seguinte", ed[i + 1]))
         corpo = (f'<article class="pre"><p><a href="mapa/">Acervo Carnaval</a> › <a href="d/{k}/">{esc(nome_ano(k))}</a></p><h1>{esc(v["nome"])} {v["ano"]}</h1>'
