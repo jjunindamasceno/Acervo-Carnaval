@@ -172,10 +172,6 @@ main{max-width:var(--maxw);margin:0 auto;padding:clamp(18px,4vw,36px);outline:no
 .dlg .row input{flex:1;accent-color:var(--c1)}
 .dlg menu{display:flex;justify-content:flex-end;padding:0;margin:16px 0 0}
 .dlg .pill.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.search-dlg{width:min(720px,calc(100% - 24px))}
-.search-dlg input{width:100%;font-size:1.05rem;padding:12px 14px}
-.search-results{max-height:60vh;overflow:auto;margin-top:10px}
-.search-results a{display:block;padding:12px 4px;text-decoration:none;border-bottom:1px solid var(--line)}
 .search-results small{color:var(--muted);display:block}
 .search-results mark{background:#f6e3a1;color:#16140f;border-radius:3px}
 .lightbox{background:transparent;border:0;padding:0;max-width:96vw;max-height:96vh;text-align:center}
@@ -1020,7 +1016,7 @@ a.quadra svg{flex:none}
 main{overflow-wrap:break-word}
 .uni-nome{overflow-wrap:anywhere}
 [data-tema=escuro] .tit-enredo a{color:color-mix(in srgb,var(--sc1) 55%,#fff);color:oklch(from var(--sc1) max(l,.62) calc(c*1.15) h)}
-.busca-grupo{margin:14px 0 4px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.busca-grupo{margin:0 0 2px;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .busca-grupo:first-child{margin-top:0}
 
 /* ---------- carnavalescos ---------- */
@@ -1492,3 +1488,18 @@ html,body{overflow-x:clip}
 [data-tema=escuro] .ala .tipo{color:oklch(from var(--c1) max(l,.66) c h)}
 [data-tema=escuro] .cid-ano-t{color:oklch(from var(--cc) max(l,.7) c h)}
 }
+/* busca: janela presa no alto e de altura fixa, para nada pular enquanto se digita */
+.search-dlg{width:min(680px,calc(100% - 20px));height:min(720px,calc(100dvh - 24px - env(safe-area-inset-top)));margin:calc(12px + env(safe-area-inset-top)) auto auto;padding:14px 14px 0;overflow:hidden}
+.search-dlg[open]{display:flex;flex-direction:column}
+.bs-topo{display:flex;gap:10px;align-items:center}
+.search-dlg input{flex:1;min-width:0;font-size:1.05rem;padding:11px 14px}
+.bs-fecha{border:0;background:none;color:var(--ink);font:inherit;font-size:.92rem;font-weight:600;padding:10px 4px}
+.bs-chips{display:flex;gap:6px;overflow-x:auto;margin:12px -14px 0;padding:0 14px 2px;scrollbar-width:none;flex:none}
+.bs-chips[hidden]{display:none}.bs-chips::-webkit-scrollbar{display:none}
+.bs-chips button{flex:none;border:1px solid var(--line);border-radius:999px;background:none;color:var(--ink);font:inherit;font-size:.86rem;font-weight:500;padding:7px 13px}
+.bs-chips small{color:var(--muted)}.bs-chips .on{background:var(--ink);border-color:var(--ink);color:var(--bg)}.bs-chips .on small{color:inherit;opacity:.8}
+.search-results{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:10px -14px 0;padding:4px 14px 24px}
+.search-results section+section{margin-top:22px}
+.search-results a{display:block;padding:11px 0;text-decoration:none;border-bottom:1px solid var(--line);line-height:1.35}
+.search-results a strong{font-weight:600}.search-results a small{margin-top:2px;font-size:.84rem}.search-results .bs-tr{font-style:italic}
+.bs-mais{border:0;background:none;color:var(--ink);font:inherit;font-size:.88rem;font-weight:600;padding:12px 0;text-decoration:underline;text-underline-offset:3px}

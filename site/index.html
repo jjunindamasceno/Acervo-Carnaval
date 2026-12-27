@@ -114,12 +114,10 @@
   </form>
 </dialog>
 <dialog id="lightbox" class="lightbox"><form method="dialog"><button class="icon-btn lb-close" aria-label="Fechar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></form><img alt=""><p class="lb-cap"></p></dialog>
-<dialog id="searchDlg" class="dlg search-dlg">
-  <form method="dialog" onsubmit="return false">
-    <input id="searchInput" type="search" placeholder="Escola, enredo, ano, carnavalesco ou samba…" autocomplete="off">
-    <div id="searchResults" class="search-results"></div>
-    <menu><button value="close" class="pill">Fechar</button></menu>
-  </form>
+<dialog id="searchDlg" class="dlg search-dlg" aria-label="Buscar no acervo">
+  <div class="bs-topo"><input id="searchInput" type="search" placeholder="Escola, enredo, nome, verso ou ano" aria-label="Buscar" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" class="bs-fecha" data-busca-fecha>Fechar</button></div>
+  <div id="searchChips" class="bs-chips" aria-label="Filtrar por tipo" hidden></div>
+  <div id="searchResults" class="search-results" aria-live="polite"></div>
 </dialog>
 <script src="app.js"></script>
 </body>

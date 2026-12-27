@@ -3933,20 +3933,6 @@ const tts = (() => {
 })();
 
 /* ---------- busca global ---------- */
-let searchIndex = null;
-async function buildIndex() {
-  const idx = await getJSON(`data/${year}/index.json`);
-  const all = [];
-  for (const n of idx.noites) for (const s of n.escolas) {
-    const e = await getDesfile(year, s.slug);
-    all.push({ t: `${e.nome}${e.enredo ? ` — ${e.enredo}` : ""}`, sub: "Escola", href: `#/${year}/${e.slug}`, x: `${e.nome} ${e.enredo} ${e.carnavalesco}` });
-    e.fantasias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alas/alas-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));
-    e.alegorias.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/alegorias/alegorias-${i}`, x: `${c.titulo} ${c.tipo} ${c.texto.join(" ")}` }));
-    e.casais.forEach((c, i) => all.push({ t: c.titulo, sub: `${e.nome} · ${c.tipo}`, href: `#/${year}/${e.slug}/casais/casais-${i}`, x: `${c.titulo} ${c.texto.join(" ")}` }));
-    all.push({ t: `Samba-enredo — ${e.nome}`, sub: e.samba.autores, href: `#/${year}/${e.slug}/samba`, x: `${e.samba.letra.join(" ")} ${e.samba.autores}` });
-  }
-  return all;
-}
 const fold = s => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 /* ---------- tema: dia → leitura → noite ---------- */
 const TEMAS = {
@@ -3987,58 +3973,65 @@ $("#temaBtn").onclick = () => {
 };
 matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change", e => { if (!localStorage.getItem("aa.tema")) aplicaTema(e.matches ? "escuro" : "claro"); });
 
-/* busca: escolas, anos, enredos e carnavalescos de todos os carnavais (data/busca.json), alas e alegorias do ano aberto,
-   e letras dos sambas de todos os anos (data/busca-sambas.json, carregado só quando a pessoa digita) */
-let buscaGlobal = null, buscaSambas = null;
+/* busca: quem carrega os índices e procura é site/busca-w.js, fora da página, para a digitação nunca travar.
+   Aqui só se pergunta (depois de uma pausa curta) e se desenha a resposta da última pergunta. */
 const rotuloChave = a => `${cidadeDe(a).competicoes[compIdx(a)].nome}${cidadeDe(a).slug === "sp" ? " de SP" : " do Rio"} · ${anoNum(a)}`;
-$("#searchBtn").onclick = async () => {
-  const dlg = $("#searchDlg"); dlg.showModal(); $("#searchInput").focus();
-  if (!buscaGlobal) buscaGlobal = getJSON("data/busca.json").catch(() => []);
-  if (!searchIndex || searchIndex.year !== year) { $("#searchResults").innerHTML = `<p class="muted">Carregando índice…</p>`;
-    const [items] = await Promise.all([buildIndex().catch(() => []), buscaGlobal]); searchIndex = { year, items }; }
-  doSearch();
+const PESSOA = { carnavalesco: "Carnavalesco", interprete: "Intérprete", presidente: "Presidente" };
+const vezes = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+/* cada grupo: nome na etiqueta, quantos aparecem em "Tudo" e como vira linha [endereço, título, detalhe, trecho] */
+const BUSCA_G = {
+  anos: ["Carnavais", 12, x => [`#/${x.a}`, `Carnaval ${anoNum(x.a)}`, rotuloChave(x.a)]],
+  escolas: ["Escolas", 4, x => [`#/escola/${x.s}${x.sp ? "/sp" : ""}`, x.nome, `${x.sp ? "São Paulo" : "Rio de Janeiro"} · ${vezes(x.n, "desfile", "desfiles")}`]],
+  pessoas: ["Pessoas", 4, x => [`#/${x.t}/${x.k}`, x.n, `${PESSOA[x.t]} · ${vezes(x.q, "carnaval", "carnavais")}`]],
+  enredos: ["Enredos", 5, x => [`#/${x.a}/${x.s}`, x.en || x.nome, `${x.nome} · ${rotuloChave(x.a)}${x.cv ? ` · ${x.cv}` : ""}`]],
+  sambas: ["Sambas", 3, x => [`#/${x.a}/${x.s}/samba`, `Samba de ${x.nome}`, rotuloChave(x.a), x.tr || x.au]],
+  alas: ["Alas e alegorias", 3, x => [`#/${x.a}/${x.s}/${x.t}/${x.t}-${x.i}`, x.tit, `${[x.tipo, x.nome].filter(Boolean).join(" · ")} · ${anoNum(x.a)}`]],
+  academia: ["Academia", 3, x => [`#/academia/${x.id}`, x.t, `${x.au} · ${x.ano}`]],
 };
-function trecho(x, q) {
-  const i = fold(x).indexOf(q); if (i < 0) return "";
-  const sn = x.slice(Math.max(0, i - 50), i + q.length + 70);
-  return esc(sn).replace(new RegExp(esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i"), m => `<mark>${m}</mark>`);
+let buscaW = null, buscaN = 0, buscaF = "", buscaR = null, buscaT = 0;
+/* destaca as palavras procuradas sem estragar os acentos do texto original */
+function marca(txt, q) {
+  const som = x => fold(x).replace(/z/g, "s").replace(/y/g, "i"), f = som(txt), ps = som(q).split(/[^a-z0-9]+/).filter(p => p.length > 1); if (f.length !== txt.length || !ps.length) return esc(txt);
+  const rx = new RegExp(`(^|[^a-z0-9])(${ps.sort((a, b) => b.length - a.length).join("|")})`, "g"); let o = "", u = 0, m;
+  while ((m = rx.exec(f))) { const i = m.index + m[1].length; o += esc(txt.slice(u, i)) + `<mark>${esc(txt.slice(i, i + m[2].length))}</mark>`; u = i + m[2].length; }
+  return o + esc(txt.slice(u));
 }
-async function doSearch() {
-  const q = fold($("#searchInput").value.trim());
-  if (q.length < 2) { $("#searchResults").innerHTML = `<p class="muted small">Digite ao menos 2 letras. Ex.: “Portela”, “Exu”, “1984”, “abre-alas”, “Rosa Magalhães”.</p>`; return; }
-  const G = await buscaGlobal || [], novo = (x, y) => +anoNum(y[0]) - +anoNum(x[0]);
-  const item = (href, t, sub, sn) => `<a href="${href}"><strong>${esc(t)}</strong><small>${esc(sub)}</small>${sn ? `<small>…${sn}…</small>` : ""}</a>`;
-  const grupo = (tit, lista) => lista.length ? `<p class="busca-grupo">${tit}</p>${lista.join("")}` : "";
-  /* escolas (uma por cidade) */
-  const vistas = new Set(), escolas = [];
-  for (const [a, slug, nome] of [...G].sort(novo)) { const sp = cidadeDe(a).slug === "sp", k = slug + sp;
-    if (vistas.has(k) || !fold(nome).includes(q)) continue; vistas.add(k);
-    escolas.push(item(`#/escola/${slug}${sp ? "/sp" : ""}`, nome, `Escola · ${sp ? "São Paulo" : "Rio de Janeiro"}`)); }
-  /* anos */
-  const anos = /^\d{4}$/.test(q) ? (await getJSON("data/anos.json")).filter(a => anoNum(a) === q).map(a => item(`#/${a}`, `Carnaval ${q}`, rotuloChave(a))) : [];
-  /* carnavalescos: um por pessoa, levando à página dele */
-  const cvs = new Map();
-  for (const [, , , , cv] of G) if (cv && fold(cv).includes(q)) for (const n of nomesCarnav(cv)) if (fold(n).includes(q)) { const k = slugCarnav(n); if (!k) continue; const c = cvs.get(k) || { n, q: 0 }; c.q++; cvs.set(k, c); }
-  const carnavs = [...cvs].sort((a, b) => b[1].q - a[1].q).slice(0, 8).map(([k, c]) => item(`#/carnavalesco/${k}`, c.n, `Carnavalesco · ${c.q} ${c.q === 1 ? "carnaval" : "carnavais"}`));
-  /* enredos e carnavalescos */
-  const enredos = G.filter(([, , , en, cv]) => fold(en).includes(q) || fold(cv).includes(q)).sort(novo).slice(0, 40)
-    .map(([a, slug, nome, en, cv]) => item(`#/${a}/${slug}`, en || nome, `${nome} · ${rotuloChave(a)}${cv && fold(cv).includes(q) ? ` · ${cv}` : ""}`));
-  /* alas, alegorias e casais do ano aberto */
-  const doAno = (searchIndex ? searchIndex.items : []).filter(it => it.sub !== "Escola" && !/^Samba-enredo/.test(it.t) && fold(it.x).includes(q)).slice(0, 30)
-    .map(r => item(r.href, r.t, r.sub, trecho(r.x, q)));
-  /* sambas */
-  if (!buscaSambas && q.length >= 3) buscaSambas = getJSON("data/busca-sambas.json").catch(() => []);
-  const lim = (await Promise.race([buscaSambas || Promise.resolve(null), new Promise(r => setTimeout(r, 30))])) || null;
-  const sambas = lim ? lim.filter(([, , l]) => fold(l).includes(q)).sort(novo).slice(0, 30).map(([a, slug, l]) => {
-    const g = G.find(x => x[0] === a && x[1] === slug); return item(`#/${a}/${slug}/samba`, `Samba de ${g ? g[2] : slug}`, rotuloChave(a), trecho(l, q)); }) : [];
-  $("#searchResults").innerHTML = (grupo("Escolas", escolas.slice(0, 12)) + grupo("Carnavais", anos) + grupo("Carnavalescos", carnavs) + grupo("Enredos e carnavalescos", enredos)
-    + grupo(`Alas e alegorias de ${anoNum(year)}`, doAno) + grupo("Sambas-enredo", sambas))
-    || (buscaSambas && !lim ? `<p class="muted">Procurando nos sambas…</p>` : `<p class="muted">Nada encontrado.</p>`);
-  /* quando as letras chegarem, refaz a busca com elas */
-  if (buscaSambas && !lim) buscaSambas.then(() => { if (fold($("#searchInput").value.trim()) === q) doSearch(); });
+function desenhaBusca() {
+  const r = buscaR, cx = $("#searchResults"), ch = $("#searchChips"); if (!r) return;
+  cx.dataset.q = r.q; cx.setAttribute("aria-busy", !!r.falta);
+  const gs = r.grupos || []; if (buscaF && !gs.some(g => g.k === buscaF) && !r.falta) buscaF = "";
+  ch.hidden = gs.length < 2;
+  ch.innerHTML = [["", "Tudo"], ...gs.map(g => [g.k, BUSCA_G[g.k][0], g.n])].map(([k, t, n]) => `<button type="button" data-bf="${k}" aria-pressed="${k === buscaF}"${k === buscaF ? ` class="on"` : ""}>${t}${n ? ` <small>${n.toLocaleString("pt-BR")}</small>` : ""}</button>`).join("");
+  const linha = (g, x) => { const [h, t, sub, tr] = BUSCA_G[g.k][2](x); return `<a href="${esc(h)}"><strong>${marca(t, r.q)}</strong><small>${marca(sub, r.q)}</small>${tr ? `<small class="bs-tr">${marca(tr, r.q)}</small>` : ""}</a>`; };
+  const alvo = gs.filter(g => !buscaF || g.k === buscaF);
+  cx.innerHTML = alvo.map(g => { const [nome, max] = BUSCA_G[g.k], l = buscaF ? g.itens : g.itens.slice(0, max);
+    return `<section>${buscaF ? "" : `<p class="busca-grupo">${nome}</p>`}${l.map(x => linha(g, x)).join("")}${!buscaF && g.n > l.length ? `<button type="button" class="bs-mais" data-bf="${g.k}">Ver ${g.n > 80 ? "mais" : `todos os ${g.n}`}</button>` : ""}${buscaF && g.n > l.length && l.length >= 80 ? `<p class="muted small">Mostrando os ${l.length} mais próximos. Escreva mais uma palavra ou o ano para afinar.</p>` : ""}</section>`; }).join("")
+    || (r.erro ? `<p class="muted">A busca não carregou. Verifique a internet e tente de novo.</p>` : r.falta ? `<p class="muted">Procurando…</p>`
+      : `<p class="muted">Nada encontrado para “${esc(r.q)}”.</p>${r.quis ? `<button type="button" class="pill" data-bq="${esc(r.quis)}">Você quis dizer ${esc(r.quis)}?</button>` : ""}`);
 }
-$("#searchInput").addEventListener("input", () => searchIndex && doSearch());
-$("#searchResults").addEventListener("click", ev => { if (ev.target.closest("a")) $("#searchDlg").close(); });
+function doSearch() {
+  const q = $("#searchInput").value.trim(), n = ++buscaN;
+  if (q.replace(/[^\p{L}\p{N}]/gu, "").length < 2) { buscaR = null; buscaF = ""; $("#searchChips").hidden = true;
+    $("#searchResults").innerHTML = `<p class="muted small">Escreva uma escola, um enredo, um nome, um verso ou um ano. Dá para juntar: “Portela 1984”.</p>`; return; }
+  buscaW.postMessage({ id: n, q, f: buscaF });
+}
+function ligaBusca() {
+  if (buscaW) return;
+  buscaW = new Worker("busca-w.js");
+  buscaW.onmessage = ({ data }) => { if (data.id !== buscaN) return; /* resposta de uma pergunta antiga */
+    const muda = !buscaR || buscaR.q !== data.q; buscaR = data; desenhaBusca(); if (muda) $("#searchResults").scrollTop = 0; };
+  buscaW.onerror = () => { buscaR = { erro: true, q: "" }; desenhaBusca(); };
+  buscaW.postMessage({ id: 0 });
+}
+$("#searchBtn").onclick = () => { ligaBusca(); $("#searchDlg").showModal(); const i = $("#searchInput"); i.focus(); i.select(); doSearch(); };
+$("#searchInput").addEventListener("input", () => { clearTimeout(buscaT); buscaT = setTimeout(doSearch, 140); });
+$("#searchInput").addEventListener("keydown", ev => { if (ev.key === "Enter") { ev.preventDefault(); clearTimeout(buscaT); doSearch(); ev.target.blur(); } });
+$("#searchDlg").addEventListener("click", ev => {
+  const f = ev.target.closest("[data-bf]"), s = ev.target.closest("[data-bq]");
+  if (f) { buscaF = f.dataset.bf; desenhaBusca(); $("#searchResults").scrollTop = 0; doSearch(); }
+  else if (s) { $("#searchInput").value = s.dataset.bq; buscaF = ""; doSearch(); }
+  else if (ev.target.closest("#searchResults a, [data-busca-fecha]") || ev.target === ev.currentTarget) ev.currentTarget.close();
+});
 /* escudo ou bandeira da escola, em qualquer lugar do site: clicar em cima da imagem amplia (mesmo dentro de um link).
    As imagens são reconhecidas pelo endereço, a partir de imagens.json; botões de escolha (jurado, duelo) ficam de fora. */
 let escudosZoom = null;
