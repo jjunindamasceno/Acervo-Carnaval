@@ -2,7 +2,7 @@
 """Sambas de 2027 mais ouvidos -> site/data/streaming.json  (roda todo dia, em noticias.yml)
 
 YouTube: visualizações dos vídeos oficiais (clipes dos canais Rio Carnaval e Liga Carnaval SP e
-faixas do álbum da Série Ouro, da LigaRJ), pela API oficial. Precisa da chave YOUTUBE_API_KEY; sem ela, os números anteriores ficam como estão.
+faixas dos álbuns da Série Ouro, da LigaRJ, e da Série Prata, da Superliga), pela API oficial. Precisa da chave YOUTUBE_API_KEY; sem ela, os números anteriores ficam como estão.
 Spotify: a API não informa reproduções. Todo dia o coletor procura um balanço novo divulgado
 pelo Rio Carnaval e publicado pelo Carnavalesco; só aceita se vier com as 12 escolas e sem
 nenhum número menor que o anterior. Cada plataforma guarda a própria data.
