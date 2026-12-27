@@ -15,7 +15,14 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "(Texto de apresentação do enredo divulgado pela escola; a sinopse completa ainda não foi localizada.)",
+  "A Mocidade Unida da Mooca apresenta o enredo que exaltará a raiz e a memória do nosso povo: Modupé, Cardeais!",
+  "De Pirapora ao Largo da Banana, do Bixiga à Mooca, o samba nasceu da resistência, da ancestralidade negra e da voz dos bambas que fizeram história.",
+  "Em 2027, nos 60 anos da oficialização do Carnaval de São Paulo, a MuM reverencia os cardeais que ajudaram a eternizar a nossa festa e todos aqueles que, muito antes da avenida, já faziam o samba pulsar nas ruas e nos terreiros.",
+  "Porque antes do decreto, já havia tambor. Antes da avenida, já havia povo, já havia a negritude.",
+  "Modupé, Cardeais!"
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -99,15 +106,22 @@
   "breve": [
    "jurados"
   ],
-  "semSinopse": "A sinopse ainda não foi publicada nas fontes consultadas (em breve).",
   "ficha": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24698",
-  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24698"
+  "samba": "https://www.carnavalpaulistano.com.br/a_escola_carnaval_dados.asp?rg_carnaval=24698",
+  "fontes": {
+   "sinopse": "Texto oficial de apresentação em SASP, “MUM homenageará os cardeais do samba paulistano em 2027”, 13 abr. 2026"
+  },
+  "links": {
+   "sinopse": "https://sasp.com.br/mum-homenageara-os-cardeais-do-samba-paulistano-em-2027/"
+  }
  },
  "noite": "2027-02-05",
  "noiteNome": "Sexta-feira, 05/02/2027",
  "ordem": 6,
  "_manual": {
   "samba": true,
-  "presidente": true
+  "presidente": true,
+  "sinopse": "sasp",
+  "web": true
  }
 }

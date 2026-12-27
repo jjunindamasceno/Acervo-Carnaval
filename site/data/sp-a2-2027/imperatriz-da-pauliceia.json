@@ -15,7 +15,11 @@
  "paginaFinal": null,
  "paginas": {},
  "historico": [],
- "sinopse": [],
+ "sinopse": [
+  "Em meio às águas dos rios, a cidade de São Paulo já fazia batuque. Era nas alagadiças várzeas que o corpo desacelerava e ganhava um outro ritmo: O Samba… E, por aqui, ele já nasceu grande.",
+  "Dentro de uma constelação de sambistas imortais, nosso enredo pede licença para exaltar uma confraria de compositores que, com suas obras, honraram a história do carnaval paulistano e marcaram seus nomes na imensidão da eternidade. E, no ano em que se comemora o seu centenário, Zeca da Casa Verde, sambista que nasceu em meio aos cordões, se torna o baliza de nossa folia e convida um trio de poetas para escreverem mais um samba para a história da Pauliceia.",
+  "Hoje, nas margens do Ribeirão da Gamelinha, onde a Pauliceia se faz Imperatriz, nossa Escola de Samba se torna um panteão ornado em búzios para o reencontro destes bambas, essenciais para a história e imortais em suas criações: Ideval, Dom Marcos e Paulistinha… Para vocês, a letra, a melodia e o cantar de nossa comunidade."
+ ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
@@ -88,9 +92,18 @@
   "breve": [
    "jurados"
   ],
-  "semSinopse": "A SASP não traz a sinopse deste enredo."
+  "fontes": {
+   "sinopse": "Texto oficial do enredo em SASP, “Pauliceia homenageará grandes compositores do carnaval paulistano”, 9 abr. 2026"
+  },
+  "links": {
+   "sinopse": "https://sasp.com.br/pauliceia-homenageia-compositores-no-enredo-de-2027/"
+  }
  },
  "noite": "2027-01-30",
  "noiteNome": "Sábado, 30/01/2027",
- "ordem": 4
+ "ordem": 4,
+ "_manual": {
+  "sinopse": "sasp",
+  "web": true
+ }
 }

@@ -10,7 +10,7 @@ Hospedagem externa (anos anteriores, para não estourar o limite do GitHub Pages
   AUDIO_OUT=<pasta> AUDIO_BASE=<url/> grava <ano>-<escola>-<secao>.mp3 em AUDIO_OUT
   e registra no audio.json o endereço AUDIO_BASE + nome do arquivo.
 """
-import json, os, subprocess, sys, tempfile, time
+import hashlib, json, os, subprocess, sys, tempfile, time
 import numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 
@@ -35,7 +35,8 @@ for noite in idx["noites"]:
         for sec, paras in secoes(d):
             if not paras: continue
             if BASE:
-                nome = f"{ANO}-{e['slug']}-{sec}.mp3"
+                # o código do texto no nome evita que o espelho e o celular toquem a gravação de um texto antigo
+                nome = f"{ANO}-{e['slug']}-{sec}-{hashlib.sha1(chr(10).join(paras).encode()).hexdigest()[:6]}.mp3"
                 out_rel, out = BASE + nome, os.path.join(OUT_DIR, nome)
                 feito = manifest.get(e["slug"], {}).get(sec, {})
                 if feito.get("voz") == VOZ and feito.get("src") and len(feito.get("marks", [])) == len(paras): continue  # já existe (em qualquer release)
