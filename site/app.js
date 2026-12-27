@@ -1692,7 +1692,7 @@ async function ligarStreaming(el, idx, fotos) {
     const l = escolas.map(e => { const s = k !== "yt" && sp && sp[e.slug] || 0, y = k !== "sp" && yt && yt[e.slug] || 0; return { e, s, y, t: s + y }; }).filter(r => r.t).sort((p, q) => q.t - p.t);
     const max = l[0].t, soma = l.reduce((p, r) => p + r.t, 0), pc = n => `${(n / max * 100).toFixed(2)}%`;
     const datas = [k !== "yt" && sp && ["Spotify", d.spotify.data], k !== "sp" && yt && ["YouTube", d.youtube.data]].filter(Boolean);
-    atual = { l, datas: datas.map(([n, s]) => [n, dia(s)]), hoje: datas.map(x => x[1]).sort().pop() };
+    atual = { l, max, datas: datas.map(([n, s]) => [n, dia(s)]), hoje: datas.map(x => x[1]).sort().pop() };
     cx.innerHTML = `<div class="strm-abas" role="group" aria-label="Plataforma">${abas.map(([v, r]) => `<button type="button" data-strm="${v}" aria-pressed="${v === k}">${r}</button>`).join("")}</div>
     <p class="strm-num">${soma.toLocaleString("pt-BR")}</p><p class="strm-rot">${a[2]}</p>
     ${k === "total" ? `<p class="strm-leg"><span><i class="s"></i>Spotify</span><span><i class="y"></i>YouTube</span></p>` : ""}
@@ -1714,28 +1714,33 @@ async function ligarStreaming(el, idx, fotos) {
     im.disabled = false; im.innerHTML = rot;
   };
 }
-/* imagem do dia do ranking de streaming (1080×1920): fundo branco, título, lista com escudos e a data no rodapé */
-async function desenhaStreaming({ l, datas, ano, onde, fotos }) {
-  const W = 1080, H = 1920, CX = W / 2, M = 90, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
-  const NUM = '"Outfit num", Inter, system-ui, sans-serif', SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif", TINTA = "#1b1914", CINZA = "#7d776e";
-  await Promise.all(['500 40px "Outfit num"', '700 40px "Outfit num"', "700 38px Fraunces", "500 38px Fraunces", "500 27px Inter"].map(z => document.fonts.load(z, "Aaç1").catch(() => {})));
+/* imagem do dia do ranking de streaming (1080×1920): título, cidade e o dia de hoje; depois a lista com o número completo e a barra de cada plataforma */
+async function desenhaStreaming({ l, max, datas, ano, onde, fotos }) {
+  const W = 1080, H = 1920, M = 84, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
+  const SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif", TINTA = "#1b1914", CINZA = "#77716a", COR = { s: "#1db954", y: "#d32f2f" };
+  await Promise.all(["700 74px Fraunces", "500 46px Fraunces", "600 30px Inter", "500 30px Inter"].map(z => document.fonts.load(z, "Aaç1").catch(() => {})));
   const carrega = src => new Promise(ok => { if (!src) return ok(null); const i = new Image(); i.onload = () => ok(i); i.onerror = () => ok(null); i.src = src; });
   const [logo, ...escudos] = await Promise.all([carrega("icon.svg"), ...l.map(r => carrega(escudoP(r.e.slug, fotos)))]);
   const txt = (t, px, py, f, c, al = "left", mx) => { x.font = f; x.fillStyle = c; x.textAlign = al; x.fillText(t, px, py, mx); return x.measureText(t).width; };
   x.fillStyle = "#fff"; x.fillRect(0, 0, W, H);
-  txt("Os sambas mais ouvidos", CX, 204, `500 82px ${NUM}`, TINTA, "center", W - 2 * M); txt(`${onde} ${ano}`, CX, 272, `500 42px ${NUM}`, CINZA, "center");
-  const y0 = 340, y1 = H - 290, p = Math.min(136, (y1 - y0) / l.length), z = Math.min(42, p * .36), top = y0 + ((y1 - y0) - p * l.length) / 2, tx = M + 170;
-  l.forEach((r, i) => { const cy = top + p * i + p / 2, by = cy + z * .35, im = escudos[i];
-    if (i) { x.fillStyle = "#efece6"; x.fillRect(tx, cy - p / 2 - 1, W - M - tx, 2); }
-    txt(String(i + 1), M + 40, by, `500 ${z}px ${NUM}`, CINZA, "right");
-    if (im) { const k = Math.min(p * .7 / im.width, p * .7 / im.height); x.drawImage(im, M + 106 - im.width * k / 2, cy - im.height * k / 2, im.width * k, im.height * k); }
-    const w = txt(r.t.toLocaleString("pt-BR"), W - M, by, `700 ${z}px ${NUM}`, TINTA, "right"); txt(curto(r.e), tx, by, `500 ${z}px ${NUM}`, TINTA, "left", W - M - tx - w - 24); });
-  /* rodapé: onde foi ouvido, o dia e a marca */
-  txt(new Set(datas.map(q => q[1])).size > 1 ? datas.map(q => q.join(" em ")).join(" · ") : `${datas.map(q => q[0]).join(" e ")} · ${datas[0][1]}`, CX, H - 222, `500 30px ${NUM}`, CINZA, "center");
-  x.font = `700 38px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 38px ${SER}`; const mx = CX - (70 + wA + x.measureText("Carnaval").width) / 2, fy = H - 160;
-  if (logo) { x.save(); x.beginPath(); x.roundRect(mx, fy, 52, 52, 11); x.clip(); x.drawImage(logo, mx, fy, 52, 52); x.restore(); }
-  txt("Acervo ", mx + 70, fy + 39, `700 38px ${SER}`, TINTA); txt("Carnaval", mx + 70 + wA, fy + 39, `500 38px ${SER}`, TINTA);
-  txt("acervo-carnaval.pages.dev", CX, fy + 98, `500 27px ${SAN}`, CINZA, "center");
+  /* topo */
+  txt("Os sambas mais ouvidos", M, 190, `700 74px ${SER}`, TINTA, "left", W - 2 * M);
+  txt(`${onde} ${ano}`, M, 258, `500 36px ${SAN}`, CINZA); txt(new Date().toLocaleDateString("pt-BR", { day: "2-digit", month: "2-digit", year: "numeric" }), W - M, 258, `500 36px ${SAN}`, CINZA, "right");
+  /* lista */
+  const y0 = 330, y1 = H - 250, n = l.length, p = Math.min(126, (y1 - y0) / n), top = y0 + Math.min(40, ((y1 - y0) - p * n) / 2), e = Math.min(76, p * .7), z = Math.min(36, p * .36), tx = M + 156, larg = W - M - tx;
+  l.forEach((r, i) => { const cy = top + p * i + p / 2, by = cy + p * .15, ty = by - p * .14, im = escudos[i];
+    txt(String(i + 1), M + 36, cy + z * .36, `600 ${z}px ${SAN}`, CINZA, "right");
+    if (im) { const k = Math.min(e / im.width, e / im.height); x.drawImage(im, M + 96 - im.width * k / 2, cy - im.height * k / 2, im.width * k, im.height * k); }
+    const w = txt(r.t.toLocaleString("pt-BR"), W - M, ty, `600 ${z}px ${SAN}`, TINTA, "right"); txt(curto(r.e), tx, ty, `600 ${z}px ${SAN}`, TINTA, "left", larg - w - 24);
+    let bx = tx; const h = Math.max(9, p * .13), ps = [["s", r.s], ["y", r.y]].filter(q => q[1]);
+    ps.forEach(([c, v], j) => { const fim = j === ps.length - 1, w = Math.max(3, v / max * larg - (fim ? 0 : 3)); x.fillStyle = COR[c]; x.beginPath(); x.roundRect(bx, by, Math.min(w, W - M - bx), h, fim ? [0, 4, 4, 0] : 0); x.fill(); bx += w + 3; }); });
+  /* o que é cada cor, com o dia em que a plataforma foi lida */
+  let lx = M; datas.forEach(([nome, s]) => { x.fillStyle = COR[nome === "Spotify" ? "s" : "y"]; x.beginPath(); x.roundRect(lx, H - 212, 22, 22, 6); x.fill(); lx += 34 + txt(`${nome} em ${s}`, lx + 34, H - 191, `500 28px ${SAN}`, CINZA) + 44; });
+  /* rodapé */
+  x.fillStyle = "#e6e2da"; x.fillRect(M, H - 150, W - 2 * M, 2);
+  if (logo) { x.save(); x.beginPath(); x.roundRect(M, H - 118, 56, 56, 12); x.clip(); x.drawImage(logo, M, H - 118, 56, 56); x.restore(); }
+  const wA = txt("Acervo ", M + 74, H - 77, `700 38px ${SER}`, TINTA); txt("Carnaval", M + 74 + wA, H - 77, `500 38px ${SER}`, TINTA);
+  txt("acervo-carnaval.pages.dev", W - M, H - 79, `500 28px ${SAN}`, CINZA, "right");
   return new Promise(ok => cv.toBlob(ok, "image/png"));
 }
 
