@@ -1,5 +1,5 @@
 /* Service worker do Acervo Carnaval: busca a versão nova na rede; se a rede demorar ou faltar, usa a cópia guardada. */
-const V = "acervo-v358";
+const V = "acervo-v359";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "manifest.webmanifest", "icon.svg", "icon-192.png", "data/anos.json", "fonts/j-reto.woff2?v=3", "fonts/outfit-500.woff2", "fonts/outfit-700.woff2"];
 const LIMITE_MS = 3500;
 self.addEventListener("install", e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting())); });
@@ -12,7 +12,7 @@ self.addEventListener("fetch", e => {
     return r;
   });
   /* dados que mudam durante a apuração: rede primeiro (com limite), cópia só se a rede falhar ou demorar */
-  if (/aovivo|apuracao|palpite|noticias/.test(u.pathname)) {
+  if (/aovivo|apuracao|palpite|noticias|streaming/.test(u.pathname)) {
     e.respondWith((async () => {
       const guardada = await caches.match(e.request), rede = doRede();
       if (!guardada) return rede;

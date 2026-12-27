@@ -1318,7 +1318,7 @@ async function renderMinha(acao) {
   </div>
   <div class="minha-selos"></div>`;
   const svg = app.querySelector(".tj"); if (svg) { requestAnimationFrame(() => svg.classList.add("on")); const w = app.querySelector(".tj-wrap"); if (w) w.scrollLeft = w.scrollWidth; }
-  const info = { n: H.n, cores: c, fundo, sobre, escudo, SP, titulos: titulos.length, ultTit: titulos[0] && titulos[0].ano, carnavais: feitos.length, prox, campeas: titulos.slice(0, 6).map(t => t.ano) };
+  const info = { n: H.n, cores: c, fundo, sobre, escudo, SP, titulos: titulos.length, ultTit: titulos[0] && titulos[0].ano, carnavais: feitos.length, prox };
   const pintaSelos = async () => { const el = app.querySelector(".minha-selos"); if (!el) return; el.innerHTML = await selosHTML();
     const v = viDe(slug, SP ? "sp" : ""); app.querySelectorAll(".minha-album [data-vi]").forEach(b => b.setAttribute("aria-pressed", v.has(b.dataset.vi))); app.querySelector(".minha-vi-conta b").textContent = v.size; };
   pintaSelos(); window.__pintaSelos = pintaSelos;
@@ -1389,9 +1389,6 @@ async function desenhaMinha(f) {
     x.fillStyle = f.fundo === "#ffffff" ? "#16140f" : corEscura(f); x.font = `800 76px ${SER}`; x.fillText(String(v), bx + cw / 2, y + 92);
     x.fillStyle = "#6f6a60"; x.font = `600 28px ${SAN}`; x.fillText(r, bx + cw / 2, y + 138); bx += cw + gap; });
   y += 170;
-  /* anos de título (até 6) */
-  if (f.campeas.length) { y += 70; x.fillStyle = f.sobre; x.font = `600 32px ${SAN}`; x.globalAlpha = .92;
-    x.fillText(`★ Campeã em ${f.campeas.join(" · ")}${f.titulos > f.campeas.length ? " …" : ""}`, CX, y); x.globalAlpha = 1; }
   /* rodapé: só a marca do site, solta sobre o fundo */
   const fy = H - 150; x.font = `700 46px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 46px ${SER}`; const wC = x.measureText("Carnaval").width;
   const wM = 66 + 18 + wA + wC, mx = CX - wM / 2;
@@ -1662,7 +1659,9 @@ async function renderYear(sim) {
       </div>
     </details>`).join("")}
   </section>
+  ${/(^|-)2027$/.test(year) ? `<section class="bloco strm" hidden></section>` : ""}
   ${aoVivo ? `<section class="av"></section>` : ap ? resultadoHTML(ap, idx, fotos) : cl ? classifSimplesHTML(cl, idx, fotos) : idx.previa ? `<section class="bloco resultado"><h2 class="bloco-tit">Classificação final</h2><p class="empty">Em breve. A apuração acontece depois dos desfiles${SPde(year) || compIdx(year) ? "" : ", e esta página vai acompanhar a leitura das notas ao vivo, com o gráfico andando quesito a quesito"}.</p>${SPde(year) || compIdx(year) ? "" : `<p><a class="pill" href="#/${+anoNum(year) - 1}/ao-vivo">Ver como vai funcionar, com a apuração de ${+anoNum(year) - 1}</a></p>`}</section>` : ""}`;
+  ligarStreaming(app.querySelector(".strm"), idx, fotos);
   if (aoVivo) ligarAoVivo(idx, fotos, aoVivo, !!sim);
   else if (ap) ligarBump();
   /* vindo da contagem regressiva: abre a noite escolhida */
@@ -1674,6 +1673,34 @@ async function renderYear(sim) {
   window.scrollTo(0, 0);
 }
 
+/* ---------- sambas mais ouvidos (Spotify e YouTube): dados de tools/streaming.py, atualizados todo dia ---------- */
+async function ligarStreaming(el, idx, fotos) {
+  if (!el) return;
+  const d = await getJSON("data/streaming.json").catch(() => null); if (!d || !el.isConnected) return;
+  const g = year === "2027" ? "rj" : year.replace(/-2027$/, "");
+  const sp = (d.spotify || {})[g], yt = (d.youtube || {})[g], escolas = idx.noites.flatMap(n => n.escolas);
+  const cab = `<h2 class="bloco-tit">Streaming</h2>`;
+  el.hidden = false;
+  if (!sp && !yt) { el.innerHTML = `${cab}<p class="empty">Em breve. Os sambas desta série ainda não têm números oficiais nas plataformas.</p>`; return; }
+  const abas = [sp && yt && ["total", "Total", "reproduções e visualizações somadas"], sp && ["sp", `${LOGO_SP}Spotify`, "reproduções no Spotify"], yt && ["yt", `${LOGO_YT}YouTube`, "visualizações dos vídeos oficiais"]].filter(Boolean);
+  const mil = n => n >= 1e6 ? `${(n / 1e6).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })} mi` : n >= 1e3 ? `${Math.round(n / 1e3)} mil` : n;
+  const dia = s => s.split("-").reverse().join("/");
+  const pinta = k => {
+    const a = abas.find(x => x[0] === k);
+    const l = escolas.map(e => { const s = k !== "yt" && sp && sp[e.slug] || 0, y = k !== "sp" && yt && yt[e.slug] || 0; return { e, s, y, t: s + y }; }).filter(r => r.t).sort((p, q) => q.t - p.t);
+    const max = l[0].t, soma = l.reduce((p, r) => p + r.t, 0), pc = n => `${(n / max * 100).toFixed(2)}%`;
+    el.innerHTML = `${cab}<p class="strm-sub">Os sambas de ${d.ano} mais ouvidos</p>
+    <div class="strm-abas" role="group" aria-label="Plataforma">${abas.map(([v, r]) => `<button type="button" data-strm="${v}" aria-pressed="${v === k}">${r}</button>`).join("")}</div>
+    <p class="strm-num">${soma.toLocaleString("pt-BR")}</p><p class="strm-rot">${a[2]}</p>
+    ${k === "total" ? `<p class="strm-leg"><span><i class="s"></i>Spotify</span><span><i class="y"></i>YouTube</span></p>` : ""}
+    <ol class="strm-l">${l.map((r, i) => { const im = escudoP(r.e.slug, fotos); return `<li><a href="#/${year}/${r.e.slug}/samba"><b>${i + 1}</b>${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : "<span></span>"}<span class="strm-c"><span class="strm-n"><strong title="${esc(r.e.nome)}">${esc(curto(r.e))}</strong><span>${r.t.toLocaleString("pt-BR")}</span></span>
+      <span class="strm-b">${r.s ? `<i class="s" style="width:${pc(r.s)}"></i>` : ""}${r.y ? `<i class="y" style="width:${pc(r.y)}"></i>` : ""}</span>${k === "total" ? `<span class="strm-d"><span><i class="s"></i>${mil(r.s)}</span><span><i class="y"></i>${mil(r.y)}</span></span>` : ""}</span></a></li>`; }).join("")}</ol>
+    <p class="strm-pe">${[sp && k !== "yt" && `Spotify em ${dia(d.spotify.data)}`, yt && k !== "sp" && `YouTube em ${dia(d.youtube.data)}`].filter(Boolean).join(" · ")}</p>`;
+  };
+  pinta(abas[0][0]);
+  el.onclick = ev => { const b = ev.target.closest("[data-strm]"); if (!b) return; pinta(b.dataset.strm); el.querySelector(`[data-strm="${b.dataset.strm}"]`).focus({ preventScroll: true }); };
+}
+
 /* ---------- bolão 2027: palpite de classificação (só para carnavais que ainda não aconteceram) ---------- */
 const PALP = {
   rj: { ano: "2027", top: 6, cai: 1, nome: "Rio de Janeiro", sigla: "RJ", topNome: "G6" },
@@ -1682,7 +1709,8 @@ const PALP = {
 /* nomes como a torcida chama; o nome oficial fica no title */
 const CURTO = { "mocidade": "Mocidade", "mangueira": "Mangueira", "grande-rio": "Grande Rio", "imperatriz-leopoldinense": "Imperatriz", "beija-flor": "Beija-Flor",
   "salgueiro": "Salgueiro", "vila-isabel": "Vila Isabel", "viradouro": "Viradouro", "paraiso-do-tuiuti": "Paraíso do Tuiuti",
-  "estrela-do-terceiro-milenio": "Estrela do 3º Milênio", "imperio-de-casa-verde": "Império de Casa Verde" };
+  "estrela-do-terceiro-milenio": "Estrela do 3º Milênio", "imperio-de-casa-verde": "Império de Casa Verde",
+  "uniao-da-ilha": "União da Ilha", "academicos-de-vigario-geral": "Vigário Geral" };
 const curto = e => CURTO[e.slug] || e.nome;
 /* escudos recortados sem fundo (os originais destas vêm sobre fundo branco ou colorido) */
 const SEMFUNDO = new Set(["uniao-de-marica", "beija-flor", "paraiso-do-tuiuti", "vila-isabel", "mocidade", "unidos-da-tijuca", "salgueiro",
