@@ -1,0 +1,37 @@
+name: Atualizar Spotify
+# Uma pessoa copia a lista do álbum no Spotify (com a coluna de reproduções) e cola aqui.
+on:
+  workflow_dispatch:
+    inputs:
+      lista:
+        description: "Cole aqui a lista do álbum copiada do Spotify"
+        required: true
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: noticias
+  cancel-in-progress: false
+jobs:
+  spotify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ler a lista
+        shell: bash
+        env:
+          LISTA: ${{ inputs.lista }}
+        run: python3 tools/spotify_lista.py site | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Gravar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/streaming.json
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Spotify: reproduções atualizadas ($(date -u +%Y-%m-%d))"
+          git pull --rebase -q && git push -q
+          gh workflow run cf-pages.yml
+          gh workflow run pages.yml

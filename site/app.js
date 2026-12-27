@@ -1691,7 +1691,7 @@ async function ligarStreaming(el, idx, fotos) {
     const a = abas.find(x => x[0] === k);
     const l = escolas.map(e => { const s = k !== "yt" && sp && sp[e.slug] || 0, y = k !== "sp" && yt && yt[e.slug] || 0; return { e, s, y, t: s + y }; }).filter(r => r.t).sort((p, q) => q.t - p.t);
     const max = l[0].t, soma = l.reduce((p, r) => p + r.t, 0), pc = n => `${(n / max * 100).toFixed(2)}%`;
-    const datas = [k !== "yt" && sp && ["Spotify", d.spotify.data], k !== "sp" && yt && ["YouTube", d.youtube.data]].filter(Boolean);
+    const datas = [k !== "yt" && sp && ["Spotify", (d.spotify.datas || {})[g] || d.spotify.data], k !== "sp" && yt && ["YouTube", d.youtube.data]].filter(Boolean);
     atual = { l, max, datas: datas.map(([n, s]) => [n, dia(s)]), hoje: datas.map(x => x[1]).sort().pop() };
     cx.innerHTML = `<div class="strm-abas" role="group" aria-label="Plataforma">${abas.map(([v, r]) => `<button type="button" data-strm="${v}" aria-pressed="${v === k}">${r}</button>`).join("")}</div>
     <p class="strm-num">${soma.toLocaleString("pt-BR")}</p><p class="strm-rot">${a[2]}</p>
