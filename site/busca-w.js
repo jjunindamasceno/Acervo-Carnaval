@@ -66,7 +66,7 @@ function procura(q) {
   if (sambas && frase.length > 2) {
     const rx = new RegExp(" " + frase.replace(/ /g, " +"));
     g.sambas = ordena(sambas.filter(noAno).map(x => { const ve = rx.test(x.f), au = !ve && ps.every(p => tem(x.fa, p));
-      let v = ve ? (ps.length > 1 ? 70 : 50) : au ? (ps.length > 1 ? 60 : 40) : 0;
+      let v = ve ? (ps.length > 1 ? 70 : 50) + verso(x, rx) + (/^(sp-)?\d{4}$/.test(x.a) ? 3 : 0) : au ? (ps.length > 1 ? 60 : 40) : 0;
       if (!v && ps.length > 1 && ps.every(p => tem(x.f, p) || tem(x.fn, p))) v = ps.every(p => tem(x.fn, p)) ? 0 : 30;
       if (!v && ano && ps.every(p => tem(x.fn, p))) v = 40;
       return { x, v, au, ano: x.ano }; }).filter(x => x.v)).map(({ x, au }) => ({ a: x.a, s: x.s, nome: x.nome, au: au ? x.au : "", get tr() { return au ? "" : trecho(x, frase, ps); } }));
@@ -92,6 +92,13 @@ function parecido(q) {
   for (const e of base.escolas) { const t = junta(e.nome).trim(); testa(t, e.nome, e.n + 100); t.split(" ").forEach(w => w.length > 4 && testa(w, e.nome, e.n + 50)); }
   for (const p of base.pessoas) testa(p.f.trim(), p.n, p.q);
   return r;
+}
+
+/* o que foi escrito é um verso inteiro do samba (+20) ou o começo de um (+5)? Então ele vem antes de quem só cita as palavras no meio */
+function verso(x, rx) {
+  const m = rx.exec(x.f), fim = m.index + m[0].length;
+  if (!/(^|\/)[^\p{L}\p{N}]*$/u.test(x.l.slice(Math.max(0, m.index - 6), m.index))) return 0;
+  return /^[^\p{L}\p{N}/]*(\/|$)/u.test(x.l.slice(fim, fim + 8)) ? 20 : 5;
 }
 
 const ORDEM = ["anos", "escolas", "pessoas", "enredos", "sambas", "alas", "academia"];
