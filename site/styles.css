@@ -1492,6 +1492,3 @@ html,body{overflow-x:clip}
 [data-tema=escuro] .ala .tipo{color:oklch(from var(--c1) max(l,.66) c h)}
 [data-tema=escuro] .cid-ano-t{color:oklch(from var(--cc) max(l,.7) c h)}
 }
-.cd-wid{display:block;width:100%;margin-top:8px;padding:10px;border:1px solid var(--line);border-radius:12px;background:none;color:var(--ink);font-weight:600;font-size:.88rem}
-.wid{max-width:380px;padding:6px 4px;text-align:left}.wid h3{margin:0 30px 6px 0;font-family:var(--serif);font-size:1.3rem;line-height:1.2}.wid p{margin:0;color:var(--muted);font-size:.9rem}
-.wid ol{margin:14px 0 18px;padding-left:20px;display:grid;gap:9px;font-size:.92rem;line-height:1.45}.wid .pill{width:100%;justify-content:center;text-align:center}

@@ -248,8 +248,6 @@ for w in ac["trabalhos"]:
     open(os.path.join(out, "index.html"), "w", encoding="utf-8").write(pg)
     urls += [canon, URL + w["pdf"]]
 
-import sys as _s; _s.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import widget; widget.gera(SITE)  # dados do widget do iPhone
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 sm += [f"<url><loc>{esc(u)}</loc></url>" for u in urls if "#" not in u]
 sm.append("</urlset>")
