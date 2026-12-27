@@ -1,0 +1,62 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "salas": {
+      "$sala": {
+        ".read": true,
+        ".write": true,
+        ".validate": "$sala.matches(/^[A-Z]{4}$/)"
+      }
+    },
+    "estrelas": {
+      "$d": {
+        ".read": true,
+        ".validate": "$d.matches(/^[a-z0-9-]+_[a-z0-9-]+$/) && $d.length <= 80",
+        "$u": {
+          ".write": "auth != null && auth.uid === $u",
+          ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 5 && newData.val() % 1 === 0"
+        }
+      }
+    },
+    "comentarios": {
+      "$d": {
+        ".read": true,
+        "$u": {
+          ".write": "auth != null && auth.uid === $u && !newData.exists()"
+        }
+      }
+    },
+    "pendentes": {
+      "$id": {
+        ".write": "auth != null && newData.exists() && $id === newData.child('d').val() + '__' + auth.uid",
+        ".validate": "newData.hasChildren(['d', 'n', 't', 'e', 'q'])",
+        "d": { ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9-]+_[a-z0-9-]+$/) && newData.val().length <= 80" },
+        "n": { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 30" },
+        "t": { ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 600" },
+        "e": { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 5 && newData.val() % 1 === 0" },
+        "q": { ".validate": "newData.val() === now" },
+        "$outro": { ".validate": false }
+      }
+    },
+    "denuncias": {
+      "$d": {
+        "$autor": {
+          "$u": {
+            ".write": "auth != null && auth.uid === $u && newData.exists()",
+            ".validate": "newData.val() === true && root.child('comentarios').child($d).child($autor).exists()"
+          }
+        }
+      }
+    },
+    "decisoes": {
+      "$id": {
+        ".write": "newData.exists() && root.child('fila').child($id).exists() && newData.child('k').val() === root.child('fila').child($id).child('k').val()",
+        ".validate": "newData.hasChildren(['k', 'a'])",
+        "k": { ".validate": "newData.isString()" },
+        "a": { ".validate": "newData.val() === 'sim' || newData.val() === 'nao'" },
+        "$outro": { ".validate": false }
+      }
+    }
+  }
+}

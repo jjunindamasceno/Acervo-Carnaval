@@ -138,7 +138,7 @@ async function route() {
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
     else if (parts[0] === "meus-dados") { await renderLanding(anos); const b = document.querySelector(".foot-dados"); if (b) { b.open = true; b.scrollIntoView(); } }
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
-    else if (parts[0] === "aprovar") await renderAprovar();
+    else if (parts[0] === "aprovar") await renderAprovar(parts[1], parts[2], parts[3]);
     else if (parts[0] === "noticias") await renderNoticias(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
@@ -3105,11 +3105,11 @@ async function renderSchool(slug, tab, item) {
     getJSON(`data/${year}/index.json`),
     getJSON(`data/${year}/classificacao.json`).catch(() => ({})),
     getJSON("data/escudo-k.json").catch(() => ({})),
-    getJSON("data/analises-k.json").catch(() => []),
+    getJSON("data/analises-k.json").catch(() => ({})),
   ]);
-  /* "Por trás do enredo": só nos desfiles que têm leitura feita a partir de pesquisa acadêmica */
-  e.temAnalise = anK.includes(`${year}/${slug}`);
-  if (tab === "por-tras") e.analise = e.temAnalise ? await getJSON("data/analises.json").catch(() => null) : null;
+  /* "Por trás do enredo": só nos desfiles que têm leitura crítica escrita */
+  e.temAnalise = (anK[year] || []).includes(slug);
+  if (tab === "por-tras") e.analise = e.temAnalise ? await getJSON(`data/analises/${year.replace(/-?\d{4}$/, "") || "rj"}-${year.slice(-4, -1)}0.json`).catch(() => null) : null;
   const hist = await getJSON(`data/historico-${cidadeDoAno().slug}.json`).catch(() => ({}));
   e.audio = audio[slug] || {};
   /* narrações guardadas nas releases do GitHub: se houver espelho com tipo audio/mpeg (melhor no iPhone), usa ele */
@@ -3494,10 +3494,12 @@ function citarHTML(e, page, sec, tipo) {
 /* reedição sem sinopse própria: aponta a sinopse do desfile original, no próprio acervo */
 const reedicaoHTML = e => { const o = e.web && e.web.original;
   return o ? `<div class="colab"><h3>Este enredo é uma reedição</h3><p>A sinopse do desfile original está no acervo: <a href="#/${esc(o.rota)}/sinopse">${esc(e.nome)} ${esc(o.ano)}</a>. A escola pode adaptar o texto na reedição.</p></div>` : ""; };
+/* convite para a leitura crítica, logo abaixo do título da sinopse e da justificativa */
+const chamaPorTras = e => e.temAnalise ? `<a class="an-chama" href="#/${year}/${esc(e.slug)}/por-tras"><span><b>Por trás do enredo</b><small>O que reparar neste texto</small></span></a>` : "";
 function pSinopse(e) {
   /* livro antigo como fonte principal: se a sinopse veio da web e o livro tem o texto do enredo, o livro vem primeiro */
   if (e.livro && e.historico.length && e.sinopse.length && e.web && e.web.fontes && e.web.fontes.sinopse) return `
-  <div class="sec-head"><h2>Texto do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir texto")}</div></div>
+  <div class="sec-head"><h2>Texto do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir texto")}</div></div>${chamaPorTras(e)}
   <div class="reading" data-read="historico" data-title="Texto do enredo · ${esc(e.nome)}">${toPara(e.historico, "clickable")}</div>
   ${autoriaHTML(e)}${source(e, e.paginas.historico)}${citarHTML(e, e.paginas.historico, null, "Texto")}
   <div class="sec-head"><h2>Sinopse (outra fonte)</h2><div class="actions">${listenBtn("sinopse", "Ouvir sinopse")}</div></div>
@@ -3505,7 +3507,7 @@ function pSinopse(e) {
   const sin = e.sinopse.length ? e.sinopse : e.historico;
   const hist = e.sinopse.length ? e.historico : [];
   return `
-  <div class="sec-head"><h2>${e.web && e.web.tituloSinopse && e.sinopse.length ? esc(e.web.tituloSinopse) : e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto do enredo" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>
+  <div class="sec-head"><h2>${e.web && e.web.tituloSinopse && e.sinopse.length ? esc(e.web.tituloSinopse) : e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto do enredo" : "Histórico do enredo"}</h2><div class="actions">${e.sinopse.length || e.historico.length ? listenBtn("sinopse", "Ouvir sinopse") : ""}</div></div>${chamaPorTras(e)}
   <div class="reading" data-read="sinopse" data-title="Sinopse · ${esc(e.nome)}">${sin.length ? toPara(sin, "clickable") : (e.web ? reedicaoHTML(e) + colabBox(e, "a sinopse") : `<p class="empty">Sinopse não identificada automaticamente. Consulte o PDF.</p>`)}</div>
   ${sin === e.historico ? autoriaHTML(e) : ""}${source(e, e.paginas.sinopse || e.paginas.historico, "sinopse")}${sin.length ? citarHTML(e, e.paginas.sinopse || e.paginas.historico, "sinopse", e.sinopse.length || !e.historico.length ? "Sinopse" : anoNum(year) <= 1989 ? "Texto" : "Histórico") : ""}
   ${hist.length ? `<div class="sec-head"><h2>Histórico do enredo</h2><div class="actions">${listenBtn("historico", "Ouvir histórico")}</div></div>
@@ -3513,7 +3515,7 @@ function pSinopse(e) {
 }
 function pJust(e) {
   return `
-  <div class="sec-head"><h2>Justificativa do enredo</h2>${listenBtn("justificativa", "Ouvir justificativa")}</div>
+  <div class="sec-head"><h2>Justificativa do enredo</h2>${listenBtn("justificativa", "Ouvir justificativa")}</div>${chamaPorTras(e)}
   <div class="reading" data-read="justificativa" data-title="Justificativa · ${esc(e.nome)}">${e.justificativa.length ? toPara(e.justificativa, "clickable") : `<p class="empty">Não identificada automaticamente. Consulte o PDF.</p>`}</div>
   ${source(e, e.paginas.justificativa, "justificativa")}${e.justificativa.length ? citarHTML(e, e.paginas.justificativa, "justificativa", "Justificativa") : ""}`;
 }
@@ -3534,27 +3536,26 @@ async function ligaPublico(e, slug, tab, panel) {
     if (![...document.querySelectorAll("#tabs a")].some(x => x.getAttribute("href") === rota)) $("#tabs").insertAdjacentHTML("beforeend", `<a href="${rota}">Público</a>`);
   } catch (err) { if (tab === "publico") panel.innerHTML = `<div class="sec-head"><h2>Público</h2></div><p class="empty">As estrelas e os comentários não estão disponíveis agora.</p>`; else some(); }
 }
-async function renderAprovar() {
+async function renderAprovar(id, k, a) {
   clearSchoolColors(); document.title = "Comentários · Acervo Carnaval"; app.innerHTML = `<div id="aprova"></div>`; window.scrollTo(0, 0);
-  const P = await carregaPublico();
-  await P.aprovar($("#aprova"), async d => { const [a, s] = d.split("_"), x = (await getJSON(`data/${a}/index.json`)).noites.flatMap(n => n.escolas).find(x => x.slug === s); return `${x ? x.nome : s} ${anoNum(a)}`; });
+  await (await carregaPublico()).decidir($("#aprova"), id, k, a);
 }
-/* leitura crítica do Acervo: data/analises.json (conferido por tools/analises.py) */
+/* leitura crítica do Acervo: data/analises/ (conferido por tools/analises.py) */
 function pPorTras(e) {
   const d = e.analise, a = d && d.enredos[`${year}/${e.slug}`];
   if (!a) return `<div class="sec-head"><h2>Por trás do enredo</h2></div><p class="empty">${e.temAnalise ? "Não foi possível carregar agora. Tente de novo com internet." : "Ainda não há leitura crítica deste enredo."}</p>`;
-  const lista = (tit, l, acervo) => l && l.length ? `<h3>${tit}</h3><ul class="an-l">${l.map(([t, x, c]) => `<li><b>${esc(t)}</b>${esc(x)}<small>${esc(c || acervo)}</small></li>`).join("")}</ul>` : "";
+  const lista = (tit, l, acervo) => l && l.length ? `<h3>${tit}</h3><ul class="an-l">${l.map(([t, x, c]) => `<li><b>${esc(t)}</b>${esc(x)}${c || acervo ? `<small>${esc(c || acervo)}</small>` : ""}</li>`).join("")}</ul>` : "";
   const temTexto = e.sinopse.length || e.justificativa.length || e.historico.length;
   const soResumo = a.resumo || [];
   const obra = i => { const o = d.obras[i];
     return `${esc(o.autorAbnt)}. <a href="#/academia/${esc(i)}"><em>${esc(o.titulo.replace(/[.\s]+$/, ""))}</em></a>. ${esc(o.tipo)}${o.ano ? `, ${o.ano}` : ""}.${soResumo.includes(i) ? " Consultado pelo resumo." : ""}${o.url ? ` <a href="${esc(o.url)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}`; };
   return `<div class="an"><div class="sec-head"><h2>Por trás do enredo</h2></div>
-  <p class="an-av">Leitura crítica do Acervo Carnaval, feita com base em pesquisas acadêmicas. Não é um texto da escola.</p>
+  <p class="an-av">${a.fontes.length ? "Leitura crítica do Acervo Carnaval, feita com base em pesquisas acadêmicas. Não é um texto da escola." : "Leitura do Acervo Carnaval, feita a partir do texto da escola. Ainda não encontramos pesquisa acadêmica sobre este desfile."}</p>
   <h3>O recorte</h3><div class="reading"><p>${esc(a.recorte)}</p></div>
   ${lista(temTexto ? "O que a sinopse não conta" : "O que está por trás", a.naoConta)}
   ${lista("Repare no texto da escola", a.repare)}
-  ${lista("Para discutir", a.discutir, "Pergunta do Acervo, não das fontes")}
-  ${fonteDobra(a.fontes.map(obra).join("<br><br>"))}</div>`;
+  ${lista("Para discutir", a.discutir, a.fontes.length ? "Pergunta do Acervo, não das fontes" : "")}
+  ${fonteDobra(a.fontes.length ? a.fontes.map(obra).join("<br><br>") : `Texto oficial da escola, reunido neste acervo. <a href="#/${year}/${esc(e.slug)}/${e.sinopse.length || !e.justificativa.length ? "sinopse" : "justificativa"}">Ler o texto</a>.`)}</div>`;
 }
 function card(e, c, kind, i) {
   const id = `${kind}-${i}`;

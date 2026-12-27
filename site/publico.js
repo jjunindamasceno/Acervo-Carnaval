@@ -2,10 +2,11 @@
    Guarda no Realtime Database do Firebase (o mesmo projeto do quiz), por REST: sem conexão aberta, para não gastar o limite do quiz.
    estrelas/<desfile>/<uid> = 1 a 5 (aparece na hora) · pendentes/<desfile>__<uid> = comentário à espera de aprovação
    comentarios/<desfile>/<uid> = comentário aprovado · denuncias/<desfile>/<autor>/<uid> = true
-   O visitante recebe um número anônimo do Firebase (sem nome e sem e-mail). Quem aprova entra com e-mail e senha em #/aprovar. */
+   O visitante recebe um número anônimo do Firebase (sem nome e sem e-mail). 
+   A aprovação é feita por e-mail: tools/email_comentarios (Apps Script e regras do banco). */
 (() => {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const EU = "publico.eu", DONO = "publico.dono", PEND = "publico.enviados";
+  const EU = "publico.eu", PEND = "publico.enviados";
   const le = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
   const grava = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
   let cfg = null;
@@ -126,85 +127,19 @@
     };
   }
 
-  /* regras do banco: as do quiz (salas) continuam iguais; o resto só abre o necessário */
-  const regras = uid => JSON.stringify({ rules: {
-    ".read": false, ".write": false,
-    salas: { $sala: { ".read": true, ".write": true, ".validate": "$sala.matches(/^[A-Z]{4}$/)" } },
-    estrelas: { $d: { ".read": true, ".validate": "$d.matches(/^[a-z0-9-]+_[a-z0-9-]+$/) && $d.length <= 80",
-      $u: { ".write": "auth != null && auth.uid === $u", ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 5 && newData.val() % 1 === 0" } } },
-    comentarios: { $d: { ".read": true, $u: { ".write": `auth != null && (auth.uid === '${uid}' || (auth.uid === $u && !newData.exists()))`, ".validate": "newData.hasChildren(['n', 't', 'e', 'q'])" } } },
-    pendentes: { ".read": `auth != null && auth.uid === '${uid}'`, $id: {
-      ".write": `auth != null && (auth.uid === '${uid}' || $id === newData.child('d').val() + '__' + auth.uid)`,
-      ".validate": "newData.hasChildren(['d', 'n', 't', 'e', 'q'])",
-      d: { ".validate": "newData.isString() && newData.val().matches(/^[a-z0-9-]+_[a-z0-9-]+$/) && newData.val().length <= 80" },
-      n: { ".validate": "newData.isString() && newData.val().length >= 2 && newData.val().length <= 30" },
-      t: { ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 600" },
-      e: { ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 5 && newData.val() % 1 === 0" },
-      q: { ".validate": "newData.val() === now" }, $outro: { ".validate": false } } },
-    denuncias: { ".read": `auth != null && auth.uid === '${uid}'`, $d: { $autor: {
-      ".write": `auth != null && auth.uid === '${uid}' && !newData.exists()`,
-      $u: { ".write": "auth != null && auth.uid === $u && newData.exists()", ".validate": "newData.val() === true && root.child('comentarios').child($d).child($autor).exists()" } } } }
-  } }, null, 2);
-
-  /* tela de quem aprova: #/aprovar (sem link no site) */
-  async function aprovar(el, nomeDe) {
-    const cab = `<section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a></div><div class="tit-id"><div><h1>Comentários</h1></div></div></section>`;
-    let quem = null;
-    try { quem = await entra(DONO); } catch (e) { el.innerHTML = `${cab}<p class="empty">Sem conexão com o servidor. Tente de novo.</p>`; return; }
-    if (!quem) {
-      el.innerHTML = `${cab}<form class="co-f co-login"><p class="co-tit">Área de quem aprova</p>
-        <input name="email" type="email" placeholder="E-mail" aria-label="E-mail" autocomplete="username" required>
-        <input name="senha" type="password" placeholder="Senha" aria-label="Senha" autocomplete="current-password" required>
-        <button class="pill solid" type="submit">Entrar</button><p class="co-msg" role="status"></p></form>`;
-      el.querySelector("form").onsubmit = async ev => {
-        ev.preventDefault(); const f = ev.target, msg = f.querySelector(".co-msg"); msg.textContent = "Entrando…";
-        try { await entra(DONO, c => posta(`https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=${c.apiKey}`, { email: f.email.value.trim(), password: f.senha.value, returnSecureToken: true })); aprovar(el, nomeDe); }
-        catch (e) { msg.textContent = !e.status ? "Sem conexão com o servidor." : /OPERATION_NOT_ALLOWED|PASSWORD_LOGIN_DISABLED|CONFIGURATION_NOT_FOUND/.test(e.message) ? "O login por e-mail e senha ainda não foi ativado no Firebase." : /TOO_MANY/.test(e.message) ? "Muitas tentativas. Espere alguns minutos." : "E-mail ou senha incorretos."; }
-      };
-      return;
+  /* links do e-mail de aprovação: #/aprovar/<id>/<chave>/<sim|nao>. A chave só vale para aquele comentário;
+     quem aplica a decisão é o script do e-mail (tools/email_comentarios), em até 10 minutos */
+  async function decidir(el, id, k, a) {
+    const cab = t => `<section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a></div><div class="tit-id"><div><h1>${t}</h1></div></div></section>`;
+    if (!id || !k || !["sim", "nao"].includes(a)) { el.innerHTML = `${cab("Link incompleto")}<p class="empty">Abra de novo pelo botão do e-mail.</p>`; return; }
+    const den = id.startsWith("den__"), [d] = id.replace(/^den__/, "").split("__");
+    const volta = `<p><a class="pill" href="#/${esc(d.replace("_", "/"))}/publico">Ver o desfile</a></p>`;
+    try {
+      await db("PUT", `decisoes/${encodeURIComponent(id)}`, { k, a });
+      el.innerHTML = `${cab(den ? (a === "sim" ? "Comentário mantido" : "Comentário apagado") : a === "sim" ? "Comentário aprovado" : "Comentário recusado")}<p>${a === "sim" && !den ? "Ele aparece no site em até 10 minutos." : a === "nao" && den ? "Ele sai do site em até 10 minutos." : "Não precisa fazer mais nada."}</p>${volta}`;
+    } catch (e) {
+      el.innerHTML = `${cab("Não deu certo")}<p class="empty">${e.status === 401 || e.status === 403 ? "Este comentário já foi resolvido ou o link é antigo." : "Sem conexão com o servidor. Tente de novo."}</p>${volta}`;
     }
-    const sair = `<p><button type="button" class="pill" data-sair>Sair</button></p>`;
-    const ligaSair = () => { el.querySelector("[data-sair]").onclick = () => { grava(DONO, null); delete vivo[DONO]; aprovar(el, nomeDe); }; };
-    let pend, den;
-    try { [pend, den] = await Promise.all([db("GET", "pendentes", undefined, quem.tk), db("GET", "denuncias", undefined, quem.tk)]); }
-    catch (e) {
-      if (e.status !== 401 && e.status !== 403) { el.innerHTML = `${cab}<p class="empty">Sem conexão com o servidor. Tente de novo.</p>${sair}`; ligaSair(); return; }
-      el.innerHTML = `${cab}<div class="co-f"><p class="co-tit">Falta um passo</p><p class="co-aviso">Copie as regras abaixo e cole no Firebase, em Realtime Database › Regras, no lugar do que estiver lá. Depois toque em Publicar e volte aqui.</p>
-        <textarea rows="10" readonly aria-label="Regras do Firebase">${esc(regras(quem.uid))}</textarea>
-        <button type="button" class="pill solid" data-copia>Copiar regras</button><button type="button" class="pill" data-denovo>Já publiquei</button></div>${sair}`;
-      ligaSair();
-      el.querySelector("[data-denovo]").onclick = () => aprovar(el, nomeDe);
-      el.querySelector("[data-copia]").onclick = ev => { const ta = el.querySelector("textarea"), ok = () => { ev.target.textContent = "Copiado"; };
-        (navigator.clipboard ? navigator.clipboard.writeText(ta.value) : Promise.reject()).then(ok).catch(() => { ta.select(); try { document.execCommand("copy") && ok(); } catch (e) {} }); };
-      return;
-    }
-    const fila = Object.entries(pend || {}).sort((a, b) => a[1].q - b[1].q);
-    const reps = (await Promise.all(Object.entries(den || {}).flatMap(([d, as]) => Object.entries(as).map(async ([u, qs]) => ({ d, u, n: Object.keys(qs).length, c: await db("GET", `comentarios/${d}/${u}`).catch(() => null) }))))).filter(r => r.c);
-    const nomes = Object.fromEntries(await Promise.all([...new Set([...fila.map(([, c]) => c.d), ...reps.map(r => r.d)])].map(async d => [d, await nomeDe(d).catch(() => d)])));
-    const alvo = d => `<a href="#/${esc(d.replace("_", "/"))}/publico">${esc(nomes[d])}</a>`;
-    const cartao = (c, d, extra, botoes, dados) => `<article class="co-i" ${dados}><div><b>${esc(c.n)}</b>${estrelas(c.e || 0)}</div><small>${alvo(d)} · ${dia(c.q)}${extra}</small><p>${esc(c.t)}</p><div class="co-bt">${botoes}</div></article>`;
-    el.innerHTML = `${cab}
-      <div class="sec-head"><h2>Para aprovar (${fila.length})</h2></div>
-      ${fila.map(([id, c]) => cartao(c, c.d, "", `<button type="button" class="pill solid" data-ap="sim">Aprovar</button><button type="button" class="pill" data-ap="nao">Recusar</button>`, `data-id="${esc(id)}"`)).join("") || `<p class="empty">Nenhum comentário esperando.</p>`}
-      <div class="sec-head"><h2>Denunciados (${reps.length})</h2></div>
-      ${reps.map(r => cartao(r.c, r.d, ` · ${r.n} denúncia${r.n === 1 ? "" : "s"}`, `<button type="button" class="pill solid" data-ap="fica">Manter</button><button type="button" class="pill" data-ap="tira">Apagar</button>`, `data-d="${esc(r.d)}" data-u="${esc(r.u)}"`)).join("") || `<p class="empty">Nenhuma denúncia.</p>`}${sair}`;
-    ligaSair();
-    el.querySelectorAll("[data-ap]").forEach(b => { b.onclick = async () => {
-      const art = b.closest(".co-i"), bs = art.querySelectorAll("button"), que = b.dataset.ap; bs.forEach(x => { x.disabled = true; });
-      try {
-        const q = await entra(DONO); let m;
-        if (art.dataset.id) {
-          const id = art.dataset.id, c = pend[id], u = id.slice(c.d.length + 2);
-          m = { [`pendentes/${id}`]: null };
-          if (que === "sim") m[`comentarios/${c.d}/${u}`] = { n: c.n, t: c.t, e: c.e, q: c.q };
-        } else {
-          const { d, u } = art.dataset; m = { [`denuncias/${d}/${u}`]: null };
-          if (que === "tira") m[`comentarios/${d}/${u}`] = null;
-        }
-        await db("PATCH", "", m, q.tk);
-        art.innerHTML = `<p class="co-aviso">${{ sim: "Aprovado: já aparece no site.", nao: "Recusado.", fica: "Mantido no site.", tira: "Apagado do site." }[que]}</p>`;
-      } catch (e) { bs.forEach(x => { x.disabled = false; }); alert("Não deu certo. Tente de novo."); }
-    }; });
   }
-  window.Publico = { votos, painel, aprovar, regras };
+  window.Publico = { votos, painel, decidir };
 })();

@@ -1505,9 +1505,12 @@ html,body{overflow-x:clip}
 .bs-mais{border:0;background:none;color:var(--ink);font:inherit;font-size:.88rem;font-weight:600;padding:12px 0;text-decoration:underline;text-underline-offset:3px}
 
 /* aba "Por trás do enredo" */
+.an-chama{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:68ch;margin:0 0 20px;padding:13px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper);color:var(--ink);text-decoration:none}
+.an-chama b{display:block}.an-chama small{color:var(--muted);font-size:.84rem}
+.an-chama::after{content:"";flex:none;width:8px;height:8px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg)}
 .an-av{margin:0 0 20px;color:var(--muted);font-size:.86rem;line-height:1.5}
 .an h3{font-family:var(--serif);font-size:1.18rem;margin:26px 0 8px}
-.an .reading p{margin:0 0 12px}
+.an .reading p{margin:0 0 12px;padding:0}
 .an-l{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .an-l li{border-left:3px solid var(--sc1,#0e8a4f);padding:2px 0 2px 14px;line-height:1.55}
 .an-l b{display:block;margin-bottom:2px}
@@ -1530,4 +1533,3 @@ html,body{overflow-x:clip}
 .co-i>div{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .co-i b{overflow-wrap:anywhere}
 .co-lk{border:0;background:none;color:var(--muted);font:inherit;font-size:.82rem;padding:8px 0;min-height:36px;cursor:pointer}
-.co-i .co-bt{justify-content:flex-start;margin-top:10px}.co-bt .pill{flex:1;justify-content:center;text-align:center}
