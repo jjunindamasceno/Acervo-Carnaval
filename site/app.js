@@ -1715,7 +1715,7 @@ async function ligarStreaming(el, idx, fotos) {
   };
 }
 /* imagem do dia do ranking de streaming (1080×1920): fundo branco, título, lista com escudos e a data no rodapé */
-async function desenhaStreaming({ l, datas, hoje, ano, onde, fotos }) {
+async function desenhaStreaming({ l, datas, ano, onde, fotos }) {
   const W = 1080, H = 1920, CX = W / 2, M = 90, cv = document.createElement("canvas"); cv.width = W; cv.height = H; const x = cv.getContext("2d");
   const NUM = '"Outfit num", Inter, system-ui, sans-serif', SER = '"J reto", Fraunces, Georgia, serif', SAN = "Inter, system-ui, sans-serif", TINTA = "#1b1914", CINZA = "#7d776e";
   await Promise.all(['500 40px "Outfit num"', '700 40px "Outfit num"', "700 38px Fraunces", "500 38px Fraunces", "500 27px Inter"].map(z => document.fonts.load(z, "Aaç1").catch(() => {})));
@@ -1731,7 +1731,7 @@ async function desenhaStreaming({ l, datas, hoje, ano, onde, fotos }) {
     if (im) { const k = Math.min(p * .7 / im.width, p * .7 / im.height); x.drawImage(im, M + 106 - im.width * k / 2, cy - im.height * k / 2, im.width * k, im.height * k); }
     const w = txt(r.t.toLocaleString("pt-BR"), W - M, by, `700 ${z}px ${NUM}`, TINTA, "right"); txt(curto(r.e), tx, by, `500 ${z}px ${NUM}`, TINTA, "left", W - M - tx - w - 24); });
   /* rodapé: onde foi ouvido, o dia e a marca */
-  txt(`${datas.map(q => q[0]).join(" e ")} · ${hoje.split("-").reverse().join("/")}`, CX, H - 222, `500 30px ${NUM}`, CINZA, "center");
+  txt(new Set(datas.map(q => q[1])).size > 1 ? datas.map(q => q.join(" em ")).join(" · ") : `${datas.map(q => q[0]).join(" e ")} · ${datas[0][1]}`, CX, H - 222, `500 30px ${NUM}`, CINZA, "center");
   x.font = `700 38px ${SER}`; const wA = x.measureText("Acervo ").width; x.font = `500 38px ${SER}`; const mx = CX - (70 + wA + x.measureText("Carnaval").width) / 2, fy = H - 160;
   if (logo) { x.save(); x.beginPath(); x.roundRect(mx, fy, 52, 52, 11); x.clip(); x.drawImage(logo, mx, fy, 52, 52); x.restore(); }
   txt("Acervo ", mx + 70, fy + 39, `700 38px ${SER}`, TINTA); txt("Carnaval", mx + 70 + wA, fy + 39, `500 38px ${SER}`, TINTA);
