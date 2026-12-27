@@ -1,9 +1,10 @@
 name: Notícias do dia
-# Segunda, quarta e sábado de manhã junta as manchetes de carnaval (feeds RSS públicos: título, fonte, data e link
+# Todo dia junta as manchetes de carnaval (feeds RSS públicos: título, fonte, data e link
 # para a notícia original) em site/data/noticias.json e republica o site.
 on:
   schedule:
-    - cron: "0 16 * * *"   # todos os dias, 13h em Brasília
+    - cron: "37 12 * * *"   # todos os dias, 9h37 em Brasília (o GitHub costuma atrasar algumas horas)
+    - cron: "7 16 * * *"    # e de novo às 13h07
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,6 +19,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Coletar manchetes
+        shell: bash   # com pipefail: se o coletor falhar, a rotina falha e o GitHub avisa por e-mail
         run: python3 tools/noticias.py site | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Gravar e publicar
         env:

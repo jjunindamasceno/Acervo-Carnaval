@@ -3545,7 +3545,6 @@ function pPorTras(e) {
   const d = e.analise, a = d && d.enredos[`${year}/${e.slug}`];
   if (!a) return `<div class="sec-head"><h2>Por trás do enredo</h2></div><p class="empty">${e.temAnalise ? "Não foi possível carregar agora. Tente de novo com internet." : "Ainda não há leitura crítica deste enredo."}</p>`;
   const lista = (tit, l, acervo) => l && l.length ? `<h3>${tit}</h3><ul class="an-l">${l.map(([t, x, c]) => `<li><b>${esc(t)}</b>${esc(x)}${c || acervo ? `<small>${esc(c || acervo)}</small>` : ""}</li>`).join("")}</ul>` : "";
-  const temTexto = e.sinopse.length || e.justificativa.length || e.historico.length;
   const soResumo = a.resumo || [];
   const obra = i => { const o = d.obras[i];
     return `${esc(o.autorAbnt)}. <a href="#/academia/${esc(i)}"><em>${esc(o.titulo.replace(/[.\s]+$/, ""))}</em></a>. ${esc(o.tipo)}${o.ano ? `, ${o.ano}` : ""}.${soResumo.includes(i) ? " Consultado pelo resumo." : ""}${o.url ? ` <a href="${esc(o.url)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}`; };
@@ -3553,17 +3552,17 @@ function pPorTras(e) {
   if (c) return `<div class="an an-c"><div class="sec-head"><h2>Por trás do enredo</h2></div>
   <p class="an-abre">${esc(c.abre)}</p>
   ${c.partes.map(([t, ...ps]) => `<h3>${esc(t)}</h3>${ps.map(p => `<p>${esc(p)}</p>`).join("")}`).join("")}
-  <h3>Olhar de jurado</h3><div class="an-j"><p><b>O que convence</b>${esc(c.forte)}</p><p><b>O que preocupa</b>${esc(c.atencao)}</p></div>
-  <p class="an-perg">${esc(c.pergunta)}</p>
-  ${lista("O que dizem as pesquisas", [...a.naoConta, ...a.repare])}
+  <h3>Olhar de jurado</h3><div class="an-j"><p><b>Pontos positivos</b>${esc(c.forte)}</p><p><b>Pontos de atenção</b>${esc(c.atencao)}</p></div>
+  ${c.frase ? `<p class="an-frase">${esc(c.frase)}</p>` : ""}
+  ${lista("Curiosidades das pesquisas", [...a.naoConta, ...a.repare])}
   <p class="an-av">Leitura crítica do Acervo Carnaval. Não é texto da escola nem avaliação oficial.</p>
   ${a.fontes.length ? fonteDobra(a.fontes.map(obra).join("<br><br>")) : ""}</div>`;
   return `<div class="an"><div class="sec-head"><h2>Por trás do enredo</h2></div>
   <p class="an-av">${a.fontes.length ? "Leitura crítica do Acervo Carnaval, feita com base em pesquisas acadêmicas. Não é um texto da escola." : "Leitura do Acervo Carnaval, feita a partir do texto da escola. Ainda não encontramos pesquisa acadêmica sobre este desfile."}</p>
   <h3>O recorte</h3><div class="reading"><p>${esc(a.recorte)}</p></div>
-  ${lista(temTexto ? "O que a sinopse não conta" : "O que está por trás", a.naoConta)}
-  ${lista("Repare no texto da escola", a.repare)}
-  ${lista("Para discutir", a.discutir, a.fontes.length ? "Pergunta do Acervo, não das fontes" : "")}
+  ${lista("Curiosidades", a.naoConta)}
+  ${lista("Detalhes do enredo", a.repare)}
+  ${a.frase ? `<p class="an-frase">${esc(a.frase)}</p>` : ""}
   ${fonteDobra(a.fontes.length ? a.fontes.map(obra).join("<br><br>") : `Texto oficial da escola, reunido neste acervo. <a href="#/${year}/${esc(e.slug)}/${e.sinopse.length || !e.justificativa.length ? "sinopse" : "justificativa"}">Ler o texto</a>.`)}</div>`;
 }
 function card(e, c, kind, i) {

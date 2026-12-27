@@ -106,7 +106,7 @@ def escolas():
                     continue
                 escudo = ""
                 for y in sorted(imgs, key=lambda y: y[-4:] if y[-4:].isdigit() else "0", reverse=True):
-                    if y.startswith("sp") == sp and (imgs[y].get(e["slug"]) or {}).get("escudo"):
+                    if isinstance(imgs[y], dict) and y.startswith("sp") == sp and (imgs[y].get(e["slug"]) or {}).get("escudo"):
                         escudo = imgs[y][e["slug"]]["escudo"]; break
                 out[k] = {"nome": e["nome"], "ano": x, "escudo": escudo, "cores": (e.get("cores") or [])[:2],
                           "rx": re.compile(r"(?<![\w-])(" + "|".join(re.escape(sem_acento(n)) for n in {e["nome"], *APELIDOS.get(k, [])}) + r")(?![\w-])")}

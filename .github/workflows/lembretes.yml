@@ -17,4 +17,5 @@ jobs:
         env:
           ONESIGNAL_APP_ID: ${{ vars.ONESIGNAL_APP_ID }}
           ONESIGNAL_REST_KEY: ${{ secrets.ONESIGNAL_REST_KEY }}
+        shell: bash
         run: python3 tools/lembretes.py enviar | tee -a "$GITHUB_STEP_SUMMARY"
