@@ -3062,7 +3062,7 @@ function simulacaoAoVivo(apu, idx) {
 
 /* ---------- escola ---------- */
 const TABS = [
-  ["sinopse", "Sinopse"], ["justificativa", "Justificativa"], ["alas", "Alas"], ["alegorias", "Alegorias"],
+  ["sinopse", "Sinopse"], ["justificativa", "Justificativa"], ["por-tras", "Por trás do enredo"], ["alas", "Alas"], ["alegorias", "Alegorias"],
   ["roteiro", "Roteiro"], ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
 ];
 /* Escudo no topo do desfile (dados de tools/escudos_disco.py):
@@ -3097,14 +3097,18 @@ function versosLetra(letra) {
 }
 async function renderSchool(slug, tab, item) {
   if (!GLOBOPLAY) GLOBOPLAY = await getJSON("data/globoplay.json").catch(() => ({}));
-  const [e, links, imgs, audio, jurados, ix, classif, escK] = await Promise.all([
+  const [e, links, imgs, audio, jurados, ix, classif, escK, anK] = await Promise.all([
     getDesfile(year, slug), getJSON("data/links.json"), getJSON("data/imagens.json"),
     getJSON(`data/${year}/audio.json`).catch(() => ({})),
     getJSON(`data/${year}/jurados.json`).catch(() => null),
     getJSON(`data/${year}/index.json`),
     getJSON(`data/${year}/classificacao.json`).catch(() => ({})),
     getJSON("data/escudo-k.json").catch(() => ({})),
+    getJSON("data/analises-k.json").catch(() => []),
   ]);
+  /* "Por trás do enredo": só nos desfiles que têm leitura feita a partir de pesquisa acadêmica */
+  e.temAnalise = anK.includes(`${year}/${slug}`);
+  if (tab === "por-tras") e.analise = e.temAnalise ? await getJSON("data/analises.json").catch(() => null) : null;
   const hist = await getJSON(`data/historico-${cidadeDoAno().slug}.json`).catch(() => ({}));
   e.audio = audio[slug] || {};
   /* narrações guardadas nas releases do GitHub: se houver espelho com tipo audio/mpeg (melhor no iPhone), usa ele */
@@ -3150,10 +3154,10 @@ async function renderSchool(slug, tab, item) {
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
   const breve = (e.web && e.web.breve) || [];
-  $("#tabs").innerHTML = TABS.filter(([k]) => k === "roteiro" ? !!(e.roteiroTexto && e.roteiroTexto.length && !e.fantasias.length) : !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
+  $("#tabs").innerHTML = TABS.filter(([k]) => k === "por-tras" ? e.temAnalise : k === "roteiro" ? !!(e.roteiroTexto && e.roteiroTexto.length && !e.fantasias.length) : !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
   const on = $("#tabs .on"), tb = $("#tabs"); if (on) tb.scrollLeft = on.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;  /* só rola a barra de lado; scrollIntoView descia a página até as abas */
   const panel = $("#panel");
-  const R = { sinopse: pSinopse, justificativa: pJust, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: x => x.roteiro && x.roteiro.length ? pRoteiro(x) : pRoteiroTexto(x), ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
+  const R = { sinopse: pSinopse, justificativa: pJust, "por-tras": pPorTras, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: x => x.roteiro && x.roteiro.length ? pRoteiro(x) : pRoteiroTexto(x), ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
   panel.innerHTML = breve.includes(tab) ? pBreve(e, tab) : R(e, tab);
   wirePanel(e, tab, panel);
   if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
@@ -3510,6 +3514,23 @@ function pJust(e) {
   <div class="sec-head"><h2>Justificativa do enredo</h2>${listenBtn("justificativa", "Ouvir justificativa")}</div>
   <div class="reading" data-read="justificativa" data-title="Justificativa · ${esc(e.nome)}">${e.justificativa.length ? toPara(e.justificativa, "clickable") : `<p class="empty">Não identificada automaticamente. Consulte o PDF.</p>`}</div>
   ${source(e, e.paginas.justificativa, "justificativa")}${e.justificativa.length ? citarHTML(e, e.paginas.justificativa, "justificativa", "Justificativa") : ""}`;
+}
+/* leitura crítica do Acervo: data/analises.json (conferido por tools/analises.py) */
+function pPorTras(e) {
+  const d = e.analise, a = d && d.enredos[`${year}/${e.slug}`];
+  if (!a) return `<div class="sec-head"><h2>Por trás do enredo</h2></div><p class="empty">${e.temAnalise ? "Não foi possível carregar agora. Tente de novo com internet." : "Ainda não há leitura crítica deste enredo."}</p>`;
+  const lista = (tit, l, acervo) => l && l.length ? `<h3>${tit}</h3><ul class="an-l">${l.map(([t, x, c]) => `<li><b>${esc(t)}</b>${esc(x)}<small>${esc(c || acervo)}</small></li>`).join("")}</ul>` : "";
+  const temTexto = e.sinopse.length || e.justificativa.length || e.historico.length;
+  const soResumo = a.resumo || [];
+  const obra = i => { const o = d.obras[i];
+    return `${esc(o.autorAbnt)}. <a href="#/academia/${esc(i)}"><em>${esc(o.titulo.replace(/[.\s]+$/, ""))}</em></a>. ${esc(o.tipo)}${o.ano ? `, ${o.ano}` : ""}.${soResumo.includes(i) ? " Consultado pelo resumo." : ""}${o.url ? ` <a href="${esc(o.url)}" target="_blank" rel="noopener">Abrir original</a>.` : ""}`; };
+  return `<div class="an"><div class="sec-head"><h2>Por trás do enredo</h2></div>
+  <p class="an-av">Leitura crítica do Acervo Carnaval, feita com base em pesquisas acadêmicas. Não é um texto da escola.</p>
+  <h3>O recorte</h3><div class="reading"><p>${esc(a.recorte)}</p></div>
+  ${lista(temTexto ? "O que a sinopse não conta" : "O que está por trás", a.naoConta)}
+  ${lista("Repare no texto da escola", a.repare)}
+  ${lista("Para discutir", a.discutir, "Pergunta do Acervo, não das fontes")}
+  ${fonteDobra(a.fontes.map(obra).join("<br><br>"))}</div>`;
 }
 function card(e, c, kind, i) {
   const id = `${kind}-${i}`;

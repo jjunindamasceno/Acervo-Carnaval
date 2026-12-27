@@ -1503,3 +1503,12 @@ html,body{overflow-x:clip}
 .search-results a{display:block;padding:11px 0;text-decoration:none;border-bottom:1px solid var(--line);line-height:1.35}
 .search-results a strong{font-weight:600}.search-results a small{margin-top:2px;font-size:.84rem}.search-results .bs-tr{font-style:italic}
 .bs-mais{border:0;background:none;color:var(--ink);font:inherit;font-size:.88rem;font-weight:600;padding:12px 0;text-decoration:underline;text-underline-offset:3px}
+
+/* aba "Por trás do enredo" */
+.an-av{margin:0 0 20px;color:var(--muted);font-size:.86rem;line-height:1.5}
+.an h3{font-family:var(--serif);font-size:1.18rem;margin:26px 0 8px}
+.an .reading p{margin:0 0 12px}
+.an-l{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.an-l li{border-left:3px solid var(--sc1,#0e8a4f);padding:2px 0 2px 14px;line-height:1.55}
+.an-l b{display:block;margin-bottom:2px}
+.an-l small{display:block;color:var(--muted);margin-top:4px}
