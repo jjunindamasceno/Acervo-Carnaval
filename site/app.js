@@ -308,8 +308,21 @@ function lembretesHTML(chaves, idxs, prox) {
   const op = [["Rio de Janeiro", String(prox), "lembretes-rio.ics"], ["São Paulo", `sp-${prox}`, "lembretes-sp.ics"]].filter(([, k]) => estreia(k));
   if (!op.length) return "";
   return `<div class="cd-lembrete"><p><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><b>Lembretes no calendário</b></p>
-    <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" data-ics>${n}<small>${estreia(k)}</small></a>`).join("")}</div></div>`;
+    <div class="cd-cid">${op.map(([n, k, f]) => `<a href="${f}" data-ics>${n}<small>${estreia(k)}</small></a>`).join("")}</div>${ehIOS() ? `<button type="button" class="cd-wid" data-widget>Colocar a contagem na tela do iPhone</button>` : ""}</div>`;
 }
+/* widget: site nenhum pode criar um widget na tela inicial; no iPhone, o app gratuito Scriptable roda o nosso código (widget/scriptable.js) */
+document.addEventListener("click", async ev => {
+  if (ev.target.closest("[data-widget]")) {
+    fetch("widget/scriptable.js").then(r => r.ok ? r.text() : "").then(t => { codigoWidget = t; }).catch(() => {});
+    albJanela(`<div class="wid"><h3>Contagem na tela do iPhone</h3><p>O widget usa o Scriptable, um aplicativo gratuito da App Store.</p><ol>
+      <li>Instale o <b>Scriptable</b>.</li><li>Toque em <b>Copiar o código</b>, aqui embaixo.</li><li>No Scriptable, toque em <b>+</b>, cole o código e toque em <b>Done</b>.</li>
+      <li>Na tela inicial, segure o dedo num espaço vazio, toque em <b>Editar</b> e em <b>Adicionar Widget</b>, e escolha o <b>Scriptable</b> no tamanho pequeno ou médio.</li>
+      <li>Segure o widget, toque em <b>Editar Widget</b> e escolha o script que você colou. Em <b>Parameter</b>, escreva <b>RJ</b> ou <b>SP</b>.</li></ol>
+      <button type="button" class="pill solid" data-widget-copia>Copiar o código</button></div>`); return; }
+  const b = ev.target.closest("[data-widget-copia]"); if (!b) return;
+  try { if (!codigoWidget) codigoWidget = await (await fetch("widget/scriptable.js")).text(); await navigator.clipboard.writeText(codigoWidget); b.textContent = "Código copiado"; }
+  catch (e) { b.textContent = "Não copiou. Tente de novo"; } });
+let codigoWidget = "";
 let cdCidades = [];
 /* bloco da tela inicial: conta até o primeiro desfile do Grupo Especial (Rio e São Paulo); as datas das outras divisões ficam só nas páginas delas */
 async function contagemInicio(anos) {
@@ -1430,7 +1443,7 @@ const FORM_ACADEMIA = "https://tally.so/r/rDKKPl";
 const COR_ACAD = "#6b4fa0";
 const ICO_EXT = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>`;
 const ICO_COPIA = `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>`;
-const nivelCurso = (w) => ({ D: "Doutorado", G: "Graduação", A: "" }[w.nivel] ?? "Mestrado");
+const nivelCurso = (w) => /especializa/.test(w.tipo || "") ? "Especialização" : ({ D: "Doutorado", G: "Graduação", A: "" }[w.nivel] ?? "Mestrado");
 const TIPO_ABNT = { D: "Tese", G: "Trabalho de Conclusão de Curso", M: "Dissertação" };
 
 async function renderAcademia() {
