@@ -138,6 +138,7 @@ async function route() {
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
     else if (parts[0] === "meus-dados") { await renderLanding(anos); const b = document.querySelector(".foot-dados"); if (b) { b.open = true; b.scrollIntoView(); } }
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
+    else if (parts[0] === "aprovar") await renderAprovar();
     else if (parts[0] === "noticias") await renderNoticias(parts[1]);
     else if (parts[1] === "ao-vivo" && anos.includes(parts[0])) await renderYear(true);
     else if (parts[1] === "jurado" && anos.includes(parts[0])) await renderJurado(parts[2] === "parcial");
@@ -1164,7 +1165,7 @@ function meusDadosHTML() {
     return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : a.startsWith("prata") ? " (Série Prata)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
   const palp = chaves.some(k => k.startsWith("aa.palpite"));
   const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor.</p>
+  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor. A exceção são as estrelas e os comentários que você enviar na aba Público de um desfile.</p>
     <ul class="md-lista">
       <li>Minha escola: <b>${m && m.n ? esc(m.n) : "nenhuma"}</b></li>
       <li>Meu álbum: <b>${album}</b> desfile${album === 1 ? "" : "s"} visto${album === 1 ? "" : "s"}</li>
@@ -3063,7 +3064,7 @@ function simulacaoAoVivo(apu, idx) {
 /* ---------- escola ---------- */
 const TABS = [
   ["sinopse", "Sinopse"], ["justificativa", "Justificativa"], ["por-tras", "Por trás do enredo"], ["alas", "Alas"], ["alegorias", "Alegorias"],
-  ["roteiro", "Roteiro"], ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"],
+  ["roteiro", "Roteiro"], ["samba", "Samba"], ["casais", "Casais & Comissão"], ["ficha", "Ficha técnica"], ["pesquisa", "Pesquisa"], ["jurados", "Jurados"], ["publico", "Público"],
 ];
 /* Escudo no topo do desfile (dados de tools/escudos_disco.py):
    livre  = desenho com contorno fechado (redondo ou de escudo): recortado, sem disco; se a borda ou o
@@ -3154,12 +3155,13 @@ async function renderSchool(slug, tab, item) {
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
   const breve = (e.web && e.web.breve) || [];
-  $("#tabs").innerHTML = TABS.filter(([k]) => k === "por-tras" ? e.temAnalise : k === "roteiro" ? !!(e.roteiroTexto && e.roteiroTexto.length && !e.fantasias.length) : !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
+  $("#tabs").innerHTML = TABS.filter(([k]) => k === "por-tras" ? e.temAnalise : k === "publico" ? tab === k || PUB_ON : k === "roteiro" ? !!(e.roteiroTexto && e.roteiroTexto.length && !e.fantasias.length) : !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
   const on = $("#tabs .on"), tb = $("#tabs"); if (on) tb.scrollLeft = on.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;  /* só rola a barra de lado; scrollIntoView descia a página até as abas */
   const panel = $("#panel");
-  const R = { sinopse: pSinopse, justificativa: pJust, "por-tras": pPorTras, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: x => x.roteiro && x.roteiro.length ? pRoteiro(x) : pRoteiroTexto(x), ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados }[tab] || pSinopse;
+  const R = { sinopse: pSinopse, justificativa: pJust, "por-tras": pPorTras, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: x => x.roteiro && x.roteiro.length ? pRoteiro(x) : pRoteiroTexto(x), ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados, publico: () => "" }[tab] || pSinopse;
   panel.innerHTML = breve.includes(tab) ? pBreve(e, tab) : R(e, tab);
   wirePanel(e, tab, panel);
+  ligaPublico(e, slug, tab, panel);
   if (same && !item) window.scrollTo({ top: panel.getBoundingClientRect().top + scrollY - 140 });
   if (item) { const el = document.getElementById(item); el && setTimeout(() => el.scrollIntoView({ behavior: "smooth" }), 60); }
   tts.attachView(e);
@@ -3514,6 +3516,28 @@ function pJust(e) {
   <div class="sec-head"><h2>Justificativa do enredo</h2>${listenBtn("justificativa", "Ouvir justificativa")}</div>
   <div class="reading" data-read="justificativa" data-title="Justificativa · ${esc(e.nome)}">${e.justificativa.length ? toPara(e.justificativa, "clickable") : `<p class="empty">Não identificada automaticamente. Consulte o PDF.</p>`}</div>
   ${source(e, e.paginas.justificativa, "justificativa")}${e.justificativa.length ? citarHTML(e, e.paginas.justificativa, "justificativa", "Justificativa") : ""}`;
+}
+/* estrelas e comentários (site/publico.js): a aba só aparece se o banco responder e se o desfile já aconteceu */
+let PUB_ON = false, pubScript = null;
+const carregaPublico = () => pubScript ||= new Promise((ok, no) => { const s = document.createElement("script"); s.src = "publico.js"; s.onload = () => ok(window.Publico); s.onerror = () => { pubScript = null; no(new Error("publico.js")); }; document.head.append(s); });
+async function ligaPublico(e, slug, tab, panel) {
+  const d = `${year}_${slug}`, rota = `#/${year}/${slug}/publico`, jaFoi = +anoNum(year) <= ANO_ATUAL && !(e.web && e.web.previa);
+  const some = () => { const a = $("#tabs [data-publico]") || [...document.querySelectorAll("#tabs a")].find(x => x.getAttribute("href") === rota); if (a && tab !== "publico") a.remove(); };
+  try {
+    if (!jaFoi) { some(); if (tab === "publico") panel.innerHTML = `<div class="sec-head"><h2>Público</h2></div><p class="empty">As avaliações abrem depois do desfile.</p>`; return; }
+    const P = await carregaPublico();
+    if (tab === "publico") { const el = document.createElement("div"); el.innerHTML = `<p class="empty">Carregando…</p>`; panel.replaceChildren(el); await P.painel(el, d); return; }
+    const vs = await P.votos(d), raiz = $("#schoolRoot");
+    PUB_ON = !!vs;
+    if (!raiz || raiz.dataset.slug !== `${d.replace("_", "/")}`) return;
+    if (!vs) { some(); return; }
+    if (![...document.querySelectorAll("#tabs a")].some(x => x.getAttribute("href") === rota)) $("#tabs").insertAdjacentHTML("beforeend", `<a href="${rota}">Público</a>`);
+  } catch (err) { if (tab === "publico") panel.innerHTML = `<div class="sec-head"><h2>Público</h2></div><p class="empty">As estrelas e os comentários não estão disponíveis agora.</p>`; else some(); }
+}
+async function renderAprovar() {
+  clearSchoolColors(); document.title = "Comentários · Acervo Carnaval"; app.innerHTML = `<div id="aprova"></div>`; window.scrollTo(0, 0);
+  const P = await carregaPublico();
+  await P.aprovar($("#aprova"), async d => { const [a, s] = d.split("_"), x = (await getJSON(`data/${a}/index.json`)).noites.flatMap(n => n.escolas).find(x => x.slug === s); return `${x ? x.nome : s} ${anoNum(a)}`; });
 }
 /* leitura crítica do Acervo: data/analises.json (conferido por tools/analises.py) */
 function pPorTras(e) {
