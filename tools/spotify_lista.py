@@ -11,8 +11,8 @@ Uso: LISTA="texto" python3 tools/spotify_lista.py [site]      (ou o texto pela e
 import json, os, re, sys, unicodedata
 from datetime import datetime, timedelta, timezone
 
-SERIES = {"rj": "2027", "ouro": "ouro-2027", "sp": "sp-2027", "sp-a1": "sp-a1-2027", "sp-a2": "sp-a2-2027"}
-ALBUNS = [["rj"], ["ouro"], ["sp", "sp-a1", "sp-a2"]]
+SERIES = {"rj": "2027", "ouro": "ouro-2027", "prata": "prata-2027", "sp": "sp-2027", "sp-a1": "sp-a1-2027", "sp-a2": "sp-a2-2027"}
+ALBUNS = [["rj"], ["ouro"], ["prata"], ["sp", "sp-a1", "sp-a2"]]
 # parte do nome que basta para reconhecer a escola (sem acento, espaço nem sinal)
 CURTO = {"grande-rio": "granderio", "mocidade": "mocidadeindependente", "mangueira": "mangueira", "beija-flor": "beijaflor",
          "paraiso-do-tuiuti": "tuiuti", "vila-isabel": "vilaisabel", "unidos-da-tijuca": "tijuca", "salgueiro": "salgueiro",
@@ -26,7 +26,13 @@ CURTO = {"grande-rio": "granderio", "mocidade": "mocidadeindependente", "manguei
          "x-9-paulistana": "x9", "unidos-de-vila-maria": "vilamaria", "independente-tricolor": "independentetricolor",
          "unidos-de-santa-barbara": "santabarbara", "brinco-da-marquesa": "marquesa", "unidos-do-peruche": "peruche",
          "nene-de-vila-matilde": "vilamatilde", "unidos-de-sao-lucas": "saolucas", "primeira-da-cidade-lider": "cidadelider",
-         "imperatriz-da-pauliceia": "pauliceia", "imperador-do-ipiranga": "ipiranga"}
+         "imperatriz-da-pauliceia": "pauliceia", "imperador-do-ipiranga": "ipiranga",
+         "uniao-do-parque-curicica": "curicica", "unidos-da-vila-santa-tereza": "santatereza", "arrastao-de-cascadura": "cascadura",
+         "renascer-de-jacarepagua": "renascer", "independentes-de-olaria": "olaria", "leao-da-zona-oeste": "leaodazona",
+         "sereno-de-campo-grande": "sereno", "tubarao-de-mesquita": "mesquita", "academicos-do-engenho-da-rainha": "engenhodarainha",
+         "mocidade-unida-do-santa-marta": "santamarta", "boi-da-ilha-do-governador": "boidailha", "unidos-de-cosmos": "cosmos",
+         "academicos-da-rocinha": "rocinha", "academicos-do-cubango": "cubango", "academicos-da-abolicao": "abolicao",
+         "alegria-do-vilar": "alegriadovilar", "lins-imperial": "linsimperial"}
 NUM = r"\d{1,3}(?:[.,]\d{3})+|\d+"
 
 def chave(s):

@@ -1682,7 +1682,7 @@ async function ligarStreaming(el, idx, fotos) {
   el.hidden = false;
   el.innerHTML = `<details class="sub strm-dob"><summary><span class="sub-tit"><strong>Streaming</strong><span>Os sambas de ${d.ano} mais ouvidos</span></span><span class="sub-chev" aria-hidden="true"></span></summary><div class="sub-corpo strm-corpo"></div></details>`;
   const cx = el.querySelector(".strm-corpo");
-  if (!sp && !yt) { cx.innerHTML = `<p class="empty">Em breve. Os sambas desta série ainda não têm números oficiais nas plataformas.</p>`; return; }
+  if (!sp && !yt) { cx.innerHTML = `<p class="empty">Em breve. Os números desta série ainda vão entrar no ranking.</p>`; return; }
   const abas = [sp && yt && ["total", "Total", "reproduções e visualizações somadas"], sp && ["sp", `${LOGO_SP}Spotify`, "reproduções no Spotify"], yt && ["yt", `${LOGO_YT}YouTube`, "visualizações dos vídeos oficiais"]].filter(Boolean);
   const mil = n => n >= 1e6 ? `${(n / 1e6).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })} mi` : n >= 1e3 ? `${Math.round(n / 1e3)} mil` : n;
   const dia = s => s.split("-").reverse().join("/");
