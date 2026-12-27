@@ -1511,6 +1511,11 @@ html,body{overflow-x:clip}
 .an-av{margin:0 0 20px;color:var(--muted);font-size:.86rem;line-height:1.5}
 .an h3{font-family:var(--serif);font-size:1.18rem;margin:26px 0 8px}
 .an .reading p{margin:0 0 12px;padding:0}
+.an-c{max-width:68ch}.an-c>p{margin:0;font-size:1.02rem;line-height:1.7}.an-c>p+p{margin-top:12px}.an-c h3{font-size:1.3rem;line-height:1.25;margin:32px 0 10px;text-wrap:balance}
+.an-c .an-abre{font-size:1.14rem;line-height:1.65}
+.an-j{display:grid;gap:18px}.an-j p{margin:0;line-height:1.7;font-size:1.02rem}.an-j b{display:block;margin-bottom:3px}
+.an-c .an-perg{margin:34px 0 0;padding-top:24px;border-top:1px solid var(--line,rgba(128,128,128,.3));font-family:var(--serif);font-size:1.3rem;line-height:1.4;text-wrap:balance}
+.an-c>.an-av{margin:26px 0 0;font-size:.86rem;line-height:1.5}
 .an-l{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .an-l li{border-left:3px solid var(--sc1,#0e8a4f);padding:2px 0 2px 14px;line-height:1.55}
 .an-l b{display:block;margin-bottom:2px}

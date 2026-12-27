@@ -24,7 +24,7 @@ def grava(enredos):
     for k, v in sorted(enredos.items()):
         f = v["fontes"]
         if k not in chaves: erros.append(f"desfile inexistente: {k}")
-        if not v["recorte"] or not (v["naoConta"] or v["repare"]) or (v["naoConta"] and not f): erros.append(f"incompleto: {k}")
+        if not v["recorte"] or not (v["naoConta"] or v["repare"] or v.get("critica")) or (v["naoConta"] and not f): erros.append(f"incompleto: {k}")
         for s in ("naoConta", "repare", "discutir"):
             for it in v[s]:
                 if len(it) != 3 or not it[0] or not it[1] or (s != "discutir" and f and not it[2]): erros.append(f"item sem texto ou referência: {k} {it[:1]}")
@@ -45,5 +45,6 @@ if __name__ == "__main__":
     for a in sys.argv[1:]:
         for k, v in json.loads(Path(a).read_text()).items():
             if t.get(k, {}).get("fontes"): continue
+            if t.get(k, {}).get("critica"): continue  # leitura longa (tools/critica.py) não é trocada pela curta
             t[k] = v
     grava(t)
