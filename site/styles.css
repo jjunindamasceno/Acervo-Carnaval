@@ -1540,7 +1540,7 @@ svg.av{position:absolute;inset:0;width:100%;height:100%}
 .co-lk{border:0;background:none;color:var(--muted);font:inherit;font-size:.82rem;padding:8px 0;min-height:36px;cursor:pointer}
 
 /* sambas mais ouvidos, na página do ano */
-.strm-sub{color:var(--muted);margin:-8px 0 16px}
+.strm-corpo{padding-top:6px}.strm-sh{margin:18px 0 0;text-align:center}.strm-sh .pill.solid{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .strm-abas{display:flex;gap:8px;max-width:520px}
 .strm-abas button{flex:1 1 0;min-width:0;height:42px;display:flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);border-radius:99px;background:var(--paper);color:var(--ink);font:600 .88rem var(--sans);cursor:pointer}
 .strm-abas button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
