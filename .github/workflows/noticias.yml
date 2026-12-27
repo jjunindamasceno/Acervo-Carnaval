@@ -21,15 +21,25 @@ jobs:
       - name: Coletar manchetes
         shell: bash   # com pipefail: se o coletor falhar, a rotina falha e o GitHub avisa por e-mail
         run: python3 tools/noticias.py site | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Atualizar o ranking de streaming
+        id: streaming
+        continue-on-error: true
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        shell: bash
+        run: python3 tools/streaming.py site | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Gravar e publicar
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add site/data/noticias.json
+          git add site/data/noticias.json site/data/streaming.json
           git diff --cached --quiet && exit 0
-          git commit -q -m "Notícias da semana ($(date -u +%Y-%m-%d))"
+          git commit -q -m "Notícias e streaming do dia ($(date -u +%Y-%m-%d))"
           git pull --rebase -q && git push -q
           gh workflow run cf-pages.yml
           gh workflow run pages.yml
+      - name: Avisar se o streaming falhou
+        if: steps.streaming.outcome == 'failure'
+        run: echo "O ranking de streaming não foi atualizado hoje." && exit 1
