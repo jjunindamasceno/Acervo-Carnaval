@@ -452,6 +452,7 @@ function viewHome(msg) {
     <form id="f">
       <label for="nome">Seu nome</label>
       <input id="nome" maxlength="16" autocomplete="nickname" value="${esc(nome)}" placeholder="Como vai aparecer no placar">
+      <p class="mut" style="font-size:.8rem;margin:6px 0 0">Use um apelido. <a href="../#/privacidade" style="color:inherit">Privacidade</a></p>
       <label>Seu avatar</label>
       <div class="avsel"><div class="avprev" id="avprev"></div><div><b id="avnome"></b><span class="mut" style="font-size:.85rem">Monte o bonequinho por partes ou use uma foto sua.</span></div></div>
       <div class="abas" id="abas" role="tablist">${[['corpo','Corpo'],['cabelo','Cabelo'],['rosto','Rosto'],['camisa','Camisa'],['foto','Foto']].map(([k, t]) => `<button type="button" role="tab" data-aba="${k}">${t}</button>`).join('')}</div>

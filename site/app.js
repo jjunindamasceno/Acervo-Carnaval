@@ -136,7 +136,9 @@ async function route() {
     else if (parts[0] === "duelo") await renderDuelo(parts[1], parts[2], parts[3]);
     else if (parts[0] === "album") await renderAlbum(parts[1]);
     else if (parts[0] === "minha-escola") await renderMinha(parts[1]);
-    else if (parts[0] === "meus-dados") { await renderLanding(anos); const b = document.querySelector(".foot-dados"); if (b) { b.open = true; b.scrollIntoView(); } }
+    else if (parts[0] === "meus-dados") renderMeusDados();
+    else if (parts[0] === "privacidade" || parts[0] === "lgpd") renderPrivacidade();
+    else if (parts[0] === "fontes") renderFontes();
     else if (parts[0] === "julgamento") await renderJulgamento(parts[1]);
     else if (parts[0] === "aprovar") await renderAprovar(parts[1], parts[2], parts[3]);
     else if (parts[0] === "noticias") await renderNoticias(parts[1]);
@@ -1170,39 +1172,83 @@ async function renderNoticias(filtro) {
 let firmePedido = false;
 function guardaFirme() { if (firmePedido) return; firmePedido = true; try { navigator.storage && navigator.storage.persist && navigator.storage.persist(); } catch (e) {} }
 const ehDadoMeu = k => /^aa\.(minha|desfilei|vi\.|jurado\.|palpite|tema|rate|voice)/.test(k);
-/* caixinha "Meus dados" do rodapé: o que está guardado neste aparelho e a cópia de segurança */
-function meusDadosHTML() {
+/* páginas do rodapé: Meus dados, Privacidade (LGPD) e Fontes, todas em caixinhas */
+const DADOS_FORM = "https://tally.so/r/vXBBRd";
+const DADO_ICO = {
+  escola: `<path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/>`,
+  album: `<rect x="4.5" y="4" width="15" height="16" rx="2"/><path d="M8.5 4v16M12 9h4"/>`,
+  jurado: `<path d="M5 19.5h14M7 15.5l8.5-8.5 2.5 2.5-8.5 8.5H7z"/>`,
+  bolao: `<path d="M7.5 4.5h9v5a4.5 4.5 0 0 1-9 0zM7.5 6H4.8c0 3 1 4.5 3 4.5M16.5 6h2.7c0 3-1 4.5-3 4.5M12 14v3.5M8.5 20h7"/>`,
+  aparelho: `<rect x="7" y="3.5" width="10" height="17" rx="2.2"/><path d="M11 17.5h2"/>`,
+  estrela: `<path d="M12 4.2l2.4 4.9 5.4.8-3.9 3.8.9 5.3-4.8-2.5-4.8 2.5.9-5.3-3.9-3.8 5.4-.8z"/>`,
+  quiz: `<path d="M9.2 9.3a2.9 2.9 0 1 1 4.2 2.6c-.9.5-1.4 1-1.4 2.1"/><path d="M12 17.2v.1"/><circle cx="12" cy="12" r="8.5"/>`,
+  visitas: `<path d="M5 19.5V13M10 19.5V8M15 19.5v-9M20 19.5V5"/>`,
+  rede: `<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.5 2.5 3.5 5.3 3.5 8.5s-1 6-3.5 8.5c-2.5-2.5-3.5-5.3-3.5-8.5s1-6 3.5-8.5z"/>`,
+  direitos: `<path d="M12 3.5l7 2.7v5.3c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6.2z"/><path d="M9 12l2.2 2.2L15.2 10"/>` };
+const dadoIco = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${DADO_ICO[k]}</svg>`;
+const dadoCaixa = (ico, tit, txt, pe = "") => `<section class="dc">${ico ? dadoIco(ico) : ""}<h2>${tit}</h2><p>${txt}</p>${pe}</section>`;
+const dadoCab = (tit, sub) => `<section class="tit-head"><div class="crumbs"><a href="#/">Acervo</a> › ${tit}</div><div class="tit-id"><div><h1>${tit}</h1><p class="tit-conta">${sub}</p></div></div></section>`;
+function renderMeusDados(msg = "") {
   const chaves = Object.keys(localStorage).filter(ehDadoMeu);
   let m = null; try { m = JSON.parse(localStorage.getItem(MINHA)); } catch (e) {}
   const album = chaves.filter(k => k.startsWith("aa.vi.")).reduce((t, k) => { try { return t + JSON.parse(localStorage.getItem(k)).length; } catch (e) { return t; } }, 0);
   /* simulação de jurado: uma chave por carnaval (ex.: aa.jurado.2027, aa.jurado.sp-2027) */
-  const jur = chaves.filter(k => k.startsWith("aa.jurado.")).map(k => { const a = k.slice(10); let n = 0;
-    try { Object.values(JSON.parse(localStorage.getItem(k)) || {}).forEach(qs => Object.values(qs || {}).forEach(v => { if (v && v.nota != null && v.nota !== "") n++; })); } catch (e) {}
-    return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : a.startsWith("prata") ? " (Série Prata)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
-  const palp = chaves.some(k => k.startsWith("aa.palpite"));
-  const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  return `<p>Sem cadastro: tudo fica salvo <strong>só neste aparelho</strong>, menos as estrelas e os comentários que você enviar. <span data-md-conta>As visitas são contadas sem identificar ninguém.</span></p>
-    <ul class="md-lista">
-      <li>Minha escola: <b>${m && m.n ? esc(m.n) : "nenhuma"}</b></li>
-      <li>Meu álbum: <b>${album}</b> desfile${album === 1 ? "" : "s"} visto${album === 1 ? "" : "s"}</li>
-      ${desfilei().length ? `<li>Desfilei: <b>${desfilei().length}</b> vez${desfilei().length === 1 ? "" : "es"}</li>` : ""}
-      <li>Simulação de jurado: <b>${jur.length ? jur.join(" · ") : "nenhuma nota"}</b></li>
-      <li>Bolão: <b>${palp ? "palpites salvos" : "nenhum palpite"}</b></li></ul>
-    <p>${instalado ? "" : "Adicione o site à tela inicial para não perder seus dados. "}Para trocar de aparelho, salve uma cópia e abra no outro.</p>
-    <div class="md-acoes"><button type="button" class="pill" data-md-sai ${chaves.length ? "" : "disabled"}>Salvar cópia</button>
-      <label class="pill md-entra">Abrir cópia<input type="file" accept=".json,application/json" data-md-entra hidden></label></div>
-    <p class="md-msg" role="status"></p>`;
+  let notas = 0; chaves.filter(k => k.startsWith("aa.jurado.")).forEach(k => { try { Object.values(JSON.parse(localStorage.getItem(k)) || {}).forEach(qs => Object.values(qs || {}).forEach(v => { if (v && v.nota != null && v.nota !== "") notas++; })); } catch (e) {} });
+  const palp = chaves.some(k => k.startsWith("aa.palpite")), enviou = !!localStorage.getItem("publico.eu");
+  const q = (href, ico, n, t) => `<a class="dq" href="${href}">${dadoIco(ico)}<b>${n}</b><span>${t}</span></a>`;
+  app.innerHTML = `${dadoCab("Meus dados", "Sem cadastro. O que você marca fica salvo só neste aparelho.")}
+    <div class="dq-g">${q("#/minha-escola", "escola", m && m.n ? esc(m.n) : "Nenhuma", "Minha escola")}${q("#/album", "album", album, album === 1 ? "Desfile visto" : "Desfiles vistos")}${q("#/2027/jurado", "jurado", notas, notas === 1 ? "Nota de jurado" : "Notas de jurado")}${q("#/palpite/rj", "bolao", palp ? "Salvo" : "Vazio", "Bolão")}</div>
+    <div class="dc-g dc-2">
+      ${dadoCaixa("aparelho", "Neste aparelho", "Salve uma cópia para não perder nada ou para levar a outro aparelho.", `<div class="dc-b"><button type="button" class="pill" data-md-sai ${chaves.length ? "" : "disabled"}>Salvar cópia</button><label class="pill md-entra">Abrir cópia<input type="file" accept=".json,application/json" data-md-entra hidden></label><button type="button" class="pill dc-x" data-md-limpa ${chaves.length ? "" : "disabled"}>Apagar</button></div>`)}
+      ${dadoCaixa("estrela", "O que você enviou", enviou ? "Suas estrelas e seus comentários ficam no site, com o apelido que você escolheu." : "Você ainda não enviou estrelas nem comentários por este aparelho.", enviou ? `<div class="dc-b"><button type="button" class="pill dc-x" data-md-enviados>Apagar estrelas e comentários</button></div>` : "")}
+    </div>
+    <p class="md-msg" role="status">${esc(msg)}</p>
+    <p class="dc-pe"><span data-md-conta>As visitas são contadas sem identificar ninguém.</span> <a href="#/privacidade">Ver a privacidade</a></p>`;
+}
+function renderPrivacidade() {
+  const l = (h, t) => `<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
+  app.innerHTML = `${dadoCab("Privacidade", "Sem cadastro, sem anúncios e sem venda de dados. É assim que o Acervo segue a Lei Geral de Proteção de Dados (LGPD).")}
+    <div class="dc-g">
+      ${dadoCaixa("aparelho", "No seu aparelho", "Sua escola, o álbum, as notas de jurado e os palpites ficam só no seu navegador. Eles não são enviados para nós.", `<a class="dc-l" href="#/meus-dados">Ver meus dados</a>`)}
+      ${dadoCaixa("estrela", "Estrelas e comentários", "Guardamos a nota, o apelido, o texto, a data e um número anônimo do aparelho. O comentário é lido por e-mail antes de aparecer e fica público até ser apagado.", `<a class="dc-l" href="#/meus-dados">Apagar o que enviei</a>`)}
+      ${dadoCaixa("quiz", "Quiz com amigos", "O apelido, o avatar (ou a foto que você escolher) e as respostas ficam na sala, à vista de quem tem o código. Ao sair pelo botão, seus dados saem dela.")}
+      ${dadoCaixa("visitas", "Contagem de visitas", "Contamos as páginas abertas, a origem do acesso, o tipo de aparelho e o país ou estado. O endereço de internet (IP) não fica guardado nessa conta, que não usa cookies.")}
+      ${dadoCaixa("rede", "Serviços usados", `Cloudflare hospeda o site. Google cuida do banco de dados, das fontes do texto e do YouTube. Também usamos Spotify, GoatCounter (visitas) e Tally (formulários). Eles recebem dados técnicos, como o IP, podem guardá-los fora do Brasil, e os players podem usar cookies.`)}
+      ${dadoCaixa("direitos", "Seus direitos", "Você pode pedir para ver, corrigir ou apagar seus dados e pode retirar seu consentimento quando quiser. Se não ficar satisfeito, pode procurar a ANPD.", l(DADOS_FORM + "?pagina=privacidade", "Fazer um pedido").replace("<a ", `<a class="dc-l" `))}
+    </div>
+    <div class="dc-pe"><p><b>Por que podemos usar.</b> O que você envia depende do seu consentimento. A contagem de visitas e a segurança do site se apoiam no legítimo interesse.</p>
+      <p><b>Crianças e adolescentes.</b> Usem o site com alguém responsável, só com apelido e sem dados pessoais.</p>
+      <p><b>Responsável.</b> O Acervo Carnaval é um projeto pessoal e acadêmico, sem fins lucrativos. O contato é pelo ${l(DADOS_FORM + "?pagina=privacidade", "formulário")}.</p>
+      <p>${l("https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm", "Texto da lei")} · Atualizado em 28/12/2026</p></div>`;
+}
+function renderFontes() {
+  const l = (h, t) => `<a href="${h}" target="_blank" rel="noopener">${t}</a>`;
+  app.innerHTML = `${dadoCab("Fontes", "De onde vêm os textos, as notas e as imagens do Acervo.")}
+    <div class="dc-g dc-2">
+      ${dadoCaixa("", "Rio de Janeiro", `${l("https://liesa.org.br/carnaval/livro-abre-alas.html", "LIESA")}, Liga Independente das Escolas de Samba do Rio de Janeiro, que publica os Livros Abre-Alas oficiais.`)}
+      ${dadoCaixa("", "São Paulo", `${l("https://ligasp.com.br/", "Liga-SP")}, organizadora dos desfiles, e ${l("https://www.carnavalpaulistano.com.br/", "Acervo Virtual do Carnaval SP")}, de Marko Antonio da Silva, mantido pela SASP, Sociedade Amantes do Samba Paulista.`)}
+    </div>
+    <p class="dc-pe">Todo o conteúdo textual e visual pertence às agremiações e às ligas que organizam os desfiles.</p>`;
 }
 function ligaMeusDados() {
-  const box = document.querySelector(".foot-dados"); if (!box) return;
-  const corpo = box.querySelector(".md-corpo"), pinta = () => { corpo.innerHTML = meusDadosHTML(); };
-  box.addEventListener("toggle", () => { if (box.open) pinta(); });
-  const msg = t => { const el = corpo.querySelector(".md-msg"); if (el) el.textContent = t; };
+  const msg = t => { const el = app.querySelector(".md-msg"); if (el) el.textContent = t; };
   let toques = 0, toqueT = 0;
-  corpo.addEventListener("click", ev => {
+  app.addEventListener("click", async ev => {
     /* cinco toques na frase das visitas: tira (ou devolve) este aparelho da contagem; para quem mantém o site */
     if (ev.target.closest("[data-md-conta]")) { clearTimeout(toqueT); toqueT = setTimeout(() => { toques = 0; }, 2500); if (++toques < 5) return; toques = 0; try { semContar() ? localStorage.removeItem("skipgc") : localStorage.setItem("skipgc", "t"); } catch (e) {}
-      pinta(); return msg(semContar() ? "Pronto: as visitas deste aparelho não entram mais na conta." : "Pronto: as visitas deste aparelho voltaram a contar."); }
+      return msg(semContar() ? "Pronto: as visitas deste aparelho não entram mais na conta." : "Pronto: as visitas deste aparelho voltaram a contar."); }
+    if (ev.target.closest("[data-md-limpa]")) {
+      if (!confirm("Apagar deste aparelho a sua escola, o álbum, as notas de jurado, os palpites e o histórico do quiz? Não dá para desfazer.")) return;
+      Object.keys(localStorage).filter(k => (ehDadoMeu(k) || /^qc-/.test(k)) && !/^(aa|qc)[.-]tema$/.test(k)).forEach(k => localStorage.removeItem(k));
+      return renderMeusDados("Pronto: seus dados foram apagados deste aparelho.");
+    }
+    const env = ev.target.closest("[data-md-enviados]");
+    if (env) {
+      if (!confirm("Apagar do site as estrelas e os comentários enviados por este aparelho? Não dá para desfazer.")) return;
+      env.disabled = true; msg("Apagando…");
+      try { await carregaPublico(); const t = await window.Publico.apagaTudo(); return renderMeusDados(t); }
+      catch (e) { env.disabled = false; return msg("Não foi possível apagar agora. Confira a conexão e tente de novo."); }
+    }
     if (!ev.target.closest("[data-md-sai]")) return;
     const dados = {}; Object.keys(localStorage).filter(ehDadoMeu).forEach(k => { dados[k] = localStorage.getItem(k); });
     const blob = new Blob([JSON.stringify({ acervoCarnaval: 1, salvo: new Date().toISOString(), dados }, null, 1)], { type: "application/json" });
@@ -1210,7 +1256,7 @@ function ligaMeusDados() {
     document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 4000);
     msg("Cópia salva. Guarde o arquivo em um lugar seguro.");
   });
-  corpo.addEventListener("change", async ev => {
+  app.addEventListener("change", async ev => {
     if (!ev.target.matches("[data-md-entra]")) return;
     const f = ev.target.files[0]; if (!f) return;
     try {
@@ -1219,7 +1265,7 @@ function ligaMeusDados() {
       const ks = Object.keys(j.dados).filter(ehDadoMeu); if (!ks.length) throw 0;
       if (!confirm(`Trazer ${ks.length} item(ns) desta cópia? O que estiver neste aparelho com o mesmo nome será trocado.`)) return;
       ks.forEach(k => localStorage.setItem(k, String(j.dados[k]))); guardaFirme();
-      pinta(); msg("Pronto: seus dados foram trazidos para este aparelho.");
+      renderMeusDados("Pronto: seus dados foram trazidos para este aparelho.");
     } catch (e) { msg("Este arquivo não é uma cópia do Acervo Carnaval."); }
   });
 }

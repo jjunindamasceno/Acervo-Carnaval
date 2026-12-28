@@ -6,7 +6,7 @@
    A aprovação é feita por e-mail: tools/email_comentarios (Apps Script e regras do banco). */
 (() => {
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const EU = "publico.eu", PEND = "publico.enviados";
+  const EU = "publico.eu", PEND = "publico.enviados", MEUS = "publico.meus";
   const le = k => { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
   const grava = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
   let cfg = null;
@@ -46,6 +46,23 @@
     return r.json();
   }
   const HORA = { ".sv": "timestamp" };
+  /* desfiles em que este aparelho deu nota ou comentou: serve para apagar tudo em Meus dados */
+  const lembra = d => { const l = le(MEUS) || []; if (!l.includes(d)) grava(MEUS, [...l, d]); };
+  const esquece = d => { const l = le(MEUS); if (l) grava(MEUS, l.filter(x => x !== d)); const p = le(PEND); if (p && d in p) { delete p[d]; grava(PEND, p); } };
+  /* comentário ainda na fila: um novo envio troca o texto e anula o link de aprovação antigo */
+  const retira = (d, eu) => db("PUT", `pendentes/${d}__${eu.uid}`, { d, n: "Pedido do autor", t: "O autor pediu para retirar este comentário. Toque em Recusar.", e: 1, q: HORA }, eu.tk);
+  async function apagaTudo() {
+    const tinha = le(EU), eu = await entra(EU, null);
+    if (!eu) return tinha ? "Este aparelho perdeu a ligação com o que foi enviado. Faça um pedido pelo formulário da página Privacidade." : "Não há nada enviado por este aparelho.";
+    const pend = Object.keys(le(PEND) || {}), ds = [...new Set([...(le(MEUS) || []), ...pend])];
+    for (const d of ds) {
+      if (meuPendente(d)) await retira(d, eu);
+      await db("DELETE", `comentarios/${d}/${eu.uid}`, undefined, eu.tk);
+      await db("DELETE", `estrelas/${d}/${eu.uid}`, undefined, eu.tk);
+      esquece(d);
+    }
+    return ds.length ? "Pronto: suas estrelas e seus comentários foram apagados do site." : "Não achamos envios registrados. Se você avaliou um desfile, abra a aba Público dele e toque em Apagar nota.";
+  }
   const uidMeu = () => (le(EU) || {}).uid;
   const estrelas = n => `<span class="co-e" role="img" aria-label="${n} de 5 estrelas">${"★".repeat(n)}<span class="co-off">${"★".repeat(5 - n)}</span></span>`;
   const dia = q => new Date(q).toLocaleDateString("pt-BR");
@@ -72,6 +89,7 @@
     const semLista = !cs; /* não carregou: avisa, em vez de parecer que ninguém comentou */
     cs = cs || {};
     let texto = "", nome = "", aberto = false; /* aberto: campos do comentário à vista; recolhidos para os comentários aparecerem logo */
+    if (vs[uidMeu()] || cs[uidMeu()]) lembra(d);
     const pinta = (msg = "") => {
       const eu = uidMeu(), l = Object.values(vs), n = l.length, m = n ? l.reduce((a, b) => a + b, 0) / n : 0, minha = vs[eu] || 0;
       const espera = meuPendente(d);
@@ -84,11 +102,12 @@
         ${minha && !aberto ? `<button type="button" class="pill" data-escreve>Escrever comentário</button>` : minha ? `<input name="n" aria-label="Seu apelido" maxlength="30" placeholder="Seu apelido" autocomplete="off" value="${esc(nome)}">
         <textarea name="t" aria-label="Comentário" maxlength="600" rows="3" placeholder="O que você achou deste desfile?">${esc(texto)}</textarea>
         <button class="pill solid" type="submit">Enviar comentário</button>
-        <p class="co-aviso">O comentário é opcional e só aparece depois de aprovado. Use um apelido e não escreva dados pessoais.</p>` : ""}
+        <p class="co-aviso">O comentário é opcional e só aparece depois de aprovado. Use um apelido e não escreva dados pessoais. <a href="#/privacidade">Privacidade</a></p>` : ""}
+        ${minha ? `<button type="button" class="co-lk" data-tira>Apagar nota</button>` : ""}
         <p class="co-msg" role="status">${esc(msg)}</p>
       </form>
       <h3 class="co-h">Comentários${lista.length ? ` <small>${lista.length}</small>` : ""}</h3>
-      ${espera ? caixa(espera.n || "Você", vs[eu] || espera.e || 0, espera.t, `<small>Aguardando aprovação. Por enquanto, só você vê.</small>`, " co-esp") : ""}
+      ${espera ? caixa(espera.n || "Você", vs[eu] || espera.e || 0, espera.t, `<small>Aguardando aprovação. Por enquanto, só você vê.</small><button type="button" class="co-lk" data-retira>Retirar</button>`, " co-esp") : ""}
       ${lista.map(([u, c]) => caixa(c.n, vs[u] || c.e || 0, c.t, `<small>${dia(c.q)}</small>${u === eu ? `<button type="button" class="co-lk" data-apaga>Apagar</button>` : `<button type="button" class="co-lk" data-denuncia="${esc(u)}">Denunciar</button>`}`)).join("")}
       ${semLista ? `<p class="co-vazio">Não foi possível carregar os comentários agora.</p>` : lista.length || espera ? "" : `<p class="co-vazio">Nenhum comentário publicado ainda.</p>`}`;
     };
@@ -109,13 +128,25 @@
         el.querySelectorAll("[data-nota]").forEach(x => x.classList.toggle("on", +x.dataset.nota <= v));
         const eu = await visitante();
         await db("PUT", `estrelas/${d}/${eu.uid}`, v, eu.tk);
-        vs[eu.uid] = v; if (!meuPendente(d) && !cs[eu.uid]) aberto = true; pinta("Nota registrada.");
+        lembra(d); vs[eu.uid] = v; if (!meuPendente(d) && !cs[eu.uid]) aberto = true; pinta("Nota registrada.");
       });
       if (b.dataset.denuncia) return faz(async () => {
         if (!confirm("Denunciar este comentário para revisão?")) return;
         guarda(); const eu = await visitante();
         await db("PUT", `denuncias/${d}/${b.dataset.denuncia}/${eu.uid}`, true, eu.tk);
         b.textContent = "Denunciado"; b.disabled = true;
+      });
+      if (b.hasAttribute("data-tira")) return faz(async () => {
+        if (!confirm("Apagar sua nota deste desfile?")) return;
+        guarda(); const eu = await visitante();
+        await db("DELETE", `estrelas/${d}/${eu.uid}`, undefined, eu.tk);
+        delete vs[eu.uid]; aberto = false; if (!cs[eu.uid] && !meuPendente(d)) esquece(d); pinta("Nota apagada.");
+      });
+      if (b.hasAttribute("data-retira")) return faz(async () => {
+        if (!confirm("Retirar o comentário que ainda não foi publicado?")) return;
+        guarda(); const eu = await visitante();
+        await retira(d, eu);
+        const p = le(PEND) || {}; delete p[d]; grava(PEND, p); pinta("Comentário retirado.");
       });
       if (b.hasAttribute("data-apaga")) return faz(async () => {
         if (!confirm("Apagar seu comentário?")) return;
@@ -152,5 +183,5 @@
       el.innerHTML = `${cab("Não deu certo")}<p class="empty">${e.status === 401 || e.status === 403 ? "Este comentário já foi resolvido ou o link é antigo." : "Sem conexão com o servidor. Tente de novo."}</p>${volta}`;
     }
   }
-  window.Publico = { votos, painel, decidir };
+  window.Publico = { votos, painel, decidir, apagaTudo };
 })();
