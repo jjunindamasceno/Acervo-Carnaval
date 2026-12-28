@@ -49,6 +49,9 @@ def grava(pasta, titulo, desc, foto, rota, corpo, ld=None):
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{URL}{esc(foto)}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(titulo)}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{URL}{esc(foto)}">
 """ + (f'<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<" + chr(92) + "/")}</script>\n' if ld else "") \
         + f'<script>if(!location.hash)history.replaceState(null,"",document.baseURI+{json.dumps(rota)});</script>'
     pg = re.sub(r"<title>.*?</title>", "", base, count=1, flags=re.S)
@@ -100,7 +103,7 @@ for k in sorted(os.listdir(os.path.join(SITE, "data"))):
             if carn: partes.append(f"Carnavalesco(s): {carn}")
             desc = corta(". ".join(partes) + ". " + (sin[0] if sin else "Enredo, sinopse, samba-enredo, alas, alegorias e notas, com a fonte original."), 200)
             im = (imgs.get(k) or {}).get(slug) or {}
-            foto = im.get("capaM") or im.get("capa") or im.get("escudo") or "og.jpg?v=2"
+            foto = im.get("capaM") or im.get("capa") or im.get("escudo") or "og.jpg?v=3"
             out = os.path.join(SITE, "d", k, slug)
             os.makedirs(out, exist_ok=True)
             # prévia do WhatsApp: JPEG pequeno (alguns apps não mostram WebP)
@@ -165,7 +168,7 @@ for k, l in desfiles.items():
     pri = lista[0]["npos"] == 1
     desc = corta(f"Escolas, enredos, sambas{' e classificação' if pri else ''} do {g} {de} em {ano}. "
                  + (f"Campeã: {lista[0]['nome']}. " if pri else "") + "Desfilaram: " * pri + ", ".join(v["nome"] for v in lista) + ".", 200)
-    urls.append(grava(f"d/{k}", f"Carnaval {ano}: {g} {de}", desc, "og.jpg?v=2", f"#/{k}", corpo, trilha((nome_ano(k), f"d/{k}/"))))
+    urls.append(grava(f"d/{k}", f"Carnaval {ano}: {g} {de}", desc, "og.jpg?v=3", f"#/{k}", corpo, trilha((nome_ano(k), f"d/{k}/"))))
 
 # uma página por escola, com todos os desfiles
 for (cd, slug) in sorted(com_pagina):
@@ -231,8 +234,11 @@ for w in ac["trabalhos"]:
 <meta property="og:title" content="{esc(w['titulo'])}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{URL}og.jpg?v=2">
+<meta property="og:image" content="{URL}og.jpg?v=3">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{esc(w['titulo'])}">
+<meta name="twitter:description" content="{esc(desc)}">
+<meta name="twitter:image" content="{URL}og.jpg?v=3">
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>
 <script>if(!location.hash)history.replaceState(null,"",document.baseURI+{json.dumps(rota)});</script>"""
     corpo = (f'<article class="pre"><p>{esc(w["tipo"])} · {esc(inst)} · {w["ano"]}</p><h1>{esc(w["titulo"])}</h1>'
