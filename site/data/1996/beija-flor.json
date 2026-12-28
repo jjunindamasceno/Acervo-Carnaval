@@ -143,20 +143,6 @@
   "CONCLUSÃO",
   "O Homem veio do macaco,Que veio de uma célula aquática Num primitivo mundo chamado Pangéia. Pangéia veio das entranhas do planeta Terra, Que veio da reunião de gases soltos Que sobraram da explosão do Big-Bang. Ainda assim e sempre, Foi Deus Quem apertou o primeiro botão!",
   "APRESENTAÇÃO",
-  "ORDEM DO DESFILE",
-  "Comissão de Frente: O Elo Perdido",
-  "Mestre-Sala e Porta-Bandeira: Claudina e Corumbella, as bizarras primitivas criaturas",
-  "Bateria: O Homem de Lagoa Santa",
-  "ALEGORIAS:",
-  "1) Abre-Alas: Gigante pela própria natureza",
-  "2) O Vale dos dinossauros brasileiros",
-  "3) A cadeia evolutiva",
-  "4) A Megafauna - Mamíferos gigantes do pleistoceno",
-  "5) A Mulher da Serra da Capivara",
-  "6) As Itacoatiaras - Pedras Pintadas",
-  "7) Arqueologia verde-amarela (Os arqueólogos do Brasil)",
-  "8) Piauí, berço esplêndido do Brasil",
-  "9) Arqueologia do samba",
   "ALEGORIA UM: GIGANTE PELA PRÓPRIA NATUREZA",
   "O planeta Terra se formou há 4,6 bilhões de anos atrás, como uma bola gasosa inóspita e escaldante.",
   "Quando a atmosfera esfriou, o hidrogênio reagiu com outros gases tornando iminente o surgimento da primeira forma de vida na água: a mais primitiva das bactérias, nasceu há 3,8 bilhões de anos.",
@@ -382,8 +368,94 @@
   "|. Paulo Balbino / Destaque Central",
   "Ala Aves Pré-Históricas"
  ],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Gigante pela própria natureza",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Vale dos dinossauros brasileiros",
+   "tipo": "Alegoria 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A cadeia evolutiva",
+   "tipo": "Alegoria 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Megafauna - Mamíferos gigantes do pleistoceno",
+   "tipo": "Alegoria 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Mulher da Serra da Capivara",
+   "tipo": "Alegoria 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As Itacoatiaras - Pedras Pintadas",
+   "tipo": "Alegoria 6",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Arqueologia verde-amarela (Os arqueólogos do Brasil)",
+   "tipo": "Alegoria 7",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Piauí, berço esplêndido do Brasil",
+   "tipo": "Alegoria 8",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Arqueologia do samba",
+   "tipo": "Alegoria 9",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "O Elo Perdido",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Claudina e Corumbella, as bizarras primitivas criaturas",
+   "tipo": "Casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Homem de Lagoa Santa",
+   "tipo": "Bateria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

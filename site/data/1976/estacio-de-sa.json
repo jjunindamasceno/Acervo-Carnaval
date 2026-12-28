@@ -91,81 +91,615 @@
   "A sabedoria popular do Brasil - Edison Carneiro",
   "Ladinos e crioulos - Edison Carneiro",
   "Ourivesaria Baiana - Paulo Affonso de Carvalho Machado",
-  "PESQUISA: Professora e Museóloga Marilda Silva.",
-  "Ordem do desfile:",
-  "Primeira parte - as nações africanas",
-  "Abre-alas: Os tumbeiros (Carro alegórico simbolizando os navios negreiros)",
-  "1: Comissão de Frente: Ala das Iorubas",
-  "2: Destaque: Imperador de Gana: Carlos Fernandes",
-  "3: Guerreiros da Guiné: Ala Asvac",
-  "4: Destaque: Rei do Congo - Antônio Evangelista dos Santos",
-  "5: Guerreiros de Angola: Ala Condor",
-  "6: Carro dos cantores: Alegoria - O Leão (símbolo da escola)",
-  "7: Músicos de Angola: Bateria",
-  "8: Destaque: Ave Africana - Dea Alexandre dos Santos",
-  "9: 1ª Porta-Bandeira: Neusa Fernandes e 1° Mestre-Sala: Berani de Aquino Gonçalves",
-  "10: Guerreiros de Bornus: Ala Circus",
-  "11: Destaque: Máscaras Africanas - Lurdes Helena lzabeu",
-  "12: Guerreiros de Haussás: Ala Netos da Vizinha Faladeira",
-  "13: Destaque: Pássaro Africano - Adalberto Oliveira Ricard",
-  "14: Guerreiros de Bantos: Ala dos Aplicados",
-  "15: Destaque: Rainha dos Iolofas: Enilse Belizánio",
-  "16: Guerreiros Gegês: Ala Quem Fala de Nós",
-  "Segunda parte - legendária Bahia",
-  "17: Portais da Bahia: Carreta-símbolo do Mercado das 7 Portas, trazendo a baiana-destaque Sevenina Soares da Silva",
-  "18: Baianinhas Modernas: Ala dos Moralistas",
-  "19: Vendedores de Flores: Ala das Impossíveis",
-  "20: Destaque: Mercado Modelo - José Rogério de Araújo",
-  "21: Vendedoras de Flores: Ala Deixa Falar",
-  "22: 1ª Alegoria: Mercado de frutas",
-  "23: Vendedores de Amendoim: Ala dos Inocentes",
-  "24: Destaque: Mercado Água de Menino - Lila Gonçalves",
-  "25: Vendedores de Guarda-Chuva: Ala das Inocentes",
-  "26: Destaque: Mercado São Joaquim - João Alves Dias",
-  "27: Vendedores de Melado: Ala Mocidade da Penha",
-  "28: Vendedores de Balões: Ala dos Veteranos",
-  "29: Destaque: Baiana de Itapuã - Alice Gomes Pereira",
-  "30: Ritmistas de Ribeira: Ala das Colheres",
-  "31: Vendedoras de iguarias: Ata lá Certo Sim",
-  "32: Destaque: Baiana de Amaralina - Lígia Gonçalves",
-  "33: 2ª Alegoria: Pencas de balangandãs",
-  "34: Vendedores da cata-ventos: Ala dos Boêmios",
-  "35: Jardineiros: Ala Sempre Unida",
-  "36: Destaque: Dama da Sociedade - Mirtes Paranhos",
-  "37: Puxada do Xaréu: Ala do Espigão",
-  "38: Rede do Xaréu: Ala do Relógio",
-  "39: Academia do Mestre Pastinha: Ala da Capoeira",
-  "Terceira parte - Arte Negra",
-  "40: Escravos nobres: Ala Às de Ouro",
-  "41: Caçadores nobres: Ala dos Encantados",
-  "42: Destaque: Ouriversaria - Maria Helena dos Santos",
-  "43: Pescadores Nobres: Ala Sem Mais Um",
-  "44: 3ª Alegoria: Estilo barroco",
-  "45: Peixeiros: Ala da Mocidade",
-  "46: Destaque: Ouriversaria - Moacir Moura Medrado",
-  "47: Arte Negra: Luminárias: Carreta com as atrizes Alice e Rita de Cássia",
-  "48: Acendedores de lampiões: Ala Mandingueiros da Mina",
-  "49: Destaque: Estilo Barroco - Válter Francisco de Araújo",
-  "50: 2ª Porta-Bandeira: Sarly Silva e 2° Mestre-Sala",
-  "51: As Islamitas: Ala das Mulatas",
-  "52: Destaque: Arte Negra - Aziza Perlingeiro",
-  "53: Meninos da Guiné: Ala Mirim",
-  "54: Ferramenta dos Santos: Carreta com os Orixás: Oxum (Zélia de Andrade), Oxalá (Joaquim Euclides de Oliveira), Yansã (Martha Maria dos Santos), Yemanjá (Solange Silva), Xangô (Eduardo Casali), Oxóssi (Ary de Melo), Ogum (Carlos R. G. dos Santos). Oxumaré (Luzia Miranda)",
-  "55: Dançarmos de Angola: Ala Maravilhas da Arte Negra",
-  "Quarta parte - cultos e tradições",
-  "56: Baianas do Bonfim: Ala das Empolgadas",
-  "57: 4ª Alegoria: Culto a Yemanjá",
-  "58: Lavagem do Bonfim: Ala do Estácio",
-  "59: Ministros dos Santos: Ala dos Marechais",
-  "60: Rainha do mar: Carreta de Yemanjá com o destaque Neusa Martins",
-  "61: Baianas tradicionais"
+  "PESQUISA: Professora e Museóloga Marilda Silva."
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Os tumbeiros (Carro alegórico simbolizando os navios negreiros)",
+   "tipo": "Abre-alas",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mercado de frutas",
+   "tipo": "Alegoria 1",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pencas de balangandãs",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Estilo barroco",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Culto a Yemanjá",
+   "tipo": "Alegoria 4",
+   "meta": [
+    "Quarta parte - cultos e tradições"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Ala das Iorubas",
+   "tipo": "Comissão de frente",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Imperador de Gana: Carlos Fernandes",
+   "tipo": "Destaque",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros da Guiné",
+   "tipo": "3º no desfile",
+   "meta": [
+    "Ala Asvac",
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rei do Congo - Antônio Evangelista dos Santos",
+   "tipo": "Destaque",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Angola",
+   "tipo": "5º no desfile",
+   "meta": [
+    "Ala Condor",
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Carro dos cantores: Alegoria - O Leão (símbolo da escola)",
+   "tipo": "6º no desfile",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Músicos de Angola: Bateria",
+   "tipo": "7º no desfile",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ave Africana - Dea Alexandre dos Santos",
+   "tipo": "Destaque",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1ª Porta-Bandeira",
+   "tipo": "9º no desfile",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": [
+    "Neusa Fernandes e 1° Mestre-Sala: Berani de Aquino Gonçalves"
+   ]
+  },
+  {
+   "titulo": "Guerreiros de Bornus",
+   "tipo": "10º no desfile",
+   "meta": [
+    "Ala Circus",
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Máscaras Africanas - Lurdes Helena lzabeu",
+   "tipo": "Destaque",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Haussás",
+   "tipo": "12º no desfile",
+   "meta": [
+    "Ala Netos da Vizinha Faladeira",
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pássaro Africano - Adalberto Oliveira Ricard",
+   "tipo": "Destaque",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Bantos",
+   "tipo": "14º no desfile",
+   "meta": [
+    "Ala dos Aplicados",
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rainha dos Iolofas: Enilse Belizánio",
+   "tipo": "Destaque",
+   "meta": [
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros Gegês",
+   "tipo": "16º no desfile",
+   "meta": [
+    "Ala Quem Fala de Nós",
+    "Primeira parte - as nações africanas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Portais da Bahia",
+   "tipo": "17º no desfile",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": [
+    "Carreta-símbolo do Mercado das 7 Portas, trazendo a baiana-destaque Sevenina Soares da Silva"
+   ]
+  },
+  {
+   "titulo": "Baianinhas Modernas",
+   "tipo": "18º no desfile",
+   "meta": [
+    "Ala dos Moralistas",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedores de Flores",
+   "tipo": "19º no desfile",
+   "meta": [
+    "Ala das Impossíveis",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mercado Modelo - José Rogério de Araújo",
+   "tipo": "Destaque",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedoras de Flores",
+   "tipo": "21º no desfile",
+   "meta": [
+    "Ala Deixa Falar",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedores de Amendoim",
+   "tipo": "23º no desfile",
+   "meta": [
+    "Ala dos Inocentes",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mercado Água de Menino - Lila Gonçalves",
+   "tipo": "Destaque",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedores de Guarda-Chuva",
+   "tipo": "25º no desfile",
+   "meta": [
+    "Ala das Inocentes",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mercado São Joaquim - João Alves Dias",
+   "tipo": "Destaque",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedores de Melado",
+   "tipo": "27º no desfile",
+   "meta": [
+    "Ala Mocidade da Penha",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedores de Balões",
+   "tipo": "28º no desfile",
+   "meta": [
+    "Ala dos Veteranos",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Baiana de Itapuã - Alice Gomes Pereira",
+   "tipo": "Destaque",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ritmistas de Ribeira",
+   "tipo": "30º no desfile",
+   "meta": [
+    "Ala das Colheres",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedoras de iguarias",
+   "tipo": "31º no desfile",
+   "meta": [
+    "Ata lá Certo Sim",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Baiana de Amaralina - Lígia Gonçalves",
+   "tipo": "Destaque",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vendedores da cata-ventos",
+   "tipo": "34º no desfile",
+   "meta": [
+    "Ala dos Boêmios",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Jardineiros",
+   "tipo": "35º no desfile",
+   "meta": [
+    "Ala Sempre Unida",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Dama da Sociedade - Mirtes Paranhos",
+   "tipo": "Destaque",
+   "meta": [
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Puxada do Xaréu",
+   "tipo": "37º no desfile",
+   "meta": [
+    "Ala do Espigão",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rede do Xaréu",
+   "tipo": "38º no desfile",
+   "meta": [
+    "Ala do Relógio",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Academia do Mestre Pastinha",
+   "tipo": "39º no desfile",
+   "meta": [
+    "Ala da Capoeira",
+    "Segunda parte - legendária Bahia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Escravos nobres",
+   "tipo": "40º no desfile",
+   "meta": [
+    "Ala Às de Ouro",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Caçadores nobres",
+   "tipo": "41º no desfile",
+   "meta": [
+    "Ala dos Encantados",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ouriversaria - Maria Helena dos Santos",
+   "tipo": "Destaque",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pescadores Nobres",
+   "tipo": "43º no desfile",
+   "meta": [
+    "Ala Sem Mais Um",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Peixeiros",
+   "tipo": "45º no desfile",
+   "meta": [
+    "Ala da Mocidade",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ouriversaria - Moacir Moura Medrado",
+   "tipo": "Destaque",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Arte Negra",
+   "tipo": "47º no desfile",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": [
+    "Luminárias: Carreta com as atrizes Alice e Rita de Cássia"
+   ]
+  },
+  {
+   "titulo": "Acendedores de lampiões",
+   "tipo": "48º no desfile",
+   "meta": [
+    "Ala Mandingueiros da Mina",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Estilo Barroco - Válter Francisco de Araújo",
+   "tipo": "Destaque",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "2ª Porta-Bandeira: Sarly Silva e 2° Mestre-Sala",
+   "tipo": "50º no desfile",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As Islamitas",
+   "tipo": "51º no desfile",
+   "meta": [
+    "Ala das Mulatas",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Arte Negra - Aziza Perlingeiro",
+   "tipo": "Destaque",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Meninos da Guiné",
+   "tipo": "53º no desfile",
+   "meta": [
+    "Ala Mirim",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ferramenta dos Santos",
+   "tipo": "54º no desfile",
+   "meta": [
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": [
+    "Carreta com os Orixás: Oxum (Zélia de Andrade), Oxalá (Joaquim Euclides de Oliveira), Yansã (Martha Maria dos Santos), Yemanjá (Solange Silva), Xangô (Eduardo Casali), Oxóssi (Ary de Melo), Ogum (Carlos R. G. dos Santos). Oxumaré (Luzia Miranda)"
+   ]
+  },
+  {
+   "titulo": "Dançarmos de Angola",
+   "tipo": "55º no desfile",
+   "meta": [
+    "Ala Maravilhas da Arte Negra",
+    "Terceira parte - Arte Negra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Baianas do Bonfim",
+   "tipo": "56º no desfile",
+   "meta": [
+    "Ala das Empolgadas",
+    "Quarta parte - cultos e tradições"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Lavagem do Bonfim",
+   "tipo": "58º no desfile",
+   "meta": [
+    "Ala do Estácio",
+    "Quarta parte - cultos e tradições"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ministros dos Santos",
+   "tipo": "59º no desfile",
+   "meta": [
+    "Ala dos Marechais",
+    "Quarta parte - cultos e tradições"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rainha do mar",
+   "tipo": "Ala",
+   "meta": [
+    "Quarta parte - cultos e tradições"
+   ],
+   "imagens": [],
+   "texto": [
+    "Carreta de Yemanjá com o destaque Neusa Martins"
+   ]
+  },
+  {
+   "titulo": "Baianas tradicionais",
+   "tipo": "61º no desfile",
+   "meta": [
+    "Quarta parte - cultos e tradições"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

@@ -37,33 +37,6 @@
   "Estes, assim que chegavam, eram recebidos com festas. Cada homem trazia na igara sua rede, logo retirada pela Amazona que o escolhera. Ao entardecer, sedentos, os índios galgavam a barreira pardacenta do rio à procura da rede, com os penachos ao vento e chocalhando os guizos que traziam no tornozelo. Ao anoitecer, iniciava-se o baile selvático. O cauim, servido em abundância, assim como o pó de paricá, que produzia sonhos paradisíacos, encarregavam-se de derreter o constrangedor receio.",
   "A festança continuava pela noite adentro. Pela manhã, cansados, eles voltavam às suas terras trazendo pendurado no peito o muiraquitã ofertado pelas Amazonas. As filhas desta união seriam as continuadoras da raça, os filhos trucidavam-nos ao nascer.",
   "As crendices, são muito comuns entre os nativos que ainda não se libertaram dos usos, costumes e tradições deixados por seus antepassados. No entanto, a lenda que mais variações sofre, conforme a região da Amazônia, é a do Saci-Pererê, também chamado de Kilaino e Curupira, que assume diversas características, sendo um dois mais espantosos e populares entes fantásticos das matas brasileiras. É o responsável por tudo o que parece misterioso aos homens da Amazônia. É malvado e bondoso ao mesmo tempo, senhor dos animais, protetor das árvores e muitas outras coisas, inclusive a explicação dos rumores misteriosos que originam as lendas em toda a Amazônia.",
-  "Ordem de Desfile:",
-  "1 - Abre-alas - A. Águia, símbolo da Portela, em movimento.",
-  "2 - Comissão de Frente",
-  "3 - Índios - Ala de coreografia",
-  "4 - Índios - ladeados por alegorias de mão",
-  "5 - Expedição de Francisco Orelhana no século XVI - Francisco Orelhana (Bigode) acompanhado de diversas alas masculinas fantasiadas com trajes da época.",
-  "6 - 3° Mestre-sala e Porta-bandeira - Augusto e Iracy",
-  "7 - O Sol e a Lua - Alberto Almeida e Wilma",
-  "8 - Alegoria - \"Tupã no seu reino encantado\" - ladeado por índios",
-  "9 - Sacis - meninos com um destaque",
-  "10 - Bandeirantes, Caçadores e Damas - alas mistas",
-  "11 - Bateria - comandada por Betinho",
-  "12 - Caçadores de Esmeraldas - diversas alas",
-  "13 - Jaçanã e Pagé - Paulete Silva e Luis Carlos",
-  "14 - Alegoria - \"Jaçanã, bela como uma flor\"",
-  "15 - Sacis - Meninos com um destaque",
-  "16 - 2° Mestre-sala e Porta-bandeira - Maurício e Eny",
-  "17 - Baianas",
-  "18 - Garimpeiros - ladeados por alegorias de mão",
-  "19 - Pedras Preciosas - Esmeralda, Topázio, Turmalina Rosa e Ametista",
-  "20 - 1° Mestre-sala e Porta-bandeira - Zequinha e Irene",
-  "21 - Caçadores de Pedras Preciosas",
-  "22 - Amazonas - mulheres representando as Icamiabas",
-  "23 - Alegoria - \"As Amazonas, mulheres guerreiras\"",
-  "24 - Sacis - meninos com um destaque",
-  "25 - Água Marinha e Diamante Azul - Odila e Clóvis Bornay",
-  "26 - A busca da fortuna - penetradores da mata Ladeados por alegorias de mão.",
   "Figurinos - Ruggy",
   "Enredo e fantasias - Clóvis Bornay",
   "Cenografia - Yarem"
@@ -72,8 +45,202 @@
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "A. Águia, símbolo da Portela, em movimento.",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Tupã no seu reino encantado",
+   "tipo": "Alegoria",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "ladeado por índios"
+   ]
+  },
+  {
+   "titulo": "Jaçanã, bela como uma flor",
+   "tipo": "Alegoria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As Amazonas, mulheres guerreiras",
+   "tipo": "Alegoria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Comissão de frente",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Índios",
+   "tipo": "3º no desfile",
+   "meta": [
+    "Ala de coreografia"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Índios - ladeados por alegorias de mão",
+   "tipo": "4º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Expedição de Francisco Orelhana no século XVI",
+   "tipo": "5º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Francisco Orelhana (Bigode) acompanhado de diversas alas masculinas fantasiadas com trajes da época."
+   ]
+  },
+  {
+   "titulo": "Augusto e Iracy",
+   "tipo": "3º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Sol e a Lua - Alberto Almeida e Wilma",
+   "tipo": "7º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sacis - meninos com um destaque",
+   "tipo": "9º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Bandeirantes, Caçadores e Damas - alas mistas",
+   "tipo": "10º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Comandada por Betinho",
+   "tipo": "Bateria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Caçadores de Esmeraldas - diversas alas",
+   "tipo": "12º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Jaçanã e Pagé - Paulete Silva e Luis Carlos",
+   "tipo": "13º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sacis - Meninos com um destaque",
+   "tipo": "15º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Maurício e Eny",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Baianas",
+   "tipo": "Baianas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Garimpeiros - ladeados por alegorias de mão",
+   "tipo": "18º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pedras Preciosas",
+   "tipo": "19º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Esmeralda, Topázio, Turmalina Rosa e Ametista"
+   ]
+  },
+  {
+   "titulo": "Zequinha e Irene",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Caçadores de Pedras Preciosas",
+   "tipo": "21º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Amazonas - mulheres representando as Icamiabas",
+   "tipo": "22º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sacis - meninos com um destaque",
+   "tipo": "24º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Água Marinha e Diamante Azul - Odila e Clóvis Bornay",
+   "tipo": "25º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A busca da fortuna",
+   "tipo": "26º no desfile",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "penetradores da mata Ladeados por alegorias de mão."
+   ]
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

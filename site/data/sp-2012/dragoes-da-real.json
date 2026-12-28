@@ -45,51 +45,258 @@
   "Mãe de Juiz, ofendida a cada partida e ainda diz que seu filho é amado e querido. Mãe polvo, é preciso ter muitos braços para cuidar e proteger seus filhos!",
   "Mãe do silêncio, Mãe dos doentes e dos sãos. Mãe que abraça e afaga",
   "As Mães queridíssimas que já partiram, as Mães em oração. Com certeza mãe é a forma que deus encontrou para poder representar o amor. A Dragões da Real, feliz nesta homenagem entende que, mais do que ninguém você, Mãe, é a pura realização, dando mais emoção aos sonhos do meu Dragão.",
-  "E salve todas as Mães, a todas mesmo, sem exceção !!",
-  "MONTAGEM TÉCNICA DO DESFILE",
-  "COMISSÃO DE FRENTE",
-  "CARRO 01 – ABRE ALAS – MÃE NATUREZA",
-  "ALA 01 – Ciclo da Vida",
-  "1 casal MSPB",
-  "ALA 02 – Mãe Primavera",
-  "* Bateria*",
-  "ALA 03 – Cavalo Marinho",
-  "ALA 04 – Canguru",
-  "ALA 05 – Tarântula",
-  "ALA 06 – Luta e Sobrevivência",
-  "CARRO 02 – MÃE BATALHADORA (DEVERES DE MÃE)",
-  "ALA 07 – Salve a Beleza",
-  "ALA 08 – Nutri e Agasalha",
-  "2 casal MSPB",
-  "ALA 09 – Medicina Caseira",
-  "ALA 10 – Teto Seguro (casa de Mãe)",
-  "ALA 11 – Mãe Mestra – primeira a educar",
-  "ALA 12 – Mães do Samba (baianas)",
-  "CARRO 03 – CORAÇÃO E DEVOÇÃO – FÉ",
-  "ALA 13 – Fé e Devoção",
-  "ALA 14 – Mães Preta – amas de leite",
-  "3 casal MSPB",
-  "ALA 15 – Mães de Santo",
-  "ALA 16 – Mães Mais que Especial",
-  "ALA 17 – Mães de Adoção",
-  "CARRO 4 – HUMOR",
-  "ALA 18 – Ring – Mães de Atleta",
-  "ALA 19 – Sogra – Segunda Mãe",
-  "ALA 20 – Mãe de Juiz",
-  "*Bateria*",
-  "ALA 21 – Passistas",
-  "ALA 22 – Mãe Polvo – Muitos Braços para Proteger",
-  "ALA 23 – Maes em Oração",
-  "CARRO 5 – MÃES DA DRAGÕES",
-  "ALA 24 – Convidados",
-  "ALA 25 – Obstetras (bateria)"
+  "E salve todas as Mães, a todas mesmo, sem exceção !!"
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "ABRE ALAS – MÃE NATUREZA",
+   "tipo": "Alegoria 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "MÃE BATALHADORA (DEVERES DE MÃE)",
+   "tipo": "Alegoria 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "CORAÇÃO E DEVOÇÃO – FÉ",
+   "tipo": "Alegoria 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "HUMOR",
+   "tipo": "Alegoria 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "MÃES DA DRAGÕES",
+   "tipo": "Alegoria 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Comissão de frente",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ciclo da Vida",
+   "tipo": "Ala 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1º casal de mestre-sala e porta-bandeira",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mãe Primavera",
+   "tipo": "Ala 2",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "* Bateria*"
+   ]
+  },
+  {
+   "titulo": "Cavalo Marinho",
+   "tipo": "Ala 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Canguru",
+   "tipo": "Ala 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Tarântula",
+   "tipo": "Ala 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Luta e Sobrevivência",
+   "tipo": "Ala 6",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Salve a Beleza",
+   "tipo": "Ala 7",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Nutri e Agasalha",
+   "tipo": "Ala 8",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "2º casal de mestre-sala e porta-bandeira",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Medicina Caseira",
+   "tipo": "Ala 9",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Teto Seguro (casa de Mãe)",
+   "tipo": "Ala 10",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mãe Mestra – primeira a educar",
+   "tipo": "Ala 11",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mães do Samba (baianas)",
+   "tipo": "Ala 12",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Fé e Devoção",
+   "tipo": "Ala 13",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mães Preta – amas de leite",
+   "tipo": "Ala 14",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "3º casal de mestre-sala e porta-bandeira",
+   "tipo": "3º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mães de Santo",
+   "tipo": "Ala 15",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mães Mais que Especial",
+   "tipo": "Ala 16",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mães de Adoção",
+   "tipo": "Ala 17",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ring – Mães de Atleta",
+   "tipo": "Ala 18",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sogra – Segunda Mãe",
+   "tipo": "Ala 19",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mãe de Juiz",
+   "tipo": "Ala 20",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "*Bateria*"
+   ]
+  },
+  {
+   "titulo": "Passistas",
+   "tipo": "Ala 21",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mãe Polvo – Muitos Braços para Proteger",
+   "tipo": "Ala 22",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Maes em Oração",
+   "tipo": "Ala 23",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Convidados",
+   "tipo": "Ala 24",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Obstetras (bateria)",
+   "tipo": "Ala 25",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

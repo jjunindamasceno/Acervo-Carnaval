@@ -3246,7 +3246,7 @@ async function renderSchool(slug, tab, item) {
   }
   if (e.web) e.web.atual = e.web[tab] || e.web.escola;
   const breve = (e.web && e.web.breve) || [];
-  $("#tabs").innerHTML = TABS.filter(([k]) => k === "por-tras" ? e.temAnalise : k === "publico" ? tab === k || PUB_ON : k === "roteiro" ? !!(e.roteiroTexto && e.roteiroTexto.length && !e.fantasias.length) : !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
+  $("#tabs").innerHTML = TABS.filter(([k]) => k === "por-tras" ? e.temAnalise : k === "publico" ? tab === k || PUB_ON : k === "roteiro" ? !!(e.roteiroTexto && e.roteiroTexto.length && !e.fantasias.length) : !e.web || ["sinopse", "samba", "ficha"].includes(k) || (k === "alas" && e.fantasias.length) || (k === "alegorias" && e.alegorias.length) || (k === "justificativa" && e.justificativa.length) || (k === "pesquisa" && e.pesquisa.length) || breve.includes(k) || (k === "jurados" && e.jurados && (!e.jurados.porEscola || e.jurados.porEscola[e.slug]))).map(([k, l]) => `<a href="#/${year}/${slug}/${k}" class="${k === tab ? "on" : ""}${breve.includes(k) ? " breve" : ""}">${l}${breve.includes(k) ? ` <small>(em breve)</small>` : ""}</a>`).join("");
   const on = $("#tabs .on"), tb = $("#tabs"); if (on) tb.scrollLeft = on.offsetLeft - (tb.clientWidth - on.offsetWidth) / 2;  /* só rola a barra de lado; scrollIntoView descia a página até as abas */
   const panel = $("#panel");
   const R = { sinopse: pSinopse, justificativa: pJust, "por-tras": pPorTras, alas: pCards, alegorias: pCards, casais: pCasais, samba: pSamba, roteiro: x => x.roteiro && x.roteiro.length ? pRoteiro(x) : pRoteiroTexto(x), ficha: pFicha, pesquisa: pPesquisa, jurados: pJurados, publico: () => "" }[tab] || pSinopse;
@@ -3670,7 +3670,7 @@ function card(e, c, kind, i) {
       <div class="txt clamp" data-read="${id}" data-title="${esc(c.tipo)}: ${esc(c.titulo)}">${c.texto.map(p => `<p>${esc(p)}</p>`).join("")}</div>
       <div class="row-actions">
         <button class="linkbtn" data-more>Ler tudo</button>
-        ${e.pdf || (e.livro && (e.livro.url || e.livro.drive)) ? `<a class="linkbtn" href="${e.pdf ? `${e.pdf}#page=${c.pagina}` : livroUrl(e, c.pagina)}" target="_blank" rel="noopener">${e.pdf ? "PDF" : "Livro"} p. ${c.pagina}</a>` : ""}
+        ${c.pagina && (e.pdf || (e.livro && (e.livro.url || e.livro.drive))) ? `<a class="linkbtn" href="${e.pdf ? `${e.pdf}#page=${c.pagina}` : livroUrl(e, c.pagina)}" target="_blank" rel="noopener">${e.pdf ? "PDF" : "Livro"} p. ${c.pagina}</a>` : ""}
       </div>
     </div>
   </article>`;
@@ -3945,6 +3945,7 @@ const tts = (() => {
     if (i !== aIdx) { aIdx = i; if (aEls[i]) highlight({ el: aEls[i] }); }
     $("#playerBar").style.width = `${Math.min(100, (t / (d || 1)) * 100)}%`;
     if (fase === "espera") return;
+    if (aEntry.fim && t >= aEntry.fim) { au.pause(); finish(); return; }  /* o resto da gravação lia a lista de alas, que agora tem aba própria */
     if (!au.paused && au.readyState >= 3) { player.classList.remove("carregando"); $(".player-kicker").textContent = `Ouvindo · ${mmss(t)} / ${mmss(d)}`; }
     if (fase === "intro" && !inicio && ((virou && arq.cheio) || t >= aEntry.introDur - 0.3)) { irPara(t); return; }
     if (d && navigator.mediaSession && navigator.mediaSession.setPositionState) { try { navigator.mediaSession.setPositionState({ duration: d, position: Math.min(t, d), playbackRate: rate }); } catch (_) {} }

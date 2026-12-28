@@ -93,39 +93,6 @@
   "Trecho do samba de enredo de 1989 da Leandro de Itaquera",
   "• Pontos importantes:",
   "- A musicalidade, ritmo e a ginga do negro, O samba como forma de resistência, Escola de Samba – zona da paz, ponto de resistência da cultura negra, Carnavais afros da Leandro de Itaquera, “Elo da Paz – O Arco-íris de Oxumarê, Festa na Senzala\", “Babalotim – A História dos Afoxés”, “Batuque – A força de uma raça”, “300 anos de Zumbi – A festa é nossa”, “Afro Bahia – Da revolta dos Malês ao esplendor de um novo dia, a Roma negra invade Itaquera neste dia de alegria\", O Leão Guerreiro da zona leste “pede passagem” em homenagem ao samba e suas coirmãs, Leandro de Itaquera – “Quilombo do samba paulistano”.",
-  "MONTAGEM TÉCNICA",
-  "PRIMEIRO SETOR: “Com as bênçãos de Mãe África os tambores da Zona Leste anunciam a chegada do Leão Guerreiro na avenida.”",
-  "• Comissão de Frente: “Os Guerreiros de Zumbi”",
-  "• Primeiro Casal de Mestre-Sala / Porta Bandeira (Pavilhão Oficial): “Com as bênçãos de Mãe África”",
-  "• Ala 01 (Baianas): “Mãe África, berço da nossa existência”",
-  "• Carro Abre-Alas: “O Leão Guerreiro da Zona Leste convoca a corte de Ganga Zumba, nosso grande rei neste carnaval.”",
-  "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”",
-  "• Ala 02: “A Nação Banto”",
-  "• Ala 03 (Bateria): “Com as bênçãos de Xangô, a Nação Iorubá”",
-  "• Ala 04: “A Nação Jêje”",
-  "• Casal de Mestre-Sala / Porta-Bandeira: “As Riquezas da Terra Brasil”",
-  "• Ala 05: “As riquezas do nosso Brasil 1 – Ciclo do Açúcar”",
-  "• Ala 06: “As riquezas do nosso Brasil 2 – Ciclo do Ouro”",
-  "• Ala 07: “As riquezas do nosso Brasil 3 – Ciclo do Café”",
-  "• Carro 02: “A força do Negro e a construção das riquezas do nosso Brasil.”",
-  "TERCEIRO SETOR: “Seja na Religião, nas Artes, na Culinária ou em suas Festas, o Negro mostra a sua cultura, sua alegria e seu valor.”",
-  "• Ala 08: “O Candomblé e a Religiosidade do Negro”",
-  "• Ala09: “A Umbanda e o Sincretismo Negro”",
-  "• Ala 10: “A dança e Musicalidade do Negro”",
-  "• Casal de Mestre-Sala / Porta-Bandeira Mirim: “O Rico Folclore Brasileiro”",
-  "• Ala 11: “Congadas, Maracatus, Maculelês: As festas de origem negra no Brasil”",
-  "• Ala 12: “A Culinária de origem Africana”",
-  "• Ala 13: “As Artes Negras no Brasil”",
-  "• Carro 03: “O Negro e a Miscigenação Cultural – Orgulho de sermos Afro-Brasileiros.”",
-  "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”",
-  "• Ala 14: “1988 – Elo da Paz, o Arco-íris de Oxumarê, Festa na Senzala”",
-  "• Ala 15: “1989 – Babalotim, a História dos Afoxés”",
-  "• Ala 16: “1992 – Batuque, a Força de Uma Raça”;",
-  "• Ala 17: “1996 – 300 anos de Zumbi, a Festa é Nossa”",
-  "• Ala 18: “2008 – Afro Bahia, da Revolta dos Malês ao Esplendor de um novo dia, a Roma Negra Invade Itaquera neste Dia de Alegria”;",
-  "• Casal de Mestre-Sala / Porta Bandeira (Pavilhão de Enredo): “O Quilombo da Leandro de Itaquera”;",
-  "• Ala 19 (Velha Guarda): “Leandro de Itaquera pede Passagem em Respeito às Tradições”",
-  "• Carro 04: “É carnaval e o Negro está em festa, exaltando a tradição e o Quilombo do Samba Paulistano – Leandro de Itaquera.” ( Ala das crianças (na quarta alegoria) – “A nossa vermelho branco do amanhã ) Rodrigo Cadete / Fabio Flisch",
   "DISPUTA DE SAMBA-ENREDO 2013/ REGULAMENTO",
   "\"O Leão Guerreiro Mostra Sua Força!",
   "É a Garra e a Bravura do Negro no Quilombo da Leandro de Itaquera\"",
@@ -157,8 +124,273 @@
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "O Leão Guerreiro da Zona Leste convoca a corte de Ganga Zumba, nosso grande rei neste carnaval",
+   "tipo": "Abre-alas",
+   "meta": [
+    "PRIMEIRO SETOR: “Com as bênçãos de Mãe África os tambores da Zona Leste anunciam a chegada do Leão Guerreiro na avenida.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A força do Negro e a construção das riquezas do nosso Brasil",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Negro e a Miscigenação Cultural – Orgulho de sermos Afro-Brasileiros",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "“É carnaval e o Negro está em festa, exaltando a tradição e o Quilombo do Samba Paulistano",
+   "tipo": "Alegoria 4",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": [
+    "Leandro de Itaquera.” ( Ala das crianças (na quarta alegoria) – “A nossa vermelho branco do amanhã ) Rodrigo Cadete / Fabio Flisch"
+   ]
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Os Guerreiros de Zumbi",
+   "tipo": "Comissão de frente",
+   "meta": [
+    "PRIMEIRO SETOR: “Com as bênçãos de Mãe África os tambores da Zona Leste anunciam a chegada do Leão Guerreiro na avenida.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Com as bênçãos de Mãe África",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "PRIMEIRO SETOR: “Com as bênçãos de Mãe África os tambores da Zona Leste anunciam a chegada do Leão Guerreiro na avenida.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mãe África, berço da nossa existência",
+   "tipo": "Ala 1 (Baianas)",
+   "meta": [
+    "PRIMEIRO SETOR: “Com as bênçãos de Mãe África os tambores da Zona Leste anunciam a chegada do Leão Guerreiro na avenida.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Nação Banto",
+   "tipo": "Ala 2",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Com as bênçãos de Xangô, a Nação Iorubá",
+   "tipo": "Ala 3 (Bateria)",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Nação Jêje",
+   "tipo": "Ala 4",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As Riquezas da Terra Brasil",
+   "tipo": "Casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As riquezas do nosso Brasil 1 – Ciclo do Açúcar",
+   "tipo": "Ala 5",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As riquezas do nosso Brasil 2 – Ciclo do Ouro",
+   "tipo": "Ala 6",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As riquezas do nosso Brasil 3 – Ciclo do Café",
+   "tipo": "Ala 7",
+   "meta": [
+    "SEGUNDO SETOR: “A Força do Negro, que com braço forte construiu o nosso Brasil.”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "TERCEIRO SETOR",
+   "tipo": "Setor",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "“Seja na Religião, nas Artes, na Culinária ou em suas Festas, o Negro mostra a sua cultura, sua alegria e seu valor.”"
+   ]
+  },
+  {
+   "titulo": "O Candomblé e a Religiosidade do Negro",
+   "tipo": "Ala 8",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Umbanda e o Sincretismo Negro",
+   "tipo": "Ala 9",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A dança e Musicalidade do Negro",
+   "tipo": "Ala 10",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Rico Folclore Brasileiro",
+   "tipo": "Casal mirim de mestre-sala e porta-bandeira",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Congadas, Maracatus, Maculelês: As festas de origem negra no Brasil",
+   "tipo": "Ala 11",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Culinária de origem Africana",
+   "tipo": "Ala 12",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As Artes Negras no Brasil",
+   "tipo": "Ala 13",
+   "meta": [
+    "TERCEIRO SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1988 – Elo da Paz, o Arco-íris de Oxumarê, Festa na Senzala",
+   "tipo": "Ala 14",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1989 – Babalotim, a História dos Afoxés",
+   "tipo": "Ala 15",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1992 – Batuque, a Força de Uma Raça",
+   "tipo": "Ala 16",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1996 – 300 anos de Zumbi, a Festa é Nossa",
+   "tipo": "Ala 17",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "2008 – Afro Bahia, da Revolta dos Malês ao Esplendor de um novo dia, a Roma Negra Invade Itaquera neste Dia de Alegria",
+   "tipo": "Ala 18",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Quilombo da Leandro de Itaquera",
+   "tipo": "Casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Leandro de Itaquera pede Passagem em Respeito às Tradições",
+   "tipo": "Ala 19 (Velha Guarda)",
+   "meta": [
+    "QUARTO SETOR: “A Resistência do Samba e o Quilombo Leandro de Itaquera”"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

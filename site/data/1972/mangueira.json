@@ -93,51 +93,6 @@
   "As alas não tiveram suas festas anuais costumeiras e as fantasias são resultantes de preciosas economias.",
   "A Escola e os seus componentes estiveram unidos o ano inteiro nessa luta. Por isso, o Carnaval de 1972 tem muito mais valor para a Mangueira; é um carnaval especial mesmo.",
   "Hoje, já é um dia de vitória para a Estação Primeira.",
-  "1° Setor:",
-  "Comissão de Frente - Ala dos Duques",
-  "Abre-Alas - Homenagens aos grupos carnavalescos",
-  "Coringas - Ala dos Príncipes e Ala dos Embaixadores",
-  "Gregos e Gregas - Ala dos Seresteiros e Ala Comigo Ninguém Pode",
-  "Escravas Egípcias - Destaque: Maria Aparecida, Ala das Princesinhas, Ala Deixa Comigo, Ala das Caçulinhas e Ala Ninguém é de Ninguém",
-  "Romanos - Ala do Brasão, Ala dos Barões, Ala dos Esforçados, Ala das Brasinhas e Ala da Firmeza",
-  "3° Casal de Porta-Bandeira e Mestre-Sala - Tidinha e Arílton",
-  "Damas Jovens do Rei Sol - Destaque: Toninho, Ala das Impossíveis e Ala das Caprichosas",
-  "Carnaval de Veneza e Polichinelo - Destaque: Ilka e Oscar, Ala do Embalo, Ala Chove e não Molha e Ala dos Imperadores",
-  "2° Setor:",
-  "Dama da Corte de Portugal - Destaque: Natalina",
-  "Índios - Destaque: Marta e Elenir, Ala de Indios",
-  "Trio dos Pandeiros de Ouro - Carlinhos, Rogério e Pimpolho",
-  "Ala da Bateria com suas baianas",
-  "Carro de som",
-  "Orixás - Destaque: Edina, Ala dos Afoxês",
-  "Africana - Ala é com Nós Mesmo, Ala das Moderninhas, Ala Metida a Bacana e Ala das Meninas da Praia, Destaque:Iara Marques",
-  "Feitores - Ala dos Fidalgos, Ala dos Invencíveis e Ala dos Aliados",
-  "2° Casal de Porta-Bandeira e Mestre-Sala - Mocinha e Arísio",
-  "Grupo de Passistas da Ala Vê se Entende e Ala Sambossa",
-  "Maracatu - Destaque: Wílson e Vera Lúcia, Ala da Côrte, Ala dos Milionários de Paris e Grupo-show O Problema É Seu",
-  "Moças e Rapazes das Flores - Ala dos Grã-finos, Ala Nós Somos Assim, Ala dos Funcionários, Ala Depois Eu Digo e Baianas Grã-finas",
-  "3° Setor:",
-  "Alegoria - \"Carnaval de Ontem, de Hoje e de Sempre\"",
-  "Conjunto-show da Ala Vê se Entende",
-  "Exaltação ao Carnaval - passistas e ritmistas da Escola",
-  "Baianas - Destaque: Nininha Ala das Baianas Tradicionais e Ala das Baianas Destacadas",
-  "1° Casal de Porta-Bandeira e Mestre-Sala - Neide, Delegado e Zequinha",
-  "Festa de Carnaval - Destaque: Maria Ramos",
-  "Mangueira - Destaque: Zinha, Conjunto de ritmistas e passistas da Escola e Ala do Melão",
-  "Escolas de Samba - Destaque: Doralice, Ala de Xangô",
-  "Passistas da Ala Vê se Entende",
-  "Baile do Municipal - Destaque: Edith",
-  "Homenagem à Portela - Destaque: Jorge, Ala Só Vai Quem Pode e Ala dos Intocáveis",
-  "Homenagem ao Império Serrano - Destaque: Teresa, Ala dos Jornaleiros",
-  "Homenagem ao Salgueiro - Destaque: Ilma, Ala Deixa Falar. e Ala Deixa Isso Comigo",
-  "Homenagem aos Frevos e Ranchos - Grupo-show da Escola]",
-  "Homenagem aos Blocos do Cacique de Ramos, Bafo da Onça e Boêmios de Irajá - Componentes dessas agremiações",
-  "Folia - Destaque: Cotinha, Conjunto de passistas Anik Malvil",
-  "Pierrôs - Ala dos Nobres",
-  "Colombinas - Crianças da Mangueira",
-  "Passistas da Ala Vê se Entende",
-  "Arlequins - Crianças da Mangueira",
-  "Apoteose - Ala Sambrasa",
   "Enredo - Pedro Paulo Lopes",
   "Figurinos - Juca",
   "Cenógrafos - José Rodrigues, Bigode e Pitter Gasper",
@@ -147,8 +102,414 @@
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Homenagens aos grupos carnavalescos",
+   "tipo": "Abre-alas",
+   "meta": [
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Carnaval de Ontem, de Hoje e de Sempre",
+   "tipo": "Alegoria",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Ala dos Duques",
+   "tipo": "Comissão de frente",
+   "meta": [
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Coringas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Príncipes e Ala dos Embaixadores",
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Gregos e Gregas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Seresteiros e Ala Comigo Ninguém Pode",
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Escravas Egípcias",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Maria Aparecida, Ala das Princesinhas, Ala Deixa Comigo, Ala das Caçulinhas e Ala Ninguém é de Ninguém",
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Romanos",
+   "tipo": "Ala",
+   "meta": [
+    "Ala do Brasão, Ala dos Barões, Ala dos Esforçados, Ala das Brasinhas e Ala da Firmeza",
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Tidinha e Arílton",
+   "tipo": "3º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Damas Jovens do Rei Sol",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Toninho, Ala das Impossíveis e Ala das Caprichosas",
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Carnaval de Veneza e Polichinelo",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Ilka e Oscar, Ala do Embalo, Ala Chove e não Molha e Ala dos Imperadores",
+    "1° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Dama da Corte de Portugal",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Natalina",
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Índios",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Marta e Elenir, Ala de Indios",
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Trio dos Pandeiros de Ouro - Carlinhos, Rogério e Pimpolho",
+   "tipo": "Ala",
+   "meta": [
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ala da Bateria com suas baianas",
+   "tipo": "Ala",
+   "meta": [
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Carro de som",
+   "tipo": "Ala",
+   "meta": [
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Orixás",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Edina, Ala dos Afoxês",
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Africana",
+   "tipo": "Ala",
+   "meta": [
+    "Ala é com Nós Mesmo, Ala das Moderninhas, Ala Metida a Bacana e Ala das Meninas da Praia, Destaque:Iara Marques",
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Feitores",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Fidalgos, Ala dos Invencíveis e Ala dos Aliados",
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mocinha e Arísio",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Grupo de Passistas da Ala Vê se Entende e Ala Sambossa",
+   "tipo": "Ala",
+   "meta": [
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Maracatu",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Wílson e Vera Lúcia, Ala da Côrte, Ala dos Milionários de Paris e Grupo-show O Problema É Seu",
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Moças e Rapazes das Flores",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Grã-finos, Ala Nós Somos Assim, Ala dos Funcionários, Ala Depois Eu Digo e Baianas Grã-finas",
+    "2° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Conjunto-show da Ala Vê se Entende",
+   "tipo": "Ala",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Exaltação ao Carnaval - passistas e ritmistas da Escola",
+   "tipo": "Ala",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Destaque",
+   "tipo": "Baianas",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": [
+    "Nininha Ala das Baianas Tradicionais e Ala das Baianas Destacadas"
+   ]
+  },
+  {
+   "titulo": "Neide, Delegado e Zequinha",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Festa de Carnaval",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Maria Ramos",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mangueira",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Zinha, Conjunto de ritmistas e passistas da Escola e Ala do Melão",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Escolas de Samba",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Doralice, Ala de Xangô",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Passistas da Ala Vê se Entende",
+   "tipo": "Ala",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Baile do Municipal",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Edith",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Homenagem à Portela",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Jorge, Ala Só Vai Quem Pode e Ala dos Intocáveis",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Homenagem ao Império Serrano",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Teresa, Ala dos Jornaleiros",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Homenagem ao Salgueiro",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Ilma, Ala Deixa Falar. e Ala Deixa Isso Comigo",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Homenagem aos Frevos e Ranchos",
+   "tipo": "Ala",
+   "meta": [
+    "Grupo-show da Escola]",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Homenagem aos Blocos do Cacique de Ramos, Bafo da Onça e Boêmios de Irajá - Componentes dessas agremiações",
+   "tipo": "Ala",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Folia",
+   "tipo": "Ala",
+   "meta": [
+    "Destaque: Cotinha, Conjunto de passistas Anik Malvil",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pierrôs",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Nobres",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Colombinas - Crianças da Mangueira",
+   "tipo": "Ala",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Passistas da Ala Vê se Entende",
+   "tipo": "Ala",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Arlequins - Crianças da Mangueira",
+   "tipo": "Ala",
+   "meta": [
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Apoteose",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Sambrasa",
+    "3° Setor"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

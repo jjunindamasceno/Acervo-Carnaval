@@ -71,45 +71,206 @@
   "A enxada vira estandarte, a palha é fantasia, o suor vira brilho na avenida.",
   "Pois a Terra é mãe, é altar, é amanhã.",
   "E quem planta com amor, colhe o eterno carnaval da fartura.",
-  "Colhe o amanhã no hoje, colhe a vida com alegria, colhe a esperança feita flor, e samba — samba como quem agradece: por cada semente, por cada fruto, por cada homem do campo, que nunca desistiu.",
-  "ROTEIRO DE DESFILE",
-  "COMISSÃO DE FRENTE: “No princípio era a terra e a semente”",
-  "Florestas e os Rios – Águas Sagradas",
-  "ABRE - ALAS: “A Criação da Natureza\"",
-  "(Tupã e deusas da Agricultura, fertilidade e fartura)",
-  "Povos Originários - Os donos da Terra",
-  "Portugueses – Invasores que tomaram a terra.",
-  "O Negro na Lavoura de Cana de Açucar – Trabalho Forçado",
-  "Trigo – Nova cultura na agricultura",
-  "Algodão – Nova cultura na agricultura",
-  "Hortaliças – Nova cultura na agricultura",
-  "Lutas e Guerras pela Terra (Canudos e Contestado)",
-  "CARRO 2: \"A Ganância e a Cobiça Humana – Os vilões da Agricultura\"",
-  "(desmatamento, agrotóxicos, latifúndio, pragas, chapéu de bruxa, secas, queimadas, trator da devastação e o clamor por terra – seu pedacinho de chão...)",
-  "Libélula e Aranha",
-  "Abelha - Insetos Amigos da Agricultura",
-  "Joaninha - Insetos Amigos da Agricultura",
-  "Espantalhos",
-  "Girassol – Amigas e Protetoras da Agricultura",
-  "Capuchinha e Funcho – Amigas e Protetoras da Agricultura",
-  "CARRO 3: \" O Homem da roça e sua Religiosidade - A fé do homem do Campo”",
-  "(O Lavrador e a Oração, Pedidos e Agradecimentos pela plantação e bençãos ao sol e a chuva; Cena da roça, casa, roçado de feijão, mandioca, milho. Galinha, porcos no quintal, a vaca leiteira, a música do campo).",
-  "Agricultura Crioula, Semente Crioula",
-  "Milho Crioulo",
-  "Arroz Orgânico",
-  "Café de quintal",
-  "Cacau de Esperança",
-  "Verduras e Legumes brotam nos quintais",
-  "Homem do Campo",
-  "Carro 4: \"A Terra Dividida é a Festa de Colheita que Alimenta\"",
-  "(Terra prometida de fartura e partilha, Sustentabilidade, viver com a Terra não contra ela, plantar com a Natureza, Sem Desmatamento, Grande Festa da Colheita)."
+  "Colhe o amanhã no hoje, colhe a vida com alegria, colhe a esperança feita flor, e samba — samba como quem agradece: por cada semente, por cada fruto, por cada homem do campo, que nunca desistiu."
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "A Criação da Natureza",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "(Tupã e deusas da Agricultura, fertilidade e fartura)"
+   ]
+  },
+  {
+   "titulo": "A Ganância e a Cobiça Humana – Os vilões da Agricultura",
+   "tipo": "Alegoria 2",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "(desmatamento, agrotóxicos, latifúndio, pragas, chapéu de bruxa, secas, queimadas, trator da devastação e o clamor por terra – seu pedacinho de chão...)"
+   ]
+  },
+  {
+   "titulo": "O Homem da roça e sua Religiosidade - A fé do homem do Campo",
+   "tipo": "Alegoria 3",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "(O Lavrador e a Oração, Pedidos e Agradecimentos pela plantação e bençãos ao sol e a chuva; Cena da roça, casa, roçado de feijão, mandioca, milho. Galinha, porcos no quintal, a vaca leiteira, a música do campo)."
+   ]
+  },
+  {
+   "titulo": "A Terra Dividida é a Festa de Colheita que Alimenta",
+   "tipo": "Alegoria 4",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "(Terra prometida de fartura e partilha, Sustentabilidade, viver com a Terra não contra ela, plantar com a Natureza, Sem Desmatamento, Grande Festa da Colheita)."
+   ]
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "No princípio era a terra e a semente",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Florestas e os Rios – Águas Sagradas",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Povos Originários - Os donos da Terra",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Portugueses – Invasores que tomaram a terra",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Negro na Lavoura de Cana de Açucar – Trabalho Forçado",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Trigo – Nova cultura na agricultura",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Algodão – Nova cultura na agricultura",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Hortaliças – Nova cultura na agricultura",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Lutas e Guerras pela Terra (Canudos e Contestado)",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Libélula e Aranha",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Abelha - Insetos Amigos da Agricultura",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Joaninha - Insetos Amigos da Agricultura",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Espantalhos",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Girassol – Amigas e Protetoras da Agricultura",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Capuchinha e Funcho – Amigas e Protetoras da Agricultura",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Agricultura Crioula, Semente Crioula",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Milho Crioulo",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Arroz Orgânico",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Café de quintal",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Cacau de Esperança",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Verduras e Legumes brotam nos quintais",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Homem do Campo",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

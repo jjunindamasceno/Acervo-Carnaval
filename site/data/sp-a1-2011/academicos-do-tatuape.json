@@ -52,40 +52,214 @@
   "Mas hoje para nós, é Domingo de carnaval dia do nosso desfile, nesse momento, nos consideramos um grande rei momo, homenageando o carnaval e as escolas de samba. E nesse momento vamos em busca de nosso objetivo, mesmo respeitando todas as outras agremiações, mas temos um sonho e vamos em busca dele, que é o sonho de ser CAMPEÃO.",
   "* Observação",
   "*Gostaríamos de deixar bem claro que, com certeza surgirá a pergunta mas nos outros dias da semana não fazemos ou faríamos nada disso que relatamos?. É claro que sim, mas sabemos também que dessa forma que citamos, somente o Domingo nos proporciona esse prazer, pois é o dia da folga para alguns, ou sem aulas para outros, enfim é o dia em que a possibilidade da família estar reunida é maior, e acontecer tudo o que relatamos, com certeza será inevitável.",
-  "• *Outro fator que gostaríamos de deixar claro é que nesse enredo não nos preocuparemos com datas ou ordens cronológicas de cada história, e sim com uma divisão estética de desfile prevalecendo a liberdade de expressão e poética da obra.",
-  "Roteiro da escola",
-  "1° SETOR: Dia da Fé Cristã e Homenagens",
-  "Comissão de frente: Fé cristã",
-  "1° casal: Domingo de ramos",
-  "Carro Abre Alas: Fé cristã, Domingo o dia do Senhor",
-  "Ala: O dia do Senhor, as missas de Domingo",
-  "Ala das Crianças: Domingo de Páscoa",
-  "Ala: Dia das mães ( baianas )",
-  "Ala: Dia dos pais",
-  "2° SETOR: Dia de reunir a família, lazer e esporte.",
-  "Ala: Domingo no zoológico",
-  "Carro: Domingo no parque, mente sã, corpo são.",
-  "Ala: Domingo de praia",
-  "Ala: Churrascaria e macarronada",
-  "2° Casal: Pipoca, guaraná e T V",
-  "Ala: Hoje é dia de Formula 1.",
-  "Ala: Domingo de futebol, Clássico das multidões.",
-  "3° SETOR: Domingo de diversão e manifestações sociais e culturais.",
-  "Carro: Parada gay, o dia do não ao “preconceito”",
-  "Ala: Domingo no Teatro",
-  "Ala: Domingo no Cinema",
-  "Ala: Boêmios e a música",
-  "Ala: Discotecas e eletrônica",
-  "Ala: Domingo de Carnaval",
-  "Carro: Domingo de Carnaval, é hoje o dia, o sonho de ser campeão",
-  "Bateria: O domingo cantado em verso e prosa ( deslocamento livre )."
+  "• *Outro fator que gostaríamos de deixar claro é que nesse enredo não nos preocuparemos com datas ou ordens cronológicas de cada história, e sim com uma divisão estética de desfile prevalecendo a liberdade de expressão e poética da obra."
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Fé cristã, Domingo o dia do Senhor",
+   "tipo": "Abre-alas",
+   "meta": [
+    "1° SETOR: Dia da Fé Cristã e Homenagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo no parque, mente sã, corpo são",
+   "tipo": "Alegoria",
+   "meta": [
+    "2° SETOR: Dia de reunir a família, lazer e esporte."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Parada gay, o dia do não ao “preconceito”",
+   "tipo": "Alegoria",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo de Carnaval, é hoje o dia, o sonho de ser campeão",
+   "tipo": "Alegoria",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Fé cristã",
+   "tipo": "Comissão de frente",
+   "meta": [
+    "1° SETOR: Dia da Fé Cristã e Homenagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo de ramos",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "1° SETOR: Dia da Fé Cristã e Homenagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O dia do Senhor, as missas de Domingo",
+   "tipo": "Ala",
+   "meta": [
+    "1° SETOR: Dia da Fé Cristã e Homenagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ala das Crianças: Domingo de Páscoa",
+   "tipo": "Ala",
+   "meta": [
+    "1° SETOR: Dia da Fé Cristã e Homenagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Dia das mães ( baianas )",
+   "tipo": "Ala",
+   "meta": [
+    "1° SETOR: Dia da Fé Cristã e Homenagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Dia dos pais",
+   "tipo": "Ala",
+   "meta": [
+    "1° SETOR: Dia da Fé Cristã e Homenagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo no zoológico",
+   "tipo": "Ala",
+   "meta": [
+    "2° SETOR: Dia de reunir a família, lazer e esporte."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo de praia",
+   "tipo": "Ala",
+   "meta": [
+    "2° SETOR: Dia de reunir a família, lazer e esporte."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Churrascaria e macarronada",
+   "tipo": "Ala",
+   "meta": [
+    "2° SETOR: Dia de reunir a família, lazer e esporte."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pipoca, guaraná e T V",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "2° SETOR: Dia de reunir a família, lazer e esporte."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Hoje é dia de Formula 1",
+   "tipo": "Ala",
+   "meta": [
+    "2° SETOR: Dia de reunir a família, lazer e esporte."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo de futebol, Clássico das multidões",
+   "tipo": "Ala",
+   "meta": [
+    "2° SETOR: Dia de reunir a família, lazer e esporte."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo no Teatro",
+   "tipo": "Ala",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo no Cinema",
+   "tipo": "Ala",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Boêmios e a música",
+   "tipo": "Ala",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Discotecas e eletrônica",
+   "tipo": "Ala",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Domingo de Carnaval",
+   "tipo": "Ala",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O domingo cantado em verso e prosa ( deslocamento livre )",
+   "tipo": "Bateria",
+   "meta": [
+    "3° SETOR: Domingo de diversão e manifestações sociais e culturais."
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

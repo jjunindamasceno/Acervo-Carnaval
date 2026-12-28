@@ -28,42 +28,228 @@
   "Uma escrava que virou santa reverencia a força feminina que nos faz refletir em suas atitudes formadas por amor, respeito, lealdade, pureza, carinho e afeto. Sua realeza e seus princípios contribuíram na busca pela liberdade e se manteve presente perante as leis de um mundo escravista durante anos.",
   "Mas seu sacrifício não foi em vão. Em tom de clamor, Cabuçu vem reivindicar: Tire sua mordaça do caminho... que eu quero gritar a minha cor.",
   "Prece à Santa Anastacia:",
-  "\"Vemos que alguns algozes fizeram de tua vida um martírio, violentou tiranicamente a tua mocidade, vemos também no teu semblante macio, no teu rosto suave e tranqüilo, a paz que o sofrimento não conseguiu perturbar. Isso quer dizer que era pura, superior, tanto assim que Deus levou-te para as planuras do céu e deu-te o poder de fazeres curas. Graças e milagres mil, Anastácia pedimos-te... Roga por nós, protege-nos no teu manto. Dê graças e com teu olhar bondoso firme e penetrante, afasta de nós os males e os maldizeres do mundo\".",
-  "Roteiro de desfile:",
-  "Comissão de Frente: Guerreiros Bantus.",
-  "Ala 1: Povo Bantu.",
-  "Alegoria 1 (Abre Alas): Reino do Congo",
-  "Primeiro Setor: HERANÇA BANTU.",
-  "Ala 2: Família Real de Galangas.",
-  "Ala 3: Criadores de Galinha D’Angola.",
-  "Ala 4: Caçadores.",
-  "Ala 5: Mestres da Metalurgia do Ferro.",
-  "Ala 6: Escravidão na Própria África.",
-  "Tripé e Ala 7: Madalena Negreiro.",
-  "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA",
-  "Ala 8 (Baianas): Rainha Mãe de Santa.",
-  "Primeiro Casal de Mestre Sala e Porta Bandeira: Herança Galanga",
-  "Ala 9 (Bateria): Rei Galanga é Chico Rei, Símbolo da Resistência de Anastácia.",
-  "Ala 10 (Passistas): Resistência ao Assédio.",
-  "Ala 11: A Inveja Na Máscara de Ferro.",
-  "Ala 12: Curar Sem Olhar a Quem.",
-  "Ala 13 (Crianças): Camélias Brancas da Liberdade.",
-  "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE.",
-  "Ala 14 (Velha guarda): Irmandade de Nossa. Senhora do Rosário e São Benedito dos Homens Pretos.",
-  "Ala 15: Construção da Igreja.",
-  "Ala 16: Curandeira Afro-Brasileira.",
-  "Ala 17: Heroína Contra o Racismo.",
-  "Ala 18: Devotos de Anastácia.",
-  "Alegoria 2: Santuário de Anastácia, a Escrava Santa do Brasil.",
-  "Ala 19: Legado de Anastácia.",
-  "Ala 20 (Compositores): Romeiros."
+  "\"Vemos que alguns algozes fizeram de tua vida um martírio, violentou tiranicamente a tua mocidade, vemos também no teu semblante macio, no teu rosto suave e tranqüilo, a paz que o sofrimento não conseguiu perturbar. Isso quer dizer que era pura, superior, tanto assim que Deus levou-te para as planuras do céu e deu-te o poder de fazeres curas. Graças e milagres mil, Anastácia pedimos-te... Roga por nós, protege-nos no teu manto. Dê graças e com teu olhar bondoso firme e penetrante, afasta de nós os males e os maldizeres do mundo\"."
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Reino do Congo",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Madalena Negreiro",
+   "tipo": "Tripé e Ala 7",
+   "meta": [
+    "Primeiro Setor: HERANÇA BANTU."
+   ],
+   "imagens": [],
+   "texto": [
+    "Tripé e Ala 7: Madalena Negreiro."
+   ]
+  },
+  {
+   "titulo": "Santuário de Anastácia, a Escrava Santa do Brasil",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Guerreiros Bantus",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Povo Bantu",
+   "tipo": "Ala 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Família Real de Galangas",
+   "tipo": "Ala 2",
+   "meta": [
+    "Primeiro Setor: HERANÇA BANTU."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Criadores de Galinha D’Angola",
+   "tipo": "Ala 3",
+   "meta": [
+    "Primeiro Setor: HERANÇA BANTU."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Caçadores",
+   "tipo": "Ala 4",
+   "meta": [
+    "Primeiro Setor: HERANÇA BANTU."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mestres da Metalurgia do Ferro",
+   "tipo": "Ala 5",
+   "meta": [
+    "Primeiro Setor: HERANÇA BANTU."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Escravidão na Própria África",
+   "tipo": "Ala 6",
+   "meta": [
+    "Primeiro Setor: HERANÇA BANTU."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rainha Mãe de Santa",
+   "tipo": "Ala 8 (Baianas)",
+   "meta": [
+    "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Herança Galanga",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rei Galanga é Chico Rei, Símbolo da Resistência de Anastácia",
+   "tipo": "Ala 9 (Bateria)",
+   "meta": [
+    "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Resistência ao Assédio",
+   "tipo": "Ala 10 (Passistas)",
+   "meta": [
+    "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Inveja Na Máscara de Ferro",
+   "tipo": "Ala 11",
+   "meta": [
+    "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Curar Sem Olhar a Quem",
+   "tipo": "Ala 12",
+   "meta": [
+    "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Camélias Brancas da Liberdade",
+   "tipo": "Ala 13 (Crianças)",
+   "meta": [
+    "Segundo Setor: A SAGA DA ESCRAVA ANASTACIA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Irmandade de Nossa. Senhora do Rosário e São Benedito dos Homens Pretos.",
+   "tipo": "Ala 14 (Velha guarda)",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Construção da Igreja",
+   "tipo": "Ala 15",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Curandeira Afro-Brasileira",
+   "tipo": "Ala 16",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Heroína Contra o Racismo",
+   "tipo": "Ala 17",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Devotos de Anastácia",
+   "tipo": "Ala 18",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Legado de Anastácia",
+   "tipo": "Ala 19",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Romeiros",
+   "tipo": "Ala 20 (Compositores)",
+   "meta": [
+    "Terceiro Setor: RELIGIOSIDADE E SUPLICIO NO CAMINHO DA SANTIDADE."
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

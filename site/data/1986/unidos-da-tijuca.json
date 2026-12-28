@@ -31,75 +31,451 @@
   "Os corpos, molhados de suor, parecem celebrados pela língua do carnaval, que canta a beleza do instante, deixando nos nervos e músculos dos carnavalescos aquele sabor molhado de liberdade e êxtase.",
   "Nos propomos a uma obra aberta sobre a liberação da carne, sem os subterfúgios dos disfarces, com a pureza da entrega que não se culpa, contra a discriminação que avilta, em favor da presença do que é humano em seu instante de extroversão.",
   "Delírio, coração aberto, sensualidade e humor, são os temperos desta grande mesa oferecida a todos os apetites e, na verdade, atendendo ao apetite básico do homem, pelo qual se multiplica e perpetua a espécie, ao mesmo tempo que exercita a imaginação, valorizando a breve caminhada planetária.",
-  "Walmir Ayala",
-  "Organograma de Desfile:",
-  "Comissão de Frente: \"Gatões\"",
-  "\"Abre Alas \"Pavão\" - Representa o símbolo da Agremiação em desfile,",
-  "Destaque: Fernando Ramos como conquistador.",
-  "1° Setor de Alas \"Conquistadores\"",
-  "1° Destaque de chão Rosana Estrassy",
-  "2° Setor de Alas \"Panteras\"",
-  "1° Quadripé \"Avareza\"",
-  "Destaques: Antonio dos Santos, Shirlen Machado e Sônia Machado - Representam a Poligamia",
-  "3° Setor de Alas \"Matriz\"",
-  "2° Quadripé \"Matriz\"",
-  "Destaque: Edmela",
-  "1° Tripé \"orgulho\"",
-  "2° Tripé \"avareza\"",
-  "4° Setor de Alas \"filial\"",
-  "3° Quadripé \"filial\"",
-  "Destaques: Ana Mirtes, Carla Fernanda Horta, Jane Vieira de Sá e Raquel Vieira de Sá",
-  "2° Destaque da chão: Tereza - Representando a \"Noiva\"",
-  "5° Setor de Alas \"Noivos\"",
-  "3° Destaque de chão: Isaias - Representando Rosas do Jardim da Vida",
-  "4° Destaque de chão: Luiz Carlos - Representando Rosas do Jardim da Vida",
-  "5° Destaque de chão: Julio César e Fernando - Representando Rosas do Jardim da Vida",
-  "6° Setor de Alas \"Jardim da Vida\"",
-  "6° Destaque de Chão: Representando \"Prato Predileto\"",
-  "3° Tripé \"luxúria\"",
-  "4° Tripé \"ira\"",
-  "7° Setor de Alas \"Pratos Prediletos\"",
-  "5° Tripé \"gula\"",
-  "1° Carro Alegórico \"Gula\"",
-  "Destaques de complemento \"Coelhas\"",
-  "8° Setor de Alas \"Pratos Prediletos\"",
-  "4°, 5° e 6° quadripé \"Pratos Prediletos\"",
-  "Destaques: Jacy, Ricardo Alam e Roberto - Representam pratos feitos",
-  "9° Setor de Alas \"Trincha\"",
-  "7° Quadripé",
-  "Destaque Elsio - Representando a Trincha",
-  "6° Tripé \"inveja\"",
-  "10° Setor de Alas \"Laminas\"",
-  "8° Quadripé",
-  "Destaque: Atié - Representando a Lâmina",
-  "7° Tripé \"preguiça\"",
-  "11° Setor de Alas \"Cupidos Emissários do Amor\" - Ala das Crianças",
-  "12° Setor de Alas \"Vedetes\"",
-  "13° Setor de Alas \"Caricatas\" - Mercado dos Prazeres",
-  "9° Quadripé \"revista e TV\"",
-  "Destaques: Linda Amorim, Carla Bruninha e Ana Paula",
-  "14° Setor de Alas \"Sapatão\"",
-  "15° Setor de Alas \"Caricatas\" - Mercado dos Prazeres",
-  "16° Setor de Alas \"Amantes Profissionais\"",
-  "2° Carro Alegórico \"Motel dos Prazeres\"",
-  "Destaques: Toni Fernandes como \"Amante Profissional\"",
-  "Criste Sauer de \"Viúva Alegre\"",
-  "17° Setor de Alas \"Enfermeiros\"",
-  "7° Destaque de chão Regina Hammeltt, Iracema - Representam o \"êxtase\" (Baianas)",
-  "18° Setor de Alas \"Êxtase\" - Ala de Baianas",
-  "3° Carro Alegórico \"Êxtase\"",
-  "Destaque Jhousse Maia",
-  "Destaque de complemento como \"Prazer Prolongado\"",
-  "19° Setor de Alas Passo Marcado",
-  "Bateria \"conquistadores\"",
-  "Mestres Sala e Portas Bandeiras como \"noivos\""
+  "Walmir Ayala"
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Pavão",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Representa o símbolo da Agremiação em desfile,"
+   ]
+  },
+  {
+   "titulo": "Avareza",
+   "tipo": "Quadripé 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Matriz",
+   "tipo": "Quadripé 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Orgulho",
+   "tipo": "Tripé 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Avareza",
+   "tipo": "Tripé 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Filial",
+   "tipo": "Quadripé 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Luxúria",
+   "tipo": "Tripé 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ira",
+   "tipo": "Tripé 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Gula",
+   "tipo": "Tripé 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Gula",
+   "tipo": "Alegoria 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pratos Prediletos",
+   "tipo": "4º, 5º e 6º quadripés",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Destaque Elsio - Representando a Trincha",
+   "tipo": "Quadripé 7",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Inveja",
+   "tipo": "Tripé 6",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Quadripé 8",
+   "tipo": "Quadripé 8",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Preguiça",
+   "tipo": "Tripé 7",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Revista e TV",
+   "tipo": "Quadripé 9",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Motel dos Prazeres",
+   "tipo": "Alegoria 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Êxtase",
+   "tipo": "Alegoria 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Gatões",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Fernando Ramos como conquistador",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Conquistadores",
+   "tipo": "1º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1° Destaque de chão Rosana Estrassy",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Panteras",
+   "tipo": "2º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Antonio dos Santos, Shirlen Machado e Sônia Machado",
+   "tipo": "Destaques",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Representam a Poligamia"
+   ]
+  },
+  {
+   "titulo": "Matriz",
+   "tipo": "3º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Edmela",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Filial",
+   "tipo": "4º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ana Mirtes, Carla Fernanda Horta, Jane Vieira de Sá e Raquel Vieira de Sá",
+   "tipo": "Destaques",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "2° Destaque da chão: Tereza - Representando a \"Noiva\"",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Noivos",
+   "tipo": "5º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "3° Destaque de chão",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Isaias - Representando Rosas do Jardim da Vida"
+   ]
+  },
+  {
+   "titulo": "4° Destaque de chão",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Luiz Carlos - Representando Rosas do Jardim da Vida"
+   ]
+  },
+  {
+   "titulo": "5° Destaque de chão",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Julio César e Fernando - Representando Rosas do Jardim da Vida"
+   ]
+  },
+  {
+   "titulo": "Jardim da Vida",
+   "tipo": "6º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "6° Destaque de Chão: Representando \"Prato Predileto\"",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pratos Prediletos",
+   "tipo": "7º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Destaques de complemento \"Coelhas\"",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pratos Prediletos",
+   "tipo": "8º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Jacy, Ricardo Alam e Roberto",
+   "tipo": "Destaques",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Representam pratos feitos"
+   ]
+  },
+  {
+   "titulo": "Trincha",
+   "tipo": "9º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Laminas",
+   "tipo": "10º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Atié - Representando a Lâmina",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Cupidos Emissários do Amor",
+   "tipo": "11º setor de alas",
+   "meta": [
+    "Ala das Crianças"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vedetes",
+   "tipo": "12º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Caricatas",
+   "tipo": "13º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Mercado dos Prazeres"
+   ]
+  },
+  {
+   "titulo": "Linda Amorim, Carla Bruninha e Ana Paula",
+   "tipo": "Destaques",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sapatão",
+   "tipo": "14º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Caricatas",
+   "tipo": "15º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Mercado dos Prazeres"
+   ]
+  },
+  {
+   "titulo": "Amantes Profissionais",
+   "tipo": "16º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Toni Fernandes como \"Amante Profissional\"",
+   "tipo": "Destaques",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Criste Sauer de \"Viúva Alegre\"",
+   "tipo": "Ala",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Enfermeiros",
+   "tipo": "17º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "7° Destaque de chão Regina Hammeltt, Iracema",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Representam o \"êxtase\" (Baianas)"
+   ]
+  },
+  {
+   "titulo": "Êxtase",
+   "tipo": "18º setor de alas",
+   "meta": [
+    "Ala de Baianas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Destaque Jhousse Maia",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Destaque de complemento como \"Prazer Prolongado\"",
+   "tipo": "Destaque",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Passo Marcado",
+   "tipo": "19º setor de alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Conquistadores",
+   "tipo": "Bateria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Noivos",
+   "tipo": "Casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

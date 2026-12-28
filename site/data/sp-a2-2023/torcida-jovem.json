@@ -16,25 +16,6 @@
  "paginas": {},
  "historico": [],
  "sinopse": [
-  "MONTAGEM DO DESFILE",
-  "Comissão de Frente: Exu e os yaôs apresentam sua Mãe",
-  "Quadripé: Lenda da Criação do Mundo",
-  "1º Casal M.S. e P.B: Iemanjá e Ogum",
-  "Ala 01: Nação Banto",
-  "Ala 02: Nação Iorubá",
-  "Carro Abre Alas: África, Berço das Nações",
-  "2º Casal M.S. e P.B: Assim como mar é imenso, imensa são as bençãos da Mãe Iemanjá",
-  "Ala 03: Rainha do Mar",
-  "Ala 04: Sincretismo",
-  "Qualidades de Iemanjá",
-  "Ala 05: Iemanjá e a Música",
-  "Ala 06: Iemanjá na Arte",
-  "Ala 07: Protetora dos Pescadores",
-  "Ala 08: Festas e Oferendas para Iemanjá",
-  "Ala 09: Mulheres Guerreiras",
-  "Ala 10: As Bandeiras Tremulando, salve nossa Mãe Iemanjá",
-  "Carro 2: A Grande Mãe Preta",
-  "Bateria: Ogãs (deslocamento livre)",
   "INTRODUÇÃO",
   "“Àwa ààbó a yo Yemonja àwa ààbó a yo Yemonja",
   "Íyáàgbá ó dé ire sé a k´`i e Yemonja a",
@@ -78,8 +59,131 @@
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Lenda da Criação do Mundo",
+   "tipo": "Quadripé",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "África, Berço das Nações",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A Grande Mãe Preta",
+   "tipo": "Alegoria 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Exu e os yaôs apresentam sua Mãe",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Iemanjá e Ogum",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Nação Banto",
+   "tipo": "Ala 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Nação Iorubá",
+   "tipo": "Ala 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Assim como mar é imenso, imensa são as bençãos da Mãe Iemanjá",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rainha do Mar",
+   "tipo": "Ala 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sincretismo",
+   "tipo": "Ala 4",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Qualidades de Iemanjá"
+   ]
+  },
+  {
+   "titulo": "Iemanjá e a Música",
+   "tipo": "Ala 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Iemanjá na Arte",
+   "tipo": "Ala 6",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Protetora dos Pescadores",
+   "tipo": "Ala 7",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Festas e Oferendas para Iemanjá",
+   "tipo": "Ala 8",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mulheres Guerreiras",
+   "tipo": "Ala 9",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "As Bandeiras Tremulando, salve nossa Mãe Iemanjá",
+   "tipo": "Ala 10",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ogãs (deslocamento livre)",
+   "tipo": "Bateria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

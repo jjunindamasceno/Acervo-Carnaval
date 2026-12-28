@@ -58,36 +58,6 @@
   "CANCÊR - O símbolo gráfico de câncer sugere um fechamento protetor, um \"ninho\", um abrigo, símbolo também da gestação e da maternidade. Primeiro signo da água representa à sensibilidade, o sentimento, a nutrição emocional. O caranguejo é de movimentos cuidadosos, protegido por sua casca, vivendo entre a água e a terra. Com suas antenas para frente e o rabo para trás, o caranguejo expressa a fé e a gratidão. Signo regido pela lua, que é o domínio do inconsciente, das emoções, do sonho, da imaginação.",
   "ESCORPIÃO - Escorpião é o relacionamento aprofundado, pois é um signo da água, de fortes emoções. Representa a fase de transformação e renovação do zodíaco. É a intensidade emocional, a paixão, o sexo, a necessidade de penetrar nos mistérios do ser humano e da vida, e o renascimento pessoal e dos relacionamentos.",
   "PEIXES - Peixes é o final do zodíaco e traz consigo a lição e experiência de cada um dos signos que o antecedem. A regência de Netuno representa o contato com o invisível, o plano sutil, a sensitividade, a mediunidade, a fé, o sacrifício",
-  "Montagem",
-  "1º setor: A origem",
-  "Comissão Explosão do caos",
-  "1 casal MS PB Civilizações antigas",
-  "1 ala Encontro do sol e da lua",
-  "Tripé Tripé",
-  "2º setor signos regidos pelo o fogo",
-  "Abre alas O grande pássaro de fogo",
-  "Bateria Astrólogos (Bruxos) Bateria",
-  "2 ala Áries: O dom da criação",
-  "2 casal MS PB Profecias",
-  "3 ala Leão: O dom da Honra",
-  "4 ala Sagitário: O dom da abundância",
-  "3º setor signos regidos pela terra",
-  "1 carro Oh mãe terra",
-  "5 ala Touro O dom da Força",
-  "6 ala Virgem O dom da Pureza Baianas",
-  "7 ala Capricórnio O dom da Responsabilidade",
-  "4º setor signos regidos pelo ar",
-  "2 carro",
-  "8 ala Gêmeos: O dom do Conhecimento",
-  "9 ala Libra: O dom do Amor",
-  "Casal mirrim Mapa astral",
-  "10 ala Aquário: O dom da Liberdade Crianças",
-  "5º setor signos regidos pelas águas",
-  "3 carro Mar misterioso mar",
-  "Ala 11 Câncer: O dom da Família",
-  "Ala12 Escorpião: O dom da finalidade",
-  "Ala 13 Peixes: O dom do Entendimento",
-  "Bateria Retorno Bateria",
   "Regulamento do concurso de samba enredo para o carnaval 2013",
   "1-O G.R.C.S.E.S. Unidos de São Lucas, irá realizar um concurso para escolher o samba enredo para o carnaval 2013 que terá lugar na quadra da agremiação.",
   "2-O júri se composto de numero impar de componentes, e terá sempre um presidente.",
@@ -110,8 +80,232 @@
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Tripé",
+   "tipo": "Tripé",
+   "meta": [
+    "1º setor: A origem"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O grande pássaro de fogo",
+   "tipo": "Abre-alas",
+   "meta": [
+    "2º setor signos regidos pelo o fogo"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Oh mãe terra",
+   "tipo": "Alegoria 1",
+   "meta": [
+    "3º setor signos regidos pela terra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Alegoria 2",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "4º setor signos regidos pelo ar"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mar misterioso mar",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "5º setor signos regidos pelas águas"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Explosão do caos",
+   "tipo": "Comissão de frente",
+   "meta": [
+    "1º setor: A origem"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Civilizações antigas",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "1º setor: A origem"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Encontro do sol e da lua",
+   "tipo": "Ala 1",
+   "meta": [
+    "1º setor: A origem"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Astrólogos (Bruxos)",
+   "tipo": "Bateria",
+   "meta": [
+    "2º setor signos regidos pelo o fogo"
+   ],
+   "imagens": [],
+   "texto": [
+    "Bateria Astrólogos (Bruxos) Bateria"
+   ]
+  },
+  {
+   "titulo": "Áries: O dom da criação",
+   "tipo": "Ala 2",
+   "meta": [
+    "2º setor signos regidos pelo o fogo"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Profecias",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "2º setor signos regidos pelo o fogo"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Leão: O dom da Honra",
+   "tipo": "Ala 3",
+   "meta": [
+    "2º setor signos regidos pelo o fogo"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sagitário: O dom da abundância",
+   "tipo": "Ala 4",
+   "meta": [
+    "2º setor signos regidos pelo o fogo"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Touro O dom da Força",
+   "tipo": "Ala 5",
+   "meta": [
+    "3º setor signos regidos pela terra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Virgem O dom da Pureza Baianas",
+   "tipo": "Ala 6",
+   "meta": [
+    "3º setor signos regidos pela terra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Capricórnio O dom da Responsabilidade",
+   "tipo": "Ala 7",
+   "meta": [
+    "3º setor signos regidos pela terra"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Gêmeos: O dom do Conhecimento",
+   "tipo": "Ala 8",
+   "meta": [
+    "4º setor signos regidos pelo ar"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Libra: O dom do Amor",
+   "tipo": "Ala 9",
+   "meta": [
+    "4º setor signos regidos pelo ar"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mapa astral",
+   "tipo": "Casal mirim de mestre-sala e porta-bandeira",
+   "meta": [
+    "4º setor signos regidos pelo ar"
+   ],
+   "imagens": [],
+   "texto": [
+    "Casal mirrim Mapa astral"
+   ]
+  },
+  {
+   "titulo": "Aquário: O dom da Liberdade Crianças",
+   "tipo": "Ala 10",
+   "meta": [
+    "4º setor signos regidos pelo ar"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Câncer: O dom da Família",
+   "tipo": "Ala 11",
+   "meta": [
+    "5º setor signos regidos pelas águas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Escorpião: O dom da finalidade",
+   "tipo": "Ala 12",
+   "meta": [
+    "5º setor signos regidos pelas águas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Peixes: O dom do Entendimento",
+   "tipo": "Ala 13",
+   "meta": [
+    "5º setor signos regidos pelas águas"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Retorno da bateria",
+   "tipo": "Bateria",
+   "meta": [
+    "5º setor signos regidos pelas águas"
+   ],
+   "imagens": [],
+   "texto": [
+    "Bateria Retorno Bateria"
+   ]
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

@@ -24,14 +24,6 @@
   "E assim sigo com os romeiros em procissão, pagando suas promessas e carregando os ex-votos: velas gigantes, representações de membros e órgãos curados, casas, embarcações, todas as conquistas, que são depositadas nos santuários.",
   "A devoção popular mostra os noivos e noivas que celebram o casamento, graça concedida por Santo Antônio, e a gratidão de pais e mães em preces de Ação de Graças, ao ver seus filhos conquistando o diploma de bacharel.",
   "Por fim, quero agradecer aos Sete Dons do Espírito Santo, pois sem eles não tenho força para alcançar meus sonhos: Ciência, Entendimento, Sabedoria, Conselho,Fortaleza, Piedade e Temor de Deus.",
-  "Comissão de Frente: Sou Imperador e Estou aqui para agradecer.",
-  "MSPB: O Pagador de Promessas e Santa Bárbara/Iansã",
-  "Ala 1: Segue a Procissão: Devotos e Ex-Votos",
-  "CARRO ABRE-ALAS: SANTUÁRIO DAS GRAÇAS ALCANÇADAS",
-  "Ala 2: Noivas e Noivos (Santo Antônio)",
-  "Corte da Bateria: Preces em Ação de Graças",
-  "Ala 3 (Bateria): Os Bacharéis",
-  "ESTANDARTES: OS SETE DONS DO ESPÍRITO SANTO",
   "SETOR 2: O AXÉ DA HERANÇA AFRO-BRASILEIRA",
   "Dos povos vindo da África e seus descendentes no Brasil, aprendi a agradecer ao pai Obaluayê por ter me escolhido para estar vivo nesse dia, por garantir a minha saúde, a minha memória, o meu juízo, o som que emana dos nossos tambores e das nossas vozes.",
   "É a festa do olubajé... Atotô, ajuberu!",
@@ -48,10 +40,6 @@
   "Linda Sereia",
   "Saia do mar",
   "Venha brincar na areia",
-  "Ala 4: Olubajé",
-  "Ala 5: Ibejis, a Festa dos Erês",
-  "Ala 6: Festa no mar",
-  "ELEMENTO CENOGRÁFICO: O BARCO DE OFERENDAS A YEMANJÁ",
   "SETOR 3: GRATIDÃO CABOCLA E AS HERANÇAS DOS DONOS DA TERRA",
   "Ah, como é lindo ver esse povo brasileiro, em sua mestiçagem, mostrando o jeito caboclo de agradecer! O maior evento católico do mundo faz parar toda a cidade de Belém do Pará: é o Círio de Nazaré! Como é lindo ver Nossa Senhora, a mãe, a padroeira da Amazônia, a Nazica, toda ornada de flores em sua berlinda. Quanta gratidão é passada por mãos humildes naquela corda!",
   "Ó Virgem Mãe amorosa,",
@@ -63,20 +51,162 @@
   "Ainda nas margens do Rio Amazonas, ouvi contar que uma das formas de agradecer a São João Batista pelas conquistas é montar um boi-bumbá. Todo boi-bumbá é o pagamento de uma promessa, que deve ser renovada a cada ano, com o boi dançado em volta das fogueiras, sob um céu enfeitado de balões...",
   "E os caboclos contam lendas que aprenderam com seus ancestrais indígenas, como a da bela índia Naiá, apaixonada pelo rosto de Jaci, a Lua. Um dia, ao ver a lua refletida nas águas, pulou para alcançá-la, desaparecendo. Em gratidão, Jaci encantou Naiá e a transformou na Vitória-Régia, a reluzente flor que encanta a superfície das águas!",
   "É hora de celebrar a colheita na grande Mundurukania, a pátria indígena, e todas as tribos são chamadas para deixar suas lanças, arcos e flexas e dançarem em honra e gratidão à Mãe Terra, ofertando-lhe a seiva do sereno que se une ao suor e sacia a sede e o cio da Terra!",
-  "E a dança das tribos culmina com o grande Ritual do Toré, comandado pelo Grande Xamã, pajé feiticeiro que deixa todas as tribos presentes em estado de êxtase! Sim, a gratidão é um prazer! E, como sou Imperador, vejo nesse ritual à gratidão à minha Velha Guarda, respeitáveis pajés e pajeranas, conselheiros que assistem, encantados, a esse cortejo ritual de gratidões que eles mesmos nos ensinaram a fazer! Está concluída a minha Ação de Graças... Amém, Axé, Anauê!",
-  "Ala 7: O Círio de Nazaré",
-  "Ala 8: Romaria a São Pedro",
-  "Ala 9: Boi-Bumbá, a Promessa para São João",
-  "MSPB: Naiá - A Lenda da Vitória-Régia",
-  "Ala 10: Maracanandé: O Encontro dos Povos Indígenas",
-  "CARRO 2: TORÉ, O RITUAL DA UNIÃO E DA GRATIDÃO"
+  "E a dança das tribos culmina com o grande Ritual do Toré, comandado pelo Grande Xamã, pajé feiticeiro que deixa todas as tribos presentes em estado de êxtase! Sim, a gratidão é um prazer! E, como sou Imperador, vejo nesse ritual à gratidão à minha Velha Guarda, respeitáveis pajés e pajeranas, conselheiros que assistem, encantados, a esse cortejo ritual de gratidões que eles mesmos nos ensinaram a fazer! Está concluída a minha Ação de Graças... Amém, Axé, Anauê!"
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "SANTUÁRIO DAS GRAÇAS ALCANÇADAS",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "TORÉ, O RITUAL DA UNIÃO E DA GRATIDÃO",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "SETOR 3: GRATIDÃO CABOCLA E AS HERANÇAS DOS DONOS DA TERRA"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Sou Imperador e Estou aqui para agradecer",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Pagador de Promessas e Santa Bárbara/Iansã",
+   "tipo": "Casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Segue a Procissão: Devotos e Ex-Votos",
+   "tipo": "Ala 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Noivas e Noivos (Santo Antônio)",
+   "tipo": "Ala 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Preces em Ação de Graças",
+   "tipo": "Corte da bateria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Os Bacharéis",
+   "tipo": "Ala 3 (Bateria)",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "OS SETE DONS DO ESPÍRITO SANTO",
+   "tipo": "Estandartes",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Olubajé",
+   "tipo": "Ala 4",
+   "meta": [
+    "SETOR 2: O AXÉ DA HERANÇA AFRO-BRASILEIRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ibejis, a Festa dos Erês",
+   "tipo": "Ala 5",
+   "meta": [
+    "SETOR 2: O AXÉ DA HERANÇA AFRO-BRASILEIRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Festa no mar",
+   "tipo": "Ala 6",
+   "meta": [
+    "SETOR 2: O AXÉ DA HERANÇA AFRO-BRASILEIRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O BARCO DE OFERENDAS A YEMANJÁ",
+   "tipo": "Elemento cenográfico",
+   "meta": [
+    "SETOR 2: O AXÉ DA HERANÇA AFRO-BRASILEIRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Círio de Nazaré",
+   "tipo": "Ala 7",
+   "meta": [
+    "SETOR 3: GRATIDÃO CABOCLA E AS HERANÇAS DOS DONOS DA TERRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Romaria a São Pedro",
+   "tipo": "Ala 8",
+   "meta": [
+    "SETOR 3: GRATIDÃO CABOCLA E AS HERANÇAS DOS DONOS DA TERRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Boi-Bumbá, a Promessa para São João",
+   "tipo": "Ala 9",
+   "meta": [
+    "SETOR 3: GRATIDÃO CABOCLA E AS HERANÇAS DOS DONOS DA TERRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Naiá - A Lenda da Vitória-Régia",
+   "tipo": "Casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "SETOR 3: GRATIDÃO CABOCLA E AS HERANÇAS DOS DONOS DA TERRA"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Maracanandé: O Encontro dos Povos Indígenas",
+   "tipo": "Ala 10",
+   "meta": [
+    "SETOR 3: GRATIDÃO CABOCLA E AS HERANÇAS DOS DONOS DA TERRA"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

@@ -292,72 +292,6 @@
   "Olubô: Descascada e cortada a raiz da mandioca, em fatias muito delgadas, são estas postas a secar ao sol.",
   "Na ocasião, são estas fatias levadas ao pilão, e aí trituradas e passadas em peneira ou urupema. A água a ferver, derramada sobre o pó, produz o olubó, que é uma espécie de pirão.",
   "Oguedë: É a banana denominada da terra no azeite de cheiro.",
-  "Ordem de Desfile:",
-  "Carro Abre-Alas: Motivos Africanos",
-  "Na parte anterior: o símbolo da Portela - A Águia Real pousada sobre um pandeiro, desenvolvendo graciosos movimentos. O nome da Escola. O enredo.",
-  "Em toda a extensão do carro: numerosos dentes de elefante, estilizados, contorcendo-se para o céu, evocando a pujança da Terra da Vida (a Ilu-Ayê). Máscaras representativas das principais nações africanas.",
-  "Acompanhando o Carro Abre-Alas, um grupo africano desenvolvendo danças cerimoniais do ritual da fertilidade.",
-  "Parte 1: África Distante",
-  "COMISSÃO DE FRENTE: Embaixadores de diversas nações africanas.",
-  "Estandartes da Nação Nagô",
-  "Guerreiros de Nagô - Ala dos Estudantes",
-  "Estandartes de Angola",
-  "Guerreiros de Angola - Ala do Donga",
-  "Estandartes dos Haussás",
-  "Guerreiros de Haussás - Ala dos Demolidores",
-  "Guerreiros de Haussás - Ala do Conde",
-  "Estandartes dos Minas",
-  "Guerreiros de Minas - Ala Estamos aí bicho",
-  "Guerreiros de Minas - Ala do Ketu",
-  "Guerreiros de Minas - Ala dos Azucrinados",
-  "Guerreiras de Minas - Ala das Bacanas",
-  "Guerreiras de Minas - Ala Minha doce namorada",
-  "Guerreiros de Minas - Ala Bons Amigos",
-  "Estandartes Dos Gêges",
-  "Guerreiros Gêges - Ala dos Cafonas",
-  "Nobres Africanos - Ala Vai como Pode.",
-  "Parte 2: Aculturação",
-  "Primeira alegoria: Tela chegada ao Brasil",
-  "Feitores - Ala do Kabuletê",
-  "Senhoras da Casa Grande e Capatazes - Ala Mocidade Rica",
-  "Capataz - Destaque",
-  "Senhor do Engenho - Ala dos Destemidos",
-  "Trabalhadores do Engenho - Ala Eles Têm que Ver",
-  "Senhor do Engenho - Ala do Segredo",
-  "Trabalhadores das Minas - Ala Os Embrasados",
-  "Senhora do Engenho - Destaque",
-  "Senhor da Casa Grande - Ala Os Dez Mais",
-  "Sinhazinhas - Ala Dragões da Aristocracia",
-  "2ª Porta-Bandeira e Mestre-Sala",
-  "Escravo de Ganho - Destaque",
-  "Escravos de Ganho - Ala dos Nós Somos Assim",
-  "Segunda Alegoria: Tela Casa Grande - Representando a Casa Grande",
-  "Festas Populares do Negro (nas fazendas)",
-  "Batuque - Ala do Congo",
-  "Batuque - Ala Secreta",
-  "Batuque - Ala As Impossíveis",
-  "Capoeira",
-  "Lundu - Ala Majestade",
-  "Festas Populares do Negro (na rua)",
-  "Rei Conguez - Destaque",
-  "Rainha Conguez - Destaque",
-  "Acompanhantes do Rei e da Rainha - Ala dos Príncipes",
-  "Taieiras",
-  "Parte 3: Integração",
-  "Festa da Abolição - Alas conduzindo bandeiras e estandartes representativos do evento.",
-  "Princesa Isabel - Destaque",
-  "Damas e Cavalheiros da Época - Ala dos Impecáveis",
-  "Castro Alves - Destaque",
-  "Festejos - Ala de Passistas",
-  "José do Patrocínio - Destaque",
-  "Luíza Regadas - Destaque",
-  "Painéis mostrando a contribuição dos Negros nos diversos setores da Arte.",
-  "Baianas - Ala das Baianas",
-  "Baianas quituteiras oferecendo comidas da cozinha afro-brasileira.",
-  "Apoteose: carnaval",
-  "3ª Alegoria Rei Momo: A figura alegórica do Rei Momo saudando o povo",
-  "1ª Porta-Bandeira e 1° Mestre-Sala",
-  "Alas diversas representativas do carnaval: pierrots, colombinas, palhaços, fantasias de luxo (destaques), confete, serpentinas, carnaval de rua e carnaval de clubes.",
   "Notas:",
   "A bateria não tem posição fixa. Vem com trezentos componentes sobre a direção de mestre Cinco. Sua fantasia representa o Negro como defensor do solo brasileiro.",
   "Por uma questão de simplificação incluímos somente cinco tipos de máscaras que representam as principais \"nações\" aqui transplantadas.",
@@ -370,8 +304,558 @@
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Motivos Africanos",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Na parte anterior: o símbolo da Portela - A Águia Real pousada sobre um pandeiro, desenvolvendo graciosos movimentos. O nome da Escola. O enredo.",
+    "Em toda a extensão do carro: numerosos dentes de elefante, estilizados, contorcendo-se para o céu, evocando a pujança da Terra da Vida (a Ilu-Ayê). Máscaras representativas das principais nações africanas.",
+    "Acompanhando o Carro Abre-Alas, um grupo africano desenvolvendo danças cerimoniais do ritual da fertilidade."
+   ]
+  },
+  {
+   "titulo": "Tela chegada ao Brasil",
+   "tipo": "Alegoria 1",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Tela Casa Grande - Representando a Casa Grande",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rei Momo",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "Apoteose: carnaval"
+   ],
+   "imagens": [],
+   "texto": [
+    "A figura alegórica do Rei Momo saudando o povo"
+   ]
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Embaixadores de diversas nações africanas",
+   "tipo": "Comissão de frente",
+   "meta": [
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Estandartes da Nação Nagô",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Nagô",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Estudantes",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Estandartes de Angola",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Angola",
+   "tipo": "Ala",
+   "meta": [
+    "Ala do Donga",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Estandartes dos Haussás",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Haussás",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Demolidores",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Haussás",
+   "tipo": "Ala",
+   "meta": [
+    "Ala do Conde",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Estandartes dos Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Estamos aí bicho",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala do Ketu",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Azucrinados",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiras de Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala das Bacanas",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiras de Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Minha doce namorada",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros de Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Bons Amigos",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Estandartes Dos Gêges",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guerreiros Gêges",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Cafonas",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Nobres Africanos",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Vai como Pode.",
+    "Parte 1: África Distante"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Feitores",
+   "tipo": "Ala",
+   "meta": [
+    "Ala do Kabuletê",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Senhoras da Casa Grande e Capatazes",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Mocidade Rica",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Capataz",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Senhor do Engenho",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Destemidos",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Trabalhadores do Engenho",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Eles Têm que Ver",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Senhor do Engenho",
+   "tipo": "Ala",
+   "meta": [
+    "Ala do Segredo",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Trabalhadores das Minas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Os Embrasados",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Senhora do Engenho",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Senhor da Casa Grande",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Os Dez Mais",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sinhazinhas",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Dragões da Aristocracia",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Escravo de Ganho - Destaque",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Escravos de Ganho",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Nós Somos Assim",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Festas Populares do Negro (nas fazendas)",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Batuque",
+   "tipo": "Ala",
+   "meta": [
+    "Ala do Congo",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Batuque",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Secreta",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Batuque",
+   "tipo": "Ala",
+   "meta": [
+    "Ala As Impossíveis",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Capoeira",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Lundu",
+   "tipo": "Ala",
+   "meta": [
+    "Ala Majestade",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Festas Populares do Negro (na rua)",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rei Conguez",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rainha Conguez",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Acompanhantes do Rei e da Rainha",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Príncipes",
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Taieiras",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 2: Aculturação"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Festa da Abolição",
+   "tipo": "Ala",
+   "meta": [
+    "Alas conduzindo bandeiras e estandartes representativos do evento.",
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Princesa Isabel",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Damas e Cavalheiros da Época",
+   "tipo": "Ala",
+   "meta": [
+    "Ala dos Impecáveis",
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Castro Alves",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Festejos",
+   "tipo": "Ala",
+   "meta": [
+    "Ala de Passistas",
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "José do Patrocínio",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Luíza Regadas",
+   "tipo": "Destaque",
+   "meta": [
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Painéis mostrando a contribuição dos Negros nos diversos setores da Arte",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ala das Baianas",
+   "tipo": "Baianas",
+   "meta": [
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Baianas quituteiras oferecendo comidas da cozinha afro-brasileira",
+   "tipo": "Ala",
+   "meta": [
+    "Parte 3: Integração"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1º casal de mestre-sala e porta-bandeira",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [
+    "Apoteose: carnaval"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Alas diversas representativas do carnaval",
+   "tipo": "Ala",
+   "meta": [
+    "Apoteose: carnaval"
+   ],
+   "imagens": [],
+   "texto": [
+    "pierrots, colombinas, palhaços, fantasias de luxo (destaques), confete, serpentinas, carnaval de rua e carnaval de clubes."
+   ]
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

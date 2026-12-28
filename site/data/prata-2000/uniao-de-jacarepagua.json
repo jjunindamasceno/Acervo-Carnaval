@@ -66,41 +66,193 @@
   "Bóreas, vento do norte, reside na Trácia, e os poetas lhe atribuem algumas vezes a realeza do ar. Ele raptou a bela Cloris, filha de Arcturo, e transportou-a para o monte Nifate ou Cáucaso. Dela teve um filho, Hirpace. Mas apaixonou-se principalmente por Oritia, filha de Ereteu, rei de Atenas; não podendo obtê-la de seu pai, cobriu-se com uma espessa nuvem, e arrebatou a princesa entre um turbilhão de poeira. Metamorfoseado em cavalo gerou a doze poldros, de uma tal velocidade, que corriam nos campos de trigo sem fazer curvar as espigas, e sobre as ondas sem nelas molhar os pés. Tinha um templo em Atenas, sobre as margens do Ilisso, e cada ano, os Atenienses celebravam festas em honra sua, as Boreasmas.",
   "Aquilão, vento frio e violento, e algumas vezes confundido com o Boreas. Representam-no sob a figura de um velho, com cabelos brancos e em desordem.",
   "Noto ou Astro, é o vento quente e tempestuoso que sopra do sul. Ovidio descreve-o com uma grande altura, velho, com os cabelos brancos, um ar sombrio, nuvens ao redor da cabeça, enquanto que a água goteja de todas as partes de suas vestes. Juvenal o representa sentado na caverna de Éolo, secando as asas depois da tempestade. Os modernos o personificaram sob os traços de um homem alado, robusto e inteiramente nu. Caminha sobre as nuvens, sopra com as faces entumescidas, para designar a sua violência, e tem na mão um regador, para anunciar que geralmente traz a chuva.",
-  "Zefiro é na verdade o vento do Ocidente. Foi celebrado pelos poetas gregos e latinos, porque levava a frescura aos climas quentes onde eles habitavam. Dada esta explicação, o Zefiro, tal como os poetas o personificaram, é uma das mais risonhas alegorias da fábula. O seu sopro, ao mesmo tempo doce e poderoso, dá vida à natureza. Os gregos davam-lhe Cloris, como mulher, e os latinos, a deusa Flora. Os poetas o apresentam sob a forma de um jovem, cuja fisionomia é suave e serena, dão-lhe asas de borboletas, e uma coroa composta de todas as espécies de flores. Era representado deslizando através do espaço, com uma graça, uma ligeireza aérea e tendo na mão uma cesta cheia das mais belas flores da primavera.",
-  "Roteiro do Desfile:",
-  "Comissão de Frente (Rosa dos ventos)",
-  "Carro abre alas (caravelas) 1° carro",
-  "1ª ala (calmaria)",
-  "2ª ala das crianças (cata-vento)",
-  "3ª ala (birutas)",
-  "4ª ala das baianas (cata-vento rural)",
-  "5ª ala (tipos de vento)",
-  "Carro (o vento na evolução do homem) 2° carro",
-  "6ª ala (velejadores)",
-  "7ª ala (passista)",
-  "1° casal de m. Sala e p. Bandeira",
-  "8ª ala bateria (turbina eólica)",
-  "9ª ala (bandeiras)",
-  "Carro (o vento na devastação) 3° carro",
-  "10ª ala (velocidade do vento)",
-  "11ª ala (ventania)",
-  "12ª ala (vagalhões)",
-  "13ª ala (temporal)",
-  "14ª ala (furacão)",
-  "Carro (aparelhos que produzem vento) 4° carro",
-  "15ª ala (damas da corte)",
-  "16ª ala (ventiladores de teto)",
-  "17ª ala (circuladores de ar)",
-  "18ª ala (ar condicionado)",
-  "19ª ala (aspiradores de pó)",
-  "20ª ala velha guarda"
+  "Zefiro é na verdade o vento do Ocidente. Foi celebrado pelos poetas gregos e latinos, porque levava a frescura aos climas quentes onde eles habitavam. Dada esta explicação, o Zefiro, tal como os poetas o personificaram, é uma das mais risonhas alegorias da fábula. O seu sopro, ao mesmo tempo doce e poderoso, dá vida à natureza. Os gregos davam-lhe Cloris, como mulher, e os latinos, a deusa Flora. Os poetas o apresentam sob a forma de um jovem, cuja fisionomia é suave e serena, dão-lhe asas de borboletas, e uma coroa composta de todas as espécies de flores. Era representado deslizando através do espaço, com uma graça, uma ligeireza aérea e tendo na mão uma cesta cheia das mais belas flores da primavera."
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Caravelas",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O vento na evolução do homem",
+   "tipo": "Alegoria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O vento na devastação",
+   "tipo": "Alegoria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Aparelhos que produzem vento",
+   "tipo": "Alegoria",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Rosa dos ventos",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Calmaria",
+   "tipo": "Ala 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ala das crianças (cata-vento)",
+   "tipo": "Ala 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Birutas",
+   "tipo": "Ala 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ala das baianas (cata-vento rural)",
+   "tipo": "Ala 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Tipos de vento",
+   "tipo": "Ala 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Velejadores",
+   "tipo": "Ala 6",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Passista",
+   "tipo": "Ala 7",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "1° casal de m. Sala e p. Bandeira"
+   ]
+  },
+  {
+   "titulo": "Bateria (turbina eólica)",
+   "tipo": "Ala 8",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Bandeiras",
+   "tipo": "Ala 9",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Velocidade do vento",
+   "tipo": "Ala 10",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ventania",
+   "tipo": "Ala 11",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Vagalhões",
+   "tipo": "Ala 12",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Temporal",
+   "tipo": "Ala 13",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Furacão",
+   "tipo": "Ala 14",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Damas da corte",
+   "tipo": "Ala 15",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ventiladores de teto",
+   "tipo": "Ala 16",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Circuladores de ar",
+   "tipo": "Ala 17",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ar condicionado",
+   "tipo": "Ala 18",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Aspiradores de pó",
+   "tipo": "Ala 19",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Velha guarda",
+   "tipo": "Ala 20",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

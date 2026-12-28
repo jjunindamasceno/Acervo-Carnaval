@@ -93,27 +93,88 @@
   "• A aparição da Compadecida poderá seguir na segunda parte do samba e feita de forma triunfal, após João Grilo invocá-la, pois será ela, a advogada dos acusados citados anteriormente.",
   "• Para o ultimo trecho do samba ficará reservado a sentença dos acusados por Manuel.",
   "• No ultimo refrão ou refrão de cabeça, sugerimos como acontece no fim de um espetáculo, onde o artista humildemente agradece a atenção e os aplausos do publico.",
-  "Obs.: O que foi sugerido aqui serve apenas para indicar o caminho mais fácil para o entendimento do que será mostrado no desfile. Contudo, continua válida a licença poética do compositor, que tem total liberdade de criação, desde que tenha coerência com a obra.",
-  "MONTAGEM DE DESFILE",
-  "SETOR I: O espetáculo vai começar",
-  "Como no início de um espetáculo circense, o palhaço anuncia o espetáculo e apresenta as personagens.",
-  "Abre-alas: Abram-se as cortinas – o espetáculo vai começar!",
-  "SETOR II: A morte das personagens",
-  "Acontece a morte das personagens e eles fazem a passagem. Começa o julgamento e as acusações feitas pelo encourado aos pecadores, onde são apontados seus defeitos.",
-  "Segundo carro: A passagem e a hora do julgamento",
-  "SETOR III: A entrada triunfal da Compadecida",
-  "Caso sejam condenados, o inferno é o destino certo para os pecadores. Entretanto, a mãe da misericórdia é invocada para intervir a favor das personagens.",
-  "Terceiro carro: Portal do inferno e a entrada da Compadecida",
-  "SETOR IV: A sentença de Manuel e a festa de enceramento.",
-  "Manuel dá o seu veredicto sobre o destino das personagens e acontece o enceramento do espetáculo.",
-  "Quarto carro: O triunfo da fé na mãe da misericórdia"
+  "Obs.: O que foi sugerido aqui serve apenas para indicar o caminho mais fácil para o entendimento do que será mostrado no desfile. Contudo, continua válida a licença poética do compositor, que tem total liberdade de criação, desde que tenha coerência com a obra."
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Abram-se as cortinas – o espetáculo vai começar!",
+   "tipo": "Abre-alas",
+   "meta": [
+    "SETOR I: O espetáculo vai começar"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "A passagem e a hora do julgamento",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "SETOR II: A morte das personagens"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Portal do inferno e a entrada da Compadecida",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "SETOR III: A entrada triunfal da Compadecida"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O triunfo da fé na mãe da misericórdia",
+   "tipo": "Alegoria 4",
+   "meta": [
+    "SETOR IV: A sentença de Manuel e a festa de enceramento."
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "SETOR I: O espetáculo vai começar",
+   "tipo": "Setor",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Como no início de um espetáculo circense, o palhaço anuncia o espetáculo e apresenta as personagens."
+   ]
+  },
+  {
+   "titulo": "SETOR II: A morte das personagens",
+   "tipo": "Setor",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Acontece a morte das personagens e eles fazem a passagem. Começa o julgamento e as acusações feitas pelo encourado aos pecadores, onde são apontados seus defeitos."
+   ]
+  },
+  {
+   "titulo": "SETOR III: A entrada triunfal da Compadecida",
+   "tipo": "Setor",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Caso sejam condenados, o inferno é o destino certo para os pecadores. Entretanto, a mãe da misericórdia é invocada para intervir a favor das personagens."
+   ]
+  },
+  {
+   "titulo": "SETOR IV: A sentença de Manuel e a festa de enceramento",
+   "tipo": "Setor",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Manuel dá o seu veredicto sobre o destino das personagens e acontece o enceramento do espetáculo."
+   ]
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

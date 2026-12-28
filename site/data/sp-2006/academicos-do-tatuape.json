@@ -80,48 +80,277 @@
   "Anil – necessidade de ajudar a si próprio e aos outros através da cooperação",
   "Violeta – beleza, calor humano e coleguismo.",
   "O SESCOOP é o Serviço Nacional de Aprendizagem do Cooperativismo, seu objetivo é desenvolver, capacitar e qualificar cooperados e funcionários do sistema cooperativista brasileiro, sua missão é formar cidadãos mais cooperativos e mais participativos, porque o Brasil precisa urgentemente de mais justiça social.",
-  "Falar do cooperativismo para crianças e jovens e despertar neles, desde cedo, o ideal da cooperação pode ser o embrião da Coorperlândia, a cidade do futuro, onde todas as atividades são geridas pelo ideal cooperativista, onde o homem vai estar acima do lucro, onde a economia social vai prevalecer, onde todos terão acesso à saúde, educação, moradia e justiça social.",
-  "FORMAÇÃO",
-  "1º. Setor – Origem do Cooperativismo, sua história e seus princípios.",
-  "Carro 1 – Abre Alas – Revolução Industrial – Rochdale",
-  "Ala 1 – Liberalismo Econômico",
-  "Ala 2 – Índia",
-  "Ala 3 – Suécia",
-  "Ala 4 – Espanha",
-  "Ala 5 – Aliança Cooperativa Internacional",
-  "Carro 2 – Princípios do Cooperativismo",
-  "2º. Setor – O Cooperativismo no Brasil",
-  "Ala 6 – Paraná – Colônia Agrícola",
-  "Ala 7 – Limeira – Telecomunicação",
-  "Ala 8 – Desenvolvimento social",
-  "Ala 9 – Trigo",
-  "Ala 10 – Milho",
-  "Ala 11 – Cana de Açúcar",
-  "3º. Setor – Os ramos do Cooperativismo brasileiro",
-  "Carro 3 – Educação",
-  "Ala 12 – Segmento Especiais",
-  "Ala 13 – Infraestrutura",
-  "Ala 14 – Transportes",
-  "Ala 15 – Trabalho",
-  "Ala 16 – Produção",
-  "Ala 17 – Saúde",
-  "Ala 18 – Mineração",
-  "Carro 4 – Agropecuária",
-  "Ala 19 – Consumo",
-  "Ala 20 – Habitação",
-  "Ala 21 – Serviços",
-  "Ala 22 – Crédito",
-  "4º. Setor – Os símbolos do Cooperativismo e a Cidade do Futuro",
-  "Ala 23 – Bandeira do Cooperativismo",
-  "Ala 24 – Sescoop",
-  "Carro 5 - Cooperlândia"
+  "Falar do cooperativismo para crianças e jovens e despertar neles, desde cedo, o ideal da cooperação pode ser o embrião da Coorperlândia, a cidade do futuro, onde todas as atividades são geridas pelo ideal cooperativista, onde o homem vai estar acima do lucro, onde a economia social vai prevalecer, onde todos terão acesso à saúde, educação, moradia e justiça social."
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "Abre Alas – Revolução Industrial – Rochdale",
+   "tipo": "Alegoria 1",
+   "meta": [
+    "1º. Setor – Origem do Cooperativismo, sua história e seus princípios."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Princípios do Cooperativismo",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "1º. Setor – Origem do Cooperativismo, sua história e seus princípios."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Educação",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Agropecuária",
+   "tipo": "Alegoria 4",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Cooperlândia",
+   "tipo": "Alegoria 5",
+   "meta": [
+    "4º. Setor – Os símbolos do Cooperativismo e a Cidade do Futuro"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Liberalismo Econômico",
+   "tipo": "Ala 1",
+   "meta": [
+    "1º. Setor – Origem do Cooperativismo, sua história e seus princípios."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Índia",
+   "tipo": "Ala 2",
+   "meta": [
+    "1º. Setor – Origem do Cooperativismo, sua história e seus princípios."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Suécia",
+   "tipo": "Ala 3",
+   "meta": [
+    "1º. Setor – Origem do Cooperativismo, sua história e seus princípios."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Espanha",
+   "tipo": "Ala 4",
+   "meta": [
+    "1º. Setor – Origem do Cooperativismo, sua história e seus princípios."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Aliança Cooperativa Internacional",
+   "tipo": "Ala 5",
+   "meta": [
+    "1º. Setor – Origem do Cooperativismo, sua história e seus princípios."
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Paraná – Colônia Agrícola",
+   "tipo": "Ala 6",
+   "meta": [
+    "2º. Setor – O Cooperativismo no Brasil"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Limeira – Telecomunicação",
+   "tipo": "Ala 7",
+   "meta": [
+    "2º. Setor – O Cooperativismo no Brasil"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Desenvolvimento social",
+   "tipo": "Ala 8",
+   "meta": [
+    "2º. Setor – O Cooperativismo no Brasil"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Trigo",
+   "tipo": "Ala 9",
+   "meta": [
+    "2º. Setor – O Cooperativismo no Brasil"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Milho",
+   "tipo": "Ala 10",
+   "meta": [
+    "2º. Setor – O Cooperativismo no Brasil"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Cana de Açúcar",
+   "tipo": "Ala 11",
+   "meta": [
+    "2º. Setor – O Cooperativismo no Brasil"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Segmento Especiais",
+   "tipo": "Ala 12",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Infraestrutura",
+   "tipo": "Ala 13",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Transportes",
+   "tipo": "Ala 14",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Trabalho",
+   "tipo": "Ala 15",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Produção",
+   "tipo": "Ala 16",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Saúde",
+   "tipo": "Ala 17",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mineração",
+   "tipo": "Ala 18",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Consumo",
+   "tipo": "Ala 19",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Habitação",
+   "tipo": "Ala 20",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Serviços",
+   "tipo": "Ala 21",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Crédito",
+   "tipo": "Ala 22",
+   "meta": [
+    "3º. Setor – Os ramos do Cooperativismo brasileiro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Bandeira do Cooperativismo",
+   "tipo": "Ala 23",
+   "meta": [
+    "4º. Setor – Os símbolos do Cooperativismo e a Cidade do Futuro"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Sescoop",
+   "tipo": "Ala 24",
+   "meta": [
+    "4º. Setor – Os símbolos do Cooperativismo e a Cidade do Futuro"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

@@ -54,16 +54,7 @@
   "Do espanto de Caminha até a conquista espacial, passaram-se séculos de busca pela energia capaz de mover o progresso. O Brasil evolui e encontra num futuro próximo a arte de se superar, moeda forte numa civilização que luta pela preservação de suas raízes. É o país que exporta, entre tantos produtos, beleza, arte, cultura e encanta o mundo com o jeitinho brasileiro de ser. Se assim quisermos, assim será: um Brasil que renova sua energia vital celebrando nos asfaltos do mundo e até no infinito a sua grande herança divina.",
   "Um país que não é melhor, nem pior. É apenas diferente e abençoado. Terra onde tudo o que se planta deu, dá e dará. Até energia!",
   "Renato Lage, Márcia Lávia",
-  "e Departamento Cultural",
-  "ALEGORIAS",
-  "Abre-alas - A Usina da Alegria",
-  "2º Carro - Terra Brasilis - Canaã: a terra prometida ou a terra da cana?",
-  "3º Carro - Negros e Nobres - Do mascavo ao branco refinado",
-  "4º Carro - Quem não tem cão, caça com álcool",
-  "5º Carro - Anos 70: um jeitinho brasileiro de abastecer",
-  "6º Carro - O meio-ambiente agradece",
-  "7º Carro - O combustível verde alcança o espaço",
-  "8º Carro - O Brasil moderno - \"Alcoópolis, a Metrópole do Futuro\""
+  "e Departamento Cultural"
  ],
  "justificativa": [
   "Se chegasse hoje ao Brasil, Pero Vaz de Caminha, nosso primeiro cronista oficial, ficaria feliz ao perceber que sua profecia estava certa. Tudo o que se plantou na Terra Brasilis deu, dá e dará ... até energia!",
@@ -175,7 +166,66 @@
   "“ALCOOPOLIS A METROPOLE DO FUTURO”",
   "o Ala 30 — Velha-Guarda |"
  ],
- "alegorias": [],
+ "alegorias": [
+  {
+   "titulo": "A Usina da Alegria",
+   "tipo": "Abre-alas",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Terra Brasilis",
+   "tipo": "Alegoria 2",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "Canaã: a terra prometida ou a terra da cana?"
+   ]
+  },
+  {
+   "titulo": "Negros e Nobres - Do mascavo ao branco refinado",
+   "tipo": "Alegoria 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Quem não tem cão, caça com álcool",
+   "tipo": "Alegoria 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Anos 70: um jeitinho brasileiro de abastecer",
+   "tipo": "Alegoria 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O meio-ambiente agradece",
+   "tipo": "Alegoria 6",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O combustível verde alcança o espaço",
+   "tipo": "Alegoria 7",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Brasil moderno - \"Alcoópolis, a Metrópole do Futuro\"",
+   "tipo": "Alegoria 8",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "fantasias": [],
  "casais": [],
  "samba": {

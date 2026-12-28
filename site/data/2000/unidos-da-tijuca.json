@@ -83,48 +83,7 @@
   "Há quinhentos anos atrás, num continente perdido, atracou uma esquadra vinda do Velho Mundo e lá encontraram seres ornados de penas multicolores, corpos pintados, portando arcos e flechas e felizes.",
   "Parecia ser uma nação na qual todos desfrutavam de uma enorme terra onde tudo que se plantava, colhia-se; seres exuberantes voavam colorindo os céus e uma densa e verdejante floresta acolhia, afetuosa, a nação de homens que, por muitos séculos, viveram esperançosos, matreiros e cheios de alegria.",
   "Este enredo, dedico aos índios do Brasil",
-  "Chico Spinosa",
-  "Abre-Alas - Carnaval 2000",
-  "ROTEIRO DE DESFILE",
-  "1º SETOR > COMISSÃO DE FRENTE:",
-  "Coreógrafo: Marcelo Misailides Fantasia: Índios e Portugueses » Ala das Baianinhas - Fantasia: Ondinas do Tenebroso",
-  "ALEGORIA Nº 1 ABRE ALAS O TENEBROSO",
-  "2º SETOR > Ala01- Fantasia - Criatura das Profundezas > Ala02- Fantasia - Bestas Marinhas > Ala03- Fantasia - Assombro dos Mares » Destaque de chão: Fantasia - Deusa das Águas - Guardião da Deusa das Águas » Ala 04 - Fantasia - Seres Malignos das Tormentas > Ala05- Fantasia - Guardiões do Velho Mar",
-  "> Performances: Pernas de Pau",
-  "ALEGORIA Nº2 2 O VENTUROSO",
-  "3º SETOR > Ala 06 - Fantasia - Samorim > Destaque de chão: Fantasia - Mar das Índias > Ala07- Fantasia - Mar de Calicute > Ala08- Fantasia - Fura Buxo > Ala 09 - Fantasia - Mar Antropofágico",
-  "Abre-Alas - Carnaval 2000",
-  "ALEGORIA N2 3 TERRA DOS PAPAGAIOS",
-  "4º SETOR Ala 10 - Fantasia - Maracujá Ala 11 - Fantasia - Peixes Tropicais Ala 12 - Fantasia - Gentios de Gorro Ala 13 - Fantasia - Emboadas de Cocar",
-  "ALEGORIA Nº 4 CABRAL O DESCOBRIDOR",
-  "5º SETOR Ala 14 - Fantasia - Registro em Nome do Rei Destaque de chão: Fantasia - O Esplendor da Beleza Indígena Ala 15 - Fantasia - Papagaio Marujo Ala 16 - Fantasia - Crianças Papagaios Ala 17 - Fantasia - Índio Papagaio",
-  "Casal de Mestre-Sala e Porta-Bandeira - Mirim",
-  "Performance - Porta Estandartes",
-  "ALEGORIA N2 5 CARTA DO REI",
-  "6º SETOR Ala 18 - Fantasia - Kuni Vegetal Destaque de chão: Fantasia - Fauna Brasileira Ala 19 - Fantasia - Kuni Animal Ala das Baianas - Fantasia - Jaci - A Deusa Lua Ala 20 - Fantasia - Xuri Ala 21 - Fantasia - Cuibiretês",
-  "Performance - Índios com incenso Abre-Alas - Carnaval 2000",
-  "ALEGORIA Nº 6 EM NOME DE CRISTO",
-  "7º SETOR > Ala22- Fantasia - Feiticeiros » 2º Casal de Mestre-Sala e Porta-Bandeira > Ala23- Fantasia - Batismo em Nome de Cristo > Ala24- Fantasia - Gentios em Nome de Cristo > Ala25- Fantasia - Monhangara",
-  "ALEGORIA Nº 7",
-  "» Ala dos Compositores » Galeria da Velha Guarda",
-  "Observação: Os setores abaixo não tem lugar fixo no desfile, serão flutuantes.",
-  ">» 1º Casal de Mestre-Sala e Porta-Bandeira >» Rainha da bateria",
-  ">» Bateria",
-  "» Carro de som",
-  "» Passistas",
-  "Abre-Alas - Carnaval 2000",
-  "ALEGORIA Nº 01 ABRE ALAS O TENEBROSO",
-  "» pes] e [vu hosd por) e. mm m",
-  "Abre-Álas - Carnaval 2000",
-  "ALEGORIA Nº 02 O AVENTUROSO",
-  "ALEGORIA Nº 03",
-  "TERRA DOS PAPAGAIOS",
-  "Abre-Alas - Carnaval 2000",
-  "ALEGORIA Nº 05 A CARTA DO REI",
-  "ALEGORIA Nº 06 Em NOME DE CRISTO",
-  "ITR",
-  "Abre-Alas - Carnaval 2000",
-  "ALEGORIA Nº 07"
+  "Chico Spinosa"
  ],
  "pesquisa": [
   "A Viagem do Eduardo Bueno",
@@ -144,8 +103,460 @@
  ],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "O TENEBROSO",
+   "tipo": "Abre-alas",
+   "meta": [
+    "1º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O VENTUROSO",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "TERRA DOS PAPAGAIOS",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "3º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "CABRAL O DESCOBRIDOR",
+   "tipo": "Alegoria 4",
+   "meta": [
+    "4º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "CARTA DO REI",
+   "tipo": "Alegoria 5",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "EM NOME DE CRISTO",
+   "tipo": "Alegoria 6",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Alegoria 7",
+   "tipo": "Alegoria 7",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "Índios e Portugueses",
+   "tipo": "Comissão de frente",
+   "meta": [
+    "Coreógrafo: Marcelo Misailides",
+    "1º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ondinas do Tenebroso",
+   "tipo": "Ala das Baianinhas",
+   "meta": [
+    "1º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Criatura das Profundezas",
+   "tipo": "Ala 1",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Bestas Marinhas",
+   "tipo": "Ala 2",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Assombro dos Mares",
+   "tipo": "Ala 3",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Deusa das Águas - Guardião da Deusa das Águas",
+   "tipo": "Destaque de chão",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Seres Malignos das Tormentas",
+   "tipo": "Ala 4",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Guardiões do Velho Mar",
+   "tipo": "Ala 5",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Pernas de Pau",
+   "tipo": "Performance",
+   "meta": [
+    "2º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Samorim",
+   "tipo": "Ala 6",
+   "meta": [
+    "3º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mar das Índias",
+   "tipo": "Destaque de chão",
+   "meta": [
+    "3º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mar de Calicute",
+   "tipo": "Ala 7",
+   "meta": [
+    "3º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Fura Buxo",
+   "tipo": "Ala 8",
+   "meta": [
+    "3º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Mar Antropofágico",
+   "tipo": "Ala 9",
+   "meta": [
+    "3º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Maracujá",
+   "tipo": "Ala 10",
+   "meta": [
+    "4º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Peixes Tropicais",
+   "tipo": "Ala 11",
+   "meta": [
+    "4º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Gentios de Gorro",
+   "tipo": "Ala 12",
+   "meta": [
+    "4º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Emboadas de Cocar",
+   "tipo": "Ala 13",
+   "meta": [
+    "4º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Registro em Nome do Rei",
+   "tipo": "Ala 14",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O Esplendor da Beleza Indígena",
+   "tipo": "Destaque de chão",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Papagaio Marujo",
+   "tipo": "Ala 15",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Crianças Papagaios",
+   "tipo": "Ala 16",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Índio Papagaio",
+   "tipo": "Ala 17",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Casal de Mestre-Sala e Porta-Bandeira - Mirim",
+   "tipo": "Grupo",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Porta Estandartes",
+   "tipo": "Performance",
+   "meta": [
+    "5º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Kuni Vegetal",
+   "tipo": "Ala 18",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Fauna Brasileira",
+   "tipo": "Destaque de chão",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Kuni Animal",
+   "tipo": "Ala 19",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Jaci - A Deusa Lua",
+   "tipo": "Ala das Baianas",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Xuri",
+   "tipo": "Ala 20",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Cuibiretês",
+   "tipo": "Ala 21",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Índios com incenso",
+   "tipo": "Performance",
+   "meta": [
+    "6º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Feiticeiros",
+   "tipo": "Ala 22",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "2º Casal de Mestre-Sala e Porta-Bandeira",
+   "tipo": "Grupo",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Batismo em Nome de Cristo",
+   "tipo": "Ala 23",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Gentios em Nome de Cristo",
+   "tipo": "Ala 24",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Monhangara",
+   "tipo": "Ala 25",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Ala dos Compositores",
+   "tipo": "Ala",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Galeria da Velha Guarda",
+   "tipo": "Grupo",
+   "meta": [
+    "7º SETOR"
+   ],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "1º Casal de Mestre-Sala e Porta-Bandeira",
+   "tipo": "Sem lugar fixo",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Rainha da bateria",
+   "tipo": "Sem lugar fixo",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Bateria",
+   "tipo": "Sem lugar fixo",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Carro de som",
+   "tipo": "Sem lugar fixo",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "Passistas",
+   "tipo": "Sem lugar fixo",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [

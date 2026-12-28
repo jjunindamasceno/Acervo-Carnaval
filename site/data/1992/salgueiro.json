@@ -176,43 +176,6 @@
   "Descreve a evolução nas terras do Salgueiro, a estruturação de uma nova Nação, e o início da exportação do café do Brasil para o mundo.",
   "3ª Parte",
   "Destacamos novas posturas derivadas do hábito de tomar café, bem como a importância assumida pela planta neste século, mais especificamente, nas áreas políticas, econômicas e artísticas.",
-  "PRIMEIRA PARTE",
-  "1° Carro: “Abre-Alas\"",
-  "A grande figura do “Preto Velho” é a alegoria principal do carro. É a visão brasileira do Monge que, na antiga Abissínia, amassou os grãos que deram origem a primeira infusão de café.",
-  "Esse carro é decorado com grandes pilões, trazendo, ao lado de duas Baianas tradicionais da Escola, que representam o convencionalismo, a expressão máxima do movimento tropicalista; nossa irreverente e bem humorada Carmem Miranda.",
-  "Uma Carmem Miranda do café, sintetizando neste contraste entre o tradicionalismo e o bom humor o desenvolvimento de nosso enredo.",
-  "2° Carro: “África”",
-  "Representando as origens do café, a África nos é apresentada pelos seus elementos tradicionais, guarnecidos por todos os seus Deuses, aqui representado por uma grande Deusa Abissínia, olhando por suas plantações.",
-  "Notaremos também o espanto causado ao Monge que, observando a excitação causada em algumas cabras após a mastigação de frutos do café, veio a descobrir o que depois seria mais tradicional bebida.",
-  "3° Carro: “Arábia”",
-  "Devemos a Arábia a distribuição de café pelo mundo. Usamos os camelos para acentuar como essa distribuição era feita. Os tesouros para acentuar como já era valiosa essa fruta. E o Sheik e seu escravo para nos lembrar dos prazeres de um bom cafezinho.",
-  "4° Carro: “Guiana Francesa”",
-  "Representamos nesse carro todos o contraste entre o Barroquismo trazido pelos Franceses para a Guiana, e a exuberância das aves e flores amazônicas.",
-  "Entre o rebuscado do Rococó e o espanto da cobra ao encontrar o macaco atrapalhado, tentando vestir uma roupa de um nobre francês.",
-  "SEGUNDA PARTE",
-  "5° Carro: “Terras do Salgueiro”",
-  "Este carro expressa a representativa salgueirense nas terras onde foram plantadas as primeiras mudas de café do Rio de Janeiro.",
-  "As pioneiras moedas de café com tração animal e as lendas dos Pretos-Velhos mandingueiros com seus Sacis-Pererê correndo pelas matas.",
-  "6° Carro: “Tecendo uma Nação”",
-  "Com as bordadeiras tecendo aquela que a primeira bandeira brasileira a ostentar em duas cores os ramos de café, homenageamos este período neoclássico, com referencial e simbólica Biga Grego-Romana, símbolo marcante por sua força e beleza.",
-  "7º Carro: “Exportação”",
-  "É o café trazendo divisas para o Brasil. E uma homenagem também a alguns países importantes de nosso café. E o nosso café carregando sua maleta em uma volta pelo mundo.",
-  "8º Carro: “Cafeteria”",
-  "Local de encontros de políticos, intelectuais, artistas e de elegantes damas, que começaram a sair de seus lares para, pela primeira vez, freqüentarem locais públicos.",
-  "E o prazer de um cafezinho saboreado em belas cafeterias com ambientação típica do início do século XX.",
-  "9º Carro: “Café com leite”",
-  "E o entendimento econômico que, nos anos 20 uniu os políticos de São Paulo, “O café”. Num ambiente típico dessa época realizavam-se grandes encontros entre esses mesmos políticos, ousadas damas e toda uma variedade de pessoas que tinham prazer em se reunir, conversar e saborear um quente e delicioso café.",
-  "10º Carro: “Baile das Xícaras”",
-  "E um grande baile. A orquestra toca e as xícaras dançam. Dança a xícara de café. Dança a xícara de chá. Dança a xícara de chocolate. Dança a xícara de leite. E a de café com leite. Dançam todas as xícaras num belo e animado baile. Dançam embaladas pela sonoridade de humor de uma exótica orquestra.",
-  "11º Carro: “Café das Artes”",
-  "E o café presente nas artes: Na música. Na literatura. Na pintura. Na decoração. É o café-arte presente no nosso dia-a-dia. É o café-inspiração.",
-  "12º Carro: “Café da Manhã”",
-  "E o café da manhã de todas as manhãs. E o café da manhã do rico, exuberante e preguiçoso. E o café da manhã do pobre, rápido e com pressa. E o café dos que têm café demais. E o café dos que não têm café.",
-  "13º Carro: “Gostoso como um Beijo de Amor”",
-  "E o Salgueiro, encerrando seu desfile, mas não sua presença, nos lembra que, como diz a letra do seu samba, o café é",
-  "“Da cor da raça",
-  "Cheiro e sabor",
-  "Gostoso como um Beijo de Amor”",
   "COMISSÃO DE FRENTE",
   "A Comissão de Frente do Grêmio Recreativo Escola de Samba Acadêmicos do Salgueiro é formado por 15 homens escolhidos na própria Escola. Os componentes da Comissão de Frente desfilarão com uma belíssima coreografia.",
   "Os participantes dessa comissão vêm trajando uma criação alegórica, que expressa a origem africana do café e o ritual de socar as sementes, apresentando a Escola com vigor e magia.",
@@ -368,7 +331,160 @@
   "38-COMPOSITORES",
   "39-VELHA GUARDA"
  ],
- "alegorias": [],
+ "alegorias": [
+  {
+   "titulo": "Abre-Alas",
+   "tipo": "Alegoria 1",
+   "meta": [
+    "PRIMEIRA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "A grande figura do “Preto Velho” é a alegoria principal do carro. É a visão brasileira do Monge que, na antiga Abissínia, amassou os grãos que deram origem a primeira infusão de café.",
+    "Esse carro é decorado com grandes pilões, trazendo, ao lado de duas Baianas tradicionais da Escola, que representam o convencionalismo, a expressão máxima do movimento tropicalista; nossa irreverente e bem humorada Carmem Miranda.",
+    "Uma Carmem Miranda do café, sintetizando neste contraste entre o tradicionalismo e o bom humor o desenvolvimento de nosso enredo."
+   ]
+  },
+  {
+   "titulo": "África",
+   "tipo": "Alegoria 2",
+   "meta": [
+    "PRIMEIRA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "Representando as origens do café, a África nos é apresentada pelos seus elementos tradicionais, guarnecidos por todos os seus Deuses, aqui representado por uma grande Deusa Abissínia, olhando por suas plantações.",
+    "Notaremos também o espanto causado ao Monge que, observando a excitação causada em algumas cabras após a mastigação de frutos do café, veio a descobrir o que depois seria mais tradicional bebida."
+   ]
+  },
+  {
+   "titulo": "Arábia",
+   "tipo": "Alegoria 3",
+   "meta": [
+    "PRIMEIRA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "Devemos a Arábia a distribuição de café pelo mundo. Usamos os camelos para acentuar como essa distribuição era feita. Os tesouros para acentuar como já era valiosa essa fruta. E o Sheik e seu escravo para nos lembrar dos prazeres de um bom cafezinho."
+   ]
+  },
+  {
+   "titulo": "Guiana Francesa",
+   "tipo": "Alegoria 4",
+   "meta": [
+    "PRIMEIRA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "Representamos nesse carro todos o contraste entre o Barroquismo trazido pelos Franceses para a Guiana, e a exuberância das aves e flores amazônicas.",
+    "Entre o rebuscado do Rococó e o espanto da cobra ao encontrar o macaco atrapalhado, tentando vestir uma roupa de um nobre francês."
+   ]
+  },
+  {
+   "titulo": "Terras do Salgueiro",
+   "tipo": "Alegoria 5",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "Este carro expressa a representativa salgueirense nas terras onde foram plantadas as primeiras mudas de café do Rio de Janeiro.",
+    "As pioneiras moedas de café com tração animal e as lendas dos Pretos-Velhos mandingueiros com seus Sacis-Pererê correndo pelas matas."
+   ]
+  },
+  {
+   "titulo": "Tecendo uma Nação",
+   "tipo": "Alegoria 6",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "Com as bordadeiras tecendo aquela que a primeira bandeira brasileira a ostentar em duas cores os ramos de café, homenageamos este período neoclássico, com referencial e simbólica Biga Grego-Romana, símbolo marcante por sua força e beleza."
+   ]
+  },
+  {
+   "titulo": "Exportação",
+   "tipo": "Alegoria 7",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "É o café trazendo divisas para o Brasil. E uma homenagem também a alguns países importantes de nosso café. E o nosso café carregando sua maleta em uma volta pelo mundo."
+   ]
+  },
+  {
+   "titulo": "Cafeteria",
+   "tipo": "Alegoria 8",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "Local de encontros de políticos, intelectuais, artistas e de elegantes damas, que começaram a sair de seus lares para, pela primeira vez, freqüentarem locais públicos.",
+    "E o prazer de um cafezinho saboreado em belas cafeterias com ambientação típica do início do século XX."
+   ]
+  },
+  {
+   "titulo": "Café com leite",
+   "tipo": "Alegoria 9",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "E o entendimento econômico que, nos anos 20 uniu os políticos de São Paulo, “O café”. Num ambiente típico dessa época realizavam-se grandes encontros entre esses mesmos políticos, ousadas damas e toda uma variedade de pessoas que tinham prazer em se reunir, conversar e saborear um quente e delicioso café."
+   ]
+  },
+  {
+   "titulo": "Baile das Xícaras",
+   "tipo": "Alegoria 10",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "E um grande baile. A orquestra toca e as xícaras dançam. Dança a xícara de café. Dança a xícara de chá. Dança a xícara de chocolate. Dança a xícara de leite. E a de café com leite. Dançam todas as xícaras num belo e animado baile. Dançam embaladas pela sonoridade de humor de uma exótica orquestra."
+   ]
+  },
+  {
+   "titulo": "Café das Artes",
+   "tipo": "Alegoria 11",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "E o café presente nas artes: Na música. Na literatura. Na pintura. Na decoração. É o café-arte presente no nosso dia-a-dia. É o café-inspiração."
+   ]
+  },
+  {
+   "titulo": "Café da Manhã",
+   "tipo": "Alegoria 12",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "E o café da manhã de todas as manhãs. E o café da manhã do rico, exuberante e preguiçoso. E o café da manhã do pobre, rápido e com pressa. E o café dos que têm café demais. E o café dos que não têm café."
+   ]
+  },
+  {
+   "titulo": "Gostoso como um Beijo de Amor",
+   "tipo": "Alegoria 13",
+   "meta": [
+    "SEGUNDA PARTE"
+   ],
+   "imagens": [],
+   "texto": [
+    "E o Salgueiro, encerrando seu desfile, mas não sua presença, nos lembra que, como diz a letra do seu samba, o café é",
+    "“Da cor da raça",
+    "Cheiro e sabor",
+    "Gostoso como um Beijo de Amor”"
+   ]
+  }
+ ],
  "fantasias": [],
  "casais": [],
  "samba": {

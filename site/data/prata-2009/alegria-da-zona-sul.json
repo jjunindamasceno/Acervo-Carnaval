@@ -63,43 +63,195 @@
   "Lírio, Alba e Prazeres Filho, Heitor dos. Heitor dos Prazeres - Sua arte e seu tempo. Rio de Janeiro: ND Comunicação, 2004.",
   "Sites:",
   "www.heitordosprazeres.com.br",
-  "www.dicionariompb.com.br/verbete.aso?nome=Heitor+dos+prazeres&tabela=T_FORM_A",
-  "ORGONOGRAMA PARA O DESFILE DE 2009",
-  "COMISSÃO DE FRENTE - PIERRÔ, ARLEQUIM E COLOMBINA",
-  "\"PIERRÔ APAIXONADO\"",
-  "1º CASAL DE MESTRE SALA E PORTA BANDEIRA",
-  "\"GOSTO QUE ME ENROSCO\"",
-  "1ª ALA - BAIANAS",
-  "\"BAILE DE CARNAVAL\"",
-  "2ª ALA - O CARNAVAL CARIOCA",
-  "CARRO 01 - OS PRAZERES DO SAMBA E DO CARNAVAL",
-  "3ª ALA - O RIO ANTIGO",
-  "4ª ALA - BOEMIA",
-  "5ª ALA - CASA DA TIA CIATA - CELEIRO DE BAMBAS",
-  "6ª ALA - FESTA DA IGREJA DA PENHA",
-  "7ª ALA - O CASSINO DA URCA",
-  "CARRO 02 - OS PRAZERES DA BOEMIA CARIOCA: A ERA DO RÁDIO E O CASSINO DA URCA",
-  "8ª ALA - CINEMA",
-  "9ª ALA - HEITOR E SUA GENTE",
-  "10ª ALA - BATERIA - A ERA DO RÁDIO",
-  "11ª ALA - PASSISTAS - VEDETES",
-  "12ª ALA - QUADRO MOENDA",
-  "13ª ALA - QUADRO FESTA DE SÃO JOÃO",
-  "CARRO 03 - OS PRAZERES DA ARTE",
-  "14ª ALA - MANGUEIRA",
-  "15ª ALA - SAI COMO PODE (PORTELA)",
-  "2º CASAL - MEU PAVILHÃO",
-  "16ª ALA - VIZINHA FALADEIRA",
-  "17ª ALA - DEIXA FALAR (ESTÁCIO)",
-  "18ª ALA - O PIERRÔ APAIXONADO PELA ALEGRIA",
-  "CARRO 04 - OS PRAZERES DE CORPO E ALMA - ETERNAMENTE HEITOR"
+  "www.dicionariompb.com.br/verbete.aso?nome=Heitor+dos+prazeres&tabela=T_FORM_A"
  ],
  "justificativa": [],
  "pesquisa": [],
  "roteiro": [],
  "roteiroTexto": [],
- "alegorias": [],
- "fantasias": [],
+ "alegorias": [
+  {
+   "titulo": "OS PRAZERES DO SAMBA E DO CARNAVAL",
+   "tipo": "Alegoria 1",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "OS PRAZERES DA BOEMIA CARIOCA: A ERA DO RÁDIO E O CASSINO DA URCA",
+   "tipo": "Alegoria 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "OS PRAZERES DA ARTE",
+   "tipo": "Alegoria 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "OS PRAZERES DE CORPO E ALMA - ETERNAMENTE HEITOR",
+   "tipo": "Alegoria 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
+ "fantasias": [
+  {
+   "titulo": "PIERRÔ, ARLEQUIM E COLOMBINA",
+   "tipo": "Comissão de frente",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "\"PIERRÔ APAIXONADO\""
+   ]
+  },
+  {
+   "titulo": "GOSTO QUE ME ENROSCO",
+   "tipo": "1º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "BAIANAS",
+   "tipo": "Ala 1",
+   "meta": [],
+   "imagens": [],
+   "texto": [
+    "\"BAILE DE CARNAVAL\""
+   ]
+  },
+  {
+   "titulo": "O CARNAVAL CARIOCA",
+   "tipo": "Ala 2",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O RIO ANTIGO",
+   "tipo": "Ala 3",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "BOEMIA",
+   "tipo": "Ala 4",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "CASA DA TIA CIATA - CELEIRO DE BAMBAS",
+   "tipo": "Ala 5",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "FESTA DA IGREJA DA PENHA",
+   "tipo": "Ala 6",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O CASSINO DA URCA",
+   "tipo": "Ala 7",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "CINEMA",
+   "tipo": "Ala 8",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "HEITOR E SUA GENTE",
+   "tipo": "Ala 9",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "BATERIA - A ERA DO RÁDIO",
+   "tipo": "Ala 10",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "PASSISTAS - VEDETES",
+   "tipo": "Ala 11",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "QUADRO MOENDA",
+   "tipo": "Ala 12",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "QUADRO FESTA DE SÃO JOÃO",
+   "tipo": "Ala 13",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "MANGUEIRA",
+   "tipo": "Ala 14",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "SAI COMO PODE (PORTELA)",
+   "tipo": "Ala 15",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "MEU PAVILHÃO",
+   "tipo": "2º casal de mestre-sala e porta-bandeira",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "VIZINHA FALADEIRA",
+   "tipo": "Ala 16",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "DEIXA FALAR (ESTÁCIO)",
+   "tipo": "Ala 17",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  },
+  {
+   "titulo": "O PIERRÔ APAIXONADO PELA ALEGRIA",
+   "tipo": "Ala 18",
+   "meta": [],
+   "imagens": [],
+   "texto": []
+  }
+ ],
  "casais": [],
  "samba": {
   "ficha": [
