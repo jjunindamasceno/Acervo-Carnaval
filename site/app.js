@@ -182,7 +182,19 @@ function contarVisita() {
   window.goatcounter = { no_onload: true };
   const sc = document.createElement("script");
   sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = `https://${GC_CODIGO}.goatcounter.com/count`;
-  sc.onload = enviar; document.head.appendChild(sc);
+  sc.onload = () => { enviar(); contarApp(); }; document.head.appendChild(sc);
+}
+/* instalações na tela inicial: conta uma vez por aparelho (só o tipo de aparelho, nada que identifique a pessoa).
+   No Android e no computador vale o aviso do navegador; no iPhone, a primeira abertura pelo ícone.
+   "app-aberto" conta as visitas feitas pelo ícone. */
+const tipoAparelho = () => ehIOS() ? "iphone" : /Android/.test(navigator.userAgent) ? "android" : "computador";
+let appAberto = false;
+function contarApp(instalou) {
+  if (!GC_CODIGO || location.hostname === "localhost" || !(window.goatcounter && window.goatcounter.count) || !(instalou || jaInstalado())) return;
+  const t = tipoAparelho(), ev = (path, title) => window.goatcounter.count({ path, title, event: true });
+  let ja = "1"; try { ja = localStorage.getItem("aa.appcontado"); localStorage.setItem("aa.appcontado", "1"); } catch (e) {}
+  if (!ja) ev("app-instalado-" + t, "Instalou o app: " + t);
+  if (!appAberto && jaInstalado()) { appAberto = true; setTimeout(() => ev("app-aberto-" + t, "Abriu pelo app: " + t), 1500); }
 }
 /* memória das caixinhas: entrando por um link, tudo começa fechado; ao voltar (botão voltar), as caixas ficam como a pessoa deixou */
 const MEM_CAIXAS = "aa.caixas";
@@ -1165,7 +1177,7 @@ function meusDadosHTML() {
     return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : a.startsWith("prata") ? " (Série Prata)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
   const palp = chaves.some(k => k.startsWith("aa.palpite"));
   const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor. A exceção são as estrelas e os comentários que você enviar na aba Público de um desfile.</p>
+  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor. A exceção são as estrelas e os comentários que você enviar na aba Público de um desfile. O site também conta visitas e instalações, sem cookies e sem saber quem é você.</p>
     <ul class="md-lista">
       <li>Minha escola: <b>${m && m.n ? esc(m.n) : "nenhuma"}</b></li>
       <li>Meu álbum: <b>${album}</b> desfile${album === 1 ? "" : "s"} visto${album === 1 ? "" : "s"}</li>
@@ -1208,7 +1220,7 @@ function ligaMeusDados() {
 let pedidoInstalar = window.__pedidoInstalar || null; /* o evento pode chegar antes deste arquivo: o index.html guarda */
 window.addEventListener("beforeinstallprompt", ev => { ev.preventDefault(); pedidoInstalar = ev; });
 const semConvite = () => { document.querySelectorAll(".instalar, .foot-instala").forEach(x => x.remove()); const d = $("#insDlg"); if (d) d.close(); };
-window.addEventListener("appinstalled", semConvite);
+window.addEventListener("appinstalled", () => { semConvite(); contarApp(true); });
 const jaInstalado = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
 const ehIOS = () => /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 const INS_ICO = {
