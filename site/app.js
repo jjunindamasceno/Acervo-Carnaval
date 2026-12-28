@@ -3859,6 +3859,9 @@ function wirePanel(e, tab, panel) {
   const fmt = (sec) => sec >= 3600 ? `${Math.floor(sec / 3600)} h ${Math.round((sec % 3600) / 60)} min` : `${Math.max(1, Math.round(sec / 60))} min`;
   $$("[data-listen]", panel).forEach(b => { const a = e.audio[b.dataset.listen]; if (a) { b.innerHTML = `${ICON.head} <span>${b.textContent.trim()}</span>`; b.title = "Narração com voz de IA"; } else if (!("speechSynthesis" in window)) b.remove(); else b.title = "Leitura com a voz do aparelho"; });
   const prim = $("[data-listen]", panel); if (prim) tts.prepara(e.audio[prim.dataset.listen]);
+  /* texto que já cabe inteiro não precisa do "Ler tudo" */
+  const curtos = $$(".ala .txt.clamp", panel).filter(x => x.scrollHeight <= x.clientHeight + 2);
+  curtos.forEach(x => { x.classList.remove("clamp"); const b = x.parentElement.querySelector("[data-more]"); if (b) b.remove(); });
   const f = $("#cardFilter", panel);
   if (f) f.addEventListener("input", () => {
     const q = f.value.trim().toLowerCase(); let n = 0;

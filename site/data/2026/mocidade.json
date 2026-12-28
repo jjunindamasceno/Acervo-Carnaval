@@ -370,24 +370,22 @@
     "Responsável pela ala: RENATA",
     "Criação e Confecção: HIGHOR, JUAN E ANA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p025-16.jpg",
-     "w": 103,
-     "h": 149
-    },
-    {
-     "src": "img/2026/mocidade/p025-17.jpg",
-     "w": 103,
-     "h": 116
-    }
-   ],
+   "imagens": [],
    "pagina": 25,
    "texto": [
-    "O Movimento Hippie surgiu nos Estados Unidos, na década de 1960, quando os jovens norte americanos passaram a protestar, pacificamente, contra o sistema de governo, a violência e o capitalismo. Defendiam a paz, o amor e a liberdade. Seus ideais logo se espalharam pelo mundo e chegaram ao Brasil. Por aqui, os Mutantes, liderados pela presença irreverente e libertária de Rita Lee, foram um dos representantes do Movimento ao incorporarem a atitude de liberdade, rebeldia e transgressão. Seguiam também as referências visuais, que passavam por saias e calças chamativas, com cores fortes, cabelo compridos, ornado com flores e o inseparável violão, elementos presentes no figurino da ala. PARANGOLÉ(COREOGRAFADA)",
-    "Ala 02- PARANGOLÉ",
-    "ResponsÁvel pela ala: FABIANE",
-    "Criação e Confecção - HIGHOR E EDSON Artista plástico, Hélio Oiticica foi o criador da palavra Tropicália, título de uma de suas obras e que deu nome ao Movimento no final da década de 1960. Sua ideia era brincar com os estereótipos do Brasil como um paraíso tropical. Entre as criações de Oiticica, estava também o Parangolé, um conjunto de capas, faixas e bandeiras confeccionadas com tecidos multicores. Segundo ele, ao vestir e dançar com um Parangolé, a pessoa deixa de, apenas, contemplar uma obra de arte. Ela passa a ser a própria obra, que ganha vida e vibra com os movimentos corporais e o tecido esvoaçante.",
+    "O Movimento Hippie surgiu nos Estados Unidos, na década de 1960, quando os jovens norte americanos passaram a protestar, pacificamente, contra o sistema de governo, a violência e o capitalismo. Defendiam a paz, o amor e a liberdade. Seus ideais logo se espalharam pelo mundo e chegaram ao Brasil. Por aqui, os Mutantes, liderados pela presença irreverente e libertária de Rita Lee, foram um dos representantes do Movimento ao incorporarem a atitude de liberdade, rebeldia e transgressão. Seguiam também as referências visuais, que passavam por saias e calças chamativas, com cores fortes, cabelo compridos, ornado com flores e o inseparável violão, elementos presentes no figurino da ala."
+   ]
+  },
+  {
+   "titulo": "PARANGOLÉ(COREOGRAFADA)",
+   "tipo": "Ala 02- PARANGOLÉ",
+   "meta": [
+    "ResponsÁvel pela ala: FABIANE Criação e Confecção - HIGHOR E EDSON"
+   ],
+   "imagens": [],
+   "pagina": 25,
+   "texto": [
+    "Artista plástico, Hélio Oiticica foi o criador da palavra Tropicália, título de uma de suas obras e que deu nome ao Movimento no final da década de 1960. Sua ideia era brincar com os estereótipos do Brasil como um paraíso tropical. Entre as criações de Oiticica, estava também o Parangolé, um conjunto de capas, faixas e bandeiras confeccionadas com tecidos multicores. Segundo ele, ao vestir e dançar com um Parangolé, a pessoa deixa de, apenas, contemplar uma obra de arte. Ela passa a ser a própria obra, que ganha vida e vibra com os movimentos corporais e o tecido esvoaçante.",
     "Assim como o Parangolé transforma o corpo em obra viva, Rita Lee transformou o palco, a atitude e a própria existência em arte em movimento, libertando a criação do pedestal e colocando-a em contato direto com o povo."
    ]
   },
@@ -395,86 +393,73 @@
    "titulo": "LA MIRANDA",
    "tipo": "Ala 03- LA MIRANDA",
    "meta": [
-    "Responsável pela ala: CARLOS",
-    "Criação e Confecção - HIGHOR, LUIS CLAUDIO E ROBERTA."
+    "Responsável pela ala: CARLOS Criação e Confecção - HIGHOR, LUIS CLAUDIO E ROBERTA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p026-18.jpg",
-     "w": 85,
-     "h": 166
-    },
-    {
-     "src": "img/2026/mocidade/p026-19.jpg",
-     "w": 103,
-     "h": 127
-    }
-   ],
+   "imagens": [],
    "pagina": 26,
    "texto": [
-    "Título de uma das canções da dupla Rita Lee e Roberto de Carvalho, La Miranda foi composta em homenagem a Carmem Miranda, cantora, atriz e dançarina que fez sucesso entre as décadas de 1930 e 1950 com suas músicas e danças. Anos depois, sua estética artística – com roupas coloridas, enfeites e chapéus com frutas tropicais – foi considerada uma das inspirações do Tropicalismo.",
-    "PEQUENA NOTÁVEL",
-    "Musa 01",
-    "Responsável pela ala: Fernanda",
-    "Criação e Confecção - HIGHOR E JANNA À frente da ala que evoca Carmem Miranda como referência do Tropicalismo, nossa pequena Musa homenageia a Pequena Notável, apelido dado a ela pelo radialista César Ladeira."
+    "Título de uma das canções da dupla Rita Lee e Roberto de Carvalho, La Miranda foi composta em homenagem a Carmem Miranda, cantora, atriz e dançarina que fez sucesso entre as décadas de 1930 e 1950 com suas músicas e danças. Anos depois, sua estética artística – com roupas coloridas, enfeites e chapéus com frutas tropicais – foi considerada uma das inspirações do Tropicalismo."
+   ]
+  },
+  {
+   "titulo": "PEQUENA NOTÁVEL",
+   "tipo": "Musa 01",
+   "meta": [
+    "Responsável pela ala: Fernanda Criação e Confecção - HIGHOR E JANNA"
+   ],
+   "imagens": [],
+   "pagina": 26,
+   "texto": [
+    "À frente da ala que evoca Carmem Miranda como referência do Tropicalismo, nossa pequena Musa homenageia a Pequena Notável, apelido dado a ela pelo radialista César Ladeira."
    ]
   },
   {
    "titulo": "DEUS E O DIABO NA TERRA DO SOL",
    "tipo": "Ala 04 – DEUS E O DIABO NA TERRA DO SOL",
    "meta": [
-    "Responsável pela ala: TATIANA",
-    "Criação e Confecção - HIGHOR, JUAN E ISABEL."
+    "Responsável pela ala: TATIANA Criação e Confecção - HIGHOR, JUAN E ISABEL."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p027-20.jpg",
-     "w": 103,
-     "h": 135
-    },
-    {
-     "src": "img/2026/mocidade/p027-21.jpg",
-     "w": 103,
-     "h": 129
-    }
-   ],
+   "imagens": [],
    "pagina": 27,
    "texto": [
     "Além da música, o Movimento Tropicalista envolveu outras artes, como o cinema, o teatro e as artes plásticas. Na sétima arte, um dos filmes que compartilha as premissas do Tropicalismo – como a busca por uma identidade nacional e a crítica social – é Deus e o Diabo na Terra do Sol, dirigido por Glauber Rocha, obra que deu mais dimensão à crítica social sobre a exploração de sertanejos e a pobreza no sertão nordestino.",
     "Como no cinema de Glauber Rocha, Rita Lee fez da arte um grito contra a opressão, usando a provocação estética e a rebeldia como armas para questionar poderes, dogmas e injustiças.",
-    "Assim como Glauber Rocha, Rita Lee usou a arte para provocar, questionar o poder e romper silêncios.",
-    "FRUTO PROIBIDO",
-    "Ala 05 - FRUTO PROIBIDO",
-    "Responsável pela ala: DANIELE",
-    "Criação e Confecção - HIGHOR E EDSON Após uma saída conturbada de Os Mutantes, Rita Lee formou a banda Tutti Frutti e lançou o álbum Fruto Proibido. Foi a partir desse álbum que Rita passou a ser conhecida como Rainha do Rock. A fantasia da ala – uma serpente sorrateira com a maçã (o próprio fruto proibido) – representa esse momento da carreira de Rita Lee, e também a faixa que dá o título ao álbum. A música traz o fruto proibido como uma alusão à tentação por aquilo que é proibido e desejo por experiências consideradas tabu."
+    "Assim como Glauber Rocha, Rita Lee usou a arte para provocar, questionar o poder e romper silêncios."
+   ]
+  },
+  {
+   "titulo": "FRUTO PROIBIDO",
+   "tipo": "Ala 05 - FRUTO PROIBIDO",
+   "meta": [
+    "Responsável pela ala: DANIELE Criação e Confecção - HIGHOR E EDSON"
+   ],
+   "imagens": [],
+   "pagina": 27,
+   "texto": [
+    "Após uma saída conturbada de Os Mutantes, Rita Lee formou a banda Tutti Frutti e lançou o álbum Fruto Proibido. Foi a partir desse álbum que Rita passou a ser conhecida como Rainha do Rock. A fantasia da ala – uma serpente sorrateira com a maçã (o próprio fruto proibido) – representa esse momento da carreira de Rita Lee, e também a faixa que dá o título ao álbum. A música traz o fruto proibido como uma alusão à tentação por aquilo que é proibido e desejo por experiências consideradas tabu."
    ]
   },
   {
    "titulo": "OVELHA NEGRA",
    "tipo": "Ala 06 - OVELHA NEGRA",
    "meta": [
-    "Responsável pela ala: FLAVIO",
-    "Criação e Confecção - HIGHOR, ROBERTA E LAYONE."
+    "Responsável pela ala: FLAVIO Criação e Confecção - HIGHOR, ROBERTA E LAYONE."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p028-22.jpg",
-     "w": 44,
-     "h": 166
-    },
-    {
-     "src": "img/2026/mocidade/p028-23.jpg",
-     "w": 103,
-     "h": 154
-    }
-   ],
+   "imagens": [],
    "pagina": 28,
    "texto": [
-    "A expressão \"ovelha negra\" se origina na criação de ovelhas. As de pelagem branca eram maioria e as preferidas, por causa da lã que podia ser tingida. Já as de pelagem escura, eram consideradas menos valiosas, apesar de se destacarem no rebanho. Com o tempo, a expressão passou a ser usada como metáfora para quem não se encaixa nos padrões. A referência serviu para que Rita Lee, ao deixar os Mutantes, desse outro significado. Usando sua experiência pessoal, tornou a Ovelha Negra um símbolo de liberdade, rebeldia, autodescoberta e autenticidade. A ala representa exatamente essa situação: um rebanho de ovelhas brancas e somente uma ovelha negra(pernalta), que se destaca em meio às demais.",
-    "ERVA VENENOSA",
-    "Ala 07 - ERVA VENENOSA",
-    "Responsável pela ala: ANDERSON",
-    "Criação e Confecção - HIGHOR, ANDRÉ E RAFAELA.",
+    "A expressão \"ovelha negra\" se origina na criação de ovelhas. As de pelagem branca eram maioria e as preferidas, por causa da lã que podia ser tingida. Já as de pelagem escura, eram consideradas menos valiosas, apesar de se destacarem no rebanho. Com o tempo, a expressão passou a ser usada como metáfora para quem não se encaixa nos padrões. A referência serviu para que Rita Lee, ao deixar os Mutantes, desse outro significado. Usando sua experiência pessoal, tornou a Ovelha Negra um símbolo de liberdade, rebeldia, autodescoberta e autenticidade. A ala representa exatamente essa situação: um rebanho de ovelhas brancas e somente uma ovelha negra(pernalta), que se destaca em meio às demais."
+   ]
+  },
+  {
+   "titulo": "ERVA VENENOSA",
+   "tipo": "Ala 07 - ERVA VENENOSA",
+   "meta": [
+    "Responsável pela ala: ANDERSON Criação e Confecção - HIGHOR, ANDRÉ E RAFAELA."
+   ],
+   "imagens": [],
+   "pagina": 28,
+   "texto": [
     "Na canção \"Erva Venenosa\", Rita Lee critica pessoas e sistemas tóxicos, que aparentam beleza e virtude, mas agem com inveja, repressão e malícia. A ala simboliza o enfrentamento da artista aos mecanismos de silenciamento e enquadramento do diferente, revelando a violência escondida sob discursos moralistas. A fantasia une rosas e a cabeça de uma cobra cascavel, traduzindo a dualidade entre aparência e perigo e afirmando a arte como resistência e escolha consciente de liberdade."
    ]
   },
@@ -482,28 +467,23 @@
    "titulo": "PRISIONEIRA",
    "tipo": "Ala 08- PRISIONEIRA",
    "meta": [
-    "Responsável pela ala: GILSON",
-    "Criação e Confecção - HIGHOR, LAYONE E RAFAELA."
+    "Responsável pela ala: GILSON Criação e Confecção - HIGHOR, LAYONE E RAFAELA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p029-24.jpg",
-     "w": 103,
-     "h": 110
-    },
-    {
-     "src": "img/2026/mocidade/p029-25.jpg",
-     "w": 103,
-     "h": 135
-    }
-   ],
+   "imagens": [],
    "pagina": 29,
    "texto": [
-    "Por sua rebeldia e atitudes transgressoras, Rita Lee foi uma das artistas mais perseguidas na Ditadura Militar. A cantora chegou a ser presa, acusada de porte de drogas. A fantasia da ala – uma estilização da conhecida roupa de prisioneira, com listras pretas e brancas – retrata esse episódio em que ela ficou \"enjaulada\" na cela conhecida como Xadrez 21 (elementos também destacados na fantasia). Nas laterais da ala, a escolta dos policiais dos Anos de Chumbo.",
-    "AGENTE DA CENSURA",
-    "Musa 02",
-    "Responsável pela ala: RENATO",
-    "Criação e Confecção - RENATO E HENRIQUE FILHO.",
+    "Por sua rebeldia e atitudes transgressoras, Rita Lee foi uma das artistas mais perseguidas na Ditadura Militar. A cantora chegou a ser presa, acusada de porte de drogas. A fantasia da ala – uma estilização da conhecida roupa de prisioneira, com listras pretas e brancas – retrata esse episódio em que ela ficou \"enjaulada\" na cela conhecida como Xadrez 21 (elementos também destacados na fantasia). Nas laterais da ala, a escolta dos policiais dos Anos de Chumbo."
+   ]
+  },
+  {
+   "titulo": "AGENTE DA CENSURA",
+   "tipo": "Musa 02",
+   "meta": [
+    "Responsável pela ala: RENATO Criação e Confecção - RENATO E HENRIQUE FILHO."
+   ],
+   "imagens": [],
+   "pagina": 29,
+   "texto": [
     "A ditadura foi marcante na carreira de Rita Lee. Contrária ao regime, ela foi a artista mais censurada do período, chegando, inclusive, a ter um álbum inteiro vetado. A fantasia da Musa remete aos Agentes da Censura e da Repressão daquele período e é inspirada no uniforme da Polícia, muito atuante para censurar, reprimir, calar e conter os opositores naqueles anos de chumbo."
    ]
   },
@@ -511,59 +491,52 @@
    "titulo": "TODA MULHER É MEIO RITA LEE",
    "tipo": "Ala 09 - TODA MULHER É MEIO RITA LEE",
    "meta": [
-    "Responsável pela ala: CLAUDIA",
-    "Criação e Confecção – HIGHOR, LAÉRCIO E CLÉIA."
+    "Responsável pela ala: CLAUDIA Criação e Confecção – HIGHOR, LAÉRCIO E CLÉIA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p030-26.jpg",
-     "w": 103,
-     "h": 161
-    },
-    {
-     "src": "img/2026/mocidade/p030-27.jpg",
-     "w": 98,
-     "h": 167
-    }
-   ],
+   "imagens": [],
    "pagina": 30,
    "texto": [
-    "Em Todas as Mulheres do Mundo, Rita Lee homenageia várias personalidades femininas e celebra a força e o poder que elas carregam. Mas, por sua força, coragem e autenticidade, Rita também é inspiração e merece ser uma delas. Parafraseando a letra da canção, hoje toda mulher também e meio Rita Lee. A fantasia da ala, celebra a artista como símbolo do feminino.",
-    "EMPAPUÇADA DE AMOR",
-    "Musa 03 - EMPAPUÇADA DE AMOR",
-    "Responsável pela ala: George",
-    "Criação e Confecção - RENATO E Daniel.",
-    "À frente da Ala de Passistas da Mocidade, a destaque de chão entra no clima da canção Caso Sério (da ala seguinte) e desfila “empapuçada de amor”. O termo é ressignificado para expressar a mulher que se permite sentir sem culpa, viver o amor como escolha e manter sua individualidade. Sua presença reafirma a identidade feminina como força pensante e livre."
+    "Em Todas as Mulheres do Mundo, Rita Lee homenageia várias personalidades femininas e celebra a força e o poder que elas carregam. Mas, por sua força, coragem e autenticidade, Rita também é inspiração e merece ser uma delas. Parafraseando a letra da canção, hoje toda mulher também e meio Rita Lee. A fantasia da ala, celebra a artista como símbolo do feminino."
+   ]
+  },
+  {
+   "titulo": "EMPAPUÇADA DE AMOR",
+   "tipo": "Musa 03 - EMPAPUÇADA DE AMOR",
+   "meta": [
+    "Responsável pela ala: George Criação e Confecção - RENATO E Daniel."
+   ],
+   "imagens": [],
+   "pagina": 30,
+   "texto": [
+    "À frente da Ala de Passistas da Mocidade, a destaque de chão entra no clima da canção Caso Sério (da ala seguinte) e desfila “empapuçada de amor”. O termo é ressignificado para expressar a mulher que se permite sentir sem culpa, viver o amor como escolha e manter sua individualidade.",
+    "Sua presença reafirma a identidade feminina como força pensante e livre."
    ]
   },
   {
    "titulo": "CASO SÉRIO (AO SOM DE UM BOLERO)-PASSISTAS",
    "tipo": "Ala 10 - CASO SÉRIO (AO SOM DE UM BOLERO)-PASSISTAS",
    "meta": [
-    "Responsável pela ala: GEORGE.",
-    "Criação e Confecção - HIGHOR, ANDRÉ E ANA."
+    "Responsável pela ala: GEORGE. Criação e Confecção - HIGHOR, ANDRÉ E ANA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p031-28.jpg",
-     "w": 103,
-     "h": 125
-    },
-    {
-     "src": "img/2026/mocidade/p031-29.jpg",
-     "w": 88,
-     "h": 167
-    }
-   ],
+   "imagens": [],
    "pagina": 31,
    "texto": [
     "\"Você e eu somos um caso sério / Ao som de um bolero / Dose dupla / Românticos de Cuba Libre...\". Rita Lee contou que escreveu a letra de Caso Sério, imaginando Ângela Maria cantando, à meia-luz, numa boate cubana decadente e enfumaçada. O clima de romance e o cenário imaginado por Rita são inspiração para a fantasia da Ala de Passistas da Mocidade, que vai riscar o chão da avenida, personificando o bolero cubano, mas sambando em clima de intenso, como sugere a música.",
     "A ala de Passistas traduz, em movimento, a liberdade feminina celebrada por Rita Lee, onde corpo e emoção caminham juntos com identidade. Inspirados pelos versos",
-    "“Eu fico pensando em nós dois… Cada um na sua”, os passistas simbolizam a autonomia da mulher defendida por Rita Lee: amar sem se anular, desejar sem culpa e existir como sujeito da própria história. A dança expressa o amor vivido com maturidade, igualdade e escolha consciente. EROS-BATERIA",
-    "Ala 11 – EROS-BATERIA",
-    "Responsável pela ala:",
-    "Criação e Confecção – HIGHOR, LAYONE E ROBERTA.",
-    "Se a Rainha de Bateria é Afrodite, a Deusa do amor, a Não Existe Mais Quente vem para a avenida vestida de Eros, o Deus do Amor na mitologia grega. A fantasia, um estilizado clâmide (o manto grego mais curto), com as asas que representam Eros. Na avenida, nossos ritmistas usam seus instrumentos e os poderes do Deus do Amor como armas para atingir e seduzir os corações mais apaixonados na Marquês de Sapucaí. Eros é a energia criadora presente na obra de Rita Lee.",
+    "“Eu fico pensando em nós dois… Cada um na sua”, os passistas simbolizam a autonomia da mulher defendida por Rita Lee: amar sem se anular, desejar sem culpa e existir como sujeito da própria história. A dança expressa o amor vivido com maturidade, igualdade e escolha consciente."
+   ]
+  },
+  {
+   "titulo": "EROS-BATERIA",
+   "tipo": "Ala 11 – EROS-BATERIA",
+   "meta": [
+    "Responsável pela ala: Criação e Confecção – HIGHOR, LAYONE E ROBERTA."
+   ],
+   "imagens": [],
+   "pagina": 31,
+   "texto": [
+    "Se a Rainha de Bateria é Afrodite, a Deusa do amor, a Não Existe Mais Quente vem para a avenida vestida de Eros, o Deus do Amor na mitologia grega. A fantasia, um estilizado clâmide (o manto grego mais curto), com as asas que representam Eros. Na avenida, nossos ritmistas usam seus instrumentos e os poderes do Deus do Amor como armas para atingir e seduzir os corações mais apaixonados na Marquês de Sapucaí.",
+    "Eros é a energia criadora presente na obra de Rita Lee.",
     "Mais do que desejo, Eros é ritmo, é Rita, é pulsação e força vital. É a chama que move a criação, a coragem de romper interditos e a consciência do corpo como território de liberdade."
    ]
   },
@@ -571,26 +544,24 @@
    "titulo": "AFRODITE",
    "tipo": "RAINHA DE BATERIA",
    "meta": [
-    "Responsável pela ala: BRYAN",
-    "Criação e Confecção – Renato e Guilherme."
+    "Responsável pela ala: BRYAN Criação e Confecção – Renato e Guilherme."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p032-30.jpg",
-     "w": 84,
-     "h": 119
-    },
-    {
-     "src": "img/2026/mocidade/p032-31.jpg",
-     "w": 99,
-     "h": 167
-    }
-   ],
+   "imagens": [],
    "pagina": 32,
    "texto": [
-    "Deusa grega do amor, da beleza e da sexualidade, Afrodite é associada ao prazer, à fertilidade e à alegria de viver. E é a Deusa Grega que inspira a fantasia da Rainha de Bateria, combinando as asas com uma coroa alada. No peito, o coração pulsa para personificar o desejo, a paixão ardente e o amor, que \"passa dos limites no reino de Afrodite\", como cantou Rita Lee. Afrodite surge como metáfora do prazer e do amor sem culpa, valores que Rita Lee cantou ao libertar o desejo feminino em músicas como Banho de Espuma, onde o corpo deixa de ser tabu e passa a ser celebração. MARIA SEM VERGONHA DO MEU JARDIM",
-    "Ala 12 - MARIA SEM VERGONHA DO MEU JARDIM Responsável pela ala: ARISTOTELES.",
-    "Criação e Confecção - HIGHOR, LAYONE E ROSANE.",
+    "Deusa grega do amor, da beleza e da sexualidade, Afrodite é associada ao prazer, à fertilidade e à alegria de viver. E é a Deusa Grega que inspira a fantasia da Rainha de Bateria, combinando as asas com uma coroa alada. No peito, o coração pulsa para personificar o desejo, a paixão ardente e o amor, que \"passa dos limites no reino de Afrodite\", como cantou Rita Lee.",
+    "Afrodite surge como metáfora do prazer e do amor sem culpa, valores que Rita Lee cantou ao libertar o desejo feminino em músicas como Banho de Espuma, onde o corpo deixa de ser tabu e passa a ser celebração."
+   ]
+  },
+  {
+   "titulo": "MARIA SEM VERGONHA DO MEU JARDIM",
+   "tipo": "Ala 12 - MARIA SEM VERGONHA DO MEU JARDIM",
+   "meta": [
+    "Responsável pela ala: ARISTOTELES. Criação e Confecção - HIGHOR, LAYONE E ROSANE."
+   ],
+   "imagens": [],
+   "pagina": 32,
+   "texto": [
     "Rita Lee sempre se utilizou de referências populares em suas músicas para passar o seu recado. Em Bem me Quer, ela usa metáforas de flores e expressões de duplo sentido para abordar temas como desejo e a complexidade do amor. A letra nos apresenta a Maria Sem Vergonha, a florzinha que nasce em qualquer lugar. Na linguagem popular, o termo é usado para definir uma mulher que, no amor, é sem pudor e não segue as normas sociais tradicionais. Na fantasia, os corações, as flores e o regador personificam a Maria Sem Vergonha do nosso jardim."
    ]
   },
@@ -598,28 +569,24 @@
    "titulo": "MISS BRASIL 2000",
    "tipo": "Ala 13 - MISS BRASIL 2000",
    "meta": [
-    "Responsável pela ala: THAISA",
-    "Criação e Confecção - HIGHOR,LAÉRCIO E CLEIA."
+    "Responsável pela ala: THAISA Criação e Confecção - HIGHOR,LAÉRCIO E CLEIA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p033-32.jpg",
-     "w": 103,
-     "h": 147
-    },
-    {
-     "src": "img/2026/mocidade/p033-33.jpg",
-     "w": 157,
-     "h": 208
-    }
-   ],
+   "imagens": [],
    "pagina": 33,
    "texto": [
     "Com sua ironia fina e provocadora, Rita Lee compõe \"Miss Brasil 2000\" como sátira e, ao mesmo tempo, crítica aos padrões idealizados de beleza feminina historicamente impostos pelos concursos de miss. Em defesa da liberdade, da diversidade e da autonomia das mulheres, a canção questiona: \"Será que ela vai continuar uma tradição? Será que ela quer modificar uma geração?\"",
-    "A fantasia dialoga com o traje clássico das misses, subvertido pela atitude contestadora da artista e pelo cabelo rosa, símbolo de ruptura, irreverência e recusa a padrões pré-estabelecidos.",
-    "SEXO FORTE, NÃO FOGE À LUTA",
-    "Musa 04 - SEXO FORTE, NÃO FOGE À LUTA Responsável pela ala: Gabi",
-    "Criação e Confecção - RENATO E ARY.",
+    "A fantasia dialoga com o traje clássico das misses, subvertido pela atitude contestadora da artista e pelo cabelo rosa, símbolo de ruptura, irreverência e recusa a padrões pré-estabelecidos."
+   ]
+  },
+  {
+   "titulo": "SEXO FORTE, NÃO FOGE À LUTA",
+   "tipo": "Musa 04 - SEXO FORTE, NÃO FOGE À LUTA",
+   "meta": [
+    "Responsável pela ala: Gabi Criação e Confecção - RENATO E ARY."
+   ],
+   "imagens": [],
+   "pagina": 33,
+   "texto": [
     "Em muitas de suas canções – em especial, Cor de Rosa Choque –, Rita Lee desafiou os estereótipos tradicionais da mulher, ao mostrar que elas não se encaixam em rótulos e que podem ser o que quiserem. Serem, inclusive, o sexo forte, que não foge à luta para enfrentar seus desafios."
    ]
   },
@@ -627,27 +594,23 @@
    "titulo": "BONITA E GOSTOSA",
    "tipo": "Ala 14 - BONITA E GOSTOSA",
    "meta": [
-    "Responsável pela ala: LUCAS",
-    "Criação e Confecção - HIGHOR, JUAN E ROBERTA."
+    "Responsável pela ala: LUCAS Criação e Confecção - HIGHOR, JUAN E ROBERTA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p034-34.jpg",
-     "w": 103,
-     "h": 167
-    },
-    {
-     "src": "img/2026/mocidade/p034-35.jpg",
-     "w": 103,
-     "h": 158
-    }
-   ],
+   "imagens": [],
    "pagina": 34,
    "texto": [
-    "Rita Lee foi pioneira ao abordar a sexualidade feminina abertamente, sem tabus, e cantar sobre a liberdade de desejo e prazer da mulher. Também empoderou muitas delas ao convidá-las a celebrarem sua essência. A fantasia da ala nos mostra essa mulher audaciosa, com poder de sedução e que, em meio à diversidade de corpos, sabe que é sexy, bonita e gostosa. PERIGOSA",
-    "Ala 15 – PERIGOSA",
-    "Responsável pela ala: LUAN",
-    "Criação e Confecção - HIGHOR, JUAN E ISABEL.",
+    "Rita Lee foi pioneira ao abordar a sexualidade feminina abertamente, sem tabus, e cantar sobre a liberdade de desejo e prazer da mulher. Também empoderou muitas delas ao convidá-las a celebrarem sua essência. A fantasia da ala nos mostra essa mulher audaciosa, com poder de sedução e que, em meio à diversidade de corpos, sabe que é sexy, bonita e gostosa."
+   ]
+  },
+  {
+   "titulo": "PERIGOSA",
+   "tipo": "Ala 15 – PERIGOSA",
+   "meta": [
+    "Responsável pela ala: LUAN Criação e Confecção - HIGHOR, JUAN E ISABEL."
+   ],
+   "imagens": [],
+   "pagina": 34,
+   "texto": [
     "Perigosa foi composta por Rita Lee e se tornou um grande sucesso nas vozes do sexteto As Frenéticas. A letra aborda a sexualidade feminina sem pudor, celebrando a liberdade de desejo e prazer de uma mulher que subverte os papéis e assume o controle da sua própria narrativa. A fantasia da ala traz essa mulher ousada, rebelde, transgressora e sexual vestida como uma diabinha, com a vibrante e sedutora cor vermelha. Os chifres e o rabo adicionam um toque de irreverência e ousadia à fantasia, que traduz toda a sensualidade e poder dessa mulher perigosa."
    ]
   },
@@ -655,27 +618,23 @@
    "titulo": "ME BEBE QUENTE COMO UM LICOR",
    "tipo": "Ala 16 - ME BEBE QUENTE COMO UM LICOR",
    "meta": [
-    "Responsável pela ala: RAFAEL",
-    "Criação e Confecção - HIGHOR, LUIS CLAUDIO E ANA."
+    "Responsável pela ala: RAFAEL Criação e Confecção - HIGHOR, LUIS CLAUDIO E ANA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p035-36.jpg",
-     "w": 103,
-     "h": 143
-    },
-    {
-     "src": "img/2026/mocidade/p035-37.jpg",
-     "w": 103,
-     "h": 139
-    }
-   ],
+   "imagens": [],
    "pagina": 35,
    "texto": [
-    "Ao compor a música Doce Vampiro, Rita Lee imaginou o marido, Roberto de Carvalho, como um vampiro, invadindo seu quarto e lhe dando uma bela chupada na nuca, para emendar em uma longa noite de amor e prazer. Na canção, o vampiro não é o vilão, mas o amor que lhe beija, suga seu sangue e lhe bebe quente como um licor, como cita a letra. Na ala, os vampiros levam, no adereço de mão, a taça para beber o licor da mulher amada. MULHER-VAMPIRO",
-    "MUSA 05",
-    "Responsável pela ala: Isabela",
-    "Criação e Confecção - RENATO E WAL MACHADO.",
+    "Ao compor a música Doce Vampiro, Rita Lee imaginou o marido, Roberto de Carvalho, como um vampiro, invadindo seu quarto e lhe dando uma bela chupada na nuca, para emendar em uma longa noite de amor e prazer. Na canção, o vampiro não é o vilão, mas o amor que lhe beija, suga seu sangue e lhe bebe quente como um licor, como cita a letra. Na ala, os vampiros levam, no adereço de mão, a taça para beber o licor da mulher amada."
+   ]
+  },
+  {
+   "titulo": "MULHER-VAMPIRO",
+   "tipo": "MUSA 05",
+   "meta": [
+    "Responsável pela ala: Isabela Criação e Confecção - RENATO E WAL MACHADO."
+   ],
+   "imagens": [],
+   "pagina": 35,
+   "texto": [
     "A Mulher-Vampiro se apresenta na avenida para dar boasvindas àqueles que se aventurarem a entrar no Castelo do Meu Doce Vampiro, alegoria que vem logo após a Destaque de Chão."
    ]
   },
@@ -683,28 +642,23 @@
    "titulo": "ALÔ, ALÔ, MARCIANO",
    "tipo": "Ala 17 - ALÔ, ALÔ, MARCIANO",
    "meta": [
-    "Responsável pela ala: FERNANDA",
-    "Criação e Confecção - HIGHOR, ANDRÉ E ANA."
+    "Responsável pela ala: FERNANDA Criação e Confecção - HIGHOR, ANDRÉ E ANA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p036-38.jpg",
-     "w": 98,
-     "h": 167
-    },
-    {
-     "src": "img/2026/mocidade/p036-39.jpg",
-     "w": 103,
-     "h": 126
-    }
-   ],
+   "imagens": [],
    "pagina": 36,
    "texto": [
-    "Rita Lee era fã da ufologia. Acreditava em discos voadores e na vida em outros planetas. Em várias canções, flertou com os mistérios do universo, como em Disco Voador, 2001 e Alô, Alô, Marciano, gravada pela amiga Elis Regina. Na canção, Rita faz uma crítica social, utilizando a metáfora de uma conversa entre um terráqueo e um marciano para refletir sobre as crises no planeta Terra.",
-    "VEM, SEJA PAGU, SEJA FEITICEIRA, SE ENTREGA!",
-    "Ala 18 - VEM, SEJA PAGU, SEJA FEITICEIRA, SE ENTREGA!",
-    "Responsável pela ala: SHEILA",
-    "Criação e Confecção - HIGHOR, LUIS CLAUDIO E RAFAELA.",
+    "Rita Lee era fã da ufologia. Acreditava em discos voadores e na vida em outros planetas. Em várias canções, flertou com os mistérios do universo, como em Disco Voador, 2001 e Alô, Alô, Marciano, gravada pela amiga Elis Regina. Na canção, Rita faz uma crítica social, utilizando a metáfora de uma conversa entre um terráqueo e um marciano para refletir sobre as crises no planeta Terra."
+   ]
+  },
+  {
+   "titulo": "VEM, SEJA PAGU, SEJA FEITICEIRA, SE ENTREGA!",
+   "tipo": "Ala 18 - VEM, SEJA PAGU, SEJA FEITICEIRA, SE ENTREGA!",
+   "meta": [
+    "Responsável pela ala: SHEILA Criação e Confecção - HIGHOR, LUIS CLAUDIO E RAFAELA."
+   ],
+   "imagens": [],
+   "pagina": 36,
+   "texto": [
     "Inspiradas na canção Pagu, de Rita Lee, as Baianas da Mocidade rompem estigmas ao afirmar que \"nem toda feiticeira é corcunda\". A feiticeira de Rita não se curva: ela se transforma. Mística por natureza, a cantora dizia que toda feiticeira tem um gato preto — símbolo do instinto, da liberdade e do saber ancestral. Aqui, o gato deixa de ser mau agouro e passa a ser cúmplice.",
     "No giro da saia, o movimento contínuo traduz a busca permanente pela liberdade, pela pluralidade, pela empatia e pela consciência. Ser livre é poder mudar, acolher causas, amar os animais, questionar o mundo e se reinventar ao longo do tempo.",
     "Pagu sintetiza as muitas faces de Rita Lee — múltipla, inquieta e consciente, para além dos estereótipos impostos às mulheres brasileiras."
@@ -714,30 +668,25 @@
    "titulo": "ALEGRIA DAS CORES",
    "tipo": "Musa 06",
    "meta": [
-    "Responsável pela ala: Romulo.",
-    "Criação e Confecção - LAYONE."
+    "Responsável pela ala: Romulo. Criação e Confecção - LAYONE."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p037-40.jpg",
-     "w": 103,
-     "h": 158
-    },
-    {
-     "src": "img/2026/mocidade/p037-41.jpg",
-     "w": 85,
-     "h": 130
-    }
-   ],
+   "imagens": [],
    "pagina": 37,
    "texto": [
     "A Alegria das Cores\" nasce como um manifesto visual e emocional. Em um mundo muitas vezes marcado pela pressa, pela dureza e pelos tons apagados do cotidiano, as cores surgem como linguagem universal da alegria, da diversidade e da esperança.",
     "Cada cor carrega um sentimento: o vermelho pulsa vida e paixão; o amarelo irradia luz e otimismo; o azul traz equilíbrio e sonho; o verde renova e conecta à natureza; o roxo inspira mistério e criatividade. Unidas, elas não competem — convivem. Juntas, constroem harmonia, exatamente como as pessoas em sua pluralidade.",
-    "Essa fantasia não é apenas estética, é simbólica. Ela celebra a liberdade de ser, a expressão sem medo e a felicidade que nasce quando nos permitimos brilhar. O movimento dos tecidos, o brilho dos materiais e a mistura vibrante dos tons convidam o público a sorrir, a sentir e a lembrar que a alegria também é um ato de resistência.",
-    "PARADA LGBTQIAPN+(COREOGRAFADA)",
-    "Ala 19 - PARADA LGBTQIAPN+(COREOGRAFADA)",
-    "Responsável pela ala: JEFFERSON.",
-    "Criação e Confecção - JEFFERSON.",
+    "Essa fantasia não é apenas estética, é simbólica. Ela celebra a liberdade de ser, a expressão sem medo e a felicidade que nasce quando nos permitimos brilhar. O movimento dos tecidos, o brilho dos materiais e a mistura vibrante dos tons convidam o público a sorrir, a sentir e a lembrar que a alegria também é um ato de resistência."
+   ]
+  },
+  {
+   "titulo": "PARADA LGBTQIAPN+(COREOGRAFADA)",
+   "tipo": "Ala 19 - PARADA LGBTQIAPN+(COREOGRAFADA)",
+   "meta": [
+    "Responsável pela ala: JEFFERSON. Criação e Confecção - JEFFERSON."
+   ],
+   "imagens": [],
+   "pagina": 37,
+   "texto": [
     "Em meio a várias lutas, Rita Lee era também uma aliada declarada da causa LGBTQIAPN+, sempre apoiada e defendida por ela em diversas entrevistas, textos e músicas. No clipe de \"Obrigado, Não\", de 1997, por exemplo, demonstrou coragem e pioneirismo ao mostrar o beijo de dois homens vestidos de militares. Em seu livro “Rita Lee: Outra Biografia”, escreveu o capítulo “A garotada”, mostrando-se carinhosa e solidária com o público de fãs LGBTQIAPN+: “Dá vontade de pegar todos no colo e cantar baixinho no ouvido deles: ‘Você não está só, é só um nó que precisa ser desfeito’”. A fantasia da ala, traz a alegria e as cores do movimento, sempre persentes na Parada LGBTQIAPN+."
    ]
   },
@@ -745,57 +694,48 @@
    "titulo": "DR. ALEX-COMPOSITORES",
    "tipo": "Ala 20 - DR. ALEX-COMPOSITORES",
    "meta": [
-    "Responsável pela ala: TRIVELA.",
-    "Criação e Confecção - HIGHOR E EDSON."
+    "Responsável pela ala: TRIVELA. Criação e Confecção - HIGHOR E EDSON."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p038-42.jpg",
-     "w": 100,
-     "h": 167
-    },
-    {
-     "src": "img/2026/mocidade/p038-43.jpg",
-     "w": 103,
-     "h": 139
-    }
-   ],
+   "imagens": [],
    "pagina": 38,
    "texto": [
-    "Entre tantas Ritas, destaca-se a escritora que, entre 1986 e 1992, criou a série infantil Dr. Alex, para defender os animais e o meio ambiente. Alex é um cientista alemão que se transforma em ratinho para fugir dos vilões. Ele vive aventuras ao lado da vovó Ritinha, denunciando a crueldade científica e a destruição da natureza — um alerta lúdico da Rainha do Rock em defesa da Natureza.",
-    "CACILDA, “LA BECKER”",
-    "Musa 07",
-    "Responsável pela ala: Thiago.",
-    "Criação e Confecção - RENATO E KEL MENDES A fantasia da Musa é uma homenagem aos vários animais de estimação que Rita teve durante sua vida. Uma delas foi Cacilda, uma cachorrinha preta e branca, adotada por sua mãe quando Rita deixou a prisão e batizada em homenagem à grande dama do teatro brasileiro, Cacilda, \"La Becker\"."
+    "Entre tantas Ritas, destaca-se a escritora que, entre 1986 e 1992, criou a série infantil Dr. Alex, para defender os animais e o meio ambiente. Alex é um cientista alemão que se transforma em ratinho para fugir dos vilões. Ele vive aventuras ao lado da vovó Ritinha, denunciando a crueldade científica e a destruição da natureza — um alerta lúdico da Rainha do Rock em defesa da Natureza."
+   ]
+  },
+  {
+   "titulo": "CACILDA, “LA BECKER”",
+   "tipo": "Musa 07",
+   "meta": [
+    "Responsável pela ala: Thiago. Criação e Confecção - RENATO E KEL MENDES"
+   ],
+   "imagens": [],
+   "pagina": 38,
+   "texto": [
+    "A fantasia da Musa é uma homenagem aos vários animais de estimação que Rita teve durante sua vida. Uma delas foi Cacilda, uma cachorrinha preta e branca, adotada por sua mãe quando Rita deixou a prisão e batizada em homenagem à grande dama do teatro brasileiro, Cacilda, \"La Becker\"."
    ]
   },
   {
    "titulo": "QUERO MAIS SAÚDE",
    "tipo": "Ala 21 - QUERO MAIS SAÚDE",
    "meta": [
-    "Responsável pela ala: SILVIA.",
-    "Criação e Confecção - HIGHOR E EDSON."
+    "Responsável pela ala: SILVIA. Criação e Confecção - HIGHOR E EDSON."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p039-44.jpg",
-     "w": 103,
-     "h": 149
-    },
-    {
-     "src": "img/2026/mocidade/p039-45.jpg",
-     "w": 89,
-     "h": 149
-    }
-   ],
+   "imagens": [],
    "pagina": 39,
    "texto": [
     "Nesta ala, a Mocidade exalta o lado mais leve, bem-humorado e otimista da obra de Rita Lee nos anos 1980. Cansada de “lero-lero” e de “opiniões de como ter um mundo melhor”, Rita escolhe celebrar a vida a partir da autenticidade, do prazer e do autocuidado.",
-    "A fantasia se inspira em um gesto icônico da artista em cena, quando brinca com exercícios e alongamentos durante o show, transformando o corpo em expressão de liberdade, energia e alegria.",
-    "BAILARINA DO CIRCO",
-    "Musa 08",
-    "Responsável pela ala: Rafaela.",
-    "Criação e Confecção - HIGHOR E JANNA.",
+    "A fantasia se inspira em um gesto icônico da artista em cena, quando brinca com exercícios e alongamentos durante o show, transformando o corpo em expressão de liberdade, energia e alegria."
+   ]
+  },
+  {
+   "titulo": "BAILARINA DO CIRCO",
+   "tipo": "Musa 08",
+   "meta": [
+    "Responsável pela ala: Rafaela. Criação e Confecção - HIGHOR E JANNA."
+   ],
+   "imagens": [],
+   "pagina": 39,
+   "texto": [
     "Em \"O Circo\", Rita Lee apresenta o universo circense com humor e delicadeza. A bailarina, personagem central da canção, equilibra-se entre o romance com o trapezista e os ciúmes do palhaço, num jogo afetivo tão frágil quanto o próprio picadeiro.",
     "O verso \"O show não pode parar\", síntese da música, revela o circo como metáfora da vida: apesar dos conflitos, é preciso seguir em frente, preservar a magia, continuar sorrindo e encantando.",
     "Na fantasia, a bailarina estilizada une as duas paixões. Simbolicamente, a sombrinha remete ao trapezista, enquanto traços do palhaço, presentes nas cores, nos volumes e nos detalhes lúdicos, evocam o humor e a alegria do picadeiro. Tudo se mistura na figura festiva da bailarina"
@@ -805,28 +745,24 @@
    "titulo": "CIRCO",
    "tipo": "Ala 22 – CIRCO",
    "meta": [
-    "Responsável pela ala: MARCELi.",
-    "Criação e Confecção - HIGHOR, ANDRÉ E RAFAELA."
+    "Responsável pela ala: MARCELi. Criação e Confecção - HIGHOR, ANDRÉ E RAFAELA."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p040-46.jpg",
-     "w": 103,
-     "h": 149
-    },
-    {
-     "src": "img/2026/mocidade/p040-47.jpg",
-     "w": 90,
-     "h": 149
-    }
-   ],
+   "imagens": [],
    "pagina": 40,
    "texto": [
     "Em 1982, Rita Lee apresentou-se em um especial da Rede Globo intitulado O Circo. Nesse espetáculo, o universo circense surge como espaço do riso, da fantasia e da irreverência.",
-    "A ala, composta por palhaços, traduz esse ambiente de festas, humor e desordem criativa, onde Rita Lee transforma a alegria em linguagem musical, reafirmando seu pop irreverente como celebração coletiva. VEM, BAILA COMIGO",
-    "SEMIDESTAQUES DE CHÃO",
-    "Responsável pela ala:",
-    "Criação e Confecção - HIGHOR, LAÉRCIO, HERNANI E ROMULO.",
+    "A ala, composta por palhaços, traduz esse ambiente de festas, humor e desordem criativa, onde Rita Lee transforma a alegria em linguagem musical, reafirmando seu pop irreverente como celebração coletiva."
+   ]
+  },
+  {
+   "titulo": "VEM, BAILA COMIGO",
+   "tipo": "SEMIDESTAQUES DE CHÃO",
+   "meta": [
+    "Responsável pela ala: Criação e Confecção - HIGHOR, LAÉRCIO, HERNANI E ROMULO."
+   ],
+   "imagens": [],
+   "pagina": 40,
+   "texto": [
     "Vem, Baila Comigo\", transforma o desfile em uma grande celebração da pluralidade humana, onde cada passo é um chamado à alegria coletiva. É um convite para dançar junto, misturar histórias, respeitar diferenças e celebrar a vida em seu movimento mais bonito: o da união"
    ]
   },
@@ -834,30 +770,27 @@
    "titulo": "BAILA COMIGO",
    "tipo": "Ala 23 - BAILA COMIGO",
    "meta": [
-    "Responsável pela ala: WILL",
-    "Criação e Confecção - HIGHOR, LAERCIO E ISABEL."
+    "Responsável pela ala: WILL Criação e Confecção - HIGHOR, LAERCIO E ISABEL."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p041-48.jpg",
-     "w": 79,
-     "h": 149
-    },
-    {
-     "src": "img/2026/mocidade/p041-49.jpg",
-     "w": 49,
-     "h": 149
-    }
-   ],
+   "imagens": [],
    "pagina": 41,
    "texto": [
     "Inspirada no verso “Baila comigo / Como se baila na tribo”, a ala é uma ode à coletividade e ao prazer de dançar junto. Aqui, o corpo deixa de ser individual para se tornar parte de um movimento comum, guiado pelo ritmo, pelo encontro e pela celebração.",
-    "A fantasia traduz essa ideia em referências aos bailes e blocos . É a tribo da festa, da liberdade e da alegria compartilhada — essência viva do carnaval. ARLEQUIM E COLOMBINA",
-    "Ala 24 - ARLEQUIM E COLOMBINA",
-    "Responsável pela ala: JAQUELINE",
-    "Criação e Confecção - HIGHOR E EDSON.",
+    "A fantasia traduz essa ideia em referências aos bailes e blocos . É a tribo da festa, da liberdade e da alegria compartilhada — essência viva do carnaval."
+   ]
+  },
+  {
+   "titulo": "ARLEQUIM E COLOMBINA",
+   "tipo": "Ala 24 - ARLEQUIM E COLOMBINA",
+   "meta": [
+    "Responsável pela ala: JAQUELINE Criação e Confecção - HIGHOR E EDSON."
+   ],
+   "imagens": [],
+   "pagina": 41,
+   "texto": [
     "Inspirada na canção Colombina, composta por Rita Lee e gravada por Ed Motta, esta ala mergulha no universo simbólico dos personagens de clássicos da commedia dell’arte, transpostos para a linguagem musical e afetiva de Rita.",
-    "Arlequim, Colombina e Pierrot formam o triângulo amoroso que atravessa séculos como metáfora da festa, do desejo, da promessa A letra evidencia um jogo emocional: ao evocar figuras como “mestre-sala desacompanhado”, “rei momo, sem dono” criando um diálogo direto com o imaginário da teatralidade popular, do mundo do samba.",
+    "Arlequim, Colombina e Pierrot formam o triângulo amoroso que atravessa séculos como metáfora da festa, do desejo, da promessa",
+    "A letra evidencia um jogo emocional: ao evocar figuras como “mestre-sala desacompanhado”, “rei momo, sem dono” criando um diálogo direto com o imaginário da teatralidade popular, do mundo do samba.",
     "As fantasias de Arlequim e Colombina representam esse espaço onde amor, arte e encenação se confundem.",
     "Rita Lee transforma dramas afetivos em música vibrante, festiva"
    ]
@@ -866,28 +799,24 @@
    "titulo": "DESBARATINA A RAZÃO",
    "tipo": "Musa 09 - DESBARATINA A RAZÃO",
    "meta": [
-    "Responsável pela ala: Ruan.",
-    "Criação e Confecção - Renato e Alex."
+    "Responsável pela ala: Ruan. Criação e Confecção - Renato e Alex."
    ],
-   "imagens": [
-    {
-     "src": "img/2026/mocidade/p042-50.jpg",
-     "w": 75,
-     "h": 129
-    },
-    {
-     "src": "img/2026/mocidade/p042-51.jpg",
-     "w": 75,
-     "h": 129
-    }
-   ],
+   "imagens": [],
    "pagina": 42,
    "texto": [
     "“Desbaratina” surge como palavra-chave do universo de Rita Lee na canção Lança Perfume. Mais do que um convite ao prazer, o verbo traduz a entrega, a perda consciente do controle e o impacto arrebatador do amor intenso — do qual ninguém sai ileso.",
-    "No Destaque de Chão, a fantasia materializa essa explosão sensorial e emocional, propondo um estado de liberdade sem culpa, onde alegria, excesso e loucura criativa se transformam em celebração do viver. FROU FROU",
-    "Musa 10 - FROU FROU",
-    "Responsável pela ala: Lorraine.",
-    "Criação e Confecção - RENATO E KEL MENDES.",
+    "No Destaque de Chão, a fantasia materializa essa explosão sensorial e emocional, propondo um estado de liberdade sem culpa, onde alegria, excesso e loucura criativa se transformam em celebração do viver."
+   ]
+  },
+  {
+   "titulo": "FROU FROU",
+   "tipo": "Musa 10 - FROU FROU",
+   "meta": [
+    "Responsável pela ala: Lorraine. Criação e Confecção - RENATO E KEL MENDES."
+   ],
+   "imagens": [],
+   "pagina": 42,
+   "texto": [
     "Composta por Rita Lee e Roberto de Carvalho, Frou Frou nasce com espírito leve, dançante e provocador. Criada para animar bailes, a canção dialoga diretamente com as antigas marchinhas, misturando irreverência pop e memória musical brasileira.",
     "O Destaque de Chão traduz esse clima festivo por meio de uma fantasia exuberante, que evoca movimento, brilho e humor, reafirmando a fase da carreira de Rita quando o rock se abre ao popular sem perder sua ousadia."
    ]

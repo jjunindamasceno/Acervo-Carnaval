@@ -411,23 +411,23 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p169-139.jpg",
-     "w": 133,
-     "h": 75
-    },
-    {
-     "src": "img/2026/viradouro/p169-140.jpg",
-     "w": 133,
-     "h": 75
-    }
-   ],
+   "imagens": [],
    "pagina": 169,
    "texto": [
-    "No bairro do Estácio, especialmente no morro de São Carlos, toda criança sambista era um filhote de leão, simbolizando a nobre linhagem da antiga Deixa Falar, orgulho de toda uma comunidade. Apurando os passos e a musicalidade no samba, as pequenas feras desenvolveram uma sensibilidade rítmica incomum. Com o passar do tempo, a arte percussiva gerada no Berço do Samba viria a contribuir para a formação musical de bambas, como o grande Mestre Ciça.",
-    "O Velho Estácio de Outrora e O Destino em Seu Passo Personagens de Chão",
-    "Nome da ala: Valci Pelé (Coordenador da Ala de Passistas) e Vivi de Assis (Passista Show) Criação/Confecção: Tarcísio Zanon A dupla vem à frente da ala dizendo no pé, relembrando os grandes passistas que inspiraram Mestre Ciça.",
+    "No bairro do Estácio, especialmente no morro de São Carlos, toda criança sambista era um filhote de leão, simbolizando a nobre linhagem da antiga Deixa Falar, orgulho de toda uma comunidade. Apurando os passos e a musicalidade no samba, as pequenas feras desenvolveram uma sensibilidade rítmica incomum. Com o passar do tempo, a arte percussiva gerada no Berço do Samba viria a contribuir para a formação musical de bambas, como o grande Mestre Ciça."
+   ]
+  },
+  {
+   "titulo": "O Velho Estácio de Outrora e O Destino em Seu Passo",
+   "tipo": "Personagens de Chão",
+   "meta": [
+    "Nome da ala: Valci Pelé (Coordenador da Ala de Passistas) e Vivi de Assis (Passista Show)",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 169,
+   "texto": [
+    "A dupla vem à frente da ala dizendo no pé, relembrando os grandes passistas que inspiraram Mestre Ciça.",
     "Obs: A passista Vivi de Assis desfila à frente da ala, mas com a mesma fantasia das demais passistas femininas."
    ]
   },
@@ -438,32 +438,36 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p170-141.jpg",
-     "w": 133,
-     "h": 75
-    },
-    {
-     "src": "img/2026/viradouro/p170-142.jpg",
-     "w": 125,
-     "h": 70
-    },
-    {
-     "src": "img/2026/viradouro/p170-143.jpg",
-     "w": 117,
-     "h": 66
-    }
-   ],
+   "imagens": [],
    "pagina": 170,
    "texto": [
-    "Nas rodas de samba no Largo do Estácio e nas agremiações carnavalescas do bairro, o samba maxixado virou samba de sambar no balanço de Ismael Silva, Bide, Brancura, Rubem, Edgar, Nilton Bastos, Getúlio Marinho e Heitor dos Prazeres. A música tecida em batuque nesse território sagrado teve uma resposta imediata nos corpos que executavam a bela dança do samba, inspirando a criação de outros diversos blocos e agremiações carnavalescas.",
-    "Samba de Sambar do Estácio",
-    "Ala 3 - Comunidade",
+    "Nas rodas de samba no Largo do Estácio e nas agremiações carnavalescas do bairro, o samba maxixado virou samba de sambar no balanço de Ismael Silva, Bide, Brancura, Rubem, Edgar, Nilton Bastos, Getúlio Marinho e Heitor dos Prazeres. A música tecida em batuque nesse território sagrado teve uma resposta imediata nos corpos que executavam a bela dança do samba, inspirando a criação de outros diversos blocos e agremiações carnavalescas."
+   ]
+  },
+  {
+   "titulo": "Samba de Sambar do Estácio",
+   "tipo": "Ala 3 - Comunidade",
+   "meta": [
     "Responsável pela ala: Valci Pelé",
-    "Criação/Confecção: Tarcísio Zanon Entre o Largo do Estácio e a região do Mangue, o samba era a majestade. Cada passista riscando o asfalto em noite de desfile inspirava os bambas do lugar a seguirem o ritmo ditado pela percussão. Este grupo coreografado exibe com elegância os trejeitos de artistas do morro que revolucionaram a dança do samba com um bailando malandreado, prestando homenagem aos sambistas inesquecíveis do São Carlos e da região da chamada Cidade Nova. Eram os mestres do Mestre.",
-    "Sonho de uma Noite de Folia",
-    "Musa Nome da Musa: Carolina Macharethe Criação/Confecção: Tarcísio Zanon Em noite de desfile, a realidade se transforma em brilho, dando lugar ao sonho, ao colorido e à fantasia."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 170,
+   "texto": [
+    "Entre o Largo do Estácio e a região do Mangue, o samba era a majestade. Cada passista riscando o asfalto em noite de desfile inspirava os bambas do lugar a seguirem o ritmo ditado pela percussão. Este grupo coreografado exibe com elegância os trejeitos de artistas do morro que revolucionaram a dança do samba com um bailando malandreado, prestando homenagem aos sambistas inesquecíveis do São Carlos e da região da chamada Cidade Nova. Eram os mestres do Mestre."
+   ]
+  },
+  {
+   "titulo": "Sonho de uma Noite de Folia",
+   "tipo": "Musa",
+   "meta": [
+    "Nome da Musa: Carolina Macharethe",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 170,
+   "texto": [
+    "Em noite de desfile, a realidade se transforma em brilho, dando lugar ao sonho, ao colorido e à fantasia."
    ]
   },
   {
@@ -473,23 +477,23 @@
     "Nome da ala: Tia Cleia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p171-144.jpg",
-     "w": 122,
-     "h": 68
-    },
-    {
-     "src": "img/2026/viradouro/p171-145.jpg",
-     "w": 122,
-     "h": 68
-    }
-   ],
+   "imagens": [],
    "pagina": 171,
    "texto": [
-    "Representa o garbo e altivez das matriarcas do bairro do Estácio. Arte Negra no Legendário São Carlos Ala 4 - Baianas",
+    "Representa o garbo e altivez das matriarcas do bairro do Estácio."
+   ]
+  },
+  {
+   "titulo": "Arte Negra no Legendário São Carlos",
+   "tipo": "Ala 4 - Baianas",
+   "meta": [
     "Responsável pela ala: Tia Cleia",
-    "Criação/Confecção: Tarcísio Zanon Em um figurino dividido em duas cores, um com base vermelha e outro com base em branco, com detalhes em ouro e palha, a fantasia das baianas da Viradouro presta um tributo às raízes carnavalescas do velho Estácio. Nas costas, estão presentes, em meio a um laçarote em ouro, instrumentos que davam o ritmo nas batucadas. É uma homenagem à presença das mães baianas da Praça Onze, reverenciando o protagonismo feminino negro do Carnaval personificado nas herdeiras de Tia Ciata, cuja casa ficava no número 117 da rua Visconde de Itaúna, nas cercanias da Praça Onze, região que abrigou os primeiros desfiles das escolas de samba. O título da fantasia, tributária do legado africano das matriarcas sambistas, é uma reescrita do enredo da vermelha e branca do morro de São Carlos, “Arte Negra na Legendária Bahia”, de 1976, desfile que contou com o jovem Moacyr já tocando na bateria. Considerado um dos sambas mais importantes da agremiação, foi reeditado em 2005 pela Estácio de Sá. “Arte Negra na Legendária Bahia”, de autoria de Caruso, Caramba e Dominguinhos do Estácio, louva a herança baiana nas artes e os encantos e magias da religiosidade negra do Brasil."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 171,
+   "texto": [
+    "Em um figurino dividido em duas cores, um com base vermelha e outro com base em branco, com detalhes em ouro e palha, a fantasia das baianas da Viradouro presta um tributo às raízes carnavalescas do velho Estácio. Nas costas, estão presentes, em meio a um laçarote em ouro, instrumentos que davam o ritmo nas batucadas. É uma homenagem à presença das mães baianas da Praça Onze, reverenciando o protagonismo feminino negro do Carnaval personificado nas herdeiras de Tia Ciata, cuja casa ficava no número 117 da rua Visconde de Itaúna, nas cercanias da Praça Onze, região que abrigou os primeiros desfiles das escolas de samba. O título da fantasia, tributária do legado africano das matriarcas sambistas, é uma reescrita do enredo da vermelha e branca do morro de São Carlos, “Arte Negra na Legendária Bahia”, de 1976, desfile que contou com o jovem Moacyr já tocando na bateria. Considerado um dos sambas mais importantes da agremiação, foi reeditado em 2005 pela Estácio de Sá. “Arte Negra na Legendária Bahia”, de autoria de Caruso, Caramba e Dominguinhos do Estácio, louva a herança baiana nas artes e os encantos e magias da religiosidade negra do Brasil."
    ]
   },
   {
@@ -499,24 +503,24 @@
     "Responsável pela ala: Greide Moreno",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p172-146.jpg",
-     "w": 133,
-     "h": 75
-    },
-    {
-     "src": "img/2026/viradouro/p172-147.jpg",
-     "w": 118,
-     "h": 67
-    }
-   ],
+   "imagens": [],
    "pagina": 172,
    "texto": [
-    "Nesta segunda cabine, isto é, no segundo setor do desfile, destacamos a formação rítmica de Mestre Ciça. O ano de 1985 marca o retorno de Ciça à bateria da Estácio. O último ano desfilando como ritmista foi em 1976. Nesse espaço de quase uma década, ele continuou contribuindo para escola em outras posições no desfile. “Embalados nesse som dolente*”, os compositores da Unidos do Viradouro prestam um tributo à musicalidade dos chorões, isto é, instrumentistas notáveis que criaram nas cercanias do Estácio um gênero verdadeiramente brasileiro, fazendo soluçar “bem alto um cavaquinho*” entre acordes geniais. Tal proximidade do bairro com a cena boêmia de onde surgiu o chorinho inspirou a agremiação a trazer em 1985 o enredo intitulado “Chora, Chorões”, ocasião em que a já rebatizada Estácio de Sá (antiga Unidos de São Carlos), conquistou diversos prêmios de melhor samba de enredo, entre eles o Estandarte de Ouro. *Trechos do samba de enredo “Chora, Chorões”, da Estácio de Sá (1985). Autores: Djalma Branco, Caruso, Jangada e Djalma das Mercês. Sua Majestade, o Ritmo",
-    "Destaque Performático",
+    "Nesta segunda cabine, isto é, no segundo setor do desfile, destacamos a formação rítmica de Mestre Ciça. O ano de 1985 marca o retorno de Ciça à bateria da Estácio. O último ano desfilando como ritmista foi em 1976. Nesse espaço de quase uma década, ele continuou contribuindo para escola em outras posições no desfile. “Embalados nesse som dolente*”, os compositores da Unidos do Viradouro prestam um tributo à musicalidade dos chorões, isto é, instrumentistas notáveis que criaram nas cercanias do Estácio um gênero verdadeiramente brasileiro, fazendo soluçar “bem alto um cavaquinho*” entre acordes geniais. Tal proximidade do bairro com a cena boêmia de onde surgiu o chorinho inspirou a agremiação a trazer em 1985 o enredo intitulado “Chora, Chorões”, ocasião em que a já rebatizada Estácio de Sá (antiga Unidos de São Carlos), conquistou diversos prêmios de melhor samba de enredo, entre eles o Estandarte de Ouro.",
+    "*Trechos do samba de enredo “Chora, Chorões”, da Estácio de Sá (1985). Autores: Djalma Branco, Caruso, Jangada e Djalma das Mercês."
+   ]
+  },
+  {
+   "titulo": "Sua Majestade, o Ritmo",
+   "tipo": "Destaque Performático",
+   "meta": [
     "Nome da ala: Cristiano Moratto",
-    "Criação/Confecção: Tarcísio Zanon No jogo da folia, a figura do rei simboliza o ápice de uma era de glórias para o gênero. O samba de enredo conquistou de vez o asfalto e passou a dar as cartas na festa. Os anos de 1980 trouxeram a maturidade rítmica de Ciça, época em que as obras que embalaram a Sapucaí alcançaram o apogeu de popularidade. Nesse contexto, Moacyr foi forjado como um exímio batuqueiro, sendo preparado para ascender ao trono de mestre."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 172,
+   "texto": [
+    "No jogo da folia, a figura do rei simboliza o ápice de uma era de glórias para o gênero. O samba de enredo conquistou de vez o asfalto e passou a dar as cartas na festa. Os anos de 1980 trouxeram a maturidade rítmica de Ciça, época em que as obras que embalaram a Sapucaí alcançaram o apogeu de popularidade. Nesse contexto, Moacyr foi forjado como um exímio batuqueiro, sendo preparado para ascender ao trono de mestre."
    ]
   },
   {
@@ -526,25 +530,23 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p173-148.jpg",
-     "w": 133,
-     "h": 75
-    },
-    {
-     "src": "img/2026/viradouro/p173-149.jpg",
-     "w": 113,
-     "h": 64
-    }
-   ],
+   "imagens": [],
    "pagina": 173,
    "texto": [
-    "Durante sua trajetória, Mestre Ciça dedicou-se aos estudos de diversos naipes, termo que se refere ao conjunto de instrumentos em que se divide uma bateria de escola de samba. No jogo do samba, Moacyr deu as cartas no surdo, tarol e repique, entre outras peças, transformando-se em um dos mais versáteis percussionistas da agremiação. O conhecimento dos segredos dos naipes proporcionou ao futuro mestre uma experiência rara sobre o ritmo do samba, sendo fundamental para forjar a liderança à frente dos ritmistas. Mas um instrumento, em especial, sempre tocou fundo no seu coração...",
-    "Ciça em Caixa Alta",
-    "Ala 07 - Comunidade",
+    "Durante sua trajetória, Mestre Ciça dedicou-se aos estudos de diversos naipes, termo que se refere ao conjunto de instrumentos em que se divide uma bateria de escola de samba. No jogo do samba, Moacyr deu as cartas no surdo, tarol e repique, entre outras peças, transformando-se em um dos mais versáteis percussionistas da agremiação. O conhecimento dos segredos dos naipes proporcionou ao futuro mestre uma experiência rara sobre o ritmo do samba, sendo fundamental para forjar a liderança à frente dos ritmistas. Mas um instrumento, em especial, sempre tocou fundo no seu coração..."
+   ]
+  },
+  {
+   "titulo": "Ciça em Caixa Alta",
+   "tipo": "Ala 07 - Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Nas batalhas campais, a caixa era o instrumento que ditava o ritmo do andamento das tropas. No samba, ela dá o molho e identidade a várias baterias. Com a caixa de guerra ao alto, era hora de atacar, ir pra cima! Os ritmistas da bateria estaciana tiraram as peças da altura da cintura e as elevaram aos ombros, permitindo um andamento mais pra frente. Ainda como ritmista, nos anos 1980, Ciça trouxe essa inovação aos desfiles, proporcionando um jeito diferente de tocar, com uma levada mais aguerrida ao samba."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 173,
+   "texto": [
+    "Nas batalhas campais, a caixa era o instrumento que ditava o ritmo do andamento das tropas. No samba, ela dá o molho e identidade a várias baterias. Com a caixa de guerra ao alto, era hora de atacar, ir pra cima! Os ritmistas da bateria estaciana tiraram as peças da altura da cintura e as elevaram aos ombros, permitindo um andamento mais pra frente. Ainda como ritmista, nos anos 1980, Ciça trouxe essa inovação aos desfiles, proporcionando um jeito diferente de tocar, com uma levada mais aguerrida ao samba."
    ]
   },
   {
@@ -554,25 +556,23 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p174-150.jpg",
-     "w": 125,
-     "h": 70
-    },
-    {
-     "src": "img/2026/viradouro/p174-151.jpg",
-     "w": 104,
-     "h": 58
-    }
-   ],
+   "imagens": [],
    "pagina": 174,
    "texto": [
-    "Atualmente é comum a adoção de “apelidos” para as baterias das escolas de samba. Mas uma dessas primeiras alcunhas veio da orquestra percussiva estaciana. Entre os anos 80 e 90, a bateria de Mestre Hélio Macadame, Ricardo, Adilson, Ciça e outros bambas foi definida com este nome por Dominguinhos do Estácio em referência à primazia no ritmo e manutenção da cadência. Esta ala presta uma homenagem à bateria da agremiação, que passou por mudanças ao longo do tempo, mas sem perder a essência do autêntico samba de sambar da Turma do Estácio.",
-    "Um, Dois, Feijão com Arroz",
-    "Ala 09 - Comunidade",
+    "Atualmente é comum a adoção de “apelidos” para as baterias das escolas de samba. Mas uma dessas primeiras alcunhas veio da orquestra percussiva estaciana. Entre os anos 80 e 90, a bateria de Mestre Hélio Macadame, Ricardo, Adilson, Ciça e outros bambas foi definida com este nome por Dominguinhos do Estácio em referência à primazia no ritmo e manutenção da cadência. Esta ala presta uma homenagem à bateria da agremiação, que passou por mudanças ao longo do tempo, mas sem perder a essência do autêntico samba de sambar da Turma do Estácio."
+   ]
+  },
+  {
+   "titulo": "Um, Dois, Feijão com Arroz",
+   "tipo": "Ala 09 - Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Em 1988, após o Carnaval, o experiente Hélio Macadame convidou Ciça para substituí-lo e se tornar o líder maior da bateria Medalha de Ouro. A estreia como mestre se deu com o enredo “Um, Dois, Feijão com Arroz”, da inesquecível carnavalesca Rosa Magalhães, em fevereiro de 1989. Logo no primeiro ano, Ciça botou tempero no feijão com arroz da Medalha de Ouro e não deu outra: a agremiação conquistou a nota máxima em bateria, com 3 notas dez dos jurados Teo Lima, Claudio Luiz Matheus e Luiz Carlos Torquato Neto. A fantasia traz as duas iguarias, o arroz e o feijão, base alimentar do povo brasileiro cantada no enredo."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 174,
+   "texto": [
+    "Em 1988, após o Carnaval, o experiente Hélio Macadame convidou Ciça para substituí-lo e se tornar o líder maior da bateria Medalha de Ouro. A estreia como mestre se deu com o enredo “Um, Dois, Feijão com Arroz”, da inesquecível carnavalesca Rosa Magalhães, em fevereiro de 1989. Logo no primeiro ano, Ciça botou tempero no feijão com arroz da Medalha de Ouro e não deu outra: a agremiação conquistou a nota máxima em bateria, com 3 notas dez dos jurados Teo Lima, Claudio Luiz Matheus e Luiz Carlos Torquato Neto. A fantasia traz as duas iguarias, o arroz e o feijão, base alimentar do povo brasileiro cantada no enredo."
    ]
   },
   {
@@ -582,25 +582,23 @@
     "Nome da Musa: Bellinha Delfim",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p175-152.jpg",
-     "w": 118,
-     "h": 66
-    },
-    {
-     "src": "img/2026/viradouro/p175-153.jpg",
-     "w": 136,
-     "h": 77
-    }
-   ],
+   "imagens": [],
    "pagina": 175,
    "texto": [
-    "Entre requebros e muito samba, a musa representa o perfil do povo brasileiro segundo o Modernismo, fincado nas raízes populares de um país festeiro e ainda predominantemente rural, universo reconhecido em obras como “O Trenzinho do Caipira”. Os Setenta anos da Semana de Arte Moderna foram tema do desfile da Estácio de Sá em 1992, quando a escola conquistou o primeiro lugar, com Ciça no comando da bateria Medalha de Ouro.",
-    "Tambores ao Alto",
-    "Ala 10 – Comunidade",
+    "Entre requebros e muito samba, a musa representa o perfil do povo brasileiro segundo o Modernismo, fincado nas raízes populares de um país festeiro e ainda predominantemente rural, universo reconhecido em obras como “O Trenzinho do Caipira”. Os Setenta anos da Semana de Arte Moderna foram tema do desfile da Estácio de Sá em 1992, quando a escola conquistou o primeiro lugar, com Ciça no comando da bateria Medalha de Ouro."
+   ]
+  },
+  {
+   "titulo": "Tambores ao Alto",
+   "tipo": "Ala 10 – Comunidade",
+   "meta": [
     "Responsável pela ala: Comunidade",
-    "Criação/Confecção: Tarcísio Zanon “Um sacode na Avenida”. Foi com essas palavras que Mestre Ciça descreveu a performance da Medalha de Ouro em um ano de dificuldades para a Estácio de Sá, quando a agremiação homenageou em seu enredo uma série de intervenções imobiliárias no entorno do seu território, que reuniria um polo de empresas de tecnologia, o chamado Teleporto. O que acabou acontecendo de fato foi a demolição da histórica quadra da escola, na rua Miguel de Frias. Era preciso inovar para levantar a Avenida. Sem a famosa sede, com problemas financeiros se acumulando, mas também com um desempenho notável da bateria, a Estácio agitou o público quando os ritmistas, ao comando de Mestre Ciça, ergueram os instrumentos no trecho do samba que cantava o próprio empreendimento que a expulsava do seu berço: “Enfim, uma nova cidade no Estácio surgiu / É um mundo mais perto do nosso Brasil / A notícia o fato, a informação*”. Em tons vermelho e prata, a fantasia reinterpreta a visão futurista da roupa da bateria assinada pelo saudoso carnavalesco Sílvio Cunha.",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 175,
+   "texto": [
+    "“Um sacode na Avenida”. Foi com essas palavras que Mestre Ciça descreveu a performance da Medalha de Ouro em um ano de dificuldades para a Estácio de Sá, quando a agremiação homenageou em seu enredo uma série de intervenções imobiliárias no entorno do seu território, que reuniria um polo de empresas de tecnologia, o chamado Teleporto. O que acabou acontecendo de fato foi a demolição da histórica quadra da escola, na rua Miguel de Frias. Era preciso inovar para levantar a Avenida. Sem a famosa sede, com problemas financeiros se acumulando, mas também com um desempenho notável da bateria, a Estácio agitou o público quando os ritmistas, ao comando de Mestre Ciça, ergueram os instrumentos no trecho do samba que cantava o próprio empreendimento que a expulsava do seu berço: “Enfim, uma nova cidade no Estácio surgiu / É um mundo mais perto do nosso Brasil / A notícia o fato, a informação*”. Em tons vermelho e prata, a fantasia reinterpreta a visão futurista da roupa da bateria assinada pelo saudoso carnavalesco Sílvio Cunha.",
     "Trecho do samba da Estácio de Sá (1996): “De um Mundo Novo Sou e uma Nova Cidade Será”, de autoria de Adilson Gavião, Deo, Caruso e Orlando Landão."
    ]
   },
@@ -611,24 +609,23 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p176-154.jpg",
-     "w": 125,
-     "h": 70
-    },
-    {
-     "src": "img/2026/viradouro/p176-155.jpg",
-     "w": 125,
-     "h": 70
-    }
-   ],
+   "imagens": [],
    "pagina": 176,
    "texto": [
-    "Imagine você ter a chance de reger as baterias de duas grandes escolas em anos em que elas homenagearam duas grandes paixões nacionais? Pois Ciça desfrutou desse privilégio, tendo em sua trajetória a glória de louvar times centenários e historicamente rivais. Aqui optamos por unir dois carnavais em uma só ala para reviver o Mestre transportando a euforia das arquibancadas do Maracanã para a explosão das arquibancadas da Sapucaí. Em 1995, ano do centenário do Clube de Regatas Flamengo, a Medalha de Ouro fez a Avenida estremecer com uma exibição de gala. E, em 1998, primeiro ano fora do ninho estaciano, comandou, na Unidos da Tijuca, uma esquadra de navegadores vestidos como o heroico português, celebrando também o seu time de coração, o Vasco da Gama. Samba e futebol, paixões nacionais, unidas pelo apito do Mestre.",
-    "Anita Garibaldi e Giuseppe Garibaldi Grupo de Casais Mirins de Mestre-sala e Porta-bandeira Responsável pela ala: Kátia Paz",
+    "Imagine você ter a chance de reger as baterias de duas grandes escolas em anos em que elas homenagearam duas grandes paixões nacionais? Pois Ciça desfrutou desse privilégio, tendo em sua trajetória a glória de louvar times centenários e historicamente rivais. Aqui optamos por unir dois carnavais em uma só ala para reviver o Mestre transportando a euforia das arquibancadas do Maracanã para a explosão das arquibancadas da Sapucaí. Em 1995, ano do centenário do Clube de Regatas Flamengo, a Medalha de Ouro fez a Avenida estremecer com uma exibição de gala. E, em 1998, primeiro ano fora do ninho estaciano, comandou, na Unidos da Tijuca, uma esquadra de navegadores vestidos como o heroico português, celebrando também o seu time de coração, o Vasco da Gama. Samba e futebol, paixões nacionais, unidas pelo apito do Mestre."
+   ]
+  },
+  {
+   "titulo": "Anita Garibaldi e Giuseppe Garibaldi",
+   "tipo": "Grupo de Casais Mirins de Mestre-sala e Porta-bandeira",
+   "meta": [
+    "Responsável pela ala: Kátia Paz",
     "Nome da ala: Instituto Viradouro",
-    "Criação/Confecção: Tarcísio Zanon",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 176,
+   "texto": [
     "Após a epopeia tijucana, continuando a desfilar outros amores, tem início o primeiro tempo do jogo na Viradouro, no Carnaval de 1999. O projeto de casais mirins da escola reverencia Mestre Ciça ao relembrar o primeiro encontro com a bateria viradourense. Em um desfile inesquecível, criado por Joãosinho Trinta, Mestre Ciça impôs seu estilo. Quebrando a baqueta das caixas da agremiação niteroiense, pôs o instrumento mais ao alto e botou o andamento mais pra frente. As porta-bandeiras mirins reverenciam a protagonista do enredo, Anita Garibaldi, a heroína das sete magias, enquanto os mestres-salas representam o seu companheiro de luta e de vida, Giuseppe Garibaldi, herói pela unificação dos estados italianos. No enredo do carnavalesco maranhense, Anita era um ser de prata que em noite de lua cheia, em Santa Catarina, transformava-se em borboleta e percorria os céus “em busca da sabedoria*”.",
     "*Trecho do samba “Anita Garibaldi, Heroína das Sete Magias”, de Gilberto Gomes, Gusttavo, Mocotó, PC Portugal e Dadinho"
    ]
@@ -640,24 +637,22 @@
     "Nome do Destaque: Jennifer Setti",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p177-156.jpg",
-     "w": 118,
-     "h": 66
-    },
-    {
-     "src": "img/2026/viradouro/p177-157.jpg",
-     "w": 125,
-     "h": 70
-    }
-   ],
+   "imagens": [],
    "pagina": 177,
    "texto": [
-    "À frente da ala representando a Rainha dos Sete Pecados Capitais, a destaque de chão conduz o grupo e presta uma homenagem a Luma de Oliveira, que fez história à frente da bateria da Viradouro entre 1999 e 2003.",
-    "A Rainha dos Sete Pecados Capitais Ala 12 - Comunidade",
+    "À frente da ala representando a Rainha dos Sete Pecados Capitais, a destaque de chão conduz o grupo e presta uma homenagem a Luma de Oliveira, que fez história à frente da bateria da Viradouro entre 1999 e 2003."
+   ]
+  },
+  {
+   "titulo": "A Rainha dos Sete Pecados Capitais",
+   "tipo": "Ala 12 - Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 177,
+   "texto": [
     "Ciça é mestre em reger e pulsar o ritmo de rainhas inesquecíveis. O desfile das escolas de samba é uma manifestação produtora de momentos que ficam para sempre no nosso imaginário. Uma dessas memórias, protagonizada por Luma de Oliveira, ficou eternizada quando toda a bateria ajoelhou em total sincronia com a sua rainha, que representava a luxúria no enredo sobre os Sete Pecados Capitais, de autoria do saudoso carnavalesco Roberto Szanieck. Luma, aliás, foi coreografada pelo próprio Ciça, assim como toda a bateria. A Avenida foi ao delírio em um daqueles momentos em que as arquibancadas e a escola tornaram-se um só corpo. Desta vez, uma ala de mulheres com corpos e tipos diversos compõe a homenagem à rainha que se curvou aos pés do rei do ritmo."
    ]
   },
@@ -668,24 +663,23 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p178-158.jpg",
-     "w": 116,
-     "h": 65
-    },
-    {
-     "src": "img/2026/viradouro/p178-159.jpg",
-     "w": 127,
-     "h": 71
-    }
-   ],
+   "imagens": [],
    "pagina": 178,
    "texto": [
-    "Logo na estreia de Ciça na Acadêmicos da Grande Rio, veio a conquista de um vice-campeonato com sabor especial. Os 300 garis comandados pelo Mestre varreram a Sapucaí com uma sonoridade, precisão e sustentação rítmica notáveis. A “Invocada”, nome dado à bateria da Grande Rio, fez uma “paradona” que levantou o público, com cerca de quarenta segundos, começando no refrão principal e se estendendo até o final da primeira estrofe. Ao homenagear os operários da folia, o carnavalesco Cahê Rodrigues brindou a bateria caxiense com um figurino leve e de imediata identificação, prestando um tributo aos “astros do grande espetáculo”, segundo a explicação do livro Abre-alas daquele ano. Na figura de Renato Sorriso, a bateria “Invocada” louvou a todas e todos os operários da folia que “fecham e abrem a cortina para o novo espetáculo”. O desfile de 2010, que fez referências a momentos marcantes da festa, agora também é relembrado na Avenida vinte e seis anos depois. Para a confecção desta fantasia, foram utilizados cerca de cinco mil copos de plástico e latas de refrigerante, coletados ao longo de seis meses no barracão da escola. É no Girê: Nzara Ndembu",
-    "Ala 14 - Comunidade",
+    "Logo na estreia de Ciça na Acadêmicos da Grande Rio, veio a conquista de um vice-campeonato com sabor especial. Os 300 garis comandados pelo Mestre varreram a Sapucaí com uma sonoridade, precisão e sustentação rítmica notáveis. A “Invocada”, nome dado à bateria da Grande Rio, fez uma “paradona” que levantou o público, com cerca de quarenta segundos, começando no refrão principal e se estendendo até o final da primeira estrofe. Ao homenagear os operários da folia, o carnavalesco Cahê Rodrigues brindou a bateria caxiense com um figurino leve e de imediata identificação, prestando um tributo aos “astros do grande espetáculo”, segundo a explicação do livro Abre-alas daquele ano. Na figura de Renato Sorriso, a bateria “Invocada” louvou a todas e todos os operários da folia que “fecham e abrem a cortina para o novo espetáculo”. O desfile de 2010, que fez referências a momentos marcantes da festa, agora também é relembrado na Avenida vinte e seis anos depois. Para a confecção desta fantasia, foram utilizados cerca de cinco mil copos de plástico e latas de refrigerante, coletados ao longo de seis meses no barracão da escola."
+   ]
+  },
+  {
+   "titulo": "É no Girê: Nzara Ndembu",
+   "tipo": "Ala 14 - Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Em 2017, já como mestre de bateria da União da Ilha do Governador, Ciça fez a Avenida tremer ao criar arranjos percussivos com 20 atabaques para um dos mais belos e valentes sambas daquele ano, “Nzara Ndembu – Glória ao Senhor Tempo” *. Trazendo a batida bem marcada do candomblé da nação Angola para a manifestação espiritual dos inquices, entidades de origem bantu que apresentam toques próprios, a bateria liderada por Ciça conquistou o Estandarte de Ouro, o primeiro da carreira do homenageado."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 178,
+   "texto": [
+    "Em 2017, já como mestre de bateria da União da Ilha do Governador, Ciça fez a Avenida tremer ao criar arranjos percussivos com 20 atabaques para um dos mais belos e valentes sambas daquele ano, “Nzara Ndembu – Glória ao Senhor Tempo” *. Trazendo a batida bem marcada do candomblé da nação Angola para a manifestação espiritual dos inquices, entidades de origem bantu que apresentam toques próprios, a bateria liderada por Ciça conquistou o Estandarte de Ouro, o primeiro da carreira do homenageado."
    ]
   },
   {
@@ -696,25 +690,23 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p179-160.jpg",
-     "w": 127,
-     "h": 71
-    },
-    {
-     "src": "img/2026/viradouro/p179-161.jpg",
-     "w": 118,
-     "h": 66
-    }
-   ],
+   "imagens": [],
    "pagina": 179,
    "texto": [
-    "Após o Carnaval de 2018, Ciça, já com trinta anos ininterruptos no comando das baterias, retornou à Unidos do Viradouro, que acabara de subir em 2018 ao Grupo Especial. Recomeçava um segundo tempo na trajetória entre Ciça e a vermelha e branca niteroiense. Em 2019, com o enredo “Viraviradouro”, a figura mitológica da Fênix, em destaque na última alegoria, tornou-se amuleto e símbolo de renascimento da agremiação. E também foi a metáfora de um reencontro do Mestre com sua comunidade apaixonada.",
-    "Feiticeiro das Evocações",
-    "Ala 15 – Comunidade",
+    "Após o Carnaval de 2018, Ciça, já com trinta anos ininterruptos no comando das baterias, retornou à Unidos do Viradouro, que acabara de subir em 2018 ao Grupo Especial. Recomeçava um segundo tempo na trajetória entre Ciça e a vermelha e branca niteroiense. Em 2019, com o enredo “Viraviradouro”, a figura mitológica da Fênix, em destaque na última alegoria, tornou-se amuleto e símbolo de renascimento da agremiação. E também foi a metáfora de um reencontro do Mestre com sua comunidade apaixonada."
+   ]
+  },
+  {
+   "titulo": "Feiticeiro das Evocações",
+   "tipo": "Ala 15 – Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Um feiticeiro em plena Avenida, comandando uma legião de magos. Ciça incorporou o personagem e liderou a Furacão como um bruxo jogando feitiço certeiro nas bossas, criando a fórmula mágica do encantamento na pista. A fantasia, criada por Paulo Barros no enredo “Viraviradouro” de 2019, elevou o Mestre ao patamar de personagem importante na narrativa proposta pela escola. Vice-campeã logo durante a reestreia no Grupo Especial, a Viradouro celebrou não apenas a permanência consolidada, mas o desempenho sobrenatural da Furacão, preparando-se para o triunfo maior."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 179,
+   "texto": [
+    "Um feiticeiro em plena Avenida, comandando uma legião de magos. Ciça incorporou o personagem e liderou a Furacão como um bruxo jogando feitiço certeiro nas bossas, criando a fórmula mágica do encantamento na pista. A fantasia, criada por Paulo Barros no enredo “Viraviradouro” de 2019, elevou o Mestre ao patamar de personagem importante na narrativa proposta pela escola. Vice-campeã logo durante a reestreia no Grupo Especial, a Viradouro celebrou não apenas a permanência consolidada, mas o desempenho sobrenatural da Furacão, preparando-se para o triunfo maior."
    ]
   },
   {
@@ -724,34 +716,36 @@
     "Nome da Musa: Lore Improta",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p180-162.jpg",
-     "w": 114,
-     "h": 64
-    },
-    {
-     "src": "img/2026/viradouro/p180-163.jpg",
-     "w": 133,
-     "h": 75
-    },
-    {
-     "src": "img/2026/viradouro/p180-164.jpg",
-     "w": 114,
-     "h": 64
-    }
-   ],
+   "imagens": [],
    "pagina": 180,
    "texto": [
-    "Com o axé da Bahia, a musa Lore Improta traz em sua fantasia uma referência ao vodun serpente. A saudação “Arroboboi” faz uma louvação ao espírito infinito da poderosa entidade em Daomé, na África, hoje cultuada em terreiros baianos.",
-    "Na Pressão da Batida - Acelera, Ciçaaaaa!",
-    "Ala 16 – Comunidade",
+    "Com o axé da Bahia, a musa Lore Improta traz em sua fantasia uma referência ao vodun serpente. A saudação “Arroboboi” faz uma louvação ao espírito infinito da poderosa entidade em Daomé, na África, hoje cultuada em terreiros baianos."
+   ]
+  },
+  {
+   "titulo": "Na Pressão da Batida - Acelera, Ciçaaaaa!",
+   "tipo": "Ala 16 – Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Dono do estilo arrojado que o marca desde os primeiros apitos na bateria da Estácio de Sá, Ciça fez e continua fazendo parte da formação rítmica de várias gerações de batuqueiros. As fantasias neste quadro do desfile apresentam a caveira como fio condutor, reafirmando com bom humor a assinatura musical do Mestre, cujo apelido “Caveira” foi dado pelos seus discípulos do tambor. A fantasia, em tons metálicos, traz raios e engrenagens, e remete a uma máquina em alta pressão. Assim, lembramos uma das características que marcou boa parte da sua trajetória: a de colocar o andamento do samba um pouco mais “pra frente”, “pra cima”. Tudo isso sem perder o swing que as baterias sob o seu comando sempre entregaram na Sapucaí.",
-    "O Terror do Metrônomo",
-    "Ala 17 – Comunidade",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 180,
+   "texto": [
+    "Dono do estilo arrojado que o marca desde os primeiros apitos na bateria da Estácio de Sá, Ciça fez e continua fazendo parte da formação rítmica de várias gerações de batuqueiros. As fantasias neste quadro do desfile apresentam a caveira como fio condutor, reafirmando com bom humor a assinatura musical do Mestre, cujo apelido “Caveira” foi dado pelos seus discípulos do tambor. A fantasia, em tons metálicos, traz raios e engrenagens, e remete a uma máquina em alta pressão. Assim, lembramos uma das características que marcou boa parte da sua trajetória: a de colocar o andamento do samba um pouco mais “pra frente”, “pra cima”. Tudo isso sem perder o swing que as baterias sob o seu comando sempre entregaram na Sapucaí."
+   ]
+  },
+  {
+   "titulo": "O Terror do Metrônomo",
+   "tipo": "Ala 17 – Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Ritmista que não teme o metrônomo está aprendendo errado a tocar. A busca por uma precisão musical absoluta desafia a turma da percussão. “Tá ralentado demais”, ou “tá pra frente demais”? Eis a questão de cada ensaio. O metrônomo, que mede o andamento em batidas por minuto, virou a prova dos nove ao comparar baterias, sendo utilizado como instrumento de avaliação técnica rígida. Se por um lado passou a contribuir para a manutenção da cadência do samba no desfile, o aparelho tornou-se o pesadelo de novatos e veteranos de todas as baterias, entre elas as que o nosso Caveira foi professor."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 180,
+   "texto": [
+    "Ritmista que não teme o metrônomo está aprendendo errado a tocar. A busca por uma precisão musical absoluta desafia a turma da percussão. “Tá ralentado demais”, ou “tá pra frente demais”? Eis a questão de cada ensaio. O metrônomo, que mede o andamento em batidas por minuto, virou a prova dos nove ao comparar baterias, sendo utilizado como instrumento de avaliação técnica rígida. Se por um lado passou a contribuir para a manutenção da cadência do samba no desfile, o aparelho tornou-se o pesadelo de novatos e veteranos de todas as baterias, entre elas as que o nosso Caveira foi professor."
    ]
   },
   {
@@ -761,24 +755,22 @@
     "Responsável pela ala: Harmonia",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p181-165.jpg",
-     "w": 133,
-     "h": 75
-    },
-    {
-     "src": "img/2026/viradouro/p181-166.jpg",
-     "w": 115,
-     "h": 65
-    }
-   ],
+   "imagens": [],
    "pagina": 181,
    "texto": [
-    "O trabalho de um ano inteiro, a entrega, a renúncia, as inovações, as convenções, os ensaios, as dores, os suores e as palpitações. Momento de extrema tensão, entre tempos e contratempos da Sapucaí, a leitura das notas provoca um furacão de sentimentos. Mesmo atuando como mestre de bateria desde 1989, para Ciça o Carnaval que está vindo é sempre o mais importante. A frieza dos números não dá conta da expectativa depositada no trabalho de um ano inteiro. Ainda mais neste ano de 2026, quando nosso Moacyr vem para disputar a nota 10 em mais de um quesito. Teste para o coração do homenageado, que esbanja carisma até mesmo quando fica sob a pressão das notas. Faz parte do show do Caveira.",
-    "De \"Sarapo\" a Camisa 10: Mais um Batuqueiro a Pulsar por Você Ala 19 - Comunidade",
+    "O trabalho de um ano inteiro, a entrega, a renúncia, as inovações, as convenções, os ensaios, as dores, os suores e as palpitações. Momento de extrema tensão, entre tempos e contratempos da Sapucaí, a leitura das notas provoca um furacão de sentimentos. Mesmo atuando como mestre de bateria desde 1989, para Ciça o Carnaval que está vindo é sempre o mais importante. A frieza dos números não dá conta da expectativa depositada no trabalho de um ano inteiro. Ainda mais neste ano de 2026, quando nosso Moacyr vem para disputar a nota 10 em mais de um quesito. Teste para o coração do homenageado, que esbanja carisma até mesmo quando fica sob a pressão das notas. Faz parte do show do Caveira."
+   ]
+  },
+  {
+   "titulo": "De \"Sarapo\" a Camisa 10: Mais um Batuqueiro a Pulsar por Você",
+   "tipo": "Ala 19 - Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 181,
+   "texto": [
     "Na linguagem própria das baterias, o “sarapo” é aquele ritmista iniciante ou esforçado veterano que ainda não pegou direito as manhas do instrumento. Nas baterias que comanda, Ciça faz questão de valorizar aqueles que estão presentes nos ensaios, quem segue as orientações de cada treino, seja de quadra ou de rua. Esta ala é uma homenagem a todos os batuqueiros que passaram pelas baterias que o Caveira comandou, seguindo seus ensinamentos e se tornando um Camisa 10 no time do Mestre Ciça, para quem todas e todos dão sempre a nota máxima."
    ]
   },
@@ -789,33 +781,36 @@
     "Nome da Musa: Madu Fraga",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p182-167.jpg",
-     "w": 133,
-     "h": 75
-    },
-    {
-     "src": "img/2026/viradouro/p182-168.jpg",
-     "w": 117,
-     "h": 66
-    },
-    {
-     "src": "img/2026/viradouro/p182-169.jpg",
-     "w": 118,
-     "h": 66
-    }
-   ],
+   "imagens": [],
    "pagina": 182,
    "texto": [
-    "A bateria para, o coração dispara, o corpo se entrega. Na batida do Caveira, o toque percussivo enfeitiça e inspira performances na dança do samba. Entre a pausa e a volta da bateria, nossa musa risca no asfalto as bossas que o Mestre criou.",
-    "Jubileu de Vinho",
-    "Ala 20 - Comunidade",
+    "A bateria para, o coração dispara, o corpo se entrega. Na batida do Caveira, o toque percussivo enfeitiça e inspira performances na dança do samba. Entre a pausa e a volta da bateria, nossa musa risca no asfalto as bossas que o Mestre criou."
+   ]
+  },
+  {
+   "titulo": "Jubileu de Vinho",
+   "tipo": "Ala 20 - Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Dizem que um bom vinho fica ainda melhor com o tempo. E assim acontece com Ciça, que completa sete décadas de vida em plena atividade, liderando com o entusiasmo dos primeiros anos e a experiência da maturidade a nossa Furacão Vermelho e Branco. Ao celebrar 70 anos, ou seja, ao celebrar o Jubileu de Vinho, o Mestre recebe as homenagens no desfile mais importante da sua carreira.",
-    "Virando Esperança: A Renovação do Ritmo Ala 21 – Comunidade",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 182,
+   "texto": [
+    "Dizem que um bom vinho fica ainda melhor com o tempo. E assim acontece com Ciça, que completa sete décadas de vida em plena atividade, liderando com o entusiasmo dos primeiros anos e a experiência da maturidade a nossa Furacão Vermelho e Branco. Ao celebrar 70 anos, ou seja, ao celebrar o Jubileu de Vinho, o Mestre recebe as homenagens no desfile mais importante da sua carreira."
+   ]
+  },
+  {
+   "titulo": "Virando Esperança: A Renovação do Ritmo",
+   "tipo": "Ala 21 – Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon O legado do Mestre vive nos ritmistas do amanhã, que seguem os passos de Ciça no presente. É a reverência aos ensinamentos e à postura generosa do grande líder que renova a Furacão. A bateria da escola mirim Virando Esperança, que ganhou o nome de “Furacão do Futuro”, é homenageada nesta ala, simbolizando as lições, a postura, a disciplina e os afetos compartilhados em cada ensaio. A bateria da escola mãe contará com 30 ritmistas oriundos da Virando Esperança, incorporados pelo Mestre ao conjunto percussivo da escola. Pelas mãos dos novos batuqueiros e batuqueiras, a certeza de que na Viradouro o samba nunca vai morrer."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 182,
+   "texto": [
+    "O legado do Mestre vive nos ritmistas do amanhã, que seguem os passos de Ciça no presente. É a reverência aos ensinamentos e à postura generosa do grande líder que renova a Furacão. A bateria da escola mirim Virando Esperança, que ganhou o nome de “Furacão do Futuro”, é homenageada nesta ala, simbolizando as lições, a postura, a disciplina e os afetos compartilhados em cada ensaio. A bateria da escola mãe contará com 30 ritmistas oriundos da Virando Esperança, incorporados pelo Mestre ao conjunto percussivo da escola. Pelas mãos dos novos batuqueiros e batuqueiras, a certeza de que na Viradouro o samba nunca vai morrer."
    ]
   },
   {
@@ -825,34 +820,36 @@
     "Responsável pela ala: Seu Zeca",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p183-170.jpg",
-     "w": 125,
-     "h": 70
-    },
-    {
-     "src": "img/2026/viradouro/p183-171.jpg",
-     "w": 109,
-     "h": 62
-    },
-    {
-     "src": "img/2026/viradouro/p183-172.jpg",
-     "w": 127,
-     "h": 72
-    }
-   ],
+   "imagens": [],
    "pagina": 183,
    "texto": [
-    "Em 24 de junho de 1946, dia de São João Batista, padroeiro da escola e da cidade de Niterói, deu-se a fundação da Unidos do Viradouro. Oitenta anos depois, a nossa agremiação, por meio da homenagem a Ciça, que nasceu no Estácio e hoje é baluarte do bairro do Barreto, vem coroar essa data tão especial. No contexto da celebração dos 70 anos do nosso Mestre, a Velha Guarda se apresenta como pedra fundamental para relembrar as oito décadas de história nos carnavais de Niterói e do Rio de Janeiro. Em 1986, isto é, quarenta anos atrás, a escola veio desfilar em terras cariocas. E, desde lá, atravessa a ponte para mostrar ao maior Carnaval o mundo o orgulho de ser Niterói.",
-    "Um Furacão que Nunca Vai Ter Fim",
-    "Ala 23 – Comunidade",
+    "Em 24 de junho de 1946, dia de São João Batista, padroeiro da escola e da cidade de Niterói, deu-se a fundação da Unidos do Viradouro. Oitenta anos depois, a nossa agremiação, por meio da homenagem a Ciça, que nasceu no Estácio e hoje é baluarte do bairro do Barreto, vem coroar essa data tão especial. No contexto da celebração dos 70 anos do nosso Mestre, a Velha Guarda se apresenta como pedra fundamental para relembrar as oito décadas de história nos carnavais de Niterói e do Rio de Janeiro. Em 1986, isto é, quarenta anos atrás, a escola veio desfilar em terras cariocas. E, desde lá, atravessa a ponte para mostrar ao maior Carnaval o mundo o orgulho de ser Niterói."
+   ]
+  },
+  {
+   "titulo": "Um Furacão que Nunca Vai Ter Fim",
+   "tipo": "Ala 23 – Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon O nome da bateria da Unidos do Viradouro inspirou a criação da fantasia desta ala, que traz o vermelho e prata em brilho intenso. Encerrando o cortejo de alas do desfile, homenageia a bateria comandada por Ciça, reverenciando cada ritmista que se torna um maestro ao soar do apito do mestre. Uma paixão pelo ritmo, avassaladora como um furacão que nunca vai ter fim.",
-    "Prelúdio da Apoteose ao Mestre",
-    "Grupo - Comunidade",
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 183,
+   "texto": [
+    "O nome da bateria da Unidos do Viradouro inspirou a criação da fantasia desta ala, que traz o vermelho e prata em brilho intenso. Encerrando o cortejo de alas do desfile, homenageia a bateria comandada por Ciça, reverenciando cada ritmista que se torna um maestro ao soar do apito do mestre. Uma paixão pelo ritmo, avassaladora como um furacão que nunca vai ter fim."
+   ]
+  },
+  {
+   "titulo": "Prelúdio da Apoteose ao Mestre",
+   "tipo": "Grupo - Comunidade",
+   "meta": [
     "Responsável pela ala: Harmonia",
-    "Criação/Confecção: Tarcísio Zanon Este grupo antecede a última alegoria o desfile, exibindo na capa uma reprodução estilizada do pavilhão da Furacão Vermelho e Branco, símbolo da bateria da Unidos do Viradouro. É a preparação para a grande Apoteose ao Mestre Ciça."
+    "Criação/Confecção: Tarcísio Zanon"
+   ],
+   "imagens": [],
+   "pagina": 183,
+   "texto": [
+    "Este grupo antecede a última alegoria o desfile, exibindo na capa uma reprodução estilizada do pavilhão da Furacão Vermelho e Branco, símbolo da bateria da Unidos do Viradouro. É a preparação para a grande Apoteose ao Mestre Ciça."
    ]
   },
   {
@@ -862,13 +859,7 @@
     "Nome da ala: Convidados",
     "Criação/Confecção: Tarcísio Zanon"
    ],
-   "imagens": [
-    {
-     "src": "img/2026/viradouro/p184-173.jpg",
-     "w": 133,
-     "h": 75
-    }
-   ],
+   "imagens": [],
    "pagina": 184,
    "texto": [
     "Mestre Ciça é autor de frases de impacto, mas uma delas é o terror do ritmista: “Tá fora, meu filho” é dirigida aos que ensaiaram, mas que não irão desfilar por alguma razão. Pois ao fim do desfile, desta vez, amigos, familiares e ritmistas, “estão dentro, meu filho”. São convidados do nosso homenageado, encerrando a celebração ao Mestre dos mestres. Alguns componentes usarão bandeiras com trechos do samba. No lugar de uma simples camiseta, os convidados do Mestre vestem uma roupa de delegação, bem ao estilo que Ciça costuma usar nos eventos da escola."
