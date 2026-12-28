@@ -105,7 +105,7 @@ def main():
     br = api("locations/BR", u0, fim if fim > u0 else u0, limit=40)["stats"]
     estados = soma((ACENTO.get(x["name"], x["name"]), x["count"]) for x in br)
     sem = sum(x["count"] for x in br if not x.get("name"))
-    paises = soma(({"Brazil": None}.get(x["name"], x["name"]), x["count"]) for x in api("locations", u0, fim if fim > u0 else u0)["stats"])
+    paises = soma(({"Brazil": None, "United States": "Estados Unidos", "Ireland": "Irlanda", "United Kingdom": "Reino Unido", "Germany": "Alemanha", "France": "França", "Spain": "Espanha", "Italy": "Itália", "Netherlands": "Países Baixos", "Switzerland": "Suíça", "Canada": "Canadá", "Uruguay": "Uruguai", "Paraguay": "Paraguai", "Japan": "Japão"}.get(x["name"], x["name"]), x["count"]) for x in api("locations", u0, fim if fim > u0 else u0)["stats"])
     sis = soma(({"iOS": "iPhone", "macOS": "Mac"}.get(x["name"], x["name"]), x["count"]) for x in api("systems", u0, fim if fim > u0 else u0)["stats"])
     ev = {}
     for h in api("hits", PUBLICO, d1, path_by_name="true", include_paths=",".join(f"app-{q}-{k}" for q in ("instalado", "aberto") for k in ("iphone", "android", "computador")))["hits"]:
