@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Visitas do Acervo Carnaval</title>
+<meta name="claude:search" content="Painel de visitas do site Acervo Carnaval, com botões para ver por dia, semana, mês e ano. Mostra páginas abertas, comparação com o período anterior, horários, sites de origem, estados, aparelhos e páginas mais abertas. Página clara com gráficos de barras. Também: estatísticas de acesso, relatório de audiência.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#12141a);--ink:light-dark(#15171c,#f1f2f5);--mut:light-dark(#5a606c,#a7adba);--lin:light-dark(#e3e5ea,#2b2f39);--az:light-dark(#1f56c9,#7ea6ff);--cl:light-dark(#a9c1f0,#3d5689);--cz:light-dark(#cfd2d9,#474c59);--cam:light-dark(#eef3fd,#1a2233);--c1:light-dark(#257de0,#338ced);--c2:light-dark(#f47230,#e76624);--c3:light-dark(#00b894,#00a888);--c4:light-dark(#f2a600,#d28e05);--c5:light-dark(#ee7fac,#e24d8b);--c6:light-dark(#008a17,#0aac23);--c7:light-dark(#6a4ce2,#9887ef);--c8:light-dark(#ec4647,#eb6263);--sobe:light-dark(#006c10,#53c556);--cai:light-dark(#b3261e,#ff8a84)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+[hidden]{display:none!important}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip}
+.fita{height:6px;background:linear-gradient(90deg,#d9a520,#d9487d,#1f56c9,#12894f,#c4202f)}
+main{max-width:1000px;margin:auto;padding:clamp(20px,4vw,40px) max(5vw,18px) 56px}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}button:focus-visible,summary:focus-visible{outline:2px solid var(--az);outline-offset:2px}
+.abas{display:grid;grid-template-columns:repeat(4,1fr);background:var(--cam);border-radius:12px;padding:4px;max-width:460px;margin-top:16px}
+.abas button{min-height:44px;border-radius:9px;color:var(--mut)}.abas [aria-pressed=true]{background:var(--az);color:var(--bg);font-weight:500}
+.nav{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;margin-top:18px;max-width:560px}.nav button{height:44px;font-size:26px;line-height:1;border-radius:10px;background:var(--cam)}.nav button:disabled{opacity:.3;cursor:default}
+h1{font-weight:500;font-size:clamp(20px,5vw,26px);line-height:1.2;margin:0;text-align:center;text-wrap:balance}
+h2{font-weight:500;font-size:22px;line-height:1.2;margin:0 0 4px}p{margin:0 0 10px;max-width:66ch}
+.sub,.nota,.vazio{color:var(--mut)}.nota{font-size:14px;margin-top:10px}
+.topo{padding:26px 0 4px}.topo b{font-weight:500;font-size:clamp(60px,16vw,88px);line-height:1;font-variant-numeric:tabular-nums}.topo span{display:block;font-size:18px}
+.topo{display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}.topo>div:first-child{flex:none}
+.muda{display:flex;align-items:center;gap:12px;border-radius:14px;padding:12px 18px;background:var(--cam);line-height:1.3;max-width:380px}.muda b{flex:none;font-size:34px;line-height:1;white-space:nowrap}.muda span{display:inline;font-size:15px}
+.muda.up{background:light-dark(#e2f5e4,#143019)}.muda.up b{color:var(--sobe)}.muda.dn{background:light-dark(#fde8e7,#3a1a1a)}.muda.dn b{color:var(--cai)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,145px),1fr));gap:12px;padding:16px 0 0}
+.figs div{display:flex;flex-direction:column;border-radius:14px;padding:14px 16px;background:color-mix(in srgb,var(--c) 14%,var(--bg));border-top:5px solid var(--c)}.figs b{font-weight:500;font-size:22px;line-height:1.2}.figs span{color:var(--mut);font-size:14px;margin-top:2px}
+section{padding-top:36px}.dois{columns:2 320px;column-gap:48px}.dois section{break-inside:avoid}
+ul,ol{list-style:none;margin:0;padding:0}
+.col{display:flex;align-items:stretch;gap:3px;height:220px;margin-top:12px}.col li{flex:1}
+.col button{width:100%;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;text-align:center}
+.col b{font-weight:500;font-size:13px;line-height:18px;font-variant-numeric:tabular-nums}.col i{display:block;width:min(100%,38px);min-height:2px;border-radius:4px 4px 0 0;background:var(--az)}
+.col .z i{background:var(--cz)}.col .up i{background:var(--c6)}.col .dn i{background:var(--c8)}.col .up b::before{content:"▲";display:block;font-size:10px;line-height:10px;color:var(--sobe)}.col .dn b::before{content:"▼";display:block;font-size:10px;line-height:10px;color:var(--cai)}.col .s button{background:var(--cam);border-radius:8px}
+.leg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14px;color:var(--mut);margin-top:10px}.leg i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.pilha{display:flex;gap:2px;height:26px;border-radius:7px;overflow:hidden;margin:12px 0 4px}
+.mapa{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;max-width:360px;margin:12px 0 10px}.mapa span{aspect-ratio:1;border-radius:6px;display:grid;place-items:center;font-size:13px;font-weight:500;background:var(--lin);color:var(--mut)}.col button:hover i{filter:brightness(1.12)}
+.col small{color:var(--mut);font-size:13px;line-height:16px;height:36px;padding-top:5px;white-space:nowrap}.col .s small{color:var(--ink);font-weight:600}
+.diz{min-height:24px;font-size:14px;color:var(--mut);margin:0}
+.lista li{display:grid;grid-template-columns:minmax(0,1fr) auto 52px;gap:3px 10px;padding:8px 0}.lista b{font-weight:500;font-variant-numeric:tabular-nums}.lista em{font-style:normal;font-size:14px;color:var(--mut);text-align:right;align-self:center;font-variant-numeric:tabular-nums}
+.lista i{grid-column:1/-1;height:10px;border-radius:5px;background:var(--az)}.lista em.up{color:var(--sobe)}.lista em.dn{color:var(--cai)}.pt{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px}.mais{min-height:44px;color:var(--az);font-weight:500}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;color:var(--az)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--lin);vertical-align:top}th{font-weight:500;color:var(--mut)}
+dl{margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px 40px}dt{font-weight:500}dd{margin:2px 0 0;color:var(--mut)}
+footer{border-top:1px solid var(--lin);margin-top:42px;padding-top:16px;color:var(--mut);font-size:14px}
+</style></head><body><div class="fita"></div><main>
+<header><p class="sub" style="margin:0">Visitas do Acervo Carnaval</p>
+<div class="abas" id="abas"><button data-k="dia">Dia</button><button data-k="semana">Semana</button><button data-k="mes">Mês</button><button data-k="ano">Ano</button></div>
+<div class="nav"><button id="ant" aria-label="Período anterior">‹</button><h1 id="tit">Abrindo os números…</h1><button id="prox" aria-label="Próximo período">›</button></div></header>
+<div id="tela" hidden>
+<div class="topo"><div><b id="num"></b><span id="unid"></span></div><div id="muda"></div></div>
+<p class="nota" id="aviso"></p><div class="figs" id="figs"></div>
+<section><h2 id="tB"></h2><p class="diz" id="dB"></p><ol class="col" id="cB"></ol><div class="leg"><span><i style="background:var(--c6)"></i>▲ subiu</span><span><i style="background:var(--c8)"></i>▼ caiu</span><span><i style="background:var(--az)"></i>sem comparação ainda</span><span><i style="background:var(--cz)"></i>com as suas visitas</span></div></section>
+<section><h2 id="tA"></h2><p class="diz" id="dA"></p><ol class="col" id="cA"></ol><div class="leg" id="lA"></div></section>
+<section id="secH"><h2>A que horas</h2><p class="diz" id="dH"></p><ol class="col" id="cH" style="height:170px"></ol><div class="leg" id="lH"></div></section>
+<div class="dois">
+<section><h2>De onde vieram</h2><div class="pilha" id="orP"></div><div id="or"></div></section>
+<section><h2>De quais estados</h2><div class="mapa" id="mapa"></div><div id="es"></div><p class="nota" id="esN"></p></section>
+<section><h2>Páginas mais abertas</h2><div id="pg"></div></section>
+<section><h2>Partes do site mais usadas</h2><div id="ar"></div></section>
+<section><h2>Em quais aparelhos</h2><div id="si"></div><p class="nota" id="ins"></p></section>
+</div>
+<section id="secT"><h2>Tudo em números</h2><details><summary>Ver a tabela</summary><div class="scroll" id="tab"></div></details></section>
+<section><h2>Bom saber</h2><dl>
+<div><dt>Página aberta não é pessoa</dt><dd>Quem olha cinco desfiles soma cinco. Não dá para saber quem são as pessoas.</dd></div>
+<div><dt>Direto, ícone ou WhatsApp</dt><dd>Quem digitou o endereço, abriu pelo ícone ou veio de uma conversa.</dd></div>
+<div><dt>Período ainda correndo</dt><dd>É comparado com o anterior até a mesma hora.</dd></div>
+<div><dt>Estados e aparelhos</dt><dd>São estimativas, contadas das 21h da véspera às 21h.</dd></div>
+</dl></section></div>
+<footer id="pe"></footer>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),mil=n=>Math.round(n).toLocaleString('pt-BR');
+const pgs=n=>mil(n)+(Math.round(n)===1?' página aberta':' páginas abertas');
+const SEM=['domingo','segunda','terça','quarta','quinta','sexta','sábado'],S3=['dom','seg','ter','qua','qui','sex','sáb'],MES=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const dt=s=>new Date(s+'T00:00:00Z'),iso=d=>d.toISOString().slice(0,10),mais=(s,n)=>{const d=dt(s);d.setUTCDate(d.getUTCDate()+n);return iso(d)},dif=(a,b)=>Math.round((dt(b)-dt(a))/864e5),dm=s=>s.slice(8)+'/'+s.slice(5,7),sem=s=>dt(s).getUTCDay();
+const PARTE=[['Madrugada','var(--c7)'],['Manhã','var(--c4)'],['Tarde','var(--c2)'],['Noite','var(--c1)']],pd=i=>Math.floor(i/6);
+const COR={'X (Twitter)':'var(--c1)','Direto, ícone ou WhatsApp':'var(--c3)',Google:'var(--c4)',Instagram:'var(--c5)',WhatsApp:'var(--c6)',Facebook:'var(--c7)',YouTube:'var(--c8)',Bing:'var(--c2)'},cinza='var(--mut)';
+const UF={Acre:['AC',4,1],Amazonas:['AM',3,2],Roraima:['RR',2,3],'Pará':['PA',3,4],'Amapá':['AP',2,5],'Maranhão':['MA',3,5],'Ceará':['CE',3,7],'Rio Grande do Norte':['RN',3,8],'Rondônia':['RO',4,2],'Mato Grosso':['MT',4,3],Tocantins:['TO',4,4],'Piauí':['PI',3,6],Pernambuco:['PE',4,7],'Paraíba':['PB',4,8],Bahia:['BA',4,6],'Goiás':['GO',5,4],'Distrito Federal':['DF',5,5],Sergipe:['SE',5,7],Alagoas:['AL',5,8],'Mato Grosso do Sul':['MS',5,3],'Minas Gerais':['MG',6,5],'Espírito Santo':['ES',6,6],'São Paulo':['SP',6,4],'Rio de Janeiro':['RJ',7,5],'Paraná':['PR',7,4],'Santa Catarina':['SC',8,4],'Rio Grande do Sul':['RS',8,3]};
+let D,K='dia',R,abre={};
+const NOME={dia:'dia',semana:'semana',mes:'mês',ano:'ano'},ANTES={dia:'que no dia anterior',semana:'que na semana anterior',mes:'que no mês anterior',ano:'que no ano anterior'};
+function per(k,s){ // período do tipo k que contém o dia s
+  let a=s,b=s;
+  if(k==='semana'){a=mais(s,-((sem(s)+6)%7));b=mais(a,6)}
+  if(k==='mes'){a=s.slice(0,8)+'01';b=mais(iso(new Date(Date.UTC(+s.slice(0,4),+s.slice(5,7),1))),-1)}
+  if(k==='ano'){a=s.slice(0,4)+'-01-01';b=s.slice(0,4)+'-12-31'}
+  return{k,a,b}}
+const antes=p=>per(p.k,mais(p.a,-1)),depois=p=>per(p.k,mais(p.b,1));
+const dias=p=>{const r=[];for(let s=p.a;s<=p.b&&s<=D.hoje;s=mais(s,1))if(D.dias[s])r.push(s);return r};
+// dias do público; se o período só tem dias antigos, usa os antigos
+const uteis=p=>{const d=dias(p),u=d.filter(s=>s>=D.publico);return u.length?u:d};
+const total=p=>uteis(p).reduce((n,s)=>n+D.dias[s].t,0);
+const velho=p=>{const d=dias(p);return d.length>0&&d.every(s=>s<D.publico)};
+const corre=p=>p.a<=D.hoje&&D.hoje<=p.b;
+const horas=(p,n)=>{let t=0;for(let i=0;i<n;i++){const d=D.dias[mais(p.a,Math.floor(i/24))];if(d)t+=d.h[i%24]}return t};
+const junta=(p,c)=>{const r={};uteis(p).forEach(s=>Object.entries(D.dias[s][c]||{}).forEach(([n,v])=>r[n]=(r[n]||0)+v));return r};
+const ord=o=>Object.entries(o).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
+const justo=p=>antes(p).a>=D.publico;
+function rot(p,curto){
+  if(p.k==='dia')return curto?p.a.slice(8)+'<br>'+S3[sem(p.a)]:(p.a===D.hoje?'Hoje, ':'')+SEM[sem(p.a)]+', '+dm(p.a)+'/'+p.a.slice(0,4);
+  if(p.k==='semana')return curto?dm(p.a).replace('/','<br>/'):'Semana de '+dm(p.a)+' a '+dm(p.b);
+  const m=MES[+p.a.slice(5,7)-1];
+  if(p.k==='mes')return curto?m.slice(0,3)+'<br>'+p.a.slice(2,4):m[0].toUpperCase()+m.slice(1)+' de '+p.a.slice(0,4);
+  return p.a.slice(0,4)}
+function compara(p){
+  const c=corre(p),q=antes(p);
+  if(justo(p)){
+    const n=c?dif(p.a,D.hoje)*24+D.hora:(dif(p.a,p.b)+1)*24;
+    if(c&&!n)return null;
+    const x=c?horas(p,n):total(p),y=c?horas(q,n):total(q);
+    return{x,y,txt:ANTES[p.k]+(c?(p.k==='dia'?' até as '+D.hora+'h':' até o mesmo ponto'):'')}}
+  const f=r=>dias(r).filter(s=>s>=D.publico&&s<D.hoje),u=f(p),v=f(q);
+  if(u.length>=3&&v.length>=3){const md=l=>l.reduce((n,s)=>n+D.dias[s].t,0)/l.length;return{x:md(u),y:md(v),txt:ANTES[p.k]+', na média por dia'}}
+  return null}
+const rumo=c=>!c||Math.round(c.x)===Math.round(c.y)?'':c.x>c.y?'up':'dn';
+function frase(c){
+  const n=Math.abs(c.x-c.y),r=rumo(c);
+  if(!r)return'<div class="muda"><b>=</b><span>Igual ao período anterior ('+mil(c.y)+')</span></div>';
+  return'<div class="muda '+r+'"><b>'+(r==='up'?'▲ ':'▼ ')+(c.y>=20?Math.round(100*n/c.y)+'%':mil(n))+'</b><span>'+(r==='up'?'a mais ':'a menos ')+c.txt+'<br>de '+mil(c.y)+' para '+mil(c.x)+'</span></div>'}
+function colunas(id,diz,itens,padrao){ // itens: {v,r,cls,t,ir}
+  const m=Math.max(1,...itens.map(i=>i.v)),alto=$(id).clientHeight-54-14,mostra=itens.length<=14;
+  $(id).innerHTML=itens.map((i,j)=>`<li class="${i.cls||''}"><button data-j="${j}" aria-label="${esc(i.t)}">${mostra&&!i.fut?`<b>${mil(i.v)}</b>`:''}<i style="height:${i.fut?0:Math.max(2,alto*i.v/m)}px;${i.fut?'min-height:0;':''}${i.cor?'background:'+i.cor:''}"></i><small>${i.r}</small></button></li>`).join('');
+  $(diz).textContent=padrao;
+  $(id).querySelectorAll('button').forEach(b=>{const i=itens[b.dataset.j];b.onpointerenter=b.onfocus=()=>$(diz).textContent=i.t;b.onpointerleave=e=>{if(e.pointerType==='mouse')$(diz).textContent=padrao};b.onclick=()=>{if(i.ir&&dias(i.ir).length){K=i.ir.k;R=i.ir.a<D.ini?D.ini:i.ir.a;if(K!=='dia'&&corre(i.ir))R=D.hoje;tela();scrollTo({top:0})}else $(diz).textContent=i.t}})}
+const cls=(p,sel)=>(sel?'s ':'')+(velho(p)?'z':rumo(compara(p)));
+const item=(p,sel)=>{const f=p.a>D.hoje;return{v:total(p),r:rot(p,1),fut:f,cls:cls(p,sel),t:rot(p)+': '+(f?'ainda não chegou':pgs(total(p))+(velho(p)?', com as suas visitas juntas':'')+(corre(p)?', até agora':'')),ir:p}};
+const CL={or:n=>COR[n]||cinza,es:()=>'var(--c6)',pg:()=>'var(--c1)',ar:()=>'var(--c7)',si:()=>'var(--c2)'};
+function lista(id,o,q,lim,vazio){
+  const l=ord(o),m=l.length?l[0][1]:1,som=l.reduce((n,x)=>n+x[1],0),tudo=abre[id];
+  if(!l.length){$(id).innerHTML=`<p class="vazio">${vazio}</p>`;return}
+  $(id).innerHTML='<ul class="lista">'+l.slice(0,tudo?999:lim).map(([n,v])=>{let e='',k='',b=mil(v);const pc=100*v/som;if(id==='es'||id==='si')b=(pc<1?'<1':Math.round(pc))+'%';else if(q){const x=v-(q[n]||0);e=x>0?'▲ '+mil(x):x<0?'▼ '+mil(-x):'=';k=x>0?'up':x<0?'dn':''}else if(som>=10)e=(pc<1?'<1':Math.round(pc))+'%';
+    return`<li><span>${id==='or'?`<u class="pt" style="background:${CL.or(n)}"></u>`:''}${esc(n)}</span><b${id==='es'||id==='si'?' style="grid-column:2/4;text-align:right"':''}>${b.replace('<','&lt;')}</b><em${id==='es'||id==='si'?' hidden':''} class="${k}">${e.replace('<','&lt;')}</em><i style="width:${Math.max(1.5,100*v/m)}%;background:${CL[id](n)}"></i></li>`}).join('')+'</ul>'+(l.length>lim?`<button class="mais">${tudo?'Mostrar menos':'Ver todos ('+l.length+')'}</button>`:'');
+  const b=$(id).querySelector('.mais');if(b)b.onclick=()=>{abre[id]=!tudo;lista(id,o,q,lim,vazio)}}
+function tela(){
+  const p=per(K,R),c=corre(p),v=velho(p),u=uteis(p),t=total(p),q=!c&&justo(p)?antes(p):null,jq=k=>q?junta(q,k):null;
+  $('abas').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===K));
+  $('tit').textContent=rot(p);$('ant').disabled=!dias(antes(p)).length;$('prox').disabled=depois(p).a>D.hoje;
+  $('num').textContent=mil(t);$('unid').textContent=(t===1?'página aberta':'páginas abertas')+(c?' até agora':'');
+  const cp=compara(p);$('muda').innerHTML=cp?frase(cp):'';
+  const fora=dias(p).filter(s=>s<D.publico),av=[];
+  if(v)av.push('Neste período as suas próprias visitas ainda entravam na conta, então ele não serve para comparar.');
+  else{if(fora.length)av.push('Conta só a partir de '+dm(D.publico)+'. Antes disso houve mais '+mil(fora.reduce((n,s)=>n+D.dias[s].t,0))+' páginas abertas, com as suas visitas juntas.');
+    if(!cp)av.push('A comparação com '+{dia:'o dia anterior',semana:'a semana anterior',mes:'o mês anterior',ano:'o ano anterior'}[K]+' aparece quando houver dois períodos sem as suas visitas.');
+    if(K==='dia'){const w=[];for(let i=1;i<=7;i++){const s=mais(p.a,-i);if(s>=D.publico&&D.dias[s])w.push(D.dias[s].t)}
+      if(!c&&w.length>=3){const m=w.reduce((a,b)=>a+b,0)/w.length;av.push('A média dos '+w.length+' dias anteriores é de '+mil(m)+', então este dia ficou '+(t>m*1.05?'acima':t<m*.95?'abaixo':'na média')+(t>m*1.05||t<m*.95?' da média.':'.'))}
+      const s=mais(p.a,-7);if(!c&&s>=D.publico&&D.dias[s])av.push((sem(s)%6?'Na ':'No ')+SEM[sem(s)]+(sem(s)%6?' da semana passada foram ':' passado foram ')+mil(D.dias[s].t)+'.')}}
+  $('aviso').textContent=av.join(' ');
+  const h=Array(24).fill(0);u.forEach(s=>D.dias[s].h.forEach((x,i)=>h[i]+=x));const pico=h.indexOf(Math.max(...h));
+  const or=junta(p,'or'),es=junta(p,'es'),pg=junta(p,'pg'),si=junta(p,'si'),pa=junta(p,'pa'),ins=junta(p,'in'),ab=junta(p,'ab'),so=o=>Object.values(o).reduce((a,b)=>a+b,0);
+  const site=ord(or).find(x=>!x[0].startsWith('Direto')),e1=ord(es)[0],mel=[...u].sort((a,b)=>D.dias[b].t-D.dias[a].t)[0],f=[];
+  f.push([site?site[0]:'Nenhum','site que mais trouxe gente'+(site?', com '+mil(site[1]):'')]);
+  f.push([e1?e1[0]:'Sem dado','estado que mais abriu páginas'+(e1?', com '+Math.round(100*e1[1]/so(es))+'%':'')]);
+  f.push([t?pico+'h às '+(pico+1)+'h':'Sem dado','horário mais movimentado']);
+  if(K!=='dia'&&mel)f.push([S3[sem(mel)]+', '+dm(mel),'melhor dia, com '+mil(D.dias[mel].t)]);
+  f.push([mil(so(ins)),so(ins)===1?'nova instalação na tela inicial':'novas instalações na tela inicial']);
+  $('figs').innerHTML=f.map((x,i)=>`<div style="--c:var(--c${[1,6,4,5,7][K==='dia'&&i>2?4:i]})"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('');
+  // comparação com os outros períodos
+  let B=[];if(K==='dia'){let fim=D.hoje;while(dif(p.a,fim)>=7)fim=mais(fim,-7);for(let i=6;i>=0;i--)B.push(per('dia',mais(fim,-i)))}
+  else{let x=per(K,D.hoje);for(let i=0;i<(K==='mes'?12:K==='semana'?8:6);i++){B.unshift(x);x=antes(x)}}
+  B=B.filter(x=>dias(x).length);
+  $('tB').textContent={dia:'Comparado com os outros dias',semana:'Comparada com as outras semanas',mes:'Comparado com os outros meses',ano:'Comparado com os outros anos'}[K];
+  colunas('cB','dB',B.map(x=>item(x,x.a===p.a)),B.length<2?'Os próximos aparecem aqui ao lado, para comparar.':'Toque em uma barra para abrir '+(K==='semana'?'aquela semana.':'aquele '+NOME[K]+'.'));
+  // por dentro do período
+  let A=[];if(K==='dia'){$('tA').textContent='Hora a hora';$('secH').hidden=true;
+    A=h.map((x,i)=>({v:x,r:i%6===0||i===23?i+'h':'',fut:c&&i>D.hora,cor:PARTE[pd(i)][1],t:i+'h às '+(i+1)+'h: '+pgs(x)}))}
+  else{$('secH').hidden=false;$('tA').textContent=K==='ano'?'Mês a mês':'Dia a dia';
+    if(K==='ano')for(let i=0;i<12;i++){const x=per('mes',p.a.slice(0,5)+String(i+1).padStart(2,'0')+'-01');A.push({...item(x,0),r:MES[i].slice(0,3)})}
+    else for(let s=p.a;s<=p.b;s=mais(s,1)){const x=per('dia',s),n=+s.slice(8);A.push({...item(x,0),r:K==='mes'?(n===1||n%5===0?n:''):rot(x,1)})}
+    colunas('cH','dH',h.map((x,i)=>({v:x,r:i%6===0||i===23?i+'h':'',cor:PARTE[pd(i)][1],t:i+'h às '+(i+1)+'h: '+pgs(x)})),'Soma de todos os dias do período.')}
+  colunas('cA','dA',A,K==='dia'?(t?'Mais movimento das '+pico+'h às '+(pico+1)+'h, com '+pgs(h[pico])+'.':'Nenhuma página aberta.'):'Toque em uma barra para abrir aquele '+(K==='ano'?'mês':'dia')+'.');
+  const fx=[0,0,0,0];h.forEach((x,i)=>fx[pd(i)]+=x);const lg=PARTE.map((x,i)=>`<span><i style="background:${x[1]}"></i>${x[0]} ${t?Math.round(100*fx[i]/t):0}%</span>`).join('');$('lH').innerHTML=lg;$('lA').innerHTML=K==='dia'?lg:'';
+  const oo=ord(or),ot=so(or);$('orP').innerHTML=oo.map(([n,x])=>`<i title="${esc(n)}" style="flex:${x};background:${COR[n]||cinza}"></i>`).join('');$('orP').hidden=!ot;
+  const et=so(es),em=Math.max(1,...Object.values(es));$('mapa').innerHTML=Object.entries(UF).map(([n,[u,l,c]])=>{const x=es[n]||0,k=x?25+75*Math.sqrt(x/em):0;return`<span title="${n}: ${et?(100*x/et).toFixed(1).replace('.',','):0}%" style="grid-area:${l-1}/${c}${x?`;background:color-mix(in srgb,var(--c6) ${k}%,var(--bg));color:${k>62?'#fff':'var(--ink)'}`:''}">${u}</span>`}).join('');$('mapa').hidden=!et;
+  lista('or',or,jq('or'),8,'Nenhuma origem registrada.');lista('es',es,jq('es'),8,v?'Os estados começaram a ser contados em 28/12.':'Nenhum estado identificado ainda.');
+  lista('pg',pg,jq('pg'),12,'Nenhuma página aberta.');lista('ar',ar=junta(p,'ar'),jq('ar'),8,'Nenhuma página aberta.');lista('si',si,jq('si'),6,'Sem registro.');
+  const se=u.reduce((n,s)=>n+(D.dias[s].se||0),0),n=[];if(se)n.push('Mais '+mil(se)+(se===1?' página veio':' páginas vieram')+' do Brasil sem dizer o estado.');if(ord(pa).length)n.push('De fora do Brasil: '+ord(pa).map(x=>x[0]+' ('+mil(x[1])+')').join(', ')+'.');$('esN').textContent=n.join(' ');
+  $('ins').textContent='Instalações na tela inicial: '+(ins.iphone||0)+' iPhone, '+(ins.android||0)+' Android, '+(ins.computador||0)+' computador. O site foi aberto pelo ícone '+mil(so(ab))+(so(ab)===1?' vez.':' vezes.');
+  const L=(K==='ano'?A.filter(x=>!x.fut&&dias(x.ir).length).map(x=>x.ir):K==='dia'?B:dias(p).map(s=>per('dia',s))).slice().reverse();
+  $('tab').innerHTML='<table><tr><th>'+(K==='ano'?'Mês':'Dia')+'</th><th>Páginas</th><th>Mudança</th><th>Site que mais trouxe</th><th>Estado</th></tr>'+L.map(x=>{const a=ord(junta(x,'or')).find(y=>!y[0].startsWith('Direto')),b=ord(junta(x,'es'))[0],z=justo(x)&&!corre(x)?total(x)-total(antes(x)):null;
+    return`<tr><td>${K==='ano'?rot(x):dm(x.a)+' '+S3[sem(x.a)]}${velho(x)?' *':''}</td><td>${mil(total(x))}</td><td${z?` style="color:var(--${z>0?'sobe':'cai'})"`:''}>${z===null?'–':(z>0?'▲ ':z<0?'▼ ':'')+mil(Math.abs(z))}</td><td>${a?esc(a[0])+' ('+mil(a[1])+')':'–'}</td><td>${b?esc(b[0]):'–'}</td></tr>`}).join('')+'</table>'+(L.some(velho)?'<p class="nota">* Com as suas visitas juntas.</p>':'');
+}
+let ar;
+$('abas').onclick=e=>{const k=e.target.dataset.k;if(k){if(corre(per(K,R)))R=D.hoje;K=k;abre={};tela()}};
+$('ant').onclick=()=>{const p=antes(per(K,R));R=p.b<D.ini?D.ini:p.b;if(R<p.a)R=p.a;tela()};
+$('prox').onclick=()=>{const p=depois(per(K,R));R=p.b>D.hoje?D.hoje:p.a;tela()};
+fetch('dados.json').then(r=>r.json()).then(d=>{D=d;D.ini=Object.keys(D.dias).sort()[0];R=D.hora<12&&D.dias[mais(D.hoje,-1)]?mais(D.hoje,-1):D.hoje;$('tela').hidden=false;$('pe').textContent='Contando desde '+dm(D.ini)+'/'+D.ini.slice(0,4)+'. Atualizado em '+D.feito+', horário de Brasília. Atualiza sozinho todo dia de manhã.';tela()}).catch(e=>{$('tit').textContent='Não consegui abrir os números agora. Recarregue a página.';console.error(e)});
+}
+</script></body></html>
