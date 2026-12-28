@@ -174,9 +174,13 @@ window.addEventListener("hashchange", route);
 ligaMeusDados();
 /* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
 const GC_CODIGO = "jjunindamasceno";
+/* aparelho que não quer entrar na conta (botão em Meus dados); "skipgc" é a marca que o próprio GoatCounter respeita */
+const semContar = () => { try { return localStorage.getItem("skipgc") === "t"; } catch (e) { return false; } };
 function contarVisita() {
-  if (!GC_CODIGO || location.hostname === "localhost") return;
-  const caminho = "/" + location.hash.replace(/^#\/?/, "").split("/").slice(0, 3).join("/");
+  if (!GC_CODIGO || location.hostname === "localhost" || semContar()) return;
+  const partes = location.hash.replace(/^#\/?/, "").split("/");
+  if (partes[0] === "aprovar") return;   /* o endereço de aprovação de comentário leva uma chave: nunca sai daqui */
+  const caminho = "/" + partes.slice(0, 3).join("/");
   const enviar = () => window.goatcounter.count({ path: caminho, title: document.title });
   if (window.goatcounter && window.goatcounter.count) return enviar();
   window.goatcounter = { no_onload: true };
@@ -190,7 +194,7 @@ function contarVisita() {
 const tipoAparelho = () => ehIOS() ? "iphone" : /Android/.test(navigator.userAgent) ? "android" : "computador";
 let appAberto = false;
 function contarApp(instalou) {
-  if (!GC_CODIGO || location.hostname === "localhost" || !(window.goatcounter && window.goatcounter.count) || !(instalou || jaInstalado())) return;
+  if (!GC_CODIGO || location.hostname === "localhost" || semContar() || !(window.goatcounter && window.goatcounter.count) || !(instalou || jaInstalado())) return;
   const t = tipoAparelho(), ev = (path, title) => window.goatcounter.count({ path, title, event: true });
   let ja = "1"; try { ja = localStorage.getItem("aa.appcontado"); localStorage.setItem("aa.appcontado", "1"); } catch (e) {}
   if (!ja) ev("app-instalado-" + t, "Instalou o app: " + t);
@@ -1177,7 +1181,7 @@ function meusDadosHTML() {
     return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : a.startsWith("prata") ? " (Série Prata)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
   const palp = chaves.some(k => k.startsWith("aa.palpite"));
   const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor. A exceção são as estrelas e os comentários que você enviar na aba Público de um desfile. O site também conta visitas e instalações, sem cookies e sem saber quem é você.</p>
+  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor. A exceção são as estrelas e os comentários que você enviar na aba Público de um desfile. O site também conta visitas e instalações, sem cookies e sem saber quem é você. <button type="button" class="linkbtn md-conta" data-md-conta aria-pressed="${semContar()}">${semContar() ? "Voltar a contar este aparelho" : "Não contar este aparelho"}</button></p>
     <ul class="md-lista">
       <li>Minha escola: <b>${m && m.n ? esc(m.n) : "nenhuma"}</b></li>
       <li>Meu álbum: <b>${album}</b> desfile${album === 1 ? "" : "s"} visto${album === 1 ? "" : "s"}</li>
@@ -1195,6 +1199,8 @@ function ligaMeusDados() {
   box.addEventListener("toggle", () => { if (box.open) pinta(); });
   const msg = t => { const el = corpo.querySelector(".md-msg"); if (el) el.textContent = t; };
   corpo.addEventListener("click", ev => {
+    if (ev.target.closest("[data-md-conta]")) { try { semContar() ? localStorage.removeItem("skipgc") : localStorage.setItem("skipgc", "t"); } catch (e) {}
+      pinta(); return msg(semContar() ? "Pronto: as visitas deste aparelho não entram mais na conta." : "Pronto: as visitas deste aparelho voltaram a contar."); }
     if (!ev.target.closest("[data-md-sai]")) return;
     const dados = {}; Object.keys(localStorage).filter(ehDadoMeu).forEach(k => { dados[k] = localStorage.getItem(k); });
     const blob = new Blob([JSON.stringify({ acervoCarnaval: 1, salvo: new Date().toISOString(), dados }, null, 1)], { type: "application/json" });
