@@ -3875,73 +3875,85 @@ const tts = (() => {
   let queue = [], pos = 0, playing = false, token = 0, title = "", key = "";
   const supported = !!synth && "SpeechSynthesisUtterance" in window;
   let mode = "speech";
-  /* dois tocadores: auIntro toca os primeiros segundos guardados no próprio site (começa na hora);
-     auFull é o arquivo completo, que vai carregando mudo desde o toque e assume no ponto exato em que o trecho termina */
-  const auFull = new Audio(), auIntro = new Audio(); auFull.preload = "auto"; auIntro.preload = "auto";
-  const ELS = [auFull, auIntro];
-  let au = auFull;
+  /* um tocador só. O arquivo é baixado e toca da memória do aparelho (blob): o servidor não aceita pedido de trecho,
+     e sem isso o Safari do iPhone toca o som mas trava o relógio em 0:00. Os primeiros segundos (intro) já ficam
+     prontos ao abrir a aba; o arquivo completo assume na virada de parágrafo ou no fim da intro. */
+  const au = new Audio(); au.preload = "auto"; au.setAttribute("playsinline", "");
+  const SILENCIO = "data:audio/wav;base64,UklGRnQGAABXQVZFZm10IBAAAAABAAEAQB8AAEAfAAABAAgAZGF0YVAGAACA" + "gICA".repeat(538) + "gA==";
+  const arq = { src: "", intro: null, cheio: null, pi: null, pc: null };
+  let fase = "espera", alvo = 0, inicio = 0, trocando = false;  /* fase: espera (toca silêncio), intro, completo */
   let aEls = [], aMarks = [], aIdx = -1, aEntry = null, aRetry = 0;
-  const onAu = (tipo, fn) => ELS.forEach(el => el.addEventListener(tipo, ev => { if (ev.target === au) fn(ev); }));
-  const durTotal = () => (aEntry && aEntry.dur) || au.duration || 0;
-  function irPara(t) {
-    if (aEntry && aEntry.intro && au === auIntro && t < aEntry.introDur - 1) { auIntro.currentTime = t; return; }
-    if (au === auIntro) { au = auFull; auIntro.pause(); }
-    auFull.muted = false;
-    if (auFull.readyState >= 1) auFull.currentTime = t; else auFull.addEventListener("loadedmetadata", () => { auFull.currentTime = t; }, { once: true });
-    if (playing) auFull.play().catch(() => {});
+  const durTotal = () => (aEntry && aEntry.dur) || (isFinite(au.duration) && au.duration) || 0;
+  const agora = () => fase === "espera" ? alvo : inicio || au.currentTime;
+  const solta = (u) => { if (u && u.startsWith("blob:")) URL.revokeObjectURL(u); };
+  const pega = (u) => fetch(u).then(r => { if (!r.ok) throw new Error(r.status); return r.blob(); }).then(b => URL.createObjectURL(/^audio/.test(b.type) ? b : new Blob([b], { type: "audio/mpeg" })));
+  function carrega(entry, tudo) {
+    if (arq.src !== entry.src) { solta(arq.intro); solta(arq.cheio); Object.assign(arq, { src: entry.src, intro: null, cheio: null, pi: null, pc: null }); }
+    const guarda = (campo) => (u) => { if (arq.src !== entry.src) { solta(u); return; } arq[campo] = u; if (mode === "audio" && aEntry && aEntry.src === arq.src && fase === "espera") irPara(alvo); };
+    if (entry.intro && !arq.pi) arq.pi = pega(entry.intro).then(guarda("intro")).catch(() => {});
+    if (tudo && !arq.pc) arq.pc = pega(entry.src).catch(() => pega(entry.src)).catch(() => entry.orig || entry.src).then(guarda("cheio"));  /* espelho fora: toca o arquivo original direto */
   }
-  const trocaParaCompleto = () => { if (mode === "audio" && au === auIntro) irPara(auIntro.currentTime); };
-  auIntro.addEventListener("timeupdate", () => { if (au === auIntro && aEntry && auIntro.currentTime >= aEntry.introDur - 0.3) trocaParaCompleto(); });
-  // o link assinado do arquivo expira; se o áudio falhar no meio, recarrega e volta ao mesmo ponto
-  auFull.addEventListener("error", () => {
-    if (mode !== "audio" || !aEntry) return;
-    if (aRetry > 2) {
-      if (aEntry.orig && !aEntry.usandoOrig) { aEntry.usandoOrig = true; aEntry.src = aEntry.orig; aRetry = 0; }  /* espelho fora: tenta o arquivo original */
-      else { const bl = aEls.length && aEls[0].closest("[data-read]"); const k0 = key; ELS.forEach(el => el.pause()); player.classList.remove("carregando");
-        if (bl && supported) playBlocks([bl], title, k0, Math.max(0, aIdx)); return; }  /* sem áudio nenhum: lê com a voz do aparelho */
-    }
-    aRetry++; const t = auFull.currentTime || 0;
-    auFull.src = aEntry.src + (aEntry.src.includes("?") ? "&" : "?") + "r=" + aRetry;
-    auFull.addEventListener("loadedmetadata", () => { auFull.currentTime = au === auFull ? t : 0; if (playing) auFull.play().catch(() => {}); }, { once: true });
-    auFull.load();
+  function toca() {
+    au.play().catch((er) => { if (er && er.name === "NotAllowedError") { trocando = false; playing = false; paint(); } });
+  }
+  function usa(url, nova, t) {
+    fase = nova; inicio = nova === "espera" ? 0 : t; trocando = true;
+    au.loop = nova === "espera"; au.src = url; au.defaultPlaybackRate = rate; au.playbackRate = rate;
+    if (playing) toca();
+  }
+  const carregando = () => { player.classList.add("carregando"); $(".player-kicker").textContent = "Carregando o áudio…"; };
+  function irPara(t) {
+    alvo = t;
+    if (fase === "completo") { if (au.readyState >= 1) au.currentTime = t; else inicio = t; }
+    else if (arq.cheio) usa(arq.cheio, "completo", t);
+    else if (arq.intro && t < aEntry.introDur - 1) { if (fase === "intro" && au.readyState >= 1) au.currentTime = t; else usa(arq.intro, "intro", t); }
+    else { if (fase !== "espera" || !au.getAttribute("src")) usa(SILENCIO, "espera", t); carregando(); }  /* o silêncio mantém a permissão do toque enquanto baixa */
+    andamento();
+  }
+  au.addEventListener("loadedmetadata", () => { if (inicio) { au.currentTime = inicio; inicio = 0; } au.playbackRate = rate; });
+  au.addEventListener("error", () => {
+    if (mode !== "audio" || !aEntry || fase === "espera") return;
+    const t = agora();
+    if (++aRetry <= 2) { const u = aEntry.orig || aEntry.src; usa(u + (u.includes("?") ? "&" : "?") + "r=" + aRetry, "completo", t); return; }
+    const bl = aEls.length && aEls[0].closest("[data-read]"), k0 = key; au.pause(); player.classList.remove("carregando");
+    if (bl && supported) playBlocks([bl], title, k0, Math.max(0, aIdx));  /* sem áudio nenhum: lê com a voz do aparelho */
   });
-  onAu("playing", () => { aRetry = 0; player.classList.remove("carregando"); });
-  onAu("waiting", () => { if (mode === "audio" && playing) { player.classList.add("carregando"); $(".player-kicker").textContent = "Carregando o áudio…"; } });
+  au.addEventListener("playing", () => { trocando = false; if (fase !== "espera") { player.classList.remove("carregando"); andamento(); } });
+  au.addEventListener("waiting", () => { if (mode === "audio" && playing && fase !== "espera") carregando(); });
   const mmss = (x) => `${Math.floor(x / 60)}:${String(Math.floor(x % 60)).padStart(2, "0")}`;
+  const mesma = (entry) => !!aEntry && aEntry.src === entry.src;
   function playAudio(entry, block, t, k, startPara = 0) {
-    if (mode === "audio" && key === k && !isNaN(startPara) && startPara === 0 && aEntry === entry && queue.length === 0) { playing ? pause() : resume(); return; }
+    if (mode === "audio" && key === k && startPara === 0 && mesma(entry) && queue.length === 0) { playing ? pause() : resume(); return; }
     if (mode === "speech") stopSpeech();
+    const outra = mode !== "audio" || !mesma(entry);
     mode = "audio"; queue = []; key = k; title = t;
-    aEls = $$("p", block); aMarks = entry.marks; aIdx = -1;
-    if (aEntry !== entry) { auFull.src = entry.src; if (entry.intro) auIntro.src = entry.intro; }
-    aEntry = entry; ELS.forEach(el => { el.playbackRate = rate; });
-    // play() precisa ser chamado já no toque: o Safari do iPhone recusa play() feito depois, num evento.
-    const alvo = aMarks[startPara] || 0;
-    const comIntro = entry.intro && alvo < entry.introDur - 2 && auFull.readyState < 3;
-    const toca = (el, mudo) => {
-      el.muted = mudo;
-      const ini = mudo ? 0 : alvo;
-      if (el.readyState >= 1) el.currentTime = ini;
-      else if (ini) el.addEventListener("loadedmetadata", () => { el.currentTime = ini; }, { once: true });
-      el.play().catch((er) => { if (!mudo && er && er.name === "NotAllowedError") { playing = false; paint(); } });
-    };
-    if (comIntro) { au = auIntro; toca(auIntro, false); toca(auFull, true); }
-    else { auIntro.pause(); au = auFull; toca(auFull, false); }
+    aEls = $$("p", block); aMarks = entry.marks; aIdx = -1; aRetry = 0;
+    aEntry = entry; playing = true;
     player.hidden = false; $("#playerTitle").textContent = title; $("#pVoice").hidden = true;
-    if (au.paused || au.readyState < 3) { $(".player-kicker").textContent = "Carregando o áudio…"; player.classList.add("carregando"); }
-    playing = true; paint();
+    carrega(entry, true);
+    if (outra) { au.pause(); au.removeAttribute("src"); fase = "espera"; inicio = 0; }
+    // o play() sai já no toque: o Safari do iPhone recusa play() feito depois, num evento.
+    irPara(aMarks[startPara] || 0);
+    if (au.paused) toca();
+    paint();
     if ("mediaSession" in navigator) navigator.mediaSession.metadata = new MediaMetadata({ title, artist: "Acervo Carnaval · narração" });
   }
-  onAu("timeupdate", () => {
-    if (mode !== "audio") return;
-    const t = au.currentTime; let i = 0; while (i + 1 < aMarks.length && aMarks[i + 1] <= t + 0.05) i++;
-    if (i !== aIdx && aEls[i]) { aIdx = i; highlight({ el: aEls[i] }); }
-    $("#playerBar").style.width = `${(t / (durTotal() || 1)) * 100}%`;
-    if (!au.paused && t > 0) { player.classList.remove("carregando"); $(".player-kicker").textContent = `Ouvindo · ${mmss(t)} / ${mmss(durTotal())}`; }
-  });
-  onAu("ended", () => { if (mode !== "audio") return; if (au === auIntro) trocaParaCompleto(); else finish(); });
-  onAu("pause", () => { if (mode === "audio" && playing && !au.ended) { playing = false; paint(); } });
-  onAu("play", () => { if (mode === "audio") { playing = true; paint(); } });
+  function andamento() {
+    if (mode !== "audio" || !aEntry) return;
+    const t = agora(), d = durTotal(); let i = 0; while (i + 1 < aMarks.length && aMarks[i + 1] <= t + 0.05) i++;
+    const virou = i !== aIdx && aIdx >= 0;
+    if (i !== aIdx) { aIdx = i; if (aEls[i]) highlight({ el: aEls[i] }); }
+    $("#playerBar").style.width = `${Math.min(100, (t / (d || 1)) * 100)}%`;
+    if (fase === "espera") return;
+    if (!au.paused && au.readyState >= 3) { player.classList.remove("carregando"); $(".player-kicker").textContent = `Ouvindo · ${mmss(t)} / ${mmss(d)}`; }
+    if (fase === "intro" && !inicio && ((virou && arq.cheio) || t >= aEntry.introDur - 0.3)) { irPara(t); return; }
+    if (d && navigator.mediaSession && navigator.mediaSession.setPositionState) { try { navigator.mediaSession.setPositionState({ duration: d, position: Math.min(t, d), playbackRate: rate }); } catch (_) {} }
+  }
+  au.addEventListener("timeupdate", andamento);
+  setInterval(() => { if (mode === "audio" && playing) andamento(); }, 250);
+  au.addEventListener("ended", () => { if (mode !== "audio" || fase === "espera") return; if (fase === "intro") irPara(aEntry.introDur - 0.3); else finish(); });
+  au.addEventListener("pause", () => { if (mode === "audio" && playing && !trocando && !au.ended && fase !== "espera") { playing = false; paint(); } });
+  au.addEventListener("play", () => { if (mode === "audio" && !playing) { playing = true; paint(); } });
   $(".player-progress").addEventListener("click", (ev) => {
     if (mode !== "audio" || !durTotal()) return;
     const r = ev.currentTarget.getBoundingClientRect(); irPara(((ev.clientX - r.left) / r.width) * durTotal());
@@ -3992,7 +4004,7 @@ const tts = (() => {
   function playBlocks(blocks, t, k, startPara = 0) {
     if (!supported) { alert("Seu navegador não oferece leitura em voz alta. Tente Chrome, Edge ou Safari atualizados."); return; }
     if (mode === "speech" && playing && key === k && startPara === 0) { pause(); return; }
-    if (mode === "audio") { ELS.forEach(el => el.pause()); mode = "speech"; } $("#pVoice").hidden = false; $(".player-kicker").textContent = "Ouvindo · voz do aparelho";
+    if (mode === "audio") { au.pause(); mode = "speech"; } $("#pVoice").hidden = false; $(".player-kicker").textContent = "Ouvindo · voz do aparelho";
     stopSpeech();
     queue = build(blocks, startPara); pos = 0; title = t; key = k;
     if (!queue.length) return;
@@ -4023,11 +4035,11 @@ const tts = (() => {
     if (r.top < 120 || r.bottom > innerHeight - 110) item.el.scrollIntoView({ behavior: "smooth", block: "center" });
   }
   function stopSpeech() { token++; synth && synth.cancel(); }
-  function pause() { playing = false; if (mode === "audio") ELS.forEach(el => el.pause()); else stopSpeech(); paint(); }
-  function resume() { if (mode === "audio") { playing = true; au.play().catch(() => {}); if (au === auIntro) auFull.play().catch(() => {}); paint(); return; } if (!queue.length) return; playing = true; speakCurrent(); paint(); }
+  function pause() { playing = false; if (mode === "audio") au.pause(); else stopSpeech(); paint(); }
+  function resume() { if (mode === "audio") { playing = true; toca(); paint(); return; } if (!queue.length) return; playing = true; speakCurrent(); paint(); }
   function step(d) {
     if (mode === "audio") {
-      const t = au.currentTime; let i = Math.max(0, aIdx);
+      const t = agora(); let i = Math.max(0, aIdx);
       if (d < 0 && t - (aMarks[i] || 0) > 2) irPara(aMarks[i]); else { i = Math.max(0, Math.min(aMarks.length - 1, i + d)); irPara(aMarks[i]); }
       if (!playing) resume(); return;
     }
@@ -4037,10 +4049,10 @@ const tts = (() => {
     else { while (i > 0 && queue[i - 1].el === curEl) i--; if (i > 0) { const prevEl = queue[i - 1].el; i--; while (i > 0 && queue[i - 1].el === prevEl) i--; } }
     pos = Math.max(0, Math.min(i, queue.length - 1)); stopSpeech(); playing = true; speakCurrent(); paint();
   }
-  // carrega só o cabeçalho do primeiro áudio da aba, para o play responder na hora
-  function prepara(entry) { if (!entry || playing || mode === "audio" || aEntry === entry) return; auFull.preload = "metadata"; auFull.src = entry.src; if (entry.intro) auIntro.src = entry.intro; aEntry = entry; }
+  // deixa o começo do primeiro áudio da aba pronto na memória, para o play responder na hora
+  function prepara(entry) { if (entry && !playing && mode !== "audio") carrega(entry, false); }
   function finish() { playing = false; paint(); $("#playerBar").style.width = "100%"; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); }
-  function close() { ELS.forEach(el => el.pause()); mode = "speech"; stopSpeech(); playing = false; queue = []; player.hidden = true; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); paint(); }
+  function close() { au.pause(); mode = "speech"; stopSpeech(); playing = false; queue = []; player.hidden = true; lastEl?.classList.remove("speaking"); lastCard?.classList.remove("speaking"); paint(); }
   function paint() {
     $("#pPlay").innerHTML = playing ? ICON.pause : ICON.play; $("#pPlay").setAttribute("aria-label", playing ? "Pausar" : "Continuar");
     $("#pRate").textContent = `${(+rate).toFixed(rate % 1 ? 2 : 0).replace(/0$/, "")}×`;
@@ -4051,15 +4063,15 @@ const tts = (() => {
   $("#pNext").onclick = () => step(1);
   $("#pClose").onclick = close;
   const RATES = [0.8, 1, 1.25, 1.5, 1.75, 2];
-  const setRate = (r) => { rate = r; localStorage.setItem("aa.rate", r); $("#rateRange").value = r; $("#rateVal").textContent = `${(+r).toFixed(2)}×`; ELS.forEach(el => { el.playbackRate = r; }); if (playing && mode === "speech") { stopSpeech(); speakCurrent(); } paint(); };
+  const setRate = (r) => { rate = r; localStorage.setItem("aa.rate", r); $("#rateRange").value = r; $("#rateVal").textContent = `${(+r).toFixed(2)}×`; au.defaultPlaybackRate = r; au.playbackRate = r; if (playing && mode === "speech") { stopSpeech(); speakCurrent(); } paint(); };
   $("#pRate").onclick = () => setRate(RATES[(RATES.findIndex(r => r >= rate - 0.01) + 1) % RATES.length]);
   $("#pVoice").onclick = () => { loadVoices(); $("#rateRange").value = rate; $("#rateVal").textContent = `${(+rate).toFixed(2)}×`; $("#voiceDlg").showModal(); };
   $("#rateRange").oninput = (ev) => setRate(+ev.target.value);
   $("#voiceSel").onchange = (ev) => { voice = voices.find(v => v.voiceURI === ev.target.value) || voice; localStorage.setItem("aa.voice", voice?.voiceURI || ""); if (playing) { stopSpeech(); speakCurrent(); } };
   if ("mediaSession" in navigator) {
     const h = { pause, play: resume, previoustrack: () => step(-1), nexttrack: () => step(1),
-      seekbackward: () => { if (mode === "audio") irPara(Math.max(0, au.currentTime - 15)); },
-      seekforward: () => { if (mode === "audio") irPara(au.currentTime + 15); } };
+      seekbackward: () => { if (mode === "audio") irPara(Math.max(0, agora() - 15)); },
+      seekforward: () => { if (mode === "audio") irPara(Math.min(durTotal() - 1, agora() + 15)); } };
     for (const [k2, fn] of Object.entries(h)) { try { navigator.mediaSession.setActionHandler(k2, fn); } catch (_) {} }
   }
   return {
@@ -4069,7 +4081,7 @@ const tts = (() => {
       if (queue.length && !document.contains(queue[pos]?.el)) close();
     },
     attachView(e) {
-      if (mode === "audio" && e && e.audio[key] && auFull.src.endsWith(e.audio[key].src)) {
+      if (mode === "audio" && e && e.audio[key] && mesma(e.audio[key])) {
         const b = document.querySelector(`[data-read="${key}"]`); if (b) { aEls = $$("p", b); aIdx = -1; }
       }
       paint();
