@@ -174,7 +174,7 @@ window.addEventListener("hashchange", route);
 ligaMeusDados();
 /* contagem de visitas (GoatCounter): sem cookies e sem dados pessoais; conta cada tela do app pelo endereço depois do # */
 const GC_CODIGO = "jjunindamasceno";
-/* aparelho que não quer entrar na conta (botão em Meus dados); "skipgc" é a marca que o próprio GoatCounter respeita */
+/* aparelho que não quer entrar na conta (cinco toques na frase das visitas, em Meus dados); "skipgc" é a marca que o próprio GoatCounter respeita */
 const semContar = () => { try { return localStorage.getItem("skipgc") === "t"; } catch (e) { return false; } };
 function contarVisita() {
   if (!GC_CODIGO || location.hostname === "localhost" || semContar()) return;
@@ -1181,14 +1181,14 @@ function meusDadosHTML() {
     return n ? `Carnaval ${anoNum(a)}${a.startsWith("sp") ? " (SP)" : a.startsWith("ouro") ? " (Série Ouro)" : a.startsWith("prata") ? " (Série Prata)" : ""}: ${n} nota${n === 1 ? "" : "s"}` : ""; }).filter(Boolean);
   const palp = chaves.some(k => k.startsWith("aa.palpite"));
   const instalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-  return `<p>Sem cadastro: tudo fica <strong>só neste aparelho e neste navegador</strong>, não vai para nenhum servidor. A exceção são as estrelas e os comentários que você enviar na aba Público de um desfile. O site também conta visitas e instalações, sem cookies e sem saber quem é você. <button type="button" class="linkbtn md-conta" data-md-conta aria-pressed="${semContar()}">${semContar() ? "Voltar a contar este aparelho" : "Não contar este aparelho"}</button></p>
+  return `<p>Sem cadastro: tudo fica salvo <strong>só neste aparelho</strong>, menos as estrelas e os comentários que você enviar. <span data-md-conta>As visitas são contadas sem identificar ninguém.</span></p>
     <ul class="md-lista">
       <li>Minha escola: <b>${m && m.n ? esc(m.n) : "nenhuma"}</b></li>
       <li>Meu álbum: <b>${album}</b> desfile${album === 1 ? "" : "s"} visto${album === 1 ? "" : "s"}</li>
       ${desfilei().length ? `<li>Desfilei: <b>${desfilei().length}</b> vez${desfilei().length === 1 ? "" : "es"}</li>` : ""}
       <li>Simulação de jurado: <b>${jur.length ? jur.join(" · ") : "nenhuma nota"}</b></li>
       <li>Bolão: <b>${palp ? "palpites salvos" : "nenhum palpite"}</b></li></ul>
-    <p>${instalado ? "" : "Instalado na tela inicial, o Acervo guarda seus dados com mais segurança (o Safari do iPhone apaga dados de sites abertos só no navegador após 7 dias sem uso). "}Para trocar de aparelho, salve uma cópia e abra-a no outro.</p>
+    <p>${instalado ? "" : "Adicione o site à tela inicial para não perder seus dados. "}Para trocar de aparelho, salve uma cópia e abra no outro.</p>
     <div class="md-acoes"><button type="button" class="pill" data-md-sai ${chaves.length ? "" : "disabled"}>Salvar cópia</button>
       <label class="pill md-entra">Abrir cópia<input type="file" accept=".json,application/json" data-md-entra hidden></label></div>
     <p class="md-msg" role="status"></p>`;
@@ -1198,8 +1198,10 @@ function ligaMeusDados() {
   const corpo = box.querySelector(".md-corpo"), pinta = () => { corpo.innerHTML = meusDadosHTML(); };
   box.addEventListener("toggle", () => { if (box.open) pinta(); });
   const msg = t => { const el = corpo.querySelector(".md-msg"); if (el) el.textContent = t; };
+  let toques = 0, toqueT = 0;
   corpo.addEventListener("click", ev => {
-    if (ev.target.closest("[data-md-conta]")) { try { semContar() ? localStorage.removeItem("skipgc") : localStorage.setItem("skipgc", "t"); } catch (e) {}
+    /* cinco toques na frase das visitas: tira (ou devolve) este aparelho da contagem; para quem mantém o site */
+    if (ev.target.closest("[data-md-conta]")) { clearTimeout(toqueT); toqueT = setTimeout(() => { toques = 0; }, 2500); if (++toques < 5) return; toques = 0; try { semContar() ? localStorage.removeItem("skipgc") : localStorage.setItem("skipgc", "t"); } catch (e) {}
       pinta(); return msg(semContar() ? "Pronto: as visitas deste aparelho não entram mais na conta." : "Pronto: as visitas deste aparelho voltaram a contar."); }
     if (!ev.target.closest("[data-md-sai]")) return;
     const dados = {}; Object.keys(localStorage).filter(ehDadoMeu).forEach(k => { dados[k] = localStorage.getItem(k); });
