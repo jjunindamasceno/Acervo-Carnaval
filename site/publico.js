@@ -71,7 +71,7 @@
     if (!vs) { el.innerHTML = `<div class="sec-head"><h2>Público</h2></div><p class="empty">As estrelas e os comentários não estão disponíveis agora.</p>`; return; }
     const semLista = !cs; /* não carregou: avisa, em vez de parecer que ninguém comentou */
     cs = cs || {};
-    let texto = "", nome = "";
+    let texto = "", nome = "", aberto = false; /* aberto: campos do comentário à vista; recolhidos para os comentários aparecerem logo */
     const pinta = (msg = "") => {
       const eu = uidMeu(), l = Object.values(vs), n = l.length, m = n ? l.reduce((a, b) => a + b, 0) / n : 0, minha = vs[eu] || 0;
       const espera = meuPendente(d);
@@ -81,7 +81,7 @@
       <form class="co-f" novalidate>
         <p class="co-tit">${minha ? "Sua avaliação" : "Dê sua nota"}</p>
         <div class="co-dar" role="radiogroup" aria-label="Sua nota, de 1 a 5 estrelas">${[1, 2, 3, 4, 5].map(i => `<button type="button" role="radio" aria-checked="${minha === i}" aria-label="${i} ${i === 1 ? "estrela" : "estrelas"}" data-nota="${i}" class="${i <= minha ? "on" : ""}">★</button>`).join("")}</div>
-        ${minha ? `<input name="n" aria-label="Seu apelido" maxlength="30" placeholder="Seu apelido" autocomplete="off" value="${esc(nome)}">
+        ${minha && !aberto ? `<button type="button" class="pill" data-escreve>Escrever comentário</button>` : minha ? `<input name="n" aria-label="Seu apelido" maxlength="30" placeholder="Seu apelido" autocomplete="off" value="${esc(nome)}">
         <textarea name="t" aria-label="Comentário" maxlength="600" rows="3" placeholder="O que você achou deste desfile?">${esc(texto)}</textarea>
         <button class="pill solid" type="submit">Enviar comentário</button>
         <p class="co-aviso">O comentário é opcional e só aparece depois de aprovado. Use um apelido e não escreva dados pessoais.</p>` : ""}
@@ -102,13 +102,14 @@
     const guarda = () => { const f = el.querySelector(".co-f"); if (f && f.n) { nome = f.n.value; texto = f.t.value; } };
     el.onclick = ev => {
       const b = ev.target.closest("button"); if (!b) return;
+      if (b.hasAttribute("data-escreve")) { aberto = true; pinta(); el.querySelector(".co-f input").focus(); return; }
       if (b.dataset.nota) return faz(async () => {
         guarda();
         const v = +b.dataset.nota;
         el.querySelectorAll("[data-nota]").forEach(x => x.classList.toggle("on", +x.dataset.nota <= v));
         const eu = await visitante();
         await db("PUT", `estrelas/${d}/${eu.uid}`, v, eu.tk);
-        vs[eu.uid] = v; pinta("Nota registrada.");
+        vs[eu.uid] = v; if (!meuPendente(d) && !cs[eu.uid]) aberto = true; pinta("Nota registrada.");
       });
       if (b.dataset.denuncia) return faz(async () => {
         if (!confirm("Denunciar este comentário para revisão?")) return;
@@ -132,7 +133,7 @@
         const eu = await visitante();
         await db("PUT", `pendentes/${d}__${eu.uid}`, { d, n, t, e: vs[eu.uid], q: HORA }, eu.tk);
         const p = le(PEND) || {}; p[d] = { n, t, e: vs[eu.uid], q: Date.now() }; grava(PEND, p);
-        nome = texto = ""; pinta("Comentário recebido.");
+        nome = texto = ""; aberto = false; pinta("Comentário recebido.");
       });
     };
   }
