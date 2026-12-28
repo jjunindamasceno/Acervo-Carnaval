@@ -51,6 +51,13 @@
   const dia = q => new Date(q).toLocaleDateString("pt-BR");
   const virg = n => n.toFixed(1).replace(".", ",");
 
+  const caixa = (n, e, t, pe, cl = "") => `<article class="co-i${cl}"><div><b>${esc(n)}</b>${estrelas(e)}</div><p>${esc(t)}</p><div>${pe}</div></article>`;
+  /* comentário enviado deste aparelho e ainda não publicado (antes se guardava só o texto); some depois de 15 dias */
+  const meuPendente = d => {
+    const x = (le(PEND) || {})[d];
+    if (!x) return null;
+    return typeof x === "string" ? { t: x } : x.q > Date.now() - 15 * 864e5 ? x : null;
+  };
   /* votos do desfile; null = serviço fora do ar ou ainda não ligado (a aba não aparece) */
   let desligado = 0;
   async function votos(d) {
@@ -59,14 +66,15 @@
     catch (e) { desligado = Date.now() + 5 * 60e3; return null; }
   }
   async function painel(el, d) {
-    let [vs, cs] = await Promise.all([votos(d), db("GET", `comentarios/${d}`).catch(() => null)]);
+    let [vs, cs] = await Promise.all([votos(d), db("GET", `comentarios/${d}`).then(x => x || {}).catch(() => null)]);
     if (!el.isConnected) return;
     if (!vs) { el.innerHTML = `<div class="sec-head"><h2>Público</h2></div><p class="empty">As estrelas e os comentários não estão disponíveis agora.</p>`; return; }
+    const semLista = !cs; /* não carregou: avisa, em vez de parecer que ninguém comentou */
     cs = cs || {};
     let texto = "", nome = "";
     const pinta = (msg = "") => {
       const eu = uidMeu(), l = Object.values(vs), n = l.length, m = n ? l.reduce((a, b) => a + b, 0) / n : 0, minha = vs[eu] || 0;
-      const espera = (le(PEND) || {})[d];
+      const espera = meuPendente(d);
       const lista = Object.entries(cs).sort((a, b) => b[1].q - a[1].q);
       el.innerHTML = `<div class="sec-head"><h2>Público</h2></div>
       ${n ? `<div class="co-top"><span class="co-n">${virg(m)}</span><span>${estrelas(Math.round(m))}<br><small>${n} ${n === 1 ? "avaliação" : "avaliações"}</small></span></div>` : `<p class="co-vazio">Ninguém avaliou este desfile ainda.</p>`}
@@ -77,14 +85,16 @@
         <textarea name="t" aria-label="Comentário" maxlength="600" rows="3" placeholder="O que você achou deste desfile?">${esc(texto)}</textarea>
         <button class="pill solid" type="submit">Enviar comentário</button>
         <p class="co-aviso">O comentário é opcional e só aparece depois de aprovado. Use um apelido e não escreva dados pessoais.</p>` : ""}
-        <p class="co-msg" role="status">${esc(msg || (espera ? "Seu comentário está aguardando aprovação." : ""))}</p>
+        <p class="co-msg" role="status">${esc(msg)}</p>
       </form>
-      ${lista.map(([u, c]) => `<article class="co-i"><div><b>${esc(c.n)}</b>${estrelas(vs[u] || c.e || 0)}</div><p>${esc(c.t)}</p>
-        <div><small>${dia(c.q)}</small>${u === eu ? `<button type="button" class="co-lk" data-apaga>Apagar</button>` : `<button type="button" class="co-lk" data-denuncia="${esc(u)}">Denunciar</button>`}</div></article>`).join("")}`;
+      <h3 class="co-h">Comentários${lista.length ? ` <small>${lista.length}</small>` : ""}</h3>
+      ${espera ? caixa(espera.n || "Você", vs[eu] || espera.e || 0, espera.t, `<small>Aguardando aprovação. Por enquanto, só você vê.</small>`, " co-esp") : ""}
+      ${lista.map(([u, c]) => caixa(c.n, vs[u] || c.e || 0, c.t, `<small>${dia(c.q)}</small>${u === eu ? `<button type="button" class="co-lk" data-apaga>Apagar</button>` : `<button type="button" class="co-lk" data-denuncia="${esc(u)}">Denunciar</button>`}`)).join("")}
+      ${semLista ? `<p class="co-vazio">Não foi possível carregar os comentários agora.</p>` : lista.length || espera ? "" : `<p class="co-vazio">Nenhum comentário publicado ainda.</p>`}`;
     };
     /* se o comentário enviado já foi aprovado, tira o aviso de espera */
-    const p = le(PEND) || {}, meu = cs[uidMeu()];
-    if (p[d] && meu && meu.t === p[d]) { delete p[d]; grava(PEND, p); }
+    const esp = meuPendente(d), meu = cs[uidMeu()];
+    if (esp && meu && meu.t === esp.t) { const p = le(PEND); delete p[d]; grava(PEND, p); }
     pinta();
     const falhou = "Não foi possível enviar agora. Tente de novo mais tarde.";
     let ocupado = false;
@@ -121,8 +131,8 @@
       faz(async () => {
         const eu = await visitante();
         await db("PUT", `pendentes/${d}__${eu.uid}`, { d, n, t, e: vs[eu.uid], q: HORA }, eu.tk);
-        const p = le(PEND) || {}; p[d] = t; grava(PEND, p);
-        nome = texto = ""; pinta("Recebido. O comentário aparece aqui depois de aprovado.");
+        const p = le(PEND) || {}; p[d] = { n, t, e: vs[eu.uid], q: Date.now() }; grava(PEND, p);
+        nome = texto = ""; pinta("Comentário recebido.");
       });
     };
   }
