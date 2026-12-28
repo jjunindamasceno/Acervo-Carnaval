@@ -3,8 +3,12 @@ name: Notícias do dia
 # para a notícia original) em site/data/noticias.json e republica o site.
 on:
   schedule:
-    - cron: "37 12 * * *"   # todos os dias, 9h37 em Brasília (o GitHub costuma atrasar algumas horas)
-    - cron: "7 16 * * *"    # e de novo às 13h07
+    # O GitHub atrasa os horários em várias horas (o das 9h37 chegava às 17h), por isso há horários
+    # de madrugada: o ranking de streaming precisa amanhecer com a data do dia.
+    - cron: "23 4 * * *"    # 1h23 em Brasília
+    - cron: "43 7 * * *"    # 4h43
+    - cron: "37 12 * * *"   # 9h37
+    - cron: "7 16 * * *"    # 13h07
   workflow_dispatch:
 permissions:
   contents: write
