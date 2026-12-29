@@ -1776,6 +1776,7 @@ async function ligarStreaming(el, idx, fotos) {
     ${k === "total" ? `<p class="strm-leg"><span><i class="s"></i>Spotify</span><span><i class="y"></i>YouTube</span></p>` : ""}
     <ol class="strm-l">${l.map((r, i) => { const im = escudoP(r.e.slug, fotos); return `<li><a href="#/${year}/${r.e.slug}/samba"><b>${i + 1}</b>${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : "<span></span>"}<span class="strm-c"><span class="strm-n"><strong title="${esc(r.e.nome)}">${esc(curto(r.e))}</strong><span>${r.t.toLocaleString("pt-BR")}</span></span>
       <span class="strm-b">${r.s ? `<i class="s" style="width:${pc(r.s)}"></i>` : ""}${r.y ? `<i class="y" style="width:${pc(r.y)}"></i>` : ""}</span>${k === "total" ? `<span class="strm-d"><span><i class="s"></i>${mil(r.s)}</span><span><i class="y"></i>${mil(r.y)}</span></span>` : ""}</span></a></li>`; }).join("")}</ol>
+    ${(z => k !== "yt" && z.length ? `<p class="strm-pe">Sem contagem no Spotify: ${z.map(e => esc(curto(e))).join(", ")}.</p>` : "")(escolas.filter(e => sp && sp[e.slug] === 0))}
     <p class="strm-pe">${atual.datas.map(([n, s]) => `${n} em ${s}`).join(" · ")}</p>
     <p class="strm-sh"><button type="button" class="pill solid" data-strm-img>${ICON_SHARE} Compartilhar a imagem do dia</button></p>`;
   };
