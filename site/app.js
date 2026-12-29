@@ -3781,6 +3781,8 @@ function pSamba(e) {
   const s = { ficha: [], letra: [], notas: [], justificativa: [], ...e.samba };
   const q = encodeURIComponent(`${e.nome} samba enredo ${anoNum(year)}`);
   const yt = e.links.youtube, sp = e.links.spotify;
+  // Série Prata 2027: a busca do Spotify não acha os sambas, então o botão leva ao perfil que os publicou
+  const spSerie = year === "prata-2027" ? "https://open.spotify.com/artist/6R9uZxeFJSwr9hE21t9sh4" : "";
   const mp3 = String(e.links.audio || e.links.audioSasp || "").replace(/^http:/, "https:");
   const fonteMp3 = mp3 && !yt ? ` Áudio da <a href="${esc(mp3)}" target="_blank" rel="noopener">gravação publicada ${/sambanaintendente/.test(mp3) ? "pelo blog Samba na Intendente" : /carnavalpaulistano|sasp/.test(mp3) ? "pela SASP" : "pela fonte"}</a>.` : "";
   return `
@@ -3798,7 +3800,7 @@ function pSamba(e) {
         ${sp ? `<div class="embed"><iframe src="https://open.spotify.com/embed/${esc(sp)}" height="152" allow="encrypted-media" loading="lazy" title="Samba no Spotify"></iframe></div>` : ""}
         <div class="actions">
           <a class="pill" href="${yt ? `https://www.youtube.com/watch?v=${esc(yt)}` : `https://www.youtube.com/results?search_query=${q}`}" target="_blank" rel="noopener">${LOGO_YT} YouTube</a>
-          <a class="pill" href="${sp ? `https://open.spotify.com/${esc(sp).replace(":", "/")}` : `https://open.spotify.com/search/${q}`}" target="_blank" rel="noopener">${LOGO_SP} Spotify</a>
+          <a class="pill" href="${sp ? `https://open.spotify.com/${esc(sp).replace(":", "/")}` : spSerie || `https://open.spotify.com/search/${q}`}" target="_blank" rel="noopener">${LOGO_SP} Spotify</a>
         </div>
       </div>
       <div class="facts" style="margin-top:14px">
