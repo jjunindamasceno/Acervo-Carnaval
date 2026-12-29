@@ -1778,6 +1778,7 @@ async function ligarStreaming(el, idx, fotos) {
       <span class="strm-b">${r.s ? `<i class="s" style="width:${pc(r.s)}"></i>` : ""}${r.y ? `<i class="y" style="width:${pc(r.y)}"></i>` : ""}</span>${k === "total" ? `<span class="strm-d"><span><i class="s"></i>${mil(r.s)}</span><span><i class="y"></i>${mil(r.y)}</span></span>` : ""}</span></a></li>`; }).join("")}</ol>
     ${(z => k !== "yt" && z.length ? `<p class="strm-pe">Sem contagem no Spotify: ${z.map(e => esc(curto(e))).join(", ")}.</p>` : "")(escolas.filter(e => sp && sp[e.slug] === 0))}
     <p class="strm-pe">${atual.datas.map(([n, s]) => `${n} em ${s}`).join(" · ")}</p>
+    ${k !== "yt" && (d.spotify.fontes || {})[g] ? fonteDobra(`Reproduções do Spotify conforme o <a href="https://livecounts.nl/spotify-stream-counter/" target="_blank" rel="noopener">livecounts.nl</a>, um contador independente, em ${dia(d.spotify.datas[g])}. Não são números enviados pelo Spotify ao acervo.`) : ""}
     <p class="strm-sh"><button type="button" class="pill solid" data-strm-img>${ICON_SHARE} Compartilhar a imagem do dia</button></p>`;
   };
   pinta(abas[0][0]);

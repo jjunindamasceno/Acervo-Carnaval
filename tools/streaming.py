@@ -72,7 +72,8 @@ def spotify(d):
             continue
         n = le_balanco(p["content"]["rendered"])
         if set(n) == set(NOMES.values()) and all(n[s] >= velho.get("rj", {}).get(s, 0) for s in n):
-            d["spotify"] = {**velho, "data": dia, "datas": {**velho.get("datas", {}), "rj": dia}, "rj": n}
+            d["spotify"] = {**velho, "data": dia, "datas": {**velho.get("datas", {}), "rj": dia}, "rj": n,
+                            "fontes": {k: v for k, v in velho.get("fontes", {}).items() if k != "rj"}}
             return f"Spotify: balanço novo de {dia}"
     return f"Spotify: sem balanço novo desde {velho.get('data')}"
 

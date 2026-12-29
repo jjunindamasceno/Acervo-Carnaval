@@ -99,6 +99,7 @@ def aplica(d, texto, site, hoje):
         if menor:
             print(f"- {s}: NÃO gravado, número menor que o publicado em", ", ".join(menor)); continue
         sp[s] = tem; datas[s] = hoje; gravou.append(s)
+        sp.get("fontes", {}).pop(s, None)  # o crédito valia para os números anteriores
         if s == "rj":
             sp["data"] = hoje
         print(f"- {s}: gravado, {len(tem)} escolas, {f'{sum(tem.values()):,}'.replace(',', '.')} reproduções")
