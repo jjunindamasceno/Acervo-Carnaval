@@ -1752,14 +1752,26 @@ async function ligarStreaming(el, idx, fotos) {
   const abas = [sp && yt && ["total", "Total", "reproduções e visualizações somadas"], sp && ["sp", `${LOGO_SP}Spotify`, "reproduções no Spotify"], yt && ["yt", `${LOGO_YT}YouTube`, "visualizações dos vídeos oficiais"]].filter(Boolean);
   const mil = n => n >= 1e6 ? `${(n / 1e6).toLocaleString("pt-BR", { minimumFractionDigits: 1, maximumFractionDigits: 1 })} mi` : n >= 1e3 ? `${Math.round(n / 1e3)} mil` : n;
   const dia = s => s.split("-").reverse().join("/");
-  let atual = null;
+  let atual = null, noDia = false;
+  const spd = (d.spotifyDia || {})[g];
+  const abasHtml = k => `<div class="strm-abas" role="group" aria-label="Plataforma">${abas.map(([v, r]) => `<button type="button" data-strm="${v}" aria-pressed="${v === k}">${r}</button>`).join("")}</div>`;
+  const perHtml = () => `<div class="strm-abas strm-per" role="group" aria-label="Período"><button type="button" data-per="0" aria-pressed="${!noDia}">Acumulado</button><button type="button" data-per="1" aria-pressed="${noDia}">Só em ${dia(spd.data).slice(0, 5)}</button></div>`;
+  const pintaDia = () => {
+    const l = escolas.map(e => ({ e, n: spd.plays[e.slug] || 0, m: spd.mov[e.slug] || 0 })).filter(r => r.n).sort((p, q) => q.n - p.n);
+    cx.innerHTML = `${abasHtml("sp")}${perHtml()}
+    <p class="strm-num">${l.reduce((p, r) => p + r.n, 0).toLocaleString("pt-BR")}</p><p class="strm-rot">reproduções no Spotify só em ${dia(spd.data)}</p>
+    <ol class="strm-l">${l.map((r, i) => { const im = escudoP(r.e.slug, fotos); return `<li><a href="#/${year}/${r.e.slug}/samba"><b>${i + 1}</b>${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : "<span></span>"}<span class="strm-c"><span class="strm-n"><strong title="${esc(r.e.nome)}">${esc(curto(r.e))}</strong><span>${r.n.toLocaleString("pt-BR")}</span></span>
+      <span class="strm-b"><i class="s" style="width:${(r.n / l[0].n * 100).toFixed(2)}%"></i></span><span class="strm-d"><span class="strm-mv${r.m > 0 ? " sobe" : r.m < 0 ? " desce" : ""}">${r.m > 0 ? `↑ subiu ${r.m}` : r.m < 0 ? `↓ caiu ${-r.m}` : "= mesma posição"}</span></span></span></a></li>`; }).join("")}</ol>
+    ${fonteDobra(`<a href="${esc(spd.url)}" target="_blank" rel="noopener">${esc(spd.fonte)}</a>, com números do álbum do Rio Carnaval no Spotify. São as reproduções de um único dia, não o acumulado.`)}`;
+  };
   const pinta = k => {
+    if (k === "sp" && spd && noDia) return pintaDia();
     const a = abas.find(x => x[0] === k);
     const l = escolas.map(e => { const s = k !== "yt" && sp && sp[e.slug] || 0, y = k !== "sp" && yt && yt[e.slug] || 0; return { e, s, y, t: s + y }; }).filter(r => r.t).sort((p, q) => q.t - p.t);
     const max = l[0].t, soma = l.reduce((p, r) => p + r.t, 0), pc = n => `${(n / max * 100).toFixed(2)}%`;
     const datas = [k !== "yt" && sp && ["Spotify", (d.spotify.datas || {})[g] || d.spotify.data], k !== "sp" && yt && ["YouTube", d.youtube.data]].filter(Boolean);
     atual = { l, max, datas: datas.map(([n, s]) => [n, dia(s)]), hoje: datas.map(x => x[1]).sort().pop() };
-    cx.innerHTML = `<div class="strm-abas" role="group" aria-label="Plataforma">${abas.map(([v, r]) => `<button type="button" data-strm="${v}" aria-pressed="${v === k}">${r}</button>`).join("")}</div>
+    cx.innerHTML = `${abasHtml(k)}${k === "sp" && spd ? perHtml() : ""}
     <p class="strm-num">${soma.toLocaleString("pt-BR")}</p><p class="strm-rot">${a[2]}</p>
     ${k === "total" ? `<p class="strm-leg"><span><i class="s"></i>Spotify</span><span><i class="y"></i>YouTube</span></p>` : ""}
     <ol class="strm-l">${l.map((r, i) => { const im = escudoP(r.e.slug, fotos); return `<li><a href="#/${year}/${r.e.slug}/samba"><b>${i + 1}</b>${im ? `<img src="${esc(im)}" alt="" loading="lazy">` : "<span></span>"}<span class="strm-c"><span class="strm-n"><strong title="${esc(r.e.nome)}">${esc(curto(r.e))}</strong><span>${r.t.toLocaleString("pt-BR")}</span></span>
@@ -1769,7 +1781,8 @@ async function ligarStreaming(el, idx, fotos) {
   };
   pinta(abas[0][0]);
   el.onclick = async ev => {
-    const b = ev.target.closest("[data-strm]"), im = ev.target.closest("[data-strm-img]");
+    const b = ev.target.closest("[data-strm]"), im = ev.target.closest("[data-strm-img]"), per = ev.target.closest("[data-per]");
+    if (per) { noDia = per.dataset.per === "1"; pinta("sp"); el.querySelector(`[data-per="${per.dataset.per}"]`).focus({ preventScroll: true }); return; }
     if (b) { pinta(b.dataset.strm); el.querySelector(`[data-strm="${b.dataset.strm}"]`).focus({ preventScroll: true }); return; }
     if (!im) return;
     const rot = im.innerHTML; im.disabled = true; im.textContent = "Montando a imagem…";

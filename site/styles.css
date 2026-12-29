@@ -1580,5 +1580,7 @@ svg.av{position:absolute;inset:0;width:100%;height:100%}
 .strm-n strong{font-weight:600;min-width:0}.strm-n>span{font-weight:600;font-variant-numeric:tabular-nums}
 .strm-b{gap:2px;height:10px;margin-top:6px}.strm-b i{display:block;height:10px;min-width:2px}.strm-b i:last-child{border-radius:0 4px 4px 0}
 .strm-d{margin-top:5px}
+.strm-per{margin-top:10px}.strm-abas.strm-per button{height:36px;font-size:.82rem}
+.strm-mv.sobe{color:#1a7f37}.strm-mv.desce{color:#c62828}
 .strm-pe{color:var(--muted);font-size:.8rem;margin:14px 0 0;text-align:center}
 @media(hover:hover){.strm-l a:hover strong{text-decoration:underline;text-underline-offset:3px}}
