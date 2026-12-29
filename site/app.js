@@ -3781,8 +3781,8 @@ function pSamba(e) {
   const s = { ficha: [], letra: [], notas: [], justificativa: [], ...e.samba };
   const q = encodeURIComponent(`${e.nome} samba enredo ${anoNum(year)}`);
   const yt = e.links.youtube, sp = e.links.spotify;
-  // Série Prata 2027: a busca do Spotify não acha os sambas, então o botão leva ao perfil que os publicou
-  const spSerie = year === "prata-2027" ? "https://open.spotify.com/artist/6R9uZxeFJSwr9hE21t9sh4" : "";
+  // Série Prata 2027: a busca do Spotify não acha os sambas, então o botão leva ao álbum da série
+  const spSerie = year === "prata-2027" ? "https://open.spotify.com/album/1Q03hUrZ3EtxAMFEtJ6QUa" : "";
   const mp3 = String(e.links.audio || e.links.audioSasp || "").replace(/^http:/, "https:");
   const fonteMp3 = mp3 && !yt ? ` Áudio da <a href="${esc(mp3)}" target="_blank" rel="noopener">gravação publicada ${/sambanaintendente/.test(mp3) ? "pelo blog Samba na Intendente" : /carnavalpaulistano|sasp/.test(mp3) ? "pela SASP" : "pela fonte"}</a>.` : "";
   return `
