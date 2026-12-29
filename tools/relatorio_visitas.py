@@ -87,7 +87,7 @@ def area(p):
 
 def le_dia(d, s):
     a = dt.datetime.combine(d, dt.time(), BRT); b = a + dt.timedelta(days=1, seconds=-1)
-    u = dt.datetime.combine(d, dt.time(), dt.timezone.utc); v = u + dt.timedelta(days=1, seconds=-1)
+    # Estados, países e aparelhos vêm agrupados por dia UTC (21h a 21h de Brasília). Pedir o dia de Brasília devolve um único dia UTC; pedir em UTC somava dois.
     r = {"t": s["daily"], "h": s["hourly"]}
     if not s["daily"]: return r
     hits = [h for h in api("hits", a, b, limit=100)["hits"] if not h.get("event") and not h["path"].startswith(("app-", "/aprovar"))]
@@ -95,11 +95,11 @@ def le_dia(d, s):
     r["ar"] = dict(soma((area(h["path"]), h["count"]) for h in hits))
     r["or"] = dict(soma((origem(x), x["count"]) for x in api("toprefs", a, b, limit=100)["stats"]))
     if d >= PUBLICO:
-        br = api("locations/BR", u, v, limit=40)["stats"]
+        br = api("locations/BR", a, b, limit=40)["stats"]
         r["es"] = dict(soma((ACENTO.get(x["name"], x["name"]), x["count"]) for x in br))
         r["se"] = sum(x["count"] for x in br if not x.get("name"))
-        r["pa"] = dict(soma((PAIS.get(x["name"], x["name"]), x["count"]) for x in api("locations", u, v, limit=40)["stats"] if x["name"] != "Brazil"))
-    r["si"] = dict(soma(({"iOS": "iPhone", "macOS": "Mac"}.get(x["name"], x["name"]), x["count"]) for x in api("systems", u, v)["stats"]))
+        r["pa"] = dict(soma((PAIS.get(x["name"], x["name"]), x["count"]) for x in api("locations", a, b, limit=40)["stats"] if x["name"] != "Brazil"))
+    r["si"] = dict(soma(({"iOS": "iPhone", "macOS": "Mac"}.get(x["name"], x["name"]), x["count"]) for x in api("systems", a, b)["stats"]))
     return r
 
 
